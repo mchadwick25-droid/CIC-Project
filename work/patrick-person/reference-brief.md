@@ -17,7 +17,7 @@ The oldest copy of the *Confession* is in the Book of Armagh, about 807. It leav
 
 ## Quotations: our wording and the published wording
 
-Quotations in the narrative are put into present-day English from the Latin, checked against White and McCarthy. They should be marked as modernized wherever they are printed.
+Quotations in the narrative are put into present-day English from the Latin, checked against White and McCarthy. They should be marked as modernized wherever they are printed. Small words are left out: "rather" (L 14), "most truly" (C 62), "in short" (L 10), where the order of the clauses is also changed.
 
 | In the narrative | White, 1920 | Latin | Where |
 |---|---|---|---|
@@ -31,7 +31,7 @@ Quotations in the narrative are put into present-day English from the Latin, che
 | "and yet they follow bravely" | "although they are forbidden, they earnestly follow the example" | *etsi uetantur tamen fortiter imitantur* | C 42 |
 | "You kill them and sell them to a foreign nation that does not know God" | "Thou rather slayest and sellest them to a foreign nation which knows not God" | *Tu potius interficis et uendis illos genti exterae ignoranti Deum* | L 14 |
 | "I sold my rank for the good of others. I do not blush for it, and I am not sorry. In Christ I am a slave to a foreign nation" | "I sold my noble rank — I blush not to state it, nor am I sorry — for the profit of others; in short, I am a slave in Christ to a foreign nation" | *Uendidi enim nobilitatem meam — non erubesco neque me paenitet — pro utilitate aliorum; denique seruus sum in Christo genti exterae* | L 10 |
-| "They think it a disgrace that we were born in Ireland" | "It is in their eyes a disgraceful thing that we were born in Ireland" | See note 6 | L 16 |
+| "They think it a disgrace that we are from Ireland" | "It is in their eyes a disgraceful thing that we were born in Ireland" | *Indignum est illis Hiberionaci sumus* (Bieler; see note 6) | L 16 |
 | "I grieve for you, my dearest ones" | "I grieve for you, I grieve, O ye most dear to me" | *doleo pro uobis, doleo, carissimi mihi* | L 17 |
 | "in one hour" | "nay, in one hour" | *immo in una hora* | C 27 |
 | "in front of everyone, good and bad" | "publicly before every one, good and bad" | *coram cunctis, bonis et malis* | C 32 |
@@ -45,23 +45,27 @@ Quotations in the narrative are put into present-day English from the Latin, che
 | Wrote in old age; long delayed; feared men's tongues; others better taught | C 9, 10, 62 | Firm, as his own account |
 | Father a deacon and town councillor, a small estate | C 1; L 10 (*decurio*) | Firm |
 | The household had slaves | L 10, *seruos et ancillas*. White prints "menservants and maidservants" | Firm |
-| Taken at about sixteen, with many others; did not know God | C 1 | Firm, as his own account |
+| Taken at about sixteen, "with many thousands"; did not know God | C 1 | Firm, as his own account |
 | Raiders from Ireland attacked the household | L 10: the nation "who once took me captive, and made havoc of" the household's slaves | Firm |
 | Rule of Rome ending in Britain | General history | Firm; whether it had already ended depends on his dates |
 | Six years; animals; hunger and nakedness; prayer | C 16, 17, 27 | Firm, as his own account. "Sheep" is likely, not stated |
 | Voice; two hundred miles; escape by ship | C 17–18. The crew first refused him | His own account |
 | His family begged him to stay | C 23 | His own account |
-| Many opposed the mission; he did not go at once | C 37, 46 | His own account |
-| Gospel to the last inhabited place before the end | C 34, 38–40, 51 | Firm as his belief. That it weighed with him before he went is inferred: he writes it looking back |
+| Many opposed the mission, as dangerous and because of his lack of schooling | C 37, 46 | His own account. He adds that they did not say it out of malice |
+| Gospel come to the last inhabited place, as must happen before the end | C 34, 38–40, 51 | Firm as his belief when he wrote. He does not say that it was his reason for going, and the narrative does not either |
+| God overcame those who opposed him | C 37 | His own account of how he came to go |
+| Clergy ordained | C 38, 40, 50 | His own account |
 | Christians in Ireland already | Prosper, 431: Palladius sent as first bishop "to the Irish who believe in Christ" | Firm |
 | Many thousands baptized | C 14, 50 | His own figure, uncheckable |
-| Chieftains' daughters; opposition of families; enslaved women | C 41, 42 | His own account |
+| The noblewoman; opposition of families; enslaved women | C 42 | His own account. C 41 also mentions chieftains' sons who became monks |
 | The attack; white clothes; oil; priest; laughter | L 3 | His own account, close to the event |
 | Soldiers Britons, and professed Christians | Inferred from L 2, where he refuses to call them his fellow-citizens, and from the threat of exclusion in L 7 | Probable; "it seems" in the narrative |
 | No eating or drinking with them until they repent and free the captives | L 7 | Firm |
-| Baptized women given as prizes | L 19 | Firm, as his charge |
+| Christians sold to the Picts; baptized women given as prizes | L 12, 15, 19 | Firm, as his charge. L 12 names Scots as well as Picts |
+| The first message went with a priest and other clergy; the surviving letter is the second | L 3, 21 | Firm |
 | Fate of the captives | No evidence | Unknown |
-| The old fault; the elders; the friend | C 26, 27, 32 | His own account only |
+| The old fault; the elders, against his work as bishop; the friend | C 26, 27, 32 | His own account only. He says he does not know whether he was fifteen |
+| The stone in the mud, "before I was humbled" | C 12 | His own image for his life before God lifted him. C 2 and 27 connect the humbling with his captivity |
 | Longing for Britain; bound to stay; daily danger | C 43, 55, 61 | Firm, as his own account |
 
 ## Notes
@@ -76,7 +80,7 @@ Quotations in the narrative are put into present-day English from the Latin, che
 
 5. **Coroticus.** A British warlord. A chapter heading in Muirchú's later *Life* makes him king of *Aloo*, usually taken as Dumbarton on the Clyde. Others think of a Welsh ruler. His allies were "Scots and Picts" (L 2, 12), and *Scotti* are Irish, in Ireland or settled in Britain. So this was not simply Britons against Irish.
 
-6. **"That we were born in Ireland" (L 16).** The older printed reading is *Hiberia nati*, "born in Ireland". Bieler prints *Hiberionaci sumus*, "that we are Irish", which is his own correction and in no manuscript. In both, a man born in Britain says "we".
+6. **"That we were born in Ireland" (L 16).** The older printed reading is *Hiberia nati*, "born in Ireland". Bieler prints *Hiberionaci sumus*, "that we are Irish", which is his own correction and in no manuscript. White's note confirms the older form. McCarthy translates "that we are from Ireland", which fits both, and the narrative follows it. In each, a man born in Britain says "we". Why he does so, he does not explain.
 
 7. **Slavery.** Patrick condemns the killing, the seizing and sale of free people, the enslaving of Christians by Christians and their sale to those who are not, and the handing out of baptized women. He asks for these captives' release, and praises the Christians of Gaul who pay to ransom such captives (L 14). He does not condemn slavery itself. He mentions his father's slaves, and the enslaved women of C 42, without objecting that they are slaves. So "one of the earliest protests against slavery" goes too far. It is a rare protest by someone who had been a slave against the enslaving of particular people. Kelly calls Patrick the only person known from the fifth century who survived slavery and told his story.
 
@@ -90,8 +94,8 @@ Quotations in the narrative are put into present-day English from the Latin, che
 
 ## Words
 
-- ***rusticissimus*** (rus-ti-KISS-i-mus; Church Latin rus-ti-CHISS-i-mus). "Most rustic": of the country, and unschooled. White notes that no English word holds both. **C 1.**
-- ***confessio*** (con-FESS-i-oh). Owning up to wrong, but in the Latin Bible and in Patrick more often praise: openly declaring faith and what God has done (C 3, 5, 61, 62; White; Kelly).
+- ***rusticissimus*** (rus-ti-KISS-i-mus; Church Latin rus-ti-CHISS-i-mus). "Most rustic": of the country, and unschooled. White notes that no English word holds both. **C 1.** His own explanation of his Latin, that he was taken when almost a boy and that his speech was turned into a foreign tongue, is C 9–10.
+- ***confessio*** (con-FESS-i-oh). Owning up to wrong, but in the Latin Bible and in Patrick more often praise: openly declaring faith and what God has done (C 3, 5, 61, 62). **Scholars differ.** White says that in this title it "has not here any penitential association; it is an open and thankful acknowledgment of the goodness of God". Kelly finds all three senses in the book: of sins, of faith and of praise. Patrick also uses the verb of telling his old fault (C 27). The narrative says only what the word could mean.
 
 ## Names to say
 
