@@ -104,7 +104,7 @@ SHORTS = [
          'let-them-knock/woman', 'A Roman woman · marble · about 220–235', (0.5, 0.55, 1), (0.5, 0.5, 0.75)),
     ]),
     dict(slug='a-human-being-is-like-a-lyre', film='lyre',
-         title='“A Human Being Is Like a Lyre”',
+         title='“Do Not Listen to Me,” She Said',
          invite='Meet the prophets', shots=[
         ('“A human being is like a lyre, and I fly over him like the pick that plays the strings.',
          'like-a-lyre/orpheus', 'Orpheus with his lyre · floor mosaic, Miletus, western Turkey · about 200', (0.55, 0.45, 0.75), (0.55, 0.45, 1)),
@@ -302,7 +302,7 @@ SHORTS = [
          'the-potters-songs/clay-jar', 'Clay jar · Egypt, 4th–7th century', (0.5, 0.5, 1), (0.5, 0.4, 0.8)),
     ]),
     dict(slug='the-philosopher-and-the-old-man-by-the-sea', film='cloak',
-         title='The Philosopher and the Old Man by the Sea',
+         title='He Went Looking for God Among the Philosophers',
          invite='Follow Justin’s search', shots=[
         ('In the second century, Justin tells us, he went looking for God among the philosophers.',
          'the-philosophers-cloak/cloak', 'A philosopher in his cloak, probably · bronze · about 150 BC–AD 200', (0.5, 0.3, 1), (0.5, 0.22, 0.85)),

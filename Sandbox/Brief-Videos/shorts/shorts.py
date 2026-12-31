@@ -16,6 +16,7 @@ W, H, PIC = 1080, 1920, 1300
 GROUND, INK, QUOTE, MUTED = (20, 17, 13), (246, 240, 228), (240, 200, 122), (206, 196, 178)
 LEFT, MEASURE, TOP = 70, 850, 1165
 XF, TAIL, CARD = 0.45, 0.9, 4.0
+TITLE_FOR = 4.0
 CHARS_PER_SECOND, PARAGRAPH_PAUSE = 15.2, 0.45
 SERIF = os.path.join(BASE, 'assets', 'EBGaramond[wght].ttf')
 SANS = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
@@ -224,15 +225,25 @@ class Film:
             pic = Image.blend(self.shot(k - 1, t), pic, ease((t - self.starts[k]) / XF))
         fr = Image.new('RGB', (W, H), GROUND); fr.paste(pic, (0, 0), fade_mask())
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        ends = 1 - ease((t - self.voice_end - TAIL + 0.3) / 0.4)
-        self.label(d, k, t, ends)
+        title = min(1, 0.4 + t / 0.3) * ease((TITLE_FOR - t) / 0.5)
+        if title > 0:
+            self.title(fr, lay, d, title)
+        ends = self.voice_end + TAIL
+        self.label(d, k, t, 1 - ease((t - ends + 0.35) / 0.3))
         for a, b, g in self.cues:
             if a <= t < b:
-                self.caption(d, g, min(1, (t - a) / 0.12 + 0.2))
+                self.caption(d, g, min(1, (t - a) / 0.12 + 0.2) * (1 - ease((t - ends + 0.35) / 0.3)))
         fr = Image.alpha_composite(fr.convert('RGBA'), lay).convert('RGB')
-        if ends < 1:
-            fr = self.invitation(fr, 1 - ends)
+        if t > ends:
+            fr = self.invitation(fr, ease((t - ends) / 0.4))
         return fr
+
+    def title(self, fr, lay, d, alpha):
+        f = font(SERIF, 96, 600); lines = balanced(self.s['title'], f, 900); y = 250
+        shade = top_shade().point(lambda v: int(v * alpha))
+        fr.paste(Image.new('RGB', shade.size, (8, 7, 6)), (0, 0), shade)
+        for line in lines:
+            shadowed(d, (LEFT, y), line, f, INK, 255 * alpha); y += 104
 
     def label(self, d, k, t, alpha):
         while k and not self.s['shots'][k][2] and self.s['shots'][k][1] == self.s['shots'][k - 1][1]:
@@ -259,15 +270,23 @@ class Film:
     def invitation(self, fr, alpha):
         film = scripts.F[self.s['film']][1]
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        f = font(SERIF, 92, 560); lines = balanced(film, f, MEASURE)
-        shadowed(d, (LEFT, TOP - 6), self.s['invite'], font(SANS, 40), MUTED, 255 * alpha)
-        y = TOP + 98
+        f = font(SERIF, 66, 560); lines = balanced(film, f, MEASURE)
+        shadowed(d, (LEFT, TOP + 20), 'Watch next · ' + self.s['invite'], font(SANS, 34), MUTED, 255 * alpha)
+        y = TOP + 104
         for line in lines:
-            shadowed(d, (LEFT, y), line, f, INK, 255 * alpha); y += 96
+            shadowed(d, (LEFT, y), line, f, INK, 255 * alpha); y += 74
         mark = logo(); m = mark.copy(); m.putalpha(mark.getchannel('A').point(lambda v: int(v * alpha)))
         lay.alpha_composite(m, (LEFT - 4, y - 38))
         shadowed(d, (LEFT + 70, y + 8), 'Church Family Tree', font(SANS, 32), QUOTE, 255 * alpha)
         return Image.alpha_composite(fr.convert('RGBA'), lay).convert('RGB')
+
+
+@lru_cache(None)
+def top_shade():
+    m = Image.new('L', (1, 900))
+    for y in range(900):
+        m.putpixel((0, y), int(215 * (1 - ease((y - 380) / 520))))
+    return m.resize((W, 900))
 
 
 @lru_cache(None)
