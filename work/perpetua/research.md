@@ -64,6 +64,12 @@ Secundulus died in prison (14).
 - **"Refresh".** *Refrigerare* or its forms: the better part of the prison (3), Dinocrates (8), visitors (9), Saturus's garden (13), Perpetua to the tribune (16). Its use in ch. 3 about her father's absence is Robinson's emendation: do not lean on it.
 - **"Daughter".** Her father drops the word for "lady"; the shepherd says "child"; the trainer says "daughter". This is our observation, not something she says. Let it be heard; never point it out.
 
-## Still to do, after approval
+## Checked after approval
+
+- All quotations compared with Musurillo's Latin (thelatinlibrary.com/perp.html). It reads *Supplica. miserere infanti* at 6.2, *proici et uirga percussus est* at 6.5, and *acu requisita* (she asked for a pin) at 20.5.
+- Ulpian, *Digest* 48.19.3: a condemned pregnant woman's penalty is put off until she gives birth.
+- Tertullian, *Apology* 10 (`anf03_tertullian.xml`, lines 2200–2201): the charge that Christians do not worship the gods or sacrifice for the emperors.
+
+## Still to do
 
 Check Latin wording against page images or a modern edition; sourced pronunciations (Vibia Perpetua, Felicitas, Revocatus, Saturus, Dinocrates, Pudens, Hilarianus); the Roman rule on pregnant women; the Calendar of 354 itself.
