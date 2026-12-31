@@ -70,6 +70,15 @@ Secundulus died in prison (14).
 - Ulpian, *Digest* 48.19.3: a condemned pregnant woman's penalty is put off until she gives birth.
 - Tertullian, *Apology* 10 (`anf03_tertullian.xml`, lines 2200–2201): the charge that Christians do not worship the gods or sacrifice for the emperors.
 
-## Still to do
+- Pronunciations: settled in `recording.md`.
 
-Check Latin wording against page images or a modern edition; sourced pronunciations (Vibia Perpetua, Felicitas, Revocatus, Saturus, Dinocrates, Pudens, Hilarianus); the Roman rule on pregnant women; the Calendar of 354 itself.
+## Added for the second revision
+
+- **Sacrifice.** Tertullian, *Apology* 27–30 (`anf03_tertullian.xml`; Latin of 27 in `tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt`, from line 22946); *To Scapula* 3 (Hilarian) and 4 (governors who released Christians).
+- **Birthday.** Robinson's apparatus: *natale tunc Getae Caesaris* in A (Monte Cassino) only; B and C have *natale* or *natali Caesaris* without a name, and so has the short Latin version. Chapter 16 has *Caesaris... natali eiusdem* throughout.
+- **Augustine**, *Sermon* 280.1: *cum legerentur, audivimus*; *hodiernus dies anniversaria replicatione*; 280.2: *omni anno*. Latin from line 89966 of the PL 38 file. The Columbia PDF is Edmund Hill's translation and includes 280 and 282, not 281.
+- **Responses reported by the editor**: 16.4, 17.3, 21.1–5.
+
+## Still not checked directly
+
+The page images of Robinson; the Calendar of 354; the inscription; Pontius's *Life of Cyprian* for its echo of the preface; and Heffernan, Bremmer and Muehlberger, known only through others.
