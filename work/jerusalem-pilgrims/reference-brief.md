@@ -24,18 +24,20 @@ Quotations marked † are our own modern renderings, checked against the source;
 | Sunday reading and weeping | Egeria 24.9-10 (pp. 49-50) | Firm |
 | Fasting without praise or blame† | Egeria 28.4 (pp. 61-2) | Firm |
 | Neighbours questioned; three hours; Greek, Syriac, Latin; "you cannot hear" | Egeria 45-47 (pp. 90-4). Our questions shorten hers | Firm |
-| Palm Sunday | Egeria 31 (pp. 65-7) | Firm |
+| Palm Sunday | Egeria 31 (pp. 65-7). The branches are in the children's hands; the Armenian book gives them to the people | Firm |
 | "Fitting to the day and to the place"† | *apta diei et loco*; summed up at 47.5 (p. 94) | Firm |
 | Thursday night | Egeria 35-36 (pp. 70-3) | Firm |
-| The wood | Egeria 37.1-3 (pp. 74-6); found under Constantine: Cyril, *Letter to Constantius* 3 | Firm that it was honoured by about 350. That it was the cross of Jesus cannot be shown |
+| The wood | Egeria 37.1-3 (pp. 74-6); found under Constantine: Cyril, *Letter to Constantius*, read in modern English versions online, not in a critical edition | Firm that it was honoured by about 350. That it was the cross of Jesus cannot be shown |
 | Friday, noon to three | Egeria 37.4-7 (pp. 76-7) | Firm |
 | "The daring and wicked deeds of the Jews" | Cyril, *Lectures* 14.1; also 13.15 (NPNF translation) | Firm |
-| Yearly mourning; clothes torn | Bordeaux pilgrim, 333 (PPTS vol. I, pp. 21-2) | Firm |
+| Yearly mourning; clothes torn | Bordeaux pilgrim, 333 (PPTS vol. I, pp. 21-2). He reports the custom; he does not say he saw it | Firm |
+| The day: when the Romans captured and destroyed Jerusalem | Jerome, *On Zephaniah* 1.15-16. Jews keep it on the 9th of Av, in summer (*Mishnah*, Taanit 4, as cited by Attali). Not Good Friday | Firm |
 | Payment to weep; the soldier; rags; the cross; "not to be pitied" | Jerome, *On Zephaniah* 1.15-16, about 392 | Firm that Jerome says it. He is hostile |
 | Baptism; closed doors; shouts of praise | Egeria 38, 47.1-2 (pp. 79, 93-4) | Firm |
 | "Your grave and your mother"† | *Mystagogic Lectures* 2.4 | Words firm; preacher disputed (Cyril, or John his successor) |
+| The September feast; "a very great sin" | Egeria 48-49 (pp. 95-6) | Firm |
 | Gregory's visit and objections† | Gregory of Nyssa, Letter 2, *On Pilgrimages* | Firm |
-| Melania: wealth given away, list of the poor, ninety women, snow | Gerontius, *Life of Melania* 19, 35, 41, 46, 56 | Probable: an admiring life by a companion. The winter is 436-7 |
+| Melania: wealth given away, list of the poor, ninety women (some brought from brothels, ch. 41), snow | Gerontius, *Life of Melania* 19, 35, 41, 46, 56 | Probable: an admiring life by a companion. The winter is 436-7 |
 | Order of readings translated for Armenia | Old Armenian Lectionary, in Conybeare, *Rituale Armenorum*, pp. 507-27; palms, p. 520 | Firm. The Jerusalem original is dated 417-39 |
 | Egeria's farewell† | Egeria 23.10 (p. 44) | Firm. It comes before the description of Jerusalem's worship in the letter |
 
@@ -67,13 +69,15 @@ Quotations marked † are our own modern renderings, checked against the source;
 
 **Helena and the cross.** Eusebius describes the journey and churches of Helena, Constantine's mother, and says nothing about her finding wood. Cyril says it was found in Constantine's time and names no finder. The story that Helena found it survives first in Ambrose, in 395, perhaps drawing on an earlier lost history. Later tellings differ. Egeria says only that the cross was found on the day kept as the September feast.
 
-**The Jews and the city.** Hadrian's ban is known from Christian writers. It is often said that Constantine renewed it, but scholars report no source from that period for such a law. Jerome plainly describes exclusion with a yearly exception. How strictly it was enforced is not known. In 363 the emperor Julian ordered the Temple rebuilt, and the work stopped. Around 438 the empress Eudocia is said to have allowed prayer at the ruins. The rites Christians described match those the rabbis prescribed for mourning the Temple. What Cyril taught was common Christian teaching of his time, and it did lasting harm.
+**The Jews and the city.** Hadrian's ban is known from Christian writers. It is often said that Constantine renewed it, but scholars report no source from that period for such a law. Jerome plainly describes exclusion with a yearly exception, on the day of the city's fall. How strictly it was enforced is not known. In 363 the emperor Julian ordered the Temple rebuilt, and the work stopped. Around 438 the empress Eudocia is said to have allowed prayer at the ruins. The rites Christians described match those the rabbis prescribed for mourning the Temple. What Cyril taught was common Christian teaching of his time, and it did lasting harm.
 
 **The case for coming.** Paula and Eustochium, in a letter by Jerome (46), invited a friend: "Differing in speech, they are one in religion, and almost every nation has a choir of its own." Jerome also wrote (58) that what deserves praise is not to have been in Jerusalem but to have lived well there. By then he was in open quarrel with its bishop.
 
 **Gregory's other argument.** He also warned that the journey endangered the modesty of women, and described the city as full of theft, adultery and murder. The narrative gives his main argument.
 
-**The September feast.** For eight days the churches' dedication was kept. Egeria saw monks from Egypt, Syria and Mesopotamia, lay people from every province and at least forty or fifty bishops (49).
+**Not every feast was kept where it happened.** On the fortieth day after Easter Egeria found the people at Bethlehem, not on the Mount of Olives (42). Her claim is that the prayers and readings fitted the day and the place.
+
+**The September feast.** For eight days the churches' dedication was kept. Egeria describes monks from Egypt, Syria and Mesopotamia, lay people from every province and at least forty or fifty bishops (49). It recalled Solomon's dedication of the Temple.
 
 **The city's trouble and care.** The historian Sozomen (IV.25) says that Cyril sold church treasures to feed the hungry in a famine, and that a rival used it to remove him. They differed over rank and doctrine too. In May 351 Cyril wrote to the emperor that a cross of light had been seen over the city; it became a yearly feast.
 
