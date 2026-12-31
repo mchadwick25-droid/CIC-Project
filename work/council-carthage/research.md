@@ -2,7 +2,7 @@
 
 ## How to read this file
 
-**G** = *Gesta conlationis Carthaginiensis*, the stenographic acts, cited by session and chapter (G 1.143). Read in Migne, PL 11 (Library: `pl11-zeno-optatus-collatio-carthaginiensis_migne.txt`; the acts run roughly lines 116,490 to 130,400; public domain). The scan is poor. Where it says *Latin checked*, the Latin was legible and read. Where it says *English only*, the wording rests on the online English version below and should be treated as paraphrase, not verbatim.
+**G** = *Gesta conlationis Carthaginiensis*, the stenographic acts, cited by session and chapter (G 1.143). Read in Migne, PL 11 (Library: `pl11-zeno-optatus-collatio-carthaginiensis_migne.txt`; the acts run roughly lines 116,490 to 130,400; public domain). That scan is poor. A second, cleaner public-domain scan of the same volume (1845) was then read for every passage quoted here: archive.org, item `bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_11`, text lines about 111,000 to 124,400. Where it says *Latin checked*, the Latin was read in one or both. Where it says *English only*, the wording rests on the online English version below and should be treated as paraphrase, not verbatim.
 **Br.** = Augustine, *Breviculus collationis*, his summary by day and chapter (Library: `augustini_scripta-contra-donatistas…1908-1910.txt`, CSEL 53, from line 62,770). Latin read.
 **Post gesta** = Augustine, *Contra partem Donati post gesta* (same file, from line 66,508). Latin read in part.
 **Emer.** = *Gesta cum Emerito*, 418 (Library: PL 43 file, from line 46,075). Latin read.
@@ -41,18 +41,18 @@ Exchanges, **Latin checked** unless noted:
 
 | Where | Exchange |
 |---|---|
-| G 1.116 | Victor of Libertina (Cath.), Januarius (Don.). J.: "I recognize him. It is my diocese." V.: "He has no one there: no church, no one in communion." J.: something about "before your violence" (text damaged) |
+| G 1.116 | Victor of Libertina (Cath.), Januarius (Don.). J.: "I recognize him. It is my diocese." V.: "He has no one there: no church, no one in communion." J.: "Were they in communion with you before your violence?" (*Communicarunt tibi ante vim tuam?* Migne notes a variant, *mihi*, "with me") |
 | G 1.121 | "I had a bishop against me. He has departed from the body" (*exivit de corpore*). Many of these |
 | G 1.120, 126 and often | "I am here. There is unity" (*unitas est illic*), meaning: no Donatists here |
 | G 1.128 | Of a rival: "I recognize him. He was my presbyter" (*presbyter meus fuit*; Donatus, of Cassianus of Bamaccora) |
-| G 1.133 | "If the name of the Donatists is heard there, it is stoned" (Trifolius of Abora). **English only.** The Latin could not be found in the scan |
-| G 1.133 | Eunomius of Marazana: "There were never Donatists." Habetdeus: his predecessor sat in the chair there and was driven out. **English only** |
-| G 1.134 | Ceramussa. Adeodatus: he drove out all my clergy by force. Severianus: "He lies, as God is my witness." **English only** |
+| G 1.133 | "If the name of the Donatists is heard there, it is stoned" (Trifolius of Abora). Latin checked: *Nomen si illic auditum fuerit Donatistarum, lapidatur* |
+| G 1.133 | Eunomius of Marazana: "There were never Donatists." Habetdeus: his predecessor sat in the chair there and was driven out. Latin checked in part |
+| G 1.134 | Ceramussa. Adeodatus: by violence he drove out all the clergy; "they all gave way through terror of me" is how the damaged sentence reads. Severianus: "He lies, as God is witness." Latin checked: *Mentitur teste Deo* |
 | G 1.135 | Publicius of Gratianopolis: "On the other side is Deuterius, alone, without a people." Deuterius: "Because you pulled down houses, and persecuted me" (*Quia et domos dejecisti, et persecutionem mihi fecisti*) |
 | G 1.136–137 | Alypius of Thagaste: "Would that other places might rejoice in their ancient unity, as Thagaste does." Petilian: "The unity of innocence and crime is an evil unity. The two cannot be mixed." (Latin partly legible; sense secure) |
-| G 1.138 | Augustine is called. Hippo's Donatist bishop, Macrobius, "coming forward, said: I recognize him" |
+| G 1.138 | Augustine is called. His rival came forward and recognized him. (The Donatist bishop of Hippo, Macrobius, signs at G 1.201 in the list; the name at 1.138 is not legible in our scans) |
 | G 1.138–139 | Fortunatus of Constantina: "On the other side I have Petilian." Petilian: "He is the persecutor of the church in the city where I am bishop." Fortunatus: "In that city heretics broke all the altars" |
-| G 1.142 | Victor (Don.) asks it to be recorded that Florentius had him seized, though innocent, and that he spent three years in custody. **English only** |
+| G 1.142 | Victor (Don.) asks it to be recorded that Florentius had him seized, though innocent, and that he spent three years in custody. Latin checked |
 | G 1.143 | Novatus of Sitifis: "On the other side I have Marcianus." Marcianus: "I recognize my persecutor" (*Agnosco persecutorem meum*) |
 | G 1.143 | Asterius of Vicus: "There is no other bishop with me in that place." Urbanus came forward. Asterius: "God sees that I do not know him" (*Deus videt quia non illum novi*) |
 
@@ -65,12 +65,15 @@ Exchanges, **Latin checked** unless noted:
 ## Refusing to sit
 
 - Session 1 (G 1.144–145; Latin checked). Marcellinus: it weighs on me to sit while so many venerable men stand. Petilian thanks him at length for his kindness to old men "who flourish with the palms of so many persecutions". "We do not refuse to stand while you sit… Christ our Lord did not avoid it either, when he deigned to stand before the governor." Then a legal reason: it is fitting that those being examined stand.
-- Session 2, 3 June (G 2.3–7; Br. 2.1). The Catholics sit at once. Petilian: "What was not done at the last hearing, we do not dare to do." Augustine: "Among other things they said that it was written for them not to sit with such people" (Br. 2.1; Post gesta 5.7, quoting Psalm 25(26):4–5, "I will not sit with the wicked"). Augustine's retort: the same psalm says "I will not go in" with them, and you came in. The record itself (G 2.4) is badly damaged in our scan, so the psalm is certain only from Augustine. Marcellinus says that he too will hear the case standing. The Catholics stand with him: G 2.5 ("the Catholic bishops rose … when the judge had his chair removed", *sublata sella*; scan poor).
+- Session 2, 3 June (G 2.3–7; Latin checked). The Catholics sit down at once. Petilian: "What was not done at the last hearing, we do not dare to do" (*facere non audemus*). Pressed: "In the absence of our fathers we do not sit, above all since the divine law forbids us to sit together, so that we should not wish to sit with adversaries of this kind" (*Patribus nostris absentibus non sedemus, maxime cum lege divina consessus prohibeatur; ne cum hujusmodi adversariis nostris considere velimus*). Marcellinus: then no one can stop me hearing the case standing. The Catholic bishops stood up, his chair was taken away at his order, and he stood. Petilian: "Let it be written that this was your will, not ours." Marcellinus: it becomes me, out of reverence for so many priests. Petilian: "You will be doing an honourable thing."
+- Augustine identifies the "divine law" as Psalm 25 (26):4–5, "I will not sit with the wicked" (Br. 2.1; Post gesta 5.7), and answers that the same psalm says "I will not go in" with them, and they had come in.
+- Did they stand on 8 June too? No chair is mentioned in the opening of session 3 as read. Not established.
 - So there were two reasons: the accused stand, as Christ stood before Pilate; and the righteous do not sit with the wicked.
 
 ## 8 June
 
-- 2nd session, 3 June, spent on whether they must sign and on a delay to study the transcript. Emeritus: a fleeting voice cannot be grasped; writing exists so that memory will not be deceived (G 2.28). Six days were given.
+- They say what they are: "We call ourselves bishops of the truth of Christ our Lord, and so it stands in the public records" (G 2.10). Possidius: "That one is a bishop of the truth needs proving, not boasting" (2.11). Latin checked.
+- The rest of the 2nd session, 3 June, was spent on whether they must sign and on a delay to study the transcript. Emeritus: a fleeting voice cannot be grasped; writing exists so that memory will not be deceived (G 2.28). Six days were given.
 - The names. Donatist bishops had called themselves, in writing, "bishops of the catholic truth, which suffers persecution, not which inflicts it" (G 3.258; Latin checked: *episcopi veritatis catholicae, quae persecutionem patitur, non quae facit*; also 3.22). They asked that the record call them Catholic. Marcellinus: I must use the emperor's names; after the contest, those are to be called Catholics with whom the truth is found (G 3.91–94). "Donatist" was their opponents' word. Emeritus: "Whoever is proved a Christian, he is my Catholic" (3.99).
 - What "catholic" meant to each. Augustine: *katholon*, according to the whole; the church that is spread through the world (3.101). Gaudentius of Thamugadi: "The name catholic does not belong to provinces or nations. It means full of the sacraments, perfect, unstained" (3.102; Br. 3.3 *non ex universitate gentium, sed ex plenitudine sacramentorum*).
 - Who is the plaintiff? Hours on it. It mattered: the plaintiff has to prove his case, can be challenged, and can be penalized for a false charge. (Bruce, ch. 4.) Augustine calls it time-wasting. García Mac Gaw and Hermanowicz read it as legal strategy with an appeal in view. Petilian and his colleagues sign nearly every speech "saving our appeal".
@@ -115,5 +118,4 @@ Women, lay people and slaves do not speak in this record. They were kept out by 
 ## Open questions
 
 1. G 1.143, who says "God sees that I do not know him".
-2. G 2.4, the words about the psalm in the record itself.
-3. G 1.133, 134, 142: English only.
+2. Whether they also stood on the third day.
