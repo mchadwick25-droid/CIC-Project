@@ -49,3 +49,6 @@ No false claim; every new quotation exact. Fixed as advised: the book unfinished
 
 ## Fresh first-time listener on the completed wording
 **Sound; nothing required.** The jump to 1754 was clear, and its echoes heard unprompted. Esther's six-year wait "clear at once"; not taken for one of the eight; "manumitted" understood as release in law, at once or later. Sarah's death "the most moving moment". Would send it to a friend. Repaired: the newspaper notice, half heard as an answer to the sword; the visitor's news, crowded by ear.
+
+## Source check
+**Ready**, with these made as the reviewer worded them: "their freedom put in writing" for "released in law", which did not fit Esther; the visitor dated by Vaux's own "not long before his death". The notice claims no order. Nothing implies that Esther was one of the eight. Open before recording: Herrold's article or its manuscript; pronunciations.
