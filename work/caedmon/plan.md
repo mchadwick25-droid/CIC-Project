@@ -1,6 +1,6 @@
 # Plan: Cædmon
 
-**The story.** At Whitby, on the Northumbrian coast, some time between 657 and 680, a man who always left the feast before the harp reached him is told in a dream to sing. In the morning he has to tell the abbess.
+**The story.** At Whitby, on the Northumbrian coast, some time between 657 and 680, a man who used to leave the feast before the harp reached him is told in a dream to sing. In the morning he has to tell the abbess.
 
 **Its question.** What happens when a song is given to the one person who cannot sing, and what do the people around him do about it?
 
