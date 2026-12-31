@@ -9,7 +9,7 @@
   "caption": "Sundial carried by Atlas, with Heracles and Iphicles, Sirmium (Sremska Mitrovica, Serbia)",
   "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/carolemage/28422660758/",
-  "note": "The photographer names the figures. No date is given."
+  "note": "The photographer names the figures. No date is given. Cropped to leave out the modern supports."
  },
  "bread.jpg": {
   "caption": "Carbonized loaf from the House of the Deer, Herculaneum, Italy, 79. National Archaeological Museum, Naples, 84595",
@@ -139,17 +139,20 @@
  "danube-dawn.jpg": {
   "caption": "Sunrise on the Danube",
   "credit": "Photo: Roland Lang · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/138420034@N02/26216079963/"
+  "source": "https://www.flickr.com/photos/138420034@N02/26216079963/",
+  "note": "The photographer does not say where on the river."
  },
  "danube-frozen-2.jpg": {
-  "caption": "The Danube in winter, with ice",
+  "caption": "The Danube in winter, with ice, at Ruse, Bulgaria",
   "credit": "Photo: Велислав · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/varbanov/6869323961/"
+  "source": "https://www.flickr.com/photos/varbanov/6869323961/",
+  "note": "Farther downstream than the towns in the story."
  },
  "danube-gate.jpg": {
   "caption": "Cliffs above the Danube, Iron Gates gorge",
   "credit": "Photo: Espino Family · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/espinos/6033095060/"
+  "source": "https://www.flickr.com/photos/espinos/6033095060/",
+  "note": "Farther downstream than the towns in the story."
  },
  "danube-bend-2.jpg": {
   "caption": "The Danube Bend, Hungary",
@@ -163,9 +166,10 @@
   "note": "Cropped above the modern town."
  },
  "danube-sun.jpg": {
-  "caption": "Sun over the Danube",
+  "caption": "Sun over the Danube at Ruse, Bulgaria",
   "credit": "Photo: Велислав · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/varbanov/9487294803/"
+  "source": "https://www.flickr.com/photos/varbanov/9487294803/",
+  "note": "Farther downstream than the towns in the story."
  },
  "sava-2.jpg": {
   "caption": "The river Sava",
@@ -186,7 +190,7 @@
   "note": "A different town, in the same region. 4th century or a little later."
  },
  "tools-2.jpg": {
-  "caption": "Greco-Roman iron tools",
+  "caption": "Greek or Roman iron tools. British Museum, London",
   "credit": "Photo: Gary Todd · CC0",
   "source": "https://www.flickr.com/photos/101561334@N08/36619942265/",
   "note": "Museum labels cropped out. Not from Sirmium."
@@ -204,7 +208,7 @@
   "note": "The same sarcophagus as the loaves."
  },
  "physician.jpg": {
-  "caption": "Sarcophagus of a Greek physician, reading, with a Greek inscription, early 300s. From Ostia or Rome. Metropolitan Museum of Art 48.76.1",
+  "caption": "Sarcophagus of a Greek physician, reading, with a Greek inscription, early 300s. From Ostia, the port of Rome. Metropolitan Museum of Art 48.76.1",
   "credit": "Metropolitan Museum of Art · Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/468268",
   "note": "Not a portrait of anyone in the story."
