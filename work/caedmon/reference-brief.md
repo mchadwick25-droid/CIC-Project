@@ -1,0 +1,99 @@
+# Reference Brief: Cædmon's Song
+
+## In short
+
+Almost everything known of Cædmon comes from one chapter of Bede's *Ecclesiastical History of the English People*, finished in 731. The narrative follows it closely, in Bede's order. Quoted speech in the narrative is our own present-day English from Bede's Latin.
+
+**HE** means Bede's *Historia ecclesiastica*, Book IV, chapter 24 in modern numbering (22 [24] in Plummer), unless another chapter is given.
+
+## Sources
+
+- Bede, *Historia ecclesiastica*, in C. Plummer, *Venerabilis Baedae Opera historica* I (Oxford, 1896), pp. 252–62. Public domain. The Latin was also compared with the text at https://www.thelatinlibrary.com/bede/bede4.shtml.
+- Bede, *Ecclesiastical History*, tr. J. A. Giles, ed. L. C. Jane (London, 1903), pp. 269–79. Public domain.
+- *The Old English Version of Bede's Ecclesiastical History*, ed. and tr. T. Miller (London, 1890), pp. 342–49. Public domain. https://archive.org/details/oldenglishversio02bede
+- D. P. O'Donnell, *Cædmon's Hymn: A Multimedia Study, Edition and Archive* (2005; web edition 2018). CC BY 4.0. https://caedmon.seenet.org/
+- E. Magnanti and M. Faulkner, "A New Early-Ninth-Century Manuscript of Cædmon's *Hymn*", *Early Medieval England and its Neighbours* (2026). CC BY 4.0. https://doi.org/10.1017/ean.2025.10012
+- English Heritage, Whitby Abbey history pages. https://www.english-heritage.org.uk/visit/places/whitby-abbey/history-and-stories/
+- *Nomina Britannica*, "Cædmon". https://nominabritannica.com/names-entry/caedmon-name/
+
+## Claims and evidence
+
+| In the narrative | Evidence | Firmness |
+|---|---|---|
+| Whitby, about 657 to 680 | The abbess is Hild (HE IV.23–24). Whitby's founding is usually dated 657; she died 17 November 680 | Range firm if the story is accepted; no year is given for the dream |
+| Feasts, singing in turn, the harp, leaving mid-supper, "sometimes" | *nonnumquam in conuiuio... laetitiae causa... citharam... surgebat a media caena* | Bede's account. *Cithara* is a stringed instrument; the Old English version has *hearpe* |
+| Well on in years; had never learned a song | *prouectioris aetatis; nil carminum aliquando didicerat* | Bede's account |
+| A monastery above the sea | English Heritage: the headland was occupied by a large community and monastery | Firm. Bede does not say where the feasts were held |
+| Finished in 731, more than fifty years afterwards | HE V.23–24; Hild's death in 680 | Firm |
+| Bede believed it a gift from God | *diuinitus adiutus gratis canendi donum accepit* | Firm as his view |
+| The animals in his care that night | *stabula iumentorum, quorum ei custodia nocte illa erat delegata* | Bede's account. See "Was he a cowherd?" |
+| The dream and its words | *Caedmon, canta mihi aliquid... Nescio cantare... Attamen mihi cantare habes... Quid debeo cantare?... Canta principium creaturarum* | Bede's report, not a record of speech. One repeated phrase, "because I could not sing", is dropped |
+| Bede on translation | *neque enim possunt carmina... ad uerbum sine detrimento sui decoris ac dignitatis transferri* | Firm. "Beauty" stands for "beauty and dignity" |
+| English in early copies; among the oldest poems in English | Moore manuscript, about 734–37; St Petersburg manuscript, by about 746 | Firm. See "The song" |
+| He remembered it and added more | *memoriter retinuit, et eis mox plura... adiunxit* | Bede's account |
+| The man he worked under | *uilicum, qui sibi praeerat*, a reeve or steward | Bede's account. Bede does not say who took him to Hild |
+| Hild governed men and women; kings asked her advice; called Mother | HE IV.23 | Firm |
+| Learned men judge; all think it a gift; then a passage; next morning, verse | *multis doctioribus uiris praesentibus... Uisumque est omnibus... Exponebantque illi... mane rediens* | Bede's account, in his order |
+| Hild receives him and has him taught | *amplexata gratiam Dei in uiro... seriem sacrae historiae doceri* | Bede's account |
+| Listening, chewing the cud, teachers as listeners | *audiendo discere... quasi mundum animal ruminando... doctores suos uicissim auditores sui faciebat* | Bede's account |
+| Subjects and purpose of the songs | *Canebat autem de creatione mundi...* | Bede's account; a selection from a longer list |
+| Humble under the rule; zeal against others | *regularibus disciplinis humiliter subditus; aduersum uero illos... zelo magni feruoris accensus* | Bede's account; no incident is given |
+| His last illness and death | *Nam propinquante hora...* to *uitam finiuit* | Bede's account |
+
+## Points to know
+
+**Was he a cowherd?** Bede says only that working animals (*iumenta*) were in his keeping that night. The Old English version, made in the late ninth or early tenth century, puts him in a cattle-shed. The familiar title comes from there. Modern scholars often say "herdsman".
+
+**Was he ashamed?** "For shame" is also in the Old English version, not in Bede's Latin.
+
+**Could he read?** Bede does not say that he could not, only that he learned by hearing and through interpreters.
+
+**Who was in the dream?** "Someone" (*quidam*). Bede does not say an angel, or Christ.
+
+**How did Bede know?** He names no source for this story. For Northumbria generally he cites "innumerable witnesses" and his own knowledge (Preface). He was not an eyewitness, and he tells it as the work of divine grace and an example of a holy life and death.
+
+**Similar stories.** Scholars have compared dozens of accounts, from many cultures, of poets given their art in a dream or by a sudden gift. None has been accepted as Bede's source (O'Donnell, ch. 2).
+
+**When did he die?** Bede does not say, nor whether Hild was still living. Proposed dates are guesses from the chapter's place in the book.
+
+**Did he hear the brothers sing?** Bede does not say. He speaks of Cædmon waiting for the hour, sleeping a little and dying in silence. Film and sound should not add the singing. *Dicendas laudes* is literally "to say the praises"; the night office was psalmody, and Giles too renders it "sing".
+
+**His name** is very probably British, the same as Welsh *Cadfan*. It does not show that he was a Briton, enslaved, or a speaker of two languages. Bede calls English "his own" language.
+
+**Hild** (614–680) was of royal kin, was taught by Bishop Aidan, and was host to the synod of 664. Those belong to pieces of their own.
+
+## The song
+
+The oldest form, as edited by O'Donnell from the two earliest copies (CC BY 4.0):
+
+> Nu scylun hergan hefaenricaes uard,
+> metudæs maecti, end his modgidanc,
+> uerc uuldurfadur— sue he uundra gihuaes,
+> eci dryctin, or astelidæ!
+> He aerist scop aelda barnum
+> heben til hrofe, haleg sceppend;
+> tha middungeard, moncynnæs uard,
+> eci dryctin, æfter tiadæ
+> firum foldu, frea allmectig.
+
+The narrative's English is ours, made for listening. It gives the whole poem, with one repeated phrase, "the eternal Lord" in line 8, left out.
+
+- **"We must praise".** The two earliest copies have no word for "we". Bede's Latin does (*debemus*). Another reading is that the works of the Father must praise him.
+- **"Children of men".** Another early form, the one in the Rome copy, has "children of earth".
+- **English and Latin.** Bede gives only a Latin sense of the poem and says so. The English was added at the end of one early copy and in the margin of another. Most scholars think it is essentially the poem he was translating. Some have argued that it was made from his Latin, and the question is not closed. So the narrative does not say that the English preserves the exact words of the dream.
+- **"Among the oldest".** If Bede is right, the poem is earlier than 680. Verses carved on the Ruthwell Cross and the Franks Casket are also very early, and are hard to date.
+- **The Rome copy.** In 2026 Elisabetta Magnanti and Mark Faulkner published a copy written at Nonantola in north Italy in the first third of the ninth century. It is the third oldest, and the earliest with the English inside Bede's Latin text.
+- **His other songs.** None survives that can be shown to be his.
+
+## Words
+
+| Word | Use and meaning | Pronunciation |
+|---|---|---|
+| *heben til hrofe* | "Heaven for a roof", line 6 of the song, as spelled in the Moore manuscript | **HEV-en til HROH-veh.** The *b* and *f* are both a "v" sound here (O'Donnell §6.11). Long *o* roughly as in "go". Provisional: the light *h* before *r* and the final short *e*. If *hr* defeats the voice, plain *r* is the nearest fallback |
+| *mundum animal* | "Clean animal". In Leviticus 11:3 an animal that chews the cud and has a divided hoof may be eaten. Bede applies it to turning over what one has heard | English only |
+| *uiaticum* | Provision for a journey; the Eucharist given to the dying. In the narrative, "food for the journey" | English only |
+| *conuiuium* | Feast. The Old English version has *gebeorscipe*, a drinking party | English only |
+
+**Names.** Cædmon: KAD-mon. Hild: rhymes with "build", with the *d* sounded. Bede: BEED. Eucharist: YOO-kuh-rist.
+
+**Before recording.** Old English pronunciation is reconstructed and approximate. The guide of the Society for Name Studies (https://www.snsbi.org.uk/exploring-names/old-english-pronunciation/) supports *f* as "v" between vowels, *c* as "k" before *æ*, and *æ* as in "hat". The phrase has not been tested in the synthetic voice, nor compared with a scholar's reading aloud. Both should be done first.

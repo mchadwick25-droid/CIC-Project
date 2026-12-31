@@ -52,10 +52,10 @@ Monks and nuns lived there. The learned who heard Cædmon are masculine in the L
 | "A cowherd" | **Needs care.** Bede says only that the *iumenta*, working animals, were in his keeping *that night*. Giles translates "horses". The Old English version, over 150 years after Bede, has *neata scipen*, cattle-shed, and *þara heord*, their keeping. "Herdsman" is common in scholarship. |
 | He left because ashamed | **Only the Old English version** says "for shame" (*for scome*). Bede gives no feeling. |
 | Whitby told Bede the story | **Bede does not say so.** His preface names no single source for Northumbria: "innumerable witnesses", and his own knowledge. O'Donnell §1.9: no specific informant suggested. Safe: "Bede tells the story", "it was told that". |
-| 657–680 | **Sound for the dream and his entry**, since Hild is abbess. Bede gives no year. Nor does he date Cædmon's death, or say whether Hild was living; O'Donnell suggests about 679–684. "A.D. 680" in Giles is the editor's. |
+| 657–680 | **Sound for the dream and his entry**, since Hild is abbess. Bede gives no year. Nor does he date Cædmon's death, or say whether Hild was living; any date is conjecture (O'Donnell suggests about 679–684). "A.D. 680" in Giles is the editor's. |
 | Fifty years later | **Right**: 731, at least fifty-one years after the dream. |
 | Oldest poem in English | **"Among the oldest" is right.** The Moore copy is about 734–737. If Bede is right the poem is before 680. The runic poems on the Ruthwell Cross and Franks Casket are rivals of uncertain date. |
-| A British name | **Very probably**: the same as Welsh *Cadfan*. This is the only fact scholarship has added to Bede. It does **not** show that he was a Briton, enslaved, or bilingual. Bede calls English "his own" language. |
+| A British name | **Very probably**: the same as Welsh *Cadfan*. It does **not** show that he was a Briton, enslaved, or bilingual. Bede calls English "his own" language. |
 | New Rome copy | **Genuine and published.** Vitt. Em. 1452, written at Nonantola, north Italy, about 800–833: third oldest, and the earliest with the English inside Bede's Latin text. It reads *eordu* ("children of earth") for *aelda* ("children of men"). |
 | He could not read | **Not stated.** He learned "by hearing" and "through interpreters". |
 
@@ -86,7 +86,7 @@ Working translation, ours: Now we must praise the guardian of heaven's kingdom, 
 - ***hergan***, to praise. ***scop***, "shaped, made". ***uard***, guardian.
 - *gebeorscipe*, feast, is from the later Old English version, not from Bede.
 
-### Speaking it (provisional: conventional scholarly values, no pronunciation source opened yet; verify before recording)
+### Speaking it (provisional; sources and remaining checks are in the Reference Brief)
 
 - *heben til hrofe*: HEV-en til HROH-veh. In this copy *b* and *f* stand for a "v" sound.
 - *Nu scylun hergan hefaenricaes uard*: noo SHÜ-lun HER-yan HEV-en-ree-ches ward. The ü, the light *h* before *r*, and the value of *sc* and *c* at this date are the doubtful points.
