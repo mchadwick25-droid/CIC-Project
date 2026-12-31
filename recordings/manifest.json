@@ -1,0 +1,36 @@
+{
+ "stone-in-china": {
+  "file": "the-stone-in-china.mp3",
+  "bytes": 8003126,
+  "chars": 6956,
+  "text_sha256": "5716cfcd8e0faebb18511443ab61ddbaa61537d1814e16658ad426fc857836ff",
+  "voice": "Alice",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "requestId": "N1G8tAr0vNYqKx4pVMw6",
+  "attempts": 1,
+  "credits": 3096,
+  "targetLufs": -23.5,
+  "seconds": 500.2,
+  "narrative": "work/stone-in-china/narrative.md",
+  "narrativeBranch": "claude/narrative-stone-in-china-story",
+  "textCommit": "782e8786ce0412016be4470bf3be81e14983c1bc",
+  "respellings": {
+   "Aluoben": "Ahlwobbun",
+   "Yisi": "Eessa",
+   "Mishihe": "Meeshurha",
+   "Yazdbuzid": "Yazdbohzeed",
+   "Semedo": "Semaydoo",
+   "An Lushan": "Ahn Looshahn"
+  },
+  "fileSha256": "3344d74c93a66dbafefaf57e2c05584dff8cf6fc6d25e10cdff3e19f94088b8a"
+ }
+}
