@@ -64,6 +64,22 @@
   ]
  },
  {
+  "id": "adam-eve-side-marble-sarcophagus-early-a51c",
+  "file": "pictures/adam-eve-side-marble-sarcophagus-early-a51c.jpg",
+  "width": 2080,
+  "height": 2600,
+  "caption": "Adam and Eve, side of a marble sarcophagus, early 300s. Metropolitan Museum of Art 1991.366",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/466220",
+  "note": "The same sarcophagus as the loaves.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "adam-eve.jpg"
+   }
+  ]
+ },
+ {
   "id": "agora-smyrna-modern-izmir-as-it-8599",
   "file": "pictures/agora-smyrna-modern-izmir-as-it-8599.jpg",
   "width": 2000,
@@ -564,6 +580,118 @@
   ]
  },
  {
+  "id": "basilica-aquileia-italy-floor-mosaic-early-01df",
+  "file": "pictures/basilica-aquileia-italy-floor-mosaic-early-01df.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: patterns",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26227938824/",
+  "note": "Laid under Bishop Theodore. The building above it is mostly medieval.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-octagons.jpg"
+   }
+  ]
+ },
+ {
+  "id": "basilica-aquileia-italy-floor-mosaic-early-23e5",
+  "file": "pictures/basilica-aquileia-italy-floor-mosaic-early-23e5.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: knots",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26765787991/",
+  "note": "Laid under Bishop Theodore. The building above it is mostly medieval.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-knots.jpg"
+   }
+  ]
+ },
+ {
+  "id": "basilica-aquileia-italy-floor-mosaic-early-23e8",
+  "file": "pictures/basilica-aquileia-italy-floor-mosaic-early-23e8.jpg",
+  "width": 678,
+  "height": 1024,
+  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: inscription of Bishop Theodore, with the monogram of Christ",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26799023836/",
+  "note": "Laid under Bishop Theodore. The building above it is mostly medieval.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-theodore.jpg"
+   }
+  ]
+ },
+ {
+  "id": "basilica-aquileia-italy-floor-mosaic-early-499a",
+  "file": "pictures/basilica-aquileia-italy-floor-mosaic-early-499a.jpg",
+  "width": 1023,
+  "height": 697,
+  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: animals and leaves",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26227923644/",
+  "note": "Laid under Bishop Theodore. The building above it is mostly medieval.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-floor.jpg"
+   }
+  ]
+ },
+ {
+  "id": "basilica-aquileia-italy-floor-mosaic-early-8d83",
+  "file": "pictures/basilica-aquileia-italy-floor-mosaic-early-8d83.jpg",
+  "width": 718,
+  "height": 1024,
+  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: one of the seasons",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26765636641/",
+  "note": "Laid under Bishop Theodore. The building above it is mostly medieval.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-season.jpg"
+   }
+  ]
+ },
+ {
+  "id": "basilica-aquileia-italy-floor-mosaic-early-9cd7",
+  "file": "pictures/basilica-aquileia-italy-floor-mosaic-early-9cd7.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: bird in a leafy branch",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26765639711/",
+  "note": "Laid under Bishop Theodore. The building above it is mostly medieval.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-partridge.jpg"
+   }
+  ]
+ },
+ {
+  "id": "basilica-aquileia-italy-floor-mosaic-early-a05c",
+  "file": "pictures/basilica-aquileia-italy-floor-mosaic-early-a05c.jpg",
+  "width": 1024,
+  "height": 651,
+  "caption": "Basilica of Aquileia, Italy, floor mosaic of the early 4th century: the Good Shepherd",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26833260065/",
+  "note": "Laid under Bishop Theodore. The building above it is mostly medieval.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-shepherd.jpg"
+   }
+  ]
+ },
+ {
   "id": "basket-ca-1st-century-bce4th-century-d261",
   "file": "pictures/basket-ca-1st-century-bce4th-century-d261.jpg",
   "width": 2600,
@@ -708,6 +836,22 @@
   ]
  },
  {
+  "id": "blue-glass-inkwell-roman-1st-century-fb9d",
+  "file": "pictures/blue-glass-inkwell-roman-1st-century-fb9d.jpg",
+  "width": 1950,
+  "height": 2600,
+  "caption": "Blue glass inkwell, Roman, 1st century. Metropolitan Museum of Art 91.1.1334",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/245722",
+  "note": "Much older than the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "inkwell-blue.jpg"
+   }
+  ]
+ },
+ {
   "id": "bois-de-dattiers-et-de-doums-5cfb",
   "file": "pictures/bois-de-dattiers-et-de-doums-5cfb.jpg",
   "width": 1672,
@@ -761,6 +905,22 @@
    {
     "film": "let-them-knock",
     "as": "bread-fish.jpg"
+   }
+  ]
+ },
+ {
+  "id": "broken-carved-mask-corner-marble-coffin-e004",
+  "file": "pictures/broken-carved-mask-corner-marble-coffin-e004.jpg",
+  "width": 1974,
+  "height": 2000,
+  "caption": "Broken carved mask on the corner of a marble coffin, 3rd century, Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae",
+  "credit": "Photo: Jörg Blobelt · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:19860904070NR_Pécs_(Ungarn)_Römische_Grabkammer.jpg",
+  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium. The photographer dates the coffin to the 3rd century, and says that it came from Rome or Ostia. It is older than the painted tomb where it was found.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "pecs-mask.jpg"
    }
   ]
  },
@@ -1237,6 +1397,21 @@
    {
     "film": "psalms-at-the-ninth-hour",
     "as": "christ-saqqara.jpg"
+   }
+  ]
+ },
+ {
+  "id": "christ-giving-law-fragment-marble-tomb-45a4",
+  "file": "pictures/christ-giving-law-fragment-marble-tomb-45a4.jpg",
+  "width": 3800,
+  "height": 1420,
+  "caption": "Christ giving the law, fragment of a marble tomb relief, late 300s. Metropolitan Museum of Art 48.76.2",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/468269",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "law.jpg"
    }
   ]
  },
@@ -1936,6 +2111,38 @@
   ]
  },
  {
+  "id": "clay-oil-lamp-roman-5th-century-0e54",
+  "file": "pictures/clay-oil-lamp-roman-5th-century-0e54.jpg",
+  "width": 2721,
+  "height": 2600,
+  "caption": "Clay oil lamp, Roman, 5th century. Metropolitan Museum of Art 74.51.2039",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/241592",
+  "note": "A little later than the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "lamp.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cliffs-above-danube-iron-gates-gorge-426b",
+  "file": "pictures/cliffs-above-danube-iron-gates-gorge-426b.jpg",
+  "width": 1024,
+  "height": 768,
+  "caption": "Cliffs above the Danube, Iron Gates gorge",
+  "credit": "Photo: Espino Family · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/espinos/6033095060/",
+  "note": "Farther downstream than the towns in the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "danube-gate.jpg"
+   }
+  ]
+ },
+ {
   "id": "cliffs-arbel-galilee-7bb2",
   "file": "pictures/cliffs-arbel-galilee-7bb2.jpg",
   "width": 1023,
@@ -2287,6 +2494,21 @@
   ]
  },
  {
+  "id": "constantius-ii-gold-solidus-353361-metropolitan-36e7",
+  "file": "pictures/constantius-ii-gold-solidus-353361-metropolitan-36e7.jpg",
+  "width": 1608,
+  "height": 1593,
+  "caption": "Constantius II, gold solidus, 353–361. Metropolitan Museum of Art 1979.268.1",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/466047",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "constantius.jpg"
+   }
+  ]
+ },
+ {
   "id": "contract-for-sale-boy-abbas-papyrus-74e4",
   "file": "pictures/contract-for-sale-boy-abbas-papyrus-74e4.jpg",
   "width": 771,
@@ -2507,6 +2729,53 @@
   ]
  },
  {
+  "id": "danube-bend-hungary-10ae",
+  "file": "pictures/danube-bend-hungary-10ae.jpg",
+  "width": 1024,
+  "height": 768,
+  "caption": "The Danube Bend, Hungary",
+  "credit": "Photo: David Spender · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/dspender/2478630117/",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "danube-bend-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "danube-bend-hungary-evening-f6cb",
+  "file": "pictures/danube-bend-hungary-evening-f6cb.jpg",
+  "width": 1024,
+  "height": 683,
+  "caption": "The Danube Bend, Hungary, evening",
+  "credit": "Photo: Stefan Munder · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/insmu74/30224802457/",
+  "note": "Cropped above the modern town.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "danube-bend.jpg"
+   }
+  ]
+ },
+ {
+  "id": "danube-winter-with-ice-ruse-bulgaria-7a32",
+  "file": "pictures/danube-winter-with-ice-ruse-bulgaria-7a32.jpg",
+  "width": 1024,
+  "height": 683,
+  "caption": "The Danube in winter, with ice, at Ruse, Bulgaria",
+  "credit": "Photo: Велислав · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/varbanov/6869323961/",
+  "note": "Farther downstream than the towns in the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "danube-frozen-2.jpg"
+   }
+  ]
+ },
+ {
   "id": "david-plays-before-saul-wall-painting-a107",
   "file": "pictures/david-plays-before-saul-wall-painting-a107.jpg",
   "width": 2600,
@@ -2643,6 +2912,22 @@
    {
     "film": "the-philosophers-cloak",
     "as": "draped.jpg"
+   }
+  ]
+ },
+ {
+  "id": "drava-varadin-croatia-b6ff",
+  "file": "pictures/drava-varadin-croatia-b6ff.jpg",
+  "width": 1024,
+  "height": 683,
+  "caption": "The Drava at Varaždin, Croatia",
+  "credit": "Photo: Janko Hoener · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/jankohoener/45146208312/",
+  "note": "Downstream from Ptuj, the ancient Poetovio.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "drava.jpg"
    }
   ]
  },
@@ -3201,6 +3486,54 @@
   ]
  },
  {
+  "id": "foundations-early-christian-mausoleum-pcs-hungary-56e1",
+  "file": "pictures/foundations-early-christian-mausoleum-pcs-hungary-56e1.jpg",
+  "width": 2000,
+  "height": 1333,
+  "caption": "Foundations of the Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae",
+  "credit": "Photo: Lestat (Jan Mehlich) · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pécs_-_Early_Christian_Mausoleum_01.JPG",
+  "note": "Not used in the film: modern paving and buildings show.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "pecs-mausoleum-outside.jpg"
+   }
+  ]
+ },
+ {
+  "id": "foundations-early-christian-mausoleum-pcs-hungary-ab96",
+  "file": "pictures/foundations-early-christian-mausoleum-pcs-hungary-ab96.jpg",
+  "width": 2000,
+  "height": 1333,
+  "caption": "Foundations of the Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae",
+  "credit": "Photo: Pudelek (Marcin Szala) · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Early_Christian_Necropolis_of_Pécs.jpg",
+  "note": "Not used in the film: modern paving and buildings show.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "pecs-mausoleum-outside-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "four-tetrarchs-porphyry-about-300-saint-1ee5",
+  "file": "pictures/four-tetrarchs-porphyry-about-300-saint-1ee5.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "The Four Tetrarchs, porphyry, about 300. Saint Mark’s, Venice",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/19896369591/",
+  "note": "Usually understood as Diocletian and the three who ruled with him.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "tetrarchs.jpg"
+   }
+  ]
+ },
+ {
   "id": "fragment-homers-iliad-book-5-papyrus-9f51",
   "file": "pictures/fragment-homers-iliad-book-5-papyrus-9f51.jpg",
   "width": 683,
@@ -3436,6 +3769,38 @@
    {
     "film": "the-potters-songs",
     "as": "jug.jpg"
+   }
+  ]
+ },
+ {
+  "id": "glass-pitcher-eastern-mediterranean-300s-cleveland-14b9",
+  "file": "pictures/glass-pitcher-eastern-mediterranean-300s-cleveland-14b9.jpg",
+  "width": 3011,
+  "height": 3400,
+  "caption": "Glass pitcher, eastern Mediterranean, 300s. Cleveland Museum of Art 1915.551",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1915.551",
+  "note": "Not from the Danube.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "pitcher.jpg"
+   }
+  ]
+ },
+ {
+  "id": "glazed-clay-inkwell-with-leaves-roman-1c8e",
+  "file": "pictures/glazed-clay-inkwell-with-leaves-roman-1c8e.jpg",
+  "width": 2600,
+  "height": 2600,
+  "caption": "Glazed clay inkwell with leaves, Roman, early 1st century. Metropolitan Museum of Art 15.139",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/249048",
+  "note": "Much older than the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "inkwell-green.jpg"
    }
   ]
  },
@@ -3863,6 +4228,22 @@
   ]
  },
  {
+  "id": "greek-or-roman-iron-tools-british-ad78",
+  "file": "pictures/greek-or-roman-iron-tools-british-ad78.jpg",
+  "width": 1024,
+  "height": 683,
+  "caption": "Greek or Roman iron tools. British Museum, London",
+  "credit": "Photo: Gary Todd · CC0",
+  "source": "https://www.flickr.com/photos/101561334@N08/36619942265/",
+  "note": "Museum labels cropped out. Not from Sirmium.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "tools-2.jpg"
+   }
+  ]
+ },
+ {
   "id": "greek-scroll-minor-prophets-zechariah-9-15a6",
   "file": "pictures/greek-scroll-minor-prophets-zechariah-9-15a6.jpg",
   "width": 720,
@@ -3875,6 +4256,21 @@
    {
     "film": "what-life-do-you-lead",
     "as": "prophets.jpg"
+   }
+  ]
+ },
+ {
+  "id": "head-from-painted-wall-room-muses-57b4",
+  "file": "pictures/head-from-painted-wall-room-muses-57b4.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Head from the painted wall of the “Room of Muses”, Sirmium, 4th century",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/41574352314/",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "muses-face.jpg"
    }
   ]
  },
@@ -4180,6 +4576,22 @@
   ]
  },
  {
+  "id": "inside-basilica-aquileia-italy-54a2",
+  "file": "pictures/inside-basilica-aquileia-italy-54a2.jpg",
+  "width": 688,
+  "height": 1024,
+  "caption": "Inside the Basilica of Aquileia, Italy",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/26739157442/",
+  "note": "The floor is of the early 4th century; the columns and arches above are later.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-inside-2.jpg"
+   }
+  ]
+ },
+ {
   "id": "inside-temple-bel-palmyra-syria-e775",
   "file": "pictures/inside-temple-bel-palmyra-syria-e775.jpg",
   "width": 2400,
@@ -4328,6 +4740,102 @@
    {
     "film": "the-wells",
     "as": "jezreel.jpg"
+   }
+  ]
+ },
+ {
+  "id": "johannes-haussleiters-edition-victorinus-printed-1916-2c7a",
+  "file": "pictures/johannes-haussleiters-edition-victorinus-printed-1916-2c7a.jpg",
+  "width": 2470,
+  "height": 3718,
+  "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 4",
+  "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
+  "source": "https://archive.org/details/victoriniepiscop49victuoft",
+  "note": "On the Making of the World, 3: the four seasons, the four Gospels, the four rivers of paradise. The scan was darkened and toned so that it reads on screen.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "page-four.jpg"
+   }
+  ]
+ },
+ {
+  "id": "johannes-haussleiters-edition-victorinus-printed-1916-32bd",
+  "file": "pictures/johannes-haussleiters-edition-victorinus-printed-1916-32bd.jpg",
+  "width": 2470,
+  "height": 3718,
+  "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 16",
+  "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
+  "source": "https://archive.org/details/victoriniepiscop49victuoft",
+  "note": "The opening of his commentary on Revelation, from the one manuscript that keeps his own text. The scan was darkened and toned so that it reads on screen.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "page-book.jpg"
+   }
+  ]
+ },
+ {
+  "id": "johannes-haussleiters-edition-victorinus-printed-1916-4a2f",
+  "file": "pictures/johannes-haussleiters-edition-victorinus-printed-1916-4a2f.jpg",
+  "width": 2470,
+  "height": 3718,
+  "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 153",
+  "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
+  "source": "https://archive.org/details/victoriniepiscop49victuoft",
+  "note": "The end of Jerome’s revision: “ergo audiendi non sunt”, “so they are not to be listened to”. The scan was darkened and toned so that it reads on screen.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "page-jerome.jpg"
+   }
+  ]
+ },
+ {
+  "id": "johannes-haussleiters-edition-victorinus-printed-1916-6368",
+  "file": "pictures/johannes-haussleiters-edition-victorinus-printed-1916-6368.jpg",
+  "width": 2470,
+  "height": 3718,
+  "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 138",
+  "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
+  "source": "https://archive.org/details/victoriniepiscop49victuoft",
+  "note": "His commentary on Revelation 19–20. The scan was darkened and toned so that it reads on screen.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "page-reign.jpg"
+   }
+  ]
+ },
+ {
+  "id": "johannes-haussleiters-edition-victorinus-printed-1916-8d77",
+  "file": "pictures/johannes-haussleiters-edition-victorinus-printed-1916-8d77.jpg",
+  "width": 2470,
+  "height": 3718,
+  "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 5",
+  "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
+  "source": "https://archive.org/details/victoriniepiscop49victuoft",
+  "note": "On the Making of the World, 4–6. The words “ad panem exeamus”, “that we may go out to the bread”, are in lines 11–12. The scan was darkened and toned so that it reads on screen.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "page-bread.jpg"
+   }
+  ]
+ },
+ {
+  "id": "johannes-haussleiters-edition-victorinus-printed-1916-a286",
+  "file": "pictures/johannes-haussleiters-edition-victorinus-printed-1916-a286.jpg",
+  "width": 2470,
+  "height": 3718,
+  "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 32",
+  "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
+  "source": "https://archive.org/details/victoriniepiscop49victuoft",
+  "note": "His commentary on Revelation 3: those who study the Scriptures and will not do “misericordiam et amorem”, mercy and love. The scan was darkened and toned so that it reads on screen.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "page-mercy.jpg"
    }
   ]
  },
@@ -4643,6 +5151,22 @@
    {
     "film": "a-portion-for-the-absent",
     "as": "smyrna.jpg"
+   }
+  ]
+ },
+ {
+  "id": "latin-gravestone-aquileia-italy-b263",
+  "file": "pictures/latin-gravestone-aquileia-italy-b263.jpg",
+  "width": 1024,
+  "height": 768,
+  "caption": "Latin gravestone, Aquileia, Italy",
+  "credit": "Photo: Verity Cridland · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/58789412@N00/45733490465/",
+  "note": "The stone speaks for the dead: a man “born in Dardania”, a region of the Balkans, who died “in peace”. This reading was made from the photograph; the stone was not looked up in a catalogue. It is not from Sirmium.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "aq-stone.jpg"
    }
   ]
  },
@@ -5124,6 +5648,22 @@
   ]
  },
  {
+  "id": "marble-sarcophagus-with-scenes-from-lives-41e2",
+  "file": "pictures/marble-sarcophagus-with-scenes-from-lives-41e2.jpg",
+  "width": 3800,
+  "height": 1402,
+  "caption": "Marble sarcophagus with scenes from the lives of Saint Peter and Christ, early 300s, with modern restoration. Metropolitan Museum of Art 1991.366",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/466220",
+  "note": "Parts are restored. Made for a Christian tomb; not from the Danube.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "loaves.jpg"
+   }
+  ]
+ },
+ {
   "id": "marble-statuette-seated-philosopher-roman-1st2nd-7c5e",
   "file": "pictures/marble-statuette-seated-philosopher-roman-1st2nd-7c5e.jpg",
   "width": 1951,
@@ -5586,6 +6126,22 @@
    {
     "film": "many-grains",
     "as": "mother.jpg"
+   }
+  ]
+ },
+ {
+  "id": "mother-child-gold-glass-made-egypt-bb21",
+  "file": "pictures/mother-child-gold-glass-made-egypt-bb21.jpg",
+  "width": 3250,
+  "height": 2600,
+  "caption": "Mother and child, gold glass, made in Egypt, early 4th century. Metropolitan Museum of Art 17.190.109a",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/463989",
+  "note": "Real people whose names are lost. Nothing links them to the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "goldglass.jpg"
    }
   ]
  },
@@ -6274,6 +6830,38 @@
   ]
  },
  {
+  "id": "painted-burial-chamber-4th-century-with-4dd9",
+  "file": "pictures/painted-burial-chamber-4th-century-with-4dd9.jpg",
+  "width": 2000,
+  "height": 1333,
+  "caption": "Painted burial chamber of the 4th century, with a marble coffin of the 3rd, Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae",
+  "credit": "Photo: Lestat (Jan Mehlich) · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pécs_-_Early_Christian_Mausoleum_02.JPG",
+  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "pecs-mausoleum.jpg"
+   }
+  ]
+ },
+ {
+  "id": "painted-burial-chamber-no-1-pcs-9a65",
+  "file": "pictures/painted-burial-chamber-no-1-pcs-9a65.jpg",
+  "width": 1510,
+  "height": 2000,
+  "caption": "Painted burial chamber no. 1, Pécs, Hungary, the ancient Sopianae, 4th century",
+  "credit": "Photo: PintérAttila44 · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pécs_római_kori_(IV._század)_I._számú_ókeresztény_sírkamra.jpg",
+  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium. The sign of Christ is in a wreath; the worn figures beside it are usually taken as Peter and Paul. The file says the paintings were restored in 2003.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "pecs-peter-paul.jpg"
+   }
+  ]
+ },
+ {
   "id": "painted-door-wall-painting-dura-europos-f7ba",
   "file": "pictures/painted-door-wall-painting-dura-europos-f7ba.jpg",
   "width": 2400,
@@ -6290,6 +6878,22 @@
   ]
  },
  {
+  "id": "painted-face-veiled-woman-christian-burial-75c9",
+  "file": "pictures/painted-face-veiled-woman-christian-burial-75c9.jpg",
+  "width": 1936,
+  "height": 1296,
+  "caption": "Painted face of a veiled woman, Christian burial chamber, Pécs, Hungary, the ancient Sopianae, 4th century",
+  "credit": "Photo: Breznay András · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Szűz_Mária_ábrázolása_(pécsi_ókeresztény_sírkamrák).jpg",
+  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium. The photographer describes the figure as the Virgin Mary. It is not a portrait of anyone in the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "pecs-woman.jpg"
+   }
+  ]
+ },
+ {
   "id": "painted-tile-with-grape-clusters-ceiling-a533",
   "file": "pictures/painted-tile-with-grape-clusters-ceiling-a533.jpg",
   "width": 2123,
@@ -6302,6 +6906,22 @@
    {
     "film": "find-them-a-place",
     "as": "tile.jpg"
+   }
+  ]
+ },
+ {
+  "id": "painted-wall-room-muses-sirmium-4th-a9b4",
+  "file": "pictures/painted-wall-room-muses-sirmium-4th-a9b4.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Painted wall of the “Room of Muses”, Sirmium, 4th century",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/41574351254/",
+  "note": "It stands, darkened, behind the words of both hearings. It is not the place of either.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "muses-wall.jpg"
    }
   ]
  },
@@ -6634,6 +7254,22 @@
   ]
  },
  {
+  "id": "pettau-now-ptuj-slovenia-river-drava-db4c",
+  "file": "pictures/pettau-now-ptuj-slovenia-river-drava-db4c.jpg",
+  "width": 1687,
+  "height": 1035,
+  "caption": "Pettau, now Ptuj, Slovenia, on the river Drava, print, 1681",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ptuj_en_1681.PNG",
+  "note": "Ptuj stands on the site of Poetovio. The buildings are of the 17th century, not Roman.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "ptuj-1681.jpg"
+   }
+  ]
+ },
+ {
   "id": "philosopher-his-cloak-bronze-statuette-lamp-bf6a",
   "file": "pictures/philosopher-his-cloak-bronze-statuette-lamp-bf6a.jpg",
   "width": 1801,
@@ -6920,6 +7556,22 @@
    {
     "film": "let-them-knock",
     "as": "decius.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portrait-bust-man-bronze-roman-200250-80c0",
+  "file": "pictures/portrait-bust-man-bronze-roman-200250-80c0.jpg",
+  "width": 1951,
+  "height": 2600,
+  "caption": "Portrait bust of a man, bronze, Roman, 200–250. Metropolitan Museum of Art 13.225.1",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/248751",
+  "note": "A real person whose name is lost, not anyone in the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "bronze-man.jpg"
    }
   ]
  },
@@ -7308,6 +7960,102 @@
   ]
  },
  {
+  "id": "remains-roman-palace-area-sirmium-sremska-0934",
+  "file": "pictures/remains-roman-palace-area-sirmium-sremska-0934.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Remains of the Roman palace area, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/27426275317/",
+  "note": "It is not known where the hearing of 366 took place. Edges cropped to leave out the modern shelter.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "palace-4.jpg"
+   }
+  ]
+ },
+ {
+  "id": "remains-roman-palace-area-sirmium-sremska-124b",
+  "file": "pictures/remains-roman-palace-area-sirmium-sremska-124b.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Remains of the Roman palace area, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/42295648311/",
+  "note": "It is not known where the hearing of 366 took place. Edges cropped to leave out the modern shelter.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "palace-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "remains-roman-palace-area-sirmium-sremska-2227",
+  "file": "pictures/remains-roman-palace-area-sirmium-sremska-2227.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Remains of the Roman palace area, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/42295643051/",
+  "note": "It is not known where the hearing of 366 took place. Edges cropped to leave out the modern shelter.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "palace-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "remains-roman-palace-area-sirmium-sremska-2d64",
+  "file": "pictures/remains-roman-palace-area-sirmium-sremska-2d64.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Remains of the Roman palace area, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/42295647361/",
+  "note": "It is not known where the hearing of 366 took place. Edges cropped to leave out the modern shelter.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "palace-7.jpg"
+   }
+  ]
+ },
+ {
+  "id": "remains-roman-palace-area-sirmium-sremska-64f5",
+  "file": "pictures/remains-roman-palace-area-sirmium-sremska-64f5.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Remains of the Roman palace area, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/27426277037/",
+  "note": "It is not known where the hearing of 366 took place. Edges cropped to leave out the modern shelter.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "palace-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "remains-roman-palace-area-sirmium-sremska-8a1b",
+  "file": "pictures/remains-roman-palace-area-sirmium-sremska-8a1b.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Remains of the Roman palace area, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/27426280707/",
+  "note": "It is not known where the hearing of 366 took place. Edges cropped to leave out the modern shelter.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "palace-6.jpg"
+   }
+  ]
+ },
+ {
   "id": "ridges-judean-desert-c025",
   "file": "pictures/ridges-judean-desert-c025.jpg",
   "width": 1024,
@@ -7351,6 +8099,22 @@
    {
     "film": "the-potters-songs",
     "as": "potter-stamp.jpg"
+   }
+  ]
+ },
+ {
+  "id": "river-sava-5649",
+  "file": "pictures/river-sava-5649.jpg",
+  "width": 1023,
+  "height": 614,
+  "caption": "The river Sava",
+  "credit": "Photo: kstefancic · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/kstefancic/5649991870/",
+  "note": "Sirmium stood on the Sava. This is not the town itself.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "sava-2.jpg"
    }
   ]
  },
@@ -7430,6 +8194,22 @@
    {
     "film": "like-a-lyre",
     "as": "phrygia-rock.jpg"
+   }
+  ]
+ },
+ {
+  "id": "roman-altars-sirmium-sremska-mitrovica-serbia-5d47",
+  "file": "pictures/roman-altars-sirmium-sremska-mitrovica-serbia-5d47.jpg",
+  "width": 1024,
+  "height": 678,
+  "caption": "Roman altars, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/27426272587/",
+  "note": "The letters I O M stand for Jupiter Optimus Maximus, “Jupiter, best and greatest”.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "altars.jpg"
    }
   ]
  },
@@ -7542,6 +8322,12 @@
    {
     "film": "many-grains",
     "as": "loaf.jpg"
+   },
+   {
+    "film": "out-to-the-bread",
+    "caption": "Carbonized loaf from the House of the Deer, Herculaneum, Italy, 79. National Archaeological Museum, Naples, 84595",
+    "source": "https://www.flickr.com/photos/tylerbell/51358291690/",
+    "as": "bread.jpg"
    },
    {
     "film": "taught-by-the-logos",
@@ -8336,6 +9122,37 @@
   ]
  },
  {
+  "id": "sarcophagus-greek-physician-reading-with-greek-2354",
+  "file": "pictures/sarcophagus-greek-physician-reading-with-greek-2354.jpg",
+  "width": 3800,
+  "height": 1124,
+  "caption": "Sarcophagus of a Greek physician, reading, with a Greek inscription, early 300s. From Ostia, the port of Rome. Metropolitan Museum of Art 48.76.1",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/468268",
+  "note": "Not a portrait of anyone in the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "physician.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sarcophagus-lid-with-separation-sheep-from-3169",
+  "file": "pictures/sarcophagus-lid-with-separation-sheep-from-3169.jpg",
+  "width": 1352,
+  "height": 820,
+  "caption": "Sarcophagus lid with the separation of the sheep from the goats, late 3rd–early 4th century (the museum marks the date as uncertain). Metropolitan Museum of Art 24.240",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/466583",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "sheep-goats.jpg"
+   }
+  ]
+ },
+ {
   "id": "sarcophagus-with-greek-physician-ostia-early-eabd",
   "file": "pictures/sarcophagus-with-greek-physician-ostia-early-eabd.jpg",
   "width": 1296,
@@ -8615,6 +9432,22 @@
    {
     "film": "the-philosophers-cloak",
     "as": "beach.jpg"
+   }
+  ]
+ },
+ {
+  "id": "silver-bible-gospels-gothic-copied-early-7dcf",
+  "file": "pictures/silver-bible-gospels-gothic-copied-early-7dcf.jpg",
+  "width": 1024,
+  "height": 768,
+  "caption": "The Silver Bible: the Gospels in Gothic, copied in the early 6th century. Uppsala University Library, Sweden",
+  "credit": "Photo: Greger Ravik · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/gregerravik/52604638294/",
+  "note": "The Gothic translation goes back to Wulfila, a bishop of the 4th century who worked on the lower Danube. This copy was made in Italy later.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "silver-gospels.jpg"
    }
   ]
  },
@@ -9175,6 +10008,22 @@
   ]
  },
  {
+  "id": "sun-over-danube-ruse-bulgaria-2699",
+  "file": "pictures/sun-over-danube-ruse-bulgaria-2699.jpg",
+  "width": 1024,
+  "height": 683,
+  "caption": "Sun over the Danube at Ruse, Bulgaria",
+  "credit": "Photo: Велислав · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/varbanov/9487294803/",
+  "note": "Farther downstream than the towns in the story.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "danube-sun.jpg"
+   }
+  ]
+ },
+ {
   "id": "sun-over-sea-caesarea-1a79",
   "file": "pictures/sun-over-sea-caesarea-1a79.jpg",
   "width": 1024,
@@ -9202,6 +10051,38 @@
    {
     "film": "what-life-do-you-lead",
     "as": "sea-sun.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sundial-carried-by-atlas-with-heracles-1066",
+  "file": "pictures/sundial-carried-by-atlas-with-heracles-1066.jpg",
+  "width": 515,
+  "height": 778,
+  "caption": "Sundial carried by Atlas, with Heracles and Iphicles, Sirmium (Sremska Mitrovica, Serbia)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/28422660758/",
+  "note": "The photographer names the figures. No date is given. Cropped to leave out the modern supports.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "sundial.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sunrise-danube-5604",
+  "file": "pictures/sunrise-danube-5604.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Sunrise on the Danube",
+  "credit": "Photo: Roland Lang · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/138420034@N02/26216079963/",
+  "note": "The photographer does not say where on the river.",
+  "used_in": [
+   {
+    "film": "out-to-the-bread",
+    "as": "danube-dawn.jpg"
    }
   ]
  },
