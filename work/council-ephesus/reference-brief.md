@@ -42,7 +42,7 @@ All are in the public domain. **Not consulted:** R. Price and T. Graumann, *The 
 | Cyril amazed | Letter to the Monks, ACO 11, *tr.* | Firm |
 | Not that God began in Mary | Second Letter to Nestorius, Percival: "it would be absurd and foolish" | Firm |
 | Elizabeth | Letter to the Monks, ACO 15, paraphrased. Cyril: no one would say she was "flesh-bearer but not also soul-bearer" | Firm |
-| God's nature cannot suffer; his own body did | Second Letter: "the Divine nature is incapable of suffering … but since that which had become his own body suffered in this way" | Firm |
+| God's nature cannot suffer; his own body did | Second Letter: "the Divine nature is incapable of suffering … but since that which had become his own body suffered in this way, he is also said to suffer for us" | Firm |
 | Communion | Explanation of the eleventh anathema, Percival: "not to be that of a common man … For common flesh cannot give life" | Firm; written before or during the council year |
 | The curse, and Nestorius's silence | Letter to Acacius, ACO 98–99; also 109 | One side: Cyril. No denial by Nestorius found |
 | The bishop of Rome | Celestine's judgment, August 430; read at the council (Percival) | Firm |
@@ -71,7 +71,7 @@ All are in the public domain. **Not consulted:** R. Price and T. Graumann, *The 
 | "Let the heavens rejoice" | Cyril to John, Percival, quoting Psalm 96: "the disagreement of the Churches happened altogether unnecessarily" | Firm. Cyril did not withdraw his twelve condemnations |
 | John's price; bishops who refused | Hefele 135–136, 152–153: about fifteen. Theodoret and others were received without signing against Nestorius | Firm |
 | Cyril's council the third great council; Catholic and Orthodox | Percival's title and introduction; the councils of the later Church list it third. "Orthodox" here covers both the Eastern Orthodox and the Oriental Orthodox (Coptic, Syriac, Armenian, Ethiopian). For the Catholic title, see the 1994 declaration below | Firm |
-| Exile, burning of books | Theodosian Code 16.5.66 (435); Evagrius 1.7 | Firm |
+| Exile, burning of books | Theodosian Code 16.5.66 (435); Evagrius 1.7. The four years in the monastery are Nestorius's own figure, reported by Evagrius | Firm |
 | Raiders, marches, injured hand | Nestorius's letters in Evagrius 1.7: "a mangled hand and side" | His own words, kept by an enemy |
 | "Mere man … or two Christs?" | Bazaar 146: "Where then have I said that Christ was a mere man or two Christs…?" | His words |
 | The Church of the East | See below | |
@@ -93,7 +93,7 @@ All are in the public domain. **Not consulted:** R. Price and T. Graumann, *The 
 
 ## The Church of the East
 
-It grew up in the Persian Empire, had its own head, and was not represented at Ephesus. It honoured Nestorius among its teachers, and its bishops in 612 argued against "Mother of God" used alone, because "Mother of Christ" confesses both God and man (*Synodicon orientale*, ed. Chabot, 588–589). Abdisho of Nisibis (died 1318) wrote that its people "were unjustly styled 'Nestorians,' since Nestorius was not their Patriarch, neither did they understand his language". He adds that they supported him because he taught what they already believed: he followed them, and not they him (Badger, *The Nestorians and their Rituals* II, 57–58). In 1994 its patriarch and Pope John Paul II signed a common declaration. "Mother of Christ our God and Saviour" and "Mother of God" are there both called legitimate and right expressions "of the same faith" (vatican.va, 11 November 1994). The one old copy of the Bazaar was in its patriarch's library in the mountains of Kurdistan, and became known in the West in the late nineteenth century.
+It grew up in the Persian Empire, had its own head, and was not represented at Ephesus. It does not receive the decrees of that council (Badger II, 57–58). It honoured Nestorius among its teachers, and its bishops in 612 argued against "Mother of God" used alone, because "Mother of Christ" confesses both God and man (*Synodicon orientale*, ed. Chabot, 588–589). Abdisho of Nisibis (died 1318) wrote that its people "never changed their faith, but kept it as they received it from the Apostles", and "were unjustly styled 'Nestorians,' since Nestorius was not their Patriarch, neither did they understand his language". He adds that they supported him because he taught what they already believed: he followed them, and not they him (Badger, *The Nestorians and their Rituals* II, 57–58). In 1994 its patriarch and Pope John Paul II signed a common declaration. "Mother of Christ our God and Saviour" and "Mother of God" are there both called legitimate and right expressions "of the same faith" (vatican.va, 11 November 1994). The one old copy of the Bazaar was in its patriarch's library in the mountains of Kurdistan, and became known in the West in the late nineteenth century.
 
 ## Left out, and why
 

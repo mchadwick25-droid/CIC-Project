@@ -208,3 +208,249 @@ One caution on the central sentence: "without ever sitting down together" is tru
 - The papyrus prayer kept out as proof. The commission says "what people prayed", but the firm evidence is preaching, festival and common use, so the draft should not claim more.
 
 The plan is ready to draft once movement 8 is dissolved, Nestorius's concession is added and the two accuracy points are fixed.
+
+## Stage 3. First-draft review
+
+### Reviewer A: first-time listener and documentary editor
+
+**Given:** the narrative alone. After writing first impressions: Stage 3 of the review standard, `CLAUDE.md`, the benchmarks and the Reference Brief. **Withheld:** the plan, the research and this file.
+
+### Reviewer B: this branch's `reviewer`
+
+**Given:** the assignment, the folder, Stage 3 of the review standard and the sources. **Withheld:** the plan and this file.
+
+### What was done in the one revision
+
+- *Historical correction, accepted:* the gifts went "from Cyril" (B1); the Syrians' charge is given as they made it, an old heresy brought back (B2); "each had thrown out the other's leader" now says who deposed whom (B3); the emperor's first annulment is included (B7); Nestorius counts himself among those who hid (B9); "Who was judge?" is broken where words are left out (B10).
+- *Fairness and theology, accepted:* Cyril's safeguard that God's own nature cannot suffer (B4); Nestorius's permission for the word before the council (B5); the reported message from John that they should begin (B6).
+- *Essential context, accepted:* Cyril's council is honoured as the third great council, by whom, and that the Church of the East never accepted it (A2). This also answers the unsourced line about the prayers of Syria and Egypt, which was cut (B11).
+- *Accessibility, accepted:* Nestorius's two fears, one at a time (A1); how Cyril kept his place and Nestorius did not, and when he was exiled (A3, B8); the bread of communion now has its reason (A4); the Church of the East paragraph untangled (A5); the bishop of Ephesus removed and kept in the Brief (A6). This reverses my earlier decision at Stage 2.
+- *Declined:* the 1994 declaration in the narrative. It would compete with the ending, and is in the Brief. The burials are kept: the commission asks for the heat and the deaths, and one short sentence carries them.
+- *Length:* still over. The additions the reviewers thought necessary cost more than the cuts saved.
+
+### Reviewer A's report in full
+
+**Process note.** The first impressions were written before I opened anything else. I wrote the sentence notes after opening the standard, benchmarks and brief, not before as you asked, so treat them as less independent. This was a reading, not a listening test. I changed no files and did not open `review.md` or `plan.md`.
+
+#### First impressions (unaltered)
+
+- **Story understood:** Two bishops fell out over whether Mary could be called the one who gave birth to God. A council meant to settle it split into two. Peace came later on terms the "other" council had already written, and Nestorius paid for it with exile.
+- **Who I followed:** Nestorius, in the end. Cyril was a strong opponent more than a person. John arrives late, then turns out to matter most.
+- **What happened:** Sermon, objection, reply; Cyril opens early and deposes Nestorius; John arrives and deposes Cyril; the emperor accepts both; stalemate; a peace two years later; exile and the desert.
+- **At stake:** Whether the child Mary bore was God himself. Also whether the word made God a creature or Christ less than human.
+- **Why they acted:** Nestorius feared the word let in errors. Cyril thought refusing it denied who Jesus was, and that the silence in church had cursed everyone. John felt the council had been stolen.
+- **What changed:** The word stayed, Nestorius was lost, and some Syrian bishops lost their churches.
+- **Why it mattered:** They were closer than they behaved, and a church still carries the consequences.
+- **Remembered most:** Elizabeth gave birth to John, not to his body; "Cyril was everything"; torches and incense; gold called "blessings"; the desert as mother.
+- **Confused:** The two "errors" in Nestorius's paragraph; the communion bread; why the emperor deposed everyone and Cyril was then still a bishop; what still divided them if John's side accepted the word.
+- **Attention weakened:** The bread sentence, the stalemate paragraph, and the Church of the East paragraph.
+- **Tell a friend:** "Both sides wrote down nearly the same belief, and it still took two years, a fortune in bribes and one man's exile."
+- **Share it:** Yes, for the irony and the ending.
+
+#### Sentences where I was lost or slowed
+
+1. **"Some teachers had said that the Son of God was only the first of God's creatures, and others that Christ was not completely human. Nestorius feared that the word let both of them in."** Two unnamed errors arrive in one sentence, with no hint of how one word could lead to either. "Both of them" could mean the teachers. This is the hardest spot, and Nestorius's whole case rests on it.
+2. **"In the bread of communion, Cyril said…"** It arrives unprepared and is never used again. The link (only God's own flesh gives life) is left to the listener.
+3. **"The bishop of the city, says the heading on the sermon, sat listening."** The attribution interrupts the best entrance in the piece.
+4. **"Cyril returned to Alexandria, a bishop still."** Two paragraphs earlier he was deposed and under guard. The reversal passes without explanation.
+5. **"Nestorius was sent away to the Egyptian desert."** We last saw him allowed home to his monastery. No date or agent is given, so it sounds like a contradiction.
+6. **"Others named them Nestorians, unjustly, said one of their bishops: Nestorius had never been their patriarch…"** This is a stacked attribution, and "patriarch" is new. A listener has just heard that they honoured him.
+7. **"They deposed the bishop of Ephesus too, for helping him."** He is a third figure, brought in twice and then dropped.
+
+There is little AI-sounding or lecturing prose. The short declaratives run in long sequences ("Nestorius came, and Cyril came…"), which is effective at Ephesus but slightly clipped by the exile paragraph.
+
+#### Length
+
+At 150 words a minute it runs about 8½ minutes, slightly over the guide. It does not feel padded.
+
+- **Cuts that would help:** the bread sentence, unless developed; the bishop of Ephesus, both mentions, though "all three deposed" must then be reworded; "The air was heavy…", since illness and deaths have already been told; the heading attribution, if the Brief carries it and the wording stays honest.
+- **Cuts that would hurt:** the opening sermon, Elizabeth, the curse and the silence, "Who was judge?", the torchlight, John's August statement, the gold, the desert.
+
+#### After reading the Brief and benchmarks
+
+**Meaning lost that the Brief has:**
+- **The council's standing.** Catholic, Eastern Orthodox and Oriental Orthodox Christians receive Cyril's council as the Third Ecumenical Council, and the Church of the East does not. The narrative never says so. A listener could finish thinking both meetings simply cancelled out.
+- **What still divided them.** The Brief says the quarrel was how to speak of God and man together in Christ, and that whether Nestorius's account was sufficient is still debated. The narrative's shape, with Cyril's "no need", suggests a mere misunderstanding.
+- **The 1994 declaration.** It calls both titles legitimate and right. It is a strong fact, but adding it is optional and it could compete with the ending.
+
+**Balance.** Nestorius receives the last three paragraphs and two sets of last words, while Cyril's final stretch includes the gold. Each fact is sourced, but sympathy tilts. Restoring the council's reception would help correct this without softening anything.
+
+**Beside the benchmarks?** Yes, once the necessary points below are fixed. It has their restraint, their use of people's own voices and their quality of ending, and its storyline is tighter than either. It has fewer ordinary people, which suits a council; the waiting crowd and the women with incense matter all the more.
+
+#### Recommendations, in priority order
+
+**Necessary**
+1. Make Nestorius's fear followable at one hearing: one error at a time, each tied to the word.
+2. State in a sentence who came to receive Cyril's council, and who did not.
+3. Bridge the two reversals: how Cyril kept his see, and when and by whom Nestorius was exiled. The Brief dates the book-burning law to 435. Check the wording against the sources.
+
+**Worthwhile**
+
+4. Give the bread one more clause so that it shows why Cyril cared, or cut it.
+5. Untangle the Church of the East paragraph: who they were, that they honoured him, that the name was given by others.
+
+**Taste**
+
+6. Remove the bishop of Ephesus and the second mention of deaths, to bring it nearer eight minutes.
+
+#### Protect
+
+- The opening sermon and the plain gloss of *Theotokos*.
+- Elizabeth: the clearest piece of theology here.
+- The central irony, that John's August statement becomes the peace "almost word for word". It is left for the listener to notice; do not explain it.
+- "Blessings", without comment.
+- The closing address to the desert, with nothing after it.
+
+### Reviewer B's report in full
+
+**Verdict: local corrections, not redevelopment.** The structure, movement, quotations and ending are sound, and both men are met in their own words. The piece can stand beside the benchmarks. A few compressions tilt the picture, one fact is wrong, and one charge is the writer's image put in the bishops' mouths. Fix 1–5 before Mark sees it.
+
+#### Needs correction
+
+**1. "Cyril's clergy sent gifts to people at the palace"** (serious, attribution)
+- The list's own heading says the gifts were sent *a domino meo sanctissimo fratre vestro Cyrillo*, "by my lord, your most holy brother Cyril" (Nau 368).
+- The covering letter is by his archdeacon, but the sentence moves responsibility off Cyril.
+- Suggest: "Cyril's archdeacon listed the gifts sent from Cyril to people at the palace…"
+- The brief's row should carry the heading.
+
+**2. "and his teaching swallowed up the humanity of Christ"** (serious under Mark's rule)
+- No Syrian dispatch in the evidence cited (Theodoret, Ep. 152, 153, 157) says this. They say his Chapters are "tainted with the heresy of Apollinarius, Arius, and Eunomius" (153), and that he tries "to raise from Hades the impious Apollinarius" (157).
+- The image comes from research.md line 52 ("To the Syrians these sounded like…"), which is the writer's gloss. The brief admits it is a paraphrase, but the listener hears "they said".
+- Suggest: "his writings, they said, brought back an old heresy, that of Apollinarius," tied to the earlier line about teachers who said Christ was not completely human.
+
+**3. "each had thrown out the other's leader"** (moderate, factual)
+- John led the second council. On his arrival, Cyril's council had deposed Nestorius, not John. It acted against John only in July, and then by excommunication and suspension, not deposition (Hefele 67).
+- Hefele (57) notes that John's council said nothing about Nestorius, and Nestorius is not in the part of its signature list I read.
+- Suggest: "One had deposed Nestorius; the other had deposed Cyril."
+
+**4. Cyril's view of the suffering of God loses its safeguard** (serious, theological)
+- Narrative: "it was he who suffered on the cross, in a body that was his own."
+- The Second Letter says in the same passage: "not as if God the Word suffered in his own nature… for the Divine nature is incapable of suffering" (Percival).
+- Without this, a listener may think Cyril taught what his opponents accused him of. The piece protects him on the birth ("He did not mean that God had begun to exist in Mary") but not on the death.
+- One clause would do: "God's own nature cannot suffer, he said, but…"
+
+**5. Nestorius's position is made more rigid, and later to soften, than his letters show** (serious, fairness)
+- The narrative shows him troubled by *Theotokos*, then crying "Let Mary be called *Theotokos*, if you will" only when all is lost.
+- He had already written to Celestine that the word "can be tolerated" (*ferri tamen potest*), because of the temple of God the Word taken from her (Loofs 167–168).
+- To John of Antioch he wrote that he did not resist those who wished to use it, unless it was used to confuse the natures as Arius and Apollinarius did (*volentibus dicere non resisto*, Loofs 184–185).
+- The brief records this as "partial acceptance", but the narrative needs it. Suggest, after "Mother of Christ": "He would not forbid the older word, he wrote, if it was rightly understood."
+
+#### Smaller corrections
+
+**6. Opening without John** (moderate, fairness to Cyril)
+- The narrative gives only "staying away on purpose". Cyril's council also reported John's own message, brought by two of his metropolitans: if he was delayed, "not to put off the Synod" (Percival; Hefele 54).
+- That was their stated justification. The Syrians countered that Cyril had written two days earlier that the council was waiting for John (Ep. 152).
+- The brief has both. At least the first belongs in the narrative.
+
+**7. The emperor's first answer is missing** (moderate)
+- "In August the emperor's answer came" sounds like the first. At the end of June he had already sent a letter objecting to the session held without John, and the Syrians say it rescinded what had been done privately (Ep. 167; Hefele from about p. 59).
+- This matters for Nestorius: the emperor at first refused the verdict against him. One clause would do.
+- The brief's reason for omitting it, that it "multiplies the same reversals", undersells it.
+
+**8. Why Cyril kept his see and Nestorius did not is unexplained** (moderate)
+- After "could not reconcile them, and sent the bishops home", a listener will ask. The sources give an answer. The emperor's edict told Cyril's bishops that they would not unite or discuss (Hefele 110), yet he had already called them into the city to ordain (Ep. 167). Maximian became bishop of Constantinople (Socrates 7.35).
+- Suggest: "A new bishop was ordained in Nestorius's place."
+
+**9. "Nestorius remembered armed men… and his friends in hiding"** (minor)
+- The source says "every one of us fled and hid himself" (Bazaar 134), so he includes himself.
+- Violence is heard from one side only. Cyril's council said Nestorius had ringed his house with soldiers (Percival).
+
+**10. "Cyril. And who was the accuser? Cyril. Cyril was everything."** (minor)
+- This silently drops "Who was bishop of Rome? Cyril." The brief discloses the cut, but as a continuous quotation it is not exact. Restore the line, or break the quotation with a narrator's tag.
+
+**11. "The word *Theotokos* stayed in the prayers of Syria and Egypt, and it is sung there still"** (minor)
+- There is no row or source for this in the brief. Add one, or cut.
+
+**12. Length** (minor)
+- About 1,290 words is roughly 8½ to 9 minutes at an ordinary narration pace, slightly over. If trimming, protect the torchlight, Elizabeth, the desert and "Where have I said".
+
+#### What a listener might wrongly conclude
+
+- That Cyril thought the divine nature suffered.
+- That Nestorius refused the word outright until he was beaten.
+- That the emperor was even-handed throughout, so that Nestorius's fall is unaccountable.
+- That the gifts were a staff initiative.
+
+Items 1, 4, 5, 7 and 8 cure these. Otherwise the balance is good: Nestorius's harshness to heretics, John's compromise and the Church of the East are all fairly placed. *Theotokos* is explained well on first hearing.
+
+#### Verified against sources
+
+- Proclus's sermon and its heading (ACO 103).
+- Cyril on Elizabeth (ACO 15), the communion bread, and "absurd and foolish".
+- The visiting bishop's curse, Nestorius's silence, the communion given, and "we have all been cursed" (Cyril's letter, ACO 98–99; the parallel letter to his accusers).
+- The emperor's letter on piety and the state (ACO 114).
+- "Has God a mother?", the pagan comparison, creature and Creator, "older than herself" (Loofs).
+- Candidian's protest (Bazaar), the sixteen days' wait, and the illness and deaths.
+- Torches, lamps and women with incense; "over two hundred" (ACO 117–118).
+- Forty-three bishops; the triple deposition and arrests (Hefele 57–58, 85–86).
+- John's reasons for delay (Ep. 152); the burials (Mansi IV).
+- Socrates 7.29, 7.32 and 7.34.
+- The Syrian statement and its near-identity with the text of 433.
+- Cyril's "Let the heavens rejoice".
+- The bishops who lost their sees (Hefele 152–153).
+- The gifts: I added the list and got 1,080 pounds of gold. "Blessings" (*eulogiae*, *benedictiones*) is in both list and letter.
+- Nestorius's return to his monastery, exile, captivity and injuries (Evagrius 1.7), and the order against his books (Theodosian Code 16.5.66).
+- "Mere man or two Christs" and the closing words (Bazaar 146, 379–380).
+- Abdisho (Badger 57–58) and the 612 text (*Synodicon* 588–589).
+
+#### Not verified
+
+- Price and Graumann (2020), which the brief rightly flags for checking before recording.
+- The papyrus dating, the Santa Maria Maggiore note, Price's article and the 1994 declaration.
+- The number of bishops present and signing on 22 June, beyond Cyril's own figure.
+- Pronunciations.
+
+## Final wording, verified by Reviewer B
+
+All three repairs below were made as recommended: one clause in the narrative and two rows or passages in the Brief. The narrative clause ("and so God the Son had suffered for us") follows the reviewer's suggested wording and was not sent back again. No new first-time reader was used, since the order and structure did not change after Reviewer A.
+
+**Not independently checked by anyone:** pronunciations, and the whole piece against Price and Graumann (2020).
+
+**The report in full**
+
+**Verdict: yes, I would let it go to Mark.** I found no factual error in the changed wording. I recommend one short repair to the narrative and two to the Brief first. None needs another review.
+
+#### Verified against the sources
+- **Nestorius's fears, and his allowing the word.** To John of Antioch, *volentibus concessi*, excluding the senses of Arius and Apollinarius, and any idea that the divinity began from the Virgin (Loofs, letter to John). To Celestine, *ferri tamen potest* (167–168). To Scholasticus, neither "mere man" nor "God bare of humanity" (191).
+- **John's message to begin without him.** Correctly attributed to Cyril's side.
+- **"Who was judge?"** The broken quotation is now honest.
+- **Hiding "in fear".** Bazaar 134.
+- **"His writings brought back the old heresy".** Fair to Ep. 153 and 157.
+- **"One had deposed Nestorius, and the other had deposed Cyril".** Correct.
+- **"In the heavy heat… buried almost every day".** Mansi IV 1448, *necamur aestibus, cum aeres sint graves*; Hefele 89–90.
+- **The emperor first declared the session void.** Bazaar 117–118; Hefele 59–60. He then accepted both sets of depositions.
+- **"Let no one speak to me of this man".** Ep. 169, exact.
+- **Another bishop ordained.** Hefele 109; Socrates 7.35.
+- **"Gifts went from Cyril".** Matches the heading of the list. "His clergy called them 'blessings'" is also right.
+- **"After four years".** Nestorius's own figure in Evagrius 1.7. The burning of the books is in the Code.
+- **The Church of the East.** It did not receive the decrees of Ephesus, and Abdisho wrote that they kept the faith "as they received it from the Apostles" (Badger 57–58).
+
+#### Worth repairing
+
+**1. Cyril on the cross** (moderate; my earlier point has been slightly over-corrected)
+- The narrative now says: "God's own nature cannot suffer, Cyril said, but the body that suffered on the cross was God's own body."
+- This is accurate, but it drops his conclusion. The Second Letter goes on: "he is also said to suffer for us", and "he himself is said to have suffered death for us". That is the claim his side fought for.
+- Minimal repair: "…was God's own body, and so, he said, God the Son had suffered for us. That same body Christians received in the bread of communion, and that was why it gave them life."
+
+**2. Brief, Church of the East section** (minor)
+- It does not support two new statements in the narrative: "never accepted what Cyril's council did" and "Their faith had come to them… from the apostles".
+- Add Abdisho's words "who never changed their faith, but kept it as they received it from the Apostles", and Badger's note that they do not receive the decrees of Ephesus. Both are at Badger 57–58.
+
+**3. Brief, "Exile, burning of books" row** (minor)
+- Add that the four years come from Nestorius, as reported by Evagrius 1.7.
+
+The other changed Brief rows match the narrative.
+
+#### Balance
+- Improved. Nestorius no longer appears to yield only in defeat, Cyril's reason for starting is heard, and the outcome is explained.
+- Naming the Catholic and Orthodox reception, then the Church of the East's refusal, is even-handed.
+- Leaving out the deposition of the bishop of Ephesus creates no false impression, and the Brief records it.
+- I see no new false impression beyond item 1.
+
+#### Note
+The piece has grown to about 1,340 words, roughly nine minutes at an ordinary pace, against a flexible upper guide of eight. That is a matter for Mark, not a fault.
+
+#### Not verified
+- Price and Graumann (2020). The Brief rightly asks for a check against it before recording.
+- The 1994 declaration, which I did not open. The narrative does not depend on it for anything contested.
+- The modern Catholic and Orthodox reception. I accepted this as common knowledge and did not trace it to a source.

@@ -12,7 +12,7 @@ According to the heading on the sermon, the bishop of the city sat listening. He
 
 In Egypt, Cyril, the bishop of Alexandria, was amazed that anyone could doubt the older word. "If our Lord Jesus Christ is God," he wrote, "how is the holy Virgin who bore him not *Theotokos*?" God had not begun to exist in Mary, he said; to say so would be foolish. But think of Elizabeth, the mother of John the Baptist. A mother gives her child its body, and God gives it a soul. Yet no one says that Elizabeth was mother only to John's body. She gave birth to John.
 
-So the child Mary bore was God the Son himself. God's own nature cannot suffer, Cyril said, but the body that suffered on the cross was God's own body. So was the body Christians received in the bread of communion, and that was why it gave them life.
+So the child Mary bore was God the Son himself. God's own nature cannot suffer, Cyril said, but the body that suffered on the cross was God's own body, and so God the Son had suffered for us. Christians received that same body in the bread of communion, and that was why it gave them life.
 
 And Cyril had heard something worse. A visiting bishop had stood up in Nestorius's own church and declared that anyone who called Mary *Theotokos* was cursed, cut off from God. Nestorius had said nothing, and had given him communion. Then we have all been cursed, Cyril wrote, and so have the holy fathers who have died.
 
