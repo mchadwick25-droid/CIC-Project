@@ -220,7 +220,7 @@ def main() -> None:
         "argument that carried it is the one that carried Gaul: **Athens is not among `pahc`'s "
         "named regions**, and Quadratus, Aristides and Athenagoras all wrote from there. The "
         "entry's own record states the objection against it — that apologetic is a genre rather "
-        "than a community — rather than hiding it. **Retired by Mark, 2026-12-31**: its works "
+        "than a community — rather than hiding it. **Retired by ruling**: its works "
         "stand on `post-apostolic-house-church`, and Theophilus also on "
         "`antiochene-church-third-century`.\n\n"
         "One is explicitly a shelf, and says so on its face:\n\n"
