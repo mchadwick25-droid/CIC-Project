@@ -1,0 +1,62 @@
+{
+ "caedmon": {
+  "file": "caedmons-song.mp3",
+  "bytes": 6095142,
+  "chars": 5523,
+  "text_sha256": "dba1fbf5a5dc47e67d6ea516b3dabf2dc6744fd7bf90c48fecab575bf216c600",
+  "voice": "Alice",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "requestId": "Lmml8EaibdZywiTC9rI7",
+  "attempts": 1,
+  "credits": 2437,
+  "targetLufs": -23.5,
+  "seconds": 380.9,
+  "narrative": "work/caedmon/narrative.md",
+  "narrativeBranch": "claude/narrative-caedmon-story",
+  "textCommit": "a4e4abc186422c13037e94f377620ffdb3580e0c",
+  "respellings": {
+   "Cædmon": "Cadmon",
+   "heben til hrofe": "hevven til hrohveh"
+  },
+  "fileSha256": "f02fed547560f961c43f933fe2c3bb781517beab89f1ecb2de70ab936c99fb9a",
+  "repairs": [
+   {
+    "paragraph": "He learned it by listening",
+    "credits": 114,
+    "request": "68HRja8KSfdO72vYNP1x",
+    "why": "\"cud\" was heard as \"card\""
+   }
+  ],
+  "pausesAdded": [
+   [
+    "heaven for a roof",
+    0.5
+   ],
+   [
+    "became his listeners",
+    0.6
+   ],
+   [
+    "the beginning of created things",
+    0.5
+   ],
+   [
+    "let us wait for that hour",
+    0.6
+   ],
+   [
+    "after the last sentence",
+    1.2
+   ]
+  ]
+ }
+}
