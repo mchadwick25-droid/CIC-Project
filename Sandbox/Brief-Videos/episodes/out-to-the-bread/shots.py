@@ -107,7 +107,7 @@ timeline([
     (274.7, IMG('muses-face.jpg', 'A painted wall · Sirmium · 4th century', key='muses')),
     (280.4, IMG('danube-bend-2.jpg', 'The Danube, in Hungary · modern photograph', key='bend-2')),
     (285.0, IMG('danube-gate.jpg', 'The Danube, farther down, at the Iron Gates · modern photograph', key='gate')),
-    (288.9, IMG('pecs-jug.jpg', f'A painted jug and vine · Christian tomb · {PECS}', key='jug')),
+    (288.9, IMG('pitcher.jpg', 'Glass pitcher · eastern Mediterranean, 300s', fit=(1.0, 1.07, 0.5))),
     (293.0, IMG('pecs-woman.jpg', f'A painted woman, perhaps Mary · tomb at {PECS}', key='woman')),
     (297.2, NAME([('the chains fell', 0.4)], sub='so the story says')),
     (302.2, IMG('bread.jpg', 'Roman loaf, burned black · Herculaneum, Italy · 79', key='bread')),

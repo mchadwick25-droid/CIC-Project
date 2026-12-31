@@ -246,6 +246,12 @@
   "source": "https://www.metmuseum.org/art/collection/search/241592",
   "note": "A little later than the story."
  },
+ "pitcher.jpg": {
+  "caption": "Glass pitcher, eastern Mediterranean, 300s. Cleveland Museum of Art 1915.551",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1915.551",
+  "note": "Not from the Danube."
+ },
  "page-bread.jpg": {
   "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 5",
   "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
@@ -293,12 +299,6 @@
   "credit": "Photo: Breznay András · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Szűz_Mária_ábrázolása_(pécsi_ókeresztény_sírkamrák).jpg",
   "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium. The photographer describes the figure as the Virgin Mary. It is not a portrait of anyone in the story."
- },
- "pecs-jug.jpg": {
-  "caption": "Painted burial chamber, with a jug in a niche and a vine, Pécs, Hungary, the ancient Sopianae, 4th century",
-  "credit": "Photo: Thaler · CC BY-SA 3.0",
-  "source": "https://commons.wikimedia.org/wiki/File:Ókeresztény_mauzóleum2.JPG",
-  "note": "Pécs is the ancient Sopianae, another town of the same region, not Sirmium. Cropped to leave out modern lamps and a vent. The file’s title calls it the Early Christian Mausoleum."
  },
  "pecs-mausoleum.jpg": {
   "caption": "Painted burial chamber with a carved stone coffin, Early Christian Mausoleum, Pécs, Hungary, the ancient Sopianae, 4th century",
