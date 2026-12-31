@@ -8,8 +8,8 @@ What this thread does: starts the writing and film threads, records approved tex
 
 | What was done | How it was checked |
 |---|---|
-| Nine films are on YouTube: *The Wells*, *The Stonemason's Prayer*, *Let Them Knock*, *A Portion for the Absent*, *Taught by the Logos*, *Called by One Name*, *Psalms at the Ninth Hour*, *The Potters' Songs*, *Like a Lyre* | Seen on the channel page, 2026-12-31 |
-| *Find Them a Place* (Antioch) is approved and waits for Mark's upload | Its sources page is on this branch and must be live first |
+| Ten films are on YouTube, *Find Them a Place* (below) and: *The Wells*, *The Stonemason's Prayer*, *Let Them Knock*, *A Portion for the Absent*, *Taught by the Logos*, *Called by One Name*, *Psalms at the Ninth Hour*, *The Potters' Songs*, *Like a Lyre* | Seen on the channel page, 2026-12-31 |
+| *Find Them a Place* (Antioch) is on YouTube, `QIkeIBm6LLM`. The Greek East playlist: *Find Them a Place*, then *The Wells* | Seen on the channel page, 2026-12-31. Its sources page is on this branch |
 | *Find Them a Place* (Antioch) recorded, 11:57 | Word for word against the text; branch `claude/recording-find-them-a-place` |
 | The shared instructions gained "The standard" and "Their own words", the two benchmarks, and the launch text for writing threads | Branch `faithways-narrative`, commits `959d463d`, `f70a62b4`, `55cb9ece`; each of the first two reviewed once against Mark's instruction |
 | The Ebionites start at 150 on the Tree map | On the branch above, not on `main`. Seen on a built copy; map tests as on `main` (the same three fail there) |
@@ -18,7 +18,7 @@ What this thread does: starts the writing and film threads, records approved tex
 ## 2. Not done
 
 - **Justin's trial.** The Apologists profile becomes a story of about 6 minutes inside Scattered Households, with one event at its center. Written and recorded (5:52, `claude/recording-justin-trial`); waits for Mark to hear it, then goes to the paused film thread, `claude/video-what-life-do-you-lead`, which holds the pictures. The 13:39 recording is superseded.
-- **Tree pages.** Montanism, Ebionites, Pre-Nicene Palestine, Third-century Rome and Pre-Nicene Antioch still show their old briefs. Each gets its new text and recording, with Watch first and Listen second, as in pull request 2067. YouTube links: *Like a Lyre* `-UwJ9OMbDao`, *The Wells* `Q7m8F-EWSm0`, *The Stonemason's Prayer* `0BRynMZaJQ4`, *Let Them Knock* `MxrySA22M_4`; Antioch's comes with its upload.
+- **Tree pages.** Montanism, Ebionites, Pre-Nicene Palestine, Third-century Rome and Pre-Nicene Antioch still show their old briefs. Each gets its new text and recording, with Watch first and Listen second, as in pull request 2067. YouTube links: *Like a Lyre* `-UwJ9OMbDao`, *The Wells* `Q7m8F-EWSm0`, *The Stonemason's Prayer* `0BRynMZaJQ4`, *Let Them Knock* `MxrySA22M_4`, *Find Them a Place* `QIkeIBm6LLM`.
 - **The Apologists on the Tree.** `greek-apologists-second-century` is to be retired into a story under `post-apostolic-house-church`. IDs are permanent: retire it, do not delete it. It has two stories of its own and links to other entries.
 
 ## 3. Re-check before you trust it
@@ -29,7 +29,6 @@ What this thread does: starts the writing and film threads, records approved tex
 
 ## 4. Waiting on Mark
 
-- Upload *Find Them a Place*. With it, a Greek East playlist can start (*The Wells*, then *Find Them a Place*).
 - Hear the recording of Justin's trial.
 - His word to merge this branch.
 - The next set. Latin Pastoral, Third-Century Anatolia and the Danube Provinces look like traditions. Christian Apocrypha, Novatianism and the Latin Apologists need talking through first: check each against what the approved films already tell. The Non-Nicene line waits.
