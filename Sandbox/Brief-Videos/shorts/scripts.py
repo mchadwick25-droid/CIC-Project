@@ -61,7 +61,7 @@ SHORTS = [
     ]),
     dict(slug='he-spoke-up-and-was-sentenced-to-death', film='trial',
          title='He Spoke Up and Was Sentenced to Death',
-         invite='Watch Justin’s trial', shots=[
+         invite='Justin’s trial', shots=[
         ('In Rome, in the middle of the second century, a Christian teacher was brought before the prefect, who governed the city.',
          'what-life-do-you-lead/hadrian-temple-2', 'A temple of the time, Rome', (0.3, 0.5, 1), (0.6, 0.5, 1)),
         ('The prefect asked him one question. Was he a Christian? He said that he was, and for that he was sentenced to die.',
