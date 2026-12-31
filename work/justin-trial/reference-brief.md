@@ -101,5 +101,5 @@ Chariton and Charito sit close together, and the reader must keep the endings di
 
 - The lines that rest on Franchi's silence (see `research.md`), and the faint lines of folio 91, which a specialist could confirm.
 - The exact year. Lists of prefects put Rusticus from 160 or 162 to 167 or 168.
-- Musurillo's modern edition (*The Acts of the Christian Martyrs*, 1972) was not consulted; we know its wording of one line at second hand.
+- Musurillo's modern edition (*The Acts of the Christian Martyrs*, 1972) was not consulted; we know two points of it at second hand.
 - Three names, Charito, Euelpistus and Liberianus, are not in Walker and follow his closest patterns.

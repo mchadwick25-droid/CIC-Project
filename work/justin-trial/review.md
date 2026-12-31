@@ -29,3 +29,7 @@ Approved subject to two revisions, both made.
 2. **The ending.** What the fuller account adds now comes before the sentence, and the story ends with the deaths and the completed witness. The note on which record is older is in the Brief only.
 
 Mark authorized audio after these checks. Quotations in the Brief were checked against the Library's text, and names against Walker's *Key*.
+
+## 4. Independent reviewer, before recording
+
+**Verdict: ready to record; no real problem found.** Removing the insult is right, the new paragraph is accurate and keeps the two accounts distinct, and the script matches the narrative word for word. The reviewer did not check the Walker entries, which the writer checked in a scanned copy.
