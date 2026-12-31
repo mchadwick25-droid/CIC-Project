@@ -1,5 +1,7 @@
 # Reference Brief: A Worse Thing in the Heart
 
+**Status:** final text approved by Mark, 31 December 2026. Goes with the approved narrative of that date.
+
 *For Benjamin and Sarah Lay and the Quakers of Pennsylvania and New Jersey, 1718 to 1777*
 
 ## In brief
@@ -75,6 +77,8 @@ These are not three proven independent witnesses. The narrative leaves out the f
 
 Marcus Rediker speaks of four other eyewitness accounts, two by avowed enemies of Lay and two more or less neutral. He does not name them there, so we cannot say how they relate to the three above. He also says a newly found account, by a friend of Lay's, has him go down to the river and clean the sword, with followers around him (interview, quakerpodcast.com). Herrold's first page (113.2, p. 1) describes a fragment of a larger document among the papers of the Moravian bishop August Gottlieb Spangenberg, in the Moravian Archives, Bethlehem. Its heading reads: "The Substance of what was spoken by Benjamin Lay at the Quaker great meeting-house and on the long-town-warff at Burlington in West-Jersey in America, at the said People great ann[u]al assembly held there Sept. the 19th, 1738." This supports the date and place, and shows that Lay was also reported as speaking on the wharf. "Substance" means a summary, not his exact words. We have not seen the account itself, who composed it or when, or what it says of the sword, coat and book. That it is the account Rediker describes is likely, not confirmed.
 
+**Assessment before recording, 31 December 2026.** The full Herrold article could not be obtained, and no copy or catalogue entry of the manuscript was found online. Nothing in the narrative claims to use it. The one page read agrees with the narrative on the place, the month and the setting in the meeting house. The narrative says that people "were still telling the story long afterwards", which allows for an earlier account, and gives the coat, the soldier's dress and the hidden book only as a reported memory. It does not mention the wharf, because only the document's heading has been seen. No wording needs to change on the evidence available. If the account is read later, the points to compare are the coat and book, the liquid, the warning, and what happened on the wharf.
+
 ## Lay and the Friends who opposed him
 Abington's 2017 statement gives as the reason for removing him that his actions were thought disruptive, and says that at least two who led the decision held slaves. Slavery was not the only recorded issue. He had already been in trouble with meetings in England, and a review of Rediker's biography says that the ground stated in Pennsylvania was an improper certificate from Colchester. The harm ran both ways. Lay accused some Friends of helping to bring about Sarah's death (57, 67). One of them, "R. J.", accused him of the same, and told him, Lay says, "that I loved the Negroes better than I did my Friends" (67).
 
@@ -108,12 +112,22 @@ A child hidden to show parents the grief of losing one (Vaux and Rush disagree);
 - **Friends.** The Quakers' name for one another.
 - **Apostates** (uh-POS-tayts). Those who have fallen away from the faith.
 - **In unity.** In accord with the meeting, and accepted by it. From the 1738 minute.
-- **Manumitted** (man-yoo-MIT-id). Released from slavery by a legal act. The release could take effect at once or on a later date.
+- **Manumitted** (man-yuh-MIT-id). Released from slavery by a legal act. The release could take effect at once or on a later date.
 - **Stripes.** Blows.
 - **Backararar.** Lay's spelling of the islanders' word for white people; the joke in his words: "That little backararar man ... go all over world see for that backarar woman for himself" (38). Compare *backra* or *buckra*. Paraphrased in the narrative because it is his rendering of others' speech.
 - **Negroes.** Kept only where it reports the words of the time.
 
-**Names.** Burlington (BUR-ling-tuhn); Woolman (WUUL-muhn); Lay (as in *day*). Ordinary English pronunciations, to be confirmed before recording.
+**Pronunciations, checked for recording** (Merriam-Webster online, 31 December 2026)
+
+| Word | Say | Dictionary |
+|---|---|---|
+| Barbados | bar-BAY-dohs | bär-ˈbā-(ˌ)dōs; also -dəs, -dōz |
+| leaven, leavened | LEV-uhn, LEV-uhnd | ˈle-vən |
+| apostates | uh-POS-tayts | ə-ˈpä-ˌstāt |
+| Burlington | BUR-ling-tuhn | ˈbər-liŋ-tən |
+| manumitted | man-yuh-MIT-id | manumit, ˌman-yə-ˈmit |
+| Woolman | WUUL-muhn, as in *wool* | No published pronunciation of the name found; read as spelled |
+| Lay | as in *day* | No published pronunciation of the name found; read as spelled |
 
 ## Wording
 Quotations from Lay are in modern spelling and punctuation. "Body of the nation" renders Hunt's "bowels of the nation". "Compassion" follows Vaux's "You pretend compassion for me, but you do not feel for the poor slaves in your fields, who go all winter half clad"; its first half is told indirectly. Vaux has the coat held by "a single button", which he "loosed" so that it fell behind him; the narrative says "let it fall".

@@ -52,3 +52,9 @@ No false claim; every new quotation exact. Fixed as advised: the book unfinished
 
 ## Source check
 **Ready**, with these made as the reviewer worded them: "their freedom put in writing" for "released in law", which did not fit Esther; the visitor dated by Vaux's own "not long before his death". The notice claims no order. Nothing implies that Esther was one of the eight. Open before recording: Herrold's article or its manuscript; pronunciations.
+
+# Approval
+**Final text approved by Mark, 31 December 2026** (1,292 words). No further literary revisions. The approved text is `narrative.md` as committed before this note, unchanged since. Any consequential historical finding goes to Mark before the narrative is changed.
+
+- **Pronunciations:** checked against Merriam-Webster; Woolman and Lay have no published guide and are read as spelled.
+- **Herrold:** page 1 only. The full article was not obtained. The sword scene was assessed on the evidence available and needs no change.
