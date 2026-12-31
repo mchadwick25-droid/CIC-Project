@@ -1,0 +1,19 @@
+# Independent review
+
+**First report, on the 987-word draft: local corrections needed, not redevelopment.** Structure, selection and voice sound.
+
+| Finding | What was done |
+|---|---|
+| Serious: Hirschberg's Lutherans paid heavily for their church, and neither text said so | Added to narrative and Brief after checking Zapke pp. 13–14, 63–64 |
+| "Promised nothing" too strong; the treaty protected worship at home | Now "promised none", of churches; §3 set out in the Brief |
+| Officers placed too firmly at Hirschberg | "In and around Hirschberg, says a letter from the town" |
+| February 1709 was the settlement; concessions began in October 1708 | Reworded; dates in the Brief |
+| The rod seemed to belong to one town | Separated |
+| Günther's town, distance, "on that day", who invited Scharff, the Acts text, Breslau attribution | All corrected |
+| Brief: beliefs of Zeller and Günther about God's part; *bethende Kinder* and *Kinder-Andacht*; Scharff's fear of the charge of fanaticism; uncited lines; the inscription's date | All corrected |
+
+**Fresh first-time reader.** Would send it to a friend. Did not conclude that the prayers won the churches or that Scharff repented. Lost in the Breslau paragraph; missed the children's ages and their own initiative. Breslau simplified (chorister now only in the Brief), "Lutheran rector" named, ages and "no one had" added.
+
+**Final wording, second report: ready, once two short phrases were corrected.** "In those days its ruler" and "The Lutherans of the town" adopted as suggested, with two small corrections to the Brief.
+
+**Not verified by the reviewer:** pronunciations, modern place names, the Wikimedia pictures, and sources listed as not consulted.

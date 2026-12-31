@@ -23,6 +23,7 @@ Working notes, reusable without the narrative. Translations from German are ours
 - **Correction to the plan.** The treaty (text in Zeller S. 11–17) returned churches in Liegnitz, Brieg, Münsterberg, Oels, Breslau and other places where they had been taken since 1648 (§1). Where public Lutheran worship was forbidden, it allowed only worship at home (§3). Sweden might plead for more (§10). Hirschberg, in Jauer, was therefore promised no church.
 - What was unknown that winter was how far Swedish pleading would succeed and which places would benefit (Zeller S. 18–19). Metasch (jbc.jelenia-gora.pl/Content/2170/download, pp. 5, 9): five extra churches conceded in October 1708, then a sixth, Hirschberg.
 - Hirschberg's own church: keys taken 30 September 1650 (Zapke, Content/60152); other local accounts say 1654.
+- **The price** (Zapke pp. 13–14, 63–64): Hirschberg gave the emperor 12,600 gulden and lent him 100,000, besides gifts to officials.
 - 8 February 1709: a final agreement allowed six more churches, Hirschberg among them (Zeller S. 32–34).
 
 ## Beginnings: the accounts differ
@@ -45,7 +46,7 @@ Working notes, reusable without the narrative. Translations from German are ours
 - Little children up early, going with lanterns. Because the ground was foul with snow, rain and crowds they made "little Benches to kneel on"; a miller made them a desk (London p. 12, from "Pockenheim", probably Bolkenhain).
 - Home in pairs, hand in hand (London p. 23; Fortsetzung p. 7).
 - In one place they gathered stones to defend themselves (Fortsetzung p. 7; London p. 25).
-- **Hirschberg.** First met 13 January 1708 on the bleaching ground by the river Bober, morning and evening, with many older people present. Wet, cold weather, "perhaps also the persuasion of sensible friends", moved them to the upper floor of the bleaching house. On its walls was written *Da pacem, Domine, in diebus nostris*. Their set prayers included Luther's "Verleih uns Frieden gnädiglich", his German version of that same prayer (Zeller S. 19–20; the connection is ours, Zeller does not make it).
+- **Hirschberg.** First met 13 January 1708 on the bleaching ground by the river Bober, morning and evening, with many older people present. Wet, cold weather, "perhaps also the persuasion of sensible friends", moved them to the upper floor of the bleaching house. Around the top of it stood the words *Da pacem, Domine, in diebus nostris*. Their set prayers included Luther's "Verleih uns Frieden gnädiglich", his German version of that same prayer (Zeller S. 19–20; the connection is ours, Zeller does not make it).
 
 **Weather.** Neumann speaks of "Frost and Cold" (London p. 29), London of snow and rain, Zeller of wet and cold. Scharff calls the winter unusually warm (pp. 9, 13). Likely mild and wet. Do not write a frozen landscape.
 
