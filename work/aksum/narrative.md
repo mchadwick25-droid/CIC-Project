@@ -24,7 +24,7 @@ No answer has survived. Ethiopian Christians remember Frumentius as their first 
 
 At Shado, Ezana set up another throne. This one begins, "By the power of the Lord of Heaven." Ezana is still the son of Ella Amida, but he is no longer called the son of Mahrem.
 
-This war was with the Noba, who lived to the west, along the Nile. They had attacked their neighbours, the stone says, and broken their oaths again and again, and robbed the king's messengers. So he went out against them "by the power of the Lord of the Land."
+It tells of a war with the Noba, who lived to the west, along the Nile. They had attacked their neighbours, the stone says, and broken their oaths again and again, and robbed the king's messengers. So he went out against them "by the power of the Lord of the Land."
 
 In Ge'ez, the language of Aksum, that is *Egzia Beher*. Beher, the land, had been the name of a god. What the people of Aksum understood by "Lord of the Land," no one wrote down. And the stone seems to give the throne into the care of the Lord of Heaven and of the Earth, another of the old gods.
 

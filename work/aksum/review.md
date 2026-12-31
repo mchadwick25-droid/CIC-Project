@@ -19,6 +19,8 @@ Four separate reviewers in fresh contexts, none of whom wrote the piece, and one
 - Essential context: "India"; Rufinus's report of many converts; the dispute over Beher, Kush and the gold coins in the Brief.
 - Declined: cutting the ivory sentence (the merchants need it), "No answer has survived" (the listener will ask) and the word for slave (all other reviewers asked for it).
 
+One linking sentence was also reworded afterwards ("It tells of a war with the Noba"), with no change of fact.
+
 **Final check by reviewer B.** Four small repairs to the narrative and four to the Brief, made as proposed. These last repairs use the reviewer's wording and have not been read again.
 
 ## Still open
