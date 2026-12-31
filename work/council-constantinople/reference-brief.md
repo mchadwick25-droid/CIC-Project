@@ -17,28 +17,32 @@ Firmness: **A** well attested; **B** good but one witness, or an interested one;
 | Basil's two forms of prayer; the objection that they were new | Basil, *On the Holy Spirit* 1.3 (NPNF2 8, p. 3). Book about 375, the incident "lately" | A |
 | "With" sets the Spirit beside the Father; critics call him lower | Same, 27.68 ("'with' proclaims the fellowship of the Spirit with God"); 10.24 ("on account of the difference of his nature and the inferiority of his dignity") | A |
 | Nicaea said only that it believed in the Spirit | Its creed; Gregory, Letter 102: "incompletely said by them… for that question had not then been mooted" | A |
+| The objection that his words "contradicted each other"; the place | 1.3: "novel and at the same time mutually contradictory terms." Basil says only "when praying with the people"; that it was at Caesarea is a fair inference | A |
 | Baptism; the lamplighting hymn | *On the Holy Spirit* 10.24–26; 27.68; 29.73. The hymn is usually identified with *Phos hilaron*, "O gladsome light," still sung | A |
 | The dinner; "he slurred over the Spirit"; Gregory shouted down | Gregory, Letter 58 (NPNF2 7, pp. 454–55), about 372–73, so **before** the events of the opening. The narrative says "others," without a sequence | B |
-| The agreement between them | Gregory, Oration 43.68–69 (pp. 418–19), after Basil's death | B |
+| Gregory little known and free to speak; the agreement between them | Letter 58, for the substance at the dinner; Oration 43.68–69 (pp. 418–19), after Basil's death, for the agreement. Gregory adds there that Basil often preached publicly that the Spirit is God when occasion offered, and confessed it when asked in private | B |
+| Fines, prison, exile under the last emperor (Valens) | The bishops' letter of 382, Theodoret 5.9 (p. 137), which also speaks of men stoned to death; Sozomen 4.27, of earlier persecution that struck Macedonians too | A |
 | Forty years; few adherents; small house of prayer; Anastasia | Socrates 5.7; Sozomen 7.5; Gregory, Oration 42.2–6, 26 | A |
 | The city's anger at "many gods" | Gregory, *Life* (*De vita sua*) 654–57 | B |
-| Stones, the banquet, the bad aim | *Life* 665–67 | B |
+| Stones, the banquet, the bad aim | *Life* 665–67. **Our translation** | B |
 | Stones during a service; monks and poor people; "forgive" | Letter 77 to Theodore of Tyana (pp. 471–72). No vigil or Easter is named; many place it at the Easter baptisms of 379 because one Greek word can mean people being initiated | B |
-| "Where do you get this strange God…?" | Oration 31.1 (p. 318). Greek: *xenon theon kai agraphon* | B, reported by Gregory |
+| "Where do you get this strange God…?" | Oration 31.1 (p. 318). Greek: *xenon theon kai agraphon*. "Who ever worshipped… Who ever prayed to him?": 31.12 (p. 321), joined to it here and without the words "in ancient or modern times" | B, reported by Gregory |
 | Scripture; God known by degrees; "Is the Spirit God?" | Oration 31.21, 26, 10. "How could he join us to God" condenses 31.4: "If he is in the same rank with myself, how can he make me God, or join me with Godhead?" | A |
 | His admiration and his offer | Oration 41.7–8 (pp. 381–82), a Pentecost sermon at Constantinople, 379, 380 or 381 | A; date C |
 | Law of 28 February 380 | Theodosian Code 16.1.2 | A |
 | The bishop (Demophilus) and "flee to another" | Socrates 5.7; Sozomen 7.5. Matthew 10:23 | A |
-| The great church, soldiers, crowd | *Life* 1305–95. He also says the sun broke through as they entered and people called for him to be bishop. He does not name the church; probably the Holy Apostles | B |
+| The great church, soldiers, crowd | *Life* 1305–95. He asked them to wait. The church is not named. Many have thought it the Holy Apostles, but Oration 42.26 says farewell separately to "our new inheritance" and to the Apostles, so this is disputed | B |
 | 150 bishops; Gregory made bishop | Socrates 5.8; Sozomen 7.7; Theodoret 5.7–8; *Life* 1506–45 | A |
-| The thirty-six, their refusal, their letters | Socrates 5.8; Sozomen 7.7. Teaching on the Spirit as "a minister and a servant": Sozomen 4.27 | A for leaving; their reasons only from the other side |
-| Antioch, jackdaws, wasps | *Life* 1572–1689. The comparison belongs to this quarrel, not to a debate about the Spirit | B |
+| The thirty-six; their envoys' earlier agreement; their refusal | Socrates 5.8; Sozomen 7.7. The envoys had gone to Liberius of Rome, about 366. Afterwards the thirty-six wrote to their people everywhere not to accept Nicaea. Teaching on the Spirit as "a minister and a servant": Sozomen 4.27 | A for leaving; their reasons only from the other side |
+| Antioch, jackdaws, wasps | *Life* 1572–1689. Gregory says the older bishops followed the younger. The rivals were Meletius, who presided, and Paulinus. The order of his death and the thirty-six's departure is not certain, and the narrative does not give one. The comparison belongs to this quarrel, not to a debate about the Spirit | B |
 | Jonah; the ready agreement | *Life* 1838–42, 1868–70 | B |
 | Farewell | Oration 42.26–27 (pp. 394–95); the written text was probably polished later | B |
+| Faith of Nicaea confirmed | Council's letter to Theodosius (NPNF2 14, p. 170); canon 1; Socrates 5.8 | A |
 | Condemnation of the "fighters against the Spirit" | Canon 1 (NPNF2 14, p. 172) | A |
 | Letter to Rome, 382 | Theodoret 5.9 (pp. 137–38) | A |
 | Law of 25 July 383 | Theodosian Code 16.5.11 | A |
-| Laws not always carried out; Macedonian churches until about 429 | Sozomen 7.12; Socrates 5.20; 7.31 | A |
+| Laws not always carried out | Sozomen 7.12; Socrates 5.20. Later laws were harsher: houses confiscated, 16.5.12 (Dec. 383); clergy to be hunted out of the city, 16.5.13 (Jan. 384) | A |
+| Macedonian churches more than forty years later | Socrates 7.31: Nestorius had them taken away, about 429. This does not show unbroken possession: Sozomen says they had neither churches nor bishops until the reign of Arcadius, from 395 (4.27; compare 8.1) | A for the later date |
 | Creed read at Chalcedon, 10 October 451; the bishops' cry | Acts, session of that day (NPNF2 14, p. 249). The reader was Aetius, archdeacon of Constantinople | A |
 | "It probably does go back to them" | See below | C |
 
@@ -68,16 +72,17 @@ The renderings from Gregory's poem and from the laws are ours. A specialist shou
 
 The council's letter to the emperor and its canons survive; they confirm Nicaea and give no creed. Nobody before 451 is known to quote this text as the council's, and Gregory in 382 still says that Nicaea spoke incompletely of the Spirit, without mentioning any new creed.
 
-On the other side, the bishops of 382 say that last year's council and an earlier meeting at Antioch had set out the faith "at greater length." Theodore of Mopsuestia, preaching perhaps about 390, says that eastern bishops had enlarged Nicaea's words on the Spirit, and he explains "who proceeds from the Father" and "giver of life"; he names neither the city nor the year. At Chalcedon the claim met no rival.
+On the other side, the bishops of 382 say that last year's council and an earlier meeting at Antioch had set out the faith "at greater length." Theodore of Mopsuestia, preaching perhaps about 390, says that a western synod first set out the full teaching on the Spirit and that eastern bishops later accepted it and enlarged Nicaea's words. He explains "who proceeds from the Father" and "giver of life" (Mingana's translation, pp. 93–110). He names neither Constantinople nor the year, so he is a witness to the wording, not directly to the council. At Chalcedon the claim met no rival.
 
 Older critics (Hort, Harnack) denied the link. Most scholars since Kelly and Ritter accept some connection. Wolfram Kinzig (2024) thinks it most probable, and suggests a shorter form was the council's official creed. Others prefer 379 or 383. *We could not open Kinzig's book and rely on quotations from it in a web summary; check before publication.*
 
-Why the creed does not simply say "the Spirit is God" is not explained by any ancient writer. Many historians think the wording was meant to leave a door open to those who hesitated. Gregory complains in his poem (1703–14, 1750–55) that Nicaea's "sweet spring" was muddied by men of two minds, and of double-edged teaching, but he quotes no text. "Lord" is itself a name for God in the Greek Bible, and the letter of 382 shows that the bishops did not doubt the point.
+Why the creed does not simply say "the Spirit is God" is not explained by any ancient writer we have found. Theodore says that the added words were written against those who blasphemed the Spirit, and that "giver of life" "aptly demonstrates that the Holy Spirit is God." Many historians think the wording was meant to leave a door open to those who hesitated. Gregory complains in his poem (1703–14, 1750–55) that Nicaea's "sweet spring" was muddied by men of two minds, and of double-edged teaching, but he quotes no text. "Lord" is itself a name for God in the Greek Bible, and the letter of 382 shows that the bishops did not doubt the point.
 
 "And the Son," after "proceeds from the Father," is a later addition in the West, and a separate story.
 
 ## Beliefs and people behind the story
 
+- **Two different groups.** The party that held the city's churches until 380, called Arians by their opponents, and the Macedonians, who had separated from them.
 - **What the thirty-six refused.** Our historians say Nicaea's "of one substance," which concerns the Son. Those Gregory addressed at Pentecost were, he says, sound about the Son. The two groups overlap in name but should not be treated as one.
 - **The emperor.** Gregory says Theodosius thought persuasion lawful and compulsion not (*Life* 1282–1304). The soldiers and the laws stand beside that. The law of 380 came before the council.
 - **Those who lost their churches** are heard only in their bishop's sentence and in Gregory's picture of the crowd.

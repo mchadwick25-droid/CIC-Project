@@ -30,7 +30,7 @@
 
 **Uncertain:** almost every scene rests on Gregory alone. The date of his Pentecost sermon (379–381). Whether he means the creed when he says Nicaea's spring was fouled. No ancient source says why the creed's words were chosen, so the story does not either.
 
-**Length:** 7 to 8 minutes, about 1,100 to 1,200 words. The plan reviewer judged that 900 words would turn seven movements into summary.
+**Length:** the draft is about 1,300 words, 8 to 9 minutes, a little over the guide of 4 to 8. The plan reviewer judged that 900 words would turn seven movements into summary. If it must be shorter, the Antioch quarrel and the later laws can go first.
 
 **For Mark to decide**
 - The baker is left out of the story. If wanted, he belongs after the council, dated two years later.
