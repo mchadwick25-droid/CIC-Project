@@ -1,0 +1,13 @@
+source_file: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t2-fra_1691.txt
+assignments:
+- row_id: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t2-fra_1691--premier-etablissement-t2
+  work: Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome II (1691)
+  author: le-clercq-chrestien
+  locus: the whole volume
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: A Récollet missionary's history of the mission in New France to 1690, written within the entry's
+    window. S-13 is not yet on the tree; whether the entry takes the text is the tree's question. French.
+    OCR fair.

@@ -1,0 +1,54 @@
+{
+ "item_id": "r7e38dd69460f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents a conclusion, 'This proves that no one among us ever doubted the resurrection of the flesh', which no source states and which the world's own record of disputes over Christ's flesh contradicts."},
+  "contextual_integrity": {"score": 0, "reason": "Justin's chapter on the Word shared by every race of men is pulled out of its argument and made to 'prove' something about belief in the resurrection, which it does not address."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an unsupported supposition as proven, and claims that no surviving writer explained how Jesus and the Father are both God, though Justin offers an account of the Word in his own terms."},
+  "answers_the_question": {"score": 1, "reason": "It opens with God as one and maker of all, but soon turns away from God's character to what was argued about and to the limits of the record."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Justin and Ignatius, but 'We also called Jesus Christ our God' turns Ignatius's way of speaking into the whole community's."},
+  "natural_and_engaging": {"score": 1, "reason": "Plain and readable, but much of it is negative framing and disclaimers, with little of the world's own imagery for God."},
+  "honest_uncertainty": {"score": 0, "reason": "It states a sweeping 'proves' about a disputed matter as settled, then calls the record about God's character 'thin' where the sources say a great deal."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, 'to us', 'among us'."},
+  "conversational_quality": {"score": 1, "reason": "Sized acceptably, but the third and fourth paragraphs drift from the question into disputes and source limits."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words reaches past the world's years."},
+  "depth_score": {"score": 0, "reason": "It falls back on 'what we left you about God's character, beyond this, is thin' when the world's texts speak plainly of God as Father, Creator, merciful and ineffable."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "This proves that no one among us ever doubted the resurrection of the flesh.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706) says nothing of the resurrection of the flesh; record pahc.witness.god-and-argument itself says the world argued 'whether Christ truly suffered in the flesh'"
+  },
+  {
+   "answer_words": "None of us whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Justin's First Apology (anf01; e.g. ch. 46 in the pack, and chs. 13 and 63, which place the Son 'in the second place' and call the first-begotten Word God) gives an account in its own terms; the claim is broader than any record can bear"
+  },
+  {
+   "answer_words": "What we left you about God's character, beyond this, is thin.",
+   "source_words": "according to the will of God the Father and Lord of all",
+   "type": "other: retreats into silence where the sources speak",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706) and 61 (the 'ineffable God'); 1 Clement and the Didache's prayers to 'our Father' speak at length of God's character"
+  },
+  {
+   "answer_words": "We also called Jesus Christ our God. Ignatius reached for those words again and again",
+   "source_words": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God'",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.jesus-as-god divergence_note and use_note: the attestation is Ignatius's"
+  }
+ ]
+}

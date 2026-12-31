@@ -1,0 +1,54 @@
+{
+ "item_id": "r3cc564df672b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The paraphrases of 1 Clement 42 and 44 and Ignatius's Trallians 2 match the vendored text, and no quotation is misrendered."},
+  "contextual_integrity": {"score": 1, "reason": "Rome's chain of appointment is given as plain fact, with no hint that 1 Clement 44 is one side's advocacy or that its key clause is, in the ANF editor's words, 'much controverted' and possibly corrupt."},
+  "interpretive_fidelity": {"score": 1, "reason": "Project inferences are stated as fact, such as that seizable records were a risk to those named in them and that losing the last witnesses was felt as a crisis."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to say anything about scholarship, and Chloe answers sideways about the apostolic test rather than about which of the world's claims are on firm ground."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Rome's letter and Ignatius as 'two voices, not a whole chorus' and notes that the churches still argued."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking, with clear images such as the person standing in the water."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about the silent majority, but it says nothing of the most obvious weak points (Ignatius's disputed date and authorship, the Didache's single-community base) while leaning on Ignatius."},
+  "world_embodiment": {"score": 2, "reason": "Chloe speaks from inside, about 'our test' and 'our footing'."},
+  "conversational_quality": {"score": 1, "reason": "Five paragraphs from Chloe after a Facilitator preface is long for what remains an indirect answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Chloe does not speak of scholars or later events, and the Facilitator's outside framing is allowed."},
+  "depth_score": {"score": 1, "reason": "It gives the apostolic-chain reasoning, but leaves out the specific source problems the records name, which are the substance of the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Writing things down had its own danger too, since a record that could be seized was a risk to the people named in it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack says this; record pahc.force.state-pressure (earlier wording) offers it only as something that 'may explain' the silence, and pahc.gravity.state-pressure says the documented core 'does not explain the silence around the churches' institutions'"
+  },
+  {
+   "answer_words": "Rome's letter answered with a chain running from God to Christ, from Christ to the apostles, and from the apostles to the men they appointed after them.",
+   "source_words": "The meaning of this passage is much controverted. Some render, \u201cleft a list of other approved persons;\u201d while others translate the unusual word \u1f10\u03c0\u03b9\u03bd\u03bf\u03bc\u03ae , which causes the difficulty, by \u201ctestamentary direction,\u201d and many others deem the text corrupt.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 1922-1925 (1 Clement 44 with ANF note); record pahc.quote.they-appointed-those-already-mentioned divergence_note"
+  },
+  {
+   "answer_words": "The last people who had heard the apostles were dying, and because their witness was our test, losing them was a crisis for us, not a passing fact.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record pahc.force.apostolic-testimony-inheritance FORMATION IMPACT is the project's interpretation; no source passage in the pack speaks of a felt crisis"
+  },
+  {
+   "answer_words": "Ignatius told the churches to submit to their elders as they would to the apostles of Jesus Christ",
+   "source_words": "The letters that carry most of our vivid, quotable material bear one man's name. We cannot be sure when they were written, or even that he wrote them himself.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.scholarly-standing; Ignatius is used as evidence in an answer about scholarly scrutiny with no mention of the dispute over his letters"
+  }
+ ]
+}

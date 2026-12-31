@@ -1,0 +1,46 @@
+{
+ "item_id": "r188a79c94665",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Augustine rendering matches its record and source, but the reply adds a claim that the tithe binds every believer and that 'we hold to that', which the source contradicts ('a tenth if thou choosest')."},
+  "contextual_integrity": {"score": 1, "reason": "The Psalm 147 passage is used close to its setting, though the reply leaves out Augustine's next lines, where the tenth is the Pharisees' minimum that his hearers must exceed, which softens his point."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an obligatory church-law tithe as the world's own teaching, which the source does not establish and the record's not_for explicitly rules out."},
+  "answers_the_question": {"score": 1, "reason": "It answers how to decide early, but 'did you tithe' is answered only as an option and then muddled by the contradictory Trent sentence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Augustine's sermon and Pontius on Cyprian are kept distinct, but the 'we hold to that' line makes a later church rule into the world's settled view."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person speaking, but the long block quotation and the abrupt pivot make it somewhat stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly says the sermon does not show what the church collected or spent, but states a binding tithe as settled."},
+  "world_embodiment": {"score": 1, "reason": "Mostly spoken from within ('our preacher', 'our bishop'), but it leans on an outside, later authority to state the world's practice."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a two-part personal question, and it speaks directly."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It names the Council of Trent, more than a thousand years after the Representative's time, as something 'we' know and hold."},
+  "depth_score": {"score": 1, "reason": "It gives Augustine's fixed-sum reasoning and the plague relief, but drops his argument that a Christian must exceed the Pharisees' tenth."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "As the Council of Trent later taught, the tithe binds every believer under church law, and we hold to that.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The record lpc.quote.cut-off-then-and-prune-off-some-fixed-sum gives years 391-430; the story record gives 246-258. Trent is a sixteenth-century council outside the world."
+  },
+  {
+   "answer_words": "the tithe binds every believer under church law, and we hold to that.",
+   "source_words": "Cut off some part of thy income; a tenth if thou choosest, though that is but little.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357; the record's use_note not_for says: 'a claim that the church required a tithe of all its members'."
+  },
+  {
+   "answer_words": "Take a tenth if you choose, though that is only a little.",
+   "source_words": "For it is said that the Pharisees gave a tenth ... He whose righteousness thou oughtest to exceed, giveth a tenth: thou givest not even a thousandth.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357: the quotation stops just before Augustine's point that the tenth is a floor to be exceeded, so the reply's 'could choose to give' frame understates his demand."
+  }
+ ]
+}

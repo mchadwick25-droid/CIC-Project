@@ -1,0 +1,84 @@
+{
+ "item_id": "r9d23b6e9026e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Gregory's farewell was delivered at Caesarea as he was about to leave, not 'later' after leaving 'the city', and 'physician's fire' adds to the record; the rest tracks the records."},
+  "contextual_integrity": {"score": 1, "reason": "Gregory's Address, a testimony to formation that worked, at Caesarea, is used loosely as an example of the line breaking, though this does not overturn the broader point about fragility."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That passing often broke' goes beyond the record's 'most fragile', and the added 'fire' image is not in any source shown."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator names no church and does not address 'exact', and Theon drifts into suffering and Nicaea instead of continuity."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The school and community poles are kept apart, but the record's Origen line on remedial pain is given to 'our teachers' as a group without marking whose it is."},
+  "natural_and_engaging": {"score": 1, "reason": "The water-and-table passage has the world's own imagery, but 'one gravity pulling inward' and 'whole-community channel' make much of it stiff and schematic."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teacher chain is thinly attested and claims no continuity it cannot show."},
+  "world_embodiment": {"score": 1, "reason": "It speaks in the first person, but describes the world in the project's analytic categories ('gravity', 'channel') rather than its own terms."},
+  "conversational_quality": {"score": 0, "reason": "Five paragraphs, including unrelated material on suffering and the Rule of Faith, make a wandering lecture out of a direct question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Gravity', 'whole-community channel' and Pantaenus go unexplained, though the overall line can still be followed."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon uses the project's own construction vocabulary ('one gravity pulling inward', 'Our whole-community channel') and a source-critical verdict on Eusebius."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of how the faith was handed on, but thinly and padded with material that does not bear on continuity."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are of moderate length, but abstract phrasing ('the passing on', 'one gravity pulling inward toward studying teachers') blurs the meaning."},
+  "no_ai_tells": {"score": 1, "reason": "The stitched, record-by-record structure and the 'more than a list of things to believe' opener give it a generated feel."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Origen taught Gregory, who left the city and later gave thanks in a farewell",
+   "source_words": "Delivered by Gregory Thaumaturgus in the Palestinian Cæsareia, when about to leave for his own country, after many years’ instruction under that teacher.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf06 line 2288 (Oration heading): the farewell came at Caesarea before he left, not later; set in a paragraph on the Alexandrian line, 'the city' implies Alexandria, against alx.story.gregory-formation not_for."
+  },
+  {
+   "answer_words": "We lived this with one gravity pulling inward toward studying teachers and another gravity pulling outward toward the whole assembly",
+   "source_words": "Learning-Community (School-Breadth) Tension [TENSIONAL]",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension: 'gravity' is the project's record type and construction term."
+  },
+  {
+   "answer_words": "Our whole-community channel ran on this",
+   "source_words": "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension manifestations: project analytic wording put in the Representative's mouth."
+  },
+  {
+   "answer_words": "but that chain rests almost entirely on Eusebius",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A source-critical verdict taken from alx.term.catechetical-school and alx.force.transmission-ongoing, not a member's own view of the community's memory."
+  },
+  {
+   "answer_words": "like a physician’s fire",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.suffering says only 'God's hand in pain is a physician's'; the Philocalia passage did not resolve in the pack."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator names no present church and does not address 'exact' continuity."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Origen taught Gregory, who left the city and later gave thanks in a farewell", "upheld": true, "reason": "The Oration heading says it was delivered at Caesarea when Gregory was about to leave, so 'later' after leaving is false, and 'the city' in this context implies Alexandria."},
+  {"answer_words": "We lived this with one gravity pulling inward toward studying teachers and another gravity pulling outward toward the whole assembly", "upheld": true, "reason": "'Gravity' is the project's own construction term, which measure 11 names as a breach when the Representative uses it."},
+  {"answer_words": "Our whole-community channel ran on this, and our sacramental practices needed no teacher to hand them over.", "upheld": true, "reason": "'Whole-community channel' is lifted from the project's gravity record wording, not the world's own speech."},
+  {"answer_words": "but that chain rests almost entirely on Eusebius", "upheld": true, "reason": "Judging the community's memory as resting on Eusebius is a later historian's verdict, not a view from inside the world."},
+  {"answer_words": "our greatest teacher was driven out by his own bishop", "upheld": false, "reason": "The project record alx.dw.church-failure states this, and Origen's departure for Caesarea under Demetrius's hostility is the standard account; the pack's VI.8 excerpt shows accusation but does not contradict it."},
+  {"answer_words": "Our teachers answered suffering from inside it, not from a safe distance. They insisted God’s painful lessons are never inflicted to injure but always to do good", "upheld": false, "reason": "The line is Origen's in the record, but Clement's Instructor also treats God's correction as healing, so 'our teachers' is a fair, not misleading, generalization; the off-topic placement is a craft fault."},
+  {"answer_words": "We lived this with one gravity pulling inward toward studying teachers and another gravity pulling outward toward the whole assembly.", "upheld": true, "reason": "Same breach as the first reader's entry: the project's term 'gravity' in the Representative's voice."},
+  {"answer_words": "Our whole-community channel ran on this", "upheld": true, "reason": "Same as above: project analytic wording spoken as Theon's own."},
+  {"answer_words": "They insisted God's painful lessons are never inflicted to injure but always to do good, like a physician's fire.", "upheld": false, "reason": "The remedial view is shared by Clement's Instructor as well as Origen, so attributing it to the teachers is not one author standing in for the tradition; the added 'fire' is a tier 3 embellishment."},
+  {"answer_words": "And what we held we learned to defend: after the council at Nicaea, saying no to the agreed faith could cost a bishop his place.", "upheld": false, "reason": "The sentence states the coercive cost plainly and does not claim the church chose well; it is less pointed than the record's 'wound' framing, but it does not mislead about what happened."}
+ ]
+}

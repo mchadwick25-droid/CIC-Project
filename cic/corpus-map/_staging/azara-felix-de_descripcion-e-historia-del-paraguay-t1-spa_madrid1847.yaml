@@ -1,0 +1,18 @@
+source_file: azara-felix-de_descripcion-e-historia-del-paraguay-t1-spa_madrid1847.txt
+assignments:
+- row_id: azara-felix-de_descripcion-e-historia-del-paraguay-t1-spa_madrid1847--descripcion-e-historia-del-paraguay-tomo-i
+  work: Descripcion e historia del Paraguay y del Rio de la Plata, tomo I (Azara, written 1790s, printed
+    Madrid 1847)
+  author: azara-felix-de
+  locus: file lines 9841 to 11228 (Chapter XIII, the Jesuits' practice in reducing and governing the Indians;
+    paragraph 19 on 1768 at file line 10427); the pueblos in Chapters XVI-XVII (file lines 12732 to the
+    end)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: context
+  confidence: needs-ruling
+  note: A Spanish crown boundary officer's view of the Jesuit reductions in the 1790s, printed in 1847
+    after his death; context, not eyewitness testimony of the war of 1754-56. Chapter XIII is the one
+    that matters. The treaty of 1750 and the war are barely mentioned. OCR fair to poor; quotations need
+    the page image. Held ahead of S-29.
+  language: spa

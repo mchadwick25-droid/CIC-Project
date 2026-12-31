@@ -1,0 +1,86 @@
+{
+ "item_id": "re7bed0479f5a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius passage reproduces the project's modern rendering of On the Incarnation 29 exactly and keeps its sense, but it is introduced as what he 'wrote' while the vendored English reads differently, a slip that does not change the meaning."},
+  "contextual_integrity": {"score": 1, "reason": "On the Incarnation 29 argues from Christians' contempt for death to Christ's victory over it; the reply uses it a little loosely as proof of the Logos healing an inherited wound, though the setting does not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The guilt-versus-death dichotomy and 'That framing governed everything' are unmarked synthesis stronger than the sources bear, since Athanasius himself speaks of the law's condemnation ceasing (De Inc. 21)."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence and then explains."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's speculation apart, but 'That framing governed everything' lifts one author's argument into the whole world's frame."},
+  "natural_and_engaging": {"score": 1, "reason": "The world's own physician imagery comes through, but the long block quotation and explanatory turn make it feel like a lesson."},
+  "honest_uncertainty": {"score": 1, "reason": "Origen's descent is rightly marked as open inquiry, but the physician-not-judge contrast is stated as settled when the world's own Athanasius uses condemnation language too."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's convictions, in its own terms of Logos, physician and anastasis."},
+  "conversational_quality": {"score": 1, "reason": "Six paragraphs with a 100-word quotation are more than this direct question needs."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' is not glossed and 'death itself undone, both kinds' leaves 'both kinds' unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past the world's years or uses later terms such as 'original sin'."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: inherited death and disorder, each soul's ratifying of the fall, the physician frame, and the Incarnation as healing from within, with a primary text."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but the quotation is dense and some phrasing is abstract ('death and disorder worked into human nature')."},
+  "no_ai_tells": {"score": 1, "reason": "The neat 'If the problem were ... Because the problem was ...' contrast and 'We will not present it as more than that' carry an assistant-style cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "If the problem were primarily guilt, the answer would be a verdict. Because the problem was death and disorder worked into human nature, the answer was the Logos entering human nature to remake it from within.",
+   "source_words": "we, the faithful in Christ, no longer die the death as before, agreeably to the warning of the law; for this condemnation has ceased",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 lines 17059-17062 (On the Incarnation 21) and 17107 ('even if He died to ransom all'): Athanasius holds the legal and the medical frames together"
+  },
+  {
+   "answer_words": "That framing governed everything.",
+   "source_words": "Athanasius's own argument; his doctrinal voice may not show ordinary believers' formation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.athanasius-death-trampled-down reading_card whose_view; alx.dw.original-sin says only 'The doctor's imagery outweighed the courtroom's'"
+  },
+  {
+   "answer_words": "Athanasius of Alexandria wrote: “Now, if the sign of the cross and faith in Christ trample death down, this must be plain before the court of truth.",
+   "source_words": "Now if by the sign of the Cross, and by faith in Christ, death is trampled down, it must be evident before the tribunal of truth",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf204 lines 17442-17450 (On the Incarnation 29); modern rendering presented as his written words, meaning preserved"
+  },
+  {
+   "answer_words": "What the Logos came to do was heal that wound from inside. Athanasius of Alexandria wrote:",
+   "source_words": "Here then are wonderful effects, and a sufficient cause, the Cross, to account for them, as sunrise accounts for daylight.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 lines 17442-17450: the passage argues from observed contempt for death to Christ's victory; it is used loosely as support for healing an inherited wound"
+  },
+  {
+   "answer_words": "The reversal - the anastasis - was not a soul escaping a ruined body, but death itself undone, both kinds.",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "'both kinds' depends on the alx.term.anastasis gloss, which the visitor never sees"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What the Logos came to do was heal that wound from inside. Athanasius of Alexandria wrote:",
+   "upheld": false,
+   "reason": "The quotation is about Christ conquering death, which is the inherited 'death and disorder' the reply names, so the use is loose but not pulled out of its argument so that the point changes; it is tier 3."
+  },
+  {
+   "answer_words": "That framing governed everything. If the problem were primarily guilt, the answer would be a verdict.",
+   "upheld": true,
+   "reason": "No pack source sets guilt against death as the governing frame, and Athanasius's own text speaks of the law's condemnation ceasing (De Inc. 21), so the claim goes beyond the sources."
+  },
+  {
+   "answer_words": "If the problem were primarily guilt, the answer would be a verdict. Because the problem was death and disorder worked into human nature, the answer was the Logos entering human nature to remake it from within.",
+   "upheld": true,
+   "reason": "Athanasius holds the legal frame (condemnation ceasing, ransom for all) together with the medical one, so the either-or contrast goes beyond his intent."
+  },
+  {
+   "answer_words": "That framing governed everything.",
+   "upheld": true,
+   "reason": "The project's own reading note marks this as Athanasius's argument that may not show the wider community's formation, so saying it governed everything turns one author's frame into the world's."
+  }
+ ]
+}

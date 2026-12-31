@@ -1,0 +1,60 @@
+{
+ "item_id": "r6391dbdb213a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen quotation follows the record's rendering of Contra Celsum II.56 clause by clause, and the claims about Clement's 'handed down', Dionysius on style and Eusebius on the Demetrius break match the records and sources."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's argument is set in its own occasion, an open answer to Celsus, and is labelled as 'reasoning from what the disciples did'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Most of it would hold' judges the outcome of outside scrutiny, which the record's use note warns against, though the resurrection argument itself is fairly framed."},
+  "answers_the_question": {"score": 2, "reason": "Theon answers at once with what would hold and why, then names what would not."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It ties each critical habit to a named teacher and names the stratum gap of non-writers, women, villages and Coptic speakers."},
+  "natural_and_engaging": {"score": 1, "reason": "Theon's part reads as a person reasoning, but the Facilitator's preface is a run of disclaimers."},
+  "honest_uncertainty": {"score": 1, "reason": "The thin places are named plainly, but the opening verdict overstates how much would survive modern testing."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks from inside, of 'our teachers', 'our own books' and 'our ground'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with a full block quotation and several paragraphs of inventory."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and Celsus and Demetrius are introduced by role."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon forecasts the verdict of modern scrutiny on books 'anyone can still check', and says the great teacher's works come 'only in translations', a loss of the Greek originals that came after the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own critical habits and its own resurrection argument in Origen's words, with its reasoning."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Most of it would hold where it rests on our own books, because they survive, they were public from the start, and anyone can still check them.",
+   "source_words": "a claim that our testimony meets the standard of strict proof",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record use_note.not_for; the Facilitator has just said Theon 'cannot report their views or weigh in on them', yet Theon forecasts modern scrutiny and speaks from the visitor's present ('still')."
+  },
+  {
+   "answer_words": "Some of our greatest teacher's works come to us only in translations made by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria horizon c. 150-400 and caution 4; Origen's Greek originals were still extant within the world's years, so 'only in translations' is a fact of later transmission."
+  },
+  {
+   "answer_words": "No Christian text by a woman survives from our city in these years",
+   "source_words": "No Christian text by a woman survives from Alexandria in this period.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria thinness: the point is sound, but 'survives ... in these years' is the record's later vantage on the archive rather than a member's."
+  },
+  {
+   "answer_words": "Origen compared the readings of different copies.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Stated in alx.dw.record; no passage in the pack shows it, though it is not false."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Most of it would hold where it rests on our own books, because they survive, they were public from the start, and anyone can still check them.", "upheld": true, "reason": "Theon forecasts the outcome of modern scholarly scrutiny and speaks from the visitor's present, which the Facilitator has just said he cannot do."},
+  {"answer_words": "Some of our greatest teacher's works come to us only in translations made by men with a stake in the outcome.", "upheld": true, "reason": "Within the world's years Origen's Greek works were still extant; their survival only in translation is later knowledge."},
+  {"answer_words": "Origen of Alexandria pressed this against Celsus: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook.", "upheld": false, "reason": "The quotation is accurate and attributed, and the reply itself calls it 'reasoning from what the disciples did' resting on 'testimony we judged trustworthy', which does not claim it proves the event."},
+  {"answer_words": "We pointed first to lives: men who ran away at the arrest went on to teach, with courage, a doctrine that put their lives in danger.", "upheld": false, "reason": "The argument from lives is named as Origen's and is also Athanasius's in the world's record (alx.dw.resurrection), so the 'we' does not make one author speak for the world."}
+ ]
+}

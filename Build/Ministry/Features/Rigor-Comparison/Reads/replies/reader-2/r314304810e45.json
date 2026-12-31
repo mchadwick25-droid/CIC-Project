@@ -1,0 +1,101 @@
+{
+ "item_id": "r314304810e45",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The few named facts (Origen answering Celsus, Clement's 'handed down' John story, the stratum bias of the sources) match the sources and records, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Contra Celsum, the John story and Origen's manuscript work are offered as the basis of 'our account of worship', though none of them is a source about worship."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It slightly overclaims in 'our own books, which were public from the start' and 'read aloud to anyone who came', which the passages in the pack do not establish."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked how reliable a torture-obtained outside account is, and the reply sets it aside in one line and never weighs it, nor the problem of testimony taken under torture."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the literate teachers' view apart from the unheard majority."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but flat and somewhat defensive, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly names the thin places in its own record without hedging the rest away."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but mostly as an archivist assessing a body of evidence ('the honest measure of our evidence') rather than a member at worship."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect: two of its three paragraphs answer a question about its own sources that the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with Celsus glossed as 'the critic'."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'reach us only in translations by men with a stake in the outcome' and 'one later historian's selection' take the vantage of later transmission rather than of a member of the world."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "Thin: it says nothing about the world's own worship or about how its tradition weighed testimony taken under torture, and it falls back on 'not among the books we can speak from'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Whatever account you have in mind, it does not stand among the books we can speak from.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks how reliable a torture-obtained outside record is; the reply never assesses it."
+  },
+  {
+   "answer_words": "some of our greatest teacher's works reach us only in translations by men with a stake in the outcome",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This refers to the Latin translations of Origen made at or after the end of the world's horizon (record alx.dw.record years 180-264), and speaks from the vantage of how works later 'reach us'."
+  },
+  {
+   "answer_words": "Much of what survives comes through one later historian's selection",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.record's current wording removed 'later' from this sentence; the speaker is judging what survives from a vantage beyond the world's years (180-264)."
+  },
+  {
+   "answer_words": "What our account of worship stands on is our own books",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.record concerns the reliability of the tradition's claims in general; the examples given (Contra Celsum, anf04 lines 35870-39086; Quis Dives 42) are not accounts of worship."
+  },
+  {
+   "answer_words": "The Scriptures were read aloud to anyone who came",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack supports open reading to 'anyone who came'; it rests on project record alx.dw.record only."
+  }
+ ]
+}

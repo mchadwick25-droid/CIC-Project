@@ -1,0 +1,15 @@
+source_file: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902.txt
+assignments:
+- row_id: schaefer-ernst_beitraege-zur-geschichte-des-spanischen-protestantismus-v2-sevilla-deu-spa_1902--schafer-beitrage-vol-ii-the-inquisition-s-documents-with-the
+  work: 'Schäfer, Beiträge, vol. II: the Inquisition''s documents, with the Seville congregation'
+  author: schaefer-ernst
+  locus: the Seville documents, from file line 18256
+  atlas_ids:
+  - the-tridentine-church
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The Inquisition's own reports and trial summaries of the Seville autos of 1559-1562 and after,
+    printed from the archives in Spanish (1902). The persecutors' record of the Seville Protestants. OCR
+    good. Held for S-90.
+  language: deu-spa

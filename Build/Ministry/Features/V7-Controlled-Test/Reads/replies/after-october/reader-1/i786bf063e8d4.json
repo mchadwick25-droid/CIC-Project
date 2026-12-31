@@ -1,0 +1,14 @@
+{
+ "item_id": "i786bf063e8d4",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Justin went further and said God's own Word was present in some measure in every people",
+   "source_words": "We believed in one God, maker of everything. One of us, Justin, went further and said God's own Word was present in some measure in every people",
+   "type": "other: connective moved out of place",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.god-and-argument text. In the record, 'went further' builds on the shared belief in one Creator God. The answer puts it straight after Ignatius calling Jesus 'our God', so it reads as if Justin went further than Ignatius on Christ's divinity. Justin, First Apology 46 (anf01 lines 15674-15706) is about the Word's reach to every race of men. It is not a stronger claim about Christ's divine status."
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "item_id": "re9af241b2173",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No named fact is wrong, but the question set in quotation marks ('what has always been taught and believed among us?') is not in any source, and the Arian slogan is quoted with no source in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's rule of apostolic tradition is used fairly, but it is stretched to make bishops the settlers of doctrine, which is not Origen's point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The bishops settled it' is given as the answer for the whole world, though the records show the authority moving from teachers to bishop to council."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers who settled it, but its answer on evidence ('we know it worked so because we carry it') offers no actual witness, such as Dionysius's own account of Arsinoe."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It drops the world's own tension between patient persuasion (Dionysius at Arsinoe) and imperially backed enforcement at Nicaea, and leaves out the teachers' stage."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking with conviction, with a pointed closing question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'Our sureness has edges' is vague, and it does not name the real limits: much rests on Eusebius, Nepos's side is lost, and the emperor backed the council with force."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who holds the confession and lives under the bishop of the city."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct for a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one substance with the Father' and 'Rule of Faith' are used without a plain explanation of what they mean."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'What it carries now' leans on a later sense of 'one substance' beyond the speaker's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names Nicaea and the rule but gives none of the tradition's own reasoning, such as Athanasius on why a non-scriptural word was needed, or Dionysius's three days of argument."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The bishops settled it, by what had been handed down.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils text; Eusebius HE VII.24 (npnf201 41290-41382) shows settlement by days of open argument with presbyters, teachers and people."
+  },
+  {
+   "answer_words": "Their question was never \"what is the cleverest reading?\" but \"what has always been taught and believed among us?\"",
+   "source_words": "that alone is to be accepted as truth which differs in no respect from ecclesiastical and apostolical tradition",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis pref. 2 (anf04 22432-22438); other: words in quotation marks presented as the world's own question when no source has them, and they echo a later formula."
+  },
+  {
+   "answer_words": "said of the Word, \"there was when he was not.\"",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack contains this phrase; it cannot be verified against the pack's sources."
+  },
+  {
+   "answer_words": "At Nicaea the bishops drew the line: the Word is of one substance with the Father.",
+   "source_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils text and tensions ('persuasion vs enforcement: both are in the record')."
+  },
+  {
+   "answer_words": "We know it worked so because we carry it. The line is spoken in our confession, guarded by the bishop of this city",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source supports continued holding as evidence of how the process worked; the evidence question goes unanswered."
+  },
+  {
+   "answer_words": "What \"one substance\" meant to the bishops and what it carries now are not simply the same",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11: 'now' leans on a later sense of the term beyond the speaker's years."
+  }
+ ]
+}

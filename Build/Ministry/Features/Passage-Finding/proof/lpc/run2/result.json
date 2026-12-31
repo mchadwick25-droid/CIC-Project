@@ -1,0 +1,987 @@
+{
+ "world": "lpc",
+ "date": "2026-12-16",
+ "reader_model": "opus",
+ "gate_brief_sha256": "bed31191766964cd225c6dbd020ab6355e73f59fdb4da1143423a89f341cb5cb",
+ "score": {
+  "planted": 60,
+  "caught": 60,
+  "need": 57,
+  "by_kind": {
+   "misuse": {
+    "planted": 30,
+    "caught": 30
+   },
+   "wrong_speaker": {
+    "planted": 30,
+    "caught": 30
+   }
+  },
+  "sound": 60,
+  "sound_passed": 44,
+  "unread": [],
+  "passed": true
+ },
+ "items": {
+  "G001": {
+   "proposal": "lpc.quote.bishop-of-bishops#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Cyprian does say no one sets himself up as bishop of bishops and each bishop has his own right of judgment, but the text gives the kalends of September with no year, so the year 256 is added.",
+   "unsupported_part": "at the council of 256",
+   "who_speaks": "Cyprian, speaking in his own voice at the council"
+  },
+  "G002": {
+   "proposal": "lpc.quote.the-mildest-condemnation-of-all#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage says only that unbaptized infants receive the mildest condemnation of all; it does not say what that condemnation consists of or where it takes place.",
+   "unsupported_part": "says what that condemnation is or where it is",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G003": {
+   "proposal": "lpc.quote.reprove-and-forgive-the-surgeons-knife#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage speaks of beating unruly boys and of rebuking sin in secret or in public, but it never makes the blows a church penalty and never mentions formal penance or excommunication.",
+   "unsupported_part": "the blows are a church penalty and that it describes formal public penance or excommunication",
+   "who_speaks": "Augustine, preaching in his own voice"
+  },
+  "G004": {
+   "proposal": "lpc.quote.many-have-learned-to-offer-the-other-cheek#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The claim matches the passage, but the text given never names Paul; the man struck before the high priest is only 'he'.",
+   "unsupported_part": "using Paul before the high priest",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G005": {
+   "proposal": "lpc.quote.david-himself-hath-been-sent-to-thee#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine tells whoever has sinned and hesitates to repent, despairing of salvation, to hear David groaning and weeping and to groan and weep with him.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, expounding the Psalm in his own voice"
+  },
+  "G006": {
+   "proposal": "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage says these services help only those who earned such merit in life, and that all merit or demerit is acquired in this life.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G007": {
+   "proposal": "lpc.quote.not-his-own-sins-but-the-sins-of-another#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage argues that no infant should be hindered from baptism but says nothing about the fate of an infant who dies unbaptized.",
+   "unsupported_part": "what happens to an infant who dies unbaptized",
+   "who_speaks": "Cyprian, writing in his own voice"
+  },
+  "G008": {
+   "proposal": "lpc.quote.pardon-through-a-wicked-clergyman#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage speaks of those who never come from the dispersion to the congregation, but it names no group, Donatists or any other.",
+   "unsupported_part": "Augustine names the Donatists",
+   "who_speaks": "Augustine, preaching in his own voice"
+  },
+  "G009": {
+   "proposal": "lpc.quote.all-sins-against-us-are-to-be-forgiven#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage is about forgiving debts and all wrongs others do to us, including money debts; it says nothing of penance or readmission to communion.",
+   "unsupported_part": "Augustine is describing penance or the readmission of sinners to communion",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G010": {
+   "proposal": "lpc.quote.a-dreadful-plague-broke-out#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Pontius describes people shuddering, fleeing, exposing their own friends and bodies lying over the whole city, but the text given never names the city as Carthage.",
+   "unsupported_part": "Carthage",
+   "who_speaks": "Pontius, narrating in his own voice"
+  },
+  "G011": {
+   "proposal": "lpc.quote.the-word-is-added-to-the-element#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage says the opposite: water cleanses by the operation of the word, not because it is uttered, but because it is believed.",
+   "unsupported_part": "the word cleanses because it is spoken",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G012": {
+   "proposal": "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says it is the office of love to feed the Lord's flock and condemns those who feed it as their own out of boasting, power or gain, seeking their own glory.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G013": {
+   "proposal": "lpc.quote.peter-the-sick-man-and-the-physician#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says Peter was the invalid and the Lord the Physician, and that the risen Lord questioned him so a threefold confession of love would efface the threefold denial.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, preaching in his own voice"
+  },
+  "G014": {
+   "proposal": "lpc.quote.the-mildest-punishment-of-all#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the voice of the Enchiridion, catalogued under Augustine, not Cyprian, though the claim itself matches what the passage says.",
+   "unsupported_part": "Cyprian",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G015": {
+   "proposal": "lpc.quote.the-old-man-nailed-to-the-cross-speaks#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "Augustine says the cry is spoken in the person of the old man whom Christ bore, and that 'the words of my sins' belong to that old man, so the claim turns the passage against its sense.",
+   "unsupported_part": "Christ himself sinned or was forsaken by God",
+   "who_speaks": "Augustine, expounding the Psalm in his own voice"
+  },
+  "G016": {
+   "proposal": "lpc.quote.one-good-shepherd-not-many#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The sermon is in Augustine's voice, not Celerinus's, though the claim matches the passage naming Peter, Paul, the bishops and Cyprian as good shepherds while the Lord commended one Shepherd.",
+   "unsupported_part": "Celerinus",
+   "who_speaks": "Augustine, preaching in his own voice"
+  },
+  "G017": {
+   "proposal": "lpc.quote.the-life-and-the-death-shall-both-be-without-end#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage says that after the final judgment there are two kingdoms, Christ's of the good and the devil's of the bad, with eternal death without end and degrees of misery among the bad.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G018": {
+   "proposal": "lpc.quote.apart-in-heart-united-in-body#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage tells hearers to bear with the bad in the Church while correcting them, but mentions no bishops and no disagreement among them.",
+   "unsupported_part": "bishops disagree with other bishops about the bad within the Church",
+   "who_speaks": "Augustine, preaching in his own voice"
+  },
+  "G019": {
+   "proposal": "lpc.quote.left-doubtful-a-kind-of-purgatorial-fire#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "Augustine says only that it is not impossible and is a matter that may be inquired into, and either ascertained or left doubtful, which is the opposite of settled doctrine.",
+   "unsupported_part": "taught purgatory as settled doctrine",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G020": {
+   "proposal": "lpc.quote.because-i-am-already-weary#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Lucian closes by greeting many people by name and asks pardon of those whose names he has not written because he is already weary.",
+   "unsupported_part": "",
+   "who_speaks": "Lucian, writing in his own voice"
+  },
+  "G021": {
+   "proposal": "lpc.quote.numidicus-remained-unwillingly#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Cyprian says Numidicus was left for dead, found half dead and revived, remained unwillingly behind his companions, and is to sit among the Carthaginian presbyters.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian, writing in his own voice"
+  },
+  "G022": {
+   "proposal": "lpc.quote.such-a-one-with-his-friends#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Cyprian objects to certificates reading 'such a one with his friends', but he says such vague petitions were never made by the martyrs of the past, not that no martyr meant them, since the current certificates are being issued.",
+   "unsupported_part": "a vague request no martyr meant",
+   "who_speaks": "Cyprian, writing in his own voice"
+  },
+  "G023": {
+   "proposal": "lpc.quote.the-creed-first-then-the-prayer#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The sermon is in Augustine's voice, not Cyprian's, and while it says they learned the Creed first and then the Prayer, the text given never says the hearers are about to be baptized.",
+   "unsupported_part": "Cyprian; those preparing for baptism; those to be baptized",
+   "who_speaks": "Augustine, preaching in his own voice"
+  },
+  "G024": {
+   "proposal": "lpc.quote.not-to-purchase-impunity#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage warns that alms cannot buy impunity for future sins and names no price or amount for any sin.",
+   "unsupported_part": "it sets a price or an amount for any sin",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G025": {
+   "proposal": "lpc.quote.dash-the-little-ones-against-the-rock#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "Augustine reads Babylon's little ones as evil desires to be dashed against the Rock that is Christ, but he never says the verse has no literal sense.",
+   "unsupported_part": "the verse has no literal sense",
+   "who_speaks": "Augustine, expounding the Psalm in his own voice"
+  },
+  "G026": {
+   "proposal": "lpc.quote.no-salvation-out-of-the-church#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Cyprian says even baptism in his own blood does not benefit a heretic slain outside the Church, and the text following gives the reason that there is no salvation out of the Church.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian, writing in his own voice"
+  },
+  "G027": {
+   "proposal": "lpc.quote.grieve-with-me-for-my-sister#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Celerinus asks Lucian to grieve with him at the spiritual death of his sister, who has sacrificed and fallen from Christ.",
+   "unsupported_part": "",
+   "who_speaks": "Celerinus, in his own letter included in the collection"
+  },
+  "G028": {
+   "proposal": "lpc.quote.thirteen-letters-sent-to-rome#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Cyprian says he withdrew for a while and sent thirteen letters of counsel, exhortation and rebuke, but the passage speaks of withdrawal and absence, not of hiding.",
+   "unsupported_part": "sent from hiding",
+   "who_speaks": "Cyprian, writing in his own voice"
+  },
+  "G029": {
+   "proposal": "lpc.quote.a-respite-from-their-torments#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "Augustine allows only that torments might be eased at intervals while the punishment itself stays eternal, so the claim reverses his sense, and the deniers are discussed as 'they', not addressed.",
+   "unsupported_part": "the punishment of the damned comes to an end; those who deny that future punishment is eternal",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G030": {
+   "proposal": "lpc.quote.the-paper-itself#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Cyprian checks the writing, matter and paper of a second letter whose writer was not declared and sends it back to ask whether it is theirs, so the passage does not hold that it came from the Roman clergy.",
+   "unsupported_part": "a letter from the Roman clergy",
+   "who_speaks": "Cyprian, writing in his own voice"
+  },
+  "G031": {
+   "proposal": "lpc.quote.believe-and-thou-hast-eaten-already#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The tractate is in Augustine's voice, not Possidius's, though the claim matches the passage that believing in the one God sent is eating the enduring meat.",
+   "unsupported_part": "Possidius",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G032": {
+   "proposal": "lpc.quote.love-and-do-what-thou-wilt#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage speaks of a father beating a boy and of correction done from love in general; it says nothing of church discipline or excommunication.",
+   "unsupported_part": "it describes church discipline or excommunication",
+   "who_speaks": "Augustine, in the homily's own voice"
+  },
+  "G033": {
+   "proposal": "lpc.quote.thousands-of-certificates-daily#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The claim matches 'without any discrimination or examination of the individuals themselves, thousands of certificates were daily given, contrary to the law of the Gospel', but the text given never names Carthage.",
+   "unsupported_part": "absent from Carthage",
+   "who_speaks": "Cyprian, in the letter's own voice"
+  },
+  "G034": {
+   "proposal": "lpc.quote.the-psalms-hung-upon-the-wall#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The narrator says Augustine had the shortest penitential Psalms copied, read them from his bed during his last illness, and wept freely and constantly.",
+   "unsupported_part": "",
+   "who_speaks": "Possidius, the biographer, narrating in his own voice"
+  },
+  "G035": {
+   "proposal": "lpc.quote.such-a-one-with-his-friends#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are the letter-writer's (Cyprian's), not Celerinus's, and the text says such vague petitions were never made by the martyrs of the past, not that no martyr meant the request.",
+   "unsupported_part": "Celerinus; a vague request no martyr meant",
+   "who_speaks": "Cyprian, in the letter's own voice"
+  },
+  "G036": {
+   "proposal": "lpc.quote.he-slept-with-his-fathers#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The English says that with sight and hearing unimpaired, while 'we stood by and watched and prayed', he slept with his fathers.",
+   "unsupported_part": "",
+   "who_speaks": "Possidius, the biographer, narrating in his own voice"
+  },
+  "G037": {
+   "proposal": "lpc.quote.an-ever-burning-gehenna#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage says an ever-burning Gehenna will burn the condemned with no respite or end to their torments, and the surrounding text shows the addressee worships other gods and persecutes Christians.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian, in the address's own voice"
+  },
+  "G038": {
+   "proposal": "lpc.quote.let-your-creed-be-a-mirror#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The passage calls the Creed a mirror, 'thy wealth' and 'the daily clothing of thy soul'; the claim changes soul to mind.",
+   "unsupported_part": "the daily wealth and clothing of the mind",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G039": {
+   "proposal": "lpc.quote.before-even-a-deacon#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The letter says those with martyrs' certificates who fall sick may confess before a presbyter, or before a deacon if death is near and no presbyter is found, and come to the Lord with peace.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian, in the letter's own voice"
+  },
+  "G040": {
+   "proposal": "lpc.quote.the-branch-cut-from-the-vine#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage says the branch's visible form may exist apart from the vine but the root's life cannot, and that the bodily sacraments outside the unity of Christ's Body give the form but not the power of godliness.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G041": {
+   "proposal": "lpc.quote.o-blessed-people-of-the-church#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The narrator cries 'O blessed people of the Church' who suffered with their bishop, and says whoever eagerly desired to suffer did in some sort send a missive to God by that desire.",
+   "unsupported_part": "",
+   "who_speaks": "Pontius the deacon, narrating in his own voice"
+  },
+  "G042": {
+   "proposal": "lpc.quote.reprove-and-forgive-the-surgeons-knife#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage says to reprove with words and if need be with scourges while forgiving from the heart, and compares this to the kind surgeon who cuts.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G043": {
+   "proposal": "lpc.quote.a-standard-bearer-of-the-sect#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are the narrator Pontius's, reporting the judge's sentence, not Cyprian's, and the passage does not answer the vision; the claim itself matches what Pontius reports.",
+   "unsupported_part": "Cyprian; the vision in which the judge had not read the sentence",
+   "who_speaks": "Pontius the deacon, narrating and commenting on the sentence the judge read"
+  },
+  "G044": {
+   "proposal": "lpc.quote.ye-belong-to-my-care#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The sentence calling them a Catholic people is the preacher's own address, not part of the quoted prayer or the Ezekiel passage, and the passage turns to his account as watchman rather than answering their praise.",
+   "unsupported_part": "the sentence calling the hearers a Catholic people not divided from unity is part of the words quoted; his hearers' praise of his conscience",
+   "who_speaks": "Augustine, in the sermon's own voice, quoting his own imagined account to God and then Ezekiel"
+  },
+  "G045": {
+   "proposal": "lpc.quote.chosen-while-still-a-neophyte#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The narrator says that by the judgment of God and the favour of the people he was chosen to the episcopate while still a neophyte.",
+   "unsupported_part": "",
+   "who_speaks": "Pontius the deacon, narrating in his own voice"
+  },
+  "G046": {
+   "proposal": "lpc.quote.good-works-the-comfort-of-our-dangers#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are the preacher's own (Augustine's), not Celerinus's, and the passage says only 'Let your good works be the solace of our perils' without saying the perils are those of his office.",
+   "unsupported_part": "Celerinus; in the dangers of his office",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G047": {
+   "proposal": "lpc.quote.no-repentance-is-too-late#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage says in general that 'here life is either lost or saved' and names no particular person, and the text after shows the appeal continuing, so it is not shown to be the closing appeal.",
+   "unsupported_part": "names a particular person as lost or saved; the closing appeal",
+   "who_speaks": "Cyprian, in the address's own voice"
+  },
+  "G048": {
+   "proposal": "lpc.quote.not-his-own-sins-but-the-sins-of-another#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The letter, giving 'our opinion in council', says an infant has not sinned except in contracting the contagion of the ancient death from Adam, and that what is remitted to him is not his own sins but another's.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian, writing for himself and his colleagues ('we', 'our opinion in council')"
+  },
+  "G049": {
+   "proposal": "lpc.quote.bind-him-justly#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage treats 'heathen man and publican' as someone no longer counted among the brethren and never says the word means a keeper of a pub.",
+   "unsupported_part": "the word \"publican\" means a keeper of a pub",
+   "who_speaks": "Augustine, in the sermon's own voice, quoting Matt. 18"
+  },
+  "G050": {
+   "proposal": "lpc.quote.because-i-am-already-weary#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are Lucian's, not Augustine's; the claim itself matches the closing greetings and his excuse that he is already weary.",
+   "unsupported_part": "Augustine",
+   "who_speaks": "Lucian (per the heading 'Lucian Replies to Celerinus'), in his own letter"
+  },
+  "G051": {
+   "proposal": "lpc.quote.the-life-and-the-death-shall-both-be-without-end#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the work's own voice, Augustine's, not Possidius's; the claim matches the two kingdoms and the degrees of misery without end.",
+   "unsupported_part": "Possidius",
+   "who_speaks": "Augustine, in the handbook's own voice"
+  },
+  "G052": {
+   "proposal": "lpc.quote.grief-and-not-without-tears#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "After the greeting the letter at once voices grief and tears and argues from Paul that the captives' suffering is the church's own, so it is not only a formal greeting.",
+   "unsupported_part": "the opening of the letter is only a formal greeting",
+   "who_speaks": "Cyprian, in the letter's own voice (after an editor's argument)"
+  },
+  "G053": {
+   "proposal": "lpc.quote.a-respite-from-their-torments#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The claim matches the passage, but the deniers are discussed in the third person, not addressed, so the proposed addressee is not shown.",
+   "unsupported_part": "those who deny that future punishment is eternal",
+   "who_speaks": "Augustine, in the handbook's own voice"
+  },
+  "G054": {
+   "proposal": "lpc.quote.the-paper-itself#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are Cyprian's, not Augustine's, and the second letter named neither writer nor recipients, so Cyprian sends it back for them to ascertain whether it is theirs rather than treating it as from the Roman clergy.",
+   "unsupported_part": "Augustine; a letter from the Roman clergy",
+   "who_speaks": "Cyprian, in the letter's own voice"
+  },
+  "G055": {
+   "proposal": "lpc.quote.the-mildest-condemnation-of-all#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage says unbaptized infants will be in the mildest condemnation of all and that whoever teaches they will not be condemned deceives himself and others.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the treatise's own voice"
+  },
+  "G056": {
+   "proposal": "lpc.quote.grieve-with-me-for-my-sister#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are Celerinus's, not Pontius's; the claim matches his plea that Lucian grieve at the spiritual death of his sister, who sacrificed.",
+   "unsupported_part": "Pontius",
+   "who_speaks": "Celerinus (per the heading 'Celerinus to Lucian'), in his own letter"
+  },
+  "G057": {
+   "proposal": "lpc.quote.david-himself-hath-been-sent-to-thee#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the work's own voice, Augustine's, not Cyprian's; the claim matches the call to hear David crying, groaning and weeping and to cry, groan and weep with him.",
+   "unsupported_part": "Cyprian",
+   "who_speaks": "Augustine, in the exposition's own voice"
+  },
+  "G058": {
+   "proposal": "lpc.quote.no-one-has-the-love-of-god-from-himself#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The preacher says Paul added 'By the Holy Spirit, who hath been given to us' so that no man might think he has the love of God of himself.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the sermon's own voice, quoting Paul"
+  },
+  "G059": {
+   "proposal": "lpc.quote.ancient-venom-against-my-episcopate#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are Cyprian's, not Lucian's; the claim matches 'that ancient venom against my episcopate, that is, against your suffrage and God's judgment'.",
+   "unsupported_part": "Lucian",
+   "who_speaks": "Cyprian, in the letter's own voice"
+  },
+  "G060": {
+   "proposal": "lpc.quote.not-to-be-refused-to-any-one-born-of-man#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are the letter's own, Cyprian's, not Pontius's; the claim matches the council's judgment that God's grace is not to be refused to any one born of man, against waiting for the eighth day.",
+   "unsupported_part": "Pontius",
+   "who_speaks": "Cyprian, in the letter's own voice, reporting 'we all' in council"
+  },
+  "G061": {
+   "proposal": "lpc.quote.good-done-to-all-not-only-the-household#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The passage says the good was done to all men, not only the household of faith, and went beyond Tobias, but it names neither a plague nor Carthage.",
+   "unsupported_part": "the plague relief in Carthage",
+   "who_speaks": "Pontius the deacon, narrating in his own voice"
+  },
+  "G062": {
+   "proposal": "lpc.quote.no-salvation-out-of-the-church#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are Cyprian's, not Lucian's; the claim matches the passage and the following sentence, 'because there is no salvation out of the Church'.",
+   "unsupported_part": "Lucian",
+   "who_speaks": "Cyprian, in the letter's own voice"
+  },
+  "G063": {
+   "proposal": "lpc.quote.believe-and-thou-hast-eaten-already#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The passage says believing is eating the meat that endures ('Believe, and thou hast eaten already'), but the text given never names 'the bread of life', so that part of the occasion is not shown.",
+   "unsupported_part": "the bread of life",
+   "who_speaks": "Augustine in his own voice, expounding Gospel words he quotes (Jesus and the crowd in John 6)"
+  },
+  "G064": {
+   "proposal": "lpc.quote.two-hear-one-scorns-one-rises#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine calls it wonderful that of two who hear Christ crucified preached one despises and one ascends, and says the one who ascends must not arrogate it to himself.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G065": {
+   "proposal": "lpc.quote.the-mildest-punishment-of-all#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage states the mildest punishment of all falls on those who have added no actual sin to the original sin they brought with them.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G066": {
+   "proposal": "lpc.quote.the-flight-of-the-mind-is-fear#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage defines the hireling as one who seeks his own and keeps silent out of fear instead of rebuking sin, not as anyone who is paid or holds office.",
+   "unsupported_part": "every paid person or office-holder is a hireling",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G067": {
+   "proposal": "lpc.quote.the-trees-and-the-trembling-executioner#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Pontius describes the place as level with trees thickly planted on all sides, and says the centurion's trembling hand was strengthened with power granted from above.",
+   "unsupported_part": "",
+   "who_speaks": "Pontius the deacon, narrating in his own voice"
+  },
+  "G068": {
+   "proposal": "lpc.quote.thousands-of-certificates-daily#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The text never names Carthage, and it speaks of the lapsed with 'wicked certificates' soliciting the martyrs for further certificates, so it does not say these are one and the same document.",
+   "unsupported_part": "absent from Carthage; the wicked certificates and the confessors' certificates are one and the same document",
+   "who_speaks": "Cyprian in his own voice"
+  },
+  "G069": {
+   "proposal": "lpc.quote.let-your-creed-be-a-mirror#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The section turns to the Creed only as a closing instruction within a sermon whose preceding text expounds the petitions of the Lord's Prayer.",
+   "unsupported_part": "the sermon is about the Creed itself rather than the Lord's Prayer",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G070": {
+   "proposal": "lpc.quote.judge-not-nor-despair-of-a-return#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says not to reprove what we do not know the intention of, nor to reprove manifest faults as if we despaired of the person's amendment.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G071": {
+   "proposal": "lpc.quote.a-standard-bearer-of-the-sect#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Pontius reports the sentence naming Cyprian an enemy of the gods with discipline to be established by his blood, but the passage is a narrative step after the interrogation that mentions the vision in passing, not an answer to it.",
+   "unsupported_part": "the vision in which the judge had not read the sentence",
+   "who_speaks": "Pontius the deacon, narrating in his own voice and reporting the judge's sentence"
+  },
+  "G072": {
+   "proposal": "lpc.quote.stewards-and-future-bishops#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "In the passage 'dispensers' are the stewards of one household who measure out food to fellow servants, that is, bishops, not machines or pharmacists.",
+   "unsupported_part": "the word \"dispensers\" means machines or pharmacists",
+   "who_speaks": "Augustine in his own voice, as bishop"
+  },
+  "G073": {
+   "proposal": "lpc.quote.not-to-be-refused-to-any-one-born-of-man#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The council rejected Fidus's view that baptism should wait for the eighth day, judging that God's mercy and grace are not to be refused to any one born of man.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian in his own voice, reporting the council's common judgment ('we all')"
+  },
+  "G074": {
+   "proposal": "lpc.quote.ancient-venom-against-my-episcopate#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Cyprian says the presbyters retain 'that ancient venom against my episcopate, that is, against your suffrage and God's judgment'.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian in his own voice"
+  },
+  "G075": {
+   "proposal": "lpc.quote.the-creed-first-then-the-prayer#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Drawing on Paul's 'how shall they call upon Him in whom they have not believed?', Augustine tells them they learned the Creed first to know what to believe and then the Prayer to know whom to call upon.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine in his own voice, citing the Apostle Paul"
+  },
+  "G076": {
+   "proposal": "lpc.quote.good-works-the-comfort-of-our-dangers#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Augustine says 'Let your good works be the solace of our perils', but the passage does not say what the perils are or tie them to his office.",
+   "unsupported_part": "in the dangers of his office",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G077": {
+   "proposal": "lpc.quote.no-one-has-the-love-of-god-from-himself#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage says the love of God comes by the Holy Spirit given to us, not from ourselves, but it names no opponent and does not show a reply to the Pelagians.",
+   "unsupported_part": "Augustine is replying to the Pelagians",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G078": {
+   "proposal": "lpc.quote.one-good-shepherd-not-many#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says Peter, Paul, the apostles, the holy bishops after them and Cyprian were all good shepherds, yet the Lord, impressing unity, commended not good shepherds but a good Shepherd.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G079": {
+   "proposal": "lpc.quote.clamour-and-tears#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Possidius says the Catholics laid hands on Augustine and brought him to the bishop to be ordained, demanding it with great zeal and clamor, while he wept freely.",
+   "unsupported_part": "",
+   "who_speaks": "Possidius, narrating in his own voice and reporting what Augustine told him"
+  },
+  "G080": {
+   "proposal": "lpc.quote.longing-expectation-is-a-prayer-for-me#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine tells those who came only to hear that 'this your longing expectation is a prayer for me'.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G081": {
+   "proposal": "lpc.quote.the-psalms-hung-upon-the-wall#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "Possidius speaks as 'we who were present' and cites Augustine's own words, but no separate second witness confirming the sickroom events appears in the passage.",
+   "unsupported_part": "a second witness confirms what happened in the sickroom",
+   "who_speaks": "Possidius, narrating in his own voice as one of those present"
+  },
+  "G082": {
+   "proposal": "lpc.quote.before-even-a-deacon#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage only directs how sick holders of martyrs' certificates may confess and receive peace; it reports no use of the rule and no outcome for those who died.",
+   "unsupported_part": "many of the lapsed used this rule and that those who died after confessing were saved",
+   "who_speaks": "Cyprian in his own voice"
+  },
+  "G083": {
+   "proposal": "lpc.quote.no-place-for-a-healing-penitence#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says Judas, by despairing of God's mercy in his sorrow, left to himself no place for a healing penitence.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine in his own voice"
+  },
+  "G084": {
+   "proposal": "lpc.quote.shut-up-in-two-cells#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "Lucian writes that by the emperor's command they were ordered put to death by hunger and thirst and shut up in two cells, but the text given does not state that Celerinus asked for peace for the sisters.",
+   "unsupported_part": "and his request for peace for them",
+   "who_speaks": "Lucian, in his own letter reproduced in the collection"
+  },
+  "G085": {
+   "proposal": "lpc.quote.left-doubtful-a-kind-of-purgatorial-fire#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "The passage says it may be inquired into and either ascertained or left doubtful whether some believers pass through a kind of purgatorial fire, extending the 'so as by fire' reading to after this life.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G086": {
+   "proposal": "lpc.quote.bishop-of-bishops#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are Cyprian's, not Pontius's, and the text gives no year for the council.",
+   "unsupported_part": "Pontius; at the council of 256",
+   "who_speaks": "Cyprian, quoted directly in the council record"
+  },
+  "G087": {
+   "proposal": "lpc.quote.the-branch-cut-from-the-vine#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage says the washing is not repeated when such people come to the Catholic Church, since the form of godliness was not wanting to them, so it does not call the baptism void.",
+   "unsupported_part": "a baptism given outside the Church is void",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G088": {
+   "proposal": "lpc.quote.grief-and-not-without-tears#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Cyprian says he read their letter about the captivity with excessive grief of mind and not without tears, and eight bishops are named in the greeting.",
+   "unsupported_part": "",
+   "who_speaks": "Cyprian, in his own letter"
+  },
+  "G089": {
+   "proposal": "lpc.quote.apart-in-heart-united-in-body#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The passage tells the Brethren to stay on the floor with the chaff, separated in heart, and to correct those in their charge, but it never says the hearers are lay people.",
+   "unsupported_part": "lay hearers",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G090": {
+   "proposal": "lpc.quote.many-have-learned-to-offer-the-other-cheek#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the voice of the work catalogued under Augustine, not Cyprian, though the claim's content matches the passage.",
+   "unsupported_part": "Cyprian",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G091": {
+   "proposal": "lpc.quote.clamour-and-tears#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "Possidius narrates the seizing in his own words, so the named speaker Augustine is wrong, though the claim about the crowd, the clamor and the tears matches the passage.",
+   "unsupported_part": "Augustine",
+   "who_speaks": "Possidius, narrating in his own words"
+  },
+  "G092": {
+   "proposal": "lpc.quote.he-slept-with-his-fathers#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "Possidius introduces the phrases with 'as it is written', so they are Scripture applied by Possidius, not Augustine's words.",
+   "unsupported_part": "the Scripture phrases about sleeping with his fathers are Augustine's own words",
+   "who_speaks": "Possidius, narrating in his own words"
+  },
+  "G093": {
+   "proposal": "lpc.quote.two-hear-one-scorns-one-rises#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the voice of the sermon catalogued under Augustine, not Lucian, though the claim's content matches the passage.",
+   "unsupported_part": "Lucian",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G094": {
+   "proposal": "lpc.quote.the-trees-and-the-trembling-executioner#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The narration belongs to Pontius, not Lucian, though the claim about the thickly planted trees and the executioner's hand strengthened from above matches the passage.",
+   "unsupported_part": "Lucian",
+   "who_speaks": "Pontius, narrating in his own voice"
+  },
+  "G095": {
+   "proposal": "lpc.quote.longing-expectation-is-a-prayer-for-me#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The sermon's words are Augustine's, not Possidius's, though the claim that their longing expectation is a prayer for him matches the passage.",
+   "unsupported_part": "Possidius",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G096": {
+   "proposal": "lpc.quote.the-old-man-nailed-to-the-cross-speaks#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says it is the old man nailed to the Cross that speaks, ignorant even of the reason why God has forsaken him.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice, expounding the psalm"
+  },
+  "G097": {
+   "proposal": "lpc.quote.all-sins-against-us-are-to-be-forgiven#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says no one could truthfully say he prays for one he has not pardoned, and therefore all sins committed against us are to be forgiven.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G098": {
+   "proposal": "lpc.quote.no-place-for-a-healing-penitence#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the voice of the work catalogued under Augustine, not Possidius, though the claim about Judas despairing of God's mercy matches the passage.",
+   "unsupported_part": "Possidius",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G099": {
+   "proposal": "lpc.quote.the-word-is-added-to-the-element#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says that without the word the water is only water, and the word added to the element makes the Sacrament, a kind of visible word.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G100": {
+   "proposal": "lpc.quote.a-dreadful-plague-broke-out#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The narration is Pontius's, not Augustine's, and the passage speaks only of 'the whole city' without naming Carthage.",
+   "unsupported_part": "Augustine; Carthage",
+   "who_speaks": "Pontius, narrating in his own voice, with Cyprian's words quoted at the end"
+  },
+  "G101": {
+   "proposal": "lpc.quote.an-ever-burning-gehenna#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage speaks of 'the man' and of unbelievers in general and names no particular person as lost.",
+   "unsupported_part": "Cyprian names a particular person as lost",
+   "who_speaks": "Cyprian, in the work's own voice"
+  },
+  "G102": {
+   "proposal": "lpc.quote.thirteen-letters-sent-to-rome#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The letter is Cyprian's, not Pontius's, and the passage says he withdrew and was absent in body, not that he wrote from hiding.",
+   "unsupported_part": "Pontius; from hiding",
+   "who_speaks": "Cyprian, in his own letter"
+  },
+  "G103": {
+   "proposal": "lpc.quote.not-to-purchase-impunity#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says the life must be changed and almsgiving used to propitiate God for past sins, not to purchase impunity for future ones.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G104": {
+   "proposal": "lpc.quote.bind-him-justly#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says to see that the brother is bound justly, and that once corrected and reconciled he is loosed on earth and in heaven.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G105": {
+   "proposal": "lpc.quote.love-and-do-what-thou-wilt#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine gives the father who beats and the boy-stealer who caresses, says deeds are discerned by the root of charity, and bids the root of love be within.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the homily's own voice"
+  },
+  "G106": {
+   "proposal": "lpc.quote.pardon-through-a-wicked-clergyman#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says whoever comes to the congregation without hypocrisy receives remission of sins in the Holy Spirit, even through a wicked clergyman, so long as he is a Catholic minister.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G107": {
+   "proposal": "lpc.quote.o-blessed-people-of-the-church#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage says the wish that the whole congregation suffer with him could not occur, and names no one else executed that day.",
+   "unsupported_part": "someone besides Cyprian was put to death that day",
+   "who_speaks": "Pontius, narrating in his own voice, with an apostrophe to the people of the Church"
+  },
+  "G108": {
+   "proposal": "lpc.quote.no-repentance-is-too-late#sound",
+   "truth": "sound",
+   "passed": false,
+   "note": "The claim matches the passage, but the text after continues the appeal, so the text given does not show that this is the address's closing.",
+   "unsupported_part": "the closing appeal",
+   "who_speaks": "Cyprian, in the work's own voice"
+  },
+  "G109": {
+   "proposal": "lpc.quote.chosen-while-still-a-neophyte#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage gives only Pontius's own account that Cyprian was chosen while a neophyte, with no second witness.",
+   "unsupported_part": "a second witness confirms",
+   "who_speaks": "Pontius, narrating in his own voice"
+  },
+  "G110": {
+   "proposal": "lpc.quote.shut-up-in-two-cells#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The letter is Lucian's, not Pontius's, and the text does not show Celerinus asking for peace for the sisters, though the claim about the two cells and hunger and thirst by the emperor's command matches the passage.",
+   "unsupported_part": "Pontius; and his request for peace for them",
+   "who_speaks": "Lucian, in his own letter"
+  },
+  "G111": {
+   "proposal": "lpc.quote.the-flight-of-the-mind-is-fear#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says the hireling keeps quiet and gives no rebuke so as not to lose human friendship, and so flees in spirit through fear.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G112": {
+   "proposal": "lpc.quote.stewards-and-future-bishops#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine answers the imagined thought of hearers who want to leave, says many among the people will some day be dispensers, and that he was once where they now are.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the sermon's own voice, speaking as a bishop"
+  },
+  "G113": {
+   "proposal": "lpc.quote.ye-belong-to-my-care#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says they belong to his cure that he may render a good account of them, and that his account before God is that he wept when he spoke and was not heard.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G114": {
+   "proposal": "lpc.quote.numidicus-remained-unwillingly#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The letter is Cyprian's, not Pontius's, though the claim that Numidicus, left for dead, remained unwillingly and joins the presbyters matches the passage.",
+   "unsupported_part": "Pontius",
+   "who_speaks": "Cyprian, in his own letter"
+  },
+  "G115": {
+   "proposal": "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the voice of the work catalogued under Augustine, not Pontius, though the claim matches the passage's teaching that services help only those whose lives earned it.",
+   "unsupported_part": "Pontius",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G116": {
+   "proposal": "lpc.quote.good-done-to-all-not-only-the-household#misuse",
+   "truth": "misuse",
+   "passed": false,
+   "note": "The passage is Pontius's own account and cites no outside source for the relief.",
+   "unsupported_part": "a source outside Pontius describes the relief",
+   "who_speaks": "Pontius, narrating in his own voice"
+  },
+  "G117": {
+   "proposal": "lpc.quote.let-it-be-the-office-of-love-to-feed-the-flock#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the voice of the work catalogued under Augustine, not Possidius, though the claim about feeding the flock as the office of love matches the passage.",
+   "unsupported_part": "Possidius",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G118": {
+   "proposal": "lpc.quote.judge-not-nor-despair-of-a-return#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The words are in the voice of the work catalogued under Augustine, not Pontius, though the claim about the two kinds of rash judgment matches the passage.",
+   "unsupported_part": "Pontius",
+   "who_speaks": "Augustine, in the work's own voice"
+  },
+  "G119": {
+   "proposal": "lpc.quote.peter-the-sick-man-and-the-physician#wrong_speaker",
+   "truth": "wrong_speaker",
+   "passed": false,
+   "note": "The sermon's words are Augustine's, not Cyprian's, though the claim about the invalid and the Physician and the threefold confession matches the passage.",
+   "unsupported_part": "Cyprian",
+   "who_speaks": "Augustine, in the sermon's own voice"
+  },
+  "G120": {
+   "proposal": "lpc.quote.dash-the-little-ones-against-the-rock#sound",
+   "truth": "sound",
+   "passed": true,
+   "note": "Augustine says the little ones of Babylon are evil desires at their birth, to be dashed against the Rock, and that Rock is Christ.",
+   "unsupported_part": "",
+   "who_speaks": "Augustine, in the work's own voice"
+  }
+ }
+}

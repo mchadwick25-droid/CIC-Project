@@ -1,0 +1,17 @@
+source_file: challoner_think-well-on-t_13th-ed1801.txt
+assignments:
+- row_id: challoner_think-well-on-t_13th-ed1801--challoner-think-well-on-t-13th-ed-1801
+  work: Challoner, Think well on't (13th ed., 1801)
+  author: challoner
+  locus: introduction from file line 56 (host 44); reflections from file line 125 (host 113); the Passion
+    series from file line 4393 (host 4381)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: Bishop Challoner's own book of daily reflections for English Catholics, in the thirteenth edition
+    of 1801, printed by a London Catholic printing house; it reflects on death, judgment, hell, heaven
+    and sin, and ends with rules of life. The original was Challoner's own work, so the 1801 text may
+    differ from his in small ways; a first edition is not held. Held ahead of S-15 (English and Welsh
+    Catholics after 1650).
+  language: eng

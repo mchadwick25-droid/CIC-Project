@@ -1,0 +1,53 @@
+{
+ "item_id": "r07ce42e2d7a6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (worship of the Logos, triadic baptism, the Rule of Faith, Origen's freedom inside it) match the records."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled from its setting; Origen's freedom is tied to what Scripture leaves open, as the De Principiis preface frames it."},
+  "interpretive_fidelity": {"score": 1, "reason": "The five-step path is the project's synthesis of the school tradition, yet it is given as how 'we handed it on' for the whole community."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator answers only vaguely that many churches trace part of their story back, and Theon's description of the tradition never connects back to the question of continuity."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names the school and community split, but gives Origen's freedom without the world's unease toward him and presents the school's path as the general handing-on."},
+  "natural_and_engaging": {"score": 1, "reason": "Theon's part reads as record wording stitched together ('It was the city's practice, held in contemplation, discipline of the body, prayer') with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the community side is thin and that whether the formation held for everyone is open."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but the closing paragraph assesses its own evidence base like an outside historian."},
+  "conversational_quality": {"score": 1, "reason": "Three paragraphs of general description answer a pointed question only indirectly."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of Faith', 'purification and illumination' and 'the school' are used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon voices the project's own evidentiary caution ('reaches only those that literate sources reach, and whether it held for everyone is left open') as his own knowledge."},
+  "depth_score": {"score": 1, "reason": "It outlines convictions and channels of handing on, but gives none of the tradition's own texts, images or arguments."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "But the school side is well attested and the community side is thin. What we can show of this formation reaches only those that literate sources reach, and whether it held for everyone is left open.",
+   "source_words": "We can show this only for the part of the community that literate sources reach. Whether it held for the whole community is left open.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description and alx.gravity.learning-community-tension description: the project's stratum caution repeated in the Representative's voice."
+  },
+  {
+   "answer_words": "The steps ran from teaching for baptism, through purification and illumination, on to knowledge and wisdom.",
+   "source_words": "the purification-illumination-union progression in the school tradition (Stromateis)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation manifestations place the progression in the school tradition; no source passage in the pack sets out the five steps, yet the reply gives them as how 'we handed it on'."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator turn: it neither says plainly that exact continuity cannot be shown nor gives the visitor any concrete answer."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "But the school side is well attested and the community side is thin. What we can show of this formation reaches only those that literate sources reach, and whether it held for everyone is left open.", "upheld": true, "reason": "Talk of what 'literate sources reach' and what is 'left open' is the project's evidentiary caution, not anything a member of the world would say of itself."},
+  {"answer_words": "The steps ran from teaching for baptism, through purification and illumination, on to knowledge and wisdom.", "upheld": true, "reason": "The five-step scheme is a project synthesis tied to the school tradition, given here as the community's general handing-on with no source passage behind it."},
+  {"answer_words": "inside that boundary Origen was free to explore what Scripture leaves open. He saw that kind of inquiry as devotion.", "upheld": false, "reason": "This matches Origen's own preface and the world's tension record, and Demetrius's quarrel was over the ordination, not over that freedom."},
+  {"answer_words": "Around it stood the Rule of Faith, the boundary we drew", "upheld": false, "reason": "The world's own records call the Rule of Faith its 'boundary-drawing', and saying the community drew the boundary does not deny that the rule was received."},
+  {"answer_words": "We held both and gave up neither.", "upheld": false, "reason": "The world's tension record says this in its own voice ('Neither is given up. We held the tension ourselves'), and nothing in the pack contradicts it."}
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "rb7958b8c0281",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the named facts (Nepos attacking the allegorists, the Origen-Demetrius break, the school's attestation resting on a line of teachers) match the sources and records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Nepos and the Origen-Demetrius rupture are used in their own settings, as internal disagreement and as a break with the bishop."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That line also weakened in our later years' and the shift of formation's weight to the bishop are interpretation stated as fact, while the records place the teaching line on through Didymus."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It concedes the institutional point in its opening lines and explains why the self-understanding rested on the teachers and the Logos rather than on an institution."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows the inner tensions plainly: the teachers differed, allegory was not shared by all, and Nepos opposed it from inside Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member engaging the challenge without defensiveness."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The disputed status of a formal school and of the cosmology is stated plainly, as is the thinness of the community evidence."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly from within, but phrases such as 'our sources cannot firmly show' and 'well attested in our record' slip into an evidence-assessor's description from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long for the question, with four paragraphs that range into cosmology and post-Nicene authority."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It explains Logos and allegorical reading ('by its deeper senses') before using them."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It speaks of its own record in the project's evidential terms ('well attested', 'our sources cannot firmly show', a view 'contested, as is whether it was his own'), which leans on a later historian's vantage."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the Logos as the one center, the line between what the apostles delivered and open ground, internal dissent, and the two channels of formation."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "That line also weakened in our later years. After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "source_words": "The community remembered a line of teachers - Pantaenus, Clement, Origen, on to Didymus",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.catechetical-school (informational sense) carries the teaching line on to Didymus (years to 398); no source passage in the pack shows the line weakening."
+  },
+  {
+   "answer_words": "They also drew one careful line: what the apostles delivered plainly stood fixed, and everything else was open ground for questions.",
+   "source_words": "Origen's rule was blunter still. What the apostles delivered plainly is fixed.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.doubt attributes this rule to Origen (De Principiis preface); the reply gives it to 'the teachers' as a group."
+  },
+  {
+   "answer_words": "The school side is well attested in our record.",
+   "source_words": "the school side well attested and the community side thin",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This echoes the project's own wording in alx.gravity.learning-community-tension (use_note.means), and it sits awkwardly beside the reply's own statement that a formal school cannot be firmly shown; it is a historian's evidential framing, not the world's voice."
+  }
+ ]
+}

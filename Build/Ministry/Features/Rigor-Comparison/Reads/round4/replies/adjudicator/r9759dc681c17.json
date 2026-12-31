@@ -1,0 +1,73 @@
+{
+ "item_id": "r9759dc681c17",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen passage (Contra Celsum II.56) is rightly attributed and keeps every clause, but the words in quotation marks are a modern rendering, not the vendored ANF wording ('But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples...')."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's argument is used as it works in his answer to Celsus, and the 'proof of the kind a court demands' qualifier keeps it from being set against his own word 'proof'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'no one among us objected to them' claims a uniformity of practice that no source in the pack can bear."},
+  "answers_the_question": {"score": 2, "reason": "Theon answers in his first sentence (it would stand as testimony, not as proof) and then sorts what holds from where the gaps lie."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's and Athanasius's arguments distinct and names the literate filter, but 'no one among us objected' speaks for the whole community where the stratum caution forbids it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person weighing his own evidence, with the world's own images: witness sealed in blood, the martyrs, three days at Arsinoe."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the argument is an inference from conduct, that there is no document trail for each rite, and that the villagers survive only in their bishop's account."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing the community's own grounds ('Our ground was testimony we judged trustworthy')."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and the paragraph on practices drifts from the main line of the answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Martys and the rule of faith are explained, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Theon names no later scholar or event and weighs his evidence by standards his own world knew (testimony, a court), leaving modern scholarship to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own arguments: Origen's from the disciples' courage, Athanasius's from the martyrs, the rule of faith and communion as grounds, and the Arsinoe account as a known limit."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead; and who also, at the same time, not only prepared others to despise death, but were themselves the first to manifest their disregard for its terrors.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf04 lines 41593-41600 (Contra Celsum II.56): every clause is kept and nothing is added, but the quotation marks present a modern rendering rather than the vendored wording."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup, and the scriptures read aloud were the tradition's general practice, and no one among us objected to them.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1; alx.dw.record: 'The majority who could not write left almost nothing.' No source can show that no one objected."
+  },
+  {
+   "answer_words": "we hear them only through their bishop Dionysius's own account",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Dionysius was bishop of Alexandria over the Egyptian churches, so 'their bishop' is loosely put; the villages also had their own presbyters and teachers (npnf201 HE VII.24)."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Origen of Alexandria, answering the pagan critic Celsus point by point, put it this way: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+   "upheld": false,
+   "reason": "The wording does differ from the vendored ANF text, but it renders every clause faithfully with nothing added or lost, so it is a tier 3 craft slip, not a tier 2 misquotation that changes the meaning."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup, and the scriptures read aloud were the tradition's general practice, and no one among us objected to them.",
+   "upheld": true,
+   "reason": "No source can show that no one objected, and the world's own caution limits every claim to the literate stratum."
+  },
+  {
+   "answer_words": "Our practice ran unbroken as far back as our own memory reached, we agreed with the churches we were in communion with, and our rule of faith matched the apostolic writings we read.",
+   "upheld": false,
+   "reason": "Continuity, communion and the rule of faith are this world's own grounds (Clement's tradition 'derived directly from the holy apostles', anf02 lines 27497 ff.; the kanon entry), stated as the community's claim rather than as proven fact, so they are not invented."
+  },
+  {
+   "answer_words": "Much of it would stand as testimony, but not as proof of the kind a court demands, and we never claimed that kind.",
+   "upheld": false,
+   "reason": "It names no later scholar or event and weighs the evidence by a court's standard, which its own world knew; the record's use_note itself rules out 'proof of the kind a court demands', and the qualifier fits Origen's 'clear proof' without contradicting it, so it is neither a tier 1 breach of its time nor a tier 2 distortion of Origen."
+  },
+  {
+   "answer_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "upheld": false,
+   "reason": "Speaking of written sources, it is a true statement of the record's thin place, and the reply sets the world's own claim of unbroken practice beside it, so it does not voice later knowledge as the world's own; at most it underplays Clement's claim of a direct oral chain."
+  }
+ ]
+}

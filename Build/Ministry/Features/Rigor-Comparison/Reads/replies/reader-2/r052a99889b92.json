@@ -1,0 +1,77 @@
+{
+ "item_id": "r052a99889b92",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Origen rendering follows the Latin-derived English of De Principiis preface 2 clause by clause, and the Arsinoe details (village presbyters, three days, Coracion convinced) match Eusebius HE VII.24.6-9."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's rule is used as the boundary he sets before inquiry, and Dionysius's conference is told as his own report quoted by Eusebius, which is how it works in its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mostly careful, but the post-Nicene claim that the bishop of Alexandria enforced the confession 'through exile' rests only on a project record and overstates a bishop's own powers, since exile was an imperial instrument."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both halves directly: who decided (teachers, bishop, council) in the first sentence, and what evidence shows it, case by case."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Origen's rule, Dionysius's report, Eusebius's selection and Athanasius's partisan witness distinct, and notes that Demetrius's ruling was about office, not doctrine."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person reasoning through the evidence, with concrete scenes such as the three days at Arsinoe."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly states that the Arsinoe account is one-sided, that Nepos's book is lost, that the Demetrius details rest on Eusebius, and that the words of the non-literate do not survive."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken as a member ('our years', 'our own leaders' writing') who weighs his own tradition's record from inside it."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized to a two-part question that asks for evidence; it stays direct, without padding."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly clear, but 'Nepos's reading of the promises' is not explained, so an ordinary reader would not know that it means an earthly thousand-year kingdom."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named (Nicaea, Athanasius, Eusebius) falls inside the world's years, and nothing is framed by today."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Origen's rule and the Arsinoe method in the tradition's own terms, but the Nicaea step is only named, without Athanasius's actual reasoning, and the teachers' phase has no case."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "after Nicaea the bishop of Alexandria enforced the council's confession across Egypt through exile, letters and synods",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Supported only by the project record alx.force.post-nicene-authority-shift, whose sources (Festal Letters, De Decretis) did not resolve in the pack; exile was imposed by emperors, often on the Alexandrian bishop himself, so attributing it to the bishop's enforcement is stronger than any passage shown."
+  },
+  {
+   "answer_words": "When village churches near Arsinoe followed Nepos's reading of the promises",
+   "source_words": "there would be a certain millennium of bodily luxury upon this earth",
+   "type": "other: term not explained",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24.1 (lines ~41290); the reply never tells the visitor what Nepos's reading was."
+  }
+ ]
+}

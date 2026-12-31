@@ -1,0 +1,101 @@
+{
+ "item_id": "r3f129e637c78",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (Origen answering Celsus, Clement's 'handed down' tag, Origen comparing copies) match the sources and record, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Contra Celsum and Clement's received tradition are used for what they are in their own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'were public from the start' and 'read aloud to anyone who came' are stated as fact without any passage that bears them, in a world whose teachers also deliberately veiled some teaching."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to weigh coerced testimony at all and turns to the world's own record, answering only a neighbouring question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names the literate stratum and the one-historian filter, keeping the teachers' views distinct from the whole community's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but stiff and defensive, close to a recited record of source criticism rather than a person's speech."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the thin places of its record plainly without inventing doubt."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it describes the record from outside, as a historian assessing what 'survives' and what 'reaches us'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little indirect: three paragraphs on its own sources in answer to a question about an outside source."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it; names like Celsus are given a gloss."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It speaks of its books as things that 'survive' and of its teacher's works that 'reach us only in translations by men with a stake in the outcome', knowledge of a later transmission history (Rufinus's Latin, c. 398) beyond the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the teachers' critical habits but none of their own reasoning about false or forced testimony, which Origen's preface on false witnesses in the pack would have supplied."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "some of our greatest teacher's works reach us only in translations by men with a stake in the outcome",
+   "source_words": "Translated from Latin of Rufinus.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "anf04 De Principiis III.1 heading (line ~27830); Rufinus's translations date to c. 398, after the record's years (180-264) and the world's horizon; alx.core.alexandria caution 4 'Stay inside our own years'."
+  },
+  {
+   "answer_words": "It stands on our own books, which survive, are public, and were public from the start.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'which survive' speaks from the later vantage of what outlasted the world; the reply also asserts 'public from the start' with no supporting passage (record alx.dw.record only)."
+  },
+  {
+   "answer_words": "Every surviving source was written by the literate, Greek-educated few",
+   "source_words": "Every surviving source is literate, Greek and educated.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1: the project's own outside-historian wording placed in the Representative's mouth."
+  },
+  {
+   "answer_words": "The scriptures were read aloud to anyone who came",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage attests open reading to all comers; only record alx.dw.record asserts it."
+  },
+  {
+   "answer_words": "No record like that stands among ours, so I cannot weigh it for you.",
+   "source_words": "When false witnesses testified against our Lord and Saviour Jesus Christ, He remained silent",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum praef. 1 (anf04 35870ff) shows the world did reason about false and hostile testimony; the reply declines the question instead."
+  }
+ ]
+}

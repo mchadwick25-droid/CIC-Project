@@ -1,0 +1,12 @@
+source_file: trubar_primus-trubers-briefe-deu_elze1897.txt
+assignments:
+- row_id: trubar_primus-trubers-briefe-deu_elze1897--trubers-briefe
+  work: 'Theodor Elze (ed.), Primus Trubers Briefe mit den dazu gehörigen Schriftstücken (Tübingen: Litterarischer Verein in Stuttgart, 1897)'
+  author: trubar
+  locus: 'whole volume; contents list at file line 276; letter 1 at file line 1322; letter 2 at file line 1514; Truber''s register of his Windish books to 1560 at file line 3025; letter 18 at file line 5929; name index at file line 27045. A host line number minus 80 gives this file''s line number.'
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Slovene Lutheran reformer''s own letters, in German with some Latin, ready to quote once each wording is checked against the page image. The volume also prints replies and papers by others, and Elze has modernised the spelling of scribal copies, so only the autograph letters keep Truber''s own spelling. No Slovene entry exists on the tree. Held ahead of S-115.'
+  language: deu

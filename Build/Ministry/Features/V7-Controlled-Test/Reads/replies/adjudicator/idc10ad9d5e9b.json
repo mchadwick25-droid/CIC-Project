@@ -1,0 +1,113 @@
+{
+ "item_id": "idc10ad9d5e9b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, and the Clement illumination material and the post-baptismal Paedagogus are right, but the baptismal formula, the first coming to the table and a flat 'years, not weeks' are not in the cited sources."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's Contra Celsum III.51 is reversed and softened: there the community tests the would-be hearers and screens out the infamous, but the answer has the hearer do the testing and says the watching was 'not to catch them out'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "A pre-baptismal curriculum that includes household order, and a 'teaching, then purification, then the light' sequence, are stated as fact where the cited sources do not establish them for the catechumenate."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers step by step, as asked, from the first turning to the water and the table."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The closing paragraph keeps the literate school's road apart from the non-literate majority, as the learning-community tension record requires."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a guide walking the visitor down 'the road to the water', with the world's own water, table and light imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit at the end is named well, but the reconstructed sequence before it is given as settled, and 'often years long' is hardened into 'years, not weeks'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within throughout, as one who knows the road and what it meant."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a request for a step-by-step account."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Pistis, catechesis, the rule of faith, photismos and the Paedagogus are each explained when they first appear."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "They were accepted as a hearer - someone listening at the edge, testing whether this life was one they could walk.",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree; confidence follows the second reader). Origen, Contra Celsum III.51, anf04 lines 44833-44868. In the source the community tests the candidate and teaches them privately before admitting them as hearers. The answer reverses this: the hearer is admitted first and does the testing."
+  },
+  {
+   "answer_words": "All through this, their life was watched. Not to catch them out, but because formation showed itself in conduct.",
+   "source_words": "there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them, in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree; confidence follows the second reader). Origen, Contra Celsum III.51, anf04 lines 44833-44868. The stated purpose of the inquiry is partly to screen people out, so 'not to catch them out' contradicts the source."
+  },
+  {
+   "answer_words": "They learned how to live - how to love, how to give, how their household should be ordered.",
+   "source_words": "not_for: \"treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ruled at tier 2 (first reader tier 2 on the whole curriculum list, second reader tier 3 on this sentence). alx.term.katechesis use_note.not_for and senses.evidential. In this world's records, instruction on household order comes from the Paedagogus (alx.term.oikos cites Paed. II-III), which addresses the baptized. Contra Celsum III.51 speaks only of private instruction and testing of lives. The answer places post-baptismal teaching inside pre-baptismal catechesis, which the not_for names, and later contradicts itself by saying the Paedagogus was for the baptized. The two sentences before this one (Scripture read in the assembly, the rule of faith) draw on alx.dw.apostolic's account of general practice and are a mild, unmarked reconstruction, not a separate error."
+  },
+  {
+   "answer_words": "It was long - years, not weeks - and it asked for a changed life, not only new opinions.",
+   "source_words": "The staged instruction of those coming to baptism - often years long, with teaching, testing, prayer, and a changed life expected before the water.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled at tier 3 (first reader tier 3, second reader tier 2). alx.term.katechesis senses.informational says 'often years long'. Contra Celsum III.51 (anf04 lines 44833-44868) gives no length. The answer drops 'often' and hardens a typical length into a rule. That is a slight overstatement of a record claim, not a misleading claim the record cannot bear."
+  },
+  {
+   "answer_words": "The steps were real: teaching, then purification, then the light given at baptism.",
+   "source_words": "the purification-illumination-union progression in the school tradition (Stromateis) / not_for: \"presenting Origen's contemplative-ascent mechanism as ecology-wide\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruled at tier 3 (first reader tier 2, unsure; the second reader did not log it). alx.gravity.soul-transformation manifestations and use_note. The five-stage scheme is the school's lifelong formation, not a pre-baptismal timetable. But the mapping is partly supported: Contra Celsum III.51 speaks of beginners who 'have not yet obtained the mark of complete purification', and Paedagogus I.6 (anf02 lines 19262ff.) names the baptismal washing 'illumination'. The overreach is mild."
+  },
+  {
+   "answer_words": "They went down into the water in the name of the Father and of the Son and of the Holy Spirit, and they came up changed.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers agree). Clement, Paedagogus I.6, anf02 lines 19262-20137. No cited record or passage gives the baptismal formula or describes going down into the water. The detail is probable but has no source in this world's cited record."
+  },
+  {
+   "answer_words": "After baptism they joined the community at the table for the first time. The same bread, the same cup, was set before them.",
+   "source_words": "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld (both readers agree). alx.gravity.learning-community-tension manifestations names baptism and the Eucharist but does not order them, and no cited alx passage says the newly baptized first came to the table then. It is historically likely, but it is not sourced here."
+  },
+  {
+   "answer_words": "It was not agreeing with a list yet; it was wanting to.",
+   "source_words": "Not agreeing with a list of claims, but the soul's first real turn toward God.",
+   "type": "other: unclear wording that reads against the record",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the first reader, with confidence raised from unsure. alx.term.pistis plain_meaning and false_friend ('intellectual assent to a list of doctrines'). With 'yet', the sentence reads as though pistis were the wish to agree with a list, and agreement the later stage. That is close to the false friend the record warns against."
+  }
+ ]
+}

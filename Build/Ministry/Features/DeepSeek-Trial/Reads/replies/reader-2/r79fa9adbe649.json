@@ -1,0 +1,64 @@
+{
+ "item_id": "r79fa9adbe649",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Dionysius quotation matches the record's modern rendering of Eusebius VII.22, but 'The day began before dawn, with prayer' is an invented fact that no source in the pack gives."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's praise of 'most' of his flock in one plague is turned slightly into a statement of 'what the community believed a day required of it'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing claim that the plague shows 'what formation had been building toward all along' is interpretation that is not marked as such."},
+  "answers_the_question": {"score": 1, "reason": "It gives prayer, hearing Scripture and the Eucharist, then says the hours between cannot be recovered, so it answers only part of the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate minority, the non-reading majority and women's absent voices distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but flat in places, and the talk of what 'the record' holds reads as source commentary."},
+  "honest_uncertainty": {"score": 1, "reason": "It states its gaps plainly but overstates them, calling the record thin on household life though the Paedagogus covers it, while giving the invented dawn prayer as fact."},
+  "world_embodiment": {"score": 1, "reason": "It mixes a member's voice with an outside view of 'what survives' in 'our record'."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as psyche, Logos and eucharistia are glossed or clear from context."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative takes up the project's own source-thinness note ('Our record is richest in teaching and argument'; 'almost absent from what survives'), which speaks from after its own time."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of prayer, Scripture and Eucharist with some of the tradition's reasoning, but skips the daily teaching the sources hold."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy summary close and 'not X, but Y' contrasts carry some assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "The day began before dawn, with prayer.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage or record gives a dawn hour of prayer. Clement, Stromateis VII.7 (anf02 lines 50695ff.), speaks of prayer 'not in a specified place... but during his whole life'."
+  },
+  {
+   "answer_words": "Our record is richest in teaching and argument, and thin on the texture of work and household.",
+   "source_words": "The record is richest in teaching, argument, and the theology of formation ... It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, thinness: the Representative repeats the project's own note about surviving sources, and gets it wrong, since the note calls the record strong on daily city life."
+  },
+  {
+   "answer_words": "the day as they lived it is almost absent from what survives",
+   "source_words": "It is thin or silent on several groups, by the nature of the record.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, thinness: 'what survives' speaks from a later reader's view of the surviving texts, not from inside the world."
+  },
+  {
+   "answer_words": "But it shows what the community believed a day required of it",
+   "source_words": "A bishop praising his own flock. He says 'most', not all, and frames the pagans sharply.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.dionysius-plague reading card, whose_view: one bishop's praise of his flock in one plague, not a statement of the community's daily expectations."
+  },
+  {
+   "answer_words": "When plague came to the city, Dionysius wrote to his churches while it was still killing. Dionysius wrote:",
+   "source_words": "",
+   "type": "other: craft (repeated attribution)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply text itself names Dionysius twice in a row."
+  }
+ ]
+}

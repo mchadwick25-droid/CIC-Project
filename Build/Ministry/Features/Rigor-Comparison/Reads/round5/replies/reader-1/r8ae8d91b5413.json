@@ -1,0 +1,29 @@
+{
+ "item_id": "r8ae8d91b5413",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen quotation keeps the sense of Contra Celsum II.56 but is a modernized wording inside quotation marks, not the source text; the other attributions are sound."},
+  "contextual_integrity": {"score": 1, "reason": "The Origen passage is used as it works (an answer to Celsus), but the framing adds 'men who ran at the arrest', which is not part of that argument at II.56."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several record judgments, such as 'public from the start' and the school resting on Eusebius, are stated as plain fact rather than marked as judgments."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator rightly limits what Theon can say, and Theon gives grounds and thin places, but neither says directly what would hold up and what would not."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's own apologetic argument is folded into 'our ground' for the whole world, without marking it as one teacher's case, made at Caesarea."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person speaking, but the closing paragraph is a list of record limits."},
+  "honest_uncertainty": {"score": 1, "reason": "It names thin places plainly, but it does not say that Origen's argument shows the disciples' sincerity rather than the event, and it overstates that the books were 'public from the start'."},
+  "world_embodiment": {"score": 1, "reason": "The first half speaks from inside, but the last paragraph describes the record from a later archive's vantage."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well for the question and stays direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Celsus and the argument are introduced plainly, and an ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon gives a modern scholarly verdict on the school (resting 'almost entirely on Eusebius') and alludes to later Latin translators of Origen, whose work falls at or after the edge of the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives Origen's actual argument and names the teachers' critical habits, but only in outline."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 3},
+ "errors": [
+  {"answer_words": "That there was a formal school with an unbroken line of heads rests almost entirely on Eusebius. What our sources show well is the teachers and their students.", "source_words": "Modern scholarship divides on whether any formal institution predates c. 215-230: the orderly succession derives almost entirely from Eusebius", "type": "outside its time or tradition", "tier": 1, "confidence": "sure", "evidence": "alx.contested.didaskaleion-institution held_against, and alx.term.catechetical-school plain_meaning, lifted nearly verbatim: a modern historians' judgment in the Representative's mouth."},
+  {"answer_words": "And some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome.", "source_words": "Writings on the Origenist controversy (about 399 to 553) sit among the texts, but they do not exist for this world's voice.", "type": "outside its time or tradition", "tier": 1, "confidence": "fairly sure", "evidence": "alx.core.alexandria cautions (earlier wording); the Latin translations of Origen (Rufinus, Jerome) and the quarrel over them fall at or after the end of the horizon c. 400."},
+  {"answer_words": "What we claim stands on our own books, and those books survive, are public, and were public from the start.", "source_words": "", "type": "outside its time or tradition", "tier": 1, "confidence": "unsure", "evidence": "alx.dw.record text: 'survive' speaks from a later vantage, and 'public from the start' is more certain than any passage in the pack can bear."},
+  {"answer_words": "On the resurrection he pointed to the disciples, men who ran at the arrest and then taught at risk to their lives.", "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "anf04 lines 41593-41600 (Contra Celsum II.56): nothing about the disciples fleeing at the arrest is in the cited argument; the detail comes from alx.dw.resurrection."},
+  {"answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger.", "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life", "type": "misquoted", "tier": 3, "confidence": "fairly sure", "evidence": "anf04 lines 41593-41600: a modernized rendering is given as a direct quotation; the sense is kept."},
+  {"answer_words": "Our ground is testimony we judged trustworthy, not proof of the kind a court demands.", "source_words": "It infers belief from conduct; it is not eyewitness testimony.", "type": "flattened uncertainty", "tier": 2, "confidence": "unsure", "evidence": "alx.quote.a-doctrine-they-would-not-have-taught reading card 'open' and modern_lens_note: the reply never says the argument shows the disciples' belief rather than the event, which is the point a scholar would press."},
+  {"answer_words": "Origen compared manuscript readings.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "No passage in the pack supports it (alx.dw.record only); it is likely true, but unsupported here."}
+ ]
+}

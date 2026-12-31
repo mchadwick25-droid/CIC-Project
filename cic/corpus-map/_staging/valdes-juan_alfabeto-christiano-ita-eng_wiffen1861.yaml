@@ -1,0 +1,12 @@
+source_file: valdes-juan_alfabeto-christiano-ita-eng_wiffen1861.txt
+assignments:
+- row_id: valdes-juan_alfabeto-christiano-ita-eng_wiffen1861--valdes-alfabeto-christiano-english-by-wiffen
+  work: Valdés, Alfabeto christiano, English by Wiffen
+  author: valdes-juan
+  locus: the dialogue from file line 2986
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Valdés's dialogue with Giulia Gonzaga (Naples, 1536; printed 1546), in Wiffen's English. Held
+    for S-52.

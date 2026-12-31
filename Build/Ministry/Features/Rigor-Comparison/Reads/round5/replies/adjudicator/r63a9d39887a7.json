@@ -1,0 +1,42 @@
+{
+ "item_id": "r63a9d39887a7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The plague details match Eusebius VII.22 (npnf201 lines 41084-41127): Dionysius writing to his churches during the pestilence, 'The most of our brethren', many dying, and no one named."},
+  "contextual_integrity": {"score": 2, "reason": "The plague letter is used as what it is, a bishop's report to his own flock, and the reply names that slant."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the letter bears, and its comparison of an insider's pull with forced testimony is offered as a principle, not as a fact about any text."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that no such outside record is among its own, then gives the principle the visitor is after: every source carries the pull of how it was obtained."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the bishop's view as his own and separates the school's voice from the community's thin one."},
+  "natural_and_engaging": {"score": 1, "reason": "The insider-and-prisoner comparison is apt, but the rest is flat source commentary with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what cannot be shown and does not invent a source to weigh."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but much of it is a historian's source criticism ('thin in our sources', 'well attested') rather than the world's own habits of weighing testimony."},
+  "conversational_quality": {"score": 2, "reason": "It is short and fitted to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying what the sickness was 'cannot be recovered' takes a later historian's standpoint on a plague the speaker's own church lived through."},
+  "depth_score": {"score": 1, "reason": "It stays at the level of method and leaves out the world's own ways of weighing testimony, such as Dionysius judging the Apocalypse by its style."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "how many died, or what the sickness was, cannot be recovered.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.plague-nursing absent_detail ('the disease's identity, are not recoverable') is a modern historian's position; a member of the church that nursed the sick would not call the sickness unrecoverable."
+  },
+  {
+   "answer_words": "What we can tell you is how our own account of ourselves is built, and where it needs care.",
+   "source_words": "But I could not venture to reject the book, as many brethren hold it in high esteem.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.quote.dionysius-too-high-for-me-to-grasp (Eusebius VII.25): the world's own practice of weighing disputed testimony is not used."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "how many died, or what the sickness was, cannot be recovered.", "upheld": true, "reason": "Calling the disease's identity unrecoverable is the later historian's view in the project record, not something a member of the church that lived through it would say."},
+  {"answer_words": "The teaching of the few in the school is well attested, while the worshipping community as a whole is thin in our sources and hard to see from its own side.", "upheld": false, "reason": "A member within the world's years could observe that ordinary believers left few writings; 'well attested' is plain English, not the project's own terms, and it reports no knowledge from after the world's time."}
+ ]
+}

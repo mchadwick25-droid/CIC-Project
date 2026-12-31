@@ -1,0 +1,93 @@
+{
+ "item_id": "rac82da6fdb12",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The 1 Clement 32-33 paraphrase, the Polycarp line from Philippians 1 and the Didache 1.1-2 rendering all match their passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The justification passages are used fairly, but they answer a different question (faith and works), so they stand in loosely for an answer about guilt at birth."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It declines to overclaim, but 'not something I can show you our writers teaching, either way' understates what a writer in the world, Justin, says about birth and sin."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a 'cannot say' up front and then spends most of the reply on faith and works, which the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teaching for newcomers opened with a choice' makes the Didache's opening the world's general practice, which the quote record's not_for forbids."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads clearly, but it leans on citations and a disclaimer and has little of the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Its caution is sincere, but it hedges into 'cannot show you' where Justin does speak to how we are born."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks of 'our writers' as texts to be cited and ends with a manuscript note from outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat long and drifts from the question into faith and works."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and First Clement, Polycarp and the Didache are named in an understandable way."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'That manual survives mostly through one copy, found centuries after it was written' tells of the Didache's later manuscript history and rediscovery, outside the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It quotes real texts, but on the question asked it gives no reasoning from the tradition, though Justin's account of birth 'without our own knowledge or choice' was available."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "That manual survives mostly through one copy, found centuries after it was written, so how far its teaching reached we cannot say.",
+   "source_words": "Our teaching manual comes from one community alone, and we cannot say how far it reached.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.scholarly-standing: the current wording removed the manuscript-survival claim that the earlier wording held. The manuscript history and rediscovery lie after the world's window."
+  },
+  {
+   "answer_words": "Whether a person comes into [question wording withheld] is not something I can show you our writers teaching, either way.",
+   "source_words": "Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology ch. LXI, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16255-16260. A writer in the world speaks directly to birth, habit and the sins washed away, so the reply retreats where a source speaks."
+  },
+  {
+   "answer_words": "Our teaching for newcomers opened with a choice laid before each person.",
+   "source_words": "a claim that every household in this world taught newcomers this way",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death, use_note not_for. The Didache comes from one community."
+  },
+  {
+   "answer_words": "What they did write about is how a person is made right with God, and how a person is to live.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The two middle paragraphs answer a faith-and-works question the visitor did not ask."
+  }
+ ]
+}

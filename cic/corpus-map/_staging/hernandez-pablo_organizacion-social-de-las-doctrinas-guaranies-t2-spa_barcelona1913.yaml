@@ -1,0 +1,14 @@
+source_file: hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913.txt
+assignments:
+- row_id: hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913--san-luis-memorial-1768-spanish
+  work: 'Organización social de las doctrinas guaraníes, tomo II (Barcelona, 1913), doc. 64: the San Luis memorial
+    of 1768 in Spanish'
+  author: hernandez-pablo
+  locus: doc. 64, file lines 35759 to 35829 (host lines 35747-35817)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: A Spanish translation, printed in 1913, of the Guaraní cabildo's memorial of 1768 (the Guaraní is in
+    Parish 1839, appendix no. 5); a cross-check for our rendering of the Guaraní, not the original. OCR good.
+  language: spa

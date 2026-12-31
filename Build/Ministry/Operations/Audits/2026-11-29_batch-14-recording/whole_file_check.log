@@ -1,0 +1,24 @@
+== anatolian-church-third-century
+silences>=1.5s above listed (none if blank)
+[Parsed_astats_0 @ 0x559028b79cc0] Peak count: 2.000000
+[Parsed_astats_0 @ 0x559028b79cc0] Abs Peak count: 1.000000
+[Parsed_astats_0 @ 0x559028b79cc0] Number of samples: 11952128
+    I:         -23.5 LUFS
+    LRA:         2.0 LU
+    Peak:       -4.1 dBFS
+== antiochene-church-third-century
+silences>=1.5s above listed (none if blank)
+[Parsed_astats_0 @ 0x55c23d100cc0] Peak count: 2.000000
+[Parsed_astats_0 @ 0x55c23d100cc0] Abs Peak count: 1.000000
+[Parsed_astats_0 @ 0x55c23d100cc0] Number of samples: 10055680
+    I:         -23.5 LUFS
+    LRA:         1.9 LU
+    Peak:       -3.6 dBFS
+== methodius-of-olympus
+silences>=1.5s above listed (none if blank)
+[Parsed_astats_0 @ 0x55ec54e11780] Peak count: 2.000000
+[Parsed_astats_0 @ 0x55ec54e11780] Abs Peak count: 1.000000
+[Parsed_astats_0 @ 0x55ec54e11780] Number of samples: 9244672
+    I:         -23.5 LUFS
+    LRA:         1.7 LU
+    Peak:       -2.4 dBFS

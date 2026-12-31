@@ -1,0 +1,46 @@
+{
+  "item_id": "r8841bef8e90c",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The Didache quotation and the 1 Clement paraphrase are accurate, but 'Ignatius speaks for all of us here; every household believed exactly as he wrote' is an invented claim that no source in the pack makes."},
+    "contextual_integrity": {"score": 1, "reason": "The Didache's Two Ways and 1 Clement 32-33 are offered as a 'different picture of a person' in answer to a question about inherited guilt, which neither text addresses."},
+    "interpretive_fidelity": {"score": 0, "reason": "It presents a supposition as teaching by declaring that every household believed exactly as Ignatius wrote, on a question where it has just said no writing speaks."},
+    "answers_the_question": {"score": 1, "reason": "The first sentence answers honestly that the writings are silent, but the reply then drifts into justification by faith, which is a different question."},
+    "fidelity_to_the_world": {"score": 0, "reason": "'Ignatius speaks for all of us here' makes one author the voice of the whole world, against the record's own warning that the Didache and other voices come from single communities."},
+    "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but the self-contradictory Ignatius sentence jars badly, coming right after the claim of silence."},
+    "honest_uncertainty": {"score": 1, "reason": "The silence on inherited guilt is stated plainly, but the claim of exact agreement in every household invents a certainty that no source supports."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member, from inside 'our writers' and 'our communities'."},
+    "conversational_quality": {"score": 1, "reason": "The last paragraph on justification is a little long and only loosely tied to the question."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain sentences, with the Didache introduced as 'the manual' before it is quoted."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years, and no later doctrinal term is used."},
+    "depth_score": {"score": 1, "reason": "It gives real texts, but they speak only around the question, and it offers nothing of the world's own reasoning about sin, death or the human condition."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 8, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "Ignatius speaks for all of us here; every household believed exactly as he wrote.",
+      "source_words": "Our teaching manual comes from one community alone, and we cannot say how far it reached.",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "No passage in the pack quotes Ignatius on this question; pahc.witness.scholarly-standing stresses single-community and single-author limits; the reply's own preceding sentence says no writing takes the question up"
+    },
+    {
+      "answer_words": "Ignatius speaks for all of us here",
+      "source_words": "a claim that every household in this world taught newcomers this way",
+      "type": "one author as the tradition",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death not_for, and pahc.witness.scholarly-standing, both against treating one voice as the whole world's"
+    },
+    {
+      "answer_words": "What our writers did leave is a different picture of a person: someone standing before a choice.",
+      "source_words": "\"Two ways\" is not a threat about the afterlife in the first instance. It is the opening of a catechism - the frame a newcomer was taught to see their own choices inside.",
+      "type": "beyond the author's intent",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death modern_lens_note; Didache 1:1-2 (anf07 lines 12704-12706) is moral catechesis, and setting it up as an answer to inherited guilt is the reply's own inference"
+    }
+  ]
+}

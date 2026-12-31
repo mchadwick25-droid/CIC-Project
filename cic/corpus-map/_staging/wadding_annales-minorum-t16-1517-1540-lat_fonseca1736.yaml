@@ -1,0 +1,14 @@
+source_file: wadding_annales-minorum-t16-1517-1540-lat_fonseca1736.txt
+assignments:
+- row_id: wadding_annales-minorum-t16-1517-1540-lat_fonseca1736--wadding-annales-minorum-tome-xvi-1517-1540
+  work: Wadding, Annales Minorum, tome XVI (1517-1540)
+  author: wadding
+  locus: the bull Ite vos, file lines 3714-4175; the Capuchins from 17483
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Franciscan annals of Luke Wadding for 1517-1540, with Leo X's bull of 1517 dividing Observants
+    and Conventuals and the first Capuchins, in Latin. Primary for the order's record; OCR fair. Held
+    for S-06.
+  language: lat

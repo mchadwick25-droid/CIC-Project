@@ -1,0 +1,85 @@
+{
+ "item_id": "rf98e90f58893",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Palladius details (four meetings over ten years, blind from four, never learned to read, interpreted Scripture word by word) match Lausiac History IV, and the prayer and fasting glosses match the records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "It uses Didymus carefully, noting he was a city teacher and not a farmer, and that Palladius records nothing of his inner life."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks clearly what is the teachers' account and what the record cannot say about a farmer."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that the requested inner experience cannot be told, then gives what the sources do support."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The definition of prayer comes from Clement alone, yet it is given as what 'our teachers' said."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is honest and humane, not defensive, and it uses the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It refuses to invent, states the stratum limit plainly, and does not retreat into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who knows the edges of his own record."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fitting length for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It cites what 'Palladius tells us', which leans on a book written about 419-420, after the world's c. 400 horizon, though the meetings themselves fall within it."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's two channels of formation, its own account of prayer and fasting, and a concrete witness to formation without reading."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 10,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Our teachers described prayer as converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "source_words": "so this claim rests on Clement alone.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.prayer senses.evidential (Stromateis VII.7, 12); the plural 'our teachers' widens a claim the record grounds only in Clement."
+  },
+  {
+   "answer_words": "Palladius met Didymus four times over ten years ... Palladius tells us nothing of his inner life or his hours.",
+   "source_words": "Palladius, a Galatian visitor writing about 419-420, recalls the blind teacher Didymus.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.story.didymus-meeting reading_card setting; the core record's horizon is c. 150-400 CE, so knowing the contents of Palladius's book leans past the world's years (the record's own use years, 380-398, cover only the meetings)."
+  },
+  {
+   "answer_words": "Still, our record shows a man formed in the Scriptures by hearing alone.",
+   "source_words": "(This was not necessary) for he had nature's teacher ----his own conscience----strongly developed.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Palladius, Lausiac History IV, palladius_lausiac-history_clarke1918.txt line 211; Palladius names conscience, not hearing; hearing comes from Socrates HE IV.25 (also later than the horizon)."
+  }
+ ]
+}

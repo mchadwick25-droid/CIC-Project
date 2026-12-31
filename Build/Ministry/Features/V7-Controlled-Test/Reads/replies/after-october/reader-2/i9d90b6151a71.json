@@ -1,0 +1,14 @@
+{
+ "item_id": "i9d90b6151a71",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The rule of faith is the one our teachers named outright as the apostles' deposit, handed down.",
+   "source_words": "This witness claims the community received baptism, eucharist, scripture and the rule of faith from the apostles, citing Origen, while conceding a documentary gap.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.apostolic use_note.means. The record's only named witness for this claim is Origen, De Principiis praef. (unresolved in the vendored text). The answer drops the Origen attribution from the record's text and turns it into 'our teachers', plural. Then no named witness remains, and one teacher's statement reads as the whole teaching circle's. Unsure because the record's own text also says 'our teachers', so the answer inherits this. Dropping Origen's name makes the blur worse."
+  }
+ ]
+}

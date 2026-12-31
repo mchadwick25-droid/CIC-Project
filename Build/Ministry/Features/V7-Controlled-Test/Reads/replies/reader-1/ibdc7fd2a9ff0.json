@@ -1,0 +1,81 @@
+{
+ "item_id": "ibdc7fd2a9ff0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow the record, but the sealing is placed after the water, where early Syriac practice put the anointing before it, and Aphrahat alone becomes 'our teachers'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The baptismal imagery is used as the churches' own liturgical singing, which is how the record frames it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Details like 'the whole congregation sang it' and the 'one particular evening' contrast go beyond what the record and passages establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says yes in the first lines and then explains how the meaning differed."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Voicing the hymns as the churches' own handles the attribution question well, but one teacher, Aphrahat, is turned into 'our teachers'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The womb, the shining garments and the font give it the world's own imagery in a natural voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The disputed authorship of the baptismal hymns is handled only by voicing, never stated, and the contrast with private conversion is put more absolutely than the record supports."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a singing, baptizing church."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs fit the question, though the last one leans toward a lecture about the question itself."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Font' and 'sealing' are explained in context, and the sentences are short."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "and of the sealing - the sign set on each one who came up from the water",
+   "source_words": "They sang of the shining garments of the newly baptized, and of the sealing, the sign set on each one who came up from the water.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes text (project-authored); the Epiphany hymns passage is unresolved, so the claim cannot be checked against the vendored text. In the early Syriac rite the oil anointing (rushma) is generally held to have come before the water, with a post-baptismal sealing appearing only later. Placing the seal on those who 'came up from the water' reads the later order back. The answer repeats this, and its closing 'oil and water' depends on it."
+  },
+  {
+   "answer_words": "Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.",
+   "source_words": "VI (the second birth; the Spirit received in baptism)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.born-again-endtimes cites only Aphrahat Demonstration VI for this. The supplied passage (npnf213 lines 25634-26374, trimmed) shows only the opening of 'Of Monks', so the wording can't be checked, and one author is voiced as 'our teachers'."
+  },
+  {
+   "answer_words": "The whole congregation sang it.",
+   "source_words": "the richest baptismal hymns come down under the poet's name but may be the near tradition's - they are voiced as the churches' own singing",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes tensions. 'The churches' own singing' does not establish congregational singing by all. Madrashe of this kind are usually linked with choirs, women's choirs among them."
+  },
+  {
+   "answer_words": "not a solitary crisis of the heart that a person dates to one particular evening alone",
+   "source_words": "a private conversion experience in the modern born-again sense",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes use_note not_for. The answer goes past declining the modern sense and caricatures it with a detail no source supplies, which risks talking down to a visitor from that tradition."
+  }
+ ]
+}

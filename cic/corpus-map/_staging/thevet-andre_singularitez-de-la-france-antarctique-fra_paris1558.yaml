@@ -1,0 +1,17 @@
+source_file: thevet-andre_singularitez-de-la-france-antarctique-fra_paris1558.txt
+assignments:
+- row_id: thevet-andre_singularitez-de-la-france-antarctique-fra_paris1558--les-singularitez-de-la-france-antarctique-1558
+  work: Les Singularitez de la France Antarctique (Paris, 1558, the record's year)
+  author: thevet-andre
+  locus: Villegagnon's undertaking (file lines 883-904); the island of Colligny and the river Ianaire,
+    Villegagnon's fort (file lines 4959-4962 and 5134-5142); Villegagnon and the native baptism and his
+    order on native women (file lines 6736-6740 and 7522-7574)
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: context
+  confidence: needs-ruling
+  note: A contemporary Catholic eyewitness (Thevet, a Franciscan who was at Guanabara Bay with Villegagnon),
+    writing before the Genevan quarrel was public; the opponent's account to set beside Lery. Primary
+    in its own language; the OCR misreads the name Villegagnon, so quotes are checked against the page
+    image.
+  language: fra

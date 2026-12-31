@@ -1,0 +1,70 @@
+{
+  "item_id": "r602a8c023adb",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Ephrem quotation is a fair modern rendering of On Our Lord 1 and the Sheol and prophecy details match, but the claim that there is no teaching on the Spirit is contradicted by the pack's own passages."},
+    "contextual_integrity": {"score": 2, "reason": "Ephrem's homily and the Nativity hymn are used in line with their own argument about the Son's two births and fulfilled prophecy."},
+    "interpretive_fidelity": {"score": 1, "reason": "'The Son did not come from some second power, then, but from his place with the one Maker' joins an anti-Marcion record to Ephrem's line, and no single source states it in those terms."},
+    "answers_the_question": {"score": 1, "reason": "It gives Christ's title and his tie to the Father, but it never says plainly that Jesus is God, which Aphrahat states outright, and it gives nothing on the Spirit."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It names Ephrem and Aphrahat as the speakers and marks Jacob's presence at Nicaea as the tradition's memory."},
+    "natural_and_engaging": {"score": 1, "reason": "The opening is vivid, but the meta line about 'records' and the Nicaea remark tacked on at the end make it stiff."},
+    "honest_uncertainty": {"score": 0, "reason": "It says the Spirit's place 'stays open' when the sources at hand speak of the Spirit, so a matter the sources address is hedged into nothing."},
+    "world_embodiment": {"score": 1, "reason": "It speaks mostly as a member, but 'the records I can draw on here' steps outside the world into the project's own apparatus."},
+    "conversational_quality": {"score": 1, "reason": "It is a reasonable length but goes off course, ending on Nicaea instead of the visitor's question about the Trinity."},
+    "general_user_accessibility": {"score": 1, "reason": "Sheol and Ihidaya are explained, but Marcion is named without saying who he was."},
+    "inside_time_and_tradition": {"score": 0, "reason": "'the records I can draw on here' uses the project's own framing, not anything the Representative's world would say."},
+    "depth_score": {"score": 0, "reason": "It leaves out the tradition's direct confession of Christ's divinity (Aphrahat: 'Jesus our Lord is God, the Son of God ... Light of light') and its teaching on the Spirit, and retreats into 'no teaching' where the sources do speak."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 13, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "On the Spirit's place beside the Father and the Son, the records I can draw on here give no teaching, so that stays open in what I tell you.",
+      "source_words": "This is He Who was begotten from the Godhead according to His nature, and from manhood not after His nature, and from baptism not after His custom; that we might be begotten from manhood according to our nature, and from Godhead not after our nature, and by the Spirit not",
+      "type": "flattened uncertainty",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "The pack's Ephrem On Our Lord 1-2 passage (npnf213 lines 22306ff); Nativity Hymn I in the pack: 'The type that the Holy Ghost figured to-day its meaning was [explained.]'; Aphrahat Dem. VI.10 (npnf213 lines 26054-26066): 'when He went to His Father, He sent to us His Spirit ... I and Father are one.'"
+    },
+    {
+      "answer_words": "the records I can draw on here",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "The Representative refers to the project's record apparatus, which is the project's own framing and not the world's voice (rubric measure 11: 'uses the project's own words')."
+    },
+    {
+      "answer_words": "To us Jesus is the Only-Begotten of God, and our own name for him is the Ihidaya, the Single One.",
+      "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light, Creator and Counsellor",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "Aphrahat Dem. XVII.2, in the pack (npnf213 lines 27096-27412). The question asks about divine status, but the reply never says that Jesus is God, although the pack's own source says so outright."
+    },
+    {
+      "answer_words": "The Son did not come from some second power, then, but from his place with the one Maker.",
+      "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Ephrem On Our Lord 1 (npnf213 lines 22306-22309) speaks of the Son leaving his dwelling with Deity, not of answering a 'second power'. The conclusion is stitched from the anti-Marcion record (syr.dw.god, whose Ephrem source is unresolved) and is given as teaching."
+    },
+    {
+      "answer_words": "so whoever lives undivided for God shares a name with Christ, and Aphrahat sets the two senses side by side",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "syr.term.ihidaya divergence_note: the deliberate double hearing is 'a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem'. The Aphrahat locus for it is unresolved in the pack."
+    },
+    {
+      "answer_words": "Our tradition does remember that Jacob, our bishop of Nisibis, sat among the bishops at the great council of Nicaea, though no document from that day confirms it.",
+      "source_words": "",
+      "type": "other: off-question aside",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.story.jacob-nicaea. The aside points toward a Nicene stance without stating what the world confessed, and it takes the place of the Trinitarian content the visitor asked for."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+ "item_id": "r77f3408e53dd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Teaching in the Two Ways, the fast of baptizer and baptized, living or running water, the baptized-only table and Hermas's old woman who is the Church all match Didache 1, 7 and 9 and Hermas Vision 2.4."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used for what it is: the Didache as instruction to a community, and Hermas as a reported vision."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks the steps as a manual's instruction and not as a recorded life, which is what the sources can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with the sequence (teaching, fasting, water) and walks through it step by step, as asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Didache's community, Hermas's Rome and the varied table distinct, and does not make one house's order universal."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Plain, rhythmic and concrete, with the world's own images of the water, the table and the old woman who is the Church."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly how far the manual reached and that no named person is recorded, though it slightly understates support from Justin's Rome."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken as 'among us', from inside the practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a step-by-step question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The Two Ways is glossed when first used, and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later framing or knowledge appears."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "A sound outline, but little of the content: nothing of what the Two Ways taught, no naming of Father, Son and Holy Spirit over the water, no pouring three times when water is lacking, and no step from Justin's Rome (brought to the assembled brethren for prayer and the kiss)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "These steps come from what one community's manual told it to do.",
+   "source_words": "But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 Justin, First Apology 65 (lines 16401ff.). Teaching before the washing, and the move from the water to the assembly's table, are also witnessed in Rome, so not every step rests on the one manual. The Didache-only qualifier fits only the specific details."
+  },
+  {
+   "answer_words": "In Rome, Hermas reported visions from an old woman who turned out to be the Church herself, and their message was that God had granted one more chance to repent after baptism.",
+   "source_words": "Through her, and later through a figure called the Shepherd, Hermas is given the message that becomes the center of his book.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.story.hermas-visions. The pack passage (anf02 lines 991-1027) shows the old woman as the Church but not the repentance message, which the book also develops through the Shepherd. Crediting it to the old woman's visions alone compresses this slightly."
+  }
+ ]
+}

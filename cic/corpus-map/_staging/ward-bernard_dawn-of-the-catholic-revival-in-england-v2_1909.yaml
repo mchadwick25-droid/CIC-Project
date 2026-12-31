@@ -1,0 +1,15 @@
+source_file: ward-bernard_dawn-of-the-catholic-revival-in-england-v2_1909.txt
+assignments:
+- row_id: ward-bernard_dawn-of-the-catholic-revival-in-england-v2_1909--ward-the-dawn-of-the-catholic-revival-in-england-vol-ii-1909
+  work: Ward, The Dawn of the Catholic Revival in England, vol. II (1909)
+  author: ward-bernard
+  locus: Chapters XIX-XXXII from file line 270 (host 258); appendices from file line 12254 (host 12242)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: 'A secondary history of 1909 by a Catholic priest and college president, covering English Catholics
+    from 1792 to 1803: the French refugee priests, the Cisalpine Club, the colleges and convents re-founded
+    in England and the Concordat. Context, not the community''s own voice. Held ahead of S-15 (English
+    and Welsh Catholics after 1650).'
+  language: eng

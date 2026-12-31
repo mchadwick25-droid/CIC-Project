@@ -1,0 +1,13 @@
+source_file: morton_new-englands-memoriall_club-of-odd-volumes1903.txt
+assignments:
+- row_id: morton_new-englands-memoriall_club-of-odd-volumes1903--new-englands-memoriall
+  work: Morton, New-Englands Memoriall (1669; the Club of Odd Volumes facsimile of 1903)
+  author: morton
+  locus: the whole file; the 1669 text from its title page at file line 668 (the first chapter from about
+    file line 1033) to FINIS at file line 10170, with a Chronological Table after
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: 'Plymouth''s own chronicle by the colony''s secretary, 1669, after the entry''s window (to c.
+    1660) but of it. Second witness: OCR poor. Held ahead of S-01.'

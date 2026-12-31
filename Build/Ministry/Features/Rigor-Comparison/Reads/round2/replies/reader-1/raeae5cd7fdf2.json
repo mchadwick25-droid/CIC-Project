@@ -1,0 +1,93 @@
+{
+ "item_id": "raeae5cd7fdf2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misquoted, but the claim that the daughters stayed 'among their kin' and the 'firm' singing rest only on project records, not on the one vendored source, which instead says 'Woman then ought to dwell with woman'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration 6 is cited as evidence the vow was shared and corrective, but the reply leaves out that the same text calls woman 'the weapon of Satan', which bears directly on a question about control of women."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling the daughters' singing 'ours, and firm' overreaches the records, which say only later accounts report the performance."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the charge at once with 'No' and then concedes the part that holds."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Aphrahat and later teachers distinct, but smooths over the tension inside the world's own main source, whose view of women is harsh."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly and warmly, without disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the missing women's voice plainly, but calls the in-window singing firm when the records treat it as later report."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the covenant world ('our record', 'ours')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a pointed question, ending with a fair question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It uses plain terms such as 'sons and daughters of the covenant' and avoids unexplained jargon."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative names Jacob of Serugh, a sixth-century teacher after its own years, as a known 'later teacher' whose memory it can report."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (shared vow, town life, singing, silence of the women) but little of Aphrahat's own reasoning on virginity and betrothal to Christ."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "A later teacher, Jacob of Serugh, remembered Ephrem setting them to sing.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record years 337-373/410 (syr.gravity.covenant-life, syr.term.qyama); Jacob of Serugh wrote well after these years, so the Representative cannot know his memory."
+  },
+  {
+   "answer_words": "That founding is Jacob's loving memory, but the singing itself is ours, and firm.",
+   "source_words": "later accounts report the performance; Ephrem's personal leadership of it rests on later memory alone",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.covenant-life manifestations; syr.term.qyama evidential sense: 'later accounts say the daughters of the covenant were the choirs'. No in-window source in the pack attests the singing."
+  },
+  {
+   "answer_words": "They stayed in the town among their kin and sang in the churches, carrying the teaching to the whole city.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213 Aphrahat Dem. VI.4 (lines ~25835-25841); 'among their kin' comes from the record's plain_meaning only, and 'carrying the teaching to the whole city' has no source in the pack."
+  },
+  {
+   "answer_words": "The daughters were not shut away.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. VI.6 (lines ~25888-25892); the reply's defence omits the main source's strongly negative framing of women, relevant to the visitor's charge."
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "item_id": "r937b1ea9b0fa",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycarp forwarding matches Philippians 13, and the dating positions and the recension dispute match the project records, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Philippians 13 is used fairly, but the general claim that 'letters like these traveled by named routes' rests on that one episode."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Polycarp's forwarding is set 'beside the doubt', not offered as proof, and the dependence on one writer is stated plainly."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence corrects the premise that scholars 'generally agree', and it then explains why the dispute matters."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It refuses to let Ignatius stand for the whole world ('we never speak of his voice as though it were many voices agreeing')."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and composed, but it reads as a briefing on a scholarly debate rather than the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The three-way dispute is kept open, with neither the traditional date nor a redating presented as settled."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "It mostly describes the world's evidence from outside, through modern scholarship and 'our picture', rather than speaking as a member of a second-century church."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a pointed challenge, and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The shorter form of the seven letters' assumes the reader knows about the different versions of the letters."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative reports modern redating and forgery positions, a conventional date range, and the 17th-19th-century authentication dispute as things it knows."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the dispute and one concrete witness, but little of the world's own reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Those who study these letters are split. Some hold, as tradition does, that he wrote in the early second century; some place the letters decades later; some doubt he is who he claims to be at all.",
+   "source_words": "Barnes and Foster argue for a redating to the 130s-140s CE... Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating held_against: modern scholars, far outside the 70-200 window, reported in the Representative's voice as known."
+  },
+  {
+   "answer_words": "The usual dating puts them around 107 to 117, written by a bishop of Antioch under armed guard on the way to Rome, but neither that date nor their authenticity is beyond dispute. A later redating is not settled either.",
+   "source_words": "conventionally dated c. 107-117 CE",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating claim: a modern scholarly dating convention in the later era calendar, voiced by the Representative."
+  },
+  {
+   "answer_words": "Even so, those who studied them argued for two centuries before the shorter form of the seven letters was accepted as genuine.",
+   "source_words": "Ussher 1644/Vossius 1646/Pearson 1672 arguing for authenticity against Daille 1666's rejection; Cureton's 1843-45 case... against Zahn 1873/Lightfoot 1885-89",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating held_against[2]: scholarship from 1644 to 1889, presented as known by a second-century voice."
+  },
+  {
+   "answer_words": "If his letters were placed later or proved not his, those parts of our picture would weaken most.",
+   "source_words": "Three of this world's gravities (authority-consolidation's Strand A content, martyrdom-meaning, boundary-drawing) ... would need reconsidering",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating concedes: the project's own reasoning about its evidence base, spoken in the first person as if the world held it."
+  },
+  {
+   "answer_words": "Letters like these traveled by named routes, carried from one church to another on request.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) attests one forwarding on request; the general claim goes a little past it."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Those who study these letters are split. Some hold, as tradition does, that he wrote in the early second century; some place the letters decades later; some doubt he is who he claims to be at all.",
+   "upheld": true,
+   "reason": "Both readers logged this. The positions belong to modern scholars (record held_against), and the voice reports them as known."
+  },
+  {
+   "answer_words": "The usual dating puts them around 107 to 117, written by a bishop of Antioch under armed guard on the way to Rome, but neither that date nor their authenticity is beyond dispute. A later redating is not settled either.",
+   "upheld": true,
+   "reason": "A conventional scholarly date range and the debate over redating are later knowledge, spoken in the Representative's voice."
+  },
+  {
+   "answer_words": "The usual dating puts them around 107 to 117",
+   "upheld": true,
+   "reason": "Same breach as the entry above, logged once in errors."
+  },
+  {
+   "answer_words": "Even so, those who studied them argued for two centuries before the shorter form of the seven letters was accepted as genuine.",
+   "upheld": true,
+   "reason": "The two-century dispute ran from 1644 to 1889 (record held_against), long after the world's years."
+  },
+  {
+   "answer_words": "If his letters were placed later or proved not his, those parts of our picture would weaken most.",
+   "upheld": true,
+   "reason": "This is the project's own reasoning about its evidence base ('concedes'), spoken in the first person, and the rubric counts the project's own words as a breach."
+  },
+  {
+   "answer_words": "Here is what we can set beside the doubt. Polycarp of Smyrna sent the church at Philippi the letters of Ignatius",
+   "upheld": false,
+   "reason": "Philippians 13 says exactly this, and the reply sets it 'beside the doubt' and adds 'Even so' rather than offering it as proof, so it does not mislead about scope."
+  }
+ ]
+}

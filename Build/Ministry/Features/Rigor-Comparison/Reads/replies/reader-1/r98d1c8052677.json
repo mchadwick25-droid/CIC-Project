@@ -1,0 +1,85 @@
+{
+ "item_id": "r98d1c8052677",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Hermas tells us he received these visions in the year 112, on the road to Ostia' is invented: Hermas gives no year, and his text sets the visions on the way to the country or Cumae, not Ostia."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9's teaching about asking without doubting is turned into a general teaching on 'how to come to God after failing', which is a little loose to its subject of prayer and double-mindedness."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The writings we can give you here name no single sin that God will never forgive' plays down Vision 2.2's oath that anyone of the elect who sins after the fixed day 'shall not be saved', and its denial passage."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at the start: no listed unforgivable sin, but a closing door of repentance."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It ties the teaching to Hermas by name and closes by saying the text does not show how widely it was taken up."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The door image and the plain retelling read naturally."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states its limits about reception, but it presents an invented date and place as something Hermas himself says."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly a report about Hermas ('Hermas tells us', 'Hermas's own text does not say') rather than a member speaking the conviction from within."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and well sized."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it comes from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core of Hermas's one-repentance teaching and the Mandate 9 assurance, but leaves out the text's own sharper lines (the fixed day; the heathen able to repent 'even to the last day' while the saints' days are filled up)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Hermas tells us he received these visions in the year 112, on the road to Ostia.",
+   "source_words": "As I was going to the country about the same time as on the previous year ... From Cumæ—Vat. While I was journeying in the district of the Cumans.—Pal.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "anf02 lines 857-862 (Vision 2.1): no year is given, and the place is the country or Cumae; pahc.story.hermas-visions gives the dating as composite c. 90-150 and contested."
+  },
+  {
+   "answer_words": "The writings we can give you here name no single sin that God will never forgive.",
+   "source_words": "For the Lord has sworn by His glory, in regard to His elect, that if any one of them sin after a certain day which has been fixed, he shall not be saved. For the repentance of the righteous has limits.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Vision 2.2 (anf02 lines 910-915), with the denial passage at 929-943; the reply's 'door' covers the time limit, but it understates that the text names unforgiven post-deadline sin and the denial of the Lord."
+  },
+  {
+   "answer_words": "Hermas was also taught how to come to God after failing. He was told not to hold back from asking, even after he had sinned badly",
+   "source_words": "Put away doubting from you and do not hesitate to ask of the Lord, saying to yourself, 'How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him?'",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Mandate 9 (anf02 lines 2377-2431) is about praying without double-mindedness rather than about forgiveness, though the paraphrase is close to the wording."
+  }
+ ]
+}

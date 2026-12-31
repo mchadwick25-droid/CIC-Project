@@ -1,0 +1,97 @@
+{
+ "item_id": "i6225e8b1c245",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Moses quotation matches the record's rendering, but it is attributed to 'a letter to a doubting fellow believer' when it comes from Justin's First Apology, an apologetic work aimed at a pagan audience."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Recasting an argument made to pagans as reassurance for a doubting believer changes its occasion, audience and purpose."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Justin's argument is mostly marked as his, but 'Neither one stood below the other' claims more than 1 Clement 42 and 44 establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says directly what the modern reader is missing: the useful material (hearing scripture read and explained together, reading the prophets toward Christ) is left implicit between two refusals."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Justin's account of worship in Rome becomes simply 'for us', and the claim that reading was never private generalizes one witness."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle reads well, but it is framed by repeated disclaimers ('We cannot tell you...', 'we cannot answer that for you', 'yours to weigh')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges what the world plainly held (why they kept returning to the scriptures) into 'we cannot answer that for you', while stating its own generalizations about reading without qualification."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken as a member of the community ('Justin, one of us', 'On the day we gathered')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and indirect for the question, with a Genesis-and-science aside the visitor did not raise."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly plain, but 'the memoirs the apostles left' and 'apostolic testimony' go unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "In a letter to a doubting fellow believer, Justin wrote:",
+   "source_words": "It is an apologetic claim about chronology made to a pagan audience, not a neutral historical finding",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record pahc.quote.moses-is-more-ancient, divergence_note and locus 'First Apology, ch. XLIV' (anf01 lines 15608-15613). The First Apology is a defence addressed to the emperor, not a letter to a believer. Both the occasion and the audience are invented."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit,",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42, anf01 lines 1840-1870, the cited locus for pahc.witness.scripture-and-testimony. The passage is about the apostles' preaching and their appointment of bishops and deacons, supported by a citation of Isaiah. It says nothing about apostolic writings, or about ranking writings against testimony."
+  },
+  {
+   "answer_words": "Then the one who led us explained what had been read.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: loose paraphrase. First Apology 67, anf01 lines 16490-16535. The president gives instruction and a call to imitate what was read, not an explanation of the text. 'Explained' and 'opened up' drop the call to live it, which bears directly on what a modern reader might be missing."
+  },
+  {
+   "answer_words": "When he argued from Genesis, it was not against a later question about nature and science - that fight had not been invented yet.",
+   "source_words": "As for Genesis and science - that fight had not been invented yet. We cannot answer it the way you're asking it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: off-question aside. The record pahc.witness.scripture-and-testimony was written for a Genesis-and-science question. The visitor asked why the scriptures seem confusing or dull, and this aside answers a question nobody asked."
+  },
+  {
+   "answer_words": "We cannot tell you what your own scriptures mean to you, or where to look in them.",
+   "source_words": "One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ, long before Christ came.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.reading-scripture; First Apology 67, anf01 lines 16490-16535. The sources give the world a clear view of how scripture came alive: heard together, followed by instruction and a call to imitate, and read toward Christ. The answer opens and closes by declining ('we cannot answer that for you') and never says plainly what the modern reader is missing."
+  },
+  {
+   "answer_words": "Reading, for us, was not a private thing done alone with a scroll.",
+   "source_words": "Reading was a public, gathered, spoken event, not a private one - in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.witness.reading-scripture, positions; First Apology 67. The source shows public reading at the Sunday gathering in Justin's Rome. It does not show that no one read privately. The flat negative stretches one witness to the whole world."
+  }
+ ]
+}

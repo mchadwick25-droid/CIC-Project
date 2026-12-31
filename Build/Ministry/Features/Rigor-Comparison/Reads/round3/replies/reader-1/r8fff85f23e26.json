@@ -1,0 +1,101 @@
+{
+ "item_id": "r8fff85f23e26",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that Aphrahat wrote his Demonstrations to the Persian king's court to defend Christian healers against the magi is in no record or passage and is invented."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The 'one name' line is honestly placed in Bardaisan's circle, but the invented Aphrahat sentence is dropped into the reply with no setting that supports it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims stay within the records, but calling Ephrem's grouping of the three rivals 'a fighter's blow, not a fair portrait' turns a project note into the voice's own verdict."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator gives only a vague 'many churches today trace part of their story', and the Representative answers a different question, about how the community knew itself in its own years."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ephrem's boundary-building as his own work and keeps the Persian side's persecution apart from Roman-side Edessa."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with vivid images of rivals singing in the same streets."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the source of the 'one name' line and the unsettled authority, but states the invented Aphrahat claim as plain fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The Representative speaks from within, as 'we', with the world's own rivals, boundaries and martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and indirect for the question asked, with a stray sentence about Aphrahat that does not fit the flow."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Names such as Marcion, Bardaisan, Mani and the magi come with no introduction for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The voice mostly stays inside its years, but its outside verdict on Ephrem as 'not a fair portrait, since the three taught different things' leans on a later scholarly view."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real content on rivals and boundaries, but little of the tradition's own reasoning bears on the question of continuity."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote his Demonstrations to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record in the pack says this; syr.gravity.persecution-endurance says only that 'Aphrahat writes his later Demonstrations while Shapur II persecutes the church'. The Demonstrations passages given (V, VI, X) address 'my beloved', the brethren and pastors, not the king's court, and none of them speaks of healers or of a defense before the magi."
+  },
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and those years ended long before any church now living.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator framing: it implies no living church overlaps these years, and so quietly answers the visitor's continuity question in the negative without saying so; no source in the pack supports it. The window closing in 410 (syr.force.institutional-consolidation) says nothing about which living churches began before it."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether [question wording withheld]. The Facilitator, who may speak of the present day, names none and gives no plain answer."
+  },
+  {
+   "answer_words": "That was a fighter's blow, not a fair portrait, since the three taught different things.",
+   "source_words": "his triad flattens three distinct systems into one 'deception'",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.heresiological-self-definition description: an outside, analytic judgment from the project's record. Spoken by an in-world voice, it is a later scholarly verdict on Ephrem's polemic."
+  },
+  {
+   "answer_words": "Beyond it, the writings I can speak from give no other title we took for ourselves.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record covers this negative claim, and it is more certain than the pack can show. Aphrahat Dem. X, for example, calls the community the flock and 'the sheep'."
+  }
+ ]
+}

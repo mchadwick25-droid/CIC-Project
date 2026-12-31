@@ -1,0 +1,97 @@
+{
+ "item_id": "if225a21eb519",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is plainly false and the Jacob hedge is kept, but the closing 'one God, Father and Son and Spirit' formula is in no cited passage or record, and the Ephrem, Epiphany and Jacob material could not be checked against vendored text."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's 'not novel' point, made against Jewish objectors about names their own Scriptures gave to righteous men such as Moses, is recast as a neutral chain of 'what the tradition already called him', though the bare confession that Jesus is God survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The sung, symbolic confession is nudged toward a compact creedal summary ('one God, Father and Son and Spirit'), the upgrade both records warn against, though the rest stays within the records."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says at once that Jesus was confessed as God, but his relation to [question wording withheld] is handled only through the baptismal doxology and the unsupported closing formula."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We stood with the great council's faith' makes the Roman-side church's Nicene communion speak for the whole world, Persian side included, which both cited records rule out."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the font, praise over dissection and Christ as healing; the dangling 'He' is scored under accessibility."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps 'our tradition remembers' for Jacob, but states the world's Nicene stance flatly without marking that the Persian-side church's reception is not shown in this window."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's font-centred, sung faith and its refusal of the categorical register."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three paragraphs suit a substantial doctrinal question, and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'He' in the second sentence has no referent, and 'Only-Begotten', 'Godhead' and 'Greek essence' go unexplained."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We said Jesus was God, in our own way of speaking. He strung Scripture's own names together, one after another",
+   "source_words": "Jesus is God, we said, in our own way of speaking. The sage calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He used a chain of Scripture's own names, not a philosopher's definition.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: missing referent. syr.dw.was-jesus-god text. The sentence naming 'the sage' (Aphrahat, Dem. XVII.2) was dropped, so 'He' points at no one and none of the names are given. Both readers agree; upheld at tier 3."
+  },
+  {
+   "answer_words": "not a philosopher's careful definition, but a chain of what the tradition already called him.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles ... yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ. ... For the venerated name of Godhead has been applied also to righteous men",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Dem. XVII.1-3, npnf213 lines 27096-27412; syr.dw.was-jesus-god not_for ('a claim that the confession stands free of its anti-Jewish disputational frame') and tensions. Aphrahat's point is that the objectors' own Scriptures already gave such names to righteous men (Moses made 'God'), not that a Christian tradition had already called Jesus by them. Upholds the first reader's out-of-context and beyond-intent findings and the second reader's out-of-context finding, merged into one error on the same words."
+  },
+  {
+   "answer_words": "We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis, Jacob, sat at Nicaea.",
+   "source_words": "the world's Roman-side church stood inside the Nicene communion (Jacob at the council) ... a claim that the Persian-side church formally received Nicaea in this window ... a claim that Jacob's Nicaea attendance speaks for all Syriac Christianity",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.was-jesus-god positions and use_note.not_for; syr.story.jacob-nicaea use_note.not_for. The unscoped 'We' takes in the Persian side (Aphrahat's church). Both readers upheld. The project-authored record text itself says 'We stood with the great council's faith' without scope, against its own position 4, so the record carries the same defect."
+  },
+  {
+   "answer_words": "Our teachers held that in baptism's second birth the believer received the Holy Spirit. ... Our teachers warned against prying scrutiny into the Godhead",
+   "source_words": "Let us honour the spirit of Christ, that we may receive grace from Him.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.was-jesus-god sources: Aphrahat Dem. VI (npnf213 lines 25634-26374, trimmed before any second-birth passage) and Ephrem's Faith hymns (unresolved). Each point rests on one author but is given to 'our teachers', and neither claim can be checked against the supplied text. Both readers rated tier 3; upheld."
+  },
+  {
+   "answer_words": "We did not speak in the borrowed language of Greek essence.",
+   "source_words": "the answer is sung and symbolic, not defined - this world refuses the categorical register, and its confession must not be recast as a Greek formula",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: added judgement. syr.dw.jesus tensions state the refusal of the categorical register at world level, so the core claim is supported; only 'borrowed' adds a verdict no record makes. The second reader's tier 2 is downgraded to tier 3."
+  },
+  {
+   "answer_words": "We sang what we believed: one God, Father and Son and Spirit.",
+   "source_words": "his register must not be silently upgraded to later creedal formulas ... Our baptismal hymns sing the Father rejoicing with his Son and the Spirit over the baptized.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god tensions and text; syr.dw.jesus tensions. The records support the three named together over baptism, not a compact 'one God, Father and Son and Spirit' summary, and Aphrahat, one of the two voices, wrote prose. The Epiphany hymn source is unresolved. Both readers upheld at tier 2."
+  }
+ ]
+}

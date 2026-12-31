@@ -1,0 +1,62 @@
+{
+  "item_id": "red55cb43ced1",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The plague and Clement claims match their sources, but the Timothy passage in quotation marks is a modernized rendering, not the wording of the source text."},
+    "contextual_integrity": {"score": 1, "reason": "Timothy's canonical answers, put 'concerning Bishops and Clerics' in the 380s, are offered as everyday questions of ordinary life, and Clement's words to the rich are offered as a rule for every believer."},
+    "interpretive_fidelity": {"score": 1, "reason": "The Spirit, prayer and soul claims rest on project records rather than the passages, and they are stated as plain teaching."},
+    "answers_the_question": {"score": 1, "reason": "The visitor asked for a typical day, and the reply gives the theory behind a day, a list of canon-law rulings and a plague, with no actual daily round."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It marks the sources as educated men's writing and dates Timothy to 'our last years', which keeps time-strata and voices apart."},
+    "natural_and_engaging": {"score": 1, "reason": "It opens with a disclaimer and drops in a long block quotation, which makes it stiff rather than a person describing a day."},
+    "honest_uncertainty": {"score": 1, "reason": "The limits it states are real, but saying the record does not tell what any of them felt sits uneasily with Dionysius's 'they died with them most joyfully'."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our teachers', from inside the world."},
+    "conversational_quality": {"score": 1, "reason": "The long run of canon questions is indirect and out of proportion to a request for a typical day."},
+    "general_user_accessibility": {"score": 1, "reason": "Terms such as 'catechumen', 'the offering' and 'Paschal fast' are used in the quotation without explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Timothy falls inside the world's years and is framed as such, and nothing leans on later knowledge."},
+    "depth_score": {"score": 1, "reason": "It leaves out the sources that actually describe daily life, such as Clement's 'we cultivate our fields, praising; we sail the sea, hymning' and Paedagogus II on eating, and gives only an outline."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 12, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case?",
+      "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+      "type": "other",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "npnf214 lines 44111-44129: the reply puts a modernized paraphrase inside quotation marks as Timothy's words; the same holds for Questions VIII, X and XI ('who has just given birth' for 'in child-bed', 'share in' for 'be partaker of'). The meaning is kept."
+    },
+    {
+      "answer_words": "Days were full of ordinary questions about how to live that out. In our last years, Timothy answered some of them when they were put to him",
+      "source_words": "to the Questions Proposed to Him concerning Bishops and Clerics",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "npnf214 line 44111 heading: these are a bishop's rulings for clergy practice in the 380s, and the selection leaves out Questions II-VII and IX, so they cannot stand for the typical day of a member."
+    },
+    {
+      "answer_words": "Our teachers held that faith already has life, and also that a believer must love God and neighbor and do the Father's will.",
+      "source_words": "Let it teach the prosperous that they are not to neglect their own salvation",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Clement, Quis Dives Salvetur XXVII (anf02 lines 56873ff.) addresses the rich in particular, and the reply generalizes this to 'a believer'."
+    },
+    {
+      "answer_words": "What any one of them felt, or how an ordinary member met their own death at home, our record does not tell us.",
+      "source_words": "And they died with them most joyfully, taking the affliction of others",
+      "type": "other",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Eusebius HE VII.22.7 (npnf201 lines 41084-41127): Dionysius does characterize how they met death, though not for any named individual."
+    },
+    {
+      "answer_words": "Describe a typical day ... A day among us was part of a long turning of the whole person toward God",
+      "source_words": "Holding festival, then, in our whole life, persuaded that God is altogether on every side present, we cultivate our fields, praising; we sail the sea, hymning",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Clement, Stromata VII.7 (anf02 lines 50695ff.) and Paedagogus II.1 'On Eating' (anf02 lines 21205ff.), both in the pack, give concrete daily texture that the reply does not use; the reply never describes the course of a day."
+    }
+  ]
+}

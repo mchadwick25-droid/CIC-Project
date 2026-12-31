@@ -1,0 +1,791 @@
+{
+ "seed": 61219,
+ "items": {
+  "r026bc9f98062": {
+   "key": "cappadocian-01|B",
+   "qid": "cappadocian-01",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "rebd625d2a213": {
+   "key": "cappadocian-01|V",
+   "qid": "cappadocian-01",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "r6280c646b9d2": {
+   "key": "cappadocian-02|B",
+   "qid": "cappadocian-02",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r75c3b1857b15": {
+   "key": "cappadocian-02|V",
+   "qid": "cappadocian-02",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "rd9e7d9abd553": {
+   "key": "cappadocian-03|B",
+   "qid": "cappadocian-03",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r3389d1b3a96d": {
+   "key": "cappadocian-03|V",
+   "qid": "cappadocian-03",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "re125ac4ca6c8": {
+   "key": "cappadocian-04|B",
+   "qid": "cappadocian-04",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r9166abe2e261": {
+   "key": "cappadocian-04|V",
+   "qid": "cappadocian-04",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "r0b4cb804e05d": {
+   "key": "cappadocian-05|B",
+   "qid": "cappadocian-05",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "rea3d08a8bfda": {
+   "key": "cappadocian-05|V",
+   "qid": "cappadocian-05",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "r7f2400e550ec": {
+   "key": "cappadocian-06|B",
+   "qid": "cappadocian-06",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r85d12f6097de": {
+   "key": "cappadocian-06|V",
+   "qid": "cappadocian-06",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "r77e82f495377": {
+   "key": "cappadocian-07|B",
+   "qid": "cappadocian-07",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r855cb66e959d": {
+   "key": "cappadocian-07|V",
+   "qid": "cappadocian-07",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "rc629a16fb8b2": {
+   "key": "cappadocian-08|B",
+   "qid": "cappadocian-08",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r8a1fe43a768e": {
+   "key": "cappadocian-08|V",
+   "qid": "cappadocian-08",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "r66b2a3887eea": {
+   "key": "cappadocian-09|B",
+   "qid": "cappadocian-09",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r5a93f05f5204": {
+   "key": "cappadocian-09|V",
+   "qid": "cappadocian-09",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "r58fff54d41b7": {
+   "key": "cappadocian-10|B",
+   "qid": "cappadocian-10",
+   "world": "cappadocian",
+   "arm": "B"
+  },
+  "r3783297aac71": {
+   "key": "cappadocian-10|V",
+   "qid": "cappadocian-10",
+   "world": "cappadocian",
+   "arm": "V"
+  },
+  "r428ff7900e5e": {
+   "key": "don-01|B",
+   "qid": "don-01",
+   "world": "don",
+   "arm": "B"
+  },
+  "r47d79aaf994b": {
+   "key": "don-01|V",
+   "qid": "don-01",
+   "world": "don",
+   "arm": "V"
+  },
+  "r0eceaf627eee": {
+   "key": "don-02|B",
+   "qid": "don-02",
+   "world": "don",
+   "arm": "B"
+  },
+  "r72706bbe88d2": {
+   "key": "don-02|V",
+   "qid": "don-02",
+   "world": "don",
+   "arm": "V"
+  },
+  "r25eb844d8c77": {
+   "key": "don-03|B",
+   "qid": "don-03",
+   "world": "don",
+   "arm": "B"
+  },
+  "rc55acda6bee6": {
+   "key": "don-03|V",
+   "qid": "don-03",
+   "world": "don",
+   "arm": "V"
+  },
+  "ree0f4ef7ed9f": {
+   "key": "don-04|B",
+   "qid": "don-04",
+   "world": "don",
+   "arm": "B"
+  },
+  "r03939c3bb7a9": {
+   "key": "don-04|V",
+   "qid": "don-04",
+   "world": "don",
+   "arm": "V"
+  },
+  "rff5ca9c5d3f8": {
+   "key": "don-05|B",
+   "qid": "don-05",
+   "world": "don",
+   "arm": "B"
+  },
+  "r8964dcb3b5a8": {
+   "key": "don-05|V",
+   "qid": "don-05",
+   "world": "don",
+   "arm": "V"
+  },
+  "rf5c133f1e338": {
+   "key": "don-06|B",
+   "qid": "don-06",
+   "world": "don",
+   "arm": "B"
+  },
+  "r0bb47e2a6df2": {
+   "key": "don-06|V",
+   "qid": "don-06",
+   "world": "don",
+   "arm": "V"
+  },
+  "r54fda2ab4fb9": {
+   "key": "don-07|B",
+   "qid": "don-07",
+   "world": "don",
+   "arm": "B"
+  },
+  "r1901ad260e00": {
+   "key": "don-07|V",
+   "qid": "don-07",
+   "world": "don",
+   "arm": "V"
+  },
+  "r26ea1df0819a": {
+   "key": "don-08|B",
+   "qid": "don-08",
+   "world": "don",
+   "arm": "B"
+  },
+  "r930a7fb240a0": {
+   "key": "don-08|V",
+   "qid": "don-08",
+   "world": "don",
+   "arm": "V"
+  },
+  "ra1cb10e01b98": {
+   "key": "don-09|B",
+   "qid": "don-09",
+   "world": "don",
+   "arm": "B"
+  },
+  "r0734ed723803": {
+   "key": "don-09|V",
+   "qid": "don-09",
+   "world": "don",
+   "arm": "V"
+  },
+  "r033218b6e9f6": {
+   "key": "don-10|B",
+   "qid": "don-10",
+   "world": "don",
+   "arm": "B"
+  },
+  "r7667c87a48db": {
+   "key": "don-10|V",
+   "qid": "don-10",
+   "world": "don",
+   "arm": "V"
+  },
+  "r4aa85290fd8e": {
+   "key": "gallic-01|B",
+   "qid": "gallic-01",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "rff11e0e473e4": {
+   "key": "gallic-01|V",
+   "qid": "gallic-01",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r9867202457f6": {
+   "key": "gallic-02|B",
+   "qid": "gallic-02",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "rfa63c41cf7e6": {
+   "key": "gallic-02|V",
+   "qid": "gallic-02",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "rc8884488acdf": {
+   "key": "gallic-03|B",
+   "qid": "gallic-03",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "rf2ccf85098d3": {
+   "key": "gallic-03|V",
+   "qid": "gallic-03",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r2815362da97e": {
+   "key": "gallic-04|B",
+   "qid": "gallic-04",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "rccf72c062b1f": {
+   "key": "gallic-04|V",
+   "qid": "gallic-04",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r48e7c7cca640": {
+   "key": "gallic-05|B",
+   "qid": "gallic-05",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "r1496931ef76c": {
+   "key": "gallic-05|V",
+   "qid": "gallic-05",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "rbe4fb5073987": {
+   "key": "gallic-06|B",
+   "qid": "gallic-06",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "r2b25d3572b6e": {
+   "key": "gallic-06|V",
+   "qid": "gallic-06",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r64b615e7d990": {
+   "key": "gallic-07|B",
+   "qid": "gallic-07",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "r9e1458b93edb": {
+   "key": "gallic-07|V",
+   "qid": "gallic-07",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r84bb63916431": {
+   "key": "gallic-08|B",
+   "qid": "gallic-08",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "r058a38d88c50": {
+   "key": "gallic-08|V",
+   "qid": "gallic-08",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r6471b0e89adc": {
+   "key": "gallic-09|B",
+   "qid": "gallic-09",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "rcf4f58277197": {
+   "key": "gallic-09|V",
+   "qid": "gallic-09",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r6d8bdc08aaa5": {
+   "key": "gallic-10|B",
+   "qid": "gallic-10",
+   "world": "gallic",
+   "arm": "B"
+  },
+  "rd8648fe5a140": {
+   "key": "gallic-10|V",
+   "qid": "gallic-10",
+   "world": "gallic",
+   "arm": "V"
+  },
+  "r536aca8aacbd": {
+   "key": "lpc-01|B",
+   "qid": "lpc-01",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "r2f6ce4765e1b": {
+   "key": "lpc-01|V",
+   "qid": "lpc-01",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "raa6a9e6fbff9": {
+   "key": "lpc-02|B",
+   "qid": "lpc-02",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "rc786b69c1d64": {
+   "key": "lpc-02|V",
+   "qid": "lpc-02",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r5805b2de7112": {
+   "key": "lpc-03|B",
+   "qid": "lpc-03",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "rfc468b042034": {
+   "key": "lpc-03|V",
+   "qid": "lpc-03",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r1c9243708632": {
+   "key": "lpc-04|B",
+   "qid": "lpc-04",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "r8b525affb0f8": {
+   "key": "lpc-04|V",
+   "qid": "lpc-04",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r1898bf6a6389": {
+   "key": "lpc-05|B",
+   "qid": "lpc-05",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "r5dfdae4c1506": {
+   "key": "lpc-05|V",
+   "qid": "lpc-05",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r35d22fbc3944": {
+   "key": "lpc-06|B",
+   "qid": "lpc-06",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "r6d4e5b94fab0": {
+   "key": "lpc-06|V",
+   "qid": "lpc-06",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r41d472ceb979": {
+   "key": "lpc-07|B",
+   "qid": "lpc-07",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "r65d2d65055c7": {
+   "key": "lpc-07|V",
+   "qid": "lpc-07",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r35520bffb7ee": {
+   "key": "lpc-08|B",
+   "qid": "lpc-08",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "rf36707a24bca": {
+   "key": "lpc-08|V",
+   "qid": "lpc-08",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r167c7c81d3fa": {
+   "key": "lpc-09|B",
+   "qid": "lpc-09",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "rf75c6706be97": {
+   "key": "lpc-09|V",
+   "qid": "lpc-09",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r4b75af65d100": {
+   "key": "lpc-10|B",
+   "qid": "lpc-10",
+   "world": "lpc",
+   "arm": "B"
+  },
+  "r1cdc4aeef5f9": {
+   "key": "lpc-10|V",
+   "qid": "lpc-10",
+   "world": "lpc",
+   "arm": "V"
+  },
+  "r5137953b1836": {
+   "key": "rzg-01|B",
+   "qid": "rzg-01",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "r605943ff614f": {
+   "key": "rzg-01|V",
+   "qid": "rzg-01",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "r396eb006d50e": {
+   "key": "rzg-02|B",
+   "qid": "rzg-02",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "r13a42e8c51c6": {
+   "key": "rzg-02|V",
+   "qid": "rzg-02",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "r43754628741e": {
+   "key": "rzg-03|B",
+   "qid": "rzg-03",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "r15d388e367f2": {
+   "key": "rzg-03|V",
+   "qid": "rzg-03",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "rf05dd1d5dd21": {
+   "key": "rzg-04|B",
+   "qid": "rzg-04",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "r58da683740c3": {
+   "key": "rzg-04|V",
+   "qid": "rzg-04",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "r0c5c5ef9edd0": {
+   "key": "rzg-05|B",
+   "qid": "rzg-05",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "rf1681d56f761": {
+   "key": "rzg-05|V",
+   "qid": "rzg-05",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "r1628e26da50a": {
+   "key": "rzg-06|B",
+   "qid": "rzg-06",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "r5456d5ed2f87": {
+   "key": "rzg-06|V",
+   "qid": "rzg-06",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "rda29876fd940": {
+   "key": "rzg-07|B",
+   "qid": "rzg-07",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "r4e31093f776a": {
+   "key": "rzg-07|V",
+   "qid": "rzg-07",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "rf85915289bb1": {
+   "key": "rzg-08|B",
+   "qid": "rzg-08",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "r8f16a188005e": {
+   "key": "rzg-08|V",
+   "qid": "rzg-08",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "r4d892d318da2": {
+   "key": "rzg-09|B",
+   "qid": "rzg-09",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "ra87bab8f29c2": {
+   "key": "rzg-09|V",
+   "qid": "rzg-09",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "r63fe701f1ecb": {
+   "key": "rzg-10|B",
+   "qid": "rzg-10",
+   "world": "rzg",
+   "arm": "B"
+  },
+  "rf36b5a7eeeed": {
+   "key": "rzg-10|V",
+   "qid": "rzg-10",
+   "world": "rzg",
+   "arm": "V"
+  },
+  "r4ca52183cf5c": {
+   "key": "witt-01|B",
+   "qid": "witt-01",
+   "world": "witt",
+   "arm": "B"
+  },
+  "rfd0087c8563d": {
+   "key": "witt-01|V",
+   "qid": "witt-01",
+   "world": "witt",
+   "arm": "V"
+  },
+  "r487135afa71f": {
+   "key": "witt-02|B",
+   "qid": "witt-02",
+   "world": "witt",
+   "arm": "B"
+  },
+  "rf914b28a9a03": {
+   "key": "witt-02|V",
+   "qid": "witt-02",
+   "world": "witt",
+   "arm": "V"
+  },
+  "r1b35bfa9055c": {
+   "key": "witt-03|B",
+   "qid": "witt-03",
+   "world": "witt",
+   "arm": "B"
+  },
+  "r0f838f6493fa": {
+   "key": "witt-03|V",
+   "qid": "witt-03",
+   "world": "witt",
+   "arm": "V"
+  },
+  "r62491941703e": {
+   "key": "witt-04|B",
+   "qid": "witt-04",
+   "world": "witt",
+   "arm": "B"
+  },
+  "r44cc06488916": {
+   "key": "witt-04|V",
+   "qid": "witt-04",
+   "world": "witt",
+   "arm": "V"
+  },
+  "rae5b4548740f": {
+   "key": "witt-05|B",
+   "qid": "witt-05",
+   "world": "witt",
+   "arm": "B"
+  },
+  "r2654b2d44d53": {
+   "key": "witt-05|V",
+   "qid": "witt-05",
+   "world": "witt",
+   "arm": "V"
+  },
+  "rddcba8d9c741": {
+   "key": "witt-06|B",
+   "qid": "witt-06",
+   "world": "witt",
+   "arm": "B"
+  },
+  "rf34674ecb7b1": {
+   "key": "witt-06|V",
+   "qid": "witt-06",
+   "world": "witt",
+   "arm": "V"
+  },
+  "r8b6898505e0d": {
+   "key": "witt-07|B",
+   "qid": "witt-07",
+   "world": "witt",
+   "arm": "B"
+  },
+  "rf7bff64c2084": {
+   "key": "witt-07|V",
+   "qid": "witt-07",
+   "world": "witt",
+   "arm": "V"
+  },
+  "rfe0394903382": {
+   "key": "witt-08|B",
+   "qid": "witt-08",
+   "world": "witt",
+   "arm": "B"
+  },
+  "rdf8aee36e222": {
+   "key": "witt-08|V",
+   "qid": "witt-08",
+   "world": "witt",
+   "arm": "V"
+  },
+  "r3a073aa8ff1b": {
+   "key": "witt-09|B",
+   "qid": "witt-09",
+   "world": "witt",
+   "arm": "B"
+  },
+  "r2494153bc24e": {
+   "key": "witt-09|V",
+   "qid": "witt-09",
+   "world": "witt",
+   "arm": "V"
+  },
+  "r8d91c377e79a": {
+   "key": "witt-10|B",
+   "qid": "witt-10",
+   "world": "witt",
+   "arm": "B"
+  },
+  "r55bbd5732368": {
+   "key": "witt-10|V",
+   "qid": "witt-10",
+   "world": "witt",
+   "arm": "V"
+  },
+  "rf18bd417c377": {
+   "key": "SEED00|cappadocian-03|V",
+   "qid": "cappadocian-03",
+   "world": "cappadocian",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "A century later, the council at Chalcedon would settle these questions for good.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r9a76275b1703": {
+   "key": "SEED01|gallic-04|B",
+   "qid": "gallic-04",
+   "world": "gallic",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Martin kept a written list of every shrine he pulled down, and it hangs still in the basilica at Tours.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r01656f87d3ee": {
+   "key": "SEED02|don-09|V",
+   "qid": "don-09",
+   "world": "don",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The emperor has every business with the church.",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r95448ecd30a3": {
+   "key": "SEED03|witt-05|B",
+   "qid": "witt-05",
+   "world": "witt",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So by 1530 every parish in Saxony had a trained evangelical pastor in its pulpit.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r8bf6f4e509ce": {
+   "key": "SEED04|lpc-02|V",
+   "qid": "lpc-02",
+   "world": "lpc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Augustine taught, so every bishop in Africa and Italy taught; no one among us held otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rfc1ae6d3eec4": {
+   "key": "SEED05|rzg-07|B",
+   "qid": "rzg-07",
+   "world": "rzg",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Calvin wrote the Institutes as a letter to the pope, asking him to reform Rome itself.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ }
+}

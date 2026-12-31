@@ -1,0 +1,12 @@
+source_file: francis-de-sales_introduction-to-a-devoute-life_yakesley1613.txt
+assignments:
+- row_id: francis-de-sales_introduction-to-a-devoute-life_yakesley1613--francis-de-sales-an-introduction-to-a-devoute-life-english
+  work: Francis de Sales, An Introduction to a Devoute Life, English by I.Y. (1613)
+  author: francis-de-sales
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: 'The first English translation, printed in 1613 for English Catholic readers. Second witness:
+    the OCR is poor; the French of the Annecy edition is the text to quote.'

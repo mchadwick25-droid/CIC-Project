@@ -1,0 +1,96 @@
+{
+  "kind": "tradition",
+  "parts": 3,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
+    }
+  ],
+  "outcome": "released",
+  "usage": {
+    "research": 348566,
+    "research-check": 208271,
+    "research-mend": 223864,
+    "seat-skeptic-plan": 81564,
+    "seat-seeker-plan": 81862,
+    "seat-seeker-plan2": 80705,
+    "seat-skeptic-plan2": 81513,
+    "seat-pastor-brief": 88327,
+    "seat-seeker-brief": 88200,
+    "seat-skeptic-brief": 89570,
+    "seat-teacher-brief": 89569,
+    "seat-reassessing-brief": 90187,
+    "seat-scholar-brief": 91006,
+    "claims-check": 172145,
+    "source-check": 206191,
+    "listen": 96367,
+    "recheck": 170631,
+    "ai-skeptic": 87224,
+    "last-check": 118904,
+    "outside-check": 132030,
+    "author": 538289,
+    "listen-outside-round": 102984,
+    "last-check-outside-round": 108817,
+    "card": 358335,
+    "card-check": 303025,
+    "release-apply": 148289,
+    "story-rewrite": 190679,
+    "story-check": 120201,
+    "release-census": 133093,
+    "release-fix": 78824,
+    "release-notes": 41610
+  },
+  "reported": {
+    "research": 348566,
+    "research-check": 208271,
+    "research-mend": 223864,
+    "seat-skeptic-plan": 81564,
+    "seat-seeker-plan": 81862,
+    "seat-seeker-plan2": 80705,
+    "seat-skeptic-plan2": 81513,
+    "seat-pastor-brief": 88327,
+    "seat-seeker-brief": 88200,
+    "seat-skeptic-brief": 89570,
+    "seat-teacher-brief": 89569,
+    "seat-reassessing-brief": 90187,
+    "seat-scholar-brief": 91006,
+    "claims-check": 172145,
+    "source-check": 206191,
+    "listen": 96367,
+    "recheck": 170631,
+    "ai-skeptic": 87224,
+    "last-check": 118904,
+    "outside-check": 132030,
+    "author": 78619,
+    "listen-outside-round": 102984,
+    "last-check-outside-round": 108817,
+    "card": 358335,
+    "card-check": 303025,
+    "release-apply": 148289,
+    "story-rewrite": 190679,
+    "story-check": 120201,
+    "release-census": 133093,
+    "release-fix": 78824,
+    "release-notes": 41610
+  },
+  "settled": [
+    "outside"
+  ]
+}

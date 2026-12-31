@@ -1,0 +1,73 @@
+limits:
+  group_daily_ceiling: 6000
+  group_burst_multiplier: 6
+  low_balance_at: 100
+  unanswered_messages_per_visitor: 100
+  unanswered_messages_per_network: 200
+tokens:
+  solo:
+    open: 50
+    round: 20
+    round_from_fourth: 25
+  table:
+    open_per_seat: 50
+    round_two_seats: 60
+    round_three_seats: 100
+    round_two_seats_from_fourth: 75
+    round_three_seats_from_fourth: 125
+  free:
+    window_tokens: 550
+    window_days: 30
+    example_conversation_rounds: 3
+    network_window_allowances: 5
+  packs:
+    - {price_usd: 7, tokens: 1100}
+    - {price_usd: 15, tokens: 2750}
+    - {price_usd: 30, tokens: 6600}
+paid:
+  round_cap: 40
+  provisional: true
+admin:
+  mint_max_tokens_per_request: 6600
+  mint_max_tokens_per_day: 13200
+tester:
+  default_tokens: 20000
+  max_tokens: 20000
+  default_days: 30
+  max_days: 90
+coupon:
+  max_tokens: 100000
+  max_per_day: 300
+  unclaimed_days: 90
+pilot:
+  pack_usd: 7
+  pilot_end_date: 2026-12-31
+  audiences:
+    general:
+      pilot_open: true
+      pilot_cap: 100
+      per_address: 1
+      public: true
+      questionnaire_url: https://tally.so/r/68Xe1e
+    pastors:
+      pilot_open: false
+      pilot_cap: 25
+      per_address: 2
+      public: false
+      questionnaire_url: null
+    historians:
+      pilot_open: false
+      pilot_cap: 25
+      per_address: 2
+      public: false
+      questionnaire_url: null
+words:
+  limit: "This is the Facilitator. This sitting has reached its limit for now. Nothing in it is lost."
+  notes:
+    no_code: "To carry on in this conversation, enter a code."
+    code_not_accepted: "That code was not accepted. Check it and try again."
+    spent: "Your tokens have run out. Free tokens refill every 30 days."
+    too_few: "You do not have enough tokens left for a Table round. Free tokens refill every 30 days."
+    daily_ceiling: "Your code has reached its limit for today. It works again tomorrow."
+    paused: "Codes are paused for now. Your code is safe."
+    in_use: "Your tokens are in use by another conversation. Try again in a moment."

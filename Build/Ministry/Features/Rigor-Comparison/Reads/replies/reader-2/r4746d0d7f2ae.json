@@ -1,0 +1,117 @@
+{
+ "item_id": "r4746d0d7f2ae",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents facts the records forbid: that during the twenty-year vacancy 'the teaching was received all the same', and that 'a teacher's patient demonstration to the vowed ones held people together while no office did'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The vacancy, which came from Shapur's persecution on the Persian side, is presented as a general feature 'among us', and Aphrahat's Demonstration 6 of 337 is moved forward to fill a vacancy that began a decade later."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a supposition as fact, that teacher, bishop and martyr-memory stood 'side by side, none simply ruling the others', which no source in the pack establishes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It goes straight to how authority was passed on and contested, which is what was asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It blurs the Edessene founding line and the Persian vacancy into one 'us', where the record insists the two sides are never blurred."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Lively in places, but 'The second stage is less tidy' reads as scripted staging."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly marks the Addai line as 'our founding story, not a checked record', but presents the invented life of the vacancy as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but 'not a checked record' and 'Our record never settled' speak from the project's outside view."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "A fair length for a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Addai, Aggai, Palut, Serapion and 'the royal city' come with no explanation of who or where they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'Our record never settled which carried the final word' and 'not a checked record' use the project's own framing in the Representative's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real names and a real tension, but much of the reasoning is made up rather than drawn from the tradition's own words."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Among us a bishop's seat could stand empty twenty years, and the teaching was received all the same.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.force.shapur-persecution description: the record says outright that nothing is known of life during the vacancy."
+  },
+  {
+   "answer_words": "A teacher's patient demonstration to the vowed ones held people together while no office did.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.force.shapur-persecution; syr.force.qyama-commitment dates Demonstration 6 to 337, before the vacancy that followed Barba'shmin; no source says it held the community together in place of an office."
+  },
+  {
+   "answer_words": "Among us a bishop's seat could stand empty twenty years",
+   "source_words": "after Barba'shmin a primatial seat that stands empty for some twenty years because taking it means near-certain death",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.force.shapur-persecution: one Persian primatial seat left empty under persecution, not a general pattern 'among us'; syr.gravity.persecution-endurance says 'We never blur the two sides.'"
+  },
+  {
+   "answer_words": "So bishop, teacher and martyr's memory stood side by side, none simply ruling the others.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack describes such a balance of authority; it is interpretation stated as fact."
+  },
+  {
+   "answer_words": "Addai named Aggai to follow him, but Aggai was killed before he could lay hands on anyone. So Palut went to Antioch, where Serapion ordained him.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack holds the Addai-Aggai-Palut-Serapion succession; it is hedged as a founding story, but nothing in the pack supports it."
+  },
+  {
+   "answer_words": "We hold this as our founding story, not a checked record.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'a checked record' is the project's verification language, not the world's."
+  },
+  {
+   "answer_words": "Our record never settled which carried the final word.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: 'our record' is the project's own term, used in the Representative's voice."
+  }
+ ]
+}

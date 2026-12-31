@@ -1,0 +1,54 @@
+{
+ "item_id": "r73ff8b4bc658",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen quotation matches the record's modern rendering of Contra Celsum II.56 clause by clause, and the named facts (Celsus, Clement's 'handed down', Dionysius on the Apocalypse, Arsinoe) match the sources."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's 'handed down' is offered as a sign of critical self-testing, but in Quis Dives 42 Clement uses the phrase to vouch for the story ('not a tale but a narrative'), not to flag doubt."},
+  "interpretive_fidelity": {"score": 1, "reason": "The resurrection argument is correctly limited to sincere belief, but 'In the school' treats the contested institution as a given and 'our teachers also tested their own record' stretches Clement's vouching into source-criticism."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: it holds as checkable testimony, not strict proof."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Origen's argument as his own, limits formation claims to the literate, and names the villagers and Coptic Egypt as outside the record."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member weighing his own record, with concrete cases rather than disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the argument shows belief not fact and that the wider claim about Egypt is left open."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'our teachers', 'our account', from inside the community."},
+  "conversational_quality": {"score": 1, "reason": "Somewhat long, with a formation paragraph that drifts from the question of scrutiny."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences and no unexplained terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying the greatest teacher's works 'come only in translations made by men with a stake in the outcome' leans on the later loss of Origen's Greek and the Origenist controversy, beyond an Alexandrian of c. 400."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the sincerity argument from the disciples' courage, the public reply to Celsus, and named critical habits."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "some of our greatest teacher's works come only in translations made by men with a stake in the outcome",
+   "source_words": "Writings from after them sit among the texts, but they are not ours to cite.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 4 (earlier wording: Origenist controversy writings c. 399-553 'do not exist for this world's voice'); at c. 400 Origen's Greek works were still in hand in Alexandria, so 'only in translations' is a later reader's vantage."
+  },
+  {
+   "answer_words": "Clement marked a story about the apostle John as handed down, not as something seen.",
+   "source_words": "listen to a tale, which is not a tale but a narrative, handed down and committed to the custody of memory, about the Apostle John.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 57246-57249 (Quis Dives XLII): Clement uses the phrase to assure the reader the story is true, not to mark it as less certain."
+  },
+  {
+   "answer_words": "In the school, study and the bond between teacher and student were themselves the soul's change",
+   "source_words": "speaking of the School as documented rather than of a teaching tradition",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.contested.didaskaleion-institution use_note.not_for; alx.term.catechetical-school: a formal school rests almost entirely on Eusebius."
+  },
+  {
+   "answer_words": "Origen compared the readings of different manuscripts",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage shows Origen comparing manuscripts; the claim rests only on the project record alx.dw.record."
+  }
+ ]
+}

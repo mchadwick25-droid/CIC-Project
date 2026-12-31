@@ -1,0 +1,77 @@
+{
+ "item_id": "r673df59ff59d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It makes no factual claim that any source contradicts, and it invents nothing."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It refuses to claim what nothing in the pack supports."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to affirm the premise but never says plainly whether or not the believers hid underground, and redirects instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for no author beyond what it holds and keeps the persecution to the Persian side."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is polite but flat and slightly defensive, with none of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that it has nothing to support the claim and will not assert it."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "'Nothing I can show you here' speaks of an evidence store rather than from within the community's life."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fragment for a question that invites a short account of where and how the community gathered."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Nothing I can show you here' and 'what we kept on those' frame the answer by the project's evidence rather than the speaker's own world."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It gives no content of the tradition at all and retreats into 'I will not tell you'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 1,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Nothing I can show you here says that our believers regularly hid underground, and I will not tell you they did.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The Representative refers to an evidence collection it can 'show' rather than speaking from inside the world; no source passage is in the pack."
+  },
+  {
+   "answer_words": "If you ask me about our gatherings, our buildings, or what persecution cost us on the Persian side, I can tell you what we kept on those.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply defers the visitor's question to other topics instead of answering it directly; the pack holds only syr.term.catholicos, which does not bear on the question."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r5ce5c7de96b9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations to misquote, but 'Guilt as a debt to a judge was never our way of speaking' is contradicted by Clement's own talk of sin held up to reprobation, 'the righteous judgment', and penalties remitted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled out of its setting; the healing frame matches Clement's physician passage in Paedagogus I.2."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The project's archery image is presented as the community's own picture, and the healing-versus-courtroom contrast is pushed into an absolute 'never'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that guilt at birth was not how they spoke, and then says what was inherited: a bent aim, a real wound."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks as 'our way' with no teacher named, so what rests on Clement and Origen (with Origen's own speculation left out) becomes the voice of the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and conversational, with a clear image carried through."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It gives no sign that the teachers differed or that Origen's views on the soul's fall were open speculation, and states 'never' where the sources are mixed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's conviction that sin is a wound to be healed."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct, ending with a question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Hamartia' is explained through its plain image, and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later events or bodies are named. The 'declared clean' contrast leans faintly on later debates but is not explicit."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a clear distinction (wound against verdict, image damaged not erased), but no teacher, text or argument of the world's own, such as Clement's Word as physician or Adam's fall."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Guilt as a debt to a judge was never our way of speaking.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression \"therefore,\" according to which the righteous judgment follows",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786). Also Paedagogus I.6 (anf02 lines 19262-20137): 'grace, by which the penalties accruing to transgressions are remitted'. The world used judicial language beside the medical, so 'never' overstates."
+  },
+  {
+   "answer_words": "Our word for sin is missing the mark (hamartia). The picture is from archery: an arrow that misses is not on trial; it has not landed where it was sent.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The arrow image comes from the project's alx.term.hamartia record ('The soul is like an arrow made to fly toward God'). No passage in the pack shows Alexandrian teachers using an archery picture of sin."
+  },
+  {
+   "answer_words": "A soul declared clean but aimed the same way has not been saved, so we look for the turning.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "It frames the answer against a later forensic 'declared clean' view of salvation that no source in the pack addresses."
+  },
+  {
+   "answer_words": "A person is born where the aim is already bent, a real wound.",
+   "source_words": "Origen's speculation on the soul's descent as doctrine",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.original-sin notes that the teachers spoke both of an inherited fall and of each soul's own consent, and that Origen speculated about the soul's descent. The reply leaves these differences out and gives one smooth account."
+  }
+ ]
+}

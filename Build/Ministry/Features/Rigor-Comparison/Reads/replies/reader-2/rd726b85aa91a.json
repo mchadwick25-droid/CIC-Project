@@ -1,0 +1,77 @@
+{
+ "item_id": "rd726b85aa91a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Nicaea, homoousios and Arsinoe details match the creed text, the Eusebius passage and the records, and nothing about Chalcedon is invented."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Arsinoe story and the Nicene settlement are used as the records and sources frame them, with Dionysius's way of deciding correctly kept as not the only way."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims nothing about Chalcedon that the sources cannot bear, and it marks the relief-and-burden reading as the world's own view."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says in the first sentence that Chalcedon lies outside its knowledge, which is the honest answer, and then turns to the council it did know."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps persuasion and enforcement both in view and does not make Dionysius's way the world's only way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own image of a drawn line and a story told plainly."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It refuses to make up a view of Chalcedon and says so plainly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but giving its own lifespan as a date range (\"about 150 to about 400\") is an outside, catalogue-like frame."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The reply is short and direct, and the turn to Nicaea gives the visitor something useful in place of the unanswerable part."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Homoousios is explained, and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "\"Our years run from about 150 to about 400\" speaks in the project's horizon terms rather than as someone living inside those years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The Nicaea part gives only the outline (Arius, the council, the word) without the tradition's own reasons for the settlement."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Our years run from about 150 to about 400, and we had no such council and no word of it.",
+   "source_words": "Alexandria and Egypt, c. 150-400 CE.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11 (uses the project's own words): the date range is the project's world horizon, not something a member living in those years would say."
+  },
+  {
+   "answer_words": "the emperor called the council and backed it with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This rests on alx.dw.councils alone; the De Decretis source for it did not resolve in the pack, and no supplied passage shows the emperor's enforcement. The claim is historically plausible."
+  }
+ ]
+}

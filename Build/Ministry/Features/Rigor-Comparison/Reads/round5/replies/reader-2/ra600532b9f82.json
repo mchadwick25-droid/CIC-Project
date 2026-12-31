@@ -1,0 +1,70 @@
+{
+ "item_id": "ra600532b9f82",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply says the prisoner's name does not survive, though the quotation it has just given names him ('Peregrine'), and it calls the quoted modern rendering 'an old English translation' whose tone is 'the translators' own'."},
+  "contextual_integrity": {"score": 1, "reason": "Lucian is used as a hostile satirist and his portrait of Peregrinus is set aside, as it should be; but a passage about support for a prisoner is made to stand for the community's whole approach to reading."},
+  "interpretive_fidelity": {"score": 1, "reason": "'What he let slip about our habits can' be trusted claims more than one satirist's incidental scenery can bear."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked about the approach to and purpose of reading sacred texts; the reply tells a prison-support story and then says the purpose is not given, though the pack's Tertullian passage states it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It lets one outside satirist stand as 'the clearest picture' of the world's reading, and passes over the world's own witnesses."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is vivid, but the middle turns into a disclaimer about a translation and its source."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges a matter the sources do address into 'this account does not give you', which turns a documented purpose into a silence."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but leans on an outsider's view and on comments about a modern translation rather than the world's own way of reading."},
+  "conversational_quality": {"score": 1, "reason": "A long quotation and a commentary on translation take the place of a direct answer."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative talks about 'an old English translation' and 'the translators', knowledge that belongs to the visitor's era, not to the world's own years."},
+  "depth_score": {"score": 0, "reason": "It falls back on 'this account does not give you' the purpose, where the pack's own source (Tertullian, Apology 39) says the sacred words nourish faith, animate hope, steady confidence and confirm good habits."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "The prisoner's own side of it does not survive either, not even his name.",
+   "source_words": "and our old friend Peregrine (as he was still called in those days) became for them \"the modern Socrates.\"",
+   "type": "other (false: contradicts the quoted source)",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049: the prisoner is named, and the reply's own quotation names him."
+  },
+  {
+   "answer_words": "Hear that as a satirist's account, set in an old English translation whose easy, joking tone is the translators' own.",
+   "source_words": "The Fowlers' 1905 English is colloquial by design and carries Edwardian register",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.quote.lucian-orphans-and-widows divergence_note: the remark about an English translation and its translators is project knowledge from after the Representative's time, spoken in her voice."
+  },
+  {
+   "answer_words": "Fine dinners were brought in, and their sacred writings were read. Our old friend Peregrine (as he was still called in those days) became for them 'the new Socrates.'",
+   "source_words": "Elegant dinners were conveyed in; their sacred writings were read; and our old friend Peregrine (as he was still called in those days) became for them \"the modern Socrates.\"",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Fowler line 1049 against the record's modern_rendering: the reply quotes the project's modernized rendering ('Fine dinners', 'the new Socrates') as 'Lucian of Samosata wrote', then describes it as the old English translation, so the text and the label do not match."
+  },
+  {
+   "answer_words": "What the reading was for, in our own words, this account does not give you. It shows the books read aloud beside a prisoner, and nothing of why we read them or how we explained them.",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful. However it be in that respect, with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast; and no less by inculcations of God's precepts we confirm good habits.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39, anf03 lines 3865-3988, in the pack: the purpose of reading is stated directly."
+  },
+  {
+   "answer_words": "The clearest picture of this I can give you here comes from outside, from a writer who mocked us.",
+   "source_words": "We assemble to read our sacred writings",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Tertullian, Apology 39 (anf03 lines 3865-3988) is an insider's account of reading in the assembly, and it is in the pack; the satirist is not the clearest picture available."
+  },
+  {
+   "answer_words": "His picture of the man himself cannot be trusted; what he let slip about our habits can.",
+   "source_words": "Lucian is writing satire about a charlatan and has no interest in describing Christians accurately or otherwise",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.quote.lucian-orphans-and-widows divergence_note: the practice detail is usable scenery, not something that can simply be trusted."
+  }
+ ]
+}

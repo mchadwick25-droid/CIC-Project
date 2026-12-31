@@ -1,0 +1,97 @@
+{
+ "item_id": "idc755fca36d8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The honest-limit paragraph, the Leonides facts and the term glosses match their records, but 'they left graves, not monuments' is a physical-remains claim that no cited record or passage supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Leonides story, which shows the cost of persecution and a check on zeal, is pressed into service as 'physical' evidence, and the oikos record is turned into a location for the eucharist it does not claim."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Placing the meal in the household and saying persecution left graves both go past what the records bear, though most other claims stay inside them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph answers at once and honestly that the community cannot say what a dig would find, and why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'What we kept was the formation of souls' gives the literate school's five-stage scheme as the whole community's keeping, though the next sentence partly narrows it to what the teachers wrote."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads clearly, but the middle strings ekklesia, eucharistia and oikos one after another like a glossary."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Ruling for the first reader: the material limit is stated plainly twice, but the answer then asserts graves and a household setting that the same limit says the record cannot establish."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as a member, from the community's own convictions about assembly, witness and formation."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "After a direct opening it drifts into persecution and the formation ladder, which is more than a question about physical remains needs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' and 'catechesis' are used without explanation, though ekklesia, eucharistia and oikos are glossed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That meal happened somewhere, in a room whose shape we do not describe. And it happened in the household - the oikos, the whole household, not a private family, where formation was tested in daily life.",
+   "source_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist. / not_for: \"inferring layouts or locations from the rebuilt city\"; \"describing buildings or meeting rooms as if attested\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers agree). alx.term.oikos senses.informational sets household formation against the weekly Eucharist rather than placing the meal in the household; alx.limit.material-remains use_note.not_for forbids assigning meeting places. The answer's 'it' refers back to 'That meal', so it states where the eucharist was held, which no cited record or passage says."
+  },
+  {
+   "answer_words": "The persecutions were real - the Severan, the Decian, the Diocletianic - and they left graves, not monuments.",
+   "source_words": "Alexandria's own Christian archaeology for this window is famously meager (continuous rebuilding; coastal subsidence) / If you dug where we met, we could not tell you what you would find.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld at tier 2 (both readers agree on tier; the first reader's type is preferred over 'invented', since this is an unsupported generalization rather than a fabricated particular). alx.limit.material-remains why_sources_cannot_answer and statement; alx.force.persecution and Eusebius HE VI.1 (npnf201 lines 32388-32663) narrate deaths and tortures, not burials or any surviving physical trace. In an answer to a question about physical evidence, it asserts a kind of physical remains the honest limit says cannot be claimed."
+  },
+  {
+   "answer_words": "The one physical thing our record keeps visible is cost.",
+   "source_words": "It shows persecution costing a family its father and property.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld at tier 3 (both readers agree). alx.story.leonides-martyrdom reading_card.contributes and use_note.means: the story evidences persecution's cost and a check on zeal. A seized property told in Eusebius's text is not a physical trace of a gathering place, so calling it 'physical' bends the story to fit the question."
+  },
+  {
+   "answer_words": "What we kept was the formation of souls - the real turning of the whole person toward God, done step by step through catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open. / not_for: \"claiming it is Primary for the whole community\"",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled at tier 3 (first reader tier 3, second reader tier 2). alx.gravity.soul-transformation description and use_note.not_for; the purification-illumination progression belongs to 'the school tradition (Stromateis)' in its manifestations. The 'we' blurs a teachers' scheme into the community's, but the very next sentence narrows it to 'what our teachers wrote down', so the scope slip is partly corrected and does not reach tier 2."
+  },
+  {
+   "answer_words": "What we were was not a building but an assembly - the ekklesia, the people gathered around the Logos who called them.",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other: specialist term left unexplained",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "lexicon_risk_flags alx.term.logos (distortion_risk high, false friend 'a mere word or saying'). Both readers scored accessibility down for this but did not log it; 'Logos' is never glossed, and 'catechesis' in the closing paragraph is likewise left unexplained."
+  },
+  {
+   "answer_words": "When Leonides, Origen's father, was beheaded under the emperor Severus, the family lost not only the father but their property.",
+   "source_words": "reading_card.historians_conclude: \"The persecutions are documented, but Leonides's particulars rest on Eusebius alone and are carried lightly.\" (confidence \"Contested\") vs record formation_confidence \"Widely Accepted\"; reading_card.open: \"Eusebius praises the boy's zeal\" vs modern_contrast: \"This world's own record presents it as PREVENTED, not admired\"",
+   "type": "other: inconsistency in the project-authored reading note, not in the answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.leonides-martyrdom. Upheld from the first reader; the second reader's separate 'flattened uncertainty' finding against the answer is folded in here and not upheld on its own, because the answer stays within the record's Widely Accepted rating and does not treat Eusebius as first-person testimony. The card's 'Contested' rating conflicts with the record's own confidence, and its 'Eusebius praises the boy's zeal' conflicts with the modern_contrast's 'not admired'. The trimmed HE VI.1-2 passage (npnf201 lines 32388-32663) stops before the zeal passage, so which project wording is right cannot be settled from the text supplied; the conflict should be resolved in the record."
+  }
+ ]
+}

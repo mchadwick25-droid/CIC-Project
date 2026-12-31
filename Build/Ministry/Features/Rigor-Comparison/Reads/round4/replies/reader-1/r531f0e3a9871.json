@@ -1,0 +1,62 @@
+{
+  "item_id": "r531f0e3a9871",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The claim that later councils condemned Bardaisan by name and settled the matter for good has no support in any pack source, and it contradicts the contested record."},
+    "contextual_integrity": {"score": 1, "reason": "Ephrem's polemical boundary is mostly framed as 'our side of the argument', but 'Against him we held' still treats that polemic as the world's settled voice."},
+    "interpretive_fidelity": {"score": 1, "reason": "The free-will, resurrection and elements points match the record, but 'that settled the matter for good' claims a verdict the sources do not establish."},
+    "answers_the_question": {"score": 1, "reason": "It answers early that the question is still argued, then undercuts that answer by declaring the matter settled, which leaves the 'real view' muddled."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It notes that the judgment is one side's view, but it does not say that the boundary was largely Ephrem's own construction, as the records stress."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful insider speaking, with concrete images such as the same streets and the same verse forms."},
+    "honest_uncertainty": {"score": 0, "reason": "It says the question 'is still argued' and then says councils 'settled the matter for good', which presents a contested matter as settled."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member of the Edessene church facing a neighbour-rival, in the first-person plural."},
+    "conversational_quality": {"score": 2, "reason": "It is sized well to a reflective question and stays direct."},
+    "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; Ephrem is named without introduction, but context makes his role clear."},
+    "inside_time_and_tradition": {"score": 0, "reason": "'Later councils would condemn Bardaisan by name' tells what came after the Representative's years and treats it as known."},
+    "depth_score": {"score": 1, "reason": "It names the real points of agreement and divergence, but gives little of Bardaisan's own argument or the world's own reasoning about creation from nothing."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 15, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "Later councils would condemn Bardaisan by name, and that settled the matter for good.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "No pack source mentions any council condemning Bardaisan; the record syr.contested.bardaisan-nicene-floor dates the world 200-373, and its not_for excludes 'a claim that Bardaisan is simply a heretic'."
+    },
+    {
+      "answer_words": "and that settled the matter for good",
+      "source_words": "Our reports in regard to him are very conflicting.",
+      "type": "flattened uncertainty",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Eusebius HE IV.30 note (npnf201, lines 26519-26666); record syr.contested.bardaisan-nicene-floor has formation_confidence Contested, and the reply itself says 'whether his teaching as a whole lands inside our faith is still argued'."
+    },
+    {
+      "answer_words": "He reaches us through others, mostly through those who argued against him",
+      "source_words": "everything in his own voice is mediated: the dialogue is his student's recording; the exegetical fragments survive embedded in Ephrem's refutation",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Record syr.contested.bardaisan-nicene-floor held_against; the main surviving work, the Book of the Laws of Countries, comes through his own disciple, not an opponent (record syr.quote.blc-one-name use_note)."
+    },
+    {
+      "answer_words": "Ephrem answered him and our other rival neighbors steadily, across his whole career.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "No pack passage dates Ephrem's anti-Bardaisan writing across his whole career; the Prose Refutations passages did not resolve in the vendored text."
+    },
+    {
+      "answer_words": "His following lasted in Edessa into Ephrem's day",
+      "source_words": "even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Sozomen HE III.16 (npnf202, lines 32040-32181) speaks of the melodies surviving, not of an organised following in Edessa in Ephrem's time; plausible but not shown in the pack."
+    }
+  ]
+}

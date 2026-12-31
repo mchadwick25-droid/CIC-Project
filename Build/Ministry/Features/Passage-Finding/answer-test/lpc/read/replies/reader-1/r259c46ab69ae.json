@@ -1,0 +1,46 @@
+{
+  "item_id": "r259c46ab69ae",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "Most details match the Enchiridion 56 and Possidius 17, but 'We confess the Son first' misreads the Enchiridion, which says only that after speaking of the Son the creed goes on to the Holy Ghost."},
+    "contextual_integrity": {"score": 1, "reason": "The Enchiridion's point about the creed's order, that the Church is placed below the Trinity, is turned into a statement of what the Trinity 'is for', which that passage does not say."},
+    "interpretive_fidelity": {"score": 1, "reason": "'What it is for shows in where it stands in the creed' is an unmarked inference beyond the source."},
+    "answers_the_question": {"score": 1, "reason": "It never says in plain words what the Trinity is (each of Father, Son and Spirit is God, each distinct, yet one God), though Augustine's Tractate 39 in the pack says exactly that."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It speaks of a confession shared in the world's creed and marks the Arian dispute as Augustine's, without overstating whose view is whose."},
+    "natural_and_engaging": {"score": 1, "reason": "It is correct in parts but stiff, built from creed phrasing rather than talk."},
+    "honest_uncertainty": {"score": 2, "reason": "It shows plainly that the doctrine was disputed in its own time without inventing doubt."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, as a confession said back before washing."},
+    "conversational_quality": {"score": 1, "reason": "For a request for 'plain words' it is indirect and leans on formula."},
+    "general_user_accessibility": {"score": 1, "reason": "Terms like 'Godhead', 'the Only-begotten' and 'Everything we say of the man Christ Jesus points back to that one person' are left unexplained."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It names only the Arian bishop Maximinus within Augustine's own years and nothing later."},
+    "depth_score": {"score": 1, "reason": "It gives the creed outline but not the world's own plain reasoning, that each is God and yet 'we say not that there are three Gods'."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 10, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "We confess the Son first, and then go on to confess the Holy Ghost as well, and that completes the Trinity.",
+      "source_words": "And now, having spoken of Jesus Christ, the only Son of God, our Lord, with the brevity suitable to a confession of our faith, we go on to say that we believe also in the Holy Ghost,—thus completing the Trinity which constitutes the Godhead.",
+      "type": "misquoted",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Augustine, Enchiridion 56, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 21850-21866: the order is the creed's, after the Father; 'the Son first' suggests the Son comes before the Father"
+    },
+    {
+      "answer_words": "What it is for shows in where it stands in the creed.",
+      "source_words": "Therefore the true order of the Creed demanded that the Church should be made subordinate to the Trinity, as the house to Him who dwells in it",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Enchiridion 56, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 21850-21866: the passage explains the Church's place below the Trinity, not what the Trinity is for"
+    },
+    {
+      "answer_words": "To us the Trinity is the one God we confess in our creed: the Father, Jesus Christ his only Son our Lord, and the Holy Ghost, together making up one Godhead.",
+      "source_words": "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father, and the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Augustine, Tractate 39 on John 3, cic/texts/npnf107_augustine-homilies-john-soliloquies.xml lines 6071-6072: the plain statement the visitor asked for is in the pack but not given"
+    }
+  ]
+}

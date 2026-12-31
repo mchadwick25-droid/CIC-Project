@@ -1,0 +1,85 @@
+{
+ "item_id": "re534ed04f92b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply makes no quotations or dated claims, and nothing it states contradicts the passages or the records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The deep, multi-level reading the school practised is voiced as what 'we' all do, which the learning-community record warns against, though the closing line partly restores the setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims rest on project records (named-not-rechecked) rather than the passages, and the Red Sea to baptism reading is given as the community's reading without marking it as a teacher's typology."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence gives the purpose (to be changed) and the rest gives the approach directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The school's depth-reading is blurred into the whole community's practice, though the contested reach of allegory is named at the end."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the door, the clearing eye and the Teacher."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that how far the deeper reading may reach is still argued, which matches the Nepos-Dionysius dispute."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken fully from within, with the world's convictions about the Word, baptism and the rule of faith."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; 'the Word' and 'tether' are clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing from after the world's years or from outside its tradition appears."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the real surface, the placed deeper sense, difficulty as teaching, the rule of faith as bound."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "We read the Scriptures to be changed by them.",
+   "source_words": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension (not_for: treating the school's depth-formation as the whole community's); the reply's 'we' presents the school's reading practice as the whole community's"
+  },
+  {
+   "answer_words": "We read that crossing as the act of the same Word who now brings us out of slavery through the water of baptism.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack attests the Red Sea-baptism typology; it is plausible for Origen (Homilies on Exodus) but is not shown here and is voiced as the community's settled reading"
+  },
+  {
+   "answer_words": "What the church has always taught and handed down holds every reading on its tether.",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.kanon-pisteos rests on Origen De Principiis praef., which the pack could not locate; 'always' is stronger than the record's wording"
+  }
+ ]
+}

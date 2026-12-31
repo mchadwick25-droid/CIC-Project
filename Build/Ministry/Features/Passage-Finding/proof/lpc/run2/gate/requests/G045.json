@@ -1,0 +1,32 @@
+{
+ "item_id": "G045",
+ "reader": "R2",
+ "work": {
+  "title": "The Life and Passion of Cyprian, Bishop and Martyr",
+  "catalogued_author": "Pontius"
+ },
+ "section_heading": "The Life and Passion of Cyprian, Bishop and Martyr. By Pontius the Deacon.",
+ "text_before": "influence him; the dreadful suffering of his own body did not shake his firmness. His virtue remained established in its own home, and his devotion, founded upon deep roots, gave way under no onset of the devil tempting him to abstain from blessing his God with a grateful faith even in his adversity. His house was open to every comer. No widow returned from him with an empty lap; no blind man was unguided by him as a companion; none faltering in step was unsupported by him for a staff; none stripped of help by the hand of the mighty was not protected by him as a defender. Such things ought they to do, he was accustomed to say, who desire to please God. And thus running through the examples of all good men, by always imitating those who were better than others he made himself also worthy of imitation.",
+ "passage": "4. He had a close association among us with a just man, and of praiseworthy memory, by name Cæcilius, and in age as well as in honour a presbyter, who had converted him from his worldly errors to the acknowledgment of the true divinity. This man he loved with entire honour and all observance, regarding him with an obedient veneration, not only as the friend and comrade of his soul, but as the parent of his new life. And at length he, influenced by his attentions, was, as well he might be, stimulated to such a pitch of excessive love, that when he was departing from this world, and his summons was at hand, he commended to him his wife and children; so that him whom he had made a partner in the fellowship of his way of life, he afterwards made the heir of his affection. 5. It would be tedious to go through individual circumstances, it would be laborious to enumerate all his doings. For the proof of his good works I think that this one thing is enough, that by the judgment of God and the favour of the people, he was chosen to the office of the priesthood and the degree of the episcopate while still a neophyte, and, as it was considered, a novice. Although still in the early days of his faith, and in the untaught season of his spiritual life, a generous disposition so shone forth in him, that although not yet resplendent with the glitter of office, but only of hope, he gave promise of entire trustworthiness for the priesthood that was coming upon him.",
+ "text_after": "Moreover, I will not pass over that remarkable fact, of the way in which, when the entire people by God’s inspiration leapt forward in his love and honour, he humbly withdrew, giving place to men of older standing, and thinking himself unworthy of a claim to so great honour, so that he thus became more worthy. For he is made more worthy who dispenses with what he deserves. And with this excitement were the eager people at that time inflamed, desiring with a spiritual longing, as the event proved, not only a bishop,—for in him whom then with a latent foreboding of divinity they were in such wise demanding, they were seeking not only a priest,—but moreover a future martyr. A crowded fraternity was besieging the doors of the house, and throughout all the avenues of access an anxious love was circulating. Possibly that apostolic experience might then have happened",
+ "proposal": {
+  "speaker": "Pontius",
+  "setting": {
+   "said_by": "Pontius",
+   "occasion": "Pontius's life of Cyprian, telling how he came to be chosen bishop"
+  },
+  "claim": "The passage shows that Pontius says God and the favor of the people made Cyprian a bishop while he was still new to the faith."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

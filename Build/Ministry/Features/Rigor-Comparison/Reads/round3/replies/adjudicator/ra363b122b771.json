@@ -1,0 +1,120 @@
+{
+ "item_id": "ra363b122b771",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Ephrem line in quotation marks keeps the source's meaning but is re-sentenced, with 'He would bring them' added, so it is not verbatim; the other named facts match."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's seed argument is used as Demonstration VIII uses it, against doubt about bodily resurrection, and Ephrem's pledge line keeps its sense."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We never claimed eyewitnesses of our own' over-claims, since the community's own Doctrine of Addai makes Hannan an eyewitness who wrote down what Christ did."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It separates legend from evidence early, but never says plainly which claims would stand, so the question is answered only in part."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Aphrahat, Ephrem and the community's legend are kept distinct, and martyrdom is marked as the Persian side's own."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking, with the woven Gospel, the seed, Sheol and the Kingdom."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that the Addai story is legend and that the start of practices is unknown, but it overstates the absence of any eyewitness claim."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Mar Yausep speaks from inside the community's own ways of knowing: received preaching, argument and witness under persecution."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and moves in a clear line from Gospel to legend to resurrection to the kind of knowing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Sheol' and 'the covenant order' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative names no later scholar or event and speaks only of his community's own sources."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the harmony as 'the Gospel', the seed argument, Ephrem's pledge from Sheol to the Kingdom, and 'practice older than proof'."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "we never claimed eyewitnesses of our own",
+   "source_words": "And Hannan, the keeper of the archives, wrote down everything which he saw that Christ did",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt lines 18-274: the community's own foundation story presents Abgar's envoy as an eyewitness of Christ who recorded what he saw."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Syriac Christianity",
+   "source_words": "",
+   "type": "other: Facilitator phrasing implies Syriac Christianity ended",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Syriac Christianity continues past the world's window (syr.force.rival-movements notes Rabbula a generation past its close) and down to today, so 'the years of Syriac Christianity' misleads where 'the years of this world' was meant."
+  },
+  {
+   "answer_words": "“For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ephrem, Homily On Our Lord 1, npnf213 lines 22311-22314. The words in quotation marks are split into sentences and 'He would bring them' is added. The meaning is kept."
+  },
+  {
+   "answer_words": "He would remove them from Sheol",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "'Sheol' and 'the covenant order' are not glossed for a general reader."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "“For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "upheld": true,
+   "reason": "Upheld as a misquotation, but at tier 3, not tier 2: the words are recast inside quotation marks, yet no sense is added or lost."
+  },
+  {
+   "answer_words": "When they begin, first-day assembly, fasting and the one Gospel are already there.",
+   "upheld": false,
+   "reason": "The world's earliest substantial text, Bardaisan's school's Book of the Laws of Countries, attests assembly on the first day and fasting on set days, and the harmony was in Syriac use by then, so the claim is not more certain than the sources bear."
+  },
+  {
+   "answer_words": "The covenant order is already settled enough to need correcting when Aphrahat first writes of it, in 337.",
+   "upheld": false,
+   "reason": "Demonstration VI, which addresses and corrects the covenanters, belongs to the first series that Aphrahat dates to 336/337, so the year and the claim hold."
+  },
+  {
+   "answer_words": "we never claimed eyewitnesses of our own",
+   "upheld": true,
+   "reason": "The Doctrine of Addai, the community's own text, presents Hannan as an eyewitness of Christ, so 'never claimed' is false even though the reply rightly treats the legend as non-evidence."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Syriac Christianity",
+   "upheld": true,
+   "reason": "Syriac Christianity did not end with this world's window, so the Facilitator's phrasing misleads the visitor about its continuity."
+  }
+ ]
+}

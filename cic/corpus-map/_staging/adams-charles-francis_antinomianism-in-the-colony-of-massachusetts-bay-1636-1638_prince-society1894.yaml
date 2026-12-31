@@ -1,0 +1,14 @@
+source_file: adams-charles-francis_antinomianism-in-the-colony-of-massachusetts-bay-1636-1638_prince-society1894.txt
+assignments:
+- row_id: adams-charles-francis_antinomianism-in-the-colony-of-massachusetts-bay-1636-1638_prince-society1894--antinomianism-in-massachusetts-bay
+  work: Adams (comp.), Antinomianism in the Colony of Massachusetts Bay, 1636-1638
+  author: adams-charles-francis
+  locus: 'the documents: the Short Story from file line 2729, the examination of Mrs Hutchinson from 10563,
+    the church trial from 12879'
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: Documents of 1636-1644 on the Antinomian controversy, including the examination and trial of Anne
+    Hutchinson, gathered in 1894. The documents are within the entry's window; S-34 is not yet on the
+    tree.

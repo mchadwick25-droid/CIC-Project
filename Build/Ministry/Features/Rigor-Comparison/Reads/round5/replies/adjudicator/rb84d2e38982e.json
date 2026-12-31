@@ -1,0 +1,43 @@
+{
+ "item_id": "rb84d2e38982e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The paraphrases of First Clement 32-33, Polycarp to the Philippians 1, Didache 1 and Hermas Mandate 9 match the vendored wording."},
+  "contextual_integrity": {"score": 1, "reason": "Hermas's Ninth Commandment is about asking in prayer without doubting, and it is used more broadly as a word about salvation after falling short."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Falling short did not shut the door' claims more than the prayer passage establishes, while the same passage warns that the double-souled 'will with difficulty be saved'."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly that faith and the way you live were held side by side."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Each writer is named, and the Two Ways manual is marked as one community's teaching."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking plainly, with the world's own images of the two ways and the water."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the manual's reach and the absence of 'faith alone', but it turns Hermas into pure reassurance by dropping his warning about being saved only with difficulty."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within as 'our writers' and 'our communities' and declines to rule on the visitor's standing."},
+  "conversational_quality": {"score": 2, "reason": "Well sized for a serious question, in four short movements."},
+  "general_user_accessibility": {"score": 2, "reason": "The Two Ways and 'the water' are explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "'Faith alone' is named only as words the world did not use, and the conventional title 'First Clement' carries no claim of later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the writers' own reasoning: justification by faith, 'God forbid' to slackness, grace not works, teaching before baptism and the warning not to stray afterwards."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 11},
+ "errors": [
+  {
+   "answer_words": "Falling short did not shut the door. Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Commandment Ninth, anf02 lines 2377-2431: the passage concerns asking in prayer without doubting and in the same breath warns about the double-souled; pahc.witness.doubt-and-asking tensions mark its scope."
+  },
+  {
+   "answer_words": "First Clement says",
+   "source_words": "",
+   "type": "other: later conventional title",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf01 heading 'First Epistle to the Corinthians' is an editor's title; the numbering is later but carries no claim about later events."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Falling short did not shut the door. Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.", "upheld": true, "reason": "A passage about asking in prayer is widened into a statement about salvation after sin, without the same passage's warning that the double-souled are saved only with difficulty."},
+  {"answer_words": "First Clement says we are justified not by our own wisdom or works", "upheld": false, "reason": "'First Clement' is a conventional title for the letter, not a claim of later knowledge or events, so it is at most a craft matter, not a tier 1 breach."},
+  {"answer_words": "The choice did not close at baptism: the same manual warns the reader not to be led astray from this way, and tells believers to come together often.", "upheld": false, "reason": "The warnings in Didache 6:1 and 16:2 that the record cites directly show the way could still be left, and the reply does not draw the record's flagged contrast with a nature settled at baptism."}
+ ]
+}

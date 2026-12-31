@@ -1,0 +1,14 @@
+{
+ "item_id": "idef3de0a319a",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment ... For when Adam transgressed the commandment whereby the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Dem. XXII.1-2, npnf213 lines 27994-28630, the only resolved passage. Aphrahat frames what passes from Adam as a judicial sentence passed on all his offspring, not only as sickness or a wound. On a question about inherited guilt, the answer leaves out this judicial language and so sharpens its 'not guilt' contrast past what the resolved passage shows. The wound and medicine language rests on Hallock VII, whose passage did not resolve."
+  }
+ ]
+}

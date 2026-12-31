@@ -1,0 +1,105 @@
+{
+ "item_id": "ic07caf9cb194",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The answer stays close to alx.dw.doubt, but it adds words to Clement, attributes the record's own gloss to Origen, and places Gregory among 'our students' as if he studied in Alexandria."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's Caesarea account is pulled into an Alexandrian frame, and the teacher-centred sources are used as if they showed how ordinary doubters were met."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The answer offers 'we would have said' practice and 'what we never did' as settled teaching, although the record says the ordinary doubter's experience is thin."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Apart from the odd opening 'We did.', it answers early and directly that questions were treated as growth and brought to a teacher."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows the post-Nicene hardening, but it presents the teachers' ideal as the community's general practice for any doubter."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with the world's own images of ground, road and teacher."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It gives limits of time and boundary but does not say that the sources are the teachers' and that doubters' own experience barely survives."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions about inquiry, the rule of faith and the teacher."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to a personal question and stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Rule of faith' is explained when it is used, and the rest is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Clement wrote that faith was the foundation, never the ceiling - what you stood on while the rest was still dark.",
+   "source_words": "Clement insisted that faith is the foundation and not the ceiling.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text. The cited Stromateis Book II passage (anf02 lines 31888-35132, trimmed) has no foundation/ceiling wording. The clause 'what you stood on while the rest was still dark' is added and put under 'Clement wrote'."
+  },
+  {
+   "answer_words": "And Origen put it even more plainly: what the apostles handed down directly stayed fixed; everything else was open ground, where asking, testing, being wrong, and correcting was the way a person was formed.",
+   "source_words": "Origen's rule was blunter still. What the apostles delivered plainly is fixed. Everything else is open ground, and walking that ground - asking, testing, being wrong, correcting - is how a soul is actually formed.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text. The 'asking, testing, being wrong, correcting' gloss belongs to the record, not to Origen. The De Principiis praef. passage is listed under source_passages_unresolved, so the attribution cannot be checked."
+  },
+  {
+   "answer_words": "One of our students, Gregory, left an account of how his own teacher met him.",
+   "source_words": "Gregory Thaumaturgus describes, from the student's own side, what a genuine teacher gave him",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.didaskalos senses.evidential. Gregory studied with Origen at Caesarea in Palestine, after Origen left Alexandria, so 'one of our students' moves him into the Alexandrian community. The Gregory passage is unresolved in this item."
+  },
+  {
+   "answer_words": "So if your mind would not settle, we would not have treated that as failure. We would have said: bring the questions to a teacher. Walk with them, sometimes for years.",
+   "source_words": "ordinary doubters' own experience, which the teachers' sources barely show; the sources are the teachers'; the ordinary doubter's own experience is thin",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt use_note.not_for and tensions. The answer states confidently how an ordinary doubter was met, which the record says its sources barely show. No cited record supports 'sometimes for years'."
+  },
+  {
+   "answer_words": "What we never did was pretend the questions away, or ask you to force belief.",
+   "source_words": "the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.doubt tensions. The absolute 'never' sits uneasily with the record's own tension, and with the answer's own previous paragraph."
+  },
+  {
+   "answer_words": "And after the council at Nicaea, when the emperors' power stood behind the church, saying no to the agreed faith could cost a person their place.",
+   "source_words": "the drawn boundary hardens post-325: the same tradition that licensed inquiry also learned to anathematize",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.doubt tensions. The record names anathema, not imperial enforcement. The emperors' role is broadly accurate history, but no cited record supports it."
+  },
+  {
+   "answer_words": "We did.",
+   "source_words": "[question wording withheld] offer anything?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the opening reply does not match the question's grammar ('does ... offer' answered with 'We did'), which makes the start abrupt."
+  }
+ ]
+}

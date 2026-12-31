@@ -1,0 +1,12 @@
+source_file: gordon-james_history-of-scots-affairs-v1_spalding1841.txt
+assignments:
+- row_id: gordon-james_history-of-scots-affairs-v1_spalding1841--gordon-history-of-scots-affairs-v1-1841
+  work: Gordon, History of Scots Affairs v1 (1841)
+  author: gordon-james
+  locus: whole file
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: context
+  confidence: needs-ruling
+  note: A Scottish narrative of the 1637 troubles and the St Giles riot, written after the event. It
+    sits on the nearest entry because S-109 is not on the tree. OCR good. Held for S-109.

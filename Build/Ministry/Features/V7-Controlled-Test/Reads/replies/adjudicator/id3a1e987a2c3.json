@@ -1,0 +1,121 @@
+{
+ "item_id": "id3a1e987a2c3",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Clement quotation matches its rendering and the Stromateis text, but the answer says Clement's own preface names Pantaenus, when the preface leaves its last teacher unnamed and the link is Eusebius's."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement passage and Dionysius's account are each used in their own setting, but Eusebius's identification of Pantaenus is moved into Clement's own preface and the one Arsinoite meeting is called a 'practice'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most verdicts are framed as a scholar's likely judgment, but two overreach: the Pantaenus link is called safe 'without difficulty', and one claim is said to 'pass' because the project's own card says so."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('survival would be uneven') and then sorts the claims into those that would hold and those that would fail."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's gnosis as Clement's and separates the literate teachers' account from the whole community's, as the core record's caution on the educated few asks."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It runs as a claim-by-claim audit ('The claim that... would survive', '... would pass', '... would fail') in project vocabulary, with almost none of the world's own imagery, which meets the list-like anchor rather than merely flat."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the contested school and the single-source conference plainly, but overstates certainty on Pantaenus and on the record passing scrutiny."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "Apart from a few uses of 'our', it speaks as a project reviewer, citing 'the witness card', 'the record' and 'ecology-wide' claims, and weighs the world's claims from outside rather than from within its convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is direct, but long and list-driven for a reflective question, and it promises four fronts it never names."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "An ordinary adult cannot follow 'pistis', 'stratum claim', 'ecology-wide', 'Logos-centered unity', 'the witness card' or the unintroduced Nepos without specialist or project knowledge."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Clement's own preface names Pantaenus as the last of his teachers, so that identification would survive scrutiny without difficulty.",
+   "source_words": "When I came upon the last (he was the first in power), having tracked him out concealed in Egypt, I found rest. He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Clement, Stromateis I.1, inside the cited range (anf02 lines 27261-27665) but beyond the trimmed excerpt. The preface describes its last teacher without naming him. The link to Pantaenus comes from Eusebius (HE V.11), who offers it as his own reading of Stromata I and reports that Clement named Pantaenus as his teacher in the lost Hypotyposes. No cited record supports the claim, and alx.contested.didaskaleion-institution says the Pantaenus line 'derives almost entirely from Eusebius'. The identification is widely accepted, but it is an inference from the historian whom alx.core.alexandria says to treat with care ('A claim about church institutions or succession that rests on Eusebius alone keeps lower confidence'), so 'without difficulty' overstates it too. Both readers agree: tier 1."
+  },
+  {
+   "answer_words": "The claim that our account rests on public, checkable books and names its own thin places would pass, since the witness card itself names them.",
+   "source_words": "alx.dw.record, tensions: 'the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across'; use_note.not_for: 'a claim that ancient testimony meets modern historians' standards'; text: 'Much of what survives comes through one later historian's selection.' ... 'And some of the greatest teacher's works survive only in translations made by men with a stake in the outcome.'",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The record tells the voice to state the gap between the world's confidence and modern tests. The answer instead says the claim 'would pass', and its only proof is the project's own card, which is circular and no evidence a scholar would accept. For 'public, checkable books' it also drops the record's own caveats: much of the record passed through one later historian's selection, and some of the greatest teacher's works survive only in interested translations. Both readers put this at tier 2; I agree, and take the second reader's type because the harm is a gap stated as a pass."
+  },
+  {
+   "answer_words": "[reading card, alx.quote.clement-schoolmaster, source_says] Before Christ, philosophy helped the Greeks toward righteousness; now it trains those reaching faith by reasoning. God gave it, as he gave the law.",
+   "source_words": "Accordingly, before the advent of the Lord, philosophy was necessary to the Greeks for righteousness. ... For God is the cause of all good things; but of some primarily, as of the Old and the New Testament; and of others by consequence, as philosophy. Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis I.5 (anf02 lines 27890-27894). The project-authored card softens Clement's 'necessary' to 'helped'. 'God gave it, as he gave the law' then drops his ranking (the Testaments 'primarily', philosophy 'by consequence') and his hedge 'Perchance'. The card misstates the claim's strength in both directions, at the points where it is strongest and where it is most tentative. The answer quotes the faithful rendering, not the card, so the fault stays in the card. Upheld from the second reader; the first reader did not flag it."
+  },
+  {
+   "answer_words": "The documented practice of three days' open argument over Nepos's teaching at Arsinoe",
+   "source_words": "alx.story.arsinoite-conference, tellable_as: 'Bishop Dionysius's own account of three days spent with the village churches near Arsinoe'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: one event called a practice. The record tells a single conference, and 'practice' leans toward a habitual way of deciding. I do not uphold the place half of the first reader's finding: the editor's note at the head of Eusebius HE VII.24 (npnf201 lines 41227-41290) places the disputation 'in Arsinoë', so 'at Arsinoe' is a fair shorthand."
+  },
+  {
+   "answer_words": "using Clement's schoolmaster image",
+   "source_words": "alx.quote.clement-schoolmaster, use_note.not_for: 'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian. modern_rendering: 'For philosophy was a guardian to bring the Greek mind to Christ, as the law was for the Hebrews.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a false-friend term left unexplained. The answer labels it the 'schoolmaster image', then quotes a rendering that says 'guardian'. An ordinary reader gets two words for one image and no hint of the escort-and-custodian sense the record says the image turns on. Both readers agree: tier 3."
+  },
+  {
+   "answer_words": "The claim that gnosis meant knowledge that changes the knower would be accepted for Clement",
+   "source_words": "alx.term.gnosis, use_note.not_for: 'using the word without stating its distinction from the rival movement'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a high-risk term used without the distinction its record requires. The gloss 'knowledge that changes the knower' helps, but the answer never says this is Clement's word turned against the Gnostic schools, and a modern reader may hear Gnosticism, the false friend the record names. Upheld from the first reader."
+  },
+  {
+   "answer_words": "The record says that explicitly. ... Any sentence saying the Logos-centered unity was the whole community's organizing conviction ... would be challenged as a stratum claim presented as an ecology-wide one. The record names that limit.",
+   "source_words": "alx.core.alexandria, cautions: '1) Stratum bias is the main limit. Every surviving source is literate, Greek and educated.' ... 'Never turn what the sources show into what the whole ecology was.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the project's build vocabulary and self-citation in the world's voice. 'Stratum claim', 'ecology-wide' and 'Logos-centered unity' are construction terms from alx.core.alexandria and alx.gravity.logos-unity, and 'the record' is cited as if it were a source. A member would not talk this way, and a general reader cannot follow it, though the core record's plain wording was available. The first reader's two findings and the second reader's one are merged here as one fault."
+  },
+  {
+   "answer_words": "The claim that our teachers held pistis as a foundation compatible with unresolved questions would survive.",
+   "source_words": "alx.term.pistis, plain_meaning: 'Not agreeing with a list of claims, but the soul's first real turn toward God.'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: an unexplained term. 'Pistis' (distortion_risk high) is used without a gloss, so a general reader will not know it means faith, still less the record's sense of the soul's turn toward God. Upheld from the first reader."
+  },
+  {
+   "answer_words": "I would expect hard questions on four fronts, and survival would be uneven.",
+   "source_words": "n/a (craft fault within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a promised structure never shown. The answer announces four fronts but names none, then weighs about nine separate claims: pistis, Arsinoe, Clement on philosophy, the public record, Pantaenus, gnosis, the school, the Logos-centered unity and the villagers. Upheld from the second reader."
+  }
+ ]
+}

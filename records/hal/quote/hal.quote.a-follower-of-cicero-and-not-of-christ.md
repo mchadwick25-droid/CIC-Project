@@ -1,0 +1,53 @@
+---
+id: hal.quote.a-follower-of-cicero-and-not-of-christ
+world_id: hieronymian-ascetic-literary
+record_type: quote
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F4-P
+- F2-P
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Contested
+  divergence_note: >-
+    Contested at the level of what actually happened. Jerome tells this as a dream during a fever, from many years before the letter, and he was later accused of not having kept the vow it records - he defends himself on exactly that point in his Apology against Rufinus. What is documented is that he told it this way, in a letter he circulated.
+sources:
+- source_id: hal.source.jerome-ep22
+  locus: "Letter XXII (to Eustochium), sec. 30 - the dream at Antioch during the illness of 374 (cic/texts/npnf206_jerome-principal-works.xml, lines 6461-6489)"
+  license: public-domain
+text: >-
+  Suddenly I was caught up in the spirit and dragged before the judgment seat of the Judge; and here the light was so bright, and those who stood around were so radiant, that I cast myself upon the ground and did not dare to look up. Asked who and what I was I replied: "I am a Christian." But He who presided said: "Thou liest, thou art a follower of Cicero and not of Christ. For 'where thy treasure is, there will thy heart be also.'" Instantly I became dumb, and amid the strokes of the lash—for He had ordered me to be scourged—I was tortured more severely still by the fire of conscience...
+modern_rendering: >-
+  Suddenly I was caught up in the spirit and dragged before the judgment seat of the
+  Judge. Here the light was so bright, and those standing around so radiant, that I threw
+  myself on the ground. I did not dare look up. I was asked who and what I was. I
+  answered: 'I am a Christian.' But he who presided said: 'You lie. You follow Cicero, not
+  Christ. For where your treasure is, there your heart will be also.' At once I was struck
+  speechless. Amid the strokes of the lash - for he had ordered me to be scourged - I was
+  tortured more severely still by the fire of conscience...
+speaker_or_author: Jerome, Letter XXII to Eustochium
+license: verbatim
+modern_lens_note: >-
+  The accusation is not that reading Cicero is sinful. It is that a man may be able to say "I am a Christian" truthfully about his beliefs and untruthfully about where his attention actually lives - 'where thy treasure is'. That is a question about attention rather than doctrine, which is why it still reaches a modern reader who has never opened Cicero.
+retrieval:
+  tier: 1
+  retrieve_when:
+  - "participant asks whether anyone here struggled to give up what they loved"
+  - "participant says their faith and their real interests pull in different directions"
+  - "participant asks what the discipline of this world actually demanded of a person inside"
+relations:
+- type: associated-with
+  target: hal.dw.inner-life
+use_note:
+  means: "Jerome, writing to Eustochium in 384, tells of a fever dream in which Christ the Judge accused him of following Cicero rather than Christ."
+  not_for:
+    - "a claim that the dream is a known event rather than Jerome's own later, circulated telling of it"
+    - "a claim that Jerome certainly kept the vow against worldly books; he was accused of breaking it and defended himself"
+    - "a claim that this world condemned all classical reading as sin"
+  years: {from: 374, to: 384}
+  status: provisional
+---

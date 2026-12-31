@@ -1,0 +1,89 @@
+{
+ "item_id": "i4f792ca74b00",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows the physician record closely, but 'what we called him most often' turns the record's 'our favorite name' into a frequency claim; the Aphrahat and Ephrem homily passages were not located for checking."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The physician and sinful-woman material is used as the record frames it, for the one who wants to believe and cannot."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not believing yet is not the same as being shut out' goes slightly past the record, which speaks of receiving the penitent who comes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the world's response directly in the first line."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the record's tension: the welcome runs through repentance and is neither unconditional nor a test."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Warm, with the world's own imagery, but it repeats 'again and again' and blurs whom 'him' refers to."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what it cannot do ('We cannot make you believe') and what it cannot promise."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: the Physician, hymns, the open door, repentance."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "To the one who cannot manage to believe, we would call him what we called him most often: the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text. 'Favorite' becomes 'most often', a frequency claim the record does not make, and the sentence's 'him' is ambiguous between Jesus and the unbeliever."
+  },
+  {
+   "answer_words": "And he does not turn away the one who is sorry.",
+   "source_words": "And he does not reject the one who repents",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text and tensions ('the world's welcome runs through repentance - it will not be flattened into an unconditioned modern acceptance'). 'Sorry' weakens repentance to a feeling, though the answer restores repentance at the end."
+  },
+  {
+   "answer_words": "We also loved to tell, again and again, of a woman who came to him in tears past every watching eye. Her story was told among us again and again",
+   "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: craft. 'Again and again' is repeated in back-to-back sentences."
+  },
+  {
+   "answer_words": "We cannot make you believe.",
+   "source_words": "[question wording withheld] - [question wording withheld] them? (question)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: change of address. The visitor asked about a third person, and the answer switches to treating the visitor as the unbeliever."
+  },
+  {
+   "answer_words": "and that not believing yet is not the same as being shut out",
+   "source_words": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them ... Whoever comes is received.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.physician text. The record speaks of receiving the penitent who comes and of the one who wants to believe. A general statement about the standing of those who do not yet believe goes beyond it."
+  }
+ ]
+}

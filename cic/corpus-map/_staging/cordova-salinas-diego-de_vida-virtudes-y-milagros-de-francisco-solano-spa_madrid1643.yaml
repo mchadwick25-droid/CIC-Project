@@ -1,0 +1,16 @@
+source_file: cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643.txt
+assignments:
+- row_id: cordova-salinas-diego-de_vida-virtudes-y-milagros-de-francisco-solano-spa_madrid1643--vida-virtudes-y-milagros-de-francisco-solano
+  work: Vida, virtudes y milagros de Francisco Solano (Madrid, 1643, the record's year)
+  author: cordova-salinas-diego-de
+  locus: Chapter XI on Tucumán and the Río de la Plata (host lines 4251-4300), with the passage on Luis
+    Bolaños (4287-4294); depositions naming Paraguay (9410, 10788, 21378, 21452)
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: A Franciscan hagiography of 1643, a primary source in its own language for how Franciscans of
+    Lima told the Tucumán and Río de la Plata missions, including Bolaños as apostle of the Río de la
+    Plata; it is not a source for the Guaraní themselves (the word does not occur); the OCR is fair to
+    poor, so quotes need the page image. Held ahead of S-28 (the Paraguay river missions to 1650).
+  language: spa

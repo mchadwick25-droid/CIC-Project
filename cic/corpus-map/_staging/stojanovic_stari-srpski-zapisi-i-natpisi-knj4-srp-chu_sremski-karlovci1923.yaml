@@ -1,0 +1,12 @@
+source_file: stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923.txt
+assignments:
+- row_id: stojanovic_stari-srpski-zapisi-i-natpisi-knj4-srp-chu_sremski-karlovci1923--stojanovic-stari-srpski-zapisi-4
+  work: 'Stojanović, Стари српски записи и натписи, књига четврта (Сремски Карловци: Српска манастирска штампарија, 1923)'
+  author: stojanovic
+  locus: 'The records dated 1517-1650: file lines 2775-9895 (XVI век heading at file line 2488; 1517 at file line 2775; XVII век at file line 5921; the entries for 1650 at file lines 9834-9850). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - orthodoxy-under-the-ottomans-parish-millet-and-n
+  role: tradition
+  confidence: needs-ruling
+  note: 'Dated colophons and inscriptions by Serbian scribes, printed by a Serbian scholar, with corrected readings of the earlier books. The OCR of the Slavonic is poor, so treat this as a second witness until checked against the page image. The Ottoman Orthodoxy entry is Greek-centred, so whether Serbian colophons sit under it is the tree''s question. Held also ahead of S-79.'
+  language: chu

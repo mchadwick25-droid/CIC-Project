@@ -1,0 +1,25 @@
+source_file: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868.txt
+assignments:
+- row_id: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868--innocent-x-zelo-domus-dei-20-november-1648
+  work: Innocent X, Zelo domus Dei (20 November 1648)
+  author: bullarium-romanum
+  locus: file lines 88202-88620
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The papal brief declaring the religious articles of the Peace of Westphalia null, in Latin. Primary
+    record, OCR good. Held for S-48 (the Catholic account the sweep asks for; Adami and Chigi were not
+    found).
+  language: lat
+- row_id: bullarium-romanum_taurinensis-t15-urban-viii-innocent-x-with-zelo-domus-dei-lat_1868--bullarium-romanum-tome-xv-1629-1654
+  work: Bullarium Romanum, tome XV (1629-1654)
+  author: bullarium-romanum
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: The papal bulls of Urban VIII and Innocent X, 1629-1654; the tome runs past the entry's window,
+    so the whole volume is context. Zelo domus Dei has its own row. Held for S-48.
+  language: lat

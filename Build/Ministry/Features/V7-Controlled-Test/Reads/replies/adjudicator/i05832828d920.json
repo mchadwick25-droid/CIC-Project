@@ -1,0 +1,105 @@
+{
+ "item_id": "i05832828d920",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The apostolic chain and the Roman Sunday reading match 1 Clement 42 and Justin, First Apology 67, but 'Most of us could not read' is a factual claim that no cited source makes."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman reading is used as it works in his text, but 1 Clement 42, an argument about appointing ministers, is used slightly loosely as a chain for handing on knowledge of Jesus, though that setting does not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claims about literacy, that 'everything' came by hearing, and that the president 'opened up' the texts are unmarked inferences beyond the passages."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph names both the sources and the path directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The reading of the memoirs is first placed in Rome, then generalised to the whole 'we' with 'Those writings were read aloud when we gathered'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is plain and warm, but the run of 'We cannot tell you... We cannot tell you... we cannot say' reads somewhat defensively."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Uncertainty is stated plainly but stacked and repeated, while the record's real point of dispute, that no voice claims contact with an eyewitness and the direct chain was felt to be thinning, is left implicit, and the literacy claim is stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as one who received the tradition."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits the question; the repetition is counted under natural and engaging."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "There are no specialist terms, and 'memoirs the apostles wrote down' explains itself."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Most of us could not read. Everything we know of those memoirs came through hearing them read",
+   "source_words": "and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). Justin, First Apology 67 (anf01 lines 16490-16535), 1 Clement 42 (lines 1840-1870) and pahc.witness.how-we-know say nothing about members' literacy. Public reading does not show that most could not read. The claim is plausible background, but it cannot be derived from the cited material, and 'Everything we know' makes the overclaim worse."
+  },
+  {
+   "answer_words": "and through what the one who led us said afterward to open them up",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Second reader's tier 2 finding, ruled tier 3 (first reader). Justin, First Apology 67 (anf01 lines 16490-16535). 'Verbally instructs' gives partial support for teaching based on the readings. 'Open them up' leans toward explaining the text, while Justin stresses exhortation to imitate. This is a mild stretch. The 'Everything we know' part is handled in the literacy entry."
+  },
+  {
+   "answer_words": "and in turn appointed others to carry it forward when they themselves were gone",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Second reader's tier 2 finding, ruled down to tier 3. 1 Clement 42 (anf01 lines 1840-1870). The chapter itself joins the preaching of the gospel to the appointment of ministers 'of those who should afterwards believe', so reading it as a chain of handing on is not a distortion. It does drop Clement's point, which concerns office and is argued against Corinth's removal of presbyters. This is loose use whose setting does not overturn the point. The wording is copied from the reading note pahc.witness.how-we-know, which has the same looseness."
+  },
+  {
+   "answer_words": "Those writings were read aloud when we gathered. That is the connection we held to.",
+   "source_words": "And on the day called Sunday, τῇ τοῦ ῾Ηλίου λεγομένη ἡμέρᾳ . all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Second reader's finding, upheld. Justin, First Apology 67 describes Rome, and the record scopes its position 'In Rome by the mid-2nd century'. The earlier hedge only questions which memoirs were read, not whether there was reading, so this sentence turns one Roman witness into the whole world's practice."
+  },
+  {
+   "answer_words": "We cannot tell you which memoirs were read in every household",
+   "source_words": "all who live in cities or in the country gather together to one place",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong setting. Justin, First Apology 67 (anf01 lines 16490-16535). The reading Justin describes took place at the common assembly in one place, not household by household."
+  },
+  {
+   "answer_words": "The voice that reaches you now is not the voice of those who sat and listened. It is the voice of the few who could write letters and instructions.",
+   "source_words": "Documented that this world's own texts describe apostolic testimony and, in Rome specifically, memoirs of the apostles read aloud at weekly gathering",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.how-we-know divergence_note. The cited record says nothing about whose voices survive. The statement limits the answer's own claims rather than inventing anything, but nothing cited here supports it."
+  },
+  {
+   "answer_words": "We cannot tell you which memoirs were read in every household, or whether the same ones reached all of us. We cannot tell you that the chain from the apostles to us stayed unbroken everywhere, or that everyone among us heard the same texts read.",
+   "source_words": "Contested/Inferential-Thin on whether any of this world's own primary voices had personal contact with an actual eyewitness - none claims to, and the value this world places on 'the living and abiding voice' (Papias) shows that direct chain was already felt to be thinning within this world's own window",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: stacked disclaimers. pahc.witness.how-we-know divergence_note and tensions. The record's real uncertainty is that no voice had contact with an eyewitness and the direct chain was thinning. The answer piles up general disclaimers instead of saying that plainly."
+  }
+ ]
+}

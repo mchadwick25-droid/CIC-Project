@@ -1,0 +1,38 @@
+source_file: laurentius-de-brezova_historia-hussitica-lat-ces_goll1893.txt
+assignments:
+- row_id: laurentius-de-brezova_historia-hussitica-lat-ces_goll1893--laurentii-de-brzezowa-historia-hussitica-with-pulkava-the
+  work: Laurentii de Brzezowa Historia Hussitica (with Pulkava, the University chronicle and Bartošek
+    in the same volume)
+  author: laurentius-de-brezova
+  locus: the Historia Hussitica and the poem on Domažlice; the volume also holds the chronicles of Pulkava
+    (before the window), the University of Prague and Bartošek of Drahonice
+  atlas_ids:
+  - the-hussite-and-bohemian-brethren-movement
+  role: tradition
+  confidence: provisional
+  language: lat-ces
+  date: {formation_confidence: unknown, checked: "editor's notes (file lines 1735 and 2581): the Historia closes in 1422 and one passage was written no earlier than late 1419; no composition year stated"}
+  note: 'Lawrence of Březová, an Utraquist chronicler close to the Prague university, on the Hussite movement
+    to 1422, in Latin. He is the main source for Tabor and the Adamites and is hostile to Tabor, so the
+    Taborite strand is seen through him and not in its own voice. The volume also holds Bartošek''s chronicle
+    of the Hussite period and the University''s chronicle. Second witness for now, not yet quotable: the
+    Latin is legible but the OCR carries frequent letter-level misreads and the editors'' manuscript variants
+    (numbered marks) interleaved with the text, for example reguum iutravil for regnum intravit. The Czech
+    chronicle parts read better. Check every quotation against the page image; the archive record''s own
+    date (1873) is wrong for this volume.'
+- row_id: laurentius-de-brezova_historia-hussitica-lat-ces_goll1893--lawrence-of-brezova-historia-hussitica-goll-1893-the
+  work: 'Lawrence of Březová, Historia Hussitica (Goll, 1893): the chronicle of the Prague moderates on
+    Tábor and on the Adamites of 1421'
+  author: laurentius-de-brezova
+  locus: whole volume
+  atlas_ids:
+  - taborite-radicalism
+  - inquisition-record-sects-adamites-and-kin
+  role: context
+  confidence: provisional
+  note: 'Hostile, Prague-side chronicler of Tábor (about 270 mentions of Tábor/Táborští) and of the Adamites
+    of 1421. Goll''s editorial note near file line 1669-1674 says the text carries, after the Adamites''
+    articles, further inserted articles: ''Articuli de Pikardis'', ''Articuli hereticorum Waldensium et
+    decardorum'' and ''Articuli sacerdotum hereticorum et Pikardicorum'' (the second and third on Táborites
+    and Brethren). Already assigned to the Hussite entry as tradition (provisional). Tier: same time-place.
+    Not read through by this pass.'

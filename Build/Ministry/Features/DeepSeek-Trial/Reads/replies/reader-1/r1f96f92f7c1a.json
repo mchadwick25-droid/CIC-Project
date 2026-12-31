@@ -1,0 +1,40 @@
+{
+ "item_id": "r1f96f92f7c1a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The shepherd teaching matches Demonstration X, but the royal synod is placed 'after our own years closed', where the records put it at the very end of those years."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's pastor teaching and the covenant material are used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It says the name ihidaye 'bound' the vowed life to Christ, although the record notes that whether the double sense was intended is a modern reading the authors never state."},
+  "answers_the_question": {"score": 2, "reason": "It answers directly and then sums up how anyone came to have authority."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It distinguishes Nisibis, the Persian bishops and the sage, and shows plural, unsettled authority."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, in the world's own imagery of shepherds and the Single Ones."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the sage's rank is unrecorded and that the ranking was never settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, with the community's own memory and terms."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well and direct, if full."},
+  "general_user_accessibility": {"score": 2, "reason": "Qyama and ihidaye are glossed, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying the synod came 'after our own years closed' has the voice claim knowledge of what lies beyond its own time."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: remembered bishops, the good shepherd, the covenant as an established order, and teaching authority without known rank."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with terms explained, though a couple run long."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own voice, without stock phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Only a royal synod - not anything we ourselves settled - finally gave the Persian church one head, and that was after our own years closed.",
+   "source_words": "only at the very end of our years did a royal synod give the Persian church one head",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.unsettled text, and syr.dw.decides 'only at the very end of our years did a synod under royal protection'; the record's years run to 410, so the synod is inside the window, and the reply has the voice report an event it places after its own time."
+  },
+  {
+   "answer_words": "a name that bound their undivided life to Christ the Only-Begotten himself",
+   "source_words": "Whether our teachers meant both senses on purpose, they do not say.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ihidaya, senses.informational and divergence_note: the double hearing is 'a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem'."
+  }
+ ]
+}

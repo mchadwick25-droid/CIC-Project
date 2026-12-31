@@ -1,0 +1,14 @@
+source_file: garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609.txt
+assignments:
+- row_id: garcilaso-de-la-vega_primera-parte-de-los-commentarios-reales-spa_lisboa1609--commentarios-reales-primera-parte-1609
+  work: Primera parte de los Commentarios reales (Lisboa, 1609)
+  author: garcilaso-de-la-vega
+  locus: the nine books from the Proemio, file line 325 (host line 313), to the colophon, file line 67671
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary in its own language: the first edition of the Inca Garcilaso''s Primera parte (1609), the
+    princeps of the text the Library also holds in the Lima edition of 1918 (tome I). OCR poor to fair (long
+    s as f); quotations need the page image.'
+  language: spa

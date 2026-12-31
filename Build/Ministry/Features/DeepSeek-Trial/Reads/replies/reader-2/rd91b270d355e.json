@@ -1,0 +1,32 @@
+{
+ "item_id": "rd91b270d355e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every named fact (the Pantaenus-Clement-Origen line, the reliance on Eusebius, the three channels, the Rule of Faith and later the Creed) matches the pack's records."},
+  "contextual_integrity": {"score": 2, "reason": "The demonstration and force records are used as they stand, for the question of how the tradition was handed on."},
+  "interpretive_fidelity": {"score": 2, "reason": "It stays within what the records claim and marks the teacher line as contested."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator only gestures at present-day churches, and Theon explains the channels of handing on without linking them to exact continuity."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates the school's literate door from the sacraments that reached everyone."},
+  "natural_and_engaging": {"score": 1, "reason": "The answer is correct but enumerative ('The first way... The second way... The third way'), and it stays close to the record's wording."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teacher line rests almost entirely on Eusebius and is contested."},
+  "world_embodiment": {"score": 2, "reason": "It is spoken from inside, as 'we', with the world's own images of the door, the water and the table."},
+  "conversational_quality": {"score": 1, "reason": "It is a structured exposition, a little indirect for the question asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Eusebius and Pantaenus are named without explanation, and 'Rule of Faith' is glossed only as 'formal memory'."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Theon's words stay inside the world's years, and 'later the Creed' is still within them."},
+  "depth_score": {"score": 1, "reason": "It is accurate, but it only outlines the three channels and says little about what was actually handed on."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are short, with one idea to a paragraph, in active voice."},
+  "no_ai_tells": {"score": 1, "reason": "A numbered-list structure in speech and a tidy aphoristic close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 11},
+ "errors": [
+  {
+   "answer_words": "The teacher who had truly received knew that the giving could fail, because the most irreplaceable thing he carried was the very thing no method could hand over.",
+   "source_words": "The teacher who had truly received also knew that the giving could fail. The most irreplaceable thing he carried was the very thing no method could hand over.",
+   "type": "other: adds a causal 'because' linking two separate statements in the record",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing, description, last two sentences"
+  }
+ ]
+}

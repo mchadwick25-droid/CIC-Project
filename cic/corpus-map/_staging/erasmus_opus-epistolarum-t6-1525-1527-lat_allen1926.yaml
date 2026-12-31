@@ -1,0 +1,13 @@
+source_file: erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926.txt
+assignments:
+- row_id: erasmus_opus-epistolarum-t6-1525-1527-lat_allen1926--erasmus-letters-1535-1801-1525-1527
+  work: Erasmus, letters 1535-1801 (1525-1527)
+  author: erasmus
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's own letters of 1525-1527 in Latin, in Allen's edition. Primary original-language voice,
+    OCR fair. Held for S-59.
+  language: lat

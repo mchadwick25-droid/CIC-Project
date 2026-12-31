@@ -1,0 +1,81 @@
+{
+ "item_id": "i0bebf8e77b74",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The field-surgeon teaching is reproduced as the record gives it, and nothing contradicts the cited material, although the Hallock VII passage itself did not resolve."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's teaching on penitents, which concerns sin and confession, is offered for a mind that will not settle without saying that the 'wound' is sin."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Treating a restless mind as a wound to be confessed is an interpretive leap that is not marked as one, and the closing promise of 'brothers and sisters' goes beyond the record."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Yes' at once and then says plainly what the practice can and cannot offer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teachers' presents what the use note ties to Aphrahat as the general voice of the teachers."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own wound-and-physician imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that no mind-quieting technique is part of this world's idiom."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community's own practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'this fight' and 'the line' are never explained as the struggle against sin, so the metaphor floats for a general reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What we had instead was a craft for treating the wound - showing it, naming it, receiving the medicine of penitence, and being restored to the fight.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note and locus 'VII (the whole teaching on penitents)': the wound is sin. The record's own opening ('For the one who cannot quiet their own head ... our pastoral craft was the medicine of penitence') already makes the leap from an unsettled mind to penitence, and the answer carries it on without saying that the wound in question is sin."
+  },
+  {
+   "answer_words": "Our teachers spoke of this the way an army doctor speaks about wounds.",
+   "source_words": "Aphrahat teaches penitence as medicine",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The use_note attributes the teaching to Aphrahat (Hallock VII). The Ephrem source is cited but did not resolve, so the plural is not shown to hold."
+  },
+  {
+   "answer_words": "and brothers and sisters to stand in the line with you",
+   "source_words": "The fallen fighter, healed, goes back into the line.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer text: the record speaks of the healed fighter returning to the line. It makes no promise of companions standing alongside, so this is an added flourish."
+  },
+  {
+   "answer_words": "Everyone in this fight gets wounded, they said.",
+   "source_words": "Everyone in this war gets wounded.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained metaphor. The spiritual combat behind 'this fight' and 'the line' is never named, so a general reader cannot tell what war is meant (syr.dw.penitence-prayer text)."
+  }
+ ]
+}

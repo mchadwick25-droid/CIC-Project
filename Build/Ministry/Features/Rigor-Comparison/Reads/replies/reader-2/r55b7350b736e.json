@@ -1,0 +1,93 @@
+{
+ "item_id": "r55b7350b736e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycrates rendering matches the ANF text at anf08 lines 72578-72623 (with a marked omission), and the 1 Clement and Ignatius details match their passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Polycrates passage, about keeping the Passover date against Victor of Rome, is set down with no word on its occasion, so its bearing on leadership is left for the reader to guess."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It states that in Rome 'a council of elders led, with no one over them' as a flat fact for the whole world, though the record marks this regional difference as the contested part."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first paragraph answers directly with the two patterns of leadership."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Rome is fixed as bishop-less across the period, though its own quoted Polycrates writes to Victor of Rome and the pack's Eusebius passage names Soter as bishop at Rome."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is clear and lively, but the long Polycrates block arrives with no introduction or link to what comes before."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about Corinth's lost side and the silent majority, but it presents the contested Rome/Asia split as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly a member's voice, but 'In today's English' steps outside the world to frame a quotation."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, and the quotation block adds length without being tied to the answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The exact day' and 'the day when the people put away the leaven' are not explained, so an ordinary reader cannot follow the Polycrates passage."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'In today's English' frames the Representative's words by the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own distinctions (overseer and elders, Rome's letter to Corinth, a bishop's family succession) and real reasoning about how authority was held."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Polycrates says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The Representative frames its quotation by 'today', which is the visitor's present, not the world's own time."
+  },
+  {
+   "answer_words": "In Rome, a council of elders led, with no one over them.",
+   "source_words": "According to Eusebius' statement in this same chapter, Dionysius' Epistle to the Romans was addressed to the bishop Soter",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 24921-25140 (Eusebius HE 4.23 note) and anf08 line 72578ff (Polycrates writing 'to Victor and the Roman Church'): within this world's years Rome had a named bishop. pahc.gravity.authority-consolidation marks the Rome/Asia difference as 'exactly the disputed part' (Contested), but the reply states it as fact for the whole period."
+  },
+  {
+   "answer_words": "As for us, we keep the exact day with great care, adding nothing and taking nothing away.",
+   "source_words": "These all kept the passover on the fourteenth. day of the month, in accordance with the Gospel",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 72610-72623: the letter is about the date of the Passover, a point the reply never states, so the quotation's occasion and its bearing on authority are lost."
+  },
+  {
+   "answer_words": "So a member's ordinary week looked different depending on which answer their own household lived by.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This rests on pahc.story.day-under-bishop-and-presbyters, which is rated Inferential-Thin and called a reconstruction; the reply states it as fact."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "item_id": "red55cb43ced1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Timothy rendering follows the npnf214 text of Questions I, VIII, X and XI clause by clause, and the plague and faith/love claims match Eusebius VII.22 and Clement's Paedagogus I.6 and Quis Dives 27-28."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's answers are to questions 'concerning Bishops and Clerics' and are offered as the ordinary questions of believers' days, which loosens their setting without overturning what they show."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Days were full of ordinary questions' and the account of 'a day among us' generalize from a bishop's rulings and a formation theology that the sources tie to the literate stratum."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked for a typical day, and the reply gives the theory of formation, a faith-and-works aside and clergy rulings, but almost nothing concrete about what a day held, even though Clement's 'we cultivate our fields, praising; we sail the sea, hymning' was in the pack."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The opening caveat about men's writings is good, but 'Our teachers held' rests on Clement alone and the formation picture is given as 'a day among us' without saying it reaches only the literate part of the community."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person speaking, but the long block quotation of rulings and the doctrinal aside make it stiff and leave little of the world's imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that women's words and ordinary members' feelings are not recorded, without hedging the documented plague account."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our brothers and sisters', 'our teachers') from inside the world's convictions."},
+  "conversational_quality": {"score": 1, "reason": "For a simple question it gives an indirect answer and a long quoted list of canonical rulings."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechumen', 'the offering', 'illuminated' and 'Paschal fast' appear in the quote with only 'illuminated' explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Timothy (380s) and Dionysius both fall inside the world's years, and nothing later is invoked."},
+  "depth_score": {"score": 1, "reason": "It gives some of the tradition's own reasoning on formation and the soul, but only the outline of daily life, and it leaves aside the Paedagogus's concrete teaching on eating and household life."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Days were full of ordinary questions about how to live that out. In our last years, Timothy answered some of them when they were put to him",
+   "source_words": "The Canonical Answers of Timothy ... to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214_seven-ecumenical-councils.xml lines 44111-44129 (heading); the record's use_note says the rulings are 'a bishop's rulings from the 380s, not lay voices'"
+  },
+  {
+   "answer_words": "A day among us was part of a long turning of the whole person toward God, worked out step by step. In the city that turning held prayer, teaching for baptism, discipline of the body and quiet attention to God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.soul-transformation: 'We can show this only for the part of the community that literate sources reach'; the opening caveat names the writers' sex and education but does not limit the picture of 'a day among us' to that stratum"
+  },
+  {
+   "answer_words": "Our teachers held that faith already has life, and also that a believer must love God and neighbor and do the Father's will.",
+   "source_words": "If, then, those who have believed have life ... Thou shalt love the Lord thy God ... Thou shalt love thy neighbour as thyself",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Both halves rest on Clement alone (Paedagogus I.6, anf02 19356-19368; Quis Dives 27-28, anf02 56873-56945); the Origen passage in the pack speaks only of the thief justified by faith"
+  },
+  {
+   "answer_words": "We did not think of the soul as a ghost inside the body, so the turning happened in eating, working and caring for others, not apart from them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The psyche record's Athanasius source did not resolve, and the Paedagogus I.1 passage in the pack does not speak to the soul-body relation; the claim stands on a named-not-rechecked record"
+  },
+  {
+   "answer_words": "Describe a typical day ... [reply gives no account of what a day held: meals, work, prayer times, gatherings]",
+   "source_words": "we cultivate our fields, praising; we sail the sea, hymning",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Stromateis VII.7, anf02 lines 50695-51139, and Paedagogus II.1 'On Eating', anf02 21205-21670, both in the pack, give concrete daily matter the reply does not use"
+  }
+ ]
+}

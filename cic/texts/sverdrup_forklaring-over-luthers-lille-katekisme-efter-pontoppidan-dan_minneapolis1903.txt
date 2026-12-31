@@ -1,0 +1,4086 @@
+Title: Forklaring over Luthers lille katekisme. (Efter dr. Erik Pontoppidan.) Forkortet udgave (title page, read on the page image, leaf n2; the OCR of it, host lines 20-41, drops "Forkortet udgave" and the year)
+Creator: "Ved H. U. Sverdrup, fhv. sognepræst til Balestrand, Norge" (title page image; the OCR reads "H. Uu. Sperdrup" at host line 35), after Erik Pontoppidan
+Publisher: Minneapolis: Den forenede kirkes forlag (title page image; the OCR reads "Den 00 di forlag" at host line 40)
+Publication Date: 1903 (title page image, leaf n2: "Minneapolis. Den forenede kirkes forlag. 1903."; the host record gives 1903; the OCR loses the year)
+Rights: Public Domain (pd-us-by-date: published 1903). The archive.org record carries no licence and no rights statement. No copyright line appears in the text, and no year from 1931 on (the string "1975" at host line 523 is an OCR misreading inside a sentence).
+Language: dan
+Source: archive.org item forklaringoverlu00unse (Concordia Theological Seminary Library, Fort Wayne; OCR Tesseract 5.3.0), full text from the item's own djvu.txt at https://archive.org/download/forklaringoverlu00unse/forklaringoverlu00unse_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3 follow-up); the byte count of the downloaded file (106,933) equals the size archive.org lists for the djvu.txt. The host record gives the language as "ger"; the book is in Dano-Norwegian (Danish code dan, as the Library uses for the Norwegian church's Bekjendelsesskrifter).
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. Host and library traces are left in place: the OCR of stray marks before the title (host lines 1-19), the library stamp "CONCORDIA THEOLOGICAL SEMINARY LIBRARY FORT WAYNE INDIANA" (host lines 43-45), and the OCR of a catalogue slip at the end (host lines 4038-4043, "... 1903 / Luther, Martin / Forklaring over Luthers lille katekisme"). A pencilled owner's name with the date 1912 on the leaf before the title (leaf n1) is not in the OCR. The Fraktur OCR keeps the long s as "ſ" and misreads letters often; it is fair to poor. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year on the title page is 1903.
+Content note: Sverdrup's abridged explanation of Luther's Small Catechism after Pontoppidan, in the Dano-Norwegian original, the text the Library's English of 1900 (Lund's translation) was made from in its abridged form. Indledning from host line 50 (question 1, "Hvorfor har Gud skabt menneskene?"), through the parts of the catechism to "Daaben og nadveren" (host line 3265) and the end of the book before the slip at host line 4038. Not Pontoppidan's own words: an adaptation, as the title says ("Efter dr. Erik Pontoppidan"). A quotation is checked against the page image before use.
+
+______________________________________________________________________
+
+1 
+. 
+
+
+L 
+* 
+
+
+ae 
+5 25 
+
+
+. 
+
+
+a 
+1 75 
+
+
+Forklaring 
+
+
+over 
+
+
+Luthers lille katekisme. 
+
+
+(Efter dr. Erik Pontoppidan.) 
+
+
+Ved 
+
+
+H. Uu. Sperdrup, 
+fhv. ſognepreſt til Baleſtrand, Norge. 
+
+
+Minneapolis. 
+Den 00 di forlag. 
+
+
+CONCORDIA THEOLOGICAL SEMINARY 
+
+
+LIBRARY — 
+e ENRT WAYNE ıuniıana / 
+
+
+Indledning. 
+
+
+Beet 1. Hvorfor har Gud ſkabt menneſkene? 
+
+. Forat de ffal blive evig ſalige. 
+
+. 1 Tim. 2, 4. Gud vil, at alle menneſter ſkal blive ſalige 
+* 0 komme til ſandheds erkjendelſe. 
+
+8 2. Hvor viſer Gud menneſtene veien til ſalighed? 
+
+J ſit hellige ord, ſom kaldes bibelen. 
+
+
+| 3. SHpem har ſkrevet bibelen? 
+De hellige profeter, evangeliſter og apoſtle. 
+
+
+4. Hvorledes kan da menneſkers ord vere Guds ord? 
+. Guds Aand gav dem i ſinde, hvad de ſkulde tale og 
+fſkrive. 
+
+i 2 Petr. 1, 21. De hellige Guds mand talte, drevne af den 
+a Hellig-Aand. 
+
+j 2 Tim. 3, 16. Den hele ffrift er indhlwft af Gud og uyttig 
+| til leerdom, til overbevisning, til rettelſe, til optugtelfe i ret— 
+feerdighed. 
+
+
+5. Hvad ffal vi gipre for ſelv at erfare, at deres ord er 
+Guds ord? 
+
+
+Vi ſkal forſoge at adlyde ordet og give det rum i vort 
+hjerte. 
+Joh. 7, 17. Derſom nogen vil gjore Guds vilje, han ſkal 
+
+
+kjende, om lerdommen er af Gud, eller om jeg taler af mig 
+ſelv. 
+
+
+rer 1 
+
+
+4 Indledning. 
+6. Er da bibelen den eneſte ſikre retteſnor for vor tro og vort 
+levnet? 
+
+Ja, den alene giver os en fuldkommen oplysning om 
+Guds vilje til vor ſalighed. \ 
+
+7. Hvorledes bruger vi Guds ord paa den rette maade? 
+
+Vi Hal forſt ſukke til Gud om hans Aands oplysning 
+og dernceſt leeſe med andagt og et oprigtigt forjet at 
+ville leve efter ordet. 
+
+1 Kor. 2, 14. Det naturlige menneſke fatter ikke de ting, 
+ſom horer Guds Aand til; thi de er ham en daarſkab, og han 
+kan ikke kjende dem; thi de bedommes aandelig. N 
+
+8. Hvem fkal leſe bibelen? 
+
+Gud vil, at alle jfal bruge hans ord og agte det for 
+en dyrebar gave. 
+
+9. Hvad er hovedindholdet af alle de bibelſte boger? 
+
+Den ſtore ſandhed, at Jeſus er veien til ſa⸗ 
+lighed for alle troen de 
+
+
+Joh. 20, 31. Dette er ſkrevet, forat J ſkal tro, at Jeſus er 
+Kriſtus, Guds Son, og at J, ſom tror, ſkal have livet i hans 
+navn. 
+
+
+10. Hvorledes deles Guds ord efter ſit indhold? 
+J loven og evangeliet. 
+11. Hvad er loven? 
+Det Guds ord, hvori han viſer os, hvad vi ſkal gjore. 
+12. Hvad er . ıngeliet? 
+Det gledelige budſkab om Guds naade i Jeſus Kri— 
+ſtus, vor Frelſer. 
+
+
+“rn 
+
+
+Den fprfte part. De ti bud. 5 
+Den forſte part. 
+
+
+De ti bud eller loven. 
+
+
+13. Hvorledes har Gud aabenbaret os ſin lov? 
+1. Han har ved fkabelſen indſkrevet den i menne— 
+
+
+| ſkenes hjerte. (Samvittigheden). Rom. 2, 15. 
+
+
+2. Han har givet den paa Sinai bjerg i ti bud, 
+ſkrevne paa to ſtentavler. 2 Moſ. 20, 1—17. 
+
+
+14. Kraver denne lov blot udvortes gjerninger? 
+Nei, den krever det hele menneſke med legeme og 
+ſjcel. 
+15. Kan vi blive ſalige ved loven? 
+Nei; thi efter ſyndefaldet kan ingen af os fuldkom— 
+men holde den. 
+
+
+Rom. 8, 7. Kjgdets ſans er fiendſkab mod Gud; thi den 
+er ikke Guds lov underdanig, ja kan ei heller vere det. 
+
+
+16. Hvad gavn har vi da af loven? 
+1. Den overbeviſer os om vore ſynder og om Guds 
+vrede over ſynden. 
+Rom. 3, 20. Ved loven kommer ſyndens erkjendelſe. 
+2. Den oengiter og driver os til at ſoge Kriſtus. 
+Gal. 3, 24. Loven er vorden vor tugtemeſter til Kriſtus. 
+3. Den viſer de troende, hvilke frugter troen ffal 
+bere. 
+Salm. 119, 105. Dit ord er en lygte for min fod og et 
+lys for min ſti. 
+17. Hvad er hovedindholdet af loven? 
+Kieerlighed til Gud, os ſelv og vor neeſte. Matth. 
+22, 37—40. 
+Rom. 13, 10. SKierligheden er lovens fylde. 
+1 Tim. 1. 5. Budets endemaal er kjerlighed af et rent 
+Hjerte og af en god ſamvittighed og af en uſkromtet tro. 
+
+
+6 | | N Den 90 bart 
+
+
+Lovens forſte table 
+18. Hvad er indholdet af den forſte W 
+
+
+Kjerlighed til Gud. 1 
+Luk. 10, 27. Du ffal elſte Herren, din Gud, af pele dit . 
+
+
+ſind. 
+Det forſte bud. 
+Du fkal ikke have fremmede guder for mig. 
+
+
+Det er: 
+Vi ſkal over alle Ting frygte og elfke Gud og forlade 
+os paa ham alene. 
+
+
+19. Hvad ondt forbydes i det forſte bud? 
+
+
+Vi ſkal ikke have fremmede guder eller afguder. 
+
+Matth. 4, 10. Du fkal tilbede Herren, din Gud, og tjene 
+ham alene. 
+
+20. Hvad er en afgud? 
+
+Alt det, ſom et menneſke dyrker, frygter, elſker og for- 
+lader ſig paa iſtedenfor den eneſte ſande Gud. | 
+
+21. Hvem bedriver ligefrem afguderi? 
+
+Den, ſom dyrker jkabningen iſtedenfor ſkaberen og 
+tilbeder fol, maane, ſtjerner, billeder, engle eller helge⸗ 
+ner. 
+
+22. Hvem bedriver afguderi paa en fin maade? 
+
+Den, ſom vender fin kjeerlighed, frygt eller 
+tillid fra den levende Gud, for hemmelig at heenge 
+ved noget andet end ved ham. 
+
+
+23. Hvem tjener egentlig alle de, ſom bedriver afguderi? 
+De tjener djeevelen, ſom er lognens fader og alle 
+ubodfceerdige og gjenſtridige ſynderes gud og herre. 
+1 Joh. 3, 8. Hvo, ſom gjor ſynd, er af Dieevelen. 
+
+
+hjerte og af hele din fjel og af hele din ſtyrke og af a dit 4 
+
+
+x nn 
+
+
+8 De ti bud. | 7 
+
+
+2 Kor. 4, 4. Denne verdens gud har forblindet de van: 
+troes ſind. 
+24. Hvad godt befales i det forſte bud? 
+
+
+Vi jfal over alle ting frygte og N Gud og forlade 
+
+
+ds paa ham alene. 
+
+
+25. Hvorpaa ſer altſaa Gud egentlig hos os? 
+
+
+Paa vort hjertelag imod ham. 
+
+Ordſpr. 4, 23. Bevar dit hjerte fremfor alt det, ſom be⸗ 
+bares; thi fra det udgaar livet. 
+
+Ordſpr. 23, 26. Min ſon, gib mig dit hjerte! 
+
+
+26. Naar frygter vi Gud? 
+
+Vi frygter Gud, naar vi hjertelig undſer os for ham, 
+ſaa vi er bange for at opvekke hans vrede ved nogen 
+ſynd. 
+
+Salm. 33, 8. Al jorden frygte for Herren! 
+
+
+27. Hvor mange flags frygt for Gud er der til? 
+To flags, treeldoms frygt og barnlig frygt. 
+
+
+28. Hvad er treldom3 frygt? 
+Naar vi frygter Gud alene for ſtraffens ſkyld. 
+29. Hvad er barnlig frygt? 
+
+Naar vi af kjcerlighed til Gud er bange for at gjore 
+ham imod. 
+
+1 Moſ. 39, 9. Hvorledes ſkulde jeg gjore denne ſtore ond— 
+ſkab og ſynde imod Gud? 
+
+30. Hvem har denne barnlige frygt. 
+
+Alene Guds born. 
+
+Rom. 8, 15. J annammede ikke en treeldoms aand atter 
+til frygt; men J annammede en ſonlig udkaarelſes aand, ved 
+hvilken vi raaber: Abba, Fader! 
+
+31. Naar elſter vi Gud? 
+
+Vi eliffer Sud, naar vi har ham inderlig Tier, ſoger 
+
+vor rette aleede i ham og gjerne gjor hans vilje. 
+
+
+* rr 
+1 
+
+
+8 Den fprite part. 
+
+
+Salm. 18, 2. Herre, jeg har dig hjertelig kjcer, min ſtyrke! 
+
+
+Salm. 73, 25. 26. Hvem har jeg i himlene? Og naar 
+
+
+jeg har dig, har jeg ikke lyſt til noget paa jorden; vanſmegter 
+mit kjod og mit hjerte, ſaa er Gud mit hjertes klippe og min 
+del evindelig. Salm. 42, 2. 3. 
+
+
+32. Kan vi elſte Gud og verdens ſyndige veſen paa een gang? 
+Nei ingenlunde. 5 
+Matth. 6, 24. Ingen kan tjene to herrer; thi han vil en⸗ 
+
+ten hade den ene og elſte den anden, eller holde fig til den ene 
+
+og foragte den anden; J kan ikke tjene Gud og mammon. 
+
+
+33. Hvorfor ſkal vi elſke Gud? 
+
+Vi kal elſke Gud, fordi han er god imod os. 
+
+Matth. 19, 17. Ingen er god, uden een, nemlig Gud. 
+
+1 Joh. 4, 19. Lad os elſte ham; thi han har elſtet os 
+forſt. 
+
+34. Hvorpaa kjendes det, at vi elſker Gud? 
+
+Paa et gudeligt levnet. 
+
+Joh. 14, 21. Hvo, der har mine bud og holder dem, han 
+er den, ſom elſker mig. k 
+
+35. Naar forlader vi os paa Gud alene? 
+
+Vi forlader os paa Gud, naar bi med fuld tillid 
+overgiver os til ham, venter alt godt fra ham og ſetter 
+al vor ſag i hans haand. 
+
+1 Petr. 5, 7. Kaſt al eders ſorg paa ham; thi han har 
+omhu for eder. 
+
+36. Hvorfor ſkal vi forlade os paa Gud alene? 
+
+Fordi han er vor almegtige og trofaſte ven. 
+
+
+37. Neœvn mig nogle dyder, ſom folger af gudsfrygt, kjeœrlig⸗ 
+hed og tillid til Gud. 
+
+
+Mdmyghed, taalmodighed og ſelvfornegtelſe. 
+
+1 Petr. 5, 5. 6. Gud ſtaar de hoffcrdige imod, men de 
+ydmyge giver han naade. Mmyg eder derfor under Guds 
+veldige haand, forat han maa ophsie eder i fin tid. 
+
+
+De ti bud. 9 
+
+
+Job 15 21. Herren gav, Herren tog; Herrens navn verre 
+lovet! 
+
+
+Matth. 26, 39. Ikke, ſom jeg vil, men ſom du vil. 
+
+
+Det andet bud. 
+Du fkal ikke misbruge Herrens, din Guds, navn; 
+
+
+thi Herren vil ikke holde den ujfyldig, ſom misbruger 
+hans navn. 
+
+
+Det er: 
+
+Vi ſkal frygte og elfke Gud, jaa vi ikke ved hans hel— 
+lige navn bander, jverger, gjor troldom, lyver eller be— 
+drager, men i al vor nod og modgang paakalder Guds 
+navn, beder, lover og takker. 
+
+
+38. Hvad er Guds navn? 
+
+1. De egentlige navne, hvormed hans kaldes i 
+ſkriften. 
+
+2. Hans veeſen og egenjfaber og alt det, ſom han 
+ileer kjendes paa, ſaaſom hans ord, ſakramenter og gjer— 
+ninger. 
+
+39. Hvad er det at misbruge Guds navn? 
+
+Det er at bruge Guds navn uden andagt og rerefryat, 
+
+paa en letſindig eller beſpottelig maade. 
+
+
+40. Hvorledes ſker dette? 
+1. Naar vi bruger Guds navn eller ord til ſkjemt 
+eller ſom mundheld. 
+2. Naar vi laſter Guds gjerninger. 
+3. Naar vi bruger Guds navn til at bande, ſverge, 
+gigre troldom, lyve eller bedrage derved. 
+
+
+41. Hvad er det at bande ved Guds navn? 
+Det er ved Guds navn at onſke ondt over os ſelv, vor 
+neſte eller nogen anden ſkabning. 
+
+
+10 | Den forſte part. 
+
+
+42. Hvad er det at jveerge ved Guds na 
+Det er at befrefte noget ved Guds hellige navn. 
+
+
+43. Er det aldrig tilladt at ſverge? a 
+Jo, naar gorigheden paa Guds vegne kraver det. 
+44. Hvorfor er det ſaa ſtor ſynd at aflegge Talk ed elle 
+mened? 
+Fordi menederen viſer aabenbar foragt for Gud og 
+for ſin ſjcels ſalighed og ligefrem nedkalder Guds dom 
+over ſig. 
+
+
+45. Er det ſynd at ſverge og bande, naar vi ikke nevner 
+Guds hellige navn i vore eder? 
+Ja visſelig; thi hvad vi end ſverger og bander ved, 
+ſaa ſverger og bander vi dog r ved Gud, ſom 
+raader over alle ting. 
+
+
+Matth. 5, 37. Eders tale ſkal biete eh ja, nei, nei; men 
+hvad der er over dette, er af det onde. 
+
+
+46. Er det ſynd at ſverge og bande, naar det bare ſter af vane? 
+Ja ſtor ſynd; thi en ſyndig vane viſer, at ſynden her— 
+ſker over os. 
+47. Hvad er det at gjore trolddom ved Guds navn? 
+Det er ved Guds navn eller et ſprog af bibelen at 
+ville helbrede ſygdomme, viſe igjen eller zve nogen anden 
+ſlags overtro. 
+
+
+48. Hvorledes lyver og bedrager vi ved Guds navn? 
+
+Bed mened, falſk leere og hykleri. 
+
+Matth. 15, 9. De dyrker mig forgjeves, idet de lerer ſaa⸗ 
+danne lerdomme, ſom er mennejfer3 bud. 
+
+Tit. 1, 16. De bekjender, at de kjender Gud, men fornegter 
+ham med gjerningerne. 
+
+49. Hvad maa den vente, ſom misbruger Guds navn? 
+
+Stor ſtraf baade timelig og evig; thi Herren vil ikke 
+holde den ufkyldig, ſom misbruger hans navn. 
+
+
+De ti bud. b 11 
+
+
+50. Naar bruger vi Guds navn paa den rette maade? 
+Naar vi i al vor nod og modgang af hjertet paatal- 
+der Guds navn, beder, lover og takker. 
+
+
+Dettredje bud. 
+Kom ihn, at du helligholder hviledagen. 
+
+
+Det er: 
+Vi ſkal frygte og elife Gud, ſaa vi ikke foragter eller 
+forſommer hans guddommelige ord, men holder det heit 
+og i ere, gjerne horer og lerer det. 
+
+
+51. Hvilken dag er hviledag hos de kriſtne? 
+Den forſte dag i ugen, paa hvilken Kriſtus ſtod op 
+fra de dode. 
+
+
+52. Hvorledes ſkal vi helligholde hviledagen? 
+
+1. Vi ſkal afholde os fra vort daglige arbeide i den 
+henſigt at bruge tiden til vor opbyggelſe i Herrens frygt. 
+
+2. Vi ſkal andegtig here og betragte Guds ord ſaavel 
+i vore huſe ſom iſcer i kirken. 
+
+Luk. 11, 28. Salige er de, ſom herer Gud ord og bevarer 
+det. 
+
+Jak. 1, 22. 27. Vorder ordets gjorere og ikke dets herere 
+alene, hvorved J bedrager eder feld. — En ren og ubejmittet 
+gudsdyrkelſe 1975 Gud og Faderen er denne: at beſoge fader— 
+loſe og enker i deres trengſel, at bevare fig ſelv ubeſmittet af 
+verden. 
+
+
+53. Er det alene, forat vi ffal here og betragte Guds ord, at 
+Gud har givet os hviledage? 
+Nei, han har ogſaa givet os ſaadanne dage, Fat 
+legeme og ſjel fan faa den hvile, de treenger til. 
+
+
+54. Hvorledes vanhelliger vi hviledagen?“ 
+1. Naar vi forſommer og foragter Guds ord. 
+Prœd. 4, 17. Forvar din fod, naar du gaar til Guds hus. 
+
+
+— 
+0 
+
+
+Den forſte part. 
+
+
+2. Naar vi uöfprer ſaadanne gjerninger eller deita- 
+ger i ſaadanne forlyſtelſer, der enten er ſyndige i fig 
+ſelv eller dog drager vort find bort fra Gud. 
+
+
+55. Er da ingen udvortes gjerning tilladt om ſondagen? 
+
+Jo, ſande forngdenhed3-gjerninger, ſom ei kan opjet- 
+tes, og kjeerligheds-bevisninger mod vor nejte. Luk. 
+14, 1—6. 
+
+
+Den anden tavle. 
+
+
+56. Hvad er indholdet af den anden tavle? 
+Kjeerlighed til os ſelv og vor neſte. 
+Matth. 22, 39. Du fkal elfſke din neſte ſom dig ſelv. 
+
+
+57. Er det ret at elfſke fig ſelv? 
+Ja visſelig; vi ſkal eljfe os ſelv ſom Guds ſkabninger, 
+men vogte os for den ſyndige egenficerlighed. 
+
+
+58. Hvad ffal et menneſke iſcer ſorge for? 
+For ſjœlen ſom den udpdelige del. 
+Matth. 16, 26. Hvad gavner det menneſket, om han bins 
+der den hele verden, men tager ſkade paa Jin jjel? 
+
+
+59. Hvad lerer den anden tavle os om vort forhold til vor 
+nerſte? 
+
+Vi ſkal altid veere ſindede og handle mod ham, ſom 
+vi vil, at han ſkal veere ſindet og handle mod os. 
+
+Matth. 7, 12. Alt det, J vil, at menneſkene ffal gjore mod 
+eder, det gjerer Jog mod dem; thi ſaadan er loven og pro— 
+feterne. 
+
+1 Joh. 3, 18. Mine born, lad os ikke elſke med ord, ei hel⸗ 
+ler med tunge, men i gjerning og ſandhed. 
+
+
+60. Hvem er vor neſte? 
+Alle menneffer. 
+Se Luk. 10, 29 flg. 
+
+
+De ti bud. 13 
+
+
+61. Skal vi ogſaa elſte vore fiender? 
+Ja; thi ogſaa vor fiende er vor neeſte. 
+Matth. 5, 44. 45. Elſk eders fiender, velſign dem, ſom eder 
+forbander, gjor dem godt, ſom eder hader, og bed for dem, ſom 
+
+
+gier eder ffade og forfglger eder, forat J maa vorde eders 
+Faders born, ſom er i himlene. 
+
+
+Det fjerde bud. 
+
+
+Hedre din fader og din moder, at det kan gaa dig vel, 
+og du maa lenge leve i landet. 
+
+
+Det er: 
+Vi fkal frygte og elſke Gud, ſaa vi ikke foragter eller 
+fortgrner vore forceldre, ei heller andre, ſom har at byde 
+
+
+og raade over os, men holder dem i cere, agter, elfker, 
+adlyder og tjener dem. 
+
+
+62. Hvorfor ſkal vi hedre fader og moder? 
+
+Fordi Gud har fat dem over os til at ſorge for vort 
+nel. 
+
+3 Moſ. 19, 3. J ffal hver frygte fin moder og fin fader; 
+jeg er Herren, eders Gud. 
+63. Hvorledes ſkal born viſe, at de hedrer fader og moder? 
+
+Ved cerbpdig, Fjeerlig og villig lydighed og al ſomme— 
+lig opforſel, ſaavel naar de er tilſtede, ſom naar de er 
+frabceerende. 
+
+
+Ordſpr. 1, 8. Min ſon, ber paa din faders tilrettevisning 
+og forlad ikke din moders lov. 
+
+
+Ef. 6, 1. J born, adlyder eders foreldre i Herren; thi 
+dette er ret. 
+
+
+64. Hvem andre end vore foreldre vil Gud, at vi ſkal hedre 
+og adlyde? 
+
+Alle, ſom han har ſat til at byde og raade over os, 
+
+ſaaſom pleieforceldre, husbondsfolk, lœerere og gvrighed. 
+
+
+14 | Den PR part. 
+
+
+85. Stal vi adlhde foraldre og foreſatte ogjac f der. bor. en 
+er ſyndigt? x 1 
+Nei, man bor adlyde Gud mere end menneſter Ap. 
+giern. 5, 29. 
+66. Hvordan fkal foreldre dere mod fine born? 
+De fkal elſke dem, bede for dem, opdrage dem i Her- 
+rens tugt og formaning og i alt ſoge deres timelige 08 
+aandelige velfcerd. 
+Ordſpr. 13, 24. Den, fom fparer fit ris, hader fin ſon; 
+men den, ſom elſker ham, tugter ham tidlig. Ef. 6, 4. 
+67. Hvad godt lover Gud dem, ſom hedrer fader og moder? 
+Det ſkal gaa dem vel, og de ffal leve Icenge i landet. 
+
+
+68. Hvorledes gjelder dette Ipfte endnu? 
+Der hviler en feerlig velſignelſe over lydige born og 
+over ethvert folk, ſom herdrer forceldre og foreſatte. 
+69. Har Gud ogſaa givet os et land? 
+Ja, Gud har givet os vort fedreland, forat vi jFal 
+elſke det og fremme dets vel. 
+70. Hvad ondt forbydes i det fjerde bud? 
+At foragte og forterne fader og moder. 
+Ordſpr. 17, 25. En daarlig ſon er en grœemmelſe for fin 
+fader og en bitter ſorg for hende, ſom fpdte ham. 
+71. Hvad paadrager den ſig, ſom overtreder dette bud? 
+Guds forbandelſe og ſtraf. 
+5 Moſ. 27, 16. Forbandet veere den, ſom ringeagter fin 
+fader eller ſin moder. 
+i Det femte bud. 
+Du ffal ikke ſlaa ihjel. 
+Det er: 
+Vi ſkal frygte og elſke Gud, ſaa vi ikke fkader vor nee 
+
+
+* 
+
+
+7 
+5 
+£ 
+
+
+De ti bud. 15 
+
+
+7 tes ente eller tilfsier ham noget ondi derpaa, men 
+hjcelper og ſtaar ham bi i al legemlig ned. 
+
+
+29. Hvorledes overtrœeder vi dette bud? 
+1. Bed at berpve vor neſte livet eller tilfgie ham no- 
+gen jfade paa hans legeme. 
+1 Moſ. 9, 6. Hvo, ſom udpjer menneſkets blod, ved men— 
+nejfet jfal hans blod udoſes; thi i Guds billede ſkabte Gud 
+menneffet. 
+
+2. Bed had, vrede, ſkjeldsord og enhver froenfende ad- 
+feerd mod vor neſſte. 
+
+1 Joh. A 15.. Hver den, ſom hader fin broder, er en mand— 
+draber, og J ved, at ingen manddraber har det evige liv bli— 
+vende i ſig. 
+
+Ef. 4, 31. Al bitterhed og hidſighed og vrede og ſtrigen 
+og beſpottelſe vere langt fra eder tilligemed al ondſkab. 
+
+73. Kan vi ogſaa drebe vor neſtes jjeel? 
+
+Ja, naar vi ved forforelſe og fſlet eksempel bringer 
+ham til at ſynde og ſaaledes gjor vort til hans jjeel3 for- 
+tabelſe. 
+
+Rom. 16, 18. Ved ſode ord og ſmigrende tale forfgrer de 
+de enfoldiges hjerter. 
+
+Matth. 18, 7. Ve det menneffe, ved hyilket forargelſen 
+kommer! 
+
+74. Har vi lov til at tage livet af os ſelv? 
+
+Nei, alene Gud, ſom har givet os livet, har ret til at 
+
+tage det. 
+
+
+75. Hvad befaler Gud os i det femte bud? 
+Vi ſkal hjelpe vor neeſte i al timelig nod og omgaaes 
+
+
+ham i kjerlighed og ſagtmodighed. 
+
+
+Luk. 10, 33—35. Matt. 25, 35. 36. 
+Ef. 4, 32. Varer velvillige mod hverandre, barmhjertige, 
+ſaa J tilgiver hverandre, ligeſom og Gud har tilgivet eder i 
+
+
+Kriſtus. 
+
+
+16 Den fprite part. 
+Detjjettebud. 
+Du fkal ikke bedrive hor. 
+
+
+Det er: 
+
+
+Vi ſkal frygte og elſte Gud, ſaa vi lever et kyfkt og 
+tugtigt levnet, hverken ſiger eller gjor noget utugtigt; 
+enhver jfal elſke og cere Jin egtefcelle. 
+
+
+76. Hvorledes overtredes dette bud? 
+1. Naar egtefolk er utro mod hverandre. 
+Ebr. 13, 4. Egteſkabet veere i agt og ere hos alle. 
+2. Bed alle flags utugtige tanker, lyſter, ord og gjer— 
+ninger i eller udenfor egteſtanden. 
+
+
+Ef. 5, 3. Horeri og al urenhed nevnes end ikke iblandt 
+eder ſom det ſommer de hellige. 
+
+
+77. Hvem har indſtiftet egtejfabet? 
+
+
+Sud har ſelv indſtiftet det i paradiſet. 
+1 Moſ. 2, 21—24; 1, 27. 28. Matth. 19, 4—6. 
+
+
+78. Hvorledes betragter utro egtefolk denne Guds hellige 
+indſtiftelſe? 
+
+De foragter den og paadrager ſig derved Guds dom. 
+Ebr. 13, 4. Skjorlevnere og horkarle ſkal Gud Damme. 
+79. Sig mig nogle ſteder i ffriften, hvor alſlags ukyſthed 
+forbydes. 
+
+Farer ikke vild: hverken ſkjgrlevnere, ei heller hor— 
+karle, ei heller blͤdagtige, ei heller de, ſom ſynder mod 
+naturen, ſkal arve Guds rige. 1 Kor. 6, 9. 
+
+Jeſus ſiger: „Hver den, ſom ſer paa en kvinde for 
+at begjeere hende, har allerede bedrevet hor med hende i 
+ſit hjerte.“ Matth. 5, 28. 
+
+Ingen raadden ſnak udgaa .ıF eders mund! Ef. 4, 29. 
+
+
+2 
+
+
+Ben. 
+— N ’ 1 
+
+
+De ti bud. 17 
+
+
+| 80. Hvorfor er denne ſynd ſaa afſtyelig? 
+Fordi den mere end nogen anden ſynd beſmitter baa— 
+
+
+de jjel og legeme. 
+
+
+81. Hvorledes ſkal vi bevare os for ufyffhed? 
+
+Vi kkal vaage, bede og vogte os for alt det, ſom op⸗ 
+tender de onde lyſter. 
+
+Matth. 26, 41. Vaag og bed, at J ikke ſkal falde i fri⸗ 
+ſtelſe. f 
+
+82. Hvad er det, fom optender de onde lyſter? 
+
+Fraadſeri og drukkenſkab, uſedelige og letſindige for— 
+ngieljer, jlet jelifab, loesning af jlette boger og alt det, 
+ſom voeffer kjodelige og urene tanker. 
+
+
+83. Er ikke fraadſeri og drukkenſkab i fig feld ſtor ſynd? 
+
+Jo visſelig; fraadſeri og drukkenſkab er en ſkjendig 
+misbrug af Guds gaver, hvorved vi fordeerver legeme 
+og ſjeel og udeluffer os ſelv fra Guds rige. 
+
+Luk. 21, 34. Vogter eder feld, at ikke eders hjerter be⸗ 
+ſveres med fraadſeri og drukkenſkab og med ſorg for nering, 
+og hin dag kommer uforvarende over eder. 
+
+84. Hvad befaler Gud os i det ſjette bud? 
+
+Vi ſkal leve et kyfkt og tugtigt levnet, enten vi er gifte 
+
+eller ugifte, og enhver ſkal elſke og «re fin egtefcelle. 
+
+
+Detſyvende bud. 
+
+
+Du ſkal ikke ſtjele. 
+Det er: 
+
+Vi fkal frygte og elife Gud, jaa vi ikke tager vor ne- 
+ſtes penge eller gods fra ham og ikke tilvender os dem 
+med falſke varer eller anden ſvig, men hjelper ham at 
+fremme fin nering og bevare fit gods. 
+
+
+18 Den forſte part. 
+
+
+85. Hvad er det at ſtjele? 9 
+Det er at ſkille nejten ved noget af hans gods, enden 2 
+det allermindſte, mod hans vilje. 
+
+
+86. Paa hvor mange maader kan man ſticle? 
+Paa en grovere eller finere maade. 
+
+
+87. Hvem begaar det grove tyveri? 88 
+Alle de, ſom ligefrem, uden mindſte ſkin af ret, tager 
+neſtens penge eller gods. 
+Ef. 4, 28. Den, ſom ſtjal, ſtjeele ikke fremdeles. 
+
+
+88. Hvem begaar det fine tyveri? 
+Alle de, ſom ved nogenſomhelſt ſvig tager eller 5 
+bageholder fremmed gods. 
+1 Thesſ. 4, 6. Ingen ffal forurette eller bern fin bro⸗ 
+der i nogen ſag; thi Herren er hevner over alt faadant. 
+
+
+89. Er det ſynd at herle med en tyv? 
+Ja, „heeleren er ikke bedre end ſtjeleren“. 
+Ordſpr. 29, 24. Den, ſom deler med en typ, hader fin ſjel. 
+
+
+90. Hvad dom felder Guds ord over alle tyve og rovere? 
+
+De ſkal ikke arve Guds rige. 
+
+1 Kor. 6 10. Hverken tyve eller rovere ſkal arve Guds rige. 
+
+91. Kan ikke enhver gjore med fit gods, hvad han vil? 
+
+Nei, vi er husholdere over Guds gaver og fkal engang 
+gjore regnjfab derfor. 
+
+Luk. 16, 2. Matth. 25, 14—30. 
+
+92. Hvad befaler Gud os i det ſyvende bud? 
+
+Vi ſkal veere redelige i al vor feerd og hjeelpe vor nee— 
+ſte til at fremme fin nering og bevare fit gods. 
+
+1 Joh. 3, 17. Den, ſom har verdens gods og fer Jin bro= 
+der lide mangel og lukker fit hjerte for ham, hvorledes bliver 
+Guds 1 i ham? 
+
+Jak. 2, 13. Der ffal gaa en ubarmhjertig dom over den, 
+ſom ikke gjor barmhjertighed. 
+
+
+| De ti bud. 8 | 19 
+Det ottende bud. 
+
+
+Du fkal ikke ſige falfft vidnesbyrd mod din naſte. 
+Det er: 
+
+Vi ffal frygte og elſke Gud, ſaa vi ikke lyver paa vor 
+neſte, ikke forraader ham, ikke bagtaler ham, ikke paa— 
+fgrer ham ondt rygte, men undſkylder ham, taler vel om 
+ham og tager alt i den bedſte mening. 
+
+
+93. Hvad er falſtt vidnesbyrd? 
+Al ujandferdig tale om neſten i eller udenfor retten. 
+
+
+94. Hvorledes ſiges faljft vidnesbyrd i retten? 
+Naar et vid ne ſtadfeſter logn, eller en do mmer 
+demmer logn at vere ſandhed og ret at veere uret. 
+
+
+95. Hvorledes ſiges falſkt vidnesbyrd udenfor retten? 
+
+Naar vi i daglig tale lyver paa vor nefte, bagtaler 
+ham og forer ham i ondt rygte. 
+
+Ef. 4, 25. Afleg Ipan og tal ſandhed, hver med fin neſte. 
+96. Er det ſynd at tale om naſtens feil, naar det, vi ſiger, 
+
+er ſandt? 
+
+Ja, naar vi gjer det af et ukjcrligt hjerte, enten for 
+at ſkade vor nete eller af letſindighed og ſladrelyſt. 
+
+Matth. 12, 36. Menneſkene ſkal ajgre regnffab paa dom- 
+mens dag for hvert utilbprligt ord, ſom de har talt. 
+
+
+97. Hvad befaler Gud os i det ottende bud? 
+
+Vi fkal altid vere ſanddrue, undſkylde og tale vel om 
+vor neſte, ſaalangt ſandheden tillader det, og tage alt i 
+den bedſte mening. | 
+
+1 Kor. 13, 5—7. Sieerligheden teenfer ikke ondt; den gle- 
+der fig ikke over uretferdighed, men aleder fig ved ſandhed; 
+den fordrager alt, tror alt, haaber alt, taaler alt. 
+
+
+2) Den fprite part. 
+Detniendebud. 
+Du fkal ikke begjere din neſtes hus. 
+
+
+Det er: 
+
+Vi fkal frygte og elſke Gud, ſaa vi ikke med ſvig eller 
+liſt tragter efter vor nœeſtes arv eller gods og ei ſoger at 
+tilvende os det, om der end kunde ſynes nogen ret at 
+beere paa vor ſide, men hjeelper ham, at han maa beholde 
+ſit ubeſkaaret. 
+
+
+Det tiende bud. 
+
+
+Du ſkal ikke begjere din neſtes huſtru eller hans tje⸗ 
+ner eller hans pige eller hans okſe eller hans aſen eller 
+noget af det, ſom hyrer din naſte til. 
+
+Det er: 
+
+Vi ſkal frygte og elife Gud, ſaa vi ikke vil tilvende os 
+vor naſtes huſtru eller tjener eller fee ved nogen under- 
+fundighed, ikke ſkille ham af med dem enten med vold 
+eller nogen liſt, men paaminde og tilholde huſtru og tje— 
+nere at forblive tro og gijgre,. hvad de er ſkyldige. 
+
+98. Hvad forbyder Gud os i det niende og tiende bud? 
+
+Al ſyndig lyſt efter det, ſom horer vor neeſte til. 
+
+99. Hvad befaler Gud os i det niende og tiende bud? 
+
+Vi ſkal hjertelig unde vor neeſte alt godt, alede os 
+ved hans velfeerd og gjere vort til, at han kan beholde, 
+hvad der tilherer ham. 
+
+
+e 
+
+
+De ti bud. 21 
+
+
+100. Hvad kræever nu Gud af os i fin hellige lov? 
+uldkommen renhed og hellighed i alle vore tanker, 
+begjeeringer, ord og gjerninger. 
+
+Jak. 2, 10. Hvo, ſom holder den hele lov, men ftgder an i 
+ett bud, er bleven ſtyldig i dem alle. 
+
+Matth. 5, 48. IJ ffal vere fuldkomne, ligeſom eders Fader, 
+ſom er i himlene, er fuldkommen. 
+
+101. Hvad ſiger Gud om alle ſine bud? 
+
+Jeg, Herren din Gud, er en nidfjer Gud, ſom hjem⸗ 
+ſoger fedres ondſkab paa born, paa dem i tredje og paa 
+dem i fjerde led, paa dem, ſom hader mig; men jeg gjor 
+miſkundhed i tuſend led mod dem, ſom elffer mig, og ſom 
+holder mine bud. 
+
+Det er: 
+
+Gud truer haardelig alle dem, ſom kranker og over— 
+trœder disſe bud; derfor ſkal vi frygte for hans vrede og 
+ikke handle imod dem. 
+
+Derimod lover han alle dem, ſom holder disſe bud. 
+naade og alt godt; derfor ſkal vi ogſaa elſke ham og for— 
+lade os paa ham og gjerne folge hans befalinger. 
+
+102. Hvad minder Gud os om i disſe ſine ord? 
+
+Han minder os om, at han er en nidfjer Gud, ſom 
+
+i hellig vrede ſtraffer al ſynd. 
+
+
+103. Hvad er ſynd? 
+Synd er alt det, ſom ſtrider mod Guds lov. 
+
+
+104. Hvad er arveſynden? 
+
+Vor naturs medfpdte vanart, dybe fordeervelfe og onde 
+tilbsielighed. 
+
+Salm. 51, 7. Se, i misgjerning er jeg fodt, og i fund har 
+min moder undfanget mig. 
+
+Rom. 5, 12. Synden kom indei verden ved ett menneſke, 
+og deden ved ſynden, og ſaaledes trengte doden igjennem til 
+alle menneſker, idet de ſyndede alle. 
+
+
+22 Den fprite part. 
+105. Hvad er gjerningsſynd? 
+
+
+Alle onde tanker, begjeringer, ord og gjerninger, 24 
+
+
+ſom kommer af arveſynden. 
+106. Er det ligeſaavel ſynd at undlade det Ne ſom at 
+gjgre det onde? 
+
+
+Ja visſelig; den, ſom ved at gigre godt og gjer det 
+ikke, for ham er det ſynd. Jak. 4, 17. f 
+
+
+107. Lever Guds born altid efter fin himmelſte Faders vilje? 
+De afjfyr det onde og ſoger af hjertet at holde Guds 
+bud; men de erfarer daglig, at de ſynder, og at det nye 
+liv er ſkrobeligt hos dem. 
+Salm. 19, 13. Hvo merker, hvor ofte han feiler? For⸗ 
+lad mig mine lonlige braſt! 
+Rom. 7, 19. Det gode, ſom jeg vil, gjer jeg ikke; men det 
+onde, ſom jeg ikke vil, det gjor jeg. 
+108. Hvad gjor Guds born, naar de merker ſynden hos fig? 
+De bliver inderlig bedrppede, beder Gud om tilgi⸗ 
+velſe og ſoger alvorlig at aflegge ſynden. 
+
+
+109. Hvordan er verdens borns forhold til ſynden? 
+De finder behag i den og ſoger ikke tilgivelſe hos 
+Gud. 
+110. Hvad truer Gud dem med, ſom overtreder hans bud? 
+Han vil hjemſsoge, det er: ſtraffe deres ondſkab. 
+
+
+111. Hvorledes ſtraffer Gud ſynden? 
+
+
+Baade paa legeme og fjel, baade i tid og evighed. 
+Gal. 3, 10. Forbandet er hver den, ſom ikke bliver ved i 
+alle de ting, ſom er ffrebne i lovens bog, ſaa at han gjor dem. 
+
+
+112. Hvad lover Gud dem, ſom holder hans bud? 
+Han vil gigre miſkundhed mod dem indtil tuſend led. 
+
+
+De ti bud. n 23 
+
+
+113. Hvad forjtaaes her ved miſkundhed? 
+
+
+Alt godt for legeme og ſjeel i tid og evighed. 
+1 Tim. 4, 8. Gudfrygtighed er nyttig til alle ting, da den 
+har forjettelfe for det liv, ſom nu er, og for det tilkommende. 
+
+
+\ 
+
+
+114. Hvilken ſaligheds⸗vei viſer altſaa loven os? 
+Den ſiger: „Hold budene, ſaa ſkal du blive ſalig.“ 
+Luk. 10, 28. Gjor dette, ſaa ſkal du leve. 
+
+
+115. Kan da noget menneſke holde Guds bud ſaaledes, at han 
+
+kan blive retferdig for Gud og ſalig? 8 
+
+Nei; ethvert menneſke er en ſynder og fattes den Fjeer- 
+lighed, ſom er lovens opfyldelſe. 
+
+Rom. 10, 3. Da de ikke kjender Guds retfeerdighed og trag— 
+
+
+ter efter at oprette en egen retfeerdighed, underkaſter de fig 
+ikke den Guds retferdighed. 
+
+
+116. Viſer da Gud os i ſit ord en dei, paa hvilken en ſynder 
+kan blive retferdig for ham og ſalig? 
+Ja, ved ſit hellige evangelium. 
+Rom. 1, 16. Kriſti evangelium er en Guds kraft til ſalig⸗ 
+gigrelfe for hver den, ſom tror. 
+
+
+117. Hvor i katekismen handles der om evangeliet? 
+J de fire ſidſte parter. 
+
+
+Den anden part. 
+
+
+Troens artikler. 
+
+
+18. Hvorom handler troens artikler? 
+Om den treenige Guds veeſen, vilje og gjerninger. 
+
+
+119. Hvoraf ved du, at Gud er til? 
+1. Af verdens ſkabelſe, opholdelſe og ſtyrelſe. 
+Rom. 1, 19. 20. Det, ſom man kan vide om Gud, er 
+aabenbaret dem; thi Gud har aabenbaret dem det; thi hans 
+
+
+24 | Den anden part. 
+
+
+uſynlige veſen, baade hans evige kraft og e 
+ſees fra verdens fkabelſe af, idet de feria e gierningern 
+ſaa 5 ikke har nogen undſkyldning. 3 
+Af ſamvittigheden, ſom frygter, naar leg dir 
+= og er glad, naar jeg gjor godt. 3 
+
+
+Rom. 2, 15. De (hedningerne) viſer lovens gjerning 1 4 
+
+
+bere ſkreven i deres hjerter, idet deres ſamvittighed vidner 
+
+
+med, og tankerne indbyrdes anklager eller og forſvarer hver⸗ 5 
+
+
+andre. 8 
+3. Af Guds eget ord, hvori han klareft vidner om ſig 
+ſelv. 
+
+
+Joh. 1, 18. Ingen har nogen tid ſeet Gud; den enbaarne 
+Son, ſom er i Faderens ſkjod, han har forklaret ham. 
+
+
+120. Hvad er Gud? 
+
+
+Gud er en aand, ſom er evig, almegtig, alvidende, 
+alleſtedsncervcœrende, vis, god, barmhjertig, hellig, ſand⸗ 
+dru og retferdig. 
+
+Joh. 4, 24. Gud er en aand, og de, ham tilbeder, bor til⸗ 
+bede i aand og ſandhed. 
+
+Salm. 90, 2. For bjergene blev til, og du frembragte 
+jorden og jorderige, ja fra evighed til evighed er du, a 
+
+Luk. 1, 37. Hos Gud er ingen ting umulig. 
+
+1 Joh. 3, 20. Gud kjender alle ting. 
+
+Ap. gjern. 17, 27. Herren er ſandelig ikke langt fra nogen 
+af os. . 
+
+Salm. 104, 24. Herre, hvor mange er dine gjerninger! 
+Du gjorde dem alle viſelig. 
+
+1 Joh. 4, 16. Gud er kjerlighed. 
+
+Salm. 106, 1. Priſer Herren; thi han er god, thi hans 
+miſkundhed varer evindelig. 
+
+Salm. 103, 13. Som en fader forbarmer ſig over ſine 
+bern, forbarmer Herren ſig over dem, ſom frygter ham. 
+
+Eſ. 6, 3. Hellig, hellig, hellig er den Herre Zebaoth, al 
+jorden er fuld af hans herlighed. 
+
+
+Troens artifler. 25 
+
+
+ee 
+* a 
+nz 4 Mof. 23, 19. Gud er ikke et mennejffe, at han ffulde Inbe, 
+5 Be ee et mennejfes barn, at han ſtulde angre. 
+
+
+Salm. 7, 12. Gud er en retferdig dommer. 
+121. Er der flere end een Gud? 
+Nei, der er kun en eneſte ſand Gud og ellers ingen 
+
+
+foruden ham. 
+5 Moſ. 6, 4. Hor, Israel, en bor Gud, Herren er een. 
+
+
+122. Hvor mange perſoner er der i Gud? 
+
+Tre: Faderen, Sonnen og den Hellig-Aand; disſe tre 
+er ett og hverandre fuldkommen lige i vejen og verdig— 
+hed. 
+
+Matth. 28, 19. Gaar hen og gjor alle folk til diſciple, idet 
+
+J dober dem i Faderens og Sonnens og den Hellig-Aands 
+navbn. 
+
+
+ee 
+
+
+Den forſte artikel. 
+* Om ſkabelſen. 
+
+
+Jeg tror paa Gud Fader, almagtigſte, himlens og 
+jordens ffaber. 
+Det er: 
+
+
+Jeg tror, at Gud har jfabt mig tilligemed alle andre 
+ſkabninger, at han har givet mig legeme og ſjel, sine, 
+gren og alle andre lemmer, fornuft og alle ſanſer; 
+
+og ikke det alene, men jeg tror ogſaa, at han opholder 
+alle ting, ſom ellers maatte forgaa, at han rigelig og 
+daglig forſorger mig med al ngötgrft og nering for dette 
+legeme og liv og giver kleeder, ſko, mad og drikke, hus og 
+hjem, egtefcelle, born, mark, fee og alt det, ſom godt er. 
+
+Jeg tror ogſaa, at han forſvarer mig imod al fare, at 
+han afvender og forhindrer alt ondt, 
+
+
+Po 
+
+
+26 ge Den anden par. | 
+
+
+Pürmhiertiohed 
+For alt dette er jeg fkyldig til at takte ham, love bn, 
+adlyde hans vilje alleſteds og tjene ham. a 
+Det er altſammen baade viſt og ſandt i alle maader. 
+
+
+123. Hvad vil det ſige, at du tror paa Gud Fader? 
+
+Jeg tror, at Gud er Jeſu Kriſti fader og min fader, 
+sg jeg overgiver mig til hans naade og e med 
+mit hjertes hele tillid. 
+
+
+124. Hvorfor kalder vi Gud himlens og jordens ffaber? 
+
+Jordi han ved fit almegtige ord har frembragt ver— 
+den og alt, hvad deri er. 
+
+Salm. 33, 9. Han talte og det ffede; han bod, og det ſtod 
+der. 5 
+
+125. Tager Gud fig fremdeles af den fkabte verde 
+
+Ja, ved ſit naadige forſyn opholder og ſtyrer han alle 
+ting. 
+
+
+126. Hvad vil det ſige, at Gud opholder alle ting? 
+
+Han lader alle ting vedblive, faaleenge han finder 
+det tjenligt, og drager faderlig omſorg for alle ſine flkab⸗ 
+ninger. 
+
+1 Moſ. 8, 22. Saalenge jorden er til, ſkal jed og hoſt og 
+froſt og hede og ſommer og vinter og dag og nat ikke aflade. 
+
+Ap. gjern. 17, 25. Gud giver alle liv og aande og alle 
+ting. 
+
+127. For hvem ſorger Gud meſt? 
+
+For menneſkene, og iſcer for fine troende born. 
+
+Matth. 6, 26. 27. 28. 30. Ser til himmelens fugle! De 
+ſaar ikke, heiter ikke og ſamler ikke i lader, og eders himmelſle 
+Fader foder dem; er ikke J meget mere end de? Men hvo 
+EUR eder kan legge en alen til fin vekſt, endog han bekymrer 
+
+
+Troens artifler. | 24 
+
+
+lliljerne paa marken, hvorledes de vokſer: de arbeider ikke, 
+ſpinder heller ikke. — Nlader da Gud ſaaledes det gras paa 
+| marken, ſom ſtaar idag og imorgen kaſtes i ovnen, ſkulde han 
+ikke meget mere klede eder, J lidet troende? 
+
+1 Hvorledes ſtyrer Gud menneſlene med henſyn til deres 
+f | i ſynder? 
+
+Han taaler, at de ſynder, jeetter greenſer for deres ſynd 
+og ſtyrer ſagens udfald ſaa, at alting maa tjene dem til- 
+gode, ſom elſker ham. 
+
+1 Moſ. 50, 20. J teœnkte ondt mod mig, men Gud tenkte 
+det til det gode. 5 
+129. Skjanner vi altid Guds forſyns veie? 
+
+Nei, de er ofte ſkjulte for vore gine; men vi ved, at 
+de ogſaa da er de kjerligſte og bedſte. 
+
+Eſ. 55, 8. 9. Mine tanker er ikke eders tanker, og eders 
+veie er ikke mine veie, ſiger Herren; thi ſom himmelen er hoi⸗ 
+ere end jorden, ſaa er mine veie hoiere end eders veie og mine 
+tanker hgiere end eders tanker. 
+
+
+30. I hvis haand fkal du altſaa trygt logge al din ſag? 
+
+J Guds haand, der forſvarer mig mod.al fare og af— 
+vender og forhindrer alt ondt. 
+
+131. Har du fortjent, at Gud er ſaa god mod dig? 
+
+Nei ingenlunde; alt dette gjor han ikke, fordi jeg har 
+fortjent det, men ene og alene af ſin faderlige godhed og 
+barmhjertighed. 
+
+1 Mof. 32, 10. 
+
+132. Hvad ſkylder du Gud for al hans godhed? 
+
+Jeg fkal taffe ham, love ham, adlyde hans vilje alle 
+ſteds og tjene ham. 
+Salm. 103, 2. Min jjel, lov Herren og glem ikke alle hans 
+velgjerninger! 
+
+
+133. Hvilke er de ypperſte himmelſke ſkabninger? 
+De hellige engle. 
+
+
+28 Dien anden part. >: rs ae 
+
+
+134. Hvad er de hellige engles gjerning? 
+De lover Gud og udfsorer hans befalinger, iſcer ved 
+at tjene de troende. 
+
+
+Ebr. 1, 14. Er de ikke alle tjenende aander, ſom üudſendes 
+til tjeneſte for deres ſtyld, ſom ſkal arve ſalighed? 
+
+
+135. Er der ikke ogſaa onde engle? 
+Jo, der er onde engle, ſom ved hovmod og ulydighed 
+
+
+er faldne af fra Gud og for evig udelukkede fra hans ſam⸗ 
+fund. Deres fyrſte er djeevelen. 
+
+
+136. Hvilke er de ypperſte jordiſke ſkabninger? 
+Menneſkene, ſom Gud ſatte til at herſke over jorden. 
+
+
+137. Hvordan var menneſket, da det blev ffabt af Gud? 
+
+
+Adam og Eva var uffyldige, uden ſynd og lig Gud. 
+1 Moſ. 1, 27. Gud ſtabte menneſket i fit billede, han 
+ſkabte det i Guds billede; mand og kvinde ſkabte han dem. 
+
+
+138. Hvori beſtod Guds billede hos mennejfet? 
+J ſand visdom, retfeerdighed og hellighed, fred og 
+gleede. 
+
+
+Ef. 4, 24. Ifsrer det nye menneſke, ſom er ſkabt efter Gud 
+i ſandhedens retfcerdighed og hellighed. 
+
+
+139. Hvad gavn havpde legemet af Guds billede? 
+Fuldkommen ſundhed, udsdelighed og et ſorgfrit op— 
+hold i paradiſets frugtbare og yndige have. 
+
+
+140. Vedblev vore forſte forceldre at vere uſtyldige og 
+uden ſynd? 
+Nei, de faldt og miſtede Guds billede; derved kom 
+ſynden og deden ind i verden. 
+1 Moſ. 2, 17. Paa den dag, du eder af det, ſkal du visſe⸗ 
+lig dp. 
+Rom. 6, 23. Syndens ſold er doden. 
+
+
+1 * 
+
+
+Troens artikler. 29 
+
+
+141. Hvori beſtod iſer deres ſynd? 
+Den beſtod iſcer i deres hjerters vantro, egenkjeerlig— 
+hed og ulydighed mod Gud. 
+
+
+142. Hvem forforte dem til denne ſynd? 
+
+De lod ſig forfere af Djavelen. 
+
+5. Joh. 8, 44. 
+
+143. Hvorledes har ſynden ſtadet menneſtets ſjel? 
+
+1. Den har formorket forſtanden. 
+
+1 Kor. 2, 14. 
+
+2. Den har gjort viljen uduelig til det gode og tik 
+bgielig til alt ondt. | 
+
+Rom. 8, 7. Kjodets farı3 er fiendſkab mod Gud. 
+
+3. Den har forſtyrret ſamvittighedens glede og fred. 
+
+1 Moſ. 3, 8. 10. 
+
+144. Hvorledes har ſynden ſkadet menneſkets legeme? 
+
+Den har gjort det til et redjfab for alle ſlags onde ly 
+ſter, paafort det ſygdom, nod, utallige ſmerter og om 
+ſider doden. 
+
+Job 14, 1. 2. Et menneffe, fpdt af en kvinde, lever en ſtak— 
+ket tid og mœettes af uro; ſom en blomſt ſkyder han op og vis— 
+ner hen, og han flygter bort ſom ſkyggen og bliver ikke ſtaa— 
+ende. 
+
+
+145. Er alle menneſker blevne ſyndere ved vore forſte forcel— 
+
+
+dres fald? 
+
+Ja; fra vore forite forceldre har ſynden og doden for— 
+plantet fig til den hele menneſkeſlegt. 
+
+Rom. 5, 18. Ved ens fald er fordemmelſe kommen over 
+alle menneſker. Se ſp. 104. 
+
+146. Vil da Gud lade menneſkene gaa evig fortabt? 
+
+Nei; Gud har i kjerlighed ſendt ſin ſon, Jeſus Kri— 
+ſtus, til verden for at frelſe menneſkene. 
+
+Joh. 3, 16. Saa har Gud elfſket verden, at han har give! 
+fin Son, den enbaarne, forat hver den, ſom tror paa ham, ikkt 
+ſkal fortabes, men have et evigt liv. 
+
+
+30 | Den anden part. 
+
+
+147. Naar blev denne frelſer forſt lovet verden? | 
+Straks efter ſyndefaldet. f 
+1 Moſ. 3, 15. Kvindens fed ffal knuſe ſlangens hobed. * 
+
+148. Naar blev Kriſtus ſendt til verden? 
+J tidens fylde, det er: til den tid, Gud ſelv havde be f 
+
+
+ſtemt og beredt. 
+
+
+Gal. J, 4. Da tidens fylde kom, udſendte Gud ſin Ehn, 
+fodt af en kvinde. 
+
+
+Den anden artikel. 
+
+
+Om gjenlosningen. 
+
+
+Jeg tror paa Jeſus Kriſtus, Guds enbaarne Spn, vor 
+herre, ſom blev undfangen af den Hellig-Aand, fpdt af 
+jomfru Maria, pint under Pontius Pilatus, Forsfeitet, 
+dyd og begraven, nedfor til Helvede, opſtod tredje dag 
+fra de dyde, opfor til himmels, ſidder hos Guds, den al⸗ 
+megtige Faders, Hpire haand, hvorfra han fkal igjen⸗ 
+komme for at dymme levende og dode. 
+
+
+Der er ; 
+Jeg tror, at Jeſus Kriſtus er ſand Gud, foͤdt af Fa⸗ 
+deren fra evighed; jeg tror ogſaa, at han er ſandt men⸗ 
+neſke, fͤdt af jomfru Maria, 
+at han er min herre, ſom har gjenleſt mig, der var 
+fortabt og fordemt til den evige dod, og ſom har friet 
+mig fra ſynd og fra dod og fra ſatans rige, hverken med 
+guld eller jplo, men med fit hellige og dyrebare blod og 
+med fin ubillige og uſtyldige dod. 
+Og det har han gjort altſammen derfor, at jeg fkal 
+bre hans egen ſom en ſynderlig ting, tjene ham retfeer⸗ 
+
+
+r 
+n 
+
+
+* 3 
+
+
+BE Troens artifler. 31 
+230 uſwldig og ſalig og ſtedſe leve og regjere med ham i 
+hans rige, ligeſom han opſtod fra de dode, lever og regje— 
+rer i evighed. Det er altſammen baade viſt og ſandt i 
+aalle maader. 
+149. Hvad vil det ſige, at du tror paa Jeſus Kriſtus? 
+Jeg overgiver mig til ham med hele mit hjertes til- 
+
+lid ſom min eneſte frelſer fra ſynd og dod og Satans 
+rige. 
+
+Ap. gjern. 4, 12. Der er ſlet ikke frelſe i nogen anden; 
+thi der er heller ikke noget andet navn under himmelen, ſom 
+er givet blandt menneſker, ved hvilket det bor os at vorde 
+frelſte. 
+
+150. Hvem er Jeſus Kriſtus? 
+Guds og Marias ſon, ſand Gud og ſandt menneſke. 
+
+
+151. Af hvem har han den guddommelige natur? 
+
+Af Faderen fra evighed. 
+
+152. Af hvem har han den menneffelige natur? 
+
+Den har han antaget af ſin moder Maria. 
+
+153. Hvorledes vidner den hellige ſkrift, at Jeſus Kriſtus er 
+ſand Gud? 
+
+Skriften kalder ham Guds enbaarne Son og ett med 
+Faderen. Den kalder ham ogſaa udtrykkelig Gud. 
+
+Joh. 10, 30. Jeg og Faderen, vi er ett. 
+
+Joh. 5, 23. Alle ſkal ere Sonnen, ligeſom de erer Fade— 
+ren. Hvo, ſom ikke erer Sonnen, rer ikke Faderen, ſom har 
+udfendt ham. 
+
+Joh. 1, 1. I begyndelſen var ordet, og ordet var hos Gud, 
+og ordet var Gud. 
+
+154. Hvorledes vidner ffriften, at Kriſtus baade er Gud og 
+menneſke? 
+
+Den figer: Ordet blev Eid og boede iblandt os. 
+
+1, 14. 
+
+155. Hvorfor maatte Guds Son blive ſandt menneſke? 
+
+Forat han kunde lide og ds for os menneſker. 
+
+
+32 Den anden part. 
+
+
+156. Hvorfor maatte vor Frelſer vere ſand Gud? 
+Forat hans dod og blod kunde have en a forjo- 
+nings kraft. 
+157. Er Jeſus undfangen og fodt med ſynd? | 
+Nei, han er undfangen af den Hellig-Aand og derfor 
+uden ſynd. N 
+Luk. 1, 35. Den Hellig-Aand ſkal komme over dig, og 
+den Hsieſtes Kraft ſkal overſkygge dig; derfor ffal ogſaa det 
+hellige, ſom föodes af dig, kaldes Guds Son. 
+158. Hvad betyhder det navn Jeſus? 
+Jeſus betyder en frelſer. 
+Matth. 1, 21. Du fkal kalde hans navn Jeſus; thi han 
+ffal frelſe fit folk fra deres ſynder. 
+159. Hvad bethder det navn Kriſtus? 
+Det ſamme ſom Mesſias, det er: den ſalvede eller 
+indviede. 
+160. Hvormed blev Jeſus ſalvet? 
+Med den Hellig⸗Aand og Kraft. 
+Ap. gjern. 10, 38. 
+161. Hvortil blev han ſalvet og indviet? 
+Til ypperſtepreſt, profet og konge. 
+162. Hpori beſtaar Kriſti ypperſtepreſtelige gjerning? 
+Han har ofret ſig ſelv for vore ſynder og beder altid 
+for os. 
+Ebr. 7, 27. Han frembar offer for folkets ſynder een gang 
+for alle, idet han ofrede ſig ſelv. 
+Rom. 8, 34. Han er ved Guds hgire haand og trader frem 
+for os. 
+163. Hvori beſtaar Kriſti profetiſke gjerning? 
+Han lerer os Guds vilje til vor ſalighed. 
+Luk. 24, 19. Han var en profet, megtig i gjerning og ord 
+for Gud og alt folket. 
+164. Hpori beitaar Kriſti fongelige gjerning? 
+Han regjerer, opholder og forſvarer fine troende imod 
+deres fiender. 
+
+
+Troen⸗ artikler. 33 
+
+
+eu, 1, 33. Han ſkal veere en konge over Jakobs hus evin⸗ 
+bel og der ſtal ikke veere ende paa hans kongerige. 
+
+1065. Hvad nabn har de troende efter Kriſtus? 
+
+De kaldes kriſtne, det er: ſalvede. 
+
+1 Joh. 2, 20. J har ſalvelſe af den Hellige og ved alt. 
+
+166. Hvormed har Kriſtus gjenloſt os? 
+
+Med ſit hellige og dyrebare blod og med ſin ubillige 
+og uffyldige dod har han betalt for vore ſynder, og ved 
+ſit hellige levnet og ſin fuldkomne lydighed har han op— 
+fyldt loven i vort ſted. 
+
+1 Petr. 1, 18. 19. Ikke med forkrenkelige ting, jglo eller 
+guld, er J forlgite fra eders forfengelige omgjengelje, men 
+med Kriſti dyrebare blod ſom et ulaſteligt og lydeloſt lams. 
+
+167. Hvem har Kriſtus gjenlsſt? 
+
+Mig arme, fortabte og fordemte menneffe. 
+
+1868. Har Kriſtus ikke gjenloſt alle menneſker? 
+
+Jo; Kriſtus Jeſus gav fit liv til en gjenlosning for 
+Lim 2, 6. 
+
+1 Joh. 2, 2. Han er en forſoning for vore ſynder, dog ikke 
+for vore alene (nemlig de troendes), men ogſaa for hele ver— 
+dens. 
+
+169. Bliver dog ikke mange fordgmte af dem, ſom Kriſtus har 
+gjenloſt? 
+Jo visſelig; de ſtoder ham fra fig i ubodfeerdighed og 
+vantro. 
+2 Petr. 2, 1. De fornegter den herre, ſom har kjobt dem, 
+og forer over fig ſelv en haſtig fordervelfe. 
+
+Joh. 3, 18. Hvo, ſom ikke tror, er allerede domt, fordi han 
+
+ikke har troet paa Guds enbaarne Sons navn. 
+170. Hvem faar del i Kriſti gjenlosning? 
+
+De, ſom omvender ſig og tror paa ham. 
+
+171. Hvad frugt har den troende af Kriſti gjenlosning? 
+Han er ved den friet Fa ſunden doden og Satans 
+
+
+rige. 
+
+
+e 
+1 * 4 ud 
+a \ 
+
+
+34 Den anden part. 
+
+
+172. Hvorledes er den troende ved Kriſti gjenlosning friet 
+fra ſynden? 
+1. Syndens ſkyld og ſtraf er borttagen fra ham. 
+Kol. 1, 14. J Kriſtus har vi ved hans blod forlgsning, 
+nemlig ſyndernes forladelfe. 
+2. Synden herſker ikke mere over ham. 
+Rom. 6, 14. Synden fkal ikke herſte over eder. 
+
+
+3. Synden bliver ved en ſalig dod ganffe udryddet 
+
+
+hos ham. | 
+
+
+173. Hvorledes er den troende ved Kriſti gjenlosning friet 
+fra doden? 
+
+Den aandelige dod har tabt fin magt over ham, den 
+timelige dod er bleven ham en indgang til livet, og den 
+evige dad er ikke mere at frygte for ham. 
+
+Joh. 11, 25. 26. Jeſus ſagde: Jeg er Oßpſtandelſen og 
+livet; hvo, ſom tror paa mig, om han end dor, ſkal han dog 
+leve. 
+
+
+174. Svorledes er den troende ved Kriſti gjenlosning friet 
+fra Satan og hans rige? 
+
+Satan har ingen magt over den troende, naar han 
+ikke ſelv giver fig i hans tjeneſte. 
+
+Chr. 2, 14. Han er bleven delagtig i kjod og blod, forat 
+han ved doden ſkulde gjere den magtesles, ſom havde dodens 
+veelde, det er Djevelen. 
+
+175. J hvilken henſigt har Kriſtus gjenlpft dig? 
+
+Jeg ſkal veere hans egen, leve med ham i hans rige 
+og tjene ham retfeerdig, uſkyldig og ſalig. 
+
+1 Kor. 6, 20. J er dyrefjpbte; ærer derfor Gud i eders 
+legeme og eders aand, hvilke horer Gud til. 
+
+
+176. Hvad gjorde Kriſtus for at blive vor frelſer og gjenleſer? 
+Han fornedrede fig ſelv og blev lydig indtil doden, 
+ja korſets dd. Fil. 2, 8. 
+
+
+Troens artifler. 35 
+
+
+177. Hvor mange ſthykker horer til Kriſti fornedrelſe? 
+Fem: 1) den fattige fadjel, 2) lidelſen, 3) korsfeeſtel⸗ 
+ſen, 4) deden, 5) begravelſen. | 
+178. Hvorfor begyndte Kriſtus fit liv med den fattige fodſel 
+i ſtalden? 
+For at viſe, at hans rige ikke er af denne verden, og 
+for ved fin fattigdom at gjore os rige. 
+
+
+179. Naar led han allermeſt? 
+J den ſidſte nat for ſin dod og paa langfredag, da 
+| han blev overgiven i fine fienders vold, bunden, jlagen, 
+ö Huditregen, tornekronet og tilſidſt naglet til korſet. 
+
+
+180. Led Kriſtus alene paa legemet? 
+Nei; hans ſtorſte lidelſe var en forferdelig ſjcleangſt 
+over vore ſynder. 
+
+
+181. Naar led han iſcer denne angſt? 
+
+J urtegaarden, da han ſvedede den blodige ſved og 
+ſagde: „Min ſjeel er bedrevet indtil doden;“ og paa kor— 
+jet, da han raabte: „Min Gud, min Gud, hvorfor har 
+du forladt mig?“ 
+
+Eſ. 53, 4. 5. Sandelig, vore ſygdomme har han taget paa 
+ſig, og vore piner har han baaret; han er ſaaret for vore over— 
+treedelfer, knuſt for vore misgjerninger; ſtraffen laa paa ham, 
+forat vi ſkulde have fred, og vi har faaet legedom ved hans 
+ſaar. N 
+
+182. Hvorledes bar Jeſus al ſin lidelſe? 
+
+Taalmodig ſom et lam, der fares til ſlagterbeenken. 
+7. 
+
+183. Hvad frugt har vi af Kriſti dod? 
+
+Derved er doden ſom ſyndens ſold betalt. 
+
+Rom. 5, 10. Vi blev forligte med Gud ved hans Sans 
+ded, da vi var fiender. 
+
+
+36 Den anden part. 
+
+
+184. Hvad trpft har vi af Kriſti begravelſe? 5 7275 
+Han har begravet vore ſynder, helliget vore grave 09 7 
+borttaget deres felhed. 3 
+185. Hvad ffal vi mene om Kriſti hele liv og lidelſe i Vale 
+fornedrelſe? 5 
+Hans liv og lidelſe er en forſoning for vore ſynder 
+og et eksempel for de troende paa hellighed i levnet og 
+taalmodighed i lidelſe. 
+1 Petr. 2, 21. Kriſtus har lidt for os og efterladt os et 
+eksempel, forat J ſkal efterfolge hans fodſpor. 
+186. Blev Kriſtus i fornedrelſen og doden? 
+Nei; Gud ophoiede ham og gab ham et navn, ſom er 
+over alt navn. Fil. 2, 9. 
+187. Hvor mange ſthykker horer til Kriſti ophoielſes 
+Fem: 1) hans nedfart til Helvede, 2) opſtandelſe, 3) 
+himmelfart, 4) jede hos Faderens heire haand, 5) gjen⸗ 
+komſt til dommen over levende og dode. | 
+
+
+188. Hvad udrettede Kriſtus, da han nedfor til Helvede? 
+Han aabenbarede den ſeir, han havde vundet over 
+
+
+Dievelen, og pradifede for aanderne, ſom var i forva⸗ 
+king Pert, g 
+189. Hvad gabn har vi af Kriſti opſtandelſe? 
+
+1. Den viſer os, at han er Guds Son, der har ſeiret 
+over deden og betalt for alle vore ſynder; ja uden den 
+var der ikke liv og frelſe. 
+
+Rom. 1, 4. Han blev kraftig beviſt at vere Guds Son ved 
+opſtandelſen fra de dgde. 
+
+2. Den giver os kraft til at ſtaa op fra den aandelige 
+dod og vandre ji et nyt og helligt levnet. 
+
+Rom. 6, 4. Ligeſom Kriſtus er opreiſt fra de dode ved Fa⸗ 
+derens herlighed, jaa ſkal og vi vandre i et nyt levnet. 
+
+
+Troens artifler. 37 
+
+
+3. Den forſikrer os om vore legemers opſtandelſe til 
+herlighed. | 
+1:90. SHpilten befaling gab Jeſus ſine diſciple i tiden efter 
+1 N ſin opſtandelſe? 
+Han bad dem, at de ſkulde gaa ud i verden og for— 
+kynde evangeliet for alle folk. (Misſionen). 
+Matth. 16, 15. Matth. 28, 19. 
+191. Hvor gik han derpaa hen? 
+Han forlod jorden med fin ſynlige neerveerelje og gik 
+ind til ſin Faders herlighed for at berede os et ſted i det 
+himmelfke hjem. 
+Joh. 14, 2. J min Faders hus er der mange varelſer; 
+jeg gaar bort for at berede eder ſted. 
+192. Hvad formaning ffal vi tage af Kriſti himmelfart? 
+Vi ſkal veere himmelfk ſindede, ja have lyſt til at fare 
+herfra og verre med Kriſtus. 
+Kol. 3, 1. Er J opreiſte med Kriſtus, da ſoger det, ſom er 
+oventil, hvor Kriſtus ſidder hos Guds hire haand. 
+193. Hvad betyder Kriſti jede hos Faderens hpire haand? 
+Kriſtus er ogſaa efter fin menneſkelige natur delagtig 
+i Guds magt og herlighed og herſker over alle ting. 
+1 Pet. 3, 22. Han er hos Guds hoire haand, idet engle 
+og magter og frefter er ham underlagte. 
+194. Hvad gavn har vi af Kriſti jede hos Faderens hire 
+haand? 
+Han forſvarer fit rige mod dets fiender, beder for os 
+og ſender os ſin Hellig-Aand. 
+
+
+195. Er Kriſtus ikke mere tilſtede her paa jorden? 
+Jo, paa en kraftig, ſkjent uſynlig maade. 
+Matth. 28, 20. Se, jeg er med eder alle dage indtil ver— 
+dens ende. 
+
+
+38 Den anden part. 
+
+
+196. Naar vil han anden gang komme ſynlig til verden? 
+Han vil komme igjen paa den vderſte dag for at 
+
+
+demme levende og dode. 
+
+Luk. 21, 27. Da ffal de je menneſtens ſon Keine i ſkyen 
+med kraft og megen herlighed. 
+
+2 Kor. 5, 10. Det bor os alle at aabenbares for Kriſti 
+domſtol, forat enhver kan faa efter det, ſom er ſkeet ved lege— 
+met, efter det, han har gjort, enten godt eller ondt. 
+
+
+197. Efter hvilken regel vil Kriſtus domme os? 
+Han vil domme os efter fit ord. 
+Joh. 12, 48. Det ord, ſom jeg har talt, det ſkal domme 
+ham paa den hderſte dag. 
+198. Er det nok, at du ved alt dette om Kriſtus 
+og holder det for ſandt? 
+
+
+Nei, den Hellig-Aand maa leere mig at kjende Kriſtus 
+
+
+i en ſand og levende tro. 
+
+
+Den tredje artikel. 
+
+
+Om helliggjorelſen. 
+
+
+Jeg tror paa den Hellig-Aand, en hellig, almindelig 
+kirke, de helliges ſamfund, ſyndernes forladelſe, kjodets 
+vpſtandelſe og det evige liv. Amen. 
+
+Det er: 
+
+Jeg tror, at jeg ikke af min ſtyrke eller fornuft kan 
+tro paa Kriſtus eller komme til Kriſtus, min herre; 
+
+men det er den Hellig-Aands gjerning, ſom har kal— 
+det mig ved evangeliet, ſom har oplyſt mig med fine ga— 
+ver, ſom har helliggjort og opholdt mig i den ſande tro; 
+
+ligeſom han ogſaa kalder, ſamler, oplyſer, helliggjor 
+den hele kriſtne menighed paa jorden og opholder den 
+hos Jeſus Kriſtus i den ſande og ene tro. 
+
+J denne kriſtne menighed giver han mig og alle tro— 
+
+
+Ae nr 
+
+
+— Troens artikler. 39 
+
+
+ende daglig en fuld ſyndernes forladelſe og vil paa den 
+yderſte dag opveeffe mig og alle dede og give mig med 
+alle troende et evigt liv. 
+
+Det er atſammen baade viſt og ſandt i alle maader. 
+
+
+199. Hvad vil det ſige, at du tror paa den Hellig-Aand? 
+
+
+Jeg jeetter hele mit hjertes tillid til ham ſom min 
+veileder og helliggjgrer, der giver mig kraft til at tro paa 
+Jeſus og leve efter hans vilje. 
+
+1 Kor. 12, 3. Ingen kan kalde Jeſus herre uden ved den 
+Hellig⸗Aand. 
+
+
+200. Hvem er den Hellig-Aand? 
+
+
+Sand Gud tilligemed Faderen og Sonnen. 
+
+1 Kor. 2, 10. Aanden ranſager alle ting, ogſaa Guds dyb— 
+heder. 
+
+1 Kor. 3, 16. Bed J ikke, at J er Guds tempel, og Guds 
+Aand bor i eder? 
+
+
+201. Hvad er den Hellig-Aands gjerning? 
+Han kalder, oplyſer, helliggjor og opholder. 
+202. Hvad vil det ſige, at den Hellig-Aand kalder menneſkene? 
+
+
+Han veekker vore hjerter til ſyndserkjendelſe og indby— 
+der os til at modtage Guds naade i Kriſtus. 
+
+Ef. 5, 14. Vaagn op, du, ſom ſover, og ſtaa op fra de dode, 
+og Kriſtus ſkal lyſe for dig. 
+
+
+203. Ved hyilket middel kalder den Hellig-Aand menneſkene? 
+
+
+Ved ordet, idet han ved loven voekker os og ved evan— 
+
+
+geliet indbyder os til Kriſtus. 
+
+Rom. 3, 20. Ved loven kommer ſyndens erkjendelſe. 
+
+2 Thesſ. 2, 14. Han kaldte eder ved vort evangelium til 
+at vinde vor heres Jeſu Kriſti herlighed. 
+
+Matth. 22, 1—14. 
+
+
+40 Den anden part. 
+
+
+204. vile midler bruger Gud for at FR enn til a 
+agte paa den Hellig-Aands kald? 
+
+
+Han bruger ſnart lidelſer, jnart velgjerninger, fan = H 
+
+
+andres eksempler og jaadant mere, ſom kan ben men⸗ 
+neſkene til eftertanke. 
+
+
+205. Folger alle menneſker den Hellig-Aands kald? 
+
+Nei, mange ſtaar den Hellig-Aand imod og vil ikke 
+omvende ſig og komme til Kriſtus. 
+
+Ap. gjern. 7, 51. J modſtaar altid den Hellig-Aand. N 
+
+€. 65, 2. Jeg udbredte mine hender den hele dag til et 
+gjenſtridigt folk. 
+206. Hvad er det at forherde fig? 
+
+Det er, at menneſket gjenſtridig vedbliver at foragte 
+og trodſe den Hellig-Aands paamindelſe i ſamvittighe⸗ 
+den. 
+
+207. Hvem fplger den Hellig-Aands kald? 
+
+De, ſom omvender ſig og tror evangeliet. 
+
+
+Mark. 1, 15. Tiden er fuldkommet, og Guds rige er ner; 
+omvender eder og tror evangeliet! 
+
+
+208. Hvad er det at omvende ſig? 
+
+Det er at erkjende fine ſynder med hjertelig anger og - 
+bedrovelſe, bekjende dem oprigtig for Gud og alvorlig 
+ſage hans naade i Kriſtus. 
+
+Eſ. 55, 7. Den ugudelige forlade ſin vei, og hver, ſom 
+gjor uret, ſine tanker, og omvende ſig til Herren, og han ſkal 
+forbarme ſig over ham. 
+
+2 Kor. 7, 10. Bedrsovelſen efter Gud virker omvendelſe til 
+ſalighed, ſom ikke fortrydes; men verdens bedrsovelſe virker 
+dpden. 
+
+209. Hvorledes kommer vi til erfjendelfe om, at Guds naade 
+er at finde i Kriſtus? 
+
+
+Ved den Hellig-Aands oplysning. 
+
+
+N 9 . 7 * 
+
+Er N ‚Ir 5 
+3 
+
+EL" \ 
+
+
+Troens artifler. 41 
+
+
+2210. Hoad vil det ſige, at den Hellig-Aand oplyſer os? 
+| Han gjor evangeliets ſandheder levende for vort 
+hlerte | 
+
+Joh. 14, 26; 16, 18. 
+
+
+5 211. Hvordan er vor kundſkab om disſe ſandheder, ſaalcenge 
+den Hellig-Aand ikke oplyſer vort hjerte? 
+Saalcenge er den blot en dod kundſkab, ſom ikke forer 
+til omvendelſe og tro, men lader menneffet blive i ſine 
+ſynder. 
+
+
+212. Hvori beſtaar den ſande og levende tro paa Jeſus Kriſtus? 
+
+Troen beſtaar deri, | 
+
+at en bodfeerdig Jjeel griber Jeſus Kriſtus ſom fin 
+eneſte frelſer fra ſynd, dod og Satans rige, 
+
+tager al ſin tilflugt til ham og hans fortjeneſte, og 
+bygger paa ham med fortrolig tillid. 
+
+
+213. Er det kun den bodferdige fjeel, der kan have denne tro 
+paa Jeſus Kriſtus? 
+Ja, den tro, ſom griber Kriſtus og hans forlesning, 
+kan alene virkes i det hjerte, der inderlig fsler ſin nod og 
+jammer under ſynden. 
+
+
+Matth. 9, 12. De karſte har ikke legen behov, men de, ſom 
+har ondt. 
+
+
+214. Er den ſande tro altid og hos alle lige ſterk? 
+
+Nei, undertiden er den meget ſvag og tor neppe til— 
+egne ſig Guds naade. 
+
+Mark. 9, 24. Jeg tror, herre! Hjelp min vantro! 
+
+
+215. Hvorpaa kjendes, at den ſvage tro er en fand tro? 
+Paa et alvorligt had til ſynden og en inderlig leeng— 
+ſel efter naaden. 
+
+
+216. Tager Gud imod en ſaadan ſvag tro? 
+Ja, naar den kun er ſand og oprigtig. 
+
+
+42 Den anden part. 
+
+
+den 2 nahe ſkal han ikke udjluffe. 
+
+
+217. Hvad gavn har et mennejfe af den ſande, levende tro b 
+Kriſtus? | 
+Han bliver ved den retfcerdiggjort, gjenfsdt, hellig⸗ 
+gjort og omſider evig ſalig. 
+
+
+218. Hvad erretferdiggjsrelſen? 
+
+Gud tilregner af naade en bodfeerdig og troende ſyn⸗ 
+der Kriſti retferdighed, 6 
+
+frikjender ham fra ſynden og dens ſtraf og anſer ham 
+i Kriſtus, ſom om han aldrig havpde ſyndet. 
+
+2 Kor. 5, 21. Den, ſom ikke vidſte af ſynd, har Gud gjort 
+til ſynd for os, forat vi ſkal i ham vorde retferdige for Gud. 
+
+Rom. 3, 24. De bliver retferdiggjorte uforſtyldt af hans 
+naade ved den forlosning, ſom er i Kriſtus Jeſus. 
+
+
+219. Hvad er det da, den troende faar ved retfeerdiggjsrelſen? 
+
+Syndernes forladelſe og barnekaar hos Gud. 
+
+Ef. 1, 7. J Kriſtus har vi ed hans blod forlganing, ſyn⸗ 
+dernes forladelſe, efter hans naades rigdom. 
+
+Gal. 3, 26. J er jo alle Guds born ved troen paa Kriſtus 
+Jeſus. 
+
+220. Hvad beveger Gud til ſaaledes at forlade ſynden? 
+
+Ene og alene hans uendelige naade og barmhjertig⸗ 
+hed. 
+
+221. For hvis ſkyld forlader Gud os ſynden? 
+
+For Kriſti ſkyld, ſom med ſit blod paa korſet har ſo— 
+net for al verdens ſynd. 
+
+Joh. 1, 29. Se det Guds lam, ſom berer verdens ſynd! 
+
+
+222. Hvad folger nodvendig med ſyndernes forladelſe? 
+
+Alle et Guds barns ſalige rettigheder, aaben adgang 
+til den himmelſke Faders daglige velſignelſe og til det 
+evige livs herlige arv. 
+
+
+Troens artifler. 48 
+
+
+Salm. 32, 1. 2. Salig er den, hvis overtreædelſe er forladt, 
+hvis ſynd er ſtjult. Saligt er det menneſte, ſom Herren ikke 
+tilregner misgjerning, og i hvis aand itke er ſvig. 
+
+223. Hvad er gjenfedelſen? 
+
+Den naadegjerning af Guds aand, at han tager bolig 
+i vort hjerte, fornyer Guds billede i os og ſaaledes ſka— 
+ber et nyt Guds menneife. 
+
+2 Kor. 5, 17. Derſom nogen er i Kriſtus, er han en ny 
+ſkabning; det gamle er forbiganget, je, alt er blevet nyt. 
+224. Hvilken forandring ſker med menneſtet ved gjenfodelſen? 
+
+Vi faar et nyt hjerte eller et nyt aandeligt liv, nem— 
+lig: 
+i forſtanden et nyt aandeligt lys, 
+i ſamvittigheden ſand fred og glede, 
+i viljen en hellig lyſt, kraft og Icengfel. 
+
+Ez. 36, 26. Jeg vil give eder et nyt hjerte og en ny aand 
+inden i eder, og jeg vil borttage ſtenhjertet af eders kjod og 
+give eder et kjodhjerte. 
+
+225. Hvori beſtaar egentlig det nye liv, ſom ſkabes ved 
+
+ajenfgdelfen? 
+
+J Fieerlighed til Gud, ſom har elifet os forſt. 
+
+226. Ved hyilke midler virkes gjenfsdelſen? 
+
+Hos ſmaa born virkes den af vand og Aand i daa— 
+bens ſakramente, men hos dem, der er faldne fra ſin 
+daabs naade, tillige ved Guds ord. 
+
+Joh. 3, 5. Jeſus ſvarede: Sandelig, ſandelig ſiger jeg dig: 
+uden at nogen bliver fͤdt af vand og Aand, kan han ikke komme 
+ind i Guds rige. 
+
+1 Petr. 1, 23. J er gjenfsodte, ikke af forkrenkelig, men 
+uforkrenkelig ſed, ved Guds ord, ſom lever og bliver evindelig. 
+227. Er det aldeles forngdent til ſalighed at gjenfodes? 
+
+Ja visſelig; uden at vi fodes paany, kan vi ikke kom— 
+me ind i Guds rige. Joh. 3, 3. 
+
+
+44 Den anden part. 
+
+
+Joh. 3, 6. Hvad der er fodt af kjod, er kjod, og bod der „ 
+födt af Aanden, er aand. 
+
+
+228. Hvad virker den trofaſte Hellig-Aand fremdeles | 
+hos den troende? f 
+
+
+Han helliggjor og opholder ham. 
+229. Hvad er helliggjerelſen? 
+
+
+Den naadegjerning af Guds Aand, at han daglig 
+mere og mere fornyer den troende efter Guds billede. 
+
+
+18 
+1 
+* 
+1 
+2 
+„ 
+
+
+230. Hvorledes jfer den daglige fornyelſe? 
+
+Det gamle menneife. eller ſynden aflegges mere og 
+mere, og det nye menneſke eller det ny aandelige liv 
+kommer efterhaanden tilſyne i al vor ferd. 5 
+
+Ef. 4, 22— 24. J ffal aflegge det gamle menneffe, ſom 
+forderves ved bedragelige lyſter, men fornyes i eders ſinds 
+
+
+aand og ifgre eder det nye menneffe, ſom er ffabt efter Gud i 
+ſandhedens retfeerdighed og hellighed. | 
+
+
+231. Hvordan er da den kriſtnes daglige liv? 
+
+
+Han fornegter fig ſelv, ſtrider mod Djeevelen, verden 
+og ſit eget Fjgd, vokſer i Fjeerlighed til Gud og nelten og 
+ſoger i alle ting at gjore Guds vilje. . 
+
+Matth. 16, 24. Vil nogen komme efter mig, han fornegte 
+fig ſelvb og tage fit kors op og folge mig. 
+
+
+232. Kan da den troende ved ſine gode gjerninger blive 
+retferdig for Gud og ſalig? 
+
+
+Nei, dertil duer vore bedſte gjerninger ſlet intet; vort 
+ſaligheds haab bygger vi alene paa Kriſtus og hans for— 
+tjeneſte. 
+
+Luk. 17, 10. Naar J har gjort alt, ſom eder er befalet, 
+da ſiger: Vi er unhttige tjenere; thi vi har gjort det, ſom vi 
+var ſkyldige at gjsre. 
+
+
+M1Le⁊Troens artikler. 45 
+
+
+238. Hvad er opholdelſen ved den Hellig⸗Aand? 
+Den naadegjerning af Guds Aand, at han bevarer 
+os mod alle friſtelſer i den ſande og levende tro paa Kri— 
+ſtus indtil enden. | 
+Fil. 1, 6. Han, ſom har begyndt en god gjerning i eder, 
+vil fuldfore den indtil Jeſu Kriſti dag. 
+234. Ved hvilke midler helliggjor og opholder den Hellig-Aand 
+5 den troende? 
+Ved ordet og den hellige nadverd. 
+235. Hvorledes opholder den Hellig-Aand de troende? 
+Han lerer og leder, tugter og troſter deres hjerter. 
+236. Hvad kaldes de menneſter, ſom den Hellig-Aand hellig⸗ 
+gift og opholder i troen? 
+De kaldes hellige, Guds born, hans elſkelige og ud— 
+valgte, lemmer paa Jeſu Kriſti legeme, og det udgjor 
+tilſammen den hellige, almindelige kirke. 
+
+
+237. Hvad er da den hellige, almindelige kirke? 
+
+Kirken er de helliges eller ſande troendes forſamling, 
+hvor Guds ord forkyndes rent og ſakramenterne forval— 
+tes rettelig. 
+
+238. Hvorfor kaldes kirken hellig? 
+
+Fordi den Hellig⸗Aand bor i den og der udfgrer fin 
+gierning til helliggjerelſe i alle dens lemmer; derfor 
+kaldes kirken hellig, uagtet den ſynd og ſkrobelighed, ſom 
+findes i den. 
+
+1 Petr. 2, 9. J er en udvalgt ſlegt, et kongeligt preſteſkab, 
+et helligt folk, et folk til eiendom, forat J ſtal forkynde hans 
+dyder, ſom kaldte eder fra mprfet til fit underfulde lhs. 
+
+239. Hvorfor kaldes kirken almindelig? 
+
+Fordi den er beſtemt til at omfatte alle folkeſlag og 
+indeſlutter alle ſande troende uden henſyn til tid eller 
+ſted. 
+
+
+46 Den anden part. 
+
+
+240. Hvordan er kirkens kaar her i verden? 
+Her i verden er Guds kirke ſtridende. 
+
+
+241. Hvem er kirkens fiender? 
+Dievelen, verden og kjodet, og dens ſidſte ie er 
+dgden. 
+
+
+242. Hvordan ffal kirken vere i himmelen? 
+
+Triumferende; thi da er alle dens fiender over⸗ 
+bundne. 
+
+Aabenb. 7, 9. 10. Derefter ſaa jeg, og fe, en ſtor ffare, hvil⸗ 
+ken ingen kunde telle, af alle ſlegter og ſtammer og folk og 
+ungemaal, ſom ſtod for tronen og for lammet, ifprte lange 
+hvide kleeder og med palmegrene i fine hender, og ſom raabte 
+med hoi roſt og ſagde: Saliggjorelſen tilherer vor Gud, ham, 
+jom ſidder paa tronen, og lammet! 
+
+
+243. Bruges ordet „kirke“ altid kun om ſamfundet af de 
+troende? 
+
+
+Nei, ordet „kirke“ bruges ogſaa i en videre forſtand 
+om ſamlingen af alle dem, ſom er dobte med den kriſtne 
+daab og bekjender Kriſti navn, hvad enten de i ſandhed 
+herer Herren til eller ikke. 
+
+
+244. Hvor mange flags lemmer er der nemlig i det udvortes 
+tırfefamfund ? 
+To flags: hyklere og ſande kriſtne. 
+Matth. 13, 24— 30. 4750. 
+245. Hvem er hyklere? 
+De, ſom vel med munden befjender Kriſtus, men for- 
+negter ham i hjerte og gjerning. 
+2 Tim. 3, 5. De har guodfrygtigheds ſkin, men fornegter 
+dens kraft. 
+246. Hvem er de ſande kriſtne og kirkens egte lemmer? 
+De, ſom af hjertet tror paa Kriſtus og bekjender ham 
+i ord og gjerning. 
+
+
+Troens artifler. 47 
+
+
+247. Hvad kaldes den inderlige forening, hvori de ſande kriſtne 
+ſtaar med hverandre? 
+
+De helliges ſamfund. 
+
+Ef. 4, 4—6. Der er ett legeme og een aand, ligeſom J og 
+er kaldte til ett haab i eders kald, een Herre, een tro, een daab, 
+een Gud og alles fader, ſom er over alle, gjennem eder alle og i 
+eder alle. 
+
+
+248. Hvilken dyrebar gave jfjeenfer den Hellig-Aand os i denne 
+kriſtne menighed? 
+Han ſkjeenker mig og alle troende daglig en fuld 
+ſyndernes forladelſe. 
+
+
+249. Troenger da den helliggjorte fjel til daglig ſyndsforladelſe? 
+
+Ja; thi helliggjorelſen bliver aldrig her fuldkom— 
+men; men ſynden heenger ved den troende, jaalenge han 
+er i denne verden. 
+
+
+250. Hvem har Gud givet magt til at tilſige ſyndernes 
+| forladelſe? 
+Ordets tjener; i nodsfald kan ogſaa ethvert medlem 
+af den kriſtne kirke gjere det. (Skriftemaalet). 
+Matth. 18, 18. Sandelig ſiger jeg eder, hvadſomhelſt J bin— 
+der paa jorden, ffal vere bundet i himmelen, og hvadſomhelſt 
+J Ipler paa jorden, ſkal vere loſt i himmelen. 
+
+
+251. Hvad udkreœves, forat den kriſtne kan modtage den dag⸗ 
+lige ſyndsforladelſe? 
+
+Den daglige omvendelſe, eller at han daglig med 
+ſmerte erkjender ſin ſynd, bekjender den for Gud og al— 
+vorlig ſͤger Guds naade i Kriſtus. 
+
+252. Hvad ſkal ifeer fremkalde en ſaadan ſorg over ſynden? 
+
+
+At vi beteenfer Guds uendelige kjeerlighed til os og 
+vor ſtore utaknemmelighed imod ham. 
+
+
+48 Den anden part. 
+
+
+253. For hvem ſkal den bodfeerdige kriſtne bekjende fine fynder? 9 
+Sprit og fremſt for Gud, derneeſt for fin ſjeeleſorger, 
+om han fpler trang dertil, og endelig for nejten, om 
+han har noget at bede denne om tilgivelſe for. an 
+Jak. 6, 16. Bekjender overtredelſerne for hverandre og bes 
+der for hverandre, forat J kan leges. 
+
+
+254. Hvad virker den daglige ſyndsforladelſe hos den troende? 
+
+Den virker den daglige fornyelſe, eller at han daglig 
+vokſer i taknemmelighed mod Gud og i barnlig lydighed 
+og troſkab. 
+
+
+255. Hvor kommer den troende hen efter doden? 
+
+Den troendes ſjeel gaar hjem til Herren og hviler 
+indtil kjodets opſtandelſe i ſaligt ſamfund med ham fra 
+al ſin ſtrid og magie. 
+
+Luk. 23, 43. Sandelig ſiger jeg dig: Idag ſkal du vere med 
+mig i paradis 
+
+Aab. 14, 13. Salige er de dode, ſom ds i Herren fra nu af. 
+
+
+256. Hvad er kjosdets opſtandelſe? 
+
+De afdodes legemer ſkal paa den yderſte dag, naar 
+Herren kommer, levendegjgres og igjen forenes med 
+line jjeele. 
+
+Joh. 5, 28. 29. Den time kommer, da alle de i gravene 
+ſkal here hans rpft, og de ſkal gaa frem, de, ſom har gjort godt, 
+til livets opſtandelſe, men de, ſom har gjort ondt, til dommens 
+opſtandelſe. 
+
+
+257. HSpilfen forandring ſkal da ſke med de troendes legemer? 
+De Hal opſtaa herliggjorte og uforkreenkelige i lig⸗ 
+hed med den opſtandne Jeſu Kriſti legeme. 
+1 Kor. 15, 42. 43. Legemet ſaaes i forkrœenkelighed, det op⸗ 
+ſtaar i uforkrœnkelighed; det ſaaes i vanere, det opſtaar i her⸗ 
+lighed; det faaes i ſtrobelighed, det opſtaar i kraft. 
+
+
+* 
+
+
+n fi Troens artikler. 49 
+
+
+258. Por gaar de opſtandne hen efter dommen? 
+
+
+De udvalgte gaar ind til det ebige liv, de fordomte 
+8 er den evige DM. 
+Matth. 25, 46. De jfal gaa hen, disſe til den evige pine, 
+men de ee til det evige liv. 
+
+
+259. Hvad er det evige liv? 
+
+
+Den ſalige tilſtand, da de udvalgte er friede fra alt 
+ondt, altid er hos fin Gud og Frelſer og med de hellige 
+engle i uafladelig fred og gleede lover og takker Gud. 
+
+Matth. 25, 34. Da ffal Kongen ſige til dem ved fin hire 
+ſide: Kommer hid, J min Faders velſignede! Arver det rige, 
+ſom eder er beredt, fra verdens grundvold blev lagt. 
+
+
+260. Hvad er dene vigeded? 
+
+
+En angſtfuld udelukkelſe fra Guds ſalighed og en 
+forfeerdelig og uendelig pine paa legeme og ſjeel i Hel⸗ 
+vede. 
+
+Matth. 25, 41. Da ffal Kongen ſige til dem ved den ven— 
+ſtre ſide: Gaa bort fra mig, J forbandede, i den evige ild, ſom 
+er beredt Djcvelen og hans engle. 
+
+
+261. Hvem er det, ſom ſaaledes fordgmmes? 
+
+
+Alle de, ſom bliver i ubodfeerdighed og vantro indtil 
+enden. 
+
+Joh. 3, 36. Hvo, ſom tror paa Sonnen, har es evigt lib; 
+men hvo, ſom ikke tror Sonnen, ffal ikke fe livet, men Guds 
+brede bliver over ham. 
+
+
+262. Hvem er det derimod, ſom faar del i det evige liv? 
+
+
+Alle de, ſom bliver i troen paa Jeſus indtil enden. 
+Aab. 2, 10. Var tro indtil doden, ſaa vil jeg give dig liv— 
+ſens krone. 
+
+
+50° Den tredje part. ö 1 
+263. Hvorfor jlutter du din trosbekjendelſe med det ord: 
+„Amen“? | 
+Fordi jeg er vis paa, at det, jeg her befjender, er viſt 
+og ſandt i alle maader. | 
+
+
+264. Hvad maa du gjore for at blive bevaret og vokſe i troen? 
+Jeg vil daglig bede Gud, at han af ſin naade vil 
+ſtyrke og hjcelpe mig. 
+
+
+Den tredje part. 
+
+
+Herrens bon. 
+
+
+265. Hvad er det at bede? 
+
+At bede er at tale enfoldig med Gud i ſit hjerte, 
+klage fin nod for ham og med alvorlig leengſel ſoge 
+noget hos ham. 
+
+266. Hvem bor bede ſaaledes? 
+
+Alle, endog ſmaa born. 
+
+
+267. Men kan alle bede ſaaledes? 
+
+Nei, ikke de ubodfeerdige; thi deres hjerte er ikke 
+oprigtigt for Gud, og de ſoger ham ikke med alvorlig 
+lengſel. 
+
+268. J hvis navn ſkal vi bede? 
+
+Vi ſkal bede i Jeſu navn. 
+
+Joh. 16, 23. Sandelig, ſandelig ſiger jeg eder, at hvad⸗ 
+ſomhelſt J beder Faderen om i mit navn, ſkal han give eder. 
+
+269. Hvad er det at bede i Jeſu navn? 
+
+Det er at grunde fin bon paa Jeſu fortjeneſte og 
+
+forben hos Faderen. 
+
+
+270. Hvordan ffal vi bede? 
+Vi ſkal bede med ydmyghed, barnlig tillid, andagt 
+og cerbpdighed. 
+
+
+f 1 Herrens ben. 51 
+
+
+271. Naar ffal vi bede? 
+
+Vort hjertes Icengjel ſkal altid veere vendt til Gud, 
+og vor ſamtale med ham fkal ikke verre indſkrenket til 
+beſtemte tider; men vi kan og fkal tale med Gud, naar- 
+ſomhelſt vi foler trang dertil. 
+
+1 Thesſ. 5, 17. Beder uden afladelſe. 
+
+a 272. For bvem ffal vi bede? 
+
+Vi ffal bede ikke alene for os ſelv, men tillige for 
+andre, ogſaa for vore fiender. 
+
+1 Tim. 2, 1—3. Matth. 5, 44. 
+
+273. Hvad ffal vi bede om? 
+
+Vi ſkal iſcer bede om de aandelige gaver, der er nod— 
+vendige til ſalighed; men vi har lov til at bede ogſaa 
+om andre ting, baade aandelige og legemlige. 
+
+Matth. 6, 33. Sgger forſt Guds rige og hans retferr— 
+dighed, ſaa ſkal og alle disſe ting tilleegges eder. 
+
+
+* 
+
+
+274. Hvad maa vi altid komme ihu, naar vi beder om ting, der 
+ikke er nodvendige til ſalighed? 
+Vi maa altid komme ihu, at Gud alene ved, om det 
+er til vort ſande gavn, at vor bon bliver opfyldt. 
+Vi maa derfor altid, naar vi beder om ſaadanne ga— 
+ver, af hjertet lcegge til: Herre, om du vil? 
+275. Hvem lerer os at bede rettelig? 
+Den Hellig⸗Aand, ſom derfor ogjaa kaldes bonnens 
+Aand. 
+Rom. 8, 26. Vi ved ikke, hvad vi ſkal bede, ſom det fig bor; 
+men Aanden feld trœder frem for os med uudfigelige ſukke. 
+276. Hvilken er den fuldkomneſte bon? 
+Det hellige Fader-vor ſom Jeſus ſelv lerte ſine 
+diſciple, og ſom derfor kaldes Herrens ben. 
+277. Fremſig denne bon. 
+Fader vor, du, ſom er i himlene! helliget vorde dit 
+
+
+52 AR Den vr 
+
+
+forlad os vor ld, 11 og vi forlader vore ſtoldner e; * 
+og led os ikke udi friſtelſe; men frels os fra det onde; N 3 
+
+
+thi riget er dit, magten og ren i evighed! Amen. 
+
+
+278. Hvorfor vil Gud, at vi ſtal tiltale ham ſom vor fader? 4 
+Gud indbyder os Fjeerlig ved denne lille fortale, at 
+
+
+vi ſkal ſandelig tro, at han er vor rette fader, og atvi 
+er hans rette born, forat vi deſto troſtigere med fuld 
+
+
+tillid ſkal bede, ligeſſen born ie beder fine kjere 
+foreldre om noget. J 
+279. Hvem alene kan med ſand tillid kalde Gud fin fader? 
+Alene Guds born kan kalde Gud fader. 
+280. Hvorfor vil Gud, at vi ſtal ſige vor, og ikke bare: 
+min fader? 
+Fordi vi ſkal bede i aandens ſamfund med hveran⸗ 
+dre og for hverandre. 
+281. Hvad er meningen med de ord: du, ſom er i himlene? 
+Disſe ord ſkal minde os om, at denne fader er op⸗ 
+hotet i kjẽerlighed og magt over alle fedre paa jorden. 
+Matth. 7, 11. Derſom J, ſom er onde, ved at give eders 
+
+
+born gode gaver, hvor meget mere ſkal eders Fader, ſom er i 
+himlene, give dem gode gaver, ſom beder ham derom! 
+
+
+Den fprite bon. 
+Helliget vorde dit na vn! 
+
+
+Det er: 
+
+
+Guds navn er vel i fig feld aldeles helligt; men vi 
+beder i denne bon, at det ogſaa maa helliges hos os. 
+
+
+| Herrens ban. f 88 
+
+
+naa vi, ſom det ſommer fig Guds born, der öfter 
+Br N "ei helligt levnet: dertil hicelp os, kjcre Fader 
+ü himlene! 
+
+De, ſom ikke leerer andre Guds ord purt og rent og 
+ikke lever efter dette ord, de- vanhelliger Guds navn 
+iblandt 08: derfra bevar os, o himmelſke Fader! 
+
+
+282. Hvad beder du om i den fprite bon? 
+Jeg beder, at Guds navn maa helliges hos os. 
+Salm. 72, 19. Lovet vere hans herligheds navn til evig 
+tid; og al jorden vorde fuld af hans herlighed. 
+283. Naar bliver Guds navn helliget hos os? 
+Naar Guds ord leres purt og rent og faar indgang 
+i vore hjerter. 
+
+
+284. Naar helliger vi Guds navn blandt vore medmenneffer? 
+Naar vi frimodig bekjender det efter Guds ord, og 
+naar vi, ſom det ſommer fig Guds born, lever efter 
+ordet i et helligt levnet. 
+Matth. 5, 16. Lader ſaa eders lys ſtinne for menneſkene, 
+at de maa ſe eders gode gjerninger og ere eders Fader, ſom er 
+i himlene? 
+
+
+Ta E 
+
+
+285. Hvem vanhelliger Guds navn? 
+De, ſom ikke leerer andre Guds ord purt og rent, og 
+ikke lever efter dette ord. 
+
+
+Rom. 2, 24. For eders ſkyld beſpottes Guds navn iblandt 
+hedningerne. 
+
+
+Den anden bon. 
+
+
+Kommeditrige! 
+Det er: 
+Guds rige kommer vel ved ſig ſelv, om end ingen 
+af os beder derom; men vi beder her, at det ogjaa maa 
+komme til os. 
+
+
+1 
+
+
+54 Den tredje part. 
+
+
+Dette jfer, naar vor himmelſtke Fader giver os fin 
+
+
+75 jr 
+
+
+9 
+
+
+Hellig-Nand, ſom ved fin naade udretter, at vi baade 5 
+tror Guds ord og lever et helligt og gudeligt liv her og 
+
+
+hisſet i al evighed. 
+
+
+286. Hvad beder du om i den anden bon? 
+Jeg beder, at Guds rige maa komme til os. 
+
+
+287. Hvad er det for et Guds rige, du her beder om? 
+
+1. Naadens rige, hvor Kriſtus meddeler ſine tro— 
+ende paa jorden retfeerdighed, fred og glede i den Hel— 
+lig⸗Aand, og 
+
+2. Herlighedens rige i himmelen, hvor de ba 
+er med Kriſtus i fuldkommen ſalighed. 
+
+
+288. Hvad vil det ſige, at Guds rige kommer til os? 
+Det vil ſige, at vi faar del deri. 
+
+
+289. Naar kommer da Guds rige til os? 
+
+
+Naar vor himmelfſke Fader giver os fin Hellig— Aand, 
+ſom ved ſin naade virker, at vi tror Guds ord. | * 
+
+
+290. Hvad virker den Hellig-Aand hos dem, der ſaaledes ved 
+troen har faaet del i Guds rige? 
+Den Hellig-Aand virker, at de lever i et helligt og 
+gudeligt liv her og hisſet i al evighed. 
+
+
+Den tredje bon. 
+
+Ske din vilje, ſom i himmelen, ſaa 
+
+og paa jorden! 
+Dekrer: 
+
+Guds gode og naadige vilje ffer vel uden vor bon; 
+men vi beder her, at den ogſaa maa ſke hos os. 
+
+Dette ſker, naar Gud forhindrer alle onde raad og 
+alle ugudelige idrœtter, ſom vil hindre os fra at hellige 
+
+
+N 
+
+
+eee n 
+» Fr 
+i a 
+
+Ik’ 2 % 1 
+
+* 4 E 
+
+7 
+
+
+Guds navn og ikke lade hans rige komme til os, hvilket 
+
+
+Herrens ben. 55 
+
+
+er Djeevelens, verdens og vort kjsds vilje; 
+
+
+derimod er det Guds gode og barmhjertige vilje at 
+ſtyrke og opholde os i ordet og troen, indtil vi dor. 
+291. Hvad beder du om i den tredje bon? 
+Jeg beder, at Guds vilje maa ſke hos os paa jorden, 
+ſom den jfer i himmelen. 
+202. Hvad er Guds vilje? 
+
+
+Gud vil, at alle hans fornuftige ſkabninger al 1910 
+love ham i fuldkommen hellighed og ſalighed. 
+
+
+2093. Hvor ſker denne Guds vilje fuldkommen? 
+
+J Himmelen, hvor de hellige engle i uforſtyrret fred 
+og glede lover Gud. 
+294. Naar fer Guds vilje hos os, ſom den ffer i Himmelen? 
+
+
+Naar Sud forhindrer alle onde raad og alle ugu— 
+eli je idrœtter, ſom vil hindre os fra at hellige Guds 
+nabn og ikke lade hans rige komme til os, og naar han 
+ſtyrker og opholder os i ordet og troen, indtil vi dor. 
+
+
+295. Hvem er det, ſom ſoger at hindre, at Guds vilje ſker 
+hos os? 
+Det er Dieevelen, verden og vort eget kjgd. 
+2 Kor. 4, 4. Denne verdens Gud har forblindet de vantros 
+ſind, forat evangeliets oplysning om Kriſti herlighed, han, 
+ſom er Guds billede, ikke ſtulde ſtinne for dem. 
+
+
+296. Hvem er det derimod, ſom vil hjelpe os til at gjore 
+Guds vilje? 
+Den barmhjertige og trofaſte Gud vil ſelv hjcelpe os 
+dertil. 
+
+
+Den tredje part 
+
+
+E. 
+= 
+
+
+Den fjerde bpn. 
+Givos idag vort daglige 6 1 51 
+Det er: 
+
+
+Gud giver vel dagligt brod endogſaa til onde e men 
+
+
+nejfer, uden vor bon; 
+men vi beder her, at han vil lade os paaſkjonne 
+denne velgjerning, ſaa at vi modtager vort daglige brpd 
+med takſigelſe. 5 
+Bed dagligt bred foritaaes alle de ting, ſom behs⸗ 
+ves til dette livs ophold, ſaaſom: mad, drikke, Fleeder, 
+fo, hus og hjem, ager og eng, fe, penge, gods, en god 
+egtefcelle, lydige born, tro tjeneſtefolk, fromme og trofaſte 
+herrer, god og forſtandig pvrighed, godt veirligt, fred, 
+ſundhed, gode jeder, godt navn og rygte, trofaſte venner, 
+gode naboer og ſaadant mere. 
+
+
+297. Hvad beder du om i den fjerde bon? 
+Jeg beder om det daglige brad. 
+
+
+298. Hvad foritaaes her ved dagligt brod? 
+Derved forſtages alle de ting, ſom vi behover til dette 
+livs ophold, ſaaſom: mad, drikke, Floeder oſpv. 
+299. Hvad ffal du mindes om ved det ord: „daglige“? 
+Jeg ſkal veere ngiſom og tilfreds med, hvad Gud 
+giver mig. 
+Ordſp. 30, 8. Armod og rigdom give du mig ikke! Lad mig 
+rede mit beſkikkede brod. 
+1 Tim. 6, 6. Gudsfrygt med nsiſomhed er en ſtor vinding. 
+300. Hvorfor er det ord „idag“ lagt til? 
+Fordi jeg ikke ſkal voere bekymret for den dag imor— 
+gen, men lade hver dag have nok li fin plage. 
+Matth. 6, 34. 
+
+
+es ben. 57 
+
+
+5 501. biber Gud kun dem det age brad, ſom beder ham 
+N e derom? 
+Nei, ban giver ogſaa onde menneſker det daglige 
+bred; men de modtager det uden taknemmelighed og 
+uden velſignelſe. 
+Matth. 5, 45. Gud lader fin fol opgaa over onde og gode og 
+lader regne over retferdige og uretferdige. 
+302. Hvordan ffal Guds born modtage det daglige brod? 
+De ſkal bede Sud velſigne det for fig og takke ham 
+derfor. 
+Ordſp. 10, 22. Herrens velſignelſe gjor rig. 
+303. Behsver vi ikke at arbeide, naar vi ſaaledes beder Gud 
+om det daglige brod? 
+Jo, det er Guds vilje, at vi i tillid til hans hjeelp 
+ffal veere flittige, hver i fit kald. 
+1 Moſ. 3, 19. J dit anſigts ſved ſkal du ede dit brod. 
+2 Thesſ. 3, 10. Derſom nogen ikke vil arbeide, han ber 
+heller ikke ede. 
+
+
+Den femte bon. 
+
+
+rad os bor ſkyld, ſom og vi 
+
+forlader vore ſkyldnere! 
+Det er: 
+
+Vi beder her, at vor himmelſke Fader ikke vil ſe hen 
+til vore ſynder og ikke for deres ſkyld forjfyde vor bon; 
+
+thi naar vi beder om alle disſe ting, da bekjender 
+vi, at vi ikke har fortjent at faa end det ringeſte; men 
+vi beder, at han vil give os det af ſin barmhjertighed; 
+
+thi efterſom vi daglig ſynder, fortjener vi kun ſtraf. 
+
+Saa vil vi da ogſaa paa vor ſide af hjertet tilgive, 
+hvadſomhelſt andre har ſyndet imod os, og gjengjcelde 
+ondt med godt. 
+
+
+58 Den tredje part. 5 N J = * 
+
+
+3 
+
+
+304. Hvad beder du om i den femte bon? 
+Jeg beder, at Gud vil forlade os vor ffyld. 
+
+
+305. Hvad er det for en ſkyld, vi her taler om? | 
+Den ſkyld eller gjeeld til Gud, ſom vi har paadraget 
+os ved vore ſynder. 0 
+
+
+306. Kan vi vere visſe paa, at Gud vil forlade os vor 
+
+ſyndeſkyld? 
+
+Ja; thi Jeſus Kriſtus har ſonet for al vor ſynd. 
+307. Hvorfor maa den troende daglig bede om ſyndsforladelſe? 
+
+Fordi han daglig ſynder, ſaa han altid behsver Guds 
+tilgivelſe. \ 
+
+308. Hvad befjender vi for Gud i denne bon? 
+
+Vi bekjender, at vi ikke har fortjent at faa end det 
+ringeſte af alle de ting, vi beder om; men vi beder, at 
+han vil give os det af ſin barmhjertighed. 
+
+309. Hvad lover vi Gud i denne bon, idet vi beder ham om 
+tilgivelſe? 5 
+
+Vi lover, at vi vil forlade vore ſkyldnere, det er: vi 
+vil af hjertet tilgive dem, ſom har ſyndet imod os, og 
+gjengjeelde ondt med godt. 
+
+
+Luk. 6, 37. Fordemmer ırfe, ſaa ſtal J ikke fordommes; 
+forlader, ſaa ffal eder forlades! Matth. 18, 23—25. 
+
+
+Den ſjette byn. f 
+Ogledos ikke u di frei 
+Def er 
+
+Gud friſter vel ingen; men vi beder her, at han vil 
+bevare og forjvare os mod Djavelens, verdens og vort 
+kjods bedrageri, 
+
+ſaa at vi ikke jfal bejviges af dem og henkaſtes i van— 
+tro, fortvilelſe og andre laſter, 
+
+
+| Herrens bon. f 59 
+
+
+mien at vi, derſom vi friſtes, dog tilſidſt maa blive 
+
+
+oyoermeed og beholde ſeier. 
+
+
+310. Hvad beder du om i den ſjette bon? 
+
+Jeg beder, at Gud ikke vil lede os i friſtelſe. 
+
+311. Hvad forſtaaes ved friſtelſe? 
+
+Friſtelſe er ſaadanne legemlige eller aandelige for— 
+hold, hvori vi lettelig er udſatte for at forfores og falde 
+i ſynd. 
+
+312. Lader Gud os komme i ſaadanne forhold, forat vi ffal 
+ſynde? 
+
+Nei, det veere langtfra; den hellige og kjcerlige Gud 
+er ikke en friſter til det onde. 
+
+Jak. 1, 13. Ingen ſige, naar han friſtes: jeg friſtes af 
+Gud; thi Gud friſtes ikke af det onde, men han friſter heller ikke 
+nogen. 
+
+313. Hvorfor lader da Gud os komme i friſtelſe? 
+For at prove at lutre os, og forat det fkal viſe fig, 
+om der er en ſand tro, Fjerlighed og taalmodighed i 
+vore hjerte. 
+Se 1 Moſ. 22, 1—19. 
+
+
+314. Hvem er det, ſom friſter os til det onde? 
+Dieevelen, verden og vort eget kjsd. 
+315. Hvorledes friſter Dievelen os? 
+Han indſkyder os onde tanker. 
+316. Svorledes friſter verden os? 
+Med truſel, tillokkelſe og jlette eksempler. 
+Ordſp. 1, 10. Min ſon, naar ſyndere lokker dig, da ſamtyk 
+ikke! 
+317. Hvorledes friſter vort eget kjod os? 
+Ved fine onde lyſter og begjerligheder. 
+Jak. 1, 14. Hver friſtes, idet han drages og lokkes af ſin 
+egen begjerlighed. 
+
+
+| 60 N f ER Ein ee park 1 9 5 
+
+
+Nei, de folger med ngdbendighed af 25 18 
+livs kaar, og vi behsver dem for at opdrages for Gi 
+rige. Bi: 
+Matth. 18, 7. Det er nodvendigt, at forarg kommer. 
+
+5 
+
+319. Hvad mener vi da, naar vi beder Gud, at han , 1 
+
+vil lede os i friſtelſe? ii 
+
+Vi beder, at han, naar han finder det tienligt, 122 5 
+vi friſtes, vil hicelpe os og forſvare os, ſaa vi e 
+maa vinde ſeier. 7 
+
+1 Kor. 10, 13. Gud er trofaſt, ſom ikke ſkal lade eder friſtes | 
+DR eder3 evne, men gjore baade friſtelſen og dens mc ſaa 
+
+J kan taale den. 
+
+
+320. Hvilke vaaben ſkal vi bruge mod friſtelſen? 
+
+Vi ſkal bruge Guds ord, vaage og bede og vogte os 
+for ſelv at ſtyrte os i friſtelſe. 
+
+Matth. 26, 41. Vaag og bed, at J ikke ſkal komme i fri⸗ 
+telſe. ö 
+g Ef. 6, 13. Tager Guds fulde ruſtning paa, forat J kan 
+gjore modſtand paa den onde dag og beſtaa efter at have fuld⸗ 
+bragt alt. 
+
+
+Den ſyvende byn. 
+Men frels os fra det onde! 
+Det er: 
+
+Her beder vi i en ſum, at den himmel Fader vil 
+beſkjerme og fri os fra alt ondt paa legeme og jjal, gods 
+og rygte, 
+
+og tilſidſt, naar vor time kommer, forunde os en 
+ſalig ende og med naade tage os fra denne jammerdal 
+til ſig i himmelen. 
+
+
+321. Hvad beder du om i den ſyvende bon? 
+Jeg beder, at Gud vil frelſe os fra det onde. 
+
+
+323. Kan bi i denne verden vente at blive fuldkommen fri for 
+alt ondt? 
+
+
+Nei ade; men vi beder her, at Gud mere og 
+mere vil frelſe os derfra, og tilſidſt, naar vor time kom— 
+mer, give os en ſalig ende og med naade tage os fra 
+denne jammerdal til ſig i Himmelen. 
+
+Fil. 1, 23. Jeg har it til at vandre herfra og verre med 
+Kriſtus; thi dette var ſaare meget bedre. 
+
+324. Hvorledes lyder ſlutningen af Fader-vor? 
+iget er dit, magten og eren 
+i evig hed. Amen. 
+325. Hvad ſkal vi komme ihu ved disſe ord? 
+
+Vi ſkal komme ihu, at Gud har magt til at banberr 
+os, og at eren tilkommer ham alene, naar vi faar det, 
+vi beder om. 
+
+326. Hvad betyder her det ord: Amen? 
+
+Det betyder: viſelig, ſandelig det ſkal ſke. 
+
+
+327. Hvorfor er dette ord lagt til? 
+
+
+Forat jeg fkal veere aldeles vis paa, at disſe mine 
+bonner er den himmelſke Fader velbehagelige og af ham 
+bonhorte. 
+
+
+328. Kan du vare aldeles vis derpaa? 
+
+
+Ja; thi Gud har ſelv befalet os at bede ſaaledes og til 
+befalingen lagt det lofte, at han vil bonhere os. Amen, 
+amen, det er: det ſkal visſelig fe. 
+
+
+: 3 Br = 1% 
+62 Den tredje part. nes 
+
+
+Nei, det gicelder nber bon, der fer he 
+vilje. 
+
+
+Matth. 7, 7. Beder, ſaa jfal eder gives; leder, ſaa fat u 7 
+finde; banker paa, ſaa ffal der lukkes op for eder. 2 
+
+
+330. Giver da Gud os altid det, ſom vi ſynes er det bedſte? 7 
+
+
+Nei, ofte opfylder han vor bon ved at give os noget 4 
+andet og bedre end det, vi beder om og forſtaar. 
+Ef. 3, 20. Han formaar at gjore langt overflodigere, end 
+
+
+hvad vi beder og forſtaar. 1 
+331. Horer Gud ſtraks vor bon? f 
+Undertiden; men ofte udjetter han hjeelpen for at 
+ove os i troen og haabet. | 
+
+
+332. Skal vor ſamtale med Gud alene veere en bon om de vel⸗ 
+gjerninger, vi gnifer os? i 
+
+
+Nei, vi ſkal ogſaa takke ham for de velgjerninger, 
+vi har modtaget. 
+
+
+Ef. 5, 20. Siger altid Gud og Faderen tak for alle ting i 
+vor herres Jeſu Kriſti navn. 
+
+
+Sakramenterne. 
+
+
+333. Hvad er et ſakrament? 
+
+Et ſakrament er en af Gud indſtiftet hellig handling, 
+hvori han ved ſynlige midler giver og beſegler ſin uſyn⸗ 
+lige naade. 
+
+334. Hvilke er den kriſtne kirkes ſakramenter? 
+
+Daaben og nadveren. 
+
+
+en fjerde part. Daabens ſakramente. 63 
+Ber Den fjerde part. 
+
+
+Daabens ſakramente. 
+
+
+335. Hvad er daaben? 
+Daaben er ikke vand alene; men den er vand, ſom er 
+indeſluttet i Guds befaling og ſammenfsiet med Guds 
+ord. 
+336. Hvordan lyder Guds ord og befaling om den hellige daab? 
+Vor herre Kriſtus ſiger hos Mattheeus i det otteog— 
+tyvende kapitel: 
+Mig er given al magt i himmelen og paa jorden. 
+Gaar derfor hen og gjsrer alle folk til diſciple, idet J 
+dober dem i Faderens og Sonnens og den Hellig-Aands 
+navn og lerer dem at holde alt det, jeg har befalet eder! 
+Og ſe, jeg er med eder alle dage indtil verdens ende. 
+
+
+337. I hvis nabn er du altſaa dobt? 
+Jeg er debt i Faderens og Sonnens og den Hellig— 
+Aands navn. 
+338. Hvad vil det ſige? 
+Jeg er ved daaben kommet i ſamfund med den tre— 
+enige Gud, Faderen, Sonnen og den Hellig-Aand, er 
+bleven hans eiendom og arving til alle hans naadegaver. 
+
+
+339. Er det ſtemmende med Kriſti befaling, at ogſaa ſmaa 
+born dobes? f 
+
+Ja; Kriſtus har ſelv jagt: Lader de ſmaa born 
+komme til mig og forhindrer dem ikke; thi Guds rige 
+herer ſaadanne til. 
+
+Mark. 10, 14. Joh. 3, 5. 
+
+340. Hvem ſkal udfore daaben? 
+Daaben bor udfores ved ordets tjenere; men i nods— 
+fald kan enhver kriſten udfgre den. 
+
+
+og Dierelen og giver alle De det ev 9e 
+det, ſaaledes ſom Guds ord og forjeettelfe To 
+
+
+342. Hvordan Inder Guds ord og ferjetieffe? Be 
+Vor Herre Kriſtus figer hos Markus i det je u. tende 
+kapitel. = 
+Hvo, ſom tror og bliver dobt, ſkal choc ſalig, men 
+hvo, ſom ikke tror, jfal blive fordgmt. 5 
+
+
+343. Hvorfor frelſer daaben os fra ſynd og dod og Djevel 
+Fordi vi ved daaben kommer i ſamfund med ae f 
+og faar del i hans frelſe. 3 
+Gal. 3, 27. Saamange ſom er dobte til Kriſtus, har we Be 
+Kriſtus. Rom. 6, 3. 4. 3 
+
+
+344. Hvorledes kan vand udrette ſaa ſtore ting? 5 
+
+Band kan viſtnok ikke udrette det, men Guds ord, 
+ſom er forenet med vandet, og troen, ſom forlader ſig 5 
+fait paa det ord, ſom er lagt til vandet; 
+
+thi derſom vandet var uden Guds ord, da blev van⸗ 
+det vand alene og var ingen daab; men med Guds ord 
+er det en daab, det er: naadens og livets vand og gjen⸗ 
+fodelſens bad ved den Hellig⸗Aand. 
+
+Tit. 3, 5—7. Efter ſin barmhjertighed har han frelſt os 
+bed gjenfsdelſens bad og fornhelſen ved den Hellig⸗Aand, Hoil- 
+ken han har rigelig udsſt over os ved Jeſus Kriſtus, vor Frel⸗ 
+fer, forat vi, retfœrdiggjorte ved hans naade, ſtal efter haabet 
+vorde arvinger til det evige liv. 
+
+
+345. Hvorfor kaldes daaben gjenfsdelſens bad? 
+Fordi den Hellig⸗Aand i daaben renſer os fra ſynden 
+og giver os et nyt aandeligt lin 
+
+
+2 00 Uv, og vi bekjender, 5 vi forſager Djevelen og alle 
+
+hans gierninger og alt hans veſen, og at vi tror paa 
+
+FDaderen, Sonnen. og den Hellig⸗Aand. 
+
+5 847. Hvem faar nu del i den velſignelſe, ſom Gud i daaben 
+tilſiger os? 
+
+Alene de, ſom holder daabens pakt. 
+
+
+348. Ved hvilken hellig handling befrefter den, der er dobt 
+ſom barn, ſin daabs⸗pakt? 
+
+Bed ſin konfirmation, da han, efter at beere under⸗ 
+viſt i Guds ord, i menighedens forſamling gjentager ſit 
+daabslefte. 
+
+349. Er det muligt at holde fin daabs⸗pakt? 
+
+Ja, ved Guds naade er det muligt. 
+
+Fil. 4, 13. Jeg formaar alt i Kriſtus, ſom gjor mig ſterk. 
+350. Hvad ſkal vi gjsre for at blive ſtaaende i vor daabs naade? 
+
+Vi fkal vaage og bede og flittig bruge Guds ord og 
+alterens ſakramente. 
+
+
+351. Hvorledes kan vi falde ud af vor daabs⸗pakt? 
+
+Det kan jfe: 
+
+1. Paa en fin maade og uformerkt, naar vi lidt 
+efter lidt glemmer vort daabslofte, modſtaar den Sellig- 
+Hand og forſommer bonnen, og findet ſaaledes bliver 
+mere og mere verdsligt og forfengeligt. 
+
+2. Paa en grov maade, naar vi falder hen til 
+aabenbare ſynder. 
+
+
+66 Den fjerde part. Daabens ſakramente. 1 
+
+
+352. Naar vi er faldne fra vor daabs⸗pakt, er der da gen 4 
+
+
+naade for os at vente? 
+Jo, pakten jtaar faſt fra Guds ſide, og naar vi om— 
+vender os til ham, tager han altid mod os med glade. 
+Luk. 15, 20. Han ſtod op og kom til fin fader. Men da han 
+endnu var langt borte, ſaa hans fader ham, og han yukedes in⸗ 
+derlig og lob til og faldt om hans hals og kysſede ham. 
+353. Hvorledes faar da den angrende ſynder frimodighed til 
+at naerme ſig Gud? 
+Bed ret at beteenfe Jeſu venlige indbydelſe i evan⸗ 
+geliet og ſoge ham i bonnen. 
+
+
+Matth. 11, 28. Kommer hid til mig alle, ſom arbeider og 
+er befveeredel Jeg vil give eder hyile. 
+
+
+354. Treœnger ikke ogſaa den, der ſtaar i fin daabs⸗pakt, 
+
+til omvendelſe? 
+
+Jo, han treenger til den daglige omvendelſe og for⸗ 
+nyelſe. Se ſp. 249. 
+
+355. Hvad betegner nemlig daaben med vand? 
+
+Den betegner, at det gamle menneffe i os jfal druf- 
+nes ved daglig anger og bod og ds med alle ſynder og 
+onde begjeerligheder, 
+
+og at et nyt menneſke daglig mere og mere ſkal frem⸗ 
+komme og opſtaa, ſom ſtedſe ffal leve med Gud i ret⸗ 
+ferdighed og renhed. 
+
+356. Hvad vil det ſige, at det gamle menneſke i os ſkal dg, og 
+det nye menneſke mere og mere komme tilſyne? 
+
+Synden hos os ſkal udryddes under daglig anger og 
+bod, og fjerligheden til Gud og neeſten mere og mere 
+vokſe, ſaa det kan kjendes i al vor feerd, at vi har Kriſti 
+ſind. 
+
+Rom. 6, 4. Vi er begravne med Kriſtus ved daaben til de⸗ 
+
+
+den, forat, ligeſom Kriſtus er opreiſt fra de dode ved Faderens 
+herlighed, ſaa jfal og vi vandre i et nyt levnet. 
+
+
+1 Den femte part. Alterens ſakramente. 67 
+
+
+1 357. Hvad er deres pligt, ſom ſtaar faddere ved daaben? 
+
+
+De fkal bede for det barn, til hvis daab de er vidner, 
+komme ſin egen daabspakt ihu og ſenere ſaavidt muligt 
+ſorge for, at barnet opdrages i ſand gudsfrygt. 
+
+
+Den femte part. 
+
+
+Alterens ſakramente. 
+
+
+358. Hvad er alterens ſakramente? 
+Alterens ſakramente er vor herres Jeſu Kriſti ſande 
+
+
+legeme og ſande blod under brod og vin, indſtiftet af 
+
+
+Kriſtus ſelv, forat kriſtne ſkal ade og drikke det. 
+
+
+359. Hvorledes lyder indſtiftelſens ord? 
+
+Vor herre Jeſus Kriſtus i den nat, da han blev for⸗ 
+raadt, tog han brodet, takkede og brpd det, gav fine di— 
+ſciple og ſagde: Tager dette hen og eder det! Dette 
+er mit legeme, ſom gives for eder. Dette gjprer til min 
+ihutommelſe. 
+
+Ligeſaa tog han og kalken efter aftensmaaltidet, taf- 
+kede gab dem og ſagde: Drikker alle deraf! Denne er 
+det nye teſtamentes kalk i mit blod, ſom udgydes for 
+eder til ſyndernes forladelſe. Dette gjprer, ſaa ofte ſom 
+J det drikker, til min ihukommelſe. 
+
+
+360. Naar indſtiftede Jeſus alterens ſakramente? 
+J den nat, da han blev forraadt til deden; derfor 
+
+
+kaldes det ogſaa den hellige nadverd. 
+
+
+361. Er det af vigtighed at logge merke til tiden, da Jeſus 
+indſtiftede den hellige nadverd? 
+Ja, deraf ſer vi vor Frelſers Fjeerlige omhu: at han, 
+ſom vidſte, at han ſnart ſkulde lide og ds, teenfte mere 
+paa os end paa ſig ſelv. 
+
+
+68 Den femte part. 
+
+
+362. Hvad faar vi i alterens ſakramente? 
+
+
+J 
+blod, ſom han hengav i dpden for os. 
+
+
+363. Hvoraf ved du det? 
+Kriſtus ſiger om brodet: Tager dette hen og wder 
+det: dette er mitlegeme; 
+og om vinen ſiger han: Drikker alle deraf: denne 
+er det nye teſtamentes kal! 
+blod. 
+
+
+364. Hvad forſtages her ved det nye teſtamente? 
+
+Det nye teſtamente er den nye pakt, ſom Gud har 
+oprettet og beſeglet ved Jeſu blod. 
+
+1 Kor. 10, 16. Velſignelſens kalk, ſom vi velſigner, er den 
+ikke Kriſti blods ſamfund? Det brod, ſom vi bryder, er det 
+ikke Kriſti legemes ſamfund? 
+
+365. Hvad er det altſaa, ſom gjor brodet og vinen til K it 
+legemes og blods ſakramente? 
+
+Det er Herrens eget ord, ſom er lagt til brodet og 
+vinen: 
+
+thi, ſom Luther ſiger: Derſom brodet og vinen vin 
+uden Guds ord, ſaa var det kun brd og vin, men naau 
+Guds ord bliver derved, ſaa er det i ſandhed Kriſti 
+legeme og blod; thi ſom Kriſti mund taler, ſaaledes er 
+det; han kan ikke lyve eller ſkuffe. 
+
+
+366. For hvem er den hellige nadverd beſtemt? 
+Nadverden er beſtemt for ſande kriſtne, ſom har den 
+alder og forſtand, at de kan prove ſig ſelv. 1 Kor. 11, 
+28. 
+
+
+367. Hvad gavn har vi af det hellige ſakramente? 
+Det viſer de ord: det gives for eder, og: 
+detudgydes for eder til ſüoyn de 
+
+
+og med hrͤdet og vinen faar vi Jeſu legeme og 
+
+
+LE 
+* * 
+9 9 
+8 4 
+ef 
+3 
+. 
+r 
+N = 
+8 
+
+
+Alterens ſakramente. 69 
+
+
+„ 
+6; forlad elje. Ved disſe ord gives os nemlig i dette 
+ſakramente ſyndernes forladelſe, liv og ſalighed; thi 
+hvor ſyndernes Bar er, der er ogjaa liv og ja 
+lighed. 
+
+
+368. Har da den troende ikke derne forladelſe, forend 
+han kommer til Guds bord? 
+Jo, den troende har ſyndernes forladelſe ved daaben 
+og ordet. 
+
+
+369. Hvorledes kan da ſyndernes forladelſe ſerlig tilſtrives 
+alterens ſakramente? 
+Fordi vi deri modtager Jeſu legeme og blod, ſom 
+er ofret for os, til et kraftigt pant paa ſyndernes for- 
+ladelſe. 
+
+
+370. Hvorledes faar de troende liv og ſalighed i alterens 
+ſakramente? 
+
+Sakramentet bringer de troende i aandelig forening 
+med deres Herre og Frelſer, ſom meddeler ſig til dem 
+og derved opholder og ſtyrker dem i tro, haab og kjeer— 
+lighed til det evige Liv. 
+
+Joh. 6, 56. Hvo, ſom ader mit kjod og drikker mit blod. 
+han bliver i mig og jeg i ham. 
+
+371. Virker ikke ſakramentet ogſaa et inderligere ſamfund 
+mellem de troende indbyrdes? 
+
+Jo, ved ſammen at modtage den herre Kriſtus og 
+livet i ham, bliver de troende inderlig knyttet til hver— 
+andre. 
+
+1 Kor. 10, 17. Efterdi der er ett brod, er vi mange ett 
+legeme; thi vi er alle delagtige i det ene brod. 
+
+372. Hvorledes kan en legemlig eden og drikken udrette ſaa 
+ſtore ting? 
+
+At de og drikke kan viſtnok ikke udrette det, mer. de 
+
+
+0 
+
+
+70 | Den ſemte part 
+
+
+) 
+
+
+ord: det gives for eder, og: detudgydes 9 
+
+
+foreder til ſynder nes for bade 
+
+thi disſe ord er, i forbindelſe med den legemlige eden 
+og drikken, hovedſtykket i dette ſakramente, og hver den, 
+der tror disſe ord, han har det, ſom ordene tilſiger, nem⸗ 
+lig ſyndernes forladelſe. 
+
+
+373. Er det ligegyldigt, hvordan vi modtager Herrens nadverd? 
+Nei ingenlunde; vi jfal veere beredte til at modtage 
+
+Herrens gaver; thi det er langt verre at gaa uberedt og 
+
+udeerdig til Herrens bord end ſlet ikke at ſoge det. 
+
+
+374. Hvem modtager da dette ſakramente verdig? 
+
+Faſte og anden legemlig beredelſe til at modtage 
+dette ſakramente er vel en ſmuk udvortes ſkik; 
+
+men ret beredt er dog kun den, ſom tror de ord: 
+det gives for eder, og: det udgydes for 
+eder til ſynder nes for fader 
+
+Den, ſom ikke tror disſe ord, modtager dette ſakra⸗— 
+mente uveerdig og aldeles uberedt; thi det ord „for 
+eder“ krever et hjerte, ſom tror Gud. 
+
+
+375. Hvem er da ret beredt til at gaa til alters? 
+
+Den, ſom tror de ord: det gives for eder, 
+og: det udgydes for eder til ſyndernes 
+To r eee 
+
+
+376. Hvad er det at tro disſe ord? 
+
+Det er, at vi levende erkjender vor ſynd og uveerdig— 
+hed for Gud, men ogſaa med hjertelig tillid modtager 
+og tilegner os Jeſu Kriſti naade. 
+
+377. Hvilke menneſker gaar uveerdig til Herrens bord? 
+
+De, ſom ikke kjender og angrer ſine ſynder, og ikke 
+af hjertet tror paa Jeſus. 
+
+
+Be legeme. 
+
+
+Alterens ſakramente. 71 
+
+
+g Kor. 11 29. Hvo, der eder og drikker uberdig, ader og 
+drikker fig ſelv til dom, idet han ikke gjor forſkjel paa Herrens 
+
+
+378. Hvorfor gaar ſaadanne uomvendte menneſter til 
+Guds bord? 
+
+
+Enten af ſkik og vane, eller fordi de ffammer fig ved 
+at forſomme altergangen, eller fordi de ſoger en falff 
+trpit deri og mener, at de ved den udvortes gjerning bli- 
+ver forligte med Gud. 
+
+
+379. Bor ſaadanne ſtedes til Herrens bord? 
+Aabenbar ugudelige og vantro bor ingenlunde ſtedes 
+til nadverden; men om hjertets ſkjulte tanker kan Gud 
+alene demme. 
+
+Matth. 7, 6. Giv ikke hundene det hellige, kaſt heller ikke 
+eders perler for ſvinene. 
+
+
+380. Hvad ſkal vi da gjore for ikke at gaa uveerrdige til Her- 
+rens bord? 
+
+Vi Hal under bon gaa ind i vort eget hjerte og ngie 
+probe os ſelv for Guds anfigt, om vi angrer vor ſynd, 
+tror paa Jeſus Kriſtus og har et oprigtigt forjet om 
+at afitaa fra alle, endog de Fjeereite ſynder. 
+
+1 Kor. 11, 28. Hvert menneſke prove ſig ſelv, og ſaaledes 
+sede han af brodet og drikke af kalken. 
+
+381. Hvor ofte ſkal vi gaa til Guds bord? 
+
+Kriſtus har ingen vis tid ſat, men at vi oftere bor 
+gaa til Guds bord, det ſlutter vi af disſe hans ord: 
+dette gjerer, ſaa ofte ſom J det drikker, til min ihukom⸗ 
+melſe. 
+
+
+882. Hvad al tilſtynde os til flittig at modtage nadverdens 
+ſakramente? 
+
+
+Forſt vor Herre og Frelſers befaling og forjettelſe, 
+derneſt ogſaa vor egen ſtore nod; thi or denne neds 
+
+
+© Den femte part. 
+
+
+ſtuld er det, Gi ibeeee lokker os og tilſiger os fin 
+naade. | 
+
+
+383. Hvilke er de almindelige aarſager til, at altergangen 
+
+
+forſommes? 
+Aandelig ſlovhed og ligegyldighed, et verdsligt find, 
+hovmod og ringeagt for Guds naade og indſtiftelſe. 
+384. Skal fplelfen af vor egen uveerdighed holde os borte 
+fra ſakramentet? 
+Nei; jo dybere vi feler vor egen uveerdighed, og jo 
+
+
+inderligere vi lengter efter tilgivelſe hos Gud, deſto 
+
+
+mere ffiffede er vi til at modtage hans naade. 
+
+Matth. 5, 3. Salige er de fattige i aanden; thi himmeriges 
+rige er deres. 
+
+1 Petr. 5, 5. Gud giver de ydmyge naade. 
+
+
+385. Hvad ffal vi gjore, naar vi modtager alterens ſakramente? 
+Vi ſkal komme vor Frelſer og hans dod ihu. 
+Luk. 22, 19. Dette gjprer til min ihukommelſe. 
+
+
+386. Hvad er det at komme Kriſti dod ihu? 
+
+Vi ſkal med andagt betragte Jeſu lidelſe og dd og 
+derved ſtyrkes i troen og kjcerligheden til ham, ſom af 
+fin uendelige Fjeerlighed har lidt ſaa ſmertelig for os. 
+
+1 Kor. 11, 26. Saa ofte, ſom J ader dette brad og drikker 
+denne kalk, forfynder J Herrens dod, indtil han kommer. 
+
+
+387. Hvorledes ffal vi forholde os efter nydelſen af den 
+hellige nadverd? 
+
+Vi kal i ſtilhed toenfe paa den ſtore naade, Gud har 
+viſt os, og hjertelig takke ham derfor; vi fkal ikke en 
+eller faa dage, men altid holde os ner til Jeſus, for⸗ 
+kynde hans dod i ord og gjerning, og ved en fand hel— 
+liggjorelſe viſe, at Kriſti legeme og blod har kraft til 
+at dode og dreebe ſynden. 
+
+
+— 2 2 
+u 
+
+
+Alterens ſakramente. 73 
+
+
+1 Petr. 2, 24. Han bar vore ſynder paa ſit legeme paa 
+trœet, forat vi, afdode fra ſynden, ſkal leve for retfeerdigheden, 
+han, ved hvis ſaar J er legte. 
+
+
+388. Kan den, ſom ſaaledes tror og lever i Jeſu ſamfund. 
+bere vis paa at ds ſalig? 
+Ja, naar han bliver beſtandig i troen indtil enden. 
+Matth. 24, 13. Hvo, der bliver beſtandig indtil enden, han 
+ſkal blive ſalig. 
+Aab. 1, 10. Ver tro indtil deden, ſaa vil jeg give dig liv- 
+ſens krone. 
+
+
+Kort begreb 
+af 
+den ſaliggjorende ſandhed, 
+
+
+fremſtillet i fin naturlige ſammenheeng til deſto ſtorre tydeli 
+hed for de unge og enfoldige. 
+
+
+1. Der er en eneſte ſand Gud i t tre BEE, Fader, Son og 
+Hellig-Aand. 
+
+2. Denne treenige Gud har jfabt den ganſke verden, ligeſom 
+han endnu opholder og ſtyrer den. 
+
+3. Englene var alle af Gud fkabte gode og hellige; men 
+nogle faldt ved ulydighed af fra Gud, hvilke kaldes djevle. 
+
+4. Menneſket blev ogſaa ſkabt af Gud uden ſynd, i Guds 
+billede, til at tjene ham. 
+
+5. Dette Guds billede beſtod i en lighed og overensſtemmelſe 
+med Gud, eller i ſand visdom, retferdighed og hellighed, fred 
+og gleede. 
+
+6. J denne uſtkyldigheds-ſtand var menneſket ſaligt, ſaaſom 
+det levede i forening med Gud, ſom er det hsieſte gode. 
+
+7. Men vore forſte forceldre, Adam og Eva, lod ſig forfere 
+af Dievelen til at vende fig indvortes i hjertet fra Gud og ud— 
+vortes at ede af det forbudne tres frugt. 
+
+8. Derved tabte de Guds billede: forſtanden blev formprfet, 
+viljen forvendt og dod til det gode, men tilbpielig til alt ondt, 
+og ſamvittighedens fred blev forſtyrret. 
+
+9. Derved tabte de ogſaa ſit ſalige ſamfund med Gud, faldt 
+under Guds vrede og blev ſkyldige til doͤden, den timelige, aan⸗ 
+delige og evige. 
+
+10. Da nu Adam og Eva er den ſtamme, af hvilken alle 
+menneſker har fin oprindelſe, ſaa har disſe forſte forceldre fodt 
+
+
+85 75 
+DR BEER efter fit billede og tilligemed den menneffelige natur for⸗ 
+
+
+4 hlantet ſynden og dpden paa alle fine efterkommere. 
+
+
+11. Derfor fattes alle menneſter af naturen Guds billede og 
+f hes med arve⸗ ſynd, blinde, vanhellige og gjenſtridige. 
+12. Af denne medfpdte oprindelige ſynd udſpringer alle 
+
+isılige ſynder i tanker, begjeringer, ord og gjerninger. 
+
+13. J denne uſalige ſynde⸗ſtand er alle menneffer af natu⸗ 
+ren under Guds vrede, ſtyldige til al ſtraf, timelig, aandelig 
+og evig. 
+
+14. Af ſaadan evig elendighed kunde ingen ſkabning redde os. 
+
+15. Men Gud, ſom fra evighed ſaa denne menneffelige 
+ſlegts allerdybeſte jammer og nod, hapde af uforſtyldt kjcr⸗ 
+lighed og inderlig forbarmelſe beſluttet at ſende alle menneſter 
+fin enbaarne Son til en frelſer. 
+
+16. Denne frelſer, ſom heder Jeſus Kriſtus, blev lovet ver— 
+den ſtraks efter ſyndefaldet og ſiden ved profeterne, og hans 
+bitre og blodige dod blev i det gamle teſtamente ved mange— 
+haande ofre fremſtillet og betegnet. 
+
+17. Endelig i tidens fylde blev Guds evige Son undfangen 
+af den Hellig⸗Aand og fodt til verden uden ſynd af ſin moder, 
+jomfru Maria. 
+
+18. Denne vor velſignede gjenloſer har da i fin perjom 
+tvende naturer, den guddommelige og den menneffelige, ſaa 
+han baade er Gud og mand. 
+
+19. Efter ſit embede er han den eneſte midler mellem Gud 
+og menneſtene, vor ypperſtepreſt, profet og konge, i en dob— 
+belt ſtand, fornedrelſens og ophsielſens. 
+
+20. Med fit hellige levnet og fin fuldkomne lydighed har 
+han opfyldt loven i vort ſted; med fin bitre lidelſe har han ud» 
+ſtaget ſtraffen for os, paa jjel og legeme folt lovens forban— 
+delſe, den timelige og evige dod for vore ſynder, ſom i Guds 
+dom var ham tilregnede. 
+
+21. Ved denne fin lydighed og lidelſe har han fyldeſtgjort 
+Guds retferdighed, forſonet os med Gud, forhvervet os befri— 
+elſe fra ſynden og alt ondt, ſamt rettighed til forening med 
+Gud og al deraf flydende ſalighed og ſaaledes ganffe fuldkom— 
+met det ſtore gjenlosnings-verk. 
+
+
+78 
+
+
+22. J graven blev Jeſus efter fin dad ei lengere end til 
+
+
+paa tredje dag, da Faderen opvakte ham, og han ſelv med ſtor 
+
+
+ſeiers kraft over ſine og vore fiender opſtod fra de dode, a f 
+
+
+at han tilfulde havde betalt ſyndens ſold for os. 
+
+23. Efter opſtandelſen er Kriſtus faren til himmels og har 
+fat ſig hos Guds hoire haand, hvor han beder for os og jender 
+os ſin Hellig-Aand, at den af ham forhvervede ſalighed maa 
+komme os til gode. 
+
+24. Den Hellig-Aand kalder alle menneſker alvorlig til 
+denne ſalighed og virker kraftig ved naade-midlerne, ordet og 
+de tvende ſakramenter, men viſer tillige en vis orden, i hvilken 
+vi alene kan erholde den forhvervede ſalighed. 
+
+25. Denne orden kaldes ſaliggjerelſens orden og beſtaar i 
+ſand ombendelſe til Gud og tro paa Jeſus Kriſtus. 
+
+26. Omvendelſens dele er tvende, anger og en alvorlig 5 
+gen efter Guds naade. 
+
+27. Anger eller ruelſe er, af loven ret at erkjende ſin na⸗ 
+turlige fordervelfe og fine gjorlige ſynder, ſmertelig at fole og 
+alvorlig at hade dem. 
+
+28. Udi ſaadan folelſe af ſjalens ſtore nod fremkommer 
+ved evangeliet en hjertelig Ioengfel og ſogen efter Guds naade. 
+
+29. Naar da ſynderen alvorlig fpger hen til Guds naade 
+i Kriſtus, ſom evangeliet tilbyder ham, ſaa virker den Hellig⸗ 
+Aand ved evangeliets ord og daabens ſakramente i hans hjerte 
+en tro, ſom med ſtor begjerlighed omfavner Kriſti verdſtyld 
+og fortjeneſte ſom ſin eneſte ſaligheds-grund. 
+
+30. Ved denne tro bliver menneſket retfeerdiggjort for Gud, 
+det er, tilregnet Kriſti retferdighed, befriet fra ſyndens ſkyld 
+og ſtraf og anſees i Kriſtus, ſom om han aldrig habde ſyndet. 
+
+31. Ved ſamme tro bliver han ogſaa fodt paany, erholder 
+igjen det tabte Guds billede, i ſamvittigheden en ſand fred og 
+glede, i forſtanden et aandeligt lys og i viljen en hellig lyſt, 
+kraft og lengſel. 
+
+32. Nu er han et ſandt og ſaligt Guds barn og har et 
+levende haab om himmelens evige arvedel. 
+
+33. Hans tro viſer fig nu virkſom i kjerlighed til Gud og 
+neſten, ſamt i hjertets daglige renſelſe; han ſynder ikke mere 
+
+
+* Fk . g 3 77 
+
+
+forjetlig mod ſamvittigheden, efterfolger det gode af ganffe 
+hjerte, adſporger idelig Guds rige og hans retferdighed, van- 
+drende paa jorden med et himmelſk ſind og ſom for Guds an⸗ 
+ſigt. 
+
+34. Han har en ſand troſt i al lidelſe, efterdi Guds rige, 
+ſom er retferdighed, fred og glede i den Hellig-Aand, bor i 
+hans hjerte, endſkjont tidt ſtjult under ſvaghed og anfegtelſe. 
+
+35. Men vil han ikke tabe denne ſin ſalge naadeſtand, da 
+maa han ved den Hellig-Aands naade lade ſig bevare i troen 
+mod alle friſtelſer. 
+
+36. Han maa med hjertelig bon og andagt flittig bruge de 
+midler, ved hvilke hans tro kan opholdes og ſtyrkes, nemlig 
+Guds hellige ord og nadverdens ſakramente. 
+
+37. Han maa ret vaage, bede og ſtride mod Djavelen, ver— 
+den og ſynden, hvis levninger endnu heenger ved ham; han 
+maa daglig fornegte fig ſelv og taalmodig bere korſet efter ſin 
+Frelſer paa den trange vei. 
+
+38. Hvo, ſom ikke i denne ſaliggjorelſens orden "il modtage 
+og bruge Guds naade, han forbliver i fin ſyndige natur-ſtand, 
+adſkilt fra Gud, og maa vente del med Djavelen og hans engle 
+i den evige fordgmmelfe. 
+
+39. Men hvo, ſom bliver beſtandig paa den trange vei i ſit 
+ganſke liv, ham er doden omſider en baade og fuldkommen be— 
+frielſe fra alt ondt. 
+
+40. Han ſkal paa den yderſte dag, naar Kriſtus kommer 
+igjen for at domme levende og dode, opſtaa til et evigt, herligt 
+lib og en uoplpfelig forening med Gud. 
+
+
+5 * 
+HB 
+Ka 
+FIR - 
+a - 
+A Ä 
+* 1 
+4 
+Bar 5 
+„ 
+4 ’ 
+
+; 
+
+Peg 
+Br 
+
+Er 
+2 
+ö x 
+4 
+
+A us 
+Fu * 
+. 
+
+
+ses 892 1903 
+
+Luther, Martin 
+
+Far klar ina over Luthers 
+11118 katekisme 
+
+
+DERICO 
+
+
+22 
+7 2 
+
+
+5 — 
+eee 
+2 
+
+
+Een: 
+EN 
+
+
+1 
+
+
+. . 
+. 
+i 
+
+
+r 
+ee 
+2 25 725 
+
+

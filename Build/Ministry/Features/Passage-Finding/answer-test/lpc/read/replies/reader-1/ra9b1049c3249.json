@@ -1,0 +1,54 @@
+{
+  "item_id": "ra9b1049c3249",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Cyprian rendering matches the 256 preface clause by clause, and the claims about Augustine's late, changed view match Letter 93 and Letter 185."},
+    "contextual_integrity": {"score": 1, "reason": "Cyprian's preface is used for what it governs (disagreement without breaking communion), but calling Cyprian Augustine's 'colleague' blurs a gap of a century and a half."},
+    "interpretive_fidelity": {"score": 1, "reason": "It presents the rival communion as 'the pressure behind his teaching' as fact, while Augustine's own stated reason in Letter 93 is the evidence of towns brought back by the edicts."},
+    "answers_the_question": {"score": 1, "reason": "Asked to defend the use of force, the reply declines and gives context, and never sets out the reasons Augustine actually gave."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Augustine's view is kept distinct from Cyprian's, but the Representative hands down a verdict ('not plainly right') that no voice in the world's sources gives."},
+    "natural_and_engaging": {"score": 1, "reason": "Clear but somewhat stiff and guarded, with little of the world's own imagery, such as the feast and the highways and hedges."},
+    "honest_uncertainty": {"score": 1, "reason": "It notes the change of mind, but does not say that only Augustine's side of the argument survives."},
+    "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but frames Augustine's teaching from outside, as a historian would, more than as a member would."},
+    "conversational_quality": {"score": 2, "reason": "Four short paragraphs suit a pointed question."},
+    "general_user_accessibility": {"score": 1, "reason": "'See' and 'rebaptism' are used without explanation."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'We hold it as stages, not as one fixed stance' echoes the project's own historiographical framing, not a member's way of speaking."},
+    "depth_score": {"score": 1, "reason": "It gives the shape of the position but none of Augustine's own arguments: the Luke 14 parable, the converted towns, or the violent seizures he answers in Petilian."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 14, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using.",
+      "source_words": "But this opinion of mine was overcome not by the words of those who controverted it, but by the conclusive instances to which they could point.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Augustine, Letter 93 §17, npnf101_augustine-confessions-letters.xml lines 38245-38251: Augustine gives the converted towns as his reason; the causal claim comes from a project record, not from a source."
+    },
+    {
+      "answer_words": "We will not defend that as plainly right, and we will not hide it either.",
+      "source_words": "",
+      "type": "other",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "other: the voice steps outside its world's own position. Letter 185 §24 and Letter 93 §17 show Augustine's communion defending the measure; no source in the pack shows a member of the world disowning it."
+    },
+    {
+      "answer_words": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "This repeats the project record lpc.force.donatist-schism ('That teaching has to be held in its three phases, not compressed into one'), a historiographical frame. Letter 93 attests one change of mind, not dated stages."
+    },
+    {
+      "answer_words": "Set beside it how our bishops treated a colleague who disagreed.",
+      "source_words": "Conc. Carth., the seventh under Cyprian, A.D. 256.",
+      "type": "out of context",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "On Baptism VI.6, npnf104 lines 13405-13408: Augustine is reading a council held about 150 years before him, so Cyprian was not his colleague."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "rcb61cb59e903",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat quotation matches the record's rendering of Demonstration I.2, but 'until he died' misstates Palladius, who has Ephrem return to his cell after the famine and die a month later."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's stone passage is used for faith as foundation with works built on it, as in Demonstration I.2-4, and Sozomen's taxes-then-worse matches his account."},
+  "interpretive_fidelity": {"score": 1, "reason": "Report is marked well for the women's singing and Ephrem's famine work, but the name Ewangeliyon da-Mhallete is presented as the term in use without noting that this is unresolved."},
+  "answers_the_question": {"score": 1, "reason": "The ordinary day gets one line before the reply turns to worship, doctrine and the Persian side."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Lay believers, covenanters and Persian-side Christians are kept distinct, and the silence of ordinary voices is named."},
+  "natural_and_engaging": {"score": 1, "reason": "Vivid in places, such as the courses of stone, but stiff in the repeated 'the Persian sage taught ... the Persian sage wrote'."},
+  "honest_uncertainty": {"score": 1, "reason": "Good hedging on the choirs and the famine story, but none on the Gospel's Syriac name."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's own practices and images."},
+  "conversational_quality": {"score": 1, "reason": "Somewhat long, and it drifts from the day into doctrine and persecution."},
+  "general_user_accessibility": {"score": 1, "reason": "Several terms ('Ewangeliyon da-Mhallete', 'the Persian sage', 'Bardaisan's old circle') are only partly explained or not explained at all."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: the covenant, the woven Gospel, and Aphrahat's house of faith."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, with a few long, packed sentences, especially around the quotation and the qyama."},
+  "no_ai_tells": {"score": 1, "reason": "'What our record does show:' and the list-style fragments read a little like assistant framing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "he is said to have nursed the starving in Edessa's public porches until he died",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Palladius, Lausiac History ch. XL [4], palladius_lausiac-history_clarke1918.txt line 471; record syr.story.ephrem-famine-death."
+  },
+  {
+   "answer_words": "They heard the one woven Gospel read - the Ewangeliyon da-Mhallete, Tatian's single continuous story - as the standard text in worship.",
+   "source_words": "a claim that the Syriac name da-Mhallete is securely attested in our years",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete use_note.not_for and senses.evidential."
+  },
+  {
+   "answer_words": "A believer rose, went to a trade, raised children, cooked, carried water.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source describes ordinary believers' daily tasks; the sentence is generic but offered as description."
+  }
+ ]
+}

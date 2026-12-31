@@ -1,0 +1,17 @@
+source_file: muston_israel-of-the-alps-v2_montgomery1866.txt
+assignments:
+- row_id: muston_israel-of-the-alps-v2_montgomery1866--alexis-muston-the-israel-of-the-alps-vol-ii-tr-montgomery
+  work: Alexis Muston, The Israel of the Alps, vol. II, tr. Montgomery (London, 1866)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the Letters Patent of 1848
+    in English at file lines 23035-23075
+  atlas_ids:
+  - the-waldensian-reformed-union
+  role: context
+  confidence: provisional
+  note: A Protestant pastor's history in English translation, about these entries' windows and after them.
+    Volume II runs from the exile and the Return of 1689 past 1655 through the colonies, the French period
+    and the Restoration to the emancipation of 1848, and prints the Letters Patent of 17 February 1848
+    in English. It quotes Waldensian documents; Muston's own prose is a nineteenth-century historian's.
+    Held ahead of S-18.
+  language: eng

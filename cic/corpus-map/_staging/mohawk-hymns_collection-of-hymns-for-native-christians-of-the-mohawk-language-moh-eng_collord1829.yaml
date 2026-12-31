@@ -1,0 +1,12 @@
+source_file: mohawk-hymns_collection-of-hymns-for-native-christians-of-the-mohawk-language-moh-eng_collord1829.txt
+assignments:
+- row_id: mohawk-hymns_collection-of-hymns-for-native-christians-of-the-mohawk-language-moh-eng_collord1829--mohawk-hymns-1829
+  work: A Collection of Hymns for the use of Native Christians of the Mohawk Language (1829)
+  author: mohawk-hymns
+  locus: the whole book, from file line 107
+  atlas_ids:
+  - nineteenth-century-methodism
+  role: tradition
+  confidence: needs-ruling
+  note: Hymns in Mohawk printed at the Methodist Conference Office, within the entry's window. S-23 is
+    not yet on the tree; whether the entry takes the text is the tree's question. OCR fair to poor.

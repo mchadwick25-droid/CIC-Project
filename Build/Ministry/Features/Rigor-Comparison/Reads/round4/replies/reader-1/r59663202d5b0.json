@@ -1,0 +1,54 @@
+{
+ "item_id": "r59663202d5b0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Its attributions and named facts hold, but the Ephrem quotation is a reworded, re-split rendering inside quotation marks, not the vendored wording."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's seed argument and Ephrem's pledge line are each used as they work in their own arguments about the resurrection."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most interpretation is marked, but 'In all our years, the Gospel read aloud in worship was one continuous woven story' is stated more absolutely than any passage in the pack can bear."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first line sorts firm from weak claims, and the rest goes through practices, Gospel, resurrection and tales in that light."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Aphrahat, Ephrem, Nisibis's local tale and the Persian martyrs apart, and does not let one voice speak for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person sorting firm ground from weaker ground, using the world's own images: the seed, Sheol, the pledge."},
+  "honest_uncertainty": {"score": 2, "reason": "Legend, the unsettled date of the siege tale, the uncertain age of the Syriac name, and the unrecorded inner life are all stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing its own inheritance and ways of knowing."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long, and its closing 'typical morning' paragraph drifts from the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'the sage', 'the covenant' and 'Sheol' are used without explanation, though the Syriac Gospel name is glossed."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Representative's 'not an attested event' and 'Each of those pieces is attested on its own, but no such morning is recorded anywhere' lean on an outside historian's way of weighing evidence, not the world's own."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning (the seed argument, the resurrection as pledge, received witness tested in life and death) along with its own self-assessment."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 20, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Ephrem says: “For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction;",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 22311-22314 (Homily On Our Lord, 1). The quotation re-splits the sentence and adds 'He would bring them', which is not in the source. The meaning holds, but the words inside the quotation marks are not verbatim."
+  },
+  {
+   "answer_words": "In all our years, the Gospel read aloud in worship was one continuous woven story, Tatian's harmony.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Records syr.gravity.diatessaron-normative and syr.dw.gospel-harmony assert this, but their harmony and Aphrahat sources are unresolved in the pack. The separated Syriac Gospels are generally dated within these years, so 'all our years' says more than can be shown."
+  },
+  {
+   "answer_words": "Nisibis tells that Bishop Jacob's prayer on the wall brought gnats that broke Shapur's siege. That is a saint's tale, not an attested event, and even which siege it belongs to, 338, 346 or 350, is unsettled.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack covers the Jacob gnats tale or the three siege dates. It is hedged as a tale, but the dates cannot be checked against the pack."
+  },
+  {
+   "answer_words": "Each of those pieces is attested on its own, but no such morning is recorded anywhere",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11 ('uses the project's own words'). In the Representative's voice, this composite-scene disclaimer reads as an outside historian's or the project's method, not the world's own way of naming what it does not know."
+  }
+ ]
+}

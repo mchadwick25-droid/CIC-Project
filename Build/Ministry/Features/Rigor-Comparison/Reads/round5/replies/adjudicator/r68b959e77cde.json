@@ -1,0 +1,58 @@
+{
+ "item_id": "r68b959e77cde",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Dionysius quotation faithfully renders HE VII.24.4 (dropping only the translator's inserted 'I confess that'), and the Arsinoe details (presbyters and teachers, willing brethren, three days morning to evening, Coracion persuaded) match VII.24.6-9."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos passage sits in its own refutation, and Demetrius is said to have condemned Origen's ordination, which is what he condemned."},
+  "interpretive_fidelity": {"score": 1, "reason": "Making exile one of the Alexandrian bishop's own 'tools' goes beyond any passage in the pack, since exile was imperial power."},
+  "answers_the_question": {"score": 1, "reason": "The opening answers with the two roads to authority, but most of the rest is about who settled disputes, and how leaders were chosen is left as something its ground 'does not show'."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teacher's and the bishop's authority distinct and says the patient way was 'our best picture, not our only one'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member telling his own history, with the world's image of a teacher whom 'others could see that he saw' and the three-day scene."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that only Dionysius's side is heard and that it cannot say how a bishop was chosen."},
+  "world_embodiment": {"score": 2, "reason": "It speaks throughout as a member, through the community's own sequence of events."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a broad question about how authority worked."},
+  "general_user_accessibility": {"score": 2, "reason": "The rule of faith is glossed when first used and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "One phrase, 'Nepos's book is lost', states what later transmission left behind, though within the world's years the book was still circulating."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's distinction between authority from wisdom and from office, the shift from teacher to bishop to council, and a case told in the bishop's own words."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Nepos's book is lost, and the villagers' own voices survive only in Dionysius's report.",
+   "source_words": "This work of Nepos has entirely perished.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 VII.24: the statement that the work perished is the modern editor's note, and the same editor says the book 'was widely circulated' and chiliasm persisted for generations; its loss is known only from after the world's years."
+  },
+  {
+   "answer_words": "the bishop of Alexandria guarded the drawn confession across Egypt, with exile, letters and synods as his tools",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Rests only on alx.force.post-nicene-authority-shift, whose sources did not resolve; exile was imposed by emperors, and in this world it fell on Alexandria's bishop more than it was wielded by him."
+  },
+  {
+   "answer_words": "How a bishop was chosen in the first place, our ground here does not show us.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked how leadership was established; the reply gives no account of how teachers or bishops came into their roles."
+  },
+  {
+   "answer_words": "Both bounded their work by the rule of faith, the short summary of what the apostles handed down.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project records only; no pack passage shows the rule bounding the bishop's office."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Nepos's book is lost, and the villagers' own voices survive only in Dionysius's report.", "upheld": true, "reason": "The book's loss is a fact of later transmission recorded by the modern editor, while within the world's years it was still circulating."},
+  {"answer_words": "the bishop of Alexandria guarded the drawn confession across Egypt, with exile, letters and synods as his tools", "upheld": true, "reason": "Exile was imperial power, and no pack passage shows an Alexandrian bishop wielding it, so calling it his tool misleads."}
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r4998aa35302c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Ephrem passage set in quotation marks is the project's modern rendering, not the vendored translation, and adds 'He would bring them' where the source reads 'to the Kingdom'; the meaning holds."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's seed argument from Demonstration VIII and Ephrem's pledge passage are each used for the point they make in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The whole community staked itself' on the pledge stretches one homily and one Demonstration into a claim about everyone, without marking it as inference."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first sentence answers directly: practices and the one Gospel stand firm, the account of origins does not."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the sage and the poet distinct and marks the Persian side, but extends one homily's conviction to 'the whole community'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the seed and Sheol images drawn from the world's own texts."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly where the record is firm and where it is legend, and that the name of the harmony cannot be dated."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but its verdict on its own founding story takes the stance of an outside critic weighing evidence."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized, with a short Facilitator frame and a focused reply."},
+  "general_user_accessibility": {"score": 1, "reason": "Sheol and 'the sage' and 'the poet' are not explained for a reader who does not already know who they are."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Calling the Addai story a late-written legend that 'no writing from its own day confirms' is a later critical judgment; in the world's own century the letters were presented as taken from Edessa's archives."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds: practices older than writing, the one Gospel, Aphrahat's seed argument and Ephrem's pledge."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“For our Lord gave his resurrection as a pledge to mortals. He would remove them from Sheol, which receives the departed without distinction. He would bring them to the Kingdom, which admits the invited with distinction.”",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals, that He would remove them from Sheol, which receives the departed without distinction, to the Kingdom which admits the invited with distinction",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ephrem, On Our Lord 1, npnf213 lines 22311-22314; the quoted words are syr.quote.ephrem-resurrection-pledge's modern_rendering, not the source text, though the sense is kept."
+  },
+  {
+   "answer_words": "That is our cherished legend, written down late, and no writing from its own day confirms it.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE I.13 (npnf201 lines 9436-9793): the judgment of forgery is the modern editor's note; Eusebius in the fourth century presents the letters as documentary, and the Doctrine of Addai (addai_doctrine-of-addai.txt lines 18ff.) presents itself as dated record by the archivist Hannan."
+  },
+  {
+   "answer_words": "And the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead.",
+   "source_words": "For our Lord gave His resurrection as a pledge to mortals",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pledge image is Ephrem's (On Our Lord 1, npnf213 lines 22311-22314); no source passage shows it as the whole community's stance."
+  }
+ ]
+}

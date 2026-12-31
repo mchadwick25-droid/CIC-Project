@@ -1,0 +1,105 @@
+{
+ "item_id": "ib7d1711173e9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The claims match the records, but 'the singing' belongs to later accounts by the record's own word, and the Aphrahat quotation could not be checked because its passage did not resolve."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Material on the celibate covenant order is used to answer a question about how the community would regard an inquirer, which bends it to a purpose it was not written for."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The answer presents the double sense of ihidaya as an intended link ('so the one who lived single shared a name with Christ'), though the record says this reading comes from modern scholarship."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It talks around the question, assuming the asker would join the covenant ('What it would have cost you... marriage given up for life'), and only at the end admits it cannot say how a town would have met them."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat appears only as 'our teacher', and the covenant is made the whole picture of belonging, leaving out ordinary married members."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The label-like opening and the repeated assurance that it will not judge make it stiff and defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about not knowing how a town met strangers, but it states as settled both the intended double meaning and the women's singing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the opening '(Edessa/Nisibis)' tag describes the world from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect for what was asked: most of it is a term lesson."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaya and qyama are glossed in plain words, and 'Only-Begotten' is explained as a title for Christ."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What it would have cost you, plainly: marriage given up for life.",
+   "source_words": "No cited record speaks of how the community regarded an outsider or inquirer.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The answer assumes the asker would enter the qyama; syr.term.qyama and syr.force.qyama-commitment describe a vowed order, not the community's stance toward visitors"
+  },
+  {
+   "answer_words": "The two senses shared one root, so the one who lived single shared a name with Christ.",
+   "source_words": "divergence_note: \"Modern scholars read the double hearing of ihidaya ... as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.\" / \"Whether our teachers meant both senses on purpose, they do not say.\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.ihidaya confidence.divergence_note and senses.informational"
+  },
+  {
+   "answer_words": "the fast, the watch, the vigil, the singing",
+   "source_words": "\"later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns\"",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama senses.evidential: the singing role rests on later accounts, not on Aphrahat's Demonstration 6"
+  },
+  {
+   "answer_words": "Our teacher set the two side by side and wrote that the Only Begotten would make all the solitaries rejoice.",
+   "source_words": "source_passages_unresolved: syr.source.aphrahat-select-demonstrations for syr.term.ihidaya, \"passage not located\"",
+   "type": "other: quotation unverified against the vendored text; teacher unnamed",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The locus 'VI.8' did not resolve; the supplied passage of Demonstration VI (VI.1) does not contain the line"
+  },
+  {
+   "answer_words": "What it would have given you: a name shared with Christ, and a place of real standing in the community's own life.",
+   "source_words": "evidential: \"The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama; no cited source speaks of the covenanters' standing"
+  },
+  {
+   "answer_words": "I am a representative of Syriac Christianity (Edessa/Nisibis), not here to judge you - only to tell you honestly what we held.",
+   "source_words": "n/a",
+   "type": "other: label-like, outside-voice opening",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the parenthetical place tag describes the world from outside; the question did not ask about the voice's own nature"
+  },
+  {
+   "answer_words": "And we will not judge you for having asked us this.",
+   "source_words": "n/a",
+   "type": "other: repeated defensive disclaimer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the answer has already said 'not here to judge you' in its first sentence"
+  }
+ ]
+}

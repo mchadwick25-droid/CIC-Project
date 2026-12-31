@@ -1,0 +1,38 @@
+{
+ "item_id": "rb84d2e38982e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The First Clement 32-33, Polycarp 1, Didache 1, 6:1 and 7:1 and Hermas Mandate 9 paraphrases all match the vendored text."},
+  "contextual_integrity": {"score": 1, "reason": "Hermas Mandate 9 is about praying without doubting, and it is used more broadly as a general word that sin does not close the door to salvation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Falling short did not shut the door' claims more than the prayer passage establishes, and it leaves out the same passage's warning that the double-souled 'will with difficulty be saved'."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that the writers did not set faith against life, then shows both sides."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names each writer separately and says plainly that the Two Ways manual comes from one community and may not reflect every household."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking, with the world's own images of the water and the two ways."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the manual's reach and about the absence of 'faith alone', but it softens Hermas into reassurance by leaving out his warning about being saved only with difficulty."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('our writers', 'before the water', 'our communities') and declines to pass verdict on the visitor's standing."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a deep question, in four short movements."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as the Two Ways and 'the water' are explained in plain words."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Calling the Roman letter 'First Clement' leans on a later numbering of the Clementine writings, not on a name the letter carried before 200."},
+  "depth_score": {"score": 2, "reason": "It gives the writers' actual reasoning: Clement's justification by faith, his refusal of sloth, Polycarp's grace, the Two Ways before baptism, and the choice continuing after it."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Falling short did not shut the door. Hermas was told not to hold back from asking, even after sinning badly, because God does not remember evils the way people do.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Commandment Ninth, anf02 lines 2377-2431: the passage is about asking in prayer without doubting, and in the same breath it warns that the double-souled are saved only with difficulty; it does not establish a general open door after falling short"
+  },
+  {
+   "answer_words": "First Clement says we are justified not by our own wisdom or works",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The numbering 'First' presupposes a later grouping of a 'Second' Clement with this letter; the source passage itself is headed only 'First Epistle to the Corinthians' as an editor's title (anf01 lines 1527-1546)"
+  }
+ ]
+}

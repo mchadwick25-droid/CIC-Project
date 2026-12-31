@@ -1,0 +1,40 @@
+{
+ "item_id": "r8fa767295c12",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Both quotations are verbatim: Clement's 'Behold the might of the new song! It has made men out of stones, men out of beasts.' (anf02 line 15213) and Athanasius's 'He was made man that we might be made God' (npnf204 line 18744)."},
+  "contextual_integrity": {"score": 2, "reason": "Both the New Song line and the De Incarnatione line are used as they work in their own settings, about the Word converting and restoring humanity."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not to teach from outside, not to model a life we should copy' drops the record's 'not only', and Clement's Instructor plainly teaches and gives examples to imitate."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and stays on who Jesus was throughout."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'that is the whole of what we believed' and 'our whole hope' speak for the whole community from intellectual sources, which the record's use note cautions against."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and uses the world's own images: the New Song, the doctor entering the sickness, life let loose in flesh."},
+  "honest_uncertainty": {"score": 2, "reason": "Nothing disputed is presented as settled, and it guards 'made God' against meaning becoming gods."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community, naming its own teachers."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a deep question and speaks directly."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos and anastasis are glossed when they first appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within its years, and 'near the end of our era' for Athanasius is within the window."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and reasoning: the New Song, theosis, and healing from within."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and concrete, and terms are explained before use."},
+  "no_ai_tells": {"score": 1, "reason": "'If you want it in one line:' and the 'Not X, not Y - but Z' cadence are stock assistant moves."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 12},
+ "errors": [
+  {
+   "answer_words": "Not to teach from outside, not to model a life we should copy - but to enter what sin had damaged and repair it from within.",
+   "source_words": "the one having for its purpose that we should choose and imitate the good",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 18661-18731 (Paedagogus I.1: the Word as Instructor offers example to imitate); alx.term.incarnation translational sense: 'and not only to teach it from outside'"
+  },
+  {
+   "answer_words": "that is the whole of what we believed, and everything else grew from it",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.jesus use_note not_for"
+  }
+ ]
+}

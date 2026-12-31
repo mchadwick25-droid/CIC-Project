@@ -1,0 +1,4974 @@
+Title: Arte de grammatica da lingua mais usada na costa do Brasil, 'feita pelo P. Joseph de Anchieta Theologo e Provincial que foi da Companhia de Iesu nas Partes do Brasil', 'novamente dado á luz' by Julio Platzmann (title page, host lines 278-307, a second copy of it at host lines 245-274; the grammar's own heading, host lines 564-566)
+Creator: José de Anchieta, S.J. (the grammar's author, host line 245); edited and newly issued by Julius (Júlio) Platzmann, 'Cavalleiro da Ordem Imperial Brasileira da Rosa' (title page, host lines 290-294; the record gives 'Platzmann, Julius, 1832-1902, ed.')
+Publisher: Leipzig ('Lipsia'): 'na Officina Typographica de B. G. Teubner' (title page, host lines 303-306)
+Publication Date: 1874 (title page, host line 307; the first copy of the title page reads 'is 74' in the OCR, host line 275). The record's date is 1874. The OCR of the text does not itself print 1595 or Coimbra (grep found neither), so the 1595 Coimbra original named in the request is not confirmed by this host text.
+Rights: Public Domain (pd-us-by-date: published 1874, where read: title page). The archive.org record gives possible-copyright-status 'The Library of Congress is unaware of any copyright restrictions for this item.' and no licenceurl. The last 80 lines and a grep for copyright, reproduction, Library of Congress, digitiz and Google found no notice, and the grep for years 1931-2029 found none.
+Language: por (the grammar and its Tupi examples); the Prolegomena also quote Spanish, Italian and Latin
+Source: archive.org item artedegrammatica00anch (contributor the Library of Congress, 106 images), file artedegrammatica00anch_djvu.txt, at https://archive.org/download/artedegrammatica00anch/artedegrammatica00anch_djvu.txt. Chosen over the Google scans of the same 1874 book (artedegrammatic00platgoog, artedegrammatic01platgoog) because it is the non-Google item and its OCR of the body is clean. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 6); the byte count of the downloaded file (185,383) equals the size archive.org lists for that file.
+Provenance note: The item's own djvu.txt is reproduced after this header with nothing removed: it carries no host preamble or usage notice. Host traces left in place: about 200 lines of OCR noise from the binding and end papers before the title page (host lines 1-244) and at the foot (from about host line 4895 on). A host line number plus 12 gives this file's line number; for example the title page (host line 278, file line 290), the Prolegomena (host line 320, file line 332) and the grammar's first chapter (host line 571, file line 583). Rights basis: public domain by date; the title page gives 1874.
+Content note: Title page twice (host lines 245-274 and 278-307) with the epigraphs from Origen and Seneca (host lines 268, 301, 310-317); 'Prolegomena' (host lines 320-561), Platzmann's additions, which are quotations from other writers on the Tupi and Guarani language, each with its source: Hervás (Spanish), Vasconcellos on Anchieta's Arte (Portuguese), Laet (Latin), Grilij (Italian), Ruiz de Montoya and Dobrizhoffer (Spanish and Latin); then the Arte itself, 'Das Letras. Cap. I.' (host line 571), sixteen chapters (letters, nouns, pronouns, verbs, prepositions, verbs made active or neuter, repetition of verbs, irregular verbs) to 'Laus Deo' (host line 4894). The OCR does not show whether the type imitates the 1595 print; the title says 'novamente dado á luz', so this is a new printing. OCR good in the body; the Tupi words and accents carry OCR slips, so Tupi forms need the page image.
+
+______________________________________________________________________
+
+cê/    <*§0§*>    W^    \?n§^'   Ís§rW  ^Tnê^ 
+
+
+/^OOU^ 
+
+
+^ 
+
+
+* 
+
+
+^mtm 
+
+
+*w 
+
+
+sdv?(V^ 
+
+
+,**, 
+
+
+^, 
+
+
+^£' 
+
+
+*•  ^^  é£3=^  <És«=à  <É&£=à  <á^>  ^Xí 
+*   ^3nC^  ^ToE^  v3oí^   ^JoE^  ^JnC^  ^u 
+
+
+^Sf^^^Ú^i^/ 
+
+
+^A^ 
+
+
+^rs 
+
+
+^ 
+
+
+«* 
+
+
+^^^^^^^^s^^ 
+
+
+9  ^^N52^^2n^^  4^ /çv 
+
+àràfe&ssi  t5s^/íí>  f^v^yíí?  ^^^  í^^^  g^jZI  íkS&/2i  feC&^a  Gs^&sZt  r^&^n  $*&/£}  fe&£Lfe&j&^&jaj&?&//i  r 
+
+
+^^ 
+
+
+.W^w^r 
+
+
+r£Ê 
+
+
+*&/  l^C?    V^5?^Ç7  '^Tw  ^5r&  ^Ttt?    \ 
+
+
+K1 
+
+
+'TáU&^ 
+
+
+<e~s£E^S'    áf~><£3>    i^Pw^^y    Jz^S^Si 
+
+Wx^  Cv^é^  íiv^yí?  fV^/^  «N 
+
+
+^\r^/í^Nj£^^\p^x^\^ 
+
+
+^ 
+
+
+t^^Ú^/ 
+
+
+V^*V 
+
+
+^>2?  f^^/íit^^/íp  ^^/^j^-^ljk^ 
+
+
+^ 
+
+
+VM1>- 
+
+
+^ 
+
+
+&, 
+
+
+'ty  ^.«^ 
+
+
+\6V7fV** 
+
+
+4?0 
+
+
+■ 
+
+
+V- 
+
+
+^, 
+
+
+^flW^ 
+
+
+/^Oí/v^ 
+
+
+^^J^^s^?^^^^^^^ 
+
+
+<& 
+
+
+A 
+
+V 
+
+
+^z,*^ 
+
+
+^^K^ 
+
+
+^ 
+
+
+.W, 
+
+
+4fr 
+
+
+^ 
+
+
+v^, 
+
+
+^ 
+
+
+^3iU/^0 
+
+
+> 
+
+
+^xi'f^  ^p^  <k  ^/í?  í^^/o  <N^: 
+
+
+>fe, 
+
+
+^ 
+
+
+_ -A  ,^t^,.    ^Sf^i    jeia!^ 
+
+
+iA^^ 
+
+
+'^âÉr^ 
+
+
+>^^^ 
+
+
+,^^^ 
+
+
+^^^M 
+
+
+j^^áU^ 
+
+
+m'  >->  ^  -d^^  ^  ^^  r^^^n  Rs^>^n  r^^^í?  r^^  W^^  Rn^^í?  ^^/í?  ís^xs?  ^^^Uk^^^^/^irN^/" 
+
+
+> 
+
+
+r4^NJ^^^ 
+
+
+^ 
+
+
+> 
+
+
+/m 
+
+
+:^n^ 
+
+
+/^NJL^/^NJU'^ 
+
+
+^>^ 
+
+
+> 
+
+
+:^ 
+
+
+^w^W^w^w^W^W^ 
+
+
+CT  ^     A     ^   3C  ^        -^^^  <^/^  ^  ^^  ^  <^ty  N»  4^^N0  J^^Ny  <^^  i^^Na  i^/m^  ^X^^  i^^m  NU  i^/^N^  ^ 
+
+
+^MV^n^^^^R^ 
+
+
+JOSEPH  DE  ANCHIETA, 
+ARTE 
+
+DE   GEÂMMÀTICA 
+
+DA  LÍNGUA  MAIS  USADA 
+
+NA  COSTA  DO  BRASIL. 
+
+NOVAMENTE 
+
+DADO    Á    LUZ 
+
+
+JÚLIO    PLATZMANN, 
+
+<AVAI.LEIRO    DA    ORDEM    IsiPERTAT,    BRASILEIRA    DA    ROSA 
+
+
+AÍausit  língua  por  Adam  primitus 
+data  . .  .  .  in  ea  parte  hominum  .  .  .  . 
+quae  Dei  portio  permansit. 
+
+Origenrs. 
+
+
+LIPSIA, 
+
+NA    OFFICINA   TYPOGEAPHICA  DE   B.  G.  TEÚBNEb 
+
+is  74. 
+
+
+JOSEPH  DE  ANCHIETA, 
+ARTE 
+
+DE  GRAMMATICA 
+
+DA  LÍNGUA  MAIS  USADA 
+
+NA  COSTA  DO  BRASIL, 
+
+NOVAMENTE 
+
+DADO    Á   LUZ 
+
+
+JÚLIO    PLATZMANN, 
+
+Cavalleiro  da  Ordem  Imperial  Brasileira  da  Rosa. 
+
+
+Mansit  lingua  per  Adam  primitus 
+data  .  .  .  .  in  ea  parte  hominum  .  .  .  . 
+quae  Dei  portio  permansit. 
+
+Origenes. 
+
+
+LIPSIA, 
+
+NA   OFFICINA  TYPOGRAPHICA    DE   B.  G.  TEUBNER. 
+1874. 
+
+
+Venient  atmis 
+Saecula  seris,  quibus  Oceanus 
+Vincula  rerum  laxet,  et  ingens 
+Pateat  tellus,  Tiphysque  novos 
+Detegat  orbes;  nec  sit  terris 
+Ultima  Thule. 
+
+Séneca. 
+
+
+Prolegomena. 
+
+
+La  lengua  general  dei  Brasil  llamada  tupi,  nombre  de 
+los  primeros  Índios  que  se  convirtiéron  á  la  santa  fe,  es 
+dialecto  excelente  cie  la  guarani,  de  la  que  no  se  diferencia 
+
+tanto ,   quanto  el   espanol  dei  português El  idioma  tupi 
+
+ha  sido  no  menos  feliz  d  glorioso  que  el  guarani,  por  los 
+autores  que  sobre  él  han  escrito;  pues  el  V.  P.  Joseph  Ancheta 
+fué  el  primero  que  publico  gramática  y  vocabulários  de  la 
+lengua  tupi ,  y  tambien  la  cloctrina  christiana  para  los  Índios 
+de  la  capitania  de  San  Vicente,  llamaclos  tupi,  en  la  que  el 
+V.  Ancheta  y  sus  companeros  estableciéron  sus  primeras  mi- 
+siones.  Los  Índios  tupis,  Uamados  tambien  tapís  por  algunos 
+autores,  ocupaban  la  costa  marítima  dei  Brasil  desde  el  rio 
+San  Francisco  dei  sur  hasta  la  Barra  de  Santos,  y  el  pais 
+mediterrâneo  de  la  província  de  San  Vicente,  que  hoy  se 
+llama  de  San  Pablo  de  Piratininga.  En  dicha  extension  habia 
+muchas  naciones  d  tribus  grandes,  que  hablaban  y  hablan 
+el  tupi  con  dialectos  poço  diferentes.  Los  cariyos,  que  son 
+la  mejor  nacion  dei  Brasil,  confinan  con  los  tupis  por  el  sur, 
+y  se  extienden  hasta  el  nacimiento  dél  rio  llamado  Grande 
+dei  sur,  d  Puerto  de  San  Pedro,  ácia  el  grado  32  de  latitud: 
+los  tamoyos,  llamados  tambien  tamois,  que  estan  ai  norte 
+de  los  tupis,  habitan  la  costa  que  se  alarga  entre  la  dicha 
+Barra,  y  el  cabo  de  Santo  Tomás  á  22  grados  de  latitud: 
+los  tupi  nacos  se  extendian  desde  el  rio  Guiricaré  hasta  el 
+rio  Camamu:  los  timiminos,   los   tobayares,   y  los  tupinam- 
+
+
+VIII  Prolegomena. 
+
+bos,  ocupaban  la  costa  que  hay  entre  dicho  rio,  y  el  de  San 
+Francisco  dei  norte :  los  tnpinaenses ,  los  amoipiras ,  llamados 
+tambien  amoigpiras,  y  amoipigras,  que  deben  su  nombre  á 
+la  voz  guarani  amboipiri,  que  significa  gente  dei  otro  lado; 
+porque  quizá  habitaban  los  paises  septentrionales  ciei  rio  de 
+San  Francisco  dei  norte :  los  ibirayares  y  otras  naciones  vivian 
+en  lo  interior  de  los  paises  que  bana  el  rio  Grande  dei  sur: 
+los  caetéos  (cuya  lengua  algunos  suponen  ser  notablemente 
+diversa  de  la  tupi)  se  extienden  desde  el  orígen  dei  dicho 
+rio,  hasta  el  sitio  llamaclo  Cabo  de  San  Agustin:  los  poti- 
+guares (llamados  tambien  tiguaras  y  paraíbas,  porque  esta- 
+ban  cerca  dei  rio  Paraiba)  se  extendian  desde  el  dicho  cabo, 
+hasta  el  rio  Grande  dei  norte:  los  tupinambos  ocupaban  la 
+costa  que  se  extiende  hasta  el  Pará,  y  algunos  paises  dei 
+rio  Amazonas,  llamaclo  comunmente  Maranon:  en  las  riveras 
+de  este  estan  los  apantos,  los  tupigoais,  los  aroboyares,  los 
+rarigoarais,  y  otras  naciones,  ó  por  mejor  decir  tribus  de 
+la  nacion  tupi.  Los  tocantinos,  bárbaros  y  feroces  enemigos 
+de  los  portugueses,  que  habitaban  cerca  dei  rio  Tocantino, 
+dei  que  toman  su  nombre,  hablan  una  lengua,  que  se  ha 
+creido  diversa  de  la  tupi;  mas  probablemente  será  dialecto 
+de  ella,  porque  tiene  afinidad  con  la  omagua,  que  es  dia- 
+lecto guarani.  Hervás.  Catálogo  de  las  Lenguas.  Volúmen  I. 
+p.   147  sqq. 
+
+Em  que  Escolas  aprenderão,  no  meio  dos  Certões,  taõ 
+acertadas  regras  cia  Gramm atiça  que  naõ  falta  hum  ponto 
+na  perfeição  da  praxe  cie  nomes,  verbos,  declinações,  con- 
+jugações activas,  passivas'?  Naõ  daõ  vantagem  nisto  as  mais 
+policias  Artes  dos  Gregos,  e  Latinos.  Veja-se  por  exemplo 
+a  Arte  da  lingua  mais  commum  do  Brasil  do  Venerável 
+Padre  José  d1  Anchieta,  e  os  louvores  que  ahi  traz  desta 
+lingua.  Por  estes  julgaõ  muitos,  que  tem  a  perfeição  da 
+lingua  Grega:  e  na  verdade  tem  admirado  especialmente 
+sua  delicadeza,  copia,  e  facilidade.  Vasconc.  Liv.  I.  cias 
+Notic.  do  Brasil,  a  pag.  69  col.  2.  „Lingua  suave  sim,  e" 
+„elegante;  mas  estranha,  e  copiosa."  Dedic.  d1  Arte  da  Ling. 
+do  P.  Figueira.  „Nationes,  quae  Brasiliae  continentem  in-" 
+,,colunt,  linguis  plurimum  inter  sese  discrepant:  una  tamen" 
+
+
+Prolegomena.  IX 
+
+..inter  eas  communior  censetur,  qua  vulgo  utuntur  circiter" 
+„decem  nationes  Barbarorum,  qui  juxta  littora  atque  etiam" 
+„in  mediterraneis  degunt:  Hanc  fere  intelligunt  Portugalli;" 
+„nam  facilis  est,  copiosa,  neque  insuavis:  Portugallorum" 
+„autem  liberi  in  hisce  Provinciis  nati,  aut  a  teneris  educati," 
+„eam  haud  secus  callent,  atque  ipsi  indigenae ,  praesertim" 
+„in  Praefectura  S.  Vicentii;  hujus  quoque  linguae  commercio" 
+„agere  solent  Patres  Societatis  cum  hisce  populisr  sunt" 
+„enim  omnium  Barbarorum  humanissimi,  &  maxime  do-" 
+„m  estiei,  &  jam  multis  annis  amicitiam,  &  pacem  colunt" 
+„cum  Portugallis:  adeo  ut  ipsorum  opera,  atque  armis  cae-" 
+„  terás  Brasiliae  nationes  partim  subjugaverint  atque  tribu-" 
+„tarios  fecerint,  partim  funditus  deleverint ,  aut  lares  suos" 
+„deserere,  atque  intimas  regiones  commigrare  coegerint." 
+Laet.  Nov.  Orb.  Cap.  3.  p.  645.  Huma  lingua  que  faltan- 
+do-llie  quatro  letras  F,  L,  S,  Z,  os  verbos  auxilliares,  a  voz 
+passiva  dos  verbos,  os  acciclentes  do  nome,  que  naõ  do- 
+brando consoantes,  nem  ajuntando  mutas,  e  liquidas;  que 
+naõ  tendo  em  tempo  algum  Grammaticos  originaes,  que 
+a  regulassem ,  Oradores ,  Poetas ,  Historiadores ,  que  a 
+illustrassem ,  e  que  a  pezar  de  tudo  isto  delia  se  predição 
+pelos  doutos  a  delicadeza,  facilidade,  suavidade,  copia,  ele- 
+gância, e  que  ultimamente  se  compara  na  perfeição  a  Grega, 
+como  acima  se  disse,  merece  sem  duvida  alguma  ser  conhe- 
+cida por  todos  os  que  estimaõ  os  conhecimentos  humanos, 
+e  que  reflectem  na  gradação  cios  seus  progressos.  Vejaõ-se 
+as  Artes  cios  dois  W.  PP.  Anchieta,  e  Figueira.  He  admirável 
+que  tendo  os  povos,  que  a  fallaraõ,  limitadas  as  suas  idéas 
+a  hum  pequeno  numero  de  coisas,  as  quaes  julgarão  neces- 
+sarias  ao  seu  modo  de  vicia,  pudessem  com  tudo  conceber 
+signaes  representativos  de  icléas  com  capacidade  cie  abranger 
+objectos,  de  que  elles  naõ  tiveraõ  conhecimento;  e  isto  naõ 
+de  qualquer  modo;  mas  com  muita  propriedade,  energia,  e 
+elegância.  0  que  poderíamos  mostrar,  se  a  brevidade  o  per- 
+mittisse.  Mas  por  toda  a  prova  bastará  dizer:  Que  naõ  tendo 
+elles  icléa  alguma  cie  Religião,  excepto  a  da  Natureza,  na 
+sua  própria  linguagem  tiveraõ  signaes  para  representar  toda 
+<i   sublimidade  dos  Mysterios  cia  Religião  da   Graçaj  sem  lhe 
+
+
+X  Prolegomena. 
+
+ser  preciso  mendigarem  -  nos  de  ontra  lingua.  Esta  sua 
+singularidade  naõ  he  taõ  pequena,  que  lhe  naõ  dê  huma 
+grande  vantagem,  naõ  digo  ás  outras  linguas  da  Natureza, 
+comparadas  a  do  homem  na  sua  infância;  mas  ás  linguas 
+sábias,  que  se  julgaõ  do  homem  na  idade  varonil.  Se  bem 
+naõ  he  comparável  a  belleza  original  de  huma  lingua,  que 
+a  natureza  ditou  com  a  de  outras  nascidas  da  podridão,  e 
+imprestimo,  quaes  saõ  pela  maior  parte  as  que  se  chamaõ 
+sabias.  Vejaõ-se  os  dois  Cathecismos,  o  do  P.  Araújo,  e  do 
+P.  Bettendorf.  Diccionario  Portuguez ,  e  Brasiliano  por  *  *  *. 
+p.  I  sqq. 
+
+Delia  lingua  de'  Guaranesi.  Ecco  una  lingua  Americana, 
+di  cui  F  eruditíssimo  P.  Vanthiennen  non  dubitò  di  affermare, 
+che  non  eragli  paruta  inferiore  in  nulla  a  quelle  molte  da 
+lui  sapute  in  Europa  innanzi  alia  sua  partenza  per  1'Indie 
+occidentali;  non  alia  Greca  e  Latina,  non  alF  Ebraica,  le 
+quali  pur  seppe  assai  bene.  Non  fia  dunque  maraviglia,  che 
+questa  lingua  parlisi  con  piacere  in  tanti  regni  di  America, 
+e  che  tante  Indiche  nazioni,  abbandonate  quasi  le  loro  rin- 
+gue, preferiscano  ad  essa  il  parlare  de'  Guaranesi.  Senonchè 
+il  Guaranese  linguaggio  non  è  confinato,  dirò  cosi,  a  mar- 
+cire  tra1  soli  Indiani.  Esso  e  la  gran  lingua  di  moda  de' 
+Paraguajesi,  esso  de1  Portoghesi  dei  Brasile,  esso  puré  di  quelli 
+dei  Maragnone.  Tanto  è  vasto  il  suo  regno.  Chi  per  saperne 
+alcun  poço  non  traghetterebbe  volentieri  TAtlantico  maré, 
+come  già  i  Romani  per  meglio  assaporare  il  Greco,  varcaron 
+lieti  rionico?  —  Muna  lingua  Americana  a  tante  parti  si 
+stende  in  oggi,  a  quante  giugne  la  Guaranese.  Noi  negli 
+estratti  ne  dicemmo  generalmente.  Ecco  le  particolarità. 
+I.  La  lingua  Guaranese  si  parla  in  tutta  la  provincia  detta 
+propriamente  dei  Paraguai,  la  cui  capitale  è  la  cittá  deli1 
+Assunzione.  II.  Parlasi  nelle  celebri  missioni  chiamate  dei 
+Paraguai,  delle  quali  scrisse  il  Muratori.  III.  Parlasi  puré 
+ne'  due  íiumi  Paraná,  e  Uruguai,  ne1  quali  sonovi  trenta 
+grosse  popolazioni.  IV.  Parlossi  puré  nelle  provincie  Tape, 
+Guàira,  e  Itatin,  abbandonate  poi'  da'  Guaranesi.  V.  Si 
+parla  in  tutta  la  costa  dei  Brasile  sino  alia  Cajenna;  benchè 
+in   qualche  sito    di    essa    costa   siavi   stata,   o   siavi  ancora 
+
+
+Prolegomena.  XI 
+
+qualche  altra  lingua.  VI.  La  lingua  Guaranese  è  quella  stessa, 
+che  nel  Br  asile  dicesi  Tupi  dal  nome  degF  Indiani,  che  Fusano. 
+Dicesi  ancora  la  lingua  generale  per  essere  stata  trovata 
+da'  Portoghesi  non  solo  alia  costa  dei  maré,  ma  anche  fra 
+terra.  VIL  La  lingua  cie'  Tupi  è  un  dialetto  delia  Guaranese, 
+cia  cui  peraltro,  secondo  il  sig.  ab.  Camagno,  non  differen- 
+ziasi  tanto,  quanto  la  Spagnuola  clalla  Portoghese,  oppure 
+dair  Italiana.  I  Tupi  or  cletti  occuparono  la  costa  dei  Brasile 
+dal  Rio-grande,  o  porto  di  S.  Pietro  a  gracli  32.  sino  ai 
+fiume  di  S.  Francesco  dei  Sud,  e  si  stesero  dentro  terra  per 
+tutto  il  governo,  o  provincia  di  S.  Paolo  di  Piratininga.  Dopo 
+i  Tupi  vengono  i  Tupinambi,  i  Temimini,  i  Tobajàri,  e  i 
+Tamòj  tutti  puré  delia  medesima  lingua  co'  primi.  Quest' 
+Incliani  abitaron  la  costa  dal  fiume  di  S.  Francesco  dei  Sud 
+sino  alia  Baia  di  tutti  i  San  ti,  e  sino  ai  fiume  Camàmu. 
+Indi  in  poi  sino  ai  fiume  Guiricarè,  il  quale  stà  verso  i 
+gradi  18.  45.  seguivano  i  Tupinàchi,  gente  puré  dei  mede- 
+simo  linguaggio.  Dal  Capo  di  S.  Agostino  sino  ai  fiume 
+detto  di  S.  Francesco  dei  Nord  abitavano  i  Caèti  puré  delia 
+meclesima  lingua.  Seguivan  poi  i  Potigoàri.  Delia  medesima 
+favella  eran  puré  i  Rarigoàri,  i  Cariji,  gli  Arajàri,  gli 
+Amoepigri,  ed  altre  varie  tribú,  nomate  per  lo  piú  a  capric- 
+cio  da'  loro  conquistatori,  e  in  oggi  o  ridotte  a  numero  picco- 
+lissimo,  o  mescolatesi  con  altre  nazioni  di  differente  linguag- 
+gio. VIII.  Meglio,  e  piú  perfettamente  degF  Indiani  or  no- 
+minati  parlano  il  Guaranese  i  Ciriguàni,  nazione  gentile 
+notissima,  che  dicesi  abitare  in  160.  popolazioni  trai  fiume 
+grande  dei  Ciàco,  e  quello  dei  Mapàjo  di  Santa  croce  clella 
+Sierra,  nelle  valli,  che  formano  i  monti  Andi.  Sono  belli- 
+cosi,  e  feroci.  Si  dice,  che  arrivino  sino  a  15.,  o  20.  mila 
+quelli  che  son  atti  ai  maneggio  clelF  armi.  Tre  sole  sono  le 
+popolazioni  cristiane  di  quest'  Indiani:  cioè  quella  dei  Ro- 
+sário nel  corregimento  di  Tarixa;  quella  di  S.  Rosa  vicino 
+alia  città  di  Santa-croce  dirette  già  da'  Gesuiti,  e  un'  altra, 
+la  quale  stà  puré  vicino  a  Santa-croce  sotto  la  cura  di  preti 
+secolari  chiamata  Porongo.  IX.  Parlarono  parimente  il  Gua- 
+ranese eert'  Indiani  detti  Guaràj,  de'  quali,  altri  abitarono  Ia 
+parte  occidentale  dei  lago  Xaràyes,    e  altri  quel  paese,    che 
+
+
+XII  Prolegomena. 
+
+avvi  tra'  Cichitti,  e  Mossi.  Ma  condotti  da'  Gesuiti  a  stare 
+tra  quês  te  due  nazioni  han  forse  disimparata  la  língua  ma- 
+terna. Grilij o  Saggio  di  Storia  Americana.  Tomo  III.  pp.  248, 
+390  sqq. 
+
+Lengua  tan  copiosa,  y  elegante,  que  con  razon  puede 
+competir  con  las  de  fama.  Tan  própria  en  sus  significados, 
+que  le  podemos  aplicar  lo  dei  Gen.  2.  Omne  quod  vocavit 
+Adam  animae  viventis,  ipsum  est  nomen  eius.  Tan  própria 
+es,  que  desnudas  las  cosas  en  si,  las  da  vestidas  de  su  na- 
+turaleza.  Tã  universal,  que  domina  ambos  mares,  el  dei 
+Sur  por  todo  el  Brasil,  y  cinendo  todo  el  Peru,  con  los  dos 
+mas  grandiosos  rios  que  conoce  el  Orbe,  que  son  el  de  la 
+Plata,  cuya  boca  en  Buenos  Ayres,  es  de  odienta  léguas,  y 
+el  gran  Maranon,  a  èl  inferior  en  nada,  que  passa  bien 
+vezino  a  la  ciudad  dei  Cuzco,  ofreciendo  sus  inmensas  aguas 
+ai  mar  dei  Norte,  y  passo  a  los  Apostólicos  varones,  com- 
+bidandolos  a  la  conversion  de  innumerables  Gentiles  desta 
+lengua,  que  olvidados  de  su  salud  eterna,  viven  a  la  som- 
+bra de  la  muerte  en  sus  riberas.  Ruiz.  Tesoro  de  la  Lengua 
+Guarani  f.  VII. 
+
+De  Quaranica  lingua  id  jure  afíirmavero,  illam  non  Bra- 
+siliae  modo  sed  &  vicinae  Paraquariae  latissime,  longissim.e- 
+
+que  dominari . Quaranica  a  Brasiliensi ,   qua  Indi  Tupies 
+
+utuntur,  haud  multum  sane  differt.    Discrimen,  quod  utram- 
+
+que  inter  linguam  intercedit,  pauculos  intra  dies  perdiscas 
+
+Grammaticam  Brasilae  linguae  a  Sacerdote  nostro  Josepho 
+Anchieta  Brasiliae  Apostolo,  &,  ut  passim  dicitur,  thauma- 
+turgo  (Illius  virtutes  cludum  heróicas,  &  eminentes  Vatica- 
+num  declaravit)  concinnatam  mihi  Quaranieam  condiscenti 
+magno  usui  fuisse  lubens  fateor,  etsi  alias  a  Patribus  Ruyz 
+de  Montoya,  &  Restivo  typis  datas  neutiquam  neglexerim. 
+Dobrizhoffer.     Historia   de  Abiponibus.    Pars  II.  p.  210. 
+
+
+Arte  de  Grarnniatica 
+
+da  Lingua  mais  usada  na  Costa  do  Brasil. 
+
+Feita  pelo  P.  Joseph  de  Anchieta  Theologo   e  Provincial  que 
+foi  da  Companhia  de  Iesu  nas  Partes  do  Brasil. 
+
+Das  Letras.    Cap.  I. 
+
+N'esta  lingua  do  Brasil  não  ha  f/l;.à;.z;  r  dobrado, 
+nem  muta  cum  liquida,  ut  era,  pra,  etc.  Em  lugar  do  s 
+in    principio    ou    médio    dictionis    serve    ç  ut  aço,  çatâ. 
+
+^f  Algumas  partes  cia  oração  se  acabão  em  til,  o  qual  não 
+é  m,  nem  n,  ainda  que  na  pronunciação  diffirão  pouco,  ut 
+ti™,  aitlupa™,  rua™. 
+
+^[  Não  ha  uma  consoante  continuada  com  outra  na 
+mesma  dicção,  excepto  mb,  nd,  ng,  ut  aimombôr,  aimondô, 
+aimeêng. 
+
+^[  Accrescentando-se  alguma  particula  depois  da  ultima  con- 
+soante, em  que  se  acaba  o  verbo,  o  qual  se  faz  no  futuro  do 
+indicativo,  no  optativo,  nos  pretéritos  imperfeitos  do  con- 
+junctivo,  ha  alguma  differença  na  pronunciação,  e  o  uso  de 
+diversas  partes  do  Brasil  será  o  melhor  mestre.  Porque  desde 
+os  Pitiguáres  do  Paraíba  até  os  Tamóios  do  Rio  de  Janeiro 
+pronuncião  inteiros  os  verbos  acabados  em  consoante,  ut 
+cqpãb,  acêm,  a/pên,  ajúr. 
+
+E  assim,  additas  as  partículas  dos  tempos  sobreditos,  inter- 
+põem  i  áspero,  ut  in  futuro  nè,  apábine,  acémine,   apénine, 
+
+(ijítiillC 
+
+1 
+
+
+2  Das  Letras.     Cap.  I. 
+
+E  ainda  que  pareção  pronunciar  apábne ,  etc ,  é  pela 
+delicadeza  com  que  tocão  o  i;  e  ainda  no  mesmo  presente  o 
+exprimem  ás  vezes,  ut  apabi.  0  mesmo  é  de  temo,  meímo, 
+mò,  meémo,  que  se  accrescentão  aos  outros,  optativo,  etc, 
+ut  apabitemoma™ ,  apábimo,  etc. 
+
+E  também  com  a  interrogativa  pè ,  ut  erejúripe  ? 
+
+^  Os  Tupis  de  São  Vicente,  que  são  alem  dos  Tamóios 
+do  Rio  de  Janeiro,  nunca  pronuncião  a  ultima  consoante 
+no  verbo  afíirmativo,  ut  pro  apãb  dizem  apâ,  pro  acêm 
+e  apên,  ace1* ,  ape^ ,  pronunciando  o  til  somente,  pro  ajwr, 
+ajú. 
+
+E  assim,  addita  alguma  parte  das  sobreditas,  pronuncião 
+apáne,  acene,  apéne,  ajúne,  apátemo,  acétemo,  apámo,  apa- 
+meímo. 
+
+^[  Nas  consoantes  c,  g  commummente  todos  pronuncião  de 
+uma  mesma  maneira  interposito  i,  ut  acepiâc,  acepiácine; 
+aimeêng,  aimeéngine ,  et  sic  in  reliquis  temporibus,  ut  .supra. 
+
+No  temo,  ou  meímo,  ou  mo,  etc,  mais  parece  que  se  soffre 
+o  concurso,  maxime  do  c,  g,  ut  acepiáctemo,   aimeengmeímo. 
+
+Mas  o  mais  universal  uso,  maxime  em  verbos  compostos 
+com  outros  verbos,  ou  advérbios,  etc,  é  tirar-se  a  ultima 
+consoante  do  primeiro  verbo,  ut  acepiâc,  aipotâr,  composto 
+acepiapotâr;  aimeêng,  aicuãb,  composto  aimeencuãb. 
+
+^f  Com  Adverbio. 
+
+•f  acepiâc,  catú,  composto  acepiacatú;  aimonliâng,  memoa™, 
+composto  aimonhãmemoa^ ,  et  sic  in  caeteris  consonantibus 
+b,  m,  n,  r,  ut  supra:  apacatú,  acègatú,  apegatú,  ajucatú. 
+
+^f  Nomes  com  a  Preposição  pè. 
+
+C  0  mesmo  concurso  se  evita  em  nomes  que  tem  o  accento 
+na  penúltima,  com  a  preposição  pè,  que  quer  dizer  in,  os 
+quaes  perdem  a  ultima  vogal,  ut  óea,  casa,  ócipe ,  em 
+casa. 
+
+Este  i  áspero,  ainda  que  se  ache  escrito  e,  vel  u ,  é  o 
+mesmo,   porque   pela   difficuldade    que   lia  na    pronunciação 
+
+
+Da  Orthographia.     Cap.  II.  3 
+
+cVelle  o  que  mais  se  enxerga,  maxime  nos  que  não  são  natu- 
+raes,  é  e,  vel  u,  ut  óca ,  ocupe  pro  ócipe;  ánga ,  cinge  me 
+pro  ángime. 
+
+aeepiâc ,  cepiáceme  pro  cepiácime. 
+
+
+Da  Orthographia   ou  Pronunciaçào. 
+Cap.  IL 
+
+p,  m,  mb  muitas  vezes  se  usão  uma  por  outra,  d1  esta 
+maneira,  que  as  dicções  in  principio  tomadas  absolute  se  pro- 
+nuncião  com  m,  vel  mb,  ut  mb,  vel  mbò,  manus.  Precedente 
+o  genitivo,  ou  adjectivo,  muda-se  em  p ,  ut  Pedro  pò ,  Petri 
+manus,  xepô,  mea  manus.  Excipe  mbaê,  que  nunca  se  muda, 
+ut  xembaê,  mea  res,  Tear  o  mbaê,  Petri  res. 
+
+^[  Da  mesma  maneira  o  p  in  médio  dictionis  fica  em  mb, 
+posto  absolute  in  principio,  ut  apâ,  acabo-me,  mbába ,  aca- 
+bamento, pro  pába,  etc. 
+
+^[  Conforme  a  isto  nunca  se  pronuncia  b  in  principio 
+dictionis  sem  m,  e  posto  que  por  incúria  se  escrevesse  sem  m, 
+sempre  se  lhe  ha  de  prepôr,  ut  pro  baê  diz-se  mbaê,  porque 
+precedente  o  genitivo,  ou  adjectivo,  não  é  soffrivel  pronun- 
+ciasse sem  m,  ut  xebaê,  senão  xembaê;  ou  se  ha  de  pro- 
+nunciar m  somente,  ut  maê,  mobC ,  vel  mbobi^ ,  morú,  vel 
+mború,  etc. 
+
+^[  No  meio  da  dicção  também  se  põem  b  post  m,  e  é 
+mais  commum  pronunciaçào  como  nos  verbaes  timára,  timdba, 
+thiihára ,  timbába. 
+
+Nos  verbos  compostos  com  e  in  fine,  ut  acêm,  acemê, 
+acembê. 
+
+Em  nomes  compostos,  nos  quaes  se  tira  a  ultima  vogal 
+do  primeiro,  ut  riiiauúma ,  barro,  oca,  casa,  nhauumóca, 
+nhauumbóca,  casa  de  barro. 
+
+Nos    pretéritos    Mama ,   tetamboéra ,    pro    Ma  moera ,    etc. 
+
+^f  d  in  principio  dictionis  nunca  se  pronuncia  sem  n 
+atraz,  ou  n  somente,  tirado  o  d,  ut  nãè,  vel  nè,  tu,  naçói, 
+vel  ndaçói ,  não  vou,  yxendaçói,  vel  naçói,  e  não  yxedaçói. 
+
+
+4  Da  Orthographia.     Cap.  II. 
+
+^[  No  meio  da  dicção  mete-se  cl  post  n,  e  é  mais  com- 
+mum  pronunciação,  ut: 
+
+Nos  verbaes,  pinara,  pindára,  pindâba. 
+
+Nos  pretéritos,  ut  ména,  mendoéra  pro  menoéra. 
+
+Nos  verbos  compostos  com  e  in  fine,  ut  anhân,  anlianê, 
+anhandê. 
+
+Em  nomes  compostos  pode-se  interpor,  ou  não,  qnod  usus 
+docebit,  nt  amána,  ibâ,  amanibâ,  amandibâ. 
+
+Se  o  seguinte  nome  é  dos  começados  por  t,  que  se 
+muda  em  r,  o  mais  commum  é  pôr -lhe  d,  ut  ména,  tuba, 
+mendúba. 
+
+^[  b,  p  in  médio  vel  íine  dictionis  quasi  sempre  se  muda 
+em  m,  ou  mb,  quando  precede  na  ultima  syllaba  til,  ou  m, 
+ou  n,  ainda  que  esteja  o  n  no  fim  da  penúltima,  ut 
+ánga. 
+
+Nos  gerúndios  e  supinos,  ut  ainupa^ ,  nupãmo;  airumô, 
+yrumómo;  amanô,  manómo.  Todos  estes  pela  regra  geral  hou verão 
+de  dizer  bò. 
+
+Nos  verbaes  ou  participios,  ut  ynupambíra,  yramombíra, 
+ymomanombíra.  Todos  houverão  de  dizer  pela  regra  geral 
+pira. 
+
+Nos  verbaes  que  perdem  o  ç,  ut  nupãçába,  nnpama;  teco- 
+tebèçába,  tecotebema;  apitlçába,  apitíáma;  çaroçába,  çaroáma; 
+mopauçába ,  mopaúáma,  ma  pro  ba. 
+
+Nos  pretéritos,  ut  tC ,  timboéra;  teo^,  teomboéra;  nhu™, 
+nMimboéra. 
+
+Com  preposição  pè,  ut  ty ,  Ume;  ama,  amáme;  paranâ, 
+paranáme;  ánga,  ángime;  mana,  mánime,  mè  pro  pè. 
+
+Nos  compostos,  ut  paranâ,  pôr  a,  paranambóra;  composto 
+omanô,  morrem,  pà,  todos,  omanombâ,  morrem  todos,  pro  pà  et 
+sic  de  reliquis. 
+
+Nos  feitos  activos  com  mò,  ut  apãb ,  aimombáb  pro 
+aimopâb. 
+
+^[  r  muda-se  em  n,  onde  preceder  til,  m,  ou  n  in  ultima 
+syllaba,  ut  in  futuro  conjunctivi,  nupa^ ,  nupãneme  pro  nu- 
+pãreme;  irumô,  irumóneme,  et  sic  de  caeteris,  ut  supra. 
+
+Nos  participios  em  çára  no  presente,  quando  perdem  o 
+ç,  ut  çaroçára,  çardána;  iriimoçára,  irumoána,  etc. 
+
+
+Da  Orthographia.     Cap.  II.  5 
+
+No  futuro  podem  ter  r,  ou  n,  ut  çaròanáma ,  çaroa- 
+ráma,  etc. 
+
+Nos  formados  em  amo,  ou,  no  futuro,  ut  ti**,  tlnamo, 
+tlnáma ,  por  tiramo,  tirania. 
+
+Nos  futuros  dos  verbaes  que  tem  mi,  ut  min  upa* ,  minu- 
+pãnáma  vel  minupãráma.  Estes  o  uso  os  ensina,  porque  tam- 
+bém algumas  vezes  o  r  serve  por  n,  ut  ibaréma,  çaporéma. 
+pro  nem  a. 
+
+E  nos  verbos  compostos  rò  e  nò  são  o  mesmo,  ut  acêm, 
+simples,  anoeêm,  vel  a  rocem,  compostos. 
+
+^f  c  com  zeura,  onde  não  se  muda  em  r,  item  x,  com- 
+munica-se  muitas  vezes  com  nd  precedente  m  in  ultima 
+syllaba,  o  qual  se  faz  commummente  nos  verbos  neutros 
+feitos  activos  com  mo.  ut  aço,  amondô,  pro  amoçô;  oçôc, 
+omondôc ,  pro  omoçôc. 
+
+Se  o  verbo  é  repetido,  não  se  muda  mais  que  o  immecliato 
+ao  mb,  ut  oçoçôc,  omonáoçôc. 
+
+x,  nt  mixuú,  minduíi. 
+
+I[[  c  sem  zeura,  ou  que,  qui ,  que  é  o  mesmo,  commum- 
+mente se  muda  em  ng,  precedendo  m,  n,  ou  til,  como  n'esta 
+composição  dos  verbos  neutros  com  mo,  ut  aicô,  amoingô: 
+uquér .  amonguêr;   qúiâ,  aimonguiâ. 
+
+Item  em  outras  dicções  compostas,  ut  aln ,  cata,  composto 
+aingatú;  uirumô,  airumongatu;  amanô,  amanongata;  ainupà1*, 
+ainupãgatú,  etc. 
+
+^[  t  commummente  se  muda  em  d ,  precedendo  til,  como 
+nos  verbaes  em  ára,  dia,  ut  cenoi* ,  cenoldára ,  cenotdába, 
+pro  tara ,  taba. 
+
+E  nos  compostos  com  mò  algumas  vezes  em  nd ,  ut  atui, 
+amonãúi,  vel  amotiú. 
+
+^f  Em  todas  estas  regras  pode  haver  algumas  excepções  que 
+se  aprenderão  com  o  uso,  maxime  n'esta  ultima  de  t  com 
+)id .  em  que  é  rara  a  mudança. 
+
+^|  nhà,  yà,  et  sic  in  aliis  quatuor  vocalibus ,  se  usão  um 
+por  outro,  ut  nhanãê,  yandê. 
+
+Salvo  quando  se  encontrão  com  outros  vocábulos,  (pie 
+fcem  diversa  significação,  ut  nhu™,  campo,  yii ,  espinho,  posto 
+que  estes  melhor  se  escrevem  com  jota,  ut  jii.jára.  etc. 
+
+
+6  Da  Orthographia.     Cap.  II. 
+
+<Ç  oà,  oè  sempre  são  monosyllabos ,  ou  contractos,  se 
+são  simples,  precedente  consoante,  ut  coara,  poéra,  dissylla- 
+bos. Nos  pretéritos  também  se  escreve  uê,  como  oê,  com- 
+posto, ut  ocuéra,  timbuéra,  etc. 
+
+Excipe  coéma,  moéma ,  que  são  trisyllabos,  et  si  quae 
+sunt  alia. 
+
+^[  o,  quando  é  articulo  do  verbo,  ou  reciproco,  claro 
+está  que  faz  uma  syllaba  por  si  só,  ut  aâr ,  oâr ,  oára. 
+
+^f  v  consoante  não  se  acha  conforme  á  commum  e  melhor 
+pronunciação ,  salvo  nos  que  mudão  o  b  em  v,  como  os  galle- 
+gos,  ut  pro  aba  dizendo  avâ. 
+
+^[  Conforme  a  isto ,  uâ,  uê  são  dissyllabos ,  ut  apuâm,  acue, 
+trisyllabos. 
+
+Excipe  os  verbos  acabados  em  u,  os  quaes  no  gerúndio 
+e  participios  em  ára,  aba,  são  contractos,  ut  amopú ,  mopuábo, 
+mopuára,  mopuába,  trisyllabos;  aú,  uábo,  uára,  uába,  dissyl- 
+labos. 
+
+f  Nota  que  nestes  acabados  em  u,  precedente  vogal,  se 
+interpõem  f/;  e  é  melhor  pronunciação  e  mais  fácil,  ut  guábo, 
+guára,  guába;  aimombeú ,  mombeguábo ,  monibeguára ,  mo- 
+mbeguába. 
+
+E  assim  os  que  tem  guà,  não  somente  n'estes  gerúndios 
+e  verbaes,  se  podem  escrever  com  u,  ficando  sempre  con- 
+tractos, como  apud  nos  agua,  e  assim  se  hão  de  pronunciar. 
+Mas  também  em  todas  as  mais  dicções,  de  maneira  que  ora 
+se  escrevão  com  oà,  ora  com  uà ,  sempre  são  contractos,  ut 
+jaguar  a,  vel  jagoára,  trisyllabo. 
+
+Alguns  que  se  pronuncião  dissyllabos,  é  porque  se  muda 
+o  c  em  ng,  ut  supra,  e  assim  como  tendo  c  são  dissylla- 
+bos, assim  também  com  ng ,  ut  micuába,  minguába,  quadri- 
+syllabo. 
+
+Este  nome  unguâ  é  trisyllabo,  et  si  quae  sunt  alia. 
+
+^f  ca,  co,  cu  pronuncião-se  sem  zeura,  como  no  portuguez 
+carne,  copo,  curo,  ut  oca,  aicô,  aicuãb. 
+
+Aliter  hão  de  ter  zeura,  para  que  soem  ut  ça,  ço,  çu,  ut 
+açaçdb,  aço,  ayoçiib. 
+
+^  ce,  ci  hão-se  cie  pronunciar  como  que  tivessem  zeura, 
+como  no  portuguez  cera,  cidra,  ut  acêm,  acic. 
+
+
+Da  Orthographia.     Cap.  IT.  7 
+
+Excipe  os  compostos  que  se  hão  de  pronunciar  sem  zeura, 
+ut  oca,  etê,  compostos,  detracta  a  ultima  vogal  de  óca ,  diz 
+ocetê,  e  por  isso  commummente  se  escrevem  um  tamanino 
+distinctos. 
+
+Item  na  conjugação,  onde  accrescentão  e  vel  i,  ut  acepiâc] 
+cepiáceme,  cepiáci,  nacepláci,  pronuncião-se  sem  zeura. 
+
+^[  Os  mais  hão-se  de  escrever  com  què,  qui,  e  pronunciar 
+sem  fazer  caso  do  u  liquido,  como  no  portuguez  quedo,  quita, 
+ut  aquêr .  quílxi. 
+
+%  9a?  9°  >  9U  pronuncião-se  como  no  portuguez  gato,  gota, 
+gula,  ut  ánga,  amoingô,  amongúb. 
+
+^[  ge,  gi  pronuncião-se  como  no  portuguez  gesto,  gibão, 
+ut  auge,  agíb. 
+
+Excipe  os  compostos,  e  os  da  conjugação,  como  se  disse 
+nos  do  ce ,  ci ,  que  se  pronuncião  como  no  portuguez 
+guerra,  guitarra,  ut  ánga,  etê,  angetê;  aimonliâng,  monliángeme, 
+monhángi. 
+
+^  que  pronuncia-se,  ou  monosyllabo,  sem  fazer  caso  da 
+liquida,  ou  dissyllabo,  conforme  aos  simples  cie  que  se  com- 
+põem, ut  aquêr,  aimonguêr ,  monosyllabo,  acue,  aimongaê, 
+dissyllabo. 
+
+Estes  dous  simples  aimonguetâ ,  tiguê,  se  pronuncião  como 
+guerra,  et  si  quae  sunt  alia. 
+
+^[  qui  se  pronuncia  exprimido  o  u  liquido,  como  em  latim 
+pinguis,  ut  guirã. 
+
+Excipe  aimonguia\  açamongui" %  que  se  pronuncião  sem  o 
+a  liquido,  como  guitarra. 
+
+E  se  alguns  outros  se  pronuncião  sem  o  u  liquido,  é 
+porque  são  compostos  de  qui,  que  se  muda  em  vg ,  como 
+se  disse  acima  do  c  sem  zeura,  ut  quiâ ,  composto  ai- 
+monguiâ. 
+
+E  se  a]gum  é  dissyllabo,  é  porque  também  seu  sim- 
+ples o  é,  ut  ociíi,  composto  oimongiíi ;  ociíi,  composto 
+oimongui. 
+
+^f  Conforme  a  esta  orthographia  e  pronunciação ,  onde 
+quer  que  se  achar  i,  vel  ypsilon,  in  principio  dictionis  ante 
+outro  i,  sempre  é  vogal,  que  é  o  relativo  is,  ea,  id,  de 
+quo  infra,  e  o  seguinte  i  também   será  vogal,  se  se  lhe  se- 
+
+
+8  Da  Orthographia.     Cap.  II. 
+
+guir  consoante,  ut  Ura,  e,  seguinclo-se  vogal,  o  seguinte  i 
+será  consoante,  ut  jára,  ijára ,  e  geralmente  qualquer  vogal 
+que  se  seguir  ao  i  em  qualquer  dicção ,  sempre  é  o  i  vogal, 
+sendo  relativo,  ut 
+
+a,  fruta,  ia,  ejus  fructus. 
+
+'e,  dicere,         iê,  ejus  dicere,  vel  dictio. 
+o,  tapar,  iô,  id  occludere. 
+
+u,  comedere,  iú,  id  comedere. 
+
+^[  Seguindo -se  a,  o,  u,  não  sendo  relativo,  sempre  é 
+consoante,  ut  jára,  jógua,  dissyllabos,  ju,  monosyllabo. 
+
+^[  Seguindo-se  a  vogal,  melhor  precede  ypsilon,  e  pronun- 
+cia-se  como  em  castelhano  ya,  ye,  ut  ayeçôc,  etc. ,  do  qual 
+se  disse  em  cima  que  se  usa  ás  vezes  por  nh  com  todas  as 
+vogaes,  e  ainda  que  yà  no  afíirmativo  seja  consoante,  com 
+tudo  no  negativo,  precedente  consoante,  fica  vogal,  ut 
+nliamanô ,  vel  yamanô,  negativo  niamanói.  Mas  n'isto  vai 
+pouco,  porque  se  confunde  saepissime.com  j,  jota,  e  cada 
+um  o  pronuncia  mais  portuguez  ou  castelhano,  como  quer, 
+ut  jà,  yà,  etc,  e  finalmente  mais  universal  pronunciação  é 
+a  do  y  que  a  de  nli,  segundo  as  letras  que  se  seguem,  ut 
+amanô,  nliamanô ,  vel  yamanô;  aço  melhor  diz  yaçô,  etc. 
+
+C  Commummente  os  nomes  começados  por  i  vogal,  quando 
+se  lhe  prepoem  o  relativo,  metem  outro  j  consoante  propter 
+concursum,  ut  itâ ,  pedra,  ijitâ,  ejus  lápis;  ipi,  principium, 
+ijipi,  ejus  principium. 
+
+O  mesmo  fazem  alguns  in  fine  dictionis  compondo-se  com 
+outro  i,  utcamiirt,  roballo,  ig ,  rio,  composto  camurijig ,  rio 
+de  roballos. 
+
+Este  nome  ir%C ,  o  mesmo  i  que  tem  lhe  serve  de  rela- 
+tivo, e  nunca  o  perde,  ut  inC' ,  socius,  et  ejus  socius,  xe- 
+iru1* ,  meus,  oirua\  etc.  O  mesmo  guarda  o  verbo  airuniô, 
+composto  d'elle. 
+
+^f  Também  alguns  verbos  se  hão  de  escrever  com  dous  ji, 
+um  consoante ,  outro  vogal ,  depois  do  artigo ,  e  não  com  gi,  ut 
+ajiqui,  ajibo^.  Porque  tendo  o  accusativo  expresso,  ou  o  re- 
+ciproco, e  outras  partes  (ut  infra  latius) ,  perdem  o  primeiro 
+j,  ut  piraibómo,  peixe  frechando,  e  se  se  escrevera  com  gi, 
+houvera  de  dizer  pimgibómo. 
+
+
+Da  Orthographia.     Cap.  II.  9 
+
+E  tendo  o  relativo,  ainda  qne  pela  regra  houvera  de 
+perder  o  i  primeiro,  com  tudo  o  retém  propter  conçursum, 
+ut  ijibómo,  eum  sagittando. 
+
+^f  i  vogal,  que  em  muitos  vocábulos  se  pronuncia  áspero  com 
+a  garganta,  bem  se  lhe  pode  escrever  g  in  fine,  acabando-se 
+a  dicção  no  mesmo  i,  porque,  compondo-se  com  outra  dicção 
+começada  em  vogal,  exprimitur  g,  ut  i,  rio,  qta^j  direito, 
+composto  diz  ig<xta\  rio  direito. 
+
+€  In  mediò  dictionis  não  se  soffre,  porque  quem  não  sabe 
+a  língua,  pronuncia  muta  cum  liquida,  ut  imonãopíra  dirá 
+imondoptgra. 
+
+E-  encontrando-se  com  qualquer  consoante  no  meio  ou  no 
+fim ,  fará  um  concurso  muito  áspero  de  consoantes ,  ut  tígba, 
+agigb,  etc.  E  nem  com  isso  o  ha  de  saber  pronunciar  de 
+qualquer  modo  que  se  escreva,  se  não  for  ouvindo-o  viva 
+você. 
+
+^f  Por  isso,  para  conhecer  ser  iste  i  áspero,  se  escreve 
+com  um  ponto  em  baixo  e  ficará  iota  subscrito ,  i ,  porque 
+faz  muito  differente  significação  cio  i  Iene,  ut  i,  agua,  com 
+i  áspero,  i,  is,  ea,  id,  comi  Iene,  ayopÇ ,  tanger  trombeta 
+ou  frauta,  ayopi/' ,  picar  uma  vespa.  Ou  se  ha  de  deixar 
+ao  uso,  porque  alguns  muito  bons  línguas  o  não  podem  pro- 
+nunciar; mas  ex  adjunctis  se  entende  o  que  quer  dizer. 
+
+^[  ia,  com  i  áspero,  commummente  é  dissyllabo,  ut  puí, 
+fígado,  ábiâr. 
+
+Excipe  apiába,  capiába,  trisyllabos;  ibià,  dissyllabo,  et  si 
+quae  sunt  alia. 
+
+Item  todos  os  gerúndios  e  verbaes  em  ára ,  aba,  ut 
+agnbi'  ,  eu  erro,  gerúndio  abiabo,  verbaes  abiára,  abiába,  tri- 
+syllabos. 
+
+^f  ià,  com  i  Iene,  commummente  é  contracto  e  mono- 
+syllabo,  ut  aróbiâr ,  trisyllabo. 
+
+Alguns  nomes  se  tirão,  que  o  uso  ensinará,  ut  ji/à, 
+filho,  potiâ,  jundiâ,  tapiâ,  çupiã,  piu™ ,  ya1iu'\  et  si  quae 
+sunt  alia. 
+
+
+10  De  Accentu.     Cap.  III. 
+
+De  Accentu.    Cap.  III. 
+
+Todas  as  dicções  acabadas  nas  quatro  ultimas  vogaes  tem 
+o  accento  na  ultima,  e  notão-se  com  circumflexo. 
+
+Algumas  acabadas  em  e  que  parecem  ter  o  accento  na 
+penúltima,  é  por  serem  compostas,  ut  icatúpe  de  icatú,  e  pè, 
+nJióte,  oetépe. 
+
+As  acabadas  em  a  partim  na  ultima,  e  notão-se  com  o 
+mesmo  accento,  ut  tatá,  partim  na  penúltima,  e  notão-se 
+com  o  acuto,  ut  óca. 
+
+As  monosyllabas  com  accento  grave,  ut  pè,  tè,  rihò, 
+rihu,  etc. 
+
+^[  Os  verbos  pela  maior  parte  tem  o  accento  na  ultima, 
+em  qualquer  consoante  ou  vogal  que  se  acabem,  ut  ajucâ, 
+amondéb,  etc. 
+
+Os  mais  dos  acabados  em  i,  praecedente  vocali,  tem  o 
+accento  na  penúltima,  ou  se  hão  de  chamar  contractos,  ut 
+acái,  aiucéi. 
+
+Alguns  poucos  ha  acabados  em  u,  praecedente  vocali,  com 
+accento  na  penúltima,  como  estes  passados,  ou  sejão  con- 
+tractos, ou  diphtongos,  e  estes  commummente  são  feitos  de 
+outras  dicções,  ut  aimongaráu,  xeéu,  xeiáu,  xeióu ,  xe- 
+péu ,  etc. 
+
+^f  Do  Cremento. 
+
+Cremento  ha  não  somente  nos  verbos,  mas  também  em 
+outras  partes  da  oração,  porque  todas  se  podem  conjugar  como 
+verbos. 
+
+Quer  as  dicções  tenhão  o  accento  na  penúltima,  quer  na 
+ultima,  senão  crecem  mais  que  uma  só  syllaba,  ou  se  cre- 
+cem  duas  com  a  penúltima  breve,  se  notão  com  accento 
+acuto,  ut  óca,  ócamo;  tatá,  tatáne,  tatáreme;  aimondô,  aimon- 
+clone,  mondar  eme. 
+
+Se  crecem  mais  de  uma  syllaba  com  a  penúltima  longa, 
+claro  está  que  n'ella  se  ha  de  pôr  accento  acuto,  ut  tatá. 
+tataráma,  tataramboera ;  óca,  ocoéra,  ocoáma. 
+
+^f  No  cremento  dos  tempos   até  o  futuro  do  conjunctivo 
+
+
+Dos  Nomes.     Cap.  IV,  11 
+
+exclusive  pode  ficar  o  verbo  com  seu  accento  natural  que 
+tem  no  presente  do  indicativo,  e  pôr-se  outro  no  cremento, 
+porque  este  pode-se  apartar  do  verbo. 
+
+€[  Quando  se  achar  accento  grave  na  ultima  em  algum  cre- 
+mento ou  composição,  entenda-se  ser  monosyllabo,  e  atraz 
+ha  de  ficar  o  accento  natural  que  tinha,  ut  aço,  çóreme,  çóre- 
+menhè,  çórem&pè,  e  ás  vezes  se  põem  dous  monosyllabos ,  ut 
+çóremenhèpè ,  ycatíibènò,  etc. 
+
+^f  Isto  das  letras,  orthographia ,  pronunciação  e  accento 
+servirá  para  saberem  pronunciar  o  que  acharem  escrito  os 
+que  começão  aprender;  mas  como  a  lingua  do  Brasil  não 
+está  em  escrito,  senão  no  continuo  uso  do  fallar,  o  mesmo 
+uso  e  viva  voz  ensinará  melhor  as  muitas  variedades  que 
+teui,  porque  no  escrever  e  accentuar  cada  um  fará  como 
+lhe  melhor  parecer. 
+
+f  As  mudanças  das  letras  que  ficão  atraz,  servirão  para 
+não  se  repetir  ao  diante  uma  cousa  a  cada  regra,  porque 
+a  estas  hão  de  recorrer.  Posto  que  sempre  ha  algumas  ex- 
+cepções que  o  uso  ensinará. 
+
+
+Dos  Nomes.    Cap.  IV. 
+
+Os  nomes  não  tem  casos  nem  números  distinctos  salvo 
+vocativo,  com  esta  differença,  a  saber,  que  os  que  tem  ac- 
+cento na  ultima,  nada  mudão,  ut  ábâ,  em  todos  os  casos. 
+Os  que  o  tem  na  penúltima  perdem  a  ultima  vogal  no  voca- 
+tivo, ut  tuba,  tiib ,  xerúba,  xeníb ,  vel  xerúp;  xeraíra,  xerair, 
+vel  xerait. 
+
+^f  r,  t  communicão-se  in  fine ,  pondo  t  pro  r ,  ut  in  prae- 
+senti  exemplo,  e  também  nos  verbos,  ut  ajúr,  ajút,  mas  na 
+conjugação  não  se  faz  caso  do  t,  senão  do  r. 
+
+^[  Este  nome  guâ ,  vel  ibiâ,  vel  ibâ,  serve  cie  supposto 
+vago  no  plural  nas  terceiras  pessoas,  porque  não  fique  a 
+oração  sem  supposto,  como  quando  dizemos:  dizem,  vão, 
+irão,  etc,  que  no  portuguez  se  diz  bem;  cá  accrescentão-lhe 
+este  supposto,  ut  eyguâ,  dizem,  oçoguâ,  vão,  oçoguáne,  irão, 
+etc.   Sic  ibiá ,  ibâ. 
+
+^]  0  plural   se  entende   pelo   que   se   trata,    ou  também 
+
+
+12  Dos  Nomes.     Cap.  IV. 
+
+accrescentando-lhe  alguns  nomes,  que  significão  multidão,  como 
+todos,  tantos,  quantos,  muitos,  etc.  E  este  ultimo  é  o 
+usado  para  isto  que  é  cetâ,  e  detracto  ç,  etâ,  ut  aba,  homem, 
+ou  homens,  abaeta,  homens,  oca,  casa,  vel  casas,  ocetâ,  casas. 
+
+
+Da  Composição  dos  Nomes. 
+
+Os  nomes  substantivos  se  compõem  com  adjectivos,  pre- 
+cedendo sempre  os  substantivos ,  e  se  tem  accento  na  ultima, 
+íicão  inteiros,  ut  mbaecatú,  mbaeaiba,  nliungatú,  nliumaíba. 
+
+Se  tem  accento  na  penúltima  e  encontrão  com  vogal, 
+perdem  a  ultima  vogal,  ut  tuba,  etê,  tubetê,  pai  ver- 
+dadeiro. 
+
+Se  encontrão  com  consoante,  perdem  toda  a  ultima  syl- 
+laba,  ut  tuba,  catú,  tucatu. 
+
+Se  a  consoante  seguinte  é  t,  vel  c  com  zeura  dos  que 
+se  mudão  em  r ,  sempre  se  perde  o  ç;  fica  como  que  encon- 
+trasse com  vogal,  ut  tuba,  cetâ,  tiéetâ;  aba,  cetâ,  abaeta. 
+
+^f  Substantivos  com  substantivos,  com  a  mesma  mu- 
+dança. 
+
+1.  A  primeira  de  letras  se  compõem  de  três  maneiras,  a 
+primeira  sendo  apposito,  e  n'esta  sempre  precede  o  nome 
+mais  usado  e  universal  e  genérico,  ut  mbaê,  cousa,  tatá, 
+fogo,  mbaetatâ,  cousa  fogo,  cousa  que  é  toda  fogo;  mbae- 
+pirâ ,  cousa  peixe. 
+
+Sendo  ambos  iguaes,  ad  libitum,  ut  guirajaguára ,  ave 
+cão,  jaguaguirâ ,  cão  ave. 
+
+N'esta  maneira  de  apposição  não  se  perde  o  t,  como  consta 
+do  exemplo  mbaetatâ,  porque  perdendo-se  significa  não  cousa 
+que  é  toda  fogo,  senão  cousa  que  tem  fogo,  mbaeatâ;  mbae- 
+tobâ,  cousa  que  é  toda  rosto,  mbaeobâ,  cousa  que  tem  rosto. 
+Também  pode  ser  genitivo  possessivo,  ut  cãoiatâ  por  cãoiratâ, 
+fogo  de  vinho,  i.  e.  com  que  se  coze  o  vinho. 
+
+2.  A  segunda,  se  significão  matéria,  sempre  precede  a 
+matéria,  ut  itâ,  ferro,  pindâ,  anzol,  itapindâ,  anzol  de  ferro, 
+itauúba,  itati^ ,  etc. 
+
+3.  A  terceira  também  se  pode  fazer,  quando  o  prece- 
+dente é   genitivo,    se  tem  accento  na  penúltima,  wtpò,  mão, 
+
+
+Dos  Nomes.     Cap.  IV.  13 
+
+jaguapô,  mão  de  cão,  por  jaguarapô ;  óca ,  casa,  itâ,  esteio, 
+peita  j  esteio  de  casa;  jaguar  a,  tobâ,  jaguar  obâ;  ména,  marido, 
+taba,   pai,   meniíba,  sogro,  mendúba,  interposito  d,  ut  supra. 
+
+E  ainda  se  soem  compor  tendo  o  precedente  accento  na 
+ultima,  ut  cunumi,  menino,  terá,  nome,  cunumiéra ,  pro  cunu- 
+miréra,  pueri  nomen,  usus  docebit. 
+
+O  mais  certo  é  que,  quando  ha  esta  composição  de  geni- 
+tivo  possessivo,  mais  quer  significar  cousa  que  tem,  que  o 
+próprio  genitivo ,  maxime  nos  que  tem  o  accento  na  ultima, 
+e  o  segundo  ha  de  perder  o  r,  ut  aba,  pessoa,  -tóbâ,  rosto, 
+abaobâ  ,  pessoa  que  tem  rosto,  ou  alguma  particularidade 
+irelle,  abar obâ  ,  propriamente,  hominis  vultus. 
+
+Quando  se  significa  alguma  idade,  ou  tempo  em  que  se 
+fez  alguma  cousa,  melhor  se  diz  sem  r,  ut  no  exemplo  de 
+canii mi,  que  quer  dizer  menino,  e  idade  de  menino,  ccecunu- 
+miéra,  o  nome  de  minha  meninice,  et  sic  de  aliis  aetatibus, 
+xerecocataéra,  o  nome  de  minha  virtude,  i.  e.  do  tempo  de 
+minha  virtude. 
+
+^f  Os  numeraes  não  chegão  mais  que  até  numero  de 
+quatro,  e  estes  commummente  se  prepoem  ao  substantivo ,  ut 
+
+1.  oiepê 
+
+2.  mocói'^ 
+
+3.  moçapir 
+
+4.  oyoirundic 
+Também  se  podem  postpôr  fazendo  divisão,  ut 
+
+moçapir abâour ,  três  pessoas  vierão, 
+mocólapiâba,  dous  machos, 
+oyepêcunlia^ ,  uma  mulher,  vel 
+apiábâmocóin ,  machos  dous, 
+cunhãoyepê,  fêmea  uma. 
+Estes  addito  a  in  fine  ficão  ordinaes,  e  tem  seu  caso  atraz 
+em  todas  as  pessoas  e  números  como  genitivo  possessivo,  ut 
+xemocoya,  secundus  a  me, 
+xewoçapíra,  tertius  a  me, 
+
+Pedro  moçapir  a,  tertius  a  Petro,  vel  tertius  Petri, 
+imoçapíra,  tertius  ab  eo,  vel  ab  eis, 
+ábâmodôya,  o  segundo  das  pessoas,  etc. 
+Sic  móbír,  quot,  ymóbíra,  quotus  eorum. 
+
+
+obâ,  homem,  homens. 
+
+
+14  Dos  Nomes.     Cap.  IV. 
+
+1^  Os  prepostos  que  tem  accento  na  penúltima,  se  se 
+põem  inteiros,  tem  a  mesma  significação  de  ordinaes,  ut 
+ára,  dies,  moçapir,  três,  áramoçapíra ,   dies  tertius. 
+
+Se  perdem  a  ultima  syllaba,  querem  dizer  três  juntos, 
+dous,  quatro,  ut  ámoçapíra,  três  dias  juntos,  apiábamoçapíra, 
+o  terceiro  dos  homens,  apiámoçapíra  >  três  homens  juntos, 
+posto  que  estes  últimos  também  podem  servir  de  ordinaes. 
+
+Se  tem  accento  na  ultima  os  prepostos ,  como  não  ha  de 
+perder  nenhuma  letra,  significa  uma  cousa  e  outra,  ut 
+abâmoçapíra,  o  terceiro  dos  homens,  ou  homem  que  tem 
+três  em  si. 
+
+^f  Para  significar  os  outros  ordinaes  additur  este  vocábulo 
+çoára,  ndoára,  ixoára,  que  todo  é  um,  no  fim  de  outros 
+nomes,  ou  preposições,  que  quer  dizer  estante,  ou  perten- 
+cente, ut  tenondê ,  diante,  tenonãeçoára ,  o  que  está  diante, 
+taquipoéri,  detraz,  taquipoer  ixoára \,  o  de  detraz,  etc,  ti"*,  dian- 
+teira, timendoára,   o  da  dianteira. 
+
+Nos  futuros  também  do  subjunctivo  se  põem  para  signi- 
+ficar quando,  e  para  quando,  ut  xeçóreme,  xeçoremendoára. 
+
+Pretérito,    xeçor emendar ver a,  o  tocante  a  quando  eu  fui. 
+Futuro,    xeçor  emendar  áma ,  para  quando  eu  for. 
+Outras  maneiras  ha  também   dos   verbaes    em   aba,   mas 
+fique  para  o  uso. 
+
+^f  Os  mesmos  nomes  servem  por  advérbios,  mas  na  con- 
+strucção  se  conhecem,  ut  caiu,  bom  e  bem,  poxt,  máo  e 
+mal,  e  estes  commummente  se  pospõem,  ut  akôcatú,  vivo 
+bem,  aicôpoxí ,  vivo  mal. 
+
+oyepê ,  um,  e  uma  vez. 
+mocóC,  dous,  e  duas  vezes. 
+cetâ,  muitos,  e  muitas  vezes. 
+mobir ,  quantos,  e  quantas  vezes. 
+nà,  tantos,  e  tantas  vezes. 
+Estes   numeraes   melhor   se   prepoem,   ut   oyepê  aço ,   uma 
+vez  fui. 
+
+Os  outros  advérbios  de  outras  sortes  facilmente  mostrâo 
+sua  construcção  pelo  uso  com  as  mais  partes  da  oração. 
+
+
+Dos  Pronomes.     Cap.  V.  15 
+
+Dos  Pronomes.    Cap.  V. 
+
+Os  pronomes  tem  alguns  casos. 
+
+f  Ego. 
+
+.:-.'.         yxê, 
+JNommativo.        „  ego. 
+
+■xe,  & 
+
+yxébe , 
+
+yxébo, 
+Dativo.  n  mini. 
+
+xebe , 
+
+xébo , 
+^  Plural. 
+
+Nominativo.  \.  nos. 
+
+yande, 
+
+orébe , 
+
+n  4--  orélo>  i  • 
+
+Dativo.  7  n  no  bis. 
+
+yandebe, 
+
+yandébo , 
+
+f  Tu. 
+
+enclê , 
+Nominativo,     ndè,  tu. 
+
+nè, 
+
+endébe, 
+
+.  endébo , 
+
+Dativo.  7 ,7  ti bi. 
+
+ndebe, 
+
+ndébo, 
+
+^f  Plural. 
+Nominativo,    pee^  ,  vel  pè,  vos. 
+Dativo.  péème,  vel  peémo. 
+
+Accusativo.      opô,  vel  pè. 
+Vocativo.         pee1* ,  vel  pè. 
+
+Oonstrucção   cTestes   Pronomes. 
+
+^f  xè,  ndè,  vel  nè,pè  são  também  adjectivos  como  meus, 
+tuus,  vester,  etc. 
+
+xejára,  meus  dominus,  ndejám,  tuus,  pejara,  vester. 
+
+
+16  Dos  Pronomes.     Cap.  V. 
+
+Item  servem  a  todos  os  casos,  e  a  todos  os  tempos  da 
+conjugação  indifferenter ,  tirando  o  dativo  que  tem  próprio. 
+
+yxê,  endê,  peé*  sempre  são  substantivos,  servem  de  sup- 
+postos  em  todos  os  tempos  que  tem  articulos,  ut 
+
+yxeaçô-  eu  vou. 
+
+endeereçô,  tu. 
+
+peepeçô,  vos. 
+
+Onde  o  verbo  perde  o  articulo,  se  for  activo,  também 
+podem  ser  suppostos,  porque  necessariamente  se  lhe  ha  de 
+seguir  accusativo,  ut 
+
+yxe  Pedro  jueáreme,  se  eu  a  Pedro  matar. 
+
+nde  Pedro  jueáreme,  se  tu. 
+
+pee  Pedro  jueáreme,  se  vos. 
+
+Mas  sendo  verbo  neutro,  necessariamente  se  ha  de  repetir 
+o  xè ,  nde,  pè,  ut 
+
+yxexeçóreme,  se  eu  for. 
+
+ndendeçóreme ,  se  tu. 
+
+peepeçóreme,  se  vos. 
+
+Repetidos  doesta  maneira  também  podem  ser  accusativos 
+em  todos  os  tempos  e  modos,  ut 
+
+yxexejucâ,   a  mim  me  matão. 
+
+ndendejucâ,  a  ti  te  matão. 
+
+peepejucâ ,  a  vos. 
+
+Em  caso  de  preposição,  ou  não  se  hão  de  usar,  ou  se 
+hão  de  repetir,  ut  supra,  ut 
+
+yxexeçui,   a  mim. 
+
+endenãeçui,  a  ti. 
+
+peepeçuí,  a  vos. 
+
+^f  Oro,  opô,  accusativos,  não  se  usão  senão  nos  tempos 
+que  tem  articulos,  quando  a  primeira  pessoa  utriusque  numeri 
+é  nominativo,  e  a  segunda  accusativo,  ut 
+
+yxeorojucâ,  eu  te  mato. 
+
+oreorojucá,  nos  te  matamos. 
+
+yxeopojucá,  eu  vos  mato. 
+
+oreopojucâ,  nos  vos  matamos. 
+
+^f  Ore,  yandê  são  também  adjectivos,  noster,  a,  um, 
+diíferem  n^sto,  a  saber,  que  ore  exclue  a  segunda  pessoa  com 
+que  falíamos  d^quelle  acto  de  que  se  trata,  ut  oreoroçô,  nos 
+
+
+Dos  Pronomes.     Cap.  V.  17 
+
+imos,  e  tu  não,  orèmbaê,  nossas  cousas  e  não  tuas,  porem 
+yandê  inclue  a  segunda  pessoa,  ut  yandeyaçô,  nos  imos  e  tu 
+também,  yandemoaê,  nossas  cousas   e  tuas  também. 
+
+E  assim  fazem  no  verbo  duas  pessoas  pluraes,  ut  o  roço,  yaço. 
+
+
+De 
+
+
+ace. 
+
+
+A  mesma  declinação  tem  este  nome   acê,  ut 
+nom.  acê,   dat.  acébe ,  vel  acébo. 
+
+Significa  homem,  quando  dizemos :  diz  homem ,  faz  homem, 
+e  assim  é  a  terceira  pessoa,  e  serve  a  ambos  os  números, 
+e  a  macho  e  fêmea,  ut  oeôacê,  vai  homem. 
+
+Na  construcção,  quando  é  accusativo,  prepoem-se  imme- 
+diato  ao  verbo,  assim  como  xè,  ore,  yandê.  E  por  todos  serve, 
+ut  acejucã,  a  homem  matão,  i.  e.  a  mim,  a  nos,  etc,  deixadas 
+outras  significações,  quae  non  sunt  hujus  loci. 
+
+Do  Pronome  Kelativo  e  Reciproco. 
+
+c  com  zeura  e  l  são  pronomes  relativos  em  todos  os 
+casos  e  números,  significão  is,  ea,  id. 
+
+o  é  reciproco :  suus ,  sua ,  suum ,  se ,  sibi. 
+
+De  qui,  quae,  quocl  se  dirá  abaixo,  porque  é  o  mesmo 
+que  os  participios. 
+
+Construcção  mais  particular  dos  Pronomes 
+e  Nomes. 
+
+Na  construcção  (excepto  o  nominativo  e  dativo,  que  se 
+põem  indifferenter)  sempre  se  prepoem  o  pronome,  sive  sub- 
+stantivo, sive  adjectivo,  ut  xejueà,  a  mim  matão,  ore,  yande, 
+nde,  pejara,  xejára,  meus  dominus,  xereeê,  me  propter,  et 
+sic  de  caeteris,  ut  yjucâ,  eum  occidere,  yjára ,  ejus  dominus. 
+
+0  mesmo  tem  o  genitivo,  cuja  é  a  cousa,  e  caso  com 
+preposição  de  todos  os  nomes,  porque  todas  as  preposições 
+postponuntur,  ut  Pedro  jára,  Petri  dominus,  Pedro  revê,  Pe- 
+trum  propter. 
+
+Do  Relativo  ç. 
+( )s  nomes  começados  por  t  tem   por  relativo  c  com  zeura 
+e  preposito  o  adjectivo,  ou  genitivo,  o  mudâo  em   r.   e  com 
+o    reciproco  se  perde,  ut 
+
+
+18  Dos  Pronomes.     Cap.  V. 
+
+tetê,  corpus,  absolute. 
+
+cetê ,  ejus,  eorum,  vel  earum  corpus. 
+
+xeretê,  meum  corpus. 
+
+Pedro  retêy  Petri  corpus. 
+
+oetê ,  suum  corpus,  vel  ogoetê,  porque  se  soe  interpor 
+go  ou  g  somente ,  onde  o  se  encontra  com  outra  vogal,  propter 
+concursum,  e  é  melhor  pronunciação. 
+
+Alguns  ha  que  não  tem  t ,  mas  somente  c  com  zeura,  e 
+sempre  se  ha  de  mudar  em  r,  etc,  ut  supra,  cem,  eum 
+propter,  xerecêy  etc.  Fazem-se  absolutos  com  poro,  ut  infra 
+latius,  parece,  vel  poroecê. 
+
+Outros  ha  que  incluem  no  t  assim  o  absoluto  como  o  rela- 
+tivo, ut 
+
+tuba,  pater,  et  ejus  pater. 
+
+xerúba ,  meus  pater. 
+
+Pedro  rúbcty  Petri  pater. 
+
+ogúbciy  suus  pater. 
+Estes  são  poucos ,  scilicet  estes  fere 
+
+tíòa,  pater. 
+
+tamuya ,  avus. 
+
+tawa)  íilius. 
+
+tagíra,  filia. 
+
+tiqiiuray  frater  major. 
+
+tíbíra,  frater  minor. 
+
+tiquéra,  soror  major,  de  fêmea. 
+
+tatuúba,  sogro. 
+
+taixô ,  sogra  (posto  que  estes  dous  melhor  dizem  com  ç). 
+
+tubixaba,  príncipe;  este  também  pode  ter  r. 
+
+tinicêm,  cheo. 
+
+ti,  agoa,  sumo,  ou  caldo. 
+
+ticúy  ralo,  liquor. 
+
+tínga,  branco;  este  não  muda  o  t  em  r. 
+
+tiiruçúy  grande.  D1este  não  se  usa  senão  na  terceira 
+pessoa;  composto  com  partes  que  tem  o  accento  na  ultima, 
+diz  goaçây  ut  plrâgoaçú,  peixe  grande;  com  partes  que  tem 
+accento  na  penúltima,  ou  verbos  acabados  em  consoante,  ou 
+vogal  com  accento  na  penúltima,  diz  uçú,  ut 
+
+
+Dos  Pronomes.     Cap.  V. 
+
+
+19 
+
+
+óca,  casa,  ócuçú  ,  casa  grande. 
+arar,  trago,  arúruçú,  trago  muito. 
+ayopói,  dou  de  comer,  ayopóiuçú. 
+xepéu ,  tenho  matéria,  xepcuucu  ,  etc. 
+Para  as  outras  pessoas  serve  ccbaraçíi,  ut 
+lereljiiructi ,  eu  sou  grande. 
+ndereburuçú,  tu. 
+céburuçú,  elle,  etc. 
+Alguns  accrescentão  ca  inteiro ,  ou  ç  somente,  não  o  tendo 
+o  simples,  ut  pè,  caminho,  cape,   ejus  via,   óca,   casa,    com 
+seus  compostos,  çóca ,  ejus,   uúba ,  frecha,  çuúba,  etc. 
+Estes  seguintes  accrescentão  ce  inteiro,  ut 
+(  nliae ' ,  cum  compositis.      í  panacu^. 
+nhauúma.  moéma,  também  tem  temoéma. 
+
+nimbo.  ce  l    mbetára ,  também  tcmbetára. 
+
+cúija.  (p)urú ,  cum  suis   compositis 
+
+cuja.  \       faz  cepurú-,  interposito  p. 
+
+A  todos  os  começados  por  mi  accrescentão  ce  inteiro,  quaes 
+são  os  verbaes,  e  outros  que  também  parece  que  nascerão 
+de  verbos.    Haec  fere 
+
+miapê. 
+mimoya. 
+
+miara,  vel  mbiára. 
+mimoipóca. 
+mingau, 
+mmdipiro  . 
+mixíra. 
+
+f  Estes  ancião  mais  no  uso  como  nomes  simples,  mas 
+reverá  nascerão  de  verbos,  e  hão  de  levar  ce  inteiro  no  prin- 
+cipio, com  suas  mudanças. 
+
+Os  verbaes  todos  são  absolutos  também,  ut  mijucâ,  occisus, 
+
+cemijucâ,   ejus  occisus,  vel  ab  eo  occisus,   et  sic  de  reliquis. 
+
+iíra,   sobrinho,    e  ejus  sobrinho,    serve  o  i   por    relativo, 
+
+mas   preposto  o  nome   ou  pronome,  toma  r.  nt    xeriíra,  ele. 
+
+Dos  começados  por  /  que  tem   i  por   Relativo. 
+
+Outros  lia  começados  por  /  que  o  não  tnudâo  nem  em  ç3 
+nem   em   r.  mas  icm   i  por  relativo,  nem  perdem    o  /  com  o 
+
+
+20  Dos  Pronomes.     Cap.  V. 
+
+reciproco ;    ut    tutíra ,    avunculus,    ytutíra ;    ejus?     xetutíra, 
+meus,  otutíra,  suus,  et  quae  sequuntur 
+
+ti,  ourina,  á  differença  de  ti,  agua.  tupa*,  vel  tupána. 
+
+tC  tira. 
+
+tiapíra.  tira. 
+
+tapera.  tatenhê,   vel  ía£e. 
+
+tó&a.  tatâc. 
+
+tapiía.  tutúc. 
+
+tíba.  tibitába. 
+
+tubíra.  tèn. 
+
+tenhéa.  tè. 
+
+tunhabae™,  tuibaê.  tecoaraíba. 
+
+tínga ,  cousa  a  que  temos  fastio.        túnga. 
+
+tagaíba.  tebíra,  et  si  quae  sunt 
+
+alia. 
+
+tái ,  este  ainda  que  não  muda,  o  mesmo  t  lhe  serve  por 
+relativo,  sem  tomar  outra  letra  alguma. 
+
+Em  nomes  de  hervas,    frutas,  animaes,  materiaes,  come- 
+çados por  t,  não  se  muda  o  t  em  r ,  ut 
+tajâ,  nome  de  uma  raiz. 
+xetajâ,  ytajâ,  òtajâ. 
+tagoâ ,  tóbatínga,  nomes  de  barro. 
+xetagoâ,  y tagoâ. 
+
+Em  nomes  de  animaes  não  se  soe  pôr  antes  o  adjectivo, 
+ou  genitivo,  ut  tapiíra ,  vacca,  não  se  diz  xetapiíra,  minha 
+vacca ,  senão  xereimbábatapiíra ;  pirá,  peixe,  não  se  diz 
+xepirâ,  senão  xerembiárapirâ. 
+
+f  Est  autein  mimbába  qualquer  animal  manso  que  homem 
+cria,  ou  amansa,  e  preposto  o  relativo  diz  ceimòába,  com 
+suas  mudanças  de  letras,  ut  xereimbába ,  oeimbába. 
+
+mbiára,  da  mesma  maneira,  quer  dizer  preza,  addito  ce 
+por  relativo,  ut  cembiára,  xerembiára,  oembiára. 
+
+Alguns  outros  nomes  ha  que  guardão  o  mesmo,  mas  tem 
+subintellecto  o  adjectivo  meus  em  todos  os  casos,  ut  ai,  minha 
+mãi.  0  macho  chama  á  irmã  pei'^,  guaupíra,  minha  irmã, 
+e  a  menina  sobrinha  itô ,  titô,  guaitô ,  a  irmã  ao  irmão  ai*, 
+gualâ ,  o  pai  e  mãi  ao  filho  macho  pia,  ao  pai  ou  senhor 
+pai,  a  fêmea  á  sua    senhora,    ou   qualquer   mulher  honrada, 
+
+
+Dos  Pronomes.     Cap.  V.  21 
+
+tape)  o  macho  taupê,  qualquer  mulher  diz  guaía,  mano,  ou 
+meu  mano,  uma  mulher  á  outra  quii™ ,  quinai'*,  nair*, 
+mana,  minha  mana,  et  alia  que  deve  de  haver  d'esta  forma. 
+€[  Todos  os  mais  maxime  vocando  nunca  se  põem  sem 
+o  adjectivo  meus,  noster  expresso,  ut  pai,  mestre,  tio,  mãi, 
+etc,  xerúb,  xemboeçâr,  xetutir ,  xecig ,  etc. 
+
+0  senhor ,  o  pai ,  o  mestre ,  etc. ,  faz ,  dizem ,  acejára ,  o 
+senhor  cie  homem,  e  não  jára  somente,  senão  quando  de  si 
+mesmo  são  absolutos,  o  qual  se  faz  com  m ,  moro,  ou  t, 
+ut   mbò,  a  mão,  moromboeçára ,  o  mestre,  teça,  olho. 
+
+E  quasi  todos  os  nomes  se  podem  fazer  absolutos  com 
+moro,  ut  jára,  senhor,  pode  dizer  morojára ,  sem  lhe  pôr  acê 
+antes,  mas  isto  não  é  tão  usado  em  nomes  como  em  verbos, 
+e  nos  verbaes,  ou  participios  que  nascem  d'elles,  ut  moro- 
+mboeçára. 
+
+Isto  ha  lugar  onde  é  como  possessio  rei,  ut  patet  exem- 
+plis:  meu  senhor,  meu  mestre;  porque  onde  isto  não  ha,  ab- 
+solute  se  põem  como  o  ladrão,  monda,  o  mão,  angaipába, 
+o  rugidor,  canliembóra. 
+
+^f  Os  começados  por  t,  que  significão  partes  do  corpo  ou 
+cousa  tocante  a  homem,  quando  são  absolutos,  se  entendem 
+commummente  de  homens ,  ut 
+
+tetê,  absolute  quer  dizer  corpo  humano. 
+too,  carne  humana. 
+teça,  olho  humano. 
+teomboéra,  cadáver  humanum. 
+teiía ,  ajuntamento  de  homens. 
+0  mesmo    é    nos   de    parentesco,    ut   tamúya,   absolute, 
+avô  de  homens,  teindíra,  irmã. 
+
+^f  Alguns  começados   por  c  com  zeura  não  o  mudão  em 
+r,  mas  tem  i  por  relativo,  depois  do  qual  assim  nos  nomes, 
+como  nos    verbos,  sempre  se  segue  x  em  lagar  de  ç,  ut 
+cig,  ou  ci,  mater. 
+xeci,  mea  mater. 
+ixi,  ejus  mater. 
+E  com  o  reciproco  não  perde  o  ç,  ut  oct,  sua  mater. 
+Estes   são  poucos,   haec  fere   cl,  clíra ,  cibâ,   eira,  çúma, 
+çuguaragi,  çuguananhéya. 
+
+
+22  Dos  Pronomes.     Cap.  V. 
+
+Nos  verbos  exemplo,  que  são  todos  os  neutros  que  tem 
+articulo,  etc,  depois  d^lle,  ut  aço,  yxóu ,  yxóreme,  pro 
+yçóu,  etc. 
+
+De  maneira  que  assim  estes  que  não  mudão  o  ç,  como  todas 
+as  mais  partes  (tiradas  as  sobreditas   começadas   por  t  ou  ç 
+que  o  mudão  em  r)  tem  por  pronome  relativo  y,  ut  aba,   ca- 
+pillus, yába,  ejus  capillus,  oãba,  suus  capillus. 
+catu,  ycatú ,  ocatú;  pò ,  ypô ,  opô. 
+
+^[  A  mesma  mudança  de  letras  se  guarda  nas  preposi- 
+ções e  verbos,  ut 
+
+tóbaquê,  coram. 
+çóbaquê,  eo  coram. 
+xerobaquê,  me  coram. 
+oobaquê,  se  coram,  vel  ogobaquê. 
+Estas  três    seguintes   não   mudão   o  ç  em  r ,   mas   tem  i 
+com  x  por  relativo ,  ut 
+
+çui,  yxui ,  xeçui ,  oyoçui,  vel  oyeçuí. 
+çocê ,  yxocê,  xeçocê,  oyoçocê. 
+
+çupê,  a,  de  dativo,  yxupê,  ei,  Pedro  çupê,  Petro,  oyoupê, 
+vel  oyeupêy  sibi.     Não  se  diz  xeçupê,  mihi. 
+
+Nem  nos  mais  pronomes  da  primeira  e  segunda  pessoa, 
+porque  tem  dativos  próprios,  scilicet  xébe,  ordbe ,  yanãébe, 
+peeme,  ut  supra. 
+
+Nestas  seguintes  também  em  lugar  cio  reciproco  o  se 
+põem  oyôy  ut  cecê,  eum  propter,  xerecê,  me  propter,  oyocê, 
+se  propter,  pro  oecê. 
+
+pupê,  in,  oyopupê,  vel  oyepupê,  vel  *opupê. 
+Servir  esta  particula  yò  n'estas  preposições   de   reciproco 
+o;  não  lhe  tira  sua  própria  significação  que  tem  em  todas  as 
+dicções,  que  é   ser  reciproco  ad  in  vicem,    onde   a  linguagem 
+o  soffrer,  ut 
+
+mbaê,  cousa. 
+
+oreyombaê,  yandeyombaê ,  nossas  cousas  mutuas. 
+peyombaê,  vossas  cousas. 
+yyomhaê,  ipsorum  res. 
+oyomhaê,  suas  cousas. 
+Nas   preposições    çui,   ex,  oreyoçui ,   ex  nobis  in  vicem,    et 
+sic  in  reliquis. 
+
+
+Dos  Pronomes.     Cap.  V.  23 
+
+E  na  terceira  pessoa  pode  servir  a  todas  as  pessoas  e 
+números,  ut  assim  como  dizemos  oreyombaê,  oreyoçui,  assim 
+dizemos  oyombaê. 
+
+yarecôoyomuaê ,  temos  as  cousas  nossas  mutuas,  pro  yande- 
+yombaê. 
+
+yayepeâoyoçui ,  discedimus  ab  invicem,  pro  yandeyoçití,  et 
+sic  in  reliquis  personis. 
+
+Do  Uso   do  Reciproco  o. 
+
+Do  reciproco  o,  que  é  se,  suus,  a,  um,  se  usa  simpli- 
+citer,  quando  se  refere  a  oração  á  pessoa  agente,  como  na 
+lingua  latina,  ut 
+
+Pedro  ojucâogiiba,  Petrus  occidit  suum  patrem. 
+
+N'estas  orações  simples  não  ha  duvida. 
+
+Havendo  dous  verbos  n'uma  oração,  que  fazem  como  duas 
+orações  dependentes  uma  da  outra,  sempre  se  ha  de  ter 
+respeito  ao  principal  verbo  da  oração  e  ao  supposto  cVelle 
+se  ha  cie  referir  o  reciproco,  se,  vel  suus,  ut:  Pedro  vai 
+porque  eu  o  mando,  porque  tu  o  mandas,  porque  seu  pai  o 
+manda,  etc,  em  todas  estas  se  põem  o  reciproco,  e  não  i, 
+nem  e  relativos,  ut 
+
+Íyxeomondóreme. 
+endeomondóreme. 
+ogúbaomondóreme ,  e  não  ymondóreme. 
+
+Porque  Pedro  é  a  principal  pessoa  (Testa  oração:  quasi 
+dicat  Petrus  it,  quia  ego  se  mitto,  quia  tu  se  mittis,  quia 
+suus  pater  se  misit,  i.  e.  ipsum  Petrum,  porque  o  principal 
+verbo  d'estas  orações  é:  Pedro  foi,  e  d^lle  necessariamente 
+se  ha  de  entender  o  reciproco,  se  et  suus. 
+
+^  N'estas  orações,  ainda  que  as  primeiras  e  segundas 
+pessoas  sejão  as  principaes  partes  delias,  claro  está  que  ha 
+de  usar  do  reciproco,  porque  é  terceira  pessoa,  ut:  amo  a 
+Pedro,  porque  ama  a  seu  pai,  açauçúb  Pedro  ogúbarauçúme, 
+et  sic  in  caeteris  primis  et  segundis  personis  utriusque 
+numeri. 
+
+Mas  sendo  ambas  terceiras  como  nesta  Toanne  Pedro 
+oçauçúbogúbarauçúme ,  loanne   ama  a    Pedro    porque    ama    a 
+
+
+24  Dos  Verbos.     Cap.  VI. 
+
+seu  pai ,  póde-se  referir  seu  pai  assim  a  Pedro  como  a  loanne, 
+mas  o  mais  certo  é  referir-se  ao  loanne,  porque  é  o  prin- 
+cipal supposto  da  oração. 
+
+Conforme  a  isto  algumas  orações  que  no  latim  soffrem 
+suus,  não  se  soffrem  cá  com  reciproco  senão  com  relativo, 
+ut:  sua  virtus  Petrum  commendat,  cecocatú  Pedro  oimombeú, 
+e  não  oecocatú,  porque  Pedro  não  é  a  pessoa  agente  na 
+oração. 
+
+Para  o  reciproco  em  si  mesmo  serve  yè,  de  que  se  faz 
+o  que  chamamos  passiva  licet  improprie,  ut  ojacâ,  mata, 
+oyejucâ,  se  occidit. 
+
+oyejucaçára ,  vel  oyejucabaê,  sui  occisor. 
+
+O  mesmo  se  pode  fazer  nos  nomes  substantivos,  si  usus 
+tulerit,  ut  est  sibi  suus  pater,  sua  mater,  etc,  tuba,  oyeií- 
+bamocecóu,  oyecíramocecóu ,  ou  usar  simplesmente  do  reci- 
+proco o,  ut  ogiíbamocecóit,  ocíramocecóii,  etc. 
+
+Dos  Verbos.    Cap.  VI. 
+
+Ainda  que  todos  os  verbos  tem  uma  só  maneira  de  con- 
+jugação, com  tudo  podemos  dizer  que  tem  duas,  porque  o 
+negativo  accrescenta  algumas  particulas,  que  sempre  tem  juntas 
+comsigo  para  se  conhecer  ser  tal,  e  ambas  se  porão  aqui. 
+
+^[  Affirmativo.  ^[  Negativo.. 
+
+Indicativi  Modi   Praesens,   Imperf ectum,  Per- 
+fectum  et  Plusquamperfectum. 
+
+àjucâ,  eu  mato,  matava,  ma-  najucdi,   não   mato,   não  ma- 
+tei, havia  matado,  ou  tinha  tava,  não  matei,  etc. 
+morto. 
+
+erejucâ,  tu.  nclerejucái ,  tu. 
+
+ojucâ,  ille.  nojucái,  ille. 
+
+f  Plural. 
+
+oro  jucá,  vel  yajucâ?  nos.  norojucái,  vel  diajucái,  nos. 
+
+pejucâ,  vos.  napejucái,  vos. 
+
+ojucâ,  illi.  nojucái ,  illi. 
+
+
+Dos  Verbos.     Cap.  VI. 
+
+
+25 
+
+
+q  Affirmativo.  q  Negativo. 
+
+q  Futuro. 
+ajucáne,  matarei,,  et  sic  in  re-  náajucaixoéne,  vel  xóne,  et  sic 
+liquis    personis,    aclclito    nè       in  reliquis  personis,   acldito 
+in  fine.  xóne,  vel  xoéne. 
+
+
+ejucâ,  mata  tu. 
+tojucâ,  mate  elle. 
+
+
+q  Imperativo. 
+
+ejucaamê,  não  mates. 
+tojucaumê,  não  mate. 
+
+
+tia  jucá,  nos. 
+pejucâ,  vos. 
+tojucâ,  illi. 
+
+
+q   Plural. 
+
+tiajucaumê ,  nos  não. 
+pejucaumê,  vos  não. 
+tojucaumê,  elles  não. 
+
+
+ff  Optativo  Modo. 
+ujucatemoma" ,  ó  se  eu  najucaixoetemoma^ ,     vel     jofe- 
+
+matasse. 
+erejucatemoma^,  ó  se  tu. 
+ojucatemoma  *,  ó  se  elle. 
+
+
+morna 
+
+
+o  se  eu  nao. 
+
+
+nderejucaixoetemoma 
+ndojucaixoetemomar\ 
+
+
+q  Pretérito  perfeito. 
+ajucameimomaM,     vel     meima',  ndajucaixoemeimoma^ ,   vel  #0- 
+
+vel  morna'*,  ó  se  eu  matara,       meimoma",  ó  se  eu  não  ma- 
+
+ou  houvera  morto.  tara,  etc. 
+
+er  ejucâ,  etc.  nderejucái. 
+
+
+tojucâ,  mate  eu. 
+ter  ejucâ,  mates  tu. 
+tojucâ,  mate  elle. 
+
+
+Conjunctivi  Modi. 
+q  Praesens. 
+
+tojucaumê,  não  mate  eu. 
+
+terejucaumê. 
+
+tojucaumê. 
+
+
+torojucâ,  vel  tia  jucá,  nos. 
+tape  jucá,  vos. 
+tojucâ,  illi. 
+
+
+Plural. 
+
+torojucâ umê,  vel  tiajucaumê. 
+
+tapejucaumê. 
+
+tojucaumê. 
+
+
+26  Dos  Verbos.     Cap.  VI. 
+
+^[  Affirmativo.  ^f  Negativo. 
+
+^[  Pretérito  imperfeito  I. 
+
+ajueámo,  matara  eu,  vel  ma-  najucaixoémo ,    vel    xómo,    não 
+
+taria.  mataria  eu. 
+
+erejucámo .  nclereju  caixoém  o . 
+
+ojucámo.  ndojucaixoémo. 
+
+^[  Pretérito    imperfeito  II. 
+ajucameémo ,  matara,   matasse  najucaixoemeémo ,  vel  xomeémo, 
+
+eu.  não. 
+
+erejucameémo.  nderejucaixoemeémo. 
+
+ojucameémo .  ndojucaixoemeemo . 
+
+^[  Futuro. 
+jucáreme,    se,    como,    quando  jucaeíme,     se,    como,    quando 
+matar,     matara,    matasse,       não,  etc. 
+matando. 
+f  Essa  só  voz  serve  a  todas  as  pessoas  e  números,  juntan- 
+do-lhe  no  principio  os  nomes  ou  pronomes  expressos. 
+
+^[  Infinitivo. 
+Presente,  jucá,  matar.  jucaeíma. 
+
+Pretérito,  ju caagoéra.  jucaagoereíma. 
+
+Futuro.       jucaaoáma.  jucaáòameíma. 
+
+jucaramboéra ,  matar  jucaramboereíma. 
+que  houvera  de  ser  e  não  foi. 
+
+Gerúndio   in  do   e  primeiro  Supino. 
+
+jucábo,  matando,    a  matar,       jucaeíma. 
+para  matar. 
+
+Participios  ou  Verbaes  activos  em  ára. 
+
+Presente,  jucaçára,  matador,  jucaçareíma. 
+Pretérito,  jucaçaroéra.  jucaçaroereíma . 
+
+Futuro.      jucaçardma.  j  maçar  ame  tin  i  a . 
+
+ju  caçaramboéra,        ju  caçar  amboere  ima. 
+o  que  houvera  de  matar. 
+
+
+Dos  Verbos.     Cap.  VI.  27 
+
+^f  Affirmativo.  ^f  Negativo. 
+
+Activos  em  aba. 
+Presente,     jucaçaba,    lugar,  jucaçabeíma,  o  mesmo 
+tempo  em  que  matão ,  cousa       negative. 
+com  que  matão,  causa  porque 
+matão,    pessoa   para   quem 
+matão,  modo  cie  matar. 
+Pretérito,  jucaçagoéra.  jucaçagoereíma. 
+
+F  u  t  u  r  o.       jucaçáòáma.  jucaçaõameíma. 
+
+jucaçabamboéra.        jucaçabamboereíma. 
+
+Participios  passivos. 
+
+Presente,    uiijucâ,  occisus.       mijucdeíma. 
+Pretérito,  mijucapoéra.  mijucapoeretma. 
+
+Futuro.    <    mijucaráma.  mijucarameíma. 
+
+mijucaramboéra:       mijucaramboereíma. 
+A  estes  de  mi  se  accrescenta   ce  in  principio   e  se  muda 
+em  r,  ut  supra }  ut  cerni  jucá,  ab  eo  occisus,  xeremijucâ)  a  me 
+occisus,  oemijucâ,  a  se  occisus. 
+
+Outros  passivos. 
+
+Presente,    ijucapíra,  occisus.  ijucapireíma. 
+Pretérito,  ijucapiroéra.  ijucapiroereímã. 
+
+F  aturo.       ijucapiráma.  ijucapirameíma, 
+
+ijt  ( cap  i  ram  boéi  a.        iju  cap  iram  iboet  -eíma. 
+
+O  i  do  principio  é  vogal,  como  relativo }  em  outros  serve 
+c  com  zeura,  ut  infra  latius. 
+
+^f  Todos  estes  negativos  cima  dos  pretéritos  e  futuros  se 
+podem  pôr  no  meio  e  no  fim,  ut  jucaagoereíma ,  vel  jucaei- 
+magoéra;  jucaaoameíma,  vel  jucaéimadáma.  A  uns  está  melhor 
+no  meio,  a  outros  no  fim,  usus  docebit.  Porem  ramboereíma 
+nunca  se  põem  no  meio. 
+
+A  razão  porque  o  eíma  se  pode  pôr  no  meio,  é  porque 
+os  verbos  podem-se  negar  com  cím,  e  conjugar-se  como  affir- 
+mativos,  mas  não  está  in  usu  senão  do  futuro  do  conjunctivo 
+por  diante  inclusive,  ut  ajucaeim,  não  mato,  erejucaeím,  tu. 
+
+E  assim  ha  de  fazer  no  futuro   do  conjunctivo  jucaeíme, 
+
+
+28  Annotações  na  Conjugação.     Cap.  Vil. 
+
+porque  não  se  lhe  accrescenta  mais  que  e,  porque  se  acaba  em 
+m,  e  no  presente  do  infinitivo  a ,  ut  jucàeíma,  e  sobre  este  se 
+podem  formar  os  pretéritos  e  futuros  negativos,  ut  jucaei- 
+magoéra ,  jucaeimaoáma. 
+
+E  assim  poderá  formar  o  participio  em  ára,  ut  jucaeimbára, 
+jucaeimbaroéra ,  jucaeimbaráma ,  e  assim  o  pretérito  e  futuro  e 
+seus  negativos,  et  in  reliquis  verbalibus,  seu  participiis,  mas 
+o  uso  será  o  melhor  mestre. 
+
+^[  Os  verbos  acabados  em  vogal  com  accento  na  ultima, 
+ou  em  r,  podem  fazer  no  futuro  affirmativo  do  infinitivo 
+rama,  ut  jucá,  jucaráma;  túra,  de  ajúr,  turáma. 
+
+Os  mais  infinitivos  que  tem  accento  na  penúltima,  no 
+futuro  não  tem  mais  que  um  a,  ut  cepiáca,  cepiaccwáma , 
+pro  cepiacaaòáma ,  e  podem  perde-los  ambos,  ut  cepiacòáma; 
+monhánga,  monkangdáma;  çauçúba,  çauçugoáma. 
+
+Uma,  tigoáma,  porque  n'estes  o  b  e  m  melius  mutantur 
+in  g. 
+
+Aniiotações  na  Conjugação.    Cap.  VIL 
+
+As  pessoas  que  varião  os  verbos  são  seis.  A  terceira  é 
+a  mesma  no  singular  e  plural ,  porque  os  nomes  não  tem 
+numero,  ut  supra.     Exemplo: 
+
+Singular. 
+
+1.  a. 
+
+2.  erê. 
+
+3.  o,  et  iam  in  plurali. 
+
+Plural. 
+
+1.  oro,  vel  yà. 
+
+2.  pè. 
+
+3.  o. 
+
+^f  Todos  os  verbos  activos  e  muitos  neutros  se  conjugão 
+com  estas  pessoas,  as  quaes  chamamos  articulos  á  differença 
+das  pessoas  expressas,  que  são  os  pronomes,  com  os  quaes 
+se  conjugão  muitos  verbos  neutros,  e  não  com  os  articulos, 
+mas  na  mudança  e  variação  do  fim  seguem  a  conjugação 
+porque  não  ha  mais  que  uma,  ut  supra,  ut: 
+
+
+Amiotações  na  Conjugação.     Cap.  VII.  29 
+
+Affirmativo.  Negativo. 
+
+Singular. 
+xemaenduâr,  eu  me  lembro.       naxemaenduári ,  eu  não. 
+ndeinaenduâr ,  tu.  nandemaenduári. 
+
+ymaenduâr,  ille.  nimaenduári. 
+
+Plural. 
+
+orei) laen d u ai ',  nos .  n orei) laenduári. 
+
+yanáemaenãuâr.  niandemaenduári. 
+
+pemaenduâr.  napemaencluári. 
+
+yinaenduái  \  nimaenduári. 
+
+Exemplo  cios  que  tem  c  com  zeura  que  se  ha  de  mu- 
+dar em  r: 
+
+Affirmativo.  Negativo. 
+
+Singular.    . 
+
+xeroríb,  eu  me  alegro.  naxeroríbi,  eu  não. 
+
+nderorib,  tu.  nanderoríbi,  tu. 
+
+çoriby  ille.  naeoríbi,  ille. 
+
+Plural. 
+orerorib,  nos.  noreroribi,  nos  não. 
+
+yanderorib.  nianderoríbi. 
+
+perorib,  vos.  naperoríbi,  vos. 
+
+roríb,  illi.  naçoribi,  illi. 
+
+^f  Os  verbos  que  tem  articulos,  não  usão  d^lles  do  futuro 
+do  conjunctivo  inclusive  por  diante,  como  consta  na  conju- 
+gação, mas  hão  de  ter  os  nominativos  expressos,  se  são  neu- 
+tros, ut  avô,  eu  vou,  xecóreme,  se  eu  for,  ndeçóreme ,  se  tu,  etc. 
+
+E  se  são  activos,  nominativo  e  accusativo,  ut  ajucâ,  mato,. 
+yxendejucáréme ,  se  eu  te  matar,  endexejucáreme ,  se  tu  me 
+matares,  yxe  Pedro  jucáreme,   se  eu  matar  a  Pedro. 
+
+Presente  do  Indicativo. 
+
+0  presente  do  indicativo ,  posto  que  inclue  em  si  os  quatro 
+tempos,  com  tudo  mais  propriamente  significa  o  pretérito  per- 
+feito. Mas  ex  adjunctis  se  entende,  ou  do  modo  de  fallar, 
+e  commummente  para  o  presente  (ainda  que  não  é   sem  pie 
+
+
+30  Annotações  na  Conjugação.     Cap.  VIL 
+
+necessário)  se  lhe  põem  na  primeira  pessoa  utriusque  numen 
+a  ,  ta  ,  ma  ,  tco ,  que  tudo  e  um,  ut  açoa  ,  açoia  ,  açonta  , 
+açoicô ,  vou,  e  ás  vezes  se  põem  o  mesmo  'd*>  etc,  no  futuro, 
+ut  açoãne,  irei,  açoniãne. 
+
+Na  segunda  se  soe  pôr  ui™,  dissyllabo,  ut  ereçoui^,  tu 
+vas,  peçoui™,  vos  ides,  e  a™  também. 
+
+^[  Para  o  pretérito  imperfeito  se  lhe  soe  juntar  hia'*, 
+monosyllabo,  ut  açóbia1*,  hia  eu,  mas... 
+
+Ainda  que  este  bia™  se  junta  com  todos  os  outros,  signi- 
+ficando que  se  não  cumprio  o  fim  para  que  se  fazia  a  obra, 
+ou  algum  impedimento,  ut  açobia'* ,  fui  eu,  mas  nem  por 
+isso  me  derão  tal,  açauçubiaa >  amo-o  eu,  mas  nem  por  isso 
+me  ama. 
+
+Tendo  o  aceusativo  expresso,  ha  de  ficar  hia y?  in  fine,  ut 
+ajucâababia™ ,  mato  a  alguém,  mas... 
+
+E  assim  sem  este  bia^  serve  o  presente  por  imperfeito,  ut 
+in  conjugatione  simpliciter  e  sem  outra  alguma  partícula. 
+
+^f  Para  o  plusquamperfeito  ha  de  ter  mnoân,  dissyllabo,  in 
+fine,  o  qual  propriamente  significa  jam,  e  a  todos  os  tempos 
+serve,  ut  náeriíremeajucaiimoân ,  quando  vieste,  jam  inter- 
+feceram. 
+
+E  assim  com  elle  ciaremos  futuro  perfeito  in  ro,  ut  nderá- 
+remeajucatimoáne ,  quando  vieres,  jam  interfecero. 
+
+Item  perfeito  e  plusquamperfeito  no  presente  do  optativo,  ut 
+ajucaumoantemoma™ ,ukm&mj&m  occiderim,  veloccidissem,  ou  com 
+outro  adverbio  praeteriti  temporis,  ut  hontem,  est'  outro  dia,  etc. 
+
+Item  no  conjunctivo,  ut  nderúrememòajucauwoãmo ,  se 
+vieras,  jam  occidissem. 
+
+Item  no  segundo  imperfeito  ajiicaumoanmeémo ,  finalmente 
+em  todos  os  tempos  e  participios  se  pode  pôr  umoãn  para 
+fazer  pretérito.     Alguns  pronunciào  umân,  idem  est. 
+
+^[  Futuro. 
+
+No   futuro   additur  nè  in  fine,    o  qual    sempre    para   lá 
+se  guarda;  ainda  que  se  interponhão  outras  partes,  ut 
+açóne,  irei. 
+açôcormè,  irei  hoje. 
+açôcoriparanâmènè ,  irei  hoje  ao  mar. 
+
+
+AnnotaçÕes  na  Conjugação.     Cap.  VIL  31 
+
+açôcoriócupendenírirênè ,  irei  hoje  a  casa  depois  que  tu 
+vieres. 
+
+No  negativo  tern  xoê ,  vel  xò,  antes  do  nè,  ut  patet. 
+
+Nos  acabados  em  consoante  que  hão  de  interpor  i  áspero 
+antes  do  nè ,  vide  supra  pag.  1. 
+
+Imperativo. 
+
+0  imperativo  (tiradas  as  segundas  pessoas  que  estão  claras) 
+se  forma  addito  ta  ao  presente  do  indicativo  in  principio,  e 
+se  encontra  com  vogal,  perde  o  a,  e  se  com  consoante,  fica 
+inteiro,  ut  terceira  pessoa  oçô ,  elle  vai,  toco  pro  taoço. 
+
+Nos  verbos  que  não  tem  articulo,  ut  çorib ,  alegra-se, 
+taçorib,  alegre-se. 
+
+No  fim  do  negativo  tem  ume,  sive  imê,  ut  supra,  o  qual 
+se  pôde  apartar  do  verbo ,  e  pôr- se  a  parte  ante  com  alguma 
+partícula,  ut  ejucaumê,  não  mates,  ndènhòumêejucâ ,  não  o 
+mates  tu  só. 
+
+^[  Presente  do  Conjunctivo. 
+
+Porque  o  presente  do  conjunctivo  tem  a  mesma  voz  que 
+o  imperativo,  e  serve  também  por  elle,  ut  mate,  matemos, 
+não  mates,  não  mateis,  e  se  forma  com  ta  da  mesma  ma- 
+neira, dir-se  a  logo  aqui  d^lle. 
+
+De  propósito  se  poz    em   sua  linguagem  tajucâ,  mate  eu, 
+terejacâ,  mates  tu,  e  não:  como  eu  mato,  ainda  que  mate, 
+etc,  porque   se  não   faz   caso   do   nome   do  modo,   quer   lhe 
+chamem    concessivo,   quer  conjunctivo,   senão  da  voz  porque 
+n'este  presente   se  achão  todos  elles,  ut  pedindo  licença. 
+taco,  va  eu. 
+toroçô ,  vamo-nos. 
+toçô,  va  elle,  ou  vão  elles. 
+Concedendo,  permittindo,  mandando,  ut 
+tereçô ,  vas  tu,  ou  vai  tu,  ou  irás  tu. 
+tapecô,  vos. 
+Exhortando,  invitando,  imperando,  ut 
+
+tiacô,  vamo-nos. 
+E  assim  serve  também  de  futuro  do  indicativo,  quanto  á 
+
+
+32  AnnotaçÕes  na  Conjugação.     Cap.  VIL 
+
+voz  não  determinado  e  resoluto,  como  açóne,  que  quer  dizer 
+irei,  ou  hei  de  ir,  senão  como  obedecendo,  offerecendo-se ,  de- 
+terminando, tendo  intenção,  ut  taça-,  irei,  tororó,  tiaçô, 
+iremos,  toçô,  irá,  e  também  mandando  nas  segundas  pes- 
+soas, ut  tereçô,  tapeçô. 
+
+Mas  na  primeira  do  singular,  e  na  primeira  das  do  plural 
+poem-se-lhe  nè  commummente,  como  no  futuro,  ut  taçóne,  toro- 
+cone,  negativo  taçoiíméne,  toroçouméne,  e  sem  elle  se  pode 
+pôr  pondo-lhe  alguma  parte  logo  diante,  maxime  com  o  ge- 
+rúndio guiiábo,  ut  teçôcàguiiãbo ,  a  qual  particula  propria- 
+mente serve  para  determinação  ou  intenção,  e  também  se 
+usa  sem  t,  ut  açónècà,  vel  açôpècà,  negativo  açouménecà, 
+açoumêpècà.     A  mulher  diz    qiii  em  lugar  de   cà. 
+
+Nas  outras  pessoas  raro  se  põem  com  alguma  particula 
+como  ro^,  que  quer  dizer  ergo,  pois,  ut  toçôro™ ,  toçónero^, 
+tapeçónero™ ,  eat  ergo,  ite  ergo. 
+
+^[  E  como  esta  maneira  de  futuro  não  é  resoluto,  soffre 
+muito  bem  a  linguagem  de  portuguez  para  que,  ut  erúpirâ- 
+taúne,  traze  peixe  para  que  coma  eu,  quer  se  siga  o  effeito 
+de  come-lo,  quer  não,  ainda  que  a  própria  linguagem  ao  pé 
+da  letra  diz:  traze  peixe  come-lo-hei. 
+
+Na  primeira  plural  que  tem  tia,  se  soe  tirar  o  a,  e  ainda 
+o  t  eleganter  nos  verbos  activos ,  porque  também  com  yà  se 
+usa  o  indicativo  pro  imperativo,  yarw  pro  tiarú,  irú  pro 
+tirú,  ut  tiarú ,  tragamos ,  portemus ,  Uru ,   vel  irú. 
+
+E  nos  começados  por  c  com  zeura,  tirando-se  o  a,  muda-se 
+o  ç  em  x  por  causa  do  i  immediato  precedente,  ut  tiaçapi, 
+tixapi ,  yxapi. 
+
+Alguns  pronuncião  xià,  vel  chia,  contracto,  pro  tia, 
+dissyllabo,  ut  xiaçô,  vel  cMaçô,  por  tiaçô,  vamos.  No  pronome 
+yandê,  xianderorib,  vel  chianderorib ,  pro  tianderorib. 
+
+Algumas  vezes  se  usa  do  tia,  vel  chia  só,  e  então  com- 
+mummente quer  dizer  vai,  ou  ide -vos  diante,  como  convi- 
+dando a  algum:  vamos  a  tal  parte,  responde  tia,  vel  nel- 
+tiâ,  peUid,  etc,  como  quem  diz:  sus  vai  diante. 
+
+Também  se  usa  d'esta  primeira  pessoa,  e  não  da  segunda, 
+quando  se  convida   alguém   para    alguma  obra,    ut  vai,   ou 
+
+
+AnnotaçÕes  na  Conjugação.     Cap.  VIL  33 
+
+ide  commigo,  ou  comnosco,  tiaçôxeiru mo,  que  quer  dizer:  va- 
+mos commigo,  ou  comnosco.  Para  avisar  não  se  usa  do 
+imperativo  negativo,  senão  do  presente  do  indicativo,  ut 
+
+najucái ,  olha  não  mate  eu. 
+
+nderejucái ,  olha  não   mates  tu. 
+
+f  Para  concluir  com  o  presente  conjunctivo,  se  note  que 
+assim  como  no  Latim  ha  algumas  partes  que  pedem  conjunctivo 
+tendo  linguagem  de  indicativo,  ut  licet,  quamvis,  licet  sim  bónus, 
+ainda  que  sou  bom ,  etc. ,  assim  cá  com  algumas  partículas 
+o  indicativo  serve  por  conjunctivo,  ut  augebéte  quer  dizer 
+embora,  esto,  yepê,  debalde,  quamvis,  augebétmçô,  ora  em- 
+bora va  eu,  ainda  que  va,  yepêaçô,  ainda  que  va,  posto  que 
+a  própria  linguagem  é:  debalde  fui,  ou  irei,  ou  vou.  Tam- 
+bém se  pospõem ,  ut  açôyepê,  açôyepéne,  com  todos  os 
+tempos. 
+
+Para  o  imperfeito  não  ha  que  mudar,  porque  sempre  se 
+fica  com  sua  linguagem  própria,  pondo-lhe  mo,  como  se  dirá 
+adiante,  ut  yepémoaçô,  debalde  fora  eu,  quamvis  irem,  au- 
+gebétemoaeô ,  embora  fora  eu,   dou-lhe  que  fora  eu. 
+
+Para  pretérito   perfeito  ou  plusquamperfeito ,  additis  ad- 
+verbiis  praeteriti   temporis,  como  já,  hontem,  etc,  ut 
+augebétexeçoumáni ,  ivi,  iverim  jam. 
+yepémoxeçoumáni ,  quamvis  jam  iverim,  vel  ivissem. 
+augcbétemoxeroumáni ,  ivissem,  quid  inde? 
+augebéramoaçô ,  fui  a  bom  tempo,   a  propósito. 
+augebéramòtèaçô ,  idem  açóne,  taçóne. 
+
+E  sempre  faz  indicativo  propriamente.  0  mesmo  é  ou- 
+gehee ' ,  augeê;  augébéramomòaçô ,  este  faz  propriamente  pre- 
+térito do   conjunctivo  por  causa  do  mo  segundo  que  tem. 
+
+^f  0  mesmo  é  com  interrogação,  a  qual  não  muda  o  tempo, 
+porque  a  mesma  linguagem  tem  de   um   modo  e  outro,  ut 
+açópeixéne?  que  va  eu1?  que  hei  cie  ir  eu? 
+açópemoê?  que  havia  eu  de  ir?  que  houvesse  de  ir? 
+
+Em  fim  que  com  varias  particulas  se  fazem  os  modos 
+potencial  e  permissivo,  e  um  modo  por  outro,  tem  pus 
+pro  tempore  ,  como  em  nossa  língua,  pelo  que  o  uso 
+será  melhor  mestre.  Tenha-se  conta  com  a  linguagem  que 
+diz  va,   fora,  iria,  etc,  e  tudo  se  achará  roestes  tempos. 
+
+3 
+
+
+34  ArmotaçÕes  na  Conjugação.     Cap.  VII. 
+
+^[  Optativo. 
+
+0  primeiro  tempo  do  optativo  (ut  supra)  sempre  significa 
+futuro:  ó  se  eu  matasse,  mas  com  algumas  partes  praeteriti 
+temporis  pode  significar  perfeito  e  plusquamperfeito ,  o  se- 
+gundo sempre  significa  pretérito. 
+
+f  Alem  d'isto  note-se  que  a  particula  ma™  sempre  ha  de  ir 
+no  fim,  ainda  que  se  interponhão  outras  partes,  ut  açótemo- 
+ibáewpema™ ,  ó  se  eu  fosse  ao  ceo,  açomeímoiMeupema™ . 
+
+Pondo-se  alguma  parte  antes  do  verbo,  com  ella  se  ha 
+depor  temo,  oubeímo,  ut  yxétemoaçoma™ ,  yxétemonaçoixoema *, 
+yxemeimoaçoma  ,  yxemeiaçoma  ,  yxemoaçoma  ,  yxemonaçoi- 
+xoma™.     Idem  est  beímo  e  meímo. 
+
+^[  Não  é  usado  nas  segundas  pessoas  em  qualquer  caso 
+que  estejão,  mas  em  lugar  delias  succede  a  terceira,  ut  para 
+dizer:  ó  se  tu  matasses,  não  se  diz  erejueatemoma™ ,  senão: 
+o  se  aquelle  matasse,  entendendo  tu,  ojucatemoma™ ;  ó  se  eu 
+te  matasse,  o  se  te  matassem,  não,  senão:  ó  se  eu  matasse 
+aquelle,  o  se  matassem  aquelle,  et  sic  in  omnibus,  pondo 
+expresso  o  nome  da  segunda  pessoa,  ou  subintellecto,  como 
+se  te  chamas  Pedro ,  digo :  ó  se  Pedro  matasse ,  o  se  aquelle 
+matasse,  para  querer  dizer :  o  se  tu  matasses,  Pedro  temôojucama  ™, 
+alfetemoajucama™ ;  xejucátemo  Pedro  ma™ ,  ó  se  me  matasse 
+Pedro,  sempre  entendendo  tu,  ou  vosotros. 
+
+^[  Também  serve  de  optativo  futuro  esta  particula  ma- 
+rayaçoáramoaçómar \  vel  xeçóiima™ ,  o  se  eu  fosse,  vel  ma- 
+rayaçodramoxeçóu ,  subintellecto  ma™ ,  e  propriamente  quer 
+dizer:  o  como  se  azaria,   ora  que  eu  fosse. 
+
+Para  significar  pretérito  poem-se-lhe  alguma  parte  que  o 
+signifique,  como  se  disse  do  temo ,  como  já,  hontem,  ut  ma- 
+rayaçoáramoxeçóíiqtiecê ,  vel  quecêma™. 
+
+Esta  variedade  faz  a  particula  ma™,  da  qual  se  usa  em 
+cousas  de  desejo  e  mágoa,  e  assim  serve  de  optativo,  posto 
+que  a  própria  linguagem  d'este  modo  oumeima™ ,  oumoma^ , 
+oumeimoma* \  quer  dizer:  o  como  não  vem,  como  não  veio,  quasi 
+dicat :  houvera  de  vir,  desejando-o,  e  por  isso  serve  muito  bem 
+ao  optativo. 
+
+^[  Do  presente  do  conjunctivo  já  fica  dito. 
+
+
+AnnotaçÕes  na  Conjugação.     Cap.  VII.  35 
+
+Pretérito  Imperfeito  I. 
+
+Este  tem  mò'  in  fine,  e  pode  ter  dous,  ut  açómomo.  Res- 
+ponde a  pretérito  e  futuro  conforme  ás  duas  linguagens  que 
+tem,  ut  xemondórememòaçómo ,  se  me  mandarão,  fora  eu,  se 
+me  mandassem,  iria  eu.  Facilmente  se  entende  do  que  se 
+trata,  e  da  maneira  que  se  trata  o  futuro  e  pretérito.  Tendo 
+monê,  vel  temonê,  quer  dizer  devera,  devia  de  ir,  ut  açomonémo, 
+açotemonémo. 
+
+Posto  que  o  tè  sempre  se  diz  respective  a  outro,  como 
+quem  diz:  eu  devera  de  ir,  e  tu  não;  hoje  houvera  de  ir  e  não 
+hontem,  etc. 
+
+Quer  o  verbo  se  preponha  ou  posponha,  sempre  um 
+mò,  vel  monê ,  vel  temonê,  se  ha  de  juntar  com  a  primeira 
+parte  e  ficar  outro  para  o  fim,  ainda  que  este  ultimo  com- 
+mummente  se  deixa  elegantius,  ut  açómocorímo ,  fora  eu  hoje, 
+vel  açómocori;  açómonecorímo ,  vel  corímoneaçô,  vel  mò;  açote- 
+monêcorímo ,  coritemonêaçô ,  vel  mò,  hoje  devera  eu  de  ir,  devia 
+de  ir,  como  obrigado,  ut  deberem  ire. 
+
+Mas  para  dizer :  houvera  de  ir,  mas  não  fui,  ut  iturus  eram, 
+cum  essem  iturus,  não  se  usa  deste  tempo,  senão  por  cir- 
+cumloquio,  a  saber:  estava  para  ir,  queria  ir,  usando  do 
+indicativo,  estando  para  ir,  etc,  e  então  serve  bem  o  bia™ 
+do  pretérito  imperfeito,  ut  açôpotâbia^,  queria  eu  ir,  mas..., 
+oceçôpotámne ,  querendo  eu  ir,  i.  e.  cum  iturus  essem,  que  é  o 
+futuro  do  conjunctivo,  e  outros  modos  ha  também  que  o  uso 
+ensinará. 
+
+Também  se  pode  usar  de  uma  particula  geral  que  é 
+çò,  vel  çoê,  in  fine  verbi,  ut  açôçò,  quasi  que  houvera  de  ir,  por 
+poucas  que  não  fui,  conjugada  por  todos  os  tempos,  vel 
+açôçoê. 
+
+^f  Pretérito   imperfeito  II. 
+
+Este  se  usa  com  meémo,  vel  beémo,  in  fine  de  duas  ma- 
+neiras, uma  desculpando,  e  assim  serve  o  affirmativo  e  ne- 
+gativo, como  dizendo  a  alguém:  porque  não  crês  em  Deos? 
+responde  nayemboeixoemeémo ,  não  aprendera  cu,  scilicet  se  isso 
+assim  fora,  e  onde  quer  que  pôde  caber  o  sentido  da  particula, 
+se  fora,  se  tal,  etc,  se  usa.  de  ambos. 
+
+A  segunda  maneira  é  culpando,  como  dizendo  alguém:  tratão- 
+
+3* 
+
+
+36  Annotações  na  Conjugação.     Cap.  VIL 
+
+me  mal,  responde  nãemarangatumeemo,  foras  tu  bom.  ITeste  não 
+se  usa  do  negativo,  como  respondendo- lhe:  não  foras  tu  máo, 
+senão  de  algum  circumloquio ,  como  dizendo:  tu  o  quiseste,  tu 
+queres  ser  ruim,  etc.  meémo  sempre  ha  de  ir  inteiro  com  o 
+verbo,  ou  com  qualquer  parte  precedente  ao  verbo,  e  não 
+quer  outro  mo  in  fine,  ut  açomeémocori,  vel  cortmeémoaçô,  fora 
+eu  hoje.  Também  se  começa  por  mbaemeémoaçô ,  e  não  quer 
+dizer  mais  que  açomeémo. 
+
+^  Futuro. 
+
+De  este  futuro  por  diante  se  perdem  os  articulos.  Sua 
+própria  significação  é  a  que  tem  na  conjugação.  Mas  assim 
+como  o  indicativo  com  algumas  partículas  serve  pelo  con- 
+junctivo,  ut  supra,  assim  este  serve  pelo  indicativo,  sem  lhe 
+mudar  nada ,  e  quer  dizer :  se ,  quando ,  como,  porque  mato, 
+matava,  matei,  tinha  morto,  e  facilmente  se  entende  no 
+f aliar  ex  adjunctis.     Forma- se  de  esta  maneira. 
+
+Os  acabados  em  vogal  com  accento  na  ultima  fazem  reme, 
+ut  cbjucâ,   futuro  jucáreme.   Recorre  á  regra  de  til,  m,  pag.  4. 
+
+0s~  acabados  em  vogal  com  accento  na  penúltima  accres- 
+centão  mè  somente,  ut  acái,  cáime;  xeéu,  xeéume. 
+
+Os  acabados  em  consoante  eme  somente,  ut  acepiâc,  ce- 
+piáceme;  aimonliâng ,  monliángeme. 
+
+Os  acabados  em  b,  m  também  podem  seguir  esta  regra, 
+ut  apàb,  pãbeme;  acêm,  cémeme. 
+
+j  Mais  usado  é  pôr  a  estes  últimos  mè  somente,  não 
+fazendo  caso  da  ultima  letra,   ut  páme,  cerne. 
+
+Tirando  o  reme  a  este  tempo  e  pondo -lhe  as  partículas 
+seguintes  em  seu  lugar,  significa:  como  que,  ut  xeçoyaçoara- 
+monaê,  vel  naémo ,  xeeoceramonaê,  vel  naémo,  xeçoyaramê,  cceçoya- 
+rametê,  como  que  eu  fosse,  ou  fora. 
+
+^[  Para  fazer  futuro:  como  que  eu  houvera,  ou  houvesse 
+de  ir,  accrescenta-se  ao  verbo  rama,  vel  oáma,  conforme  ás 
+terminações  dos  verbos,  dempta  ultima  vocali  a,  porque  esta 
+terminação  sempre  serve  de  futuro,  ut  infra  latius,  ut  xe- 
+coráma  ,  xeçoramyarametê ,  xeçoramyaramê }  xeçoramyaçoara- 
+monaê,  xeçoramceramonaê. 
+
+Para  o   negativo  xeçoeimetê,  xeçoeimy arame ,  xeçoeimyaçoa- 
+
+
+Annotações  na  Conjugação.     Cap.  VII.  37 
+
+ramonaémo ,  xêçoeimceramonaê,  o  qual  i  do  ya  se  pronun- 
+cia como  vogal  no  negativo  precedente  m,  como  mi,  xe- 
+çoramiaramê ,  etc. 
+
+Futuro  negativo  xeçorameimetê,  xeçorameimiaramê. 
+
+fí  Também  se  usa  de  este  tempo  pondo  dous  verbos,  o 
+primeiro  na  terminação  do  indicativo,  e  o  ultimo  na  do  fu- 
+turo do  conjunctivo,  para  declarar  estas  maneiras  de  fallar: 
+estando  eu  dormindo,  quando  estiver  para  morrer,  porque 
+estava  para  comer,  conforme  a  todas  as  linguagens  que  este 
+tempo  tem,  ut 
+
+aquêr,  durmo,  ajub,  estou  deitado. 
+
+xequêocerúme ,  estando  eu  deitado  dormindo. 
+
+ooenibaeúxeréneme ,  quando  comia  estando ,  ou  estava 
+comendo. 
+
+xepoyxeferecoreme ,  estando-me  dando  de  comer. 
+
+^  Infinitivo. 
+
+O  infinitivo  é  propriamente  o  verbal,  actionem  verbi 
+signiíicans,  e  por  isso  soffre  preposições,  e  com  tudo  o  activo 
+retém  sempre  seu  accusativo,  ut  jucá,  occidere,  •  vel  occisio. 
+
+jucârecê,  propter  occidere,  i.  e.  propter  occisionem. 
+
+xejucâ,  me  occidere. 
+
+xejucârecê,  propter  me  occidere,  i.  e.  propter  mei  occi- 
+sionem. 
+
+Formação. 
+
+Formão-se  d'esta  maneira.  Os  verbos  acabados  em  vogal 
+com  accento  na  ultima,  tirado  o  articulo,  íicão  formados  ut 
+a jucá  ,  juçâ. 
+
+Os  que  tem  accento  na  penúltima,  ou  acabados  em  con- 
+soante, addito  a  in  fine,  detracto  articulo,  ut  acáy ,  cáya; 
+aimongaráu,  mongarám,v&mongarágua,  ut  supra,  acepiâc,cepiáca. 
+
+O  negativo,  addito  eírna  in  fine,  tirado  o  ultimo  a  dos 
+que  tem  accento  na  penúltima,  ut  jucá ,  jucacíma;  cepiáca, 
+cc'2)wccíma;  cáya ,  caieíma. 
+
+Construcção  do  Infinitivo  e  seu  Uso. 
+
+0  uso  d' este  modo  é  o  do  portuguez  no  conjunctivo  com 
+a  partícula  que,  e  em  latim  ut: 
+
+
+38  Annotações  na  Codj ugação.     Gap.  VIL 
+
+Quero  que  vas,  aipotândeçô ,   que  cá  soa:  quero  teu  ir. 
+
+Quiz  que  fosses,  aipotândeçoagoéra ,  quiz  teu  ir  que  foi. 
+
+Quero  que  vas  de  futuro,  aipotândeçodòáma ,  quero  teu  ir 
+que  ha  de  ser. 
+
+Creio  que  has  de  ir,  arohiãndeçoadáma,  creio  teu  ir  que  ha 
+de  ser,  credo  te  iturum,  etc. 
+
+E  assim  no  negativo.  Mas  se  os  verbos  donde  se  deter- 
+minão  são  neutros,  accrescentão  preposição,  ut: 
+
+Folgo  que  vas,  xeroribdeçôrecê ,  folgo  com  teu  ir,  et  sic 
+de  caeteris. 
+
+Onde  a  linguagem  não  leva  que,  também  pode  usar  da 
+maneira  sobredita,  ut  quero  ir,  aipotâxeçô,  que  soa:  quero 
+meu  ir. 
+
+Outra  maneira  melhor  é  compor  o  verbo  pondo  o  infi- 
+nitivo primeiro,  ut  açopotâr ,  ir  quero,  e  é  um  só  verbo 
+composto,  não  se  variando  mais  que  o  potâr  na  con- 
+jugação. 
+
+De  maneira  que  o  infinitivo  com  preposição  coincidit  com 
+a  significação  do  futuro  atraz,  ut 
+
+xeçóreme,  porque  vou,  porque  fui,  se  for. 
+xeçôrecê,  propter  meum  ire. 
+xeçoagoérarecê ,  por  meu  ir  que  foi. 
+xeçordmarecê ,  porque  hei  de  ir,  se  houver  de  ir. 
+xeçoramboérarecê,  porque  houvera  de  ir. 
+
+E  assim  nas  mais  significações  que  tem  o  futuro. 
+
+^f  Dos  Gerúndios. 
+
+Gerúndio  in  di  não  tem  voz  própria,  mas  servem  por 
+elle  os  verbaes  in  aba,  que  entre  outras  significações  signi- 
+ficão  causa,  tempo,  ou  lugar  de  fazer,  etc,  ut  jucaçáha, 
+tempo,  causa,  ou  lugar  de  matar. 
+
+In  do,  dum. 
+
+Gerúndio  in   do,   dum   e  primeiro  supino   é    uma   mesma 
+voz,  ut  jucábo,  matando,  a  matar,  para  matar. 
+
+Ultimo   Supino. 
+Ultimo   supino   não  ha  próprio,  mas   usa-se  de   diversas 
+
+
+AmiotaçÕes  na  Conjugação.     Cap.  VIL  39 
+
+maneiras  claro  e  elegante   pelos   mesmos   infinitivos,  ut  ace- 
+piâc,  vejo,  cepiáca.    Digno,  formoso,  on  torpe  cie  se  ver,  diz: 
+
+Presente,    ycatúcepiáca ,  yporângcepiáca,  pulcher  visu. 
+
+P  r  e  t  e  r  i  t  o.  ycatúcepiacagoéra. 
+
+Futuro.        ycatúceplacadáma. 
+
+^[  Item  usa-se  dos  pretéritos  dos  verbaes  em  ára,  ira, 
+n'esta  forma:  venho  de  pescar,  a  qual  é  voz  do  ultimo  su- 
+pino,  posto  que  não  se  usa  senão  do  ablativo  com  preposição, 
+ut:  venio  ex  piscatione,  cá  diz:  venho  pescador  que  fui, 
+ajúyeporacaçaroéra ;  venho  de  ensinar,  venho  ensinador  que  fui, 
+ajúmoromboeçaroéra ;  venho  de  ser  ensinado,  venho  ensinado 
+que  fui,  ajúimboepiroéra ,  et  sic  in  omnibus. 
+
+Formação   do  Gerúndio  in  do,  vel  dum, 
+ou  Supino. 
+
+Os  verbos  acabados  em  vogal  com  accento  na  ultima, 
+fazem  addito  bò,  ut  ajucâ,  jucábo. 
+
+Os  acabados  em  i,  vel  u,  interpõem  a,  ut  axjabi,  abiábo, 
+pro  abíbo. 
+
+aú,  aabo ,  pro  úbo,  recorre  á  regra  do  g  interposto,  ut 
+supra,  pag.   6. 
+
+Alguns  acabados  em  outras  duas  vogaes  juntas  também 
+interpõem  a,  ut  ayaê,  aoábo,  vel  agoábo. 
+
+ayepeê,  yepeeábo,  vel  yepeegoábo. 
+aipoôf  pooábo,  vel  poogoábo. 
+aixoô,  xooábo,  vel  xoogoábo. 
+
+Outros  seguem  a  regra  geral  de  bò,  ut  aceê,  ceébo;  ayoô, 
+úbo;  recorre  á,  regrado  til  m,  n.  pag.  4. 
+
+Os  acabados  em  vogal  com  accento  na  penúltima,  ou  em 
+consoante  fazem,  addito  a,  como  no  infinitivo,  ut  acág ,  cáya; 
+aimongaráu,  mongaráua,  vel  mongarágua;  acepiâc,  cepiáca. 
+
+Os  de  b  mudão-no  em  p,  ut  açançúh,  çauçúpa. 
+
+Os  de  r  perdem-no,  ut  aipotár ,  potâ. 
+
+Dos  Gerúndios  e  Supinos  Negativos. 
+
+Os  negativos  todos  fazem  cima,  formando-se  como  o  infini- 
+tivo, e  do  infinitivo,  e  assim  fica  a  mesma  voz,ut  jucá,  jucaeímq, 
+não  matando,  cepiaceíma,  çauçubeírna,  potareíma. 
+
+
+40  Annotaçoes  na  Conjugação.     Cap.  VII. 
+
+A  razão  é,  porque  todos  os  verbos  se  podem  negar  com 
+eim,  ut  ajucaeim,  não  mato,  e  como  se  acabão  em  con- 
+soante,, claro  está  que  ha  de  formar  o  gerúndio,  addito  a 
+somente. 
+
+Dos  Gerúndios  dos  Neutros. 
+Os  neutros  formão  os  gerúndios  como  os  activos  in  fine  verbi, 
+mas   no  principio   varião-se  por  todas   as  pessoas  como  nos 
+tempos  que  tem  artículos,  hoc  modo   amam,  morro,  gerúndio 
+ou  supino  manam  o,  morrendo. 
+
+tiimanómo,  morrendo  eu. 
+emanómo,  tu. 
+omanómo,  illé. 
+f  Este  ui   é   contracto,  ou  ha  de  dizer  giâ,  tocando  o  u 
+liquido,  ut  guimanómo. 
+
+Plural. 
+
+or  omanómo ,  yamanómo ,  nos. 
+pemanómo ,  vos. 
+omanómo,  illi. 
+Os  começados  por  yè,  ou  poro]  que  são  como  passivos  e 
+absolutos,  se  podem  usar  sem  variação  nenhuma  no  principio, 
+dizendo  moro ,  por  poro,  e  serve  a  todas  as  pessoas  e  núme- 
+ros, ut 
+
+ayemboê,  eu  sou  ensinado,  yemboébo,  serve  a  todos,  como 
+se  dissera  o  próprio  variado 
+
+guiyemhoébo,  eyemboébo,  oyemboébo ,  oroyemboébo,  peyemboébo ; 
+aporomboê,  eu  ensino,  absolute,  moromboébo,  serve  como  ui- 
+poromboébo,   eporomboébo ,  oporomboébo ,  etc. 
+
+Dos  Gerúndios  dos  que  não  tem  Articulos. 
+
+Os  verbos  que  não  tem  articulos,  fazem  o  gerúndio  ou 
+supino  amo,  mas  no  principio  varião-se  com  seus  pronomes; 
+na  terceira  pessoa  tem  sempre  o. 
+
+Os  acabados  em  vogal,    com   accento  na  ultima,    fazem 
+ramo,  ut  xecatú,  xecahlramo.  Yeja-se  a  regra  atraz  de  til  pag.  4. 
+xecatúramo,     sendo  eu  bom. 
+nãecatáramo,  sendo  tu  bom. 
+ocatúramo,       sendo  elle  bom. 
+
+
+Annotações  na  Conjugação.     Cap.  VII.  41 
+
+Plural. 
+
+ore,  yandecatúramo ,  nos. 
+pecatúramo,  vos. 
+ocatúrwno,  illi. 
+Os  que  tem  accento  na  penúltima,  ou  acabados  em  con- 
+soante, adclito  am o  somente,  ut  xereçarái,  xereçaráiamo ;  xerorib, 
+xeroríbamo. 
+
+Os  negativos,  ut  supra,  addito  mo,  ut  xecatneímamo,  xere- 
+ça ra ieímamo,  xeroribeímamo. 
+
+Da  Construcção  do  Gerúndio  in  do. 
+
+Dos  gerúndios  in  do  se  usa,  quando  a  oração  se  refere  á 
+mesma  pessoa  agente,  e  supposito,  como  no  latim,  ut 
+anlieênguixóbo ,  loquor  eundo.  erenlieêngeçóbo ,  loqueris  eundo. 
+Não  se  referindo  á  mesma  pessoa,  usa-se  do  futuro  do  con- 
+junctivo  que  tem  a  significação  cie  gerúndio,  ou  ablativo  ab- 
+soluto, ut  anheêngndeçóreme,  loquor  te  eunte. 
+
+Dos  Participios  ou  Yerbaes  in  ára,  aba. 
+
+Os  verbos  acabados  em  vogal,  com  accento  na  ultima, 
+e  em  u,  com  accento  na  penúltima,  r,  ou  til,  fazem  çára, 
+çába,  ut 
+
+ajucã,  jucaçára,  jucaçâba. 
+aimongaráu ,  mongarauçára,  mongarauçába. 
+ainupa  ' ,   nupãçára,  nupãçába. 
+aimombôr,  momboçára,  momboçába. 
+Estes  podem  perder  eleganter  o  ç,  ut  qbiçára,  abiára;  ábi- 
+çába,  abiába,  contracto  ia,  ut  supra. 
+
+Os  que  tem  a  antes  do  ç,  não  perdem  o  ç,  ao  menos  no 
+çára,  ut  jucaçára;  no  caba  póde-se  perder  todo  o  ça,  ut  jucá- 
+çdba,  jucába.  Maxime  no  pretérito  e  futuro  podem  perder  o 
+ç,  porque  coincidunt  cum  infinitivo,  ut  jucaçagoéra^  jucacir 
+goéra ;  jucaçadáma ,  jucaaòáma. 
+
+Os  acabados  em  r  não  perdem  o  ç  no  presente,  maxime 
+tendo  a  antes,  ut  aipotâr,  potaçára,  potaçába.  Tendo  qual- 
+quer das  outras  vogaes  antes,  bem  se  poderia  usar,  quando 
+não  comciJissem  com  outros  de  diversa  significação,  ut  ai- 
+mombôr, momboçára,  momboára,  momboába,  sed  raro  id  evenit. 
+
+
+42  AnnotaçÕes  na  Conjugação.     Cap.  VIL 
+
+No  pretérito  e  futuro  podem  tomar  r  por  ç,  ut 
+potaçaroéra ,  potararoéra ,  potar  arama, 
+potaçagoéra ,  potar  agoéra ,  potar  aoama. 
+
+Os  que  tem  e  antes  do  ç,  o  commum  é  não  perderem 
+o  ç  no  çára  do  presente,  ut  moingueçára ,  ainda  que  em  algum 
+se  possa  usar.  No  pretérito  e  futuro  si,  ut  moingueraroéra, 
+moingmaroéra ,  moinguearáma. 
+
+No  çába  não  somente  se  pode  perder  o  ç,  mas  ás  vezes 
+todo  o  ça,  ut  tecóbeçába,  tecóbéba;  ciquigeçãba ',  ciquigéba. 
+
+Os  acabados  em  vogal  com  accento  na  penúltima  fazem 
+tara,  taba,  ut  ayopóy ,  poitára,  poitába.  No  pretérito  e  futuro 
+podem  perder  o  t,  ut  poyaroéra,  poy arama,  etc. 
+
+Os  acabados  em  consoante  formão,  addito  ra,  ha,  alem 
+do  gerúndio,  ut  acepiâc,  cepiáca,  cepiacára,  cepiacdba;  açauçúb, 
+çauçúpa,  çauçupára,  çauçupába.  Em  todas  estas  mudanças 
+recorre  á  regra  acima  do  m,  n,  til,  pag.  4. 
+
+De  baê. 
+
+Por  estes  verbaes  em  ára  servem  as  terceiras  pessoas  dos 
+verbos  utriusque  numeri  com  baê  no  fim,  no  afíirmativo,  ut 
+ojucabaê,  o  que  mata,  que  é  o  mesmo  que  jucaçára,  e  no 
+negativo  formá-se  sobre  a  particula  negativa  eim,  ut  ojucaeim- 
+baê,  o  que  não  mata,  jucaçareíma,  não  matador. 
+
+E  os  neutros,  ainda  que  possão  ter  verbaes  em  ára,  mais 
+usão  cV estes ,  ut  oçobaê,  o  que  vai,  melhor  que  çoçára. . 
+
+Este  é  o  relativo  qui,  quae,  quod.  Nenhuma  mudança 
+se  faz  nelle  in  principio.  Na  construcção  sempre  o  nomina- 
+tivo se  pospõem  melhor,  quando  inclue  sum,  es,  fui,  ut  oju- 
+cabaêyxê,  eu  sou  o  que  mato,  que  é  o  mesmo  que  jucaçárayxê, 
+eu  sou  o  matador. 
+
+Se  se  prepuzer,  ha-se  de  fazer  n^lle  alguma  detença  na 
+pronunciação  do  nominativo ,  ut  yxeoçobaê,  eu  sou  o  que  vou. 
+De  hoc  latius  infra  na  regra  de  sum,  es,  fui. 
+
+Não  se  incluindo  sum,  es,  fui,  melius  praeponitur  o  no- 
+minativo, ut  yxeojucabaê,  eu  o  que  mato,  ndeojacabaê,  tu. 
+Pedro  oçobaê,  Pedro  o  que  foi. 
+
+Para  a  construcção  do  accusativo  usa-se  d^lle  como  do 
+verbal  ára,  prepondo-lho  sempre  na  terceira  pessoa,  ut  Pedro 
+
+
+AnnotaçÕes  na  Conjugayão.     Cap.  VII.  43 
+
+ojucàbaê,  o  que  matou  a  Pedro,  que  tanto  monta  como  Pedro 
+jucaçára,  Petrum  occidens. 
+
+Sendo  a  primeira  e  segunda  accusativo,  não  se  usa  d^lle, 
+senão  do  participio  ou  verbal,  ut  xe jucaçára ,  me  occidens, 
+nãejucaçára,  te  occidens,  etc. 
+
+Nos  verbos  acabados  em  consoante  interpoem-se  i  propter 
+concursum,  ut  supra ,  ut  acepiâc,  ocepiacibaê;  açauçúb ,  oçau- 
+çubibaê;  ocêm,  ocemibaê.  Posto  que  n'estes  de  o  e  m  o  mais 
+usado  é  ocaaçubaê,  ocembaê,  porque  mb  recte  concurrunt. 
+
+De  bóra. 
+
+Também  pelos  de  çára  servem  uns  acabados  em  bóra,  que 
+commummente  se  usão  nos  neutros,  e  feitos  de  nomes  tam- 
+bém, ut  acanhem,  fujo,  canliemMra,  canhembóra. 
+
+xemaraâr,  estou  doente. 
+
+maraabóra ,  o  doente. 
+
+miraíba ,  doença  de  bexigas. 
+
+miraíbôra,  o  que  a  tem. 
+
+mÁaTy  boubas. 
+
+miãbóra,  o  que  as  tem. 
+
+ambiaci ,  fome. 
+
+ambiacibóra ,  faminto . 
+
+ncéya,  ter  sede. 
+
+uceibóra,  sedento. 
+f  E  note-se    que    se  hão   de  tirar  n'esta   composição   as 
+ultimas  letras,  ou   syllabas,  ut  supra,  pag.  12. 
+
+A  differença  que  ha  d' estes  aos  verbaes  é  que  os  verbaes 
+mais  significão  acto,  e  estes  habito,  costume,  mais  tempo, 
+ut  canhembára ,  o  que  fugio,  ainda  que  não  seja  mais  que 
+uma  vez,  canhembóra,  o  que  anda  fugido,  ou  tem  costume 
+de  fugir,  posto  que  se  confundem;  porque  também  os  ver- 
+baes em  ára ,  respeito  do  baê  atraz,  significão  mais  como  o 
+officio,  poder,  saber,  etc,  ut  monhangára ,  o  fazedor,  que  tem 
+officio,  sabe  ou  pode  fazer,  etc,  e  oimonhangibaê,  o  que  faz 
+alguma  cousa,  ou  a  está  fazendo,  ainda  que  não  seja  mais 
+que  uma  vez,  e  isto  nos  presentes  maxime. 
+
+Estes  nomes  de  bóra  formão-se  do  verbo  ipôr ,  que  signi- 
+fica estar  alguma   cousa   dentro  de  outra,  e  assim  maraabóra 
+
+
+44  Annotações  na  Conjugação.     Cap.  VIL 
+
+significa  homem  que  está  dentro  da  doença,  e  fere  hão  de 
+ter  hora,  posto  que  alguns  se  achem  com  póra  também,  ut 
+mbaeacipóra   e  hera;  murnapóra  e  hora. 
+
+:  Quando  significa  alguma  cousa  que  está  dentro,  ou  se 
+põem  os  nomes  precedentes  inteiros,  e  póra  in  fine,  ut  camu- 
+cipóra,  ocapóra,  camapóra,  ou  se  se  compõem,  guarclão  as 
+regras  da  composição  e  de  m,  n,  til,  ut  supra  pag.  4,  ut  nlium- 
+hóra,  opor  a,  cambara,  etc. 
+
+paranambóra  sempre  significa  cousas  que  se  crião  no  mar, 
+como  peixe,  marisco,  e  á  differença  destas  se  diz  parana- 
+póra,  qualquer  outra  cousa  que  está  no  mar,  como  páo, 
+pedra,  etc. 
+
+Também  significa  este  póra  sinal  da  pancada,  conforme 
+ao  instrumento  com  que  se  deu,  ut  quicepóra,  cutilada  de 
+faca,  giapapóra,  de  fouce,  ytangapemhóra,  de  espada,  etc,  e  con- 
+forme a  isto  também  significa  toda  cousa  ganhada  com  se- 
+melhantes instrumentos ,  ou  com  a  mão ,  ut  pindapóra,  peixe 
+tomado  ao  anzol,  giapapóra,  cousa  ganhada  ou  feita  com 
+fouce  como  o  mantimento  que  nasceo  d'isso,  etc,  xepopóra, 
+cousa  ganhada  por  minha  mão,  ytangapemapôra,  cousa  ga- 
+nhada com  espada,  ainda  que  seja  homem,  e  sempre  se  guar- 
+dem as  regras  da  composição,  se  o  quizerem  compor  como 
+em  todos  os  mais,  ut  giapâ,  giapapóra;  mina,  mipóra,  mimbóra, 
+mas  o  uso  será  melhor  mestre. 
+
+Dos  Verbaes  Passivos   ou  Participios 
+em   ira. 
+
+Os  acabados  em  vogal  fazem  pira,  ut  ajucâ ,  yjucapíra. 
+
+Os  acabados  em  consoante  metem  i  antes  do  pira, 
+propter  concursum,  ut  açauçúb,  çauçuhipira.  Lembre-se  do  m, 
+n,  til,  pag.  4. 
+
+Uns  tem  i  no  principio,  outros  ç,  como  patet  roestes 
+exemplos,  o  qual  nunca  se  lhe  aparta. 
+
+Dos  de  mi. 
+
+Estes  não  tem  mais  que  pôr  mi  antes   do   infinitivo,   ut 
+jucá,  mijucâ;  ynonliánga,  mimonhánga,  por  relativo  ce  inteiro/ 
+ut  patet  supra,  pag.  19. 
+
+
+Annotações  na  Conjugação.     Cap.  VI f.  45 
+
+Dos  Verbaes  dos  Neutros. 
+
+Em  toclos  os  neutros,  alem  de  poderem  ter  verbaes  em 
+ára  et  laê,  ut  supra  marmçárq,  ymaraaríbaê ,  o  que  está 
+enfermo,  etc,  os  infinitivos  também  servem  de  verbaes  em 
+ára,  ut 
+
+acanhem,   eu   fujo,   canliéma,    fugir,    abacanliéma,  ho- 
+mem fugido. 
+
+nliemboê,  ser  ensinado,  ou  aprender,   neutro. 
+
+cunuminliemboê ,  moço  que  aprende,  ou  se  ensina. 
+
+porapitt ,  matar,  absolute. 
+
+abaporapitt ,  homem  matador. 
+
+aeunumijucá.,   mato   meninos,    interposito    aecusativo, 
+com  o  qual  fica  absoluto, 
+
+cunumljucâ ,  matar  meninos. 
+
+abacunvmijucâ ,  homem  mata-meninos. 
+^|"  Pondo  a  estes   mbae,  que  quer  dizer  cousa,    em  lugar 
+de  aba,  que  quer  dizer  pessoa,  diz  o  mesmo  com  mais  força 
+como  apodando,  injuriando,  ut 
+
+ábamondâ,  homem  ladrão. 
+
+mbae  monda ,  o  mesmo. 
+
+abaporú,  mbae  por  ã,  comedor  de  carne  humana. 
+
+a bajt iru ape  ^ ,  boquitort o . 
+
+mha  ejt  iru  ape  ^  id  em . 
+§jj  Ainda  que  estes  no  presente  do  infinitivo  são  os  mes- 
+mos que  os  verbaes  em  ára,  com  tudo  na  formação  dos  pre- 
+téritos e  futuros  se  differenção,  ao  menos  no  pretérito,  por- 
+que sendo  nome,  formão  o  pretérito  e  futuro  como  nomes, 
+ut  statim  videbitur,  e  o  infinitivo  forma-os  como  na  conju- 
+gação, com  a  excepção  posta  supra  pag.  28.,  ut  nliemboê, 
+aprender,  pretérito  nhemboeagoéra,  futuro  rihemboedõáma,  nome 
+vero  nhembor,  o  que  aprende,  pretérito  rtliemboepoéra ,  futuro 
+nhemboeráma ,  etc. 
+
+Dos   de  ába. 
+
+Os  verbaes  em  ába  dos  neutros  servem  também  pelos  pas- 
+sivos ira  et  ml,  ut 
+
+
+46  AnnotaçÔes  na  Conjugação.     Cap.  VIL 
+
+maenduaçába,  cousa  lembrada ,  de  que  nos  lembramos. 
+
+teçaraitába ,  cousa  esquecida,  tradita  oblivioni. 
+Nos  mesmos   verbos  activos,  interposto   o  accusativo,  ut 
+infra,  que  com  tudo  ficão  activos,  se  usa  do  verbal  em  ába 
+pelos  de  ira  et  mi,  ut 
+
+aimeêng ,  dou,  cò ,  roça,  aicomeêng,  dou  roça. 
+
+aicomeêng  Pedro,    dou  roça    a  Pedro.    Pedro   é   accu- 
+sativo. 
+
+xecomeêng,  xè  é  accusativo. 
+
+xecomeengába ,  a  que  me  é  dada  por  minha  roça. 
+
+Pedro  comeengába,   a  roça    que  é  dada   a  Pedro,  do- 
+nata  Petro. 
+
+E  posto  que  tenhão  verbaes  em  ira  e  mi,  tem  muito  diffe- 
+rente  significação ,  porque  então  fica  o  que  recebe  por  pessoa 
+paciente,  como  donatus,  ut 
+
+ycomeengimbira ,  donatus  agro. 
+
+xeremicomeénga ,  a  me  donatus  agro. 
+D'isto  se  usa  segundo  as  significações  differentes  dos  ver- 
+bos que   soffrerão,    ou  não,    esta  maneira  de  construcção  e 
+composição,  ut  docebit  usus. 
+
+1jj  Estes  verbaes  em  aba,  assim  nos  activos  como  nos  neu- 
+tros, ablata  ultima  syllaba,  e  com  preposição  pè,  tem  a 
+mesma  significação  que  o  futuro  do  subjunctivo  ou  gerúndio 
+in  do,  ut  jucaçába ,  xejucaçápe ,  i.  e.  xejucáreme,  xejueábo, 
+quando  me  matarão,  ou  matarem,  matando-me. 
+
+Da  Formação  dos  Pretéritos  e  Futuros 
+dos  Nomes. 
+
+Em  todos  os  nomes  ha  pretérito  que  é  oéra,  vel  uéra, 
+e  futuro  áma,  ut  mbaê,  cousa ,  mbaepoéra,  cousa  que  foi, 
+mbaeráma,  cousa  que  ha  de  ser,  e  d1  aqui  se  formão  os  ver- 
+bos sem  articulos,  ut  ypoêr,  foi  já,  ou  passou  já,  xepoêr, 
+ndepoêr;  ypoêrtecoaiba ,  passou-se  a  maldade;  yrâm,  será,  ou 
+ha  de  ser,  xerdm,  nderâm. 
+
+^[  Formão-se  d'esta  maneira  (tirados  os  infinitivos  que  tem 
+sua  formação  própria  nos  pretéritos,  ut  in  conjugatione), 
+mas  nos  futuros,  alem  de  sua  própria  poclem-se  formar  como 
+todos  os  mais,  ut  supra. 
+
+
+Annotaçoes  na  Conjugação.     Cap.  VIL  47 
+
+Os  que  tem  aecento  na  ultima,  fazem  poéra,  rama,  ut 
+tola,  tobapoéra,  tobaráma. 
+
+Os  que  tem  aecento  na  penúltima,  mudão  a  ultima 
+vogal  em  oéra,  oáma,  ut  óca,  ocoéra ,  ocoáma. 
+
+Se  tem  o  na  ultima  syllaba,  muclão-no  em  g,  ut  tuba, 
+tugoéra,  tugoáma. 
+
+Se  tem  n,  r,  acerescentão  no  futuro  ma  somente,  ut  ména, 
+menáma;  jára,  jaráma.  No  pretérito,  ut  reliqua:  lembre-se  da 
+regra  do  m,  n,  til,  supra    pag.  4. 
+
+Do  Uso  d'estes  Futuros. 
+
+Estes  futuros  significão  o  que  ha  de  ser,  e  o  que  havia 
+de  ser.  A  primeira  é  clara,  xejaráma,  meu  senhor  que  ha 
+de  ser.  Para  a  segunda,  ainda  que  se  falle  cie  cousas  passa- 
+das, não  se  tem  respeito  senão  ao  tempo  em  que  havião  de 
+ser,  e  não  ao  presente,  ou  pretérito,  ut,  se  Pedro  hontem  não 
+era  meu  senhor,  e  fez  alguma  cousa,  naõ  digo  eu  hoje: 
+Pedro  meu  senhor  fez  isto,  senão :  Pedro  meu  senhor  que  havia 
+de  ser,  porque,  quando  o  fez,  não  era  meu  senhor,  Pedro 
+xejaráma.  Meu  pai  que  morreo  disse  tal,  diz-se:  meu  pai 
+que  havia  cie  morrer  disse  tal,  porque,  quando  o  disse,  ainda 
+não  era  morto,  xerúbaomanoMeráma.  Da-me  anzoes,  simpli- 
+citer,  falla-se  pelo  presente,  eimeêngpindãyxébe.  Se  quero  pôr 
+o  possessivo  primeiro ,  por  força  hei  de  fallar  pelo  futuro,  por- 
+que ainda  não  são  meus,  ut  eimeêngxepindaráma,  da-me  meus 
+anzoes  que  hão  de  ser.  Pedro  oimeêngxepindaráma ,  Pedro 
+me  deu  meus  anzoes  que  haõ  de  ser,  ou  os  que  havião  de  ser 
+meus  anzoes. 
+
+Dos  Verbaes  amboéra. 
+
+Estes,  como  consta  de  sua  significação,  tem  parte  de 
+futuro  e  pretérito,  o  que  houvera  de  ser  e  não  foi,  donde 
+nasce  o  verbo  iramboêr ,  muito  usado,  ut  iramboerxeçô ,  não 
+houve  effeito  minha  ida ,  vel  xeçôramboéra ,  minha  ida  que  hou- 
+vera de  ser. 
+
+E  assim  sua  própria  formação  é  do  futuro,  acldito  pre- 
+térito, ut  tobaráma,  rosto  que  ha  de  ser,  mutato  ultimo  a 
+em  boéra,  fica  ramboéra,  ut  tobaramboéra.  Mas  para  mais  faci- 
+lidade tome-se  esta  regra. 
+
+
+48  Annotaçoes  na  Conjugação.     Cap.  VIL 
+
+Os  que  tem  accento  na  ultima,  addito  ramboéra,  ut  pò, 
+poramboéra;  teça,  teçaramboéra. 
+
+Os  que  o  tem  na  penúltima ,  addito  mboéra,  ut  oca, 
+ocamboéra. 
+
+Do  Verbo  Negativo. 
+
+•  0  verbo  negativo  se  faz  pondo  i  no  fim  do  affirmativo  e 
+ria,  vel  nda}  no  principio,  o  qual,  se  encontra  com  vogal, 
+perde  o  a, se  encontra  com  consoante,  fica  inteiro,  ut  na- 
+pejucái ,  naxeroríbi. 
+
+Nos  acabados  em  b  se  pode  deixar  de  pronunciar  o  b  ás 
+vezes,  ut  acendúb,  nacenãúi ,  e  no  affirmativo  também  com 
+a  regra  do  adverbio,  de  qua  infra,  e  ainda  em  alguns  se 
+usa  mais  elegantemente ,  ut  coái,  pro  coábi,  túi,  pro  tubi. 
+
+Também  se  podem  negar  os  verbos  com  eím  somente  in 
+fine,  ut  ajucaeim,  não  mato,  e  d'aqui  vem  que"  os  tempos 
+que  não  tem  articulo,  todos  se  negão  com  eim,  ut  jucaeíme, 
+jucaeíma,  e  com  a  regra  do  adverbio  jucaeími. 
+
+Mas  nos  tempos  que  tem  articulos  em  poucos  verbos 
+se  usa  esta  maneira  de  negação,  posto  que  os  verbos  não 
+tenhão  articulos  nos  quaes  ha  algum  uso  mais,  ut 
+
+xeporerobiâr ,  xeporerobiâr  eim,  naxeporerobiári ;  xetecoctiãb, 
+xetecocuabeim,  naxetecocuábi. 
+
+Pondo-lhe  ambas  as  negações,  scilicet  na  in  principio,  e  eími 
+in  fine,  é  muito  usado  e  elegante,  e  fazem  uma  affirma- 
+ção,  ut  aipotâr ,  naipotareími ,  não  deixo  de  querer,  i.  e.  quero, 
+e  estes  se  conjugão  conforme  ao  negativo,  como  é  claro, 
+n aipotareimixoéne,  eipotareimumê. 
+
+Mas  nos  tempos,  que  não  tem  articulos,  se  põem  na  in 
+principio,  e  rua™ ,  dissyllabo,  no  fim,  ut  futuro  negativo  de 
+aipotâr  é  ypotareíme,  porque  não  quer,  senão  quizer.  Mas 
+o  negativo  de  naipotareími  é  naipotareimeriia™ ,  vel  nipotar- 
+eimerua™ }  não  porque  não  queira,  nipotareimarua™ >  infini- 
+tivo ou  gerúndio,  não  não  querendo,  não  deixando  de  querer. 
+
+Com  estes  verbos  de  duas  negações  se  faz  um  modo  de 
+f aliar,  que  quer  dizer  faço,  ou  finjo  que  não,  addito  aúbi  in 
+fine,  ut  nalpotareimaúbt \,  faço  que  não  quero. 
+
+
+AnnotaçÕes  na  Conjugação.     Cap.  VII.  49 
+
+0  affirmativo  (Teste  se  faz  repetindo  o  verbo,  ut  açoa- 
+çoaúb,  finjo  que  vou,  araçoraçoaúb. 
+
+Eepetindo  duas  vezes  o  aúb,  significa  desejar,  ut  açoauaúb, 
+desejo  de  ir,  ainda  que  este  adverbio  cori  se  diz  utroque  modo, 
+ut  corkoriaúb ,  coriauaúb.  * 
+
+Não  tendo  mais  que  um  aúb,  significa  fracamente,  sem 
+effeito,  ut  açaiiçubaúb ,  amo-o  fracamente,  sem  effeito,  ou 
+sem  haver  de  fundir  nada,    etc.  usus  docebit. 
+
+Do  Verbo  Passivo. 
+
+Passivos  propriamente  são  os  dous  verbaes  de  ira  e  ml, 
+ut  in  conjugatione.  Também  se  põem  yè  entre  o  artigo  e 
+o  verbo ,  e  fica  neutro  propriamente  reciproco  em  si  mesmo, 
+ut  a/jucâ,  mato,  ayejucâ,  mato-me. 
+
+Também  podem  ter  significação  passiva,  saltem  naquelles 
+cuja  acção  se  não  pode  fazer  pela  pessoa  agente,  ut  aú,  eu 
+como,  ayeú,  eu  me  como.  Mas  á  finita  dirá  ayeú,  eu  sou 
+comida,  como  se  usa  na  terceira  pessoa,  ut  oyeú,  comeditur, 
+comestibilis  est. 
+
+acenclúb,  ouço;  da  campa  se  diz,  oyendúb ,  é  ouvida. 
+
+aimonhâng ,  faço ;  ayemonhâng ,  sou  feito ,  et  sic  de 
+caeteris. 
+
+Se  tem  ucâr  in  fine,  todos  podem  ter  significação  passiva, 
+ut  ayejucaucâr ,  faço-me  matar,  ou  deixo-me  matar,  sino  me 
+occidi.  Estes ,  como  são  neutros ,  se  podem  tornar  a  fazer 
+activos,  de  quo,  e  da  variação,  que  faz  em  alguns  ver- 
+bos, infra. 
+
+Do   Reciproco  Mutuo. 
+
+O  reciproco  mutuo  (ut  supra)  se  faz  posto  yò  em  lugar 
+de  yè,  ut  oroyojucd,  matamo-nos  invicem. 
+
+Os  verbos  por  yò  começados  não  o  soffrem,  salvo  se  se  usar 
+nos  tempos,  que  não  tem  articulo,  que  perdem  o  yò  natural 
+e  fica-lhes  por  reciproco,  ut  ayopói,  ego  cibo,  gerúndio  póya, 
+pode  dizer  oyopóya ,  se  invicem  cibando. 
+
+Também  se  usa  este  yò  absoluto  passivo  não  tendo 
+caso  ante  si,  ut  alnupa ' ,  açouto,  yonupa  ",  proprie  açou- 
+tar-se  mutuo.     Também   diz   ser   açoutado,    ou   açoutes,    ut 
+
+
+50  Da  Construcçao  dos  Verbos  Activos.     Cap.  VIII. 
+
+angaipábaoiporarâyomipa^ ,  os  máos  padecem  ser  açoutados,  ou 
+açoutes. 
+
+Do  Interrogativo. 
+
+Nenhuma  parte  da  oração  se  põem  sem  interrogação  ex- 
+pressa que  é  pè,  salvo  se  se  deixa,  porque  no  tom  da  falia 
+se  entende  que  perguntão.  O  verbo  pois  conjuga-se  com 
+ella  in  fine,  hoc  modo  ajucápe?  mato  eu?  erejucápe?  tu?  ajucá- 
+pene  ?  matarei  ?  Et  sic  in  reliquis  temporibus  que  soffrem  in- 
+terrogação. 
+
+Negativo :  najucáipe  ?  najucaixoépene  ?  não  mato  ?  não  ma- 
+tarei? najucaixómope?  vel  najucaixópewio  ?  não  matara? 
+
+Se  tem  algumas  partes   antes  do   verbo,  quer   seja  uma, 
+quer  muitas,  que  naõ  se  soffrem  na  construcçao  estarem  apar- 
+tadas, logo  com  ellas  se  põem  a  interrogação,  ut 
+xépeajucâ?  eu  mato? 
+xerúbapeoçô?  meu  pai  foi? 
+xerúbaçupepèereçô?  por  meu  pai  vas? 
+
+Nos  tempos  que  não  tem  artículos,  sempre  se  pospõem, 
+porque  necessariamente  ha  de  estar  o  nominativo,  ou  accusativo 
+immediato  ao  verbo  a  parte  ante,  ut 
+
+xeçóremepè?  xejucábope?  xejucaçárape? 
+
+E  por  esta  causa  quando  na  construcçao  se  perde  o  ar- 
+ticulo, se  ha  de  tornar  a  repetir  o  accusativo,  ut  yxépexejiíeâ? 
+ndépendejucâ?  amimmematão?  atitematão? 
+
+Soe-se  por  tè,  antes  do  pè,  que  significa  pois,  simpliciter, 
+ou  quasi  negando,  ut  abátepeoçô?  pois  quem  foi?  açótepeyxê? 
+como,  fui  eu?  quasi  dicat  não.  As  vezes  é  dubitativo,  ut 
+oçoruãtepeê?  foi,  ou  iria  por  ventura?  As  vezesa  dmirativo, 
+ut  oçóteperaeê?^  de  maneira  que  foi? 
+
+Da  Construcçao  dos  Verbos  Activos.    Cap.  VIII. 
+
+Sendo  a  terceira  pessoa  accusativo,  falla-se  direitamente 
+pelos  articulos  sem  nenhuma  mudança ,  ut  ajucá  Pedro,  mato 
+a  Pedro,  erejucã,  ojucâ,  et  sic  in  plurali  orojucâ,  yajacâ,  ojucâ, 
+sempre  Pedro  é  o  accusativo,  porque  não  se  perdem  os 
+articulos,    e  está  claro. 
+
+
+Da  Construcção  dos  Verbos  Activos.     Cap.  VIII.  51 
+
+Sendo  a  terceira  nominativo  e  accusativo,  ainda  que 
+pode  haver  alguma  amphibologia ,  com  tudo  pela  matéria 
+que  se  trata  commummente  fica  claro,  como  de  cousa  animata 
+com  inanimata ,  ou  de  maior  qualidade  com  menor,  ut :  Pedro 
+come  pão,  bebe,  planta,  derruba  arbores,  etc. ,  claro  está 
+que  Pedro  ha  de  ser  nominativo  cie  qualquer  maneira  que 
+se  ponha,  ut  Pedro  oúmiapê ,  Pedro  miapêoú ,  miapê  Pedro  ou, 
+oú  Pedro  miapê.  E  por  aqui  se  entenderá  o  mais.  Pedro 
+pirâoú,  Pedro  come  peixe.  Pedro  jaguáraojueâ ,  Pedro  matou 
+a  onça. 
+
+Quando  ha  igualdade,  entaõ  é  a  duvida,  como:  Pedro 
+matou  a  Ioanne,  Pedro  Ioanne  ojiicâ,  porque  ambos  podem  ser 
+nominativos  e  accusativos.  Mas  quando  na  pratica  não  se 
+declara  bem,  usa-se  dos  participios  ara,  ira,  como  dizendo: 
+Pedro  foi  o  matador,  Ioanne  foi  o  morto,  Pedro  yjucaçára 
+Ioanne  íjjucapíra. 
+
+Quando  as  cousas  de  menor  valia  são  nominativos,  usa-se 
+da  primeira  plural  yà,  ut  xerúbcdobajcírayaú,  os  contrários 
+comerão  meu  pai.  mbóya  Pedro  yaixuu ,  a  cobra  mordeo  a 
+Pedro.  Pedro  taírayainupa^ ,  seu  filho,  scilicet  de  Pedro, 
+açoutou  a  Pedro. 
+
+Ainda  que  também  se  pôde  usar  deste,  quando  o  nomi- 
+nativo é  de  maior  estima,  secundum  subjectam  materiam, 
+ut  morobixábamondáyainamlnoeiwâr ,  vel  onambwcucâr ,  o  juiz 
+mandou  desorelhar  o  ladrão. 
+
+Também  se  usa  d'esta  primeira  plural  por  terceira  im- 
+personaliter,  ut  yajucâ ,  matão ,  sem  ter  nominativo  ex- 
+presso. 
+
+Em  toda  a  mais  construcção,  sendo  qualquer  das  outras 
+pessoas  accusativo,  se  perde  o  articulo,  e  o  accusativo  se  ha 
+de  pôr  á  parte  ante  immediato  ao  verbo,  ut  xejucâ  Pedro. 
+Pedro  me  mata,  nãejucâ,  yjucâ)  wejucâ,  yandejucâ,  pejucâ, 
+yjucâ.  Sempre  a  primeira  e  segunda  pessoa  6  accusativo. 
+0  nominativo  ponha-se  ante,  vel  post,  ad  libitum,  porque  o 
+accusativo  já  fica  claro.  Porque  ha  de  estar  immediato  ao 
+verbo  á  parte  ante,  ou  repetido  duas  vezes,  se  alguma  outra 
+parte  se  interpõem,  ut 
+
+
+52  De  alguns  Verbos  em  que  ha  Amphibologia.     Cap.  IX. 
+
+xépexejucâ?  a  mim  me  matão? 
+ndecorindejucáne ,  a  ti  hoje  te  matarão. 
+
+Ou  repetido  o  pronome  relativo  se  for  na  terceira  pessoa, 
+ut  xe  Pedro  jucáreme ,  se  eu  matar  a  Pedro.  Pedro  xeyjucá- 
+reme,  o  mesmo,  porque  tem  o  y  relativo  repetido,  xe  Pedro 
+rauçúme,  porque  eu  amo  a  Pedro.  Pedro  xeçcmçúme,  idem, 
+repetido  o  ç  relativo. 
+
+Sendo   a  primeira   nominativo,    e   a  segunda  accusativo, 
+usa- se  dos  accusátivos  oro,  opô,  ut  supra. 
+xeorojucâ,  eu  te  mato. 
+xeopojucâ,  eu  vos  mato. 
+oreorojucâ,  oreopojucâ. 
+
+Sendo  a  segunda  nominativo,  e  a  primeira  accusativo, 
+accrescenta-se  no  fim  yepê,  no  singular,  peyepê,  no  plural,  ut 
+xejucayepê,  mata-me  tu,  xejucapeyepê ,  matai-me  vos  outros, 
+orejucayepê ,  orejucapeyepê.  E  ainda  que  se  não  ponha  ex- 
+presso o  nominativo  da  primeira,  nem  segunda,  fica  claro, 
+porque  oro,  opô ,  yepê,  peyepê  não  podem  servir  em  outra 
+construcção. 
+
+A  segunda  plural  com  a  terceira  utriusque  numeri  fazem 
+a  oração  ambigua,  porque  pè  é  articulo  da  segunda  plural, 
+e  é  também  accusativo.  do  pronome,  e  assim  ambas  podem 
+ser  nominativo  e  accusativo,  ut  pejucâ  Pedro,  vos  matais  a 
+Pedro,  e  Pedro  mata  a  vos,  mas  a  matéria  que  se  trata,  e 
+o  tom  da  falia  ensinará  isto  com  o  uso. 
+
+
+De  algumas  Maneiras  de  Verbos  em  que  esta  Amphibologia 
+se  tira.     Cap.   IX. 
+
+Nos  verbos  começados  por  c  com  zeura,  V ,  nò,  ix,  i,  yò 
+não  ha  duvida  alguma  (entende-se  começar  os  verbos  por  estas 
+letras ,  não  fazendo  caso  dos  artículos)  porque  se  não  mudão 
+as  letras,  sempre  a  segunda  é  articulo,  e,  per  consequens, 
+nominativo,  ut  acepiâc,  vejo,  pecepiâc  Pedro ,  vedes  a  Pedro, 
+e  se  as  mudão,  a  segunda  é  pronome,  e,  per  consequens, 
+accusativo,  ut  perepkic  Pedro,  Pedro  vos  vê. 
+
+
+De  alguns  Verbos  em  que  ha  Amphibologia.     Cap.  IX.  53 
+
+Dos  começados  por  c  com  Zeura. 
+
+Os  verbos  activos  começados  por  c  com  zeura  sempre 
+mudão  o  ç  em  r.  onde  quer  que  não  houver  articulo,  tendo 
+o  accusativo  expresso  immediato  ao  verbo ,  ut  acepiâc, 
+xercpiâc. 
+
+Xão  o  tendo  expresso,  fica  o  ç  por  relativo,  como  se 
+disse  dos  nomes  atraz,  ut  cepiácme,  se  o  vir,  o  qual  relativo 
+nunca  se  aparta  do  verbo,  senão  estiver  o  accusativo  im- 
+mediato, ainda  que  expresso,  ut  Pedro  xeceplácme,  ut  supra, 
+se  eu  vir  a  Pedro. 
+
+Onde  quer  que  estes  verbos  tiverem  i  vel  o  antes  do  r. 
+não  havendo  articulo  (como  dito  é),  perde  o  ç,  ut  miepiáça, 
+oroepiâc,  oepiácme ,  oyoepiãe,  aporoepiâc,  e  feito  passivo  ayeepiâc. 
+e  interposto  o  accusativo  atobâepiâc. 
+
+No  verbal  em  ira  sempre  guarda  o  ç,  e  serve  em  todas 
+as  pessoas,  ut  cepiacipíraixê ,  eu  sou  o  visto,  cepiacipíraendê \ 
+tu  es  o  visto. 
+
+Dos  Neutros  que  tem  ç. 
+
+Os  neutros  eme  não  tem  artículos ,  por  c  com  zeura  come- 
+çados, tendo  o  nominativo  expresso  immediato  ao  verbo, 
+fazem  a  mesma  mudança,  que  os  activos  com  o  accusativo, 
+ut  çor ih,  alegra-se,  xeroríb,  nderorib.  Tendo  o  antes  do  ç, 
+perdem  o  ç,  ut  ooríme,  ooríba,  vel  ogoríme,  ut  supra  de  g,  e 
+feitos  activos   amooríb,  árooríb. 
+
+Na  terceira  pessoa  nos  tempos  que  podem  ter  artículos, 
+sempre  guardão  o  ç,  ainda  que  tenhão  o  nominativo  expresso, 
+ut  Pedro  çoribj  Pedro  se  alegra,  salvo  com  a  regra  do  ad- 
+verbio, ut  infra,  e  ainda  nos  tempos  que  não  tem  articulo, 
+senão  está  o  nominativo  immediato  ao  verbo,  ut  supra  de 
+accusativo,  ut  Pedro  coriçoríme. 
+
+Os  neutros  que  tem  artículos,  sempre  guardão  o  ç,  quer 
+tenhão  nominativo  expresso,  quer  não,  ut  acêm}  recrute,  se 
+eu  sair,  cerne,  saindo,  quando  sairem,  cévna,  sahir. 
+
+Precedendo  i,  muda-se  em  x,  ut  yxéme,  yxéma,  e  no  gerún- 
+dio uixéma. 
+
+Repete-se  o  i>  como  se  disse  do  ç,  quando  o  nominativo 
+
+
+54  De  alguns  Verbos  em  que  ha  Amphibologia.     Cap.  IX. 
+
+não   está  immediato   ao  verbo,    ut    corí   Pedro   cerne;    Pedro 
+coriyxéme. 
+
+Dos  começados  por  r,   nò. 
+
+Os  verbos  começados  por  r,  nò  sempre  accrescentão  re,  onde 
+quer  que  não  houver  articulo,  tendo  o  accusativo  expresso,  ut 
+araçô ,  xereraçô. 
+
+Não  tendo  •  o  accusativo  expresso  immediato  ao  verbo, 
+toma  ce  por  re,  e  no  verbal  em  ira,  o  qual  serve  sempre 
+de  relativo,  como  se  disse  nos  começados  por  ç,  ut  ceraçóreme, 
+ceraçô ,  ceraçóbo,  ceraçopíra. 
+
+Onde  quer  que  tiver  i,  vel  o,  quer  seja  articulo,  quer  não, 
+não  se  accrescenta  mais  que  e,  ut  mieraçô;  araçô,  ereraçô,  ter- 
+ceira oeraçô,  vel  ogoeraçô,  ut  supra  g ;  or oeraçô,  opoeraçô;  oeraçó- 
+reme;  oy  oeraçô;  apor  oeraçô.  Na  passiva  ayeeraçô,  interposito 
+accusativo  ambaeeraçô ,  etc. 
+
+Dos  começados  por  ix. 
+
+Os  começados  por  ix  mudão-no  em  c  com  zeura,  onde  quer 
+que  se  perder  o  articulo,  tendo  o  accusativo  expresso  immediato 
+ao  verbo,  ut  aixuú ,  xeçiiú ,  ndeçuú ,  e  onde  quer  que  tiver  o 
+antes,  não  sendo  articulo,  ut  oroçuú,  opoçuú,  oçuúreme,  oyoçuú, 
+interposto  o  accusativo,  ut  amòaeçuú,  passiva  ayeçiiú.  Em 
+todo  o  mais  sempre  guarda  ix,  e  o  i  é  relativo.  No  verbal 
+mi  tem  x,  vel  nd,  ut  supra,  mixuú,  minditú. 
+
+Dos  começados   por  i,  yò. 
+
+Os  nomes  começados  por  i,  yò  sempre  o  perdem,  onde  se 
+perder  o  articulo,  tendo  accusativo  expresso  immediato  ao 
+verbo,  ut  ayottm,  xetim ;  alcudb,  xecuâb. 
+
+Item  na  passiva,  absolutos,  reciprocos,  e  interposto  o  ac- 
+cusativo, ut  ayecudb,  oyocuâb;  ayetlm,  aporotím,  ambaetim,  et  in 
+tertia  persona  cum  articulo  se  perde  o  yò  eleganter,  ayotim, 
+ereyotím,  oyottm,  vel  otím;  yò,  nliò  idem,  ut  supra. 
+
+Excipe  nos  de  i,  airumô,  airaro*,  aitaro^ ,  que  nunca  per- 
+dem o  %,  nem  accrescentão  outro  por  relativo,  ut  xeirumô;  xei- 
+raro^,  yrarôneme.  aitaro  '  ,  ainda  que  é  activo,  se  compõem 
+com  mò,  e  significa  o  mesmo  ut  amo/taro'. 
+
+
+De  alguns  Verbos  em  que  ha  Amphibologia.     Cap.  IX.  55 
+
+Tirando  os  de  c  com  zeura  r,  no,  ut  supra,  em  todos  os 
+mais  verbos,  de  qualquer  sorte  que  sejão,  serve  i  de  relativo, 
+o  qual  é  nominativo  nos  neutros,  e  accusativo  nos  activos, 
+e  nunca  se  aparta  do  verbo,  senão  estiver  o  accusativo 
+expresso  immediato  ao  verbo,  ut  supra. 
+
+Da  Regra  do  Adverbio. 
+
+Este  pronome  relativo,  sive  sit  nominativo,  sive  accusa- 
+tivo, nunca  se  exprime  nos  tempos  que  tem  articulos,  por- 
+que Telles  é  entendido,  ut  oco,  elle  vai,  oimondô ,  elle  o 
+manda,  arecô,  eu  o  tenho,  ererecô,  tu  o  tens. 
+
+Mas  tendo  adverbio,  preposição,  gerúndio,  supino,  ou  alguma 
+oração  antes,  á  que  ha  de  responder  outra,  se  usa  cVelle 
+fazendo  no  principio  dos  verbos  sobreditos  de  ç,  r,  no,  ix,  i, 
+yà  as  mudanças  de  letras  declaradas;  porque  n'este  modo  de 
+fallar  sempre  se  perde  o  articulo,  e  no  cabo  dos  verbos,  de 
+qualquer  sorte  que  sejão,  acabados  em  vogal  com  accento 
+na  ultima,  additur  u,  vel  o,  e  nos  acabados  em  consoante  i, 
+ut  aço,  eu  vou,  cor  orno  xecóu,  logo  vou,  ore,  yande,  Pedro  çóu, 
+yxóu;  acanhem,  coromôxecanhémi,  ore,  yande,  Pedro;  ajucâ,  coro- 
+môxendejueáu,  cori  Pedro  orejucáo,  coríyjucáo;  acepiâc,  coromô- 
+cepiáci,  xerepiáci,  etc. 
+
+Sendo  a  primeira  nominativo,  ha-se  de  pôr  expressa,  ut 
+corixeçóu,  oreçóu,  porque  como  a  pessoa  do  verbo  é  propria- 
+mente terceira,  d'ella  se  entenderá  somente. 
+
+Não  se  exprimindo  a  primeira  pessoa,  falla-se  regularmente 
+pelos   articulos,  ut  coromôaçô,  oroço,  yaçô. 
+
+Sendo  a  segunda  nominativo,  não  se  faz  esta  mudança 
+do  adverbio,  mas  sempre  se  falia  direitamente  pelos  articu- 
+los, ut  coriereçô,  hoje  vas,  peço,  ides. 
+
+Se  o  nominativo  da  terceira  pessoa  se  põem  expresso 
+antes  do  adverbio,  melhor  se  usa  dos  articulos,  ut  abápe- 
+oieíoçô? 
+
+Nos  acabados  em  vogal  com  accento  na  penúltima ,  nada 
+se  põem  no  cabo,  ut  acái,  coromôxecái;  coromôymongaráu. 
+
+No  negativo  se  accrescenta  eími  depois  da  ultima  letra  do 
+verbo,  ou  por  melhor  dizer  usa-se   da   negação  eim,   e  como 
+
+
+56  Das  Preposições.     Cap.  X. 
+
+se  acaba  em  consoante,  aclditur  i  in  fine,  nt  ajucâ,  ajucaeím, 
+coríxejucaeími. 
+
+Yaria-se  pelos  ontros  tempos  conforme  a  conjugação  affír- 
+mativa  com  nè,  mct,  mo,  ut  jucáune,  jucauma\  jucáumo,  jucaeí- 
+mine,  jucaeimima^,  jucaeímimo. 
+
+Os  verbos  que  não  tem  artículos,  fazem  no  fim  amo,  con- 
+forme a  formação  do  seu  gerúndio,  e  eímamo  no  negativo,  ut 
+xecatú,  coromôxecatúramo,  xecatueímamo ;  xerorib,  coromôxerorí- 
+bamo,  xeroribeímamo. 
+
+Excipe  ceoa \  que  faz  como  os  que  tem  articulos,  ut  ceo^, 
+morre,  coromôcedu,  xeréòu. 
+
+Da  Construcção  dos  Neutros. 
+
+A  construcção  dos  neutros  é  ao  tom  dos  advérbios  e 
+preposições  em  todas  as  pessoas,  ut  anheêng  Pedro  çupê,  loquor 
+Petro,  ajúrócaçui,  venho  de  casa,  açôócupe,  vou  á  casa,  e  por 
+isso  se  porão  logo  diffusamente ,  porque  n'ellas  está  muita 
+parte  do  bom  d1  esta  lingua. 
+
+Das  Preposições.    Cap.  X. 
+
+As   preposições   são  posposiçÕes,    porque   sempre   se   pos- 
+põem aos  nomes,  sunt  hae  fere 
+mo,  in. 
+
+pè,  in,  ad,  a,  com  dativo. 
+bò ,  in,  per. 
+
+çupê,  a,   com  dativo,  por.   )  -^  ,       .  ~  ,~ 
+
+*  ■  ■  '  r       /  Estes  três   nao  mudao  o 
+
+çui,  de,  ex,  praeter. 
+
+çocê,  supra,  super. 
+
+tobaquê,  çobaquê,  coram. 
+
+tenondê,  cenondê,  ante,  de  tempore. 
+
+çupi,  per,  de  loco. 
+
+cotí,  versus. 
+
+cecê,  ri,  com,  propter,  pro,  in,  a. 
+
+porupt,  ao  longo. 
+
+pocê,  com,  n'um  mesmo  leito. 
+
+pupê,  com,  instrumental,  in,  intra,  pondo-lhe  i  relativo 
+
+
+ç  em  r. 
+
+
+Das  Preposições.     Cap.  X.  57 
+
+alem  de  sua  própria  significação,  quer  também  dizer:  junto 
+com  isto  foi  tal  e  tal,  como  dizer:  dentro  d'isto  que 
+se  trata. 
+
+Também  significa  com,  cVesta  maneira  aârnãepupê,  em- 
+barco-me  comtigo,  i.  e.  em  tua  embarcação,  com  caso  da  pessoa, 
+porque,  sendo  da  mesma  embarcação,  quer  dizer  in,  ut 
+aãrndeigárapupê ,  embarco-me  em  tua  canoa,  aârnãepupê,  caio 
+em  ti,  i.  e.  em  teus  costumes. 
+
+Item  juntando    umas   cousas   com    outras,    ut  '  araçônãe- 
+mbaêxembaêpupê ,  levo  tuas  cousas  com  as  minhas,  vel  entre  as 
+minhas,  e  assim  também  significa  inter. 
+pabe^,  com,  de  companhia. 
+ndl,  idem. 
+
+yà,  cum  suis  compositis  yabê,  yabenhê,  yacatâ,  yacatutenliê, 
+secundum,  igualmente. 
+
+tatê}  tatenliê,  esta  tem  i  por  relativo,  significa  aliter,  ut 
+aimeêngmbaêxerubatatenhê,  dei  minhas  cousas  alii  quam  patri 
+meo.   guirâtatêuúbaçáu,  a  frecha  foi  afastada  do  pássaro. 
+
+i,  in:  esta  serve  para  partes  de  sitio,  como  debaixo, 
+deriba,  ao  longo,  e  algumas  do  corpo,  como  no  pescoço,  na 
+cerviz. 
+
+Os  que  tem  accento  na  ultima,  com  ella  ficão  inteiros, 
+e  nos  em  que  se  usa,  sunt  haec  fere 
+
+cuái,   na  cintura,   amíi,   vel  ambíi.  na  ilharga,  como  tra- 
+zendo alguma  cousa  debaixo  do  braço,  ou  quando  está   uma 
+cousa  junto  de  outra,  como  casa,   villa,    etc. ,   onde  amíióca, 
+amíinddba }  casa  ou  villa. 
+atoai }  in  cervice. 
+pitai,  in  calcaneo. 
+
+anhãi,  na  ponta,  ut  apíanhãi,   no   cabo  ou  punho  da 
+rede   uúbaemhãi,  no  pé  da  frecha. 
+
+Os  que  tem  accento  na  penúltima,  perdem  a  ultima 
+letra,  ut 
+
+ujiíra,  pescoço,     ajuri,  no  pescoço. 
+< in  ira,  pars  inferior,     guíri,  infra. 
+ára,  pars  superior,     ári,  em  riba. 
+pira,  pars  próxima,     piri,  proxime. 
+ibíra,  pars  ao  longo,     ibíri,  ao  longo. 
+
+
+58  Das  Preposições.     Cap.  X. 
+
+taquipoéra,  pars  posterior,     taquipoéri,  post. 
+apíra,  culmen,     apíri,  in  culmine. 
+Também  quer  dizer  o  alto  da   cerviz,  e  estar  uma  cousa 
+traz  outra,  como  nas  ancas  de  um  cavallo,  numa  jangada,  um 
+dia  traz  de  outro. 
+
+apitéra,  vertex,  vel  médium,    apitéri,  in  vértice. 
+pitéra,  médium,  pitéri,  in  médio. 
+As  que  tem  i  antes  do  ultimo  a,  basta-lhes  o  i  que  já  tem, 
+dempto  a,  ut 
+
+çobáya,  a  banda  d1  alem,  çobáy. 
+cecéya,  a  fronteira,     cecéy, 
+acéya,  as  costas,     acéy,  ás  costas. 
+guíra  tem  guíri  e  guíripe,  mas  esta  significa  lugar,  ut  itâ- 
+guíripe,  debaixo  de  pedra. 
+
+guíri  significa  menos,  comparative,  abaixo,  ut  xeguíri, 
+abaixo  de  mim,  mais  pequeno  que  eu. 
+
+apíra,  apitéra,  pitéra ,  taquipoéra  também  recebem  pè,  ut 
+apíripe,  apitéripe,  xeraquipoéripe. 
+
+cuái,  atoai,  pitai  também  recebem  pè,  cuápe ,  atoápe,  pitápe. 
+Mas  estes  dous  últimos  não  somente  querem  dizer  em  de  lugar, 
+mas  também  de  tempo,  ut  xetoáitúri,  veio  na  minha  cerviz,  i.  e. 
+de  traz  de  mim,  como  dizemos  nas  minhas  costas,  xepitáitúri,  no 
+meu  calcanhar  veio,  i.  e.  detraz  de  mim,  e  addito  oè,  quer  dizer 
+logo  detraz,  ut  xeatoáibè,  xepitáibè.  aêibê,  logo  n^sse  ponto  fica, 
+ibê,  por  preposição  de  aê,  que  é  pronome,  ipso,  vel  eo. 
+
+Annotações  sobre  as  Preposições. 
+
+^f   mo. 
+
+mo  significa  in,  n'este  modo  de  f aliar,  quando  dizemos :  sum 
+tibi  in  patrem,  aicônderúbamo ;  aicôabáramo,  sum  in  hominem, 
+i.  e.  sum  homo,  que  em  Portuguez  soa  por,  ut  tenho-te  por  filho, 
+por  pai,  orogoerecôxeraíramo,  xerúbamo. 
+
+Nos  nomes  que  tem  accento  na  penúltima,  não  se  põem 
+mais  que  mo,  ut  tuba,  túbamo. 
+
+Nos  que  o  tem  na  ultima,  ramo,  ut  aba,  abar  amo;  lembre-se  da 
+regra  de  m,  til,  acima  pag.  4. 
+
+Estes  nomes,  como  tem  em  si  preposição,  servem  para  a 
+
+
+Da*  Preposições.     Gap:  X.  50 
+
+regra  do  adverbio,  com  o  qual,  e  em  todos  os  tempos  que  Dão 
+tem  articulo,  sempre  se  prepoem,  ut  nerúbamoxerecóu ,  sum 
+tibi  iu  patrem.  ogúbamoxererecóreme,  por  seu  pai  me  tenho. 
+
+Xos  tempos  que  tem  articulo,  ainda  que  opercão  na  con- 
+strucçâo,  poem-se  indifferenter,  ut  aicôabáramo,  abáramoaicô. 
+orogoerecôxerúbamo,  xerúbamoorogoerecô. 
+
+§  l)è- 
+
+pè  com  nomes  em  ba,  com  accento  na  penúltima,  faz 
+perder  toda  a  ultima  syllaba,  ut  taba  ,  alclea  ,  tape  ,  na  aldeã. 
+
+Todos  os  mais  que  tem  accento  na  penúltima,  mudão  a 
+ultima  vogal  em  i  áspero,  ut  oca,  ócipe,  vel  ocupe,  ut  supra. 
+
+Os  acabados  em  ia  perdem  somente  o  ultimo  a,  ut  ocáya. 
+ocáype. 
+
+Os  acabados  em  ma  mudão  somente  o  a  in  e,  ut  tetáma, 
+tetáme. 
+
+Os  que  tem  accento  na  ultima ,  tem  o  pè  inteiro  sem  mu- 
+dança alguma,  ut  cò,  cope;  itâ,  itápe.  Recorra-se  em  todas  estas 
+á  regra  cie  m,  til,  supra. 
+
+^f  pè  também  significa  a  cie  dativo ,  como  em  portuguez  a 
+fulano,  ut  ainieêngxerúbape,  clei-o  a  meu  pai. 
+
+Também  significa  por,  ut  aeôxerúljape.  vou  por  meu  pai,  i.  e. 
+a  trazer  meu  pai. 
+
+E  n* estas  cluas  significações  nenhuma  mudança  faz  cias  so- 
+breditas, sempre  ficão  inteiros. 
+
+f  hò- 
+
+bò  é  o  mesmo  que  pè,  mas  nunca  se  muda  o  b  em  outra 
+letra.  Item  é  sempre  plural,  ut  cò,  roça,  cope,  na  roça,  cóbo, 
+nas  roças,  ou  pelas  roças. 
+
+Nos  verbaes  em  aba  indifferenter  se  diz  de  ambos  os  nú- 
+meros, ui  xetecocuapába  .  xetecocuapápe,  xetecocuapábo. 
+
+ára.  superfície,  melhor  diz  áribo  que  áripe,  em  riba,  ainda 
+que  seja  singular,  itâáribo,  em  riba  da  pedra;  cupê,  costas,  i.  e. 
+quod  est  a  tergo,  diz  xecupépe,  e  xecupébo,  mas  xecupépe  é 
+como  num  só  lugar  nas  minhas  costas,  mas  cupébo,  em  diversas 
+partes,  como  quando  me  infamão  em  diversas  partes  e  lugares, 
+.a  i  upéboxemombeúu. 
+
+
+60  Das  Preposições.     Cap.  X. 
+
+ara,  dia,  áribo,  no  dia,  ou  de  dia,  ou  todo  o  dia,  e  não 
+áripe. 
+
+putúna,  noite,  putúnime,  de  noite ,  uma  vez,  não  mais, 
+putúnibo ,  toda  a  noite,  ou  pelas  noites,  e  assim  são  plu- 
+rales. 
+
+guíra,  pars  inferior,  xepoguíripe,  debaixo  de  minha  mão, 
+como  debaixo  de  uma  parte  d^lla  somente,  mas  xepoguíribo, 
+debaixo  de  minha  mão  em  muitas  partes  d^lla,  ou  em  meu 
+poder,  e  assim  d'esta  maneira  o  bò  sempre  é  plural,  idem 
+de  aliis,  ut  pitéripe ,  pitéribo ,  etc. 
+
+Nos  nomes  faz-se  a  mudança  que  com  pè,  ut  oca,  ócibo ; 
+ocáya ,  ocáibo. 
+
+bò,  de  sitio. 
+
+Este  bò  também  significa  a  maneira  de  sitio,  ou  moto 
+de  corpo,  e  então  ha  de  ter  o  no  principio  do  nome,  e  serve 
+a  todas  as  pessoas,  ainda  que  o  é  somente  terceira,  ut 
+dictum  est  de  oyô  reciproco,  ut  pneu,  longo,  opucúbotábaréni , 
+a  aldeã,  ou  villa  está  assentada  ao  comprido,  opuciibotába- 
+amoin,  eu  assento  a  villa  ao  comprido. 
+
+agoatâopôbo,  ando  com  as  mãos  de  gatinhas. 
+
+eregoatâ,  ogoatâ,  etc. 
+
+ajúra,  pescoço,  oajúribo,  pelo  pescoço,  ut  aimondêboajúribo, 
+meto-o  pelo  pescoço,  xemondêboajuribo,  mete-me  pelo  pescoço. 
+ndemondêboajúribo,  mete-te. 
+
+f  jwM 
+
+Esta  significa  a  de  dativo,  e  para,  e  por.  aimeêng  Pedro 
+çupê,  do  Petro,  a  Pedro,  ar  eco  Pedro  çupê,  tenho-o  para  Pedro. 
+aço  Pedro  çupê,  vou  por  Pedro,  i.  e.  a  traze-lo. 
+
+f  Çf*i. 
+
+Esta  significa  de,  extra,  praeter,  vel  sine,  prae,  com- 
+parativo, ut  acêmtábaçui,  exeo  ab  urbe,  vel  extra  urbem. 
+ambaeúndeçui ,  comedo  sine,  vel  praeter  te,  i.  e.  eu  como,  e 
+tu  não. 
+
+Para  comparativo  commummente  lhe  põem  etê,  que  quer 
+dizer    fino,    verdadeiro,   natural,   ut   xecatuetêndeçui ,  eu  sou 
+
+
+Das  Preposições.     Cap.  X. 1  61 
+
+bom  prae  te ,  mais  que  tu ,  e  estes  são  os  comparativos  cl' esta 
+lingua,  ut  aicuabetêndeçiii,  sei  mais  que  tu. 
+
+Junto  com  infinitivo  significa  porque  não ,  para  que 
+não,  ut  xejucâçui,  porque,  vel  para  que  me  não  matem. 
+
+Não  se  usa  d'elle,  onde  se  significa  matéria,  como:  faço 
+isto  de  pão,  de  pedra,  não  se  diz  ybirâçui,  itâçui,  mas  suppre 
+isto  a  preposição  mò,  ut  aimonliângitâpindáramo ,  faço  ferro 
+em  anzol,  i.  e.  que  seja  anzol,  i.  e.  faço  anzol  de  ferro. 
+
+f  Ç°cê- 
+Esta  significa  lugar  e  excesso,  ut  itâçocê,  lapidem  super, 
+vel  plus  quam  lápis,  xeçocê,  em  riba  de  mim,  vel  mais  que 
+eu,  e  assim  também  serve  de  comparativo. 
+
+f   Çupt- 
+
+Esta  significa  per,  de  loco,  ut  ibirupi,  per  terram.  Item 
+significa  conforme,  ut  xerúbarapi,  conforme  a  meu  pai,  ou 
+in  via  andando,  ou  in  moribus,  factis,  etc.  árarupi ,  con- 
+forme ao  dia,  i.  e.  o  dia  nos  ensinará,  pelos  dias,  i.  e.  cada 
+dia.     De  matrimonio  aicôcunliãrupi ,   caso  com  tal  mulher. 
+
+f  Apud  Carijós  também  quer  dizer  com  de  companhia, 
+açônderupi,  vou  comtigo. 
+
+Accrescentando-lhe  bè  quer  dizer  logo  em  continente,  xerú- 
+rarupibè,  logo  por  minha  vinda,  i.  e.  logo  em  eu  vindo. 
+
+^[  porupi. 
+
+Esta  quer  accusativo  de  pessoa  por  causa  do  povo,  ut 
+equêxeporupi,  dorme  ao  longo  de  mim.  eyotuleqiieçábaxeporupi, 
+faze  tua  cama  ao  longo  de  mim. 
+
+0  mesmo  é  pocê,  sempre  quer  o  caso  de  pessoa  dos  que 
+jazem  n'uma  mesma  cama,  ut  octpocêpitángarúi ,  com  sua 
+mãi  jaz  a  criança. 
+
+0\\  pabê,  ncli. 
+
+Para  estas  duas  o  verbo  ha  de  ser  plural:  significão  com- 
+panhia, com,  ut  oroçô  Pedro pábe1*,  Pedro  adi,  vou  com  Pedro, 
+porque  elle  também  vai. 
+
+
+62  Das  Preposições.     Cap.  X. 
+
+Para  usar  do  verbo  in  singulari  usa-se  d1  este  nome  iru™, 
+que  significa  socius,  com  a  preposição  mo,  ut  aço  Pedro  irú- 
+namo ,  vado  in  socium  Petri,  i.  e.  com  Pedro,  em  companhia  do 
+mesmo  Pedro. 
+
+^[    cecê,  ri. 
+
+D 'es  tas  se  usa  conforme  ás  significações  dos  verbos  com  que 
+se  ajuntão,  ut 
+
+açôcecê,  vou  por  amor  d'elle,  ou  por  elle,  i.  e.  a  traze-lo. 
+
+atupãmonguetânderecê ,  oro  Deum  pro  te. 
+
+ayerur  enderece ,  vel  peto  pro  te ,  vel ,  o  mais  usado,  peço 
+a  outrem  a  ti  mesmo,  que  te  me  dem,  porque  ayeritrê  é 
+verbo  neutro,  ut  ayerurêaóbarecê  Pedro  çiipê,  peço  roupa  a 
+Pedro. 
+
+akôcecê,  ando  com  ella,    de  copula  dicitur,  honestissime. 
+
+aicôcecê,  tenho  pendenças,  trabalhos,  etc,  com  elle. 
+
+aicôtecocatúrecê,  ando  pelo  costume  bom ,  i.  e.  sou  bom,  ou 
+trabalho  por  isso,  e  assim,  com  este  verbo  aicô ,  se  applica 
+a  tudo. 
+
+ayecôccecê,  encosto-me  a  elle,  ou  n'elle. 
+
+ayeptccecê,  vingo-me  d' elle. 
+
+aiticnheéngaeeeê ,  deito  palavras  n'elle,  ou  contra  elle,  etc. 
+usus  docebit. 
+
+Também  serve  de  com,  de  companhia,  mas  o  verbo  ha 
+de  ser  plural,  ut  eecêoroçô ,  vou  com  elle,  porque  elle  também 
+vai.  açauçúb  Pedro  taírarecê,  amo  a  Pedro  com  seu  filho,  i.  e. 
+também  a  seu  filho,  vel  cecébè,  que  é  melhor:  o  verbo  no 
+singular,  porque  Pedro  não  faz  nada  n'esta  oração.  O  mesmo 
+é  ri  que  cecê. 
+
+Não  ha  preposição  que  signifique  vice,  mas  usa-se  d'este 
+nome  cecobiára,  que  quer  dizer  troco,  vices  tenens,  com  a 
+preposição  mo ,  ut  açônderecobiáramo,  vado  pro  te,  i.  e.  vice  tui. 
+
+E  d'este  nome  çoipíra,  que  significa  o  que  fica  em  ausên- 
+cia de  outrem,  ut  aicônderoipíramo >  fico  em  teu  lugar. 
+
+eimebê,   yanondê,  rirê. 
+
+Estas  três  quer  lhes  chamemos  advérbios,  que  significão 
+antequam,   postquam,    quer  preposições,   ante,   post,   pouco 
+
+
+Das  Preposições.     Cap.  X.  63 
+
+vai  n'isso,  porque,  corno  o  infinitivo  é  propriamente  o  nome 
+significans  actionem  verbi,  de  elle  se  usa,  onde  nos  metemos  no 
+portuguez  que,  ut  supra,  ut:  quero  que  morras,  quero  teu 
+morrer ,  ou  tua  morte.  Assim :  antes  que  morras ,  depois  que 
+morreste,  ou  morreres,  o  mesmo  é:  antes  ou  depois  de  teu 
+morrer,  xeredeimeM ,  xeréôyanondê ,  ante  meum  mori,  vel  mor- 
+tem,  vel  antequam  moriar,  morrer,  etc.  E  mais  claro  fica 
+o  uso  cVellas  chamando-lhes  preposições,  porque  não  tem  mais 
+que  ir  logo  ao   infinitivo. 
+
+Sua  construcçao  pois  é  juntar-se  com  os  infinitivos  so- 
+mente estas  duas  eimeM,  yanondê.  Com  os  infinitivos  que 
+tem  accento  na  ultima,  põem- se  inteiras,  ut  çòeimebê)  çòya- 
+nondê;  jucâeimebê ,  jucâyanondê. 
+
+Os  que  tem  accento  na  penúltima,  perdem  a  ultima  vo- 
+gal, ut  çauçúba,  çauçúheimébê,  çauçúbianondê.  Differem  estas 
+duas  preposições  n^sto,  que  eimeM  quer  dizer :  antes  de  se  fazer 
+alguma  cousa,  quer  se  haja  de  fazer,  quer  não,  ut  xeçôeimébê, 
+antes  de  eu  ir,  quer  va,  quer  não.  yanondê,  havendo-se  de 
+fazer  necessariamente,  ut  xeçôyanondê,  antes  de  eu  ir,  havendo 
+com  ef feito  cie  ir. 
+
+Esta  maneira  de  fallar  é  mui  usada  e  elegante  em  toda 
+a  matéria,  significando  não  somente  o  effeito,  ut  dictum  est, 
+mas  também  a  causa  e  effeito  juntamente ,  ut  xeangaturâm- 
+ybácupexeçôyanondê,  fui  bom  antes  de  ir  ao  ceo,  i.  e.  que  minha 
+bondade  foi  causa  de  ir  ao  ceo  com  effeito.  Pedro  yangaipâboi- 
+nupãyanonãê,  Pedro  foi  máo  antes  de  o  açoutarem,  i.  e.  sua 
+ruindade  foi  causa  de  o  açoutarem. 
+
+Na  mesma  significação  se  usa  da  preposição  tenondê,  ao 
+menos  quanto  ao  eífeito,  mas  esta  junta-se  com  todos  os  no- 
+mes, ut  supra,  ut  oçôxerenondê ,  foi  antes  de  mim,  havendo 
+eu  de  ir,  ou  indo  já  por  caminho,  como  que  levava  recado  de 
+minha  ida;  donde  vem  o  nome  çenotára,  que  significa,  ou  o 
+mensageiro  que  vai  dar  novas  diante,  ou  alguma  cousa  que 
+se  apparelha  para  o  que  vai,  ut  Pedro  xefenotára,  Pedro  meu 
+mensageiro  que  vai  diante,  ou  irmão  mais  velho  que  me 
+precedeo  na  idade,  cãoixerenotára,  vinho  feito  paru  meu  rece- 
+bimento. 
+
+Não  se  havendo  de  effectuar  a  ida,  não  usão  d' esta  preposição 
+
+
+64  De  Sum,  Es,  Fui.     Cap.  XI. 
+
+tenonclê,  mas  do  adverbio  ranliê,  que  quer  dizer  prius,  ut 
+Pedro  ranhêoçô ,  Pedro  foi  primeiro,  quer  depois  outro  fosse, 
+quer  não. 
+
+f  As  preposições,  quando  se  põem  absolute  sem  caso,  ser- 
+vem de  advérbios. 
+
+rirê. 
+
+Esta  poem-se  inteira  com  os  que  tem  accento  na  ultima, 
+ut  çòrirê,  depois  de  ir.    Também  diz  còrè,  çòroirê. 
+
+Nos  que  tem  accento  na  penúltima ,  perde-se  o  r  da  prepo- 
+sição, e  a  ultima  letra  do  infinitivo,  ut  céma,  cèmirê,  também 
+diz  cèmiroirê. 
+
+Nos  acabados  em  ia  perde-se  a  ultima  letra  do  infinitivo,  e 
+poem-se  rè  somente,  caia,  eáirè. 
+
+Nos  acabados  em  u  com  accento  na  penúltima  additur  so- 
+lum  rè,  ut  xeéu,  xeéurè. 
+
+Também  bè,  de  que  se  disse  acima,  que  significa  logo  em, 
+com  algumas  preposições,  se  junta  com  gerúndio  como  prepo- 
+sição :  nos  gerúndios  que  tem  o  accento  na  penúltima  bè  somen- 
+te, ut  oçóbobè,  logo  em  indo,  e  com  os  que  tem  o  accento  na 
+ultima,  abe,  ut  oúabê,  logo  em  vindo. 
+
+^[  0  qual  abe  também  se  junta  com  o  infinitivo  que  tem 
+accento  na  ultima  como  preposição,  ut  oçôaòê,  logo  em  seu  ir, 
+in  suo  ire. 
+
+E  bè  somente  com  os  que  o  tem  na  penúltima,  porque  já 
+tem  o  a  comsigo,  ut  túrabè,  logo  in  ejus  adventu.  E  isto  por  to- 
+das as  pessoas  e  números,  porque  o  infinitivo,  ut  supra,  é  pro- 
+priamente o  verbal  actionem  verbi  significans.  E  por  esta  ser 
+preposição,  serve  para  a  regra  do  adverbio,  ut  xeçôabêtúri,  logo 
+em  meu  ir,  in  meo  ire,  in  mea  itione,  veio. 
+
+De  Sum,  Es,  Fui.    Cap.  XI. 
+
+Os  nomes  conjugados  como  verbos  incluem  em  si  o  verbo 
+sum,  es,  fui,  em  duas  significações,  scilicet  ser  e  ter.  Para  a 
+significação  de  estar  ha  verbos  particulares  e  próprios,  estar 
+sentado,  deitado,  andando.  Quanto  á  primeira  significação 
+ser  com  adjectivos  ou  substantivos,  ut  cata,  bom. 
+
+
+De  Sum ,  Es  ,  Fui.     Cap.  XI.  65 
+
+xecatú,  eu  sou  bom.  naxecahU,  não  sou  bom. 
+
+ndecatú,  tu.  nanãècaiui,  tu  não. 
+
+ycatú,  ille.  nicatúi,  elle  não. 
+
+Plural. 
+
+ore,  yanãecatú,  nos.  norocatúi,  niandecatúi. 
+
+pecatú,  vos.  napecatúi,  vos. 
+
+//íyí^?,  illi.  nicatúi,  illi. 
+
+In  omnibus   temporibus. 
+
+C  Os  advérbios  também,  ut  emonân,  assim  é,  emonáne, 
+emonaniimê ;  aáni ,  não,  aanixóne,  aanumê,  aanixotemoma1* \ 
+aaneíme. 
+
+Os  adjectivos  que  tem  accento  na  penúltima,  perdem  a 
+ultima  vogal,  feitos  verbos,  ut  angaipâba,  xeangaipãb,  eu 
+sou  ruim. 
+
+Os  substantivos  differem  dos  adjectivos,  que  nenhuma  letra 
+perdem  no  affirmativo,  e  melhor  é  pôr  os  suppostos  á  parte 
+post,  ut  abarê,  padre,  abareyxê ,  padre  sou  eu,  abareenãê ,  tu, 
+aharê  Pedro.  E  não  se  põem  pronome  relativo  na  terceira  pes- 
+soa, aóba,  roupa,  aóbayxê,  eu  sou  roupa.  Se  se  prepuzer  o  sup- 
+posto,  ha  de  haver  alguma  morula  na  prolação,  yxeaóba,  eu  sou 
+roupa,  porque  não  diga  minha  roupa. 
+
+Differem  mais  que  não  se  negão  com  i  in  fine,  senão  com 
+esta  particula  rua*,  a  qual  se  ha  de  pôr  entre  o  supposto  e  o 
+nome,  ut  nabareruãixê ,  não  sou  padre,  naixeruãabarê. 
+naóbaruãixê,  não  sou  roupa,  naixeruãaóba. 
+
+Em  todos  os  tempos  que  tem  ixoê,  se  ha  de  pôr  logo  o 
+ixoê  depois  do  rua*,  ut  futuro  naixeruãixoeabaréne ,  opta- 
+tivo naixeruãixoetemoàbarema  * ,  pretérito  do  conjunctivo  nai- 
+xeruã  ixoémo ,  naixeruãixoemeémo. 
+
+No  imperativo  e  presente  do  conjunctivo  sempre  se  nega 
+coiit  ume,  como  os  mais  verbos,  ut  nãeabareumê,  não  sejas  padre. 
+taxeàbareumê,  não  seja  eu  padre. 
+
+Os  verbaes  em  árà,  como  são  também  participios  adjectivos, 
+conjugão-se  como  adjectivos,  ou  substantivos,  ut 
+
+
+66  De  Sum,  Es,  Fui.     Cap.  XI. 
+
+caguára,  bebedor  de  vinho. 
+
+caquaraixê,  sou  bebedor.)    a  -,   x     , . 
+
+J  '  \  substantive. 
+
+nacaguararuãixê ,  não.    J 
+
+xecaguâr ,   sou  bebedor.  |    »  -,.     ,. 
+
+naxecaguári,  não  sou.     J 
+
+E  assim  alguns  nomes  que,  se  parecem  còm  elles,  ut  a&are, 
+padre,  xeabarê,  sou  padre,  naxeábaréi,  não  sou  padre;  j?a#e,  #e- 
+pa#e,  sou  feiticeiro,  naxepagéi,  não. 
+
+Quando  se  usa  d' esta  maneira,  também  querem  dizer  ter, 
+como  se  verá  embaixo. 
+
+Os  verbaes  feitos  dos  verbos ,  que  tem  poro,  para  significa- 
+rem ser,  hão  de  ter  moro ,  de  qualquer  doestes  dous  modos  que 
+se  conjuguem,  ut 
+
+moromboeçaraixê ,  sou  mestre.    ]    a  ,    ,      , . 
+
+;  \   substantive. 
+
+namoromboeçararuãixê,  não.        J 
+
+xemoromboeçâr ,  sou  mestre.        )    ...     ,, 
+
+naxemoromboeçári,  não  sou.         j 
+Tendo  poro,  sempre  signiíicão  ter,  e  conjugão-se  como  os  ad- 
+jectivos somente,  ut  xeporomboeçâr ,  tenho  mestre,  que  ensine  a 
+outros,  naxeporomboeçári,  não  tenho,  etc.  usus  docebit ,  porque 
+sempre  ha  algumas  excepções. 
+
+De  rua'*  com  os  mais  Verbos. 
+
+D'esta  negativa  rua™  se  usa  também  com  todos  os  mais 
+verbos  posta  sempre  com  o  nome,  ou  um  só,  ou  muitos  com 
+outras  partes,  que  se  não  soffrem  apartar  na  construcção,  antes 
+do  verbo  nos  tempos,  que  não  tem  articulo ,  e  inclue  em  si 
+alguma  maneira  de  sum,  es,  fui,  ut  naixeruãaçô,  não  sou  eu 
+o  que  vou.  na  Pedro  ruãajucâ,  não  é  Pedro  o  que  eu  mato. 
+naxeriíbaçupêruãaimeêng,  não  é  meu  pai  a  quem  o  dei. 
+
+Da  mesma  maneira  todas  as  orações,  ou  membros  de  ora- 
+ções dos  tempos  que  não  tem  articulos,  hão  de  ficar  atraz  como 
+que  fossem  um  só  nome,  ut  naixeçoremeruãtúri,  não  porque 
+eu  fui,  veio  elle,  ou,  não  porque  eu  sou  o  que  fui.  namhaeupo- 
+taruciajúr,  não  por  querer  comer  venho. 
+
+E  assim  nos  negativos,  ut  naxeçoeimerua™,  não  porque  eu 
+não  fui.  nauixoeimarua™. 
+
+Em  lugar  do  rua™  se  soe  pôr  péi  no  fim  do  verbo,  tirada 
+
+
+Dos  Verbos  Neutros  feitos  Activos.     Cap.  XII.  07 
+
+sempre  (felle  a  ultima  consoante  nos  affirrnativos,  ut  naxeçopéi, 
+não  porque  vou.  naxeraueupéi,  não  porque  me  ama. 
+
+Se  tem  m,  n,  ou  til.  quer  no  affirniativo,  quer  no  negativo,  já 
+se  sabe  que  se  ha  cie  mudar  em  b,  ut  supra,  ut  naxecembéi .  não 
+porque  eu  saia.  naxeraueubeimbéi.  não  porque  não  me  ama. 
+
+Da  segunda  Significação  cie  Sum,  que  é  Ter  ou 
+Possuir,  ut  Est  mihi  filius,  Tenho  filho. 
+
+N'esta  significação  se  conjugão  todos  nomes,  assim  adjectivos, 
+como  substantivos  com  seus  suppostos,  como  os  verbos  que 
+não  tem  suppostos,  tirando  sempre  a  ultima  vogal  aos  que 
+tem  o  accento  na  penúltima,  ut  pinãâ,  anzol,  xepindâ, 
+tenho  anzol,  yxexepindâ ,  xepindaixê ;  naxepindái,  não  tenho 
+anzol,  aóba,  roupa,  xeaôb ,  tenho  roupa,  naxeaóbi ,  não  tenho 
+roupa,  xecagitãr.  tenho  bebedor  de  meu  vinho,  naxecagudri,  não 
+tenho,  xeporomboeeâr .  tenho  quem  ensine,  naxeporomboeçári . 
+não  tenho,  etc. 
+
+Dos  verbaes  em  aba,  que  também  significão  modo  de  se 
+fazer  alguma  cousa,  se  usa  nesta  maneira  cie  verbo  maxime 
+no  negativo  eleganter,  ut  guába  ,  moclo  de  comer,  iguâb,  affir- 
+mativo. 
+
+niguábi,  negativo,  não  tem  isto  modo  para  se  acabar  cie 
+comer,  papaçâba,  conta,  nipapaçábi,  não  tem  conto,  por  serem 
+muitos.  E  o  mesmo  se  pode  fazer  em  alguns  de  ira  passivos, 
+segundo  a  linguagem  cio  verbo  o  soffrer,  ut  iupíra.  comido,  nm- 
+pírl,  não  tem  maneira  para  acabarem  cie  ser  comidos  por 
+serem  muitos. 
+
+Dos  Verbos  Neutros  feitos  Activos.    Cap.  XII. 
+
+Os  verbos  neutros  se  fazem  activos,  pondo-lhes  mò,  vel 
+ro.  depois  do  articulo,  se  o  tiver,  ut  agébir >  eu  torno,  redeo, 
+aimogebir,  arogébir,  faço  tornar. 
+
+Se  não  tem  articulo  poem-se-lhe,  porque  todos  os  activos  o 
+tem.  ut  xemaraâr ,  estou  doente,  aimoniaraar,  aromaraâr,  faço 
+ser  doente. 
+
+^f  O  mesmo  se  faz  nos  nomes,  porque  todos  se  conjugão  para 
+fazer  o  verbo  sum.  es,  fui,  e  tem  ambas  suas  significações  de 
+
+
+68  Dos  Verbos  Neutros  feitos  Activos.     Cap.  XII. 
+
+ser  e  ter,  ut  aóba ,  roupa,  aimoaób,  faço  ser  roupa,  e  faço  ter 
+roupa,  aroaôb,  tirada  sempre  a  ultima  vogal  dos  que  tem  accento 
+na  penúltima,  aimoaób  Pedro,  faço  ter  roupa  a  Pedro ,  ou  que 
+seja  roupa,  abarê ,  padre,  aimoabarê  Pedro ,  faço  a  Pedro  ser 
+padre,  ou  ter  padre. 
+
+f  Nota  obiter  que  commummente  os  verbos  os  começados 
+por  m  activos  tem  i  depois  do  articulo,  ainda  que  em  algumas 
+terras  pronuncião  muitos  sem  elle.  angaipâb,  ruim.  aimoangai- 
+pãb,  faço  o  ruim,  ou  faço  d'elle  ruim,  i.  e.  digo  que  é  ruim. 
+Assim  em  outros  que  soffrerem  esta  linguagem. 
+
+^[  Os  compostos  com  mo  e  rò  differem  n'isto  que  nos  com- 
+postos com  mò  não  participa  a  pessoa  agente  do  que  se  faz,  ut 
+agebir ,  torno,  amogebir ,  faço  o  tornar  não  tornando  eu.  Nos 
+de  rò  sim,  ut  arogebir ,  faço-o  tornar  tornando  eu  também,  ou 
+tornando  a  cousa  commigo,  ut  arogebir  aóba ,  torno  a  trazer,  ou 
+levar  a  roupa. - 
+
+^[  Para  que  esta  composição  com  rò  seja  universal,  enten- 
+da-se  que  o  accusativo  tem  alguma  connexão  com  a  pessoa 
+agente,  ainda  que  não  faça  o  que  ella  faz,  o  qual  é  nas  cousas 
+inanimadas,  ut  aquêr ,  durmo,  aroqiiêrxeraíra ,  durmo  eu, 
+e  meu  filho  também  dorme,  aroquêraóba,  durmo,  tendo  a 
+roupa  commigo ,  posto  que  ella  não  durma. 
+
+amanô,  morro,  aromanôtecocatú,  morro  com  a  virtude,  posto 
+que  ella  não  morra. 
+
+abictatarecê,  chego-me  ao  fogo,  neutro,  arobictatâ ,  activo, 
+chego-me  ao  fogo ,  e  elle  a  mim ,  posto  que  elle  se  não  bula. 
+
+E  por  estes  exemplos  se  entenderão  os  mais.  rò,  nò ,  idem 
+sunt,  ut  supra.  Recorre  a  regra  do  m,  n,  til,  para  as  mudan- 
+ças do  mo,  ut  supra  pag.  4. 
+
+Este  verbo  aitaroK \  com  ser  activo,  que  quer  dizer  fartar, 
+sofíre  outro  mò,  e  diz  o  mesmo,  aimoitaro^.  Também  de  aipo- 
+târ,  quero,  activo  se  faz  aimomotâr,  mas  a  pessoa  agente  fica 
+patiente,  ut  aimomotâr  Pedro,  Pedro  me  deseja,  xemomotãrtupa^ , 
+desejo  a  Deos. 
+
+Item  de  acêm,  neutro,  amocêm,  activo,  faço  sahir,  e  este  outra 
+vez  composto  com  mò,  aimomocêm,  acoçar  correndo. 
+
+Item  apuãm,  surgo,  amopiiâm,  activo,  este  outra  vez  feito 
+activo  com  ce,  acenopitâm,  amangar,   ou  remangar  com  páo. 
+
+
+'     Dos  Activos  feitos  Neutros.     Cap.  XIII.  69 
+
+acenopuám    Pedro   ibirâpupê,    arreruanguei   de   um   páo    para 
+Pedro. 
+
+Estes  seguintes  compostos  com  rò  mudão  algumas  letras 
+aço,  vou,  araçô,  levo.  por  aroçô.  alço,  arecô  pro  arokô  cum  suis 
+compositis.  ajúr,  erejúr,  oíir ;  arar,  pro  aroúr.  ajúb,  erejúb ,  oâb; 
+aríf.h  pro  aroúb. 
+
+^[   De  ucãr. 
+
+A  significação  cie  mo  tem  esta  partícula  ncâr ,  nos  acti- 
+vos, ut    supra. 
+
+^las  é  fazer  por  outro,  ut  aço,  vou.  aimondô,  faço  ir  por 
+mim  mesmo,  aimondoucâr,  faço  que  outro  o  faça  ir. 
+
+Tem  preposição  cape,  a,  vel  para,  ut  aimonliangaeâr  Pedro 
+çupê,  faço  o  fazer  a  Pedro,  i.  e.  que  elle  o  faça,  ou  faço  o  fazer 
+para  Pedro.  0  uso  o  ensinará  secundum  subjectam  materiam. 
+A  passiva  também  soffre  ucãr,  ut  supra. 
+
+E  todos  os  que  nascem  de  activos ,  scilicet  recíprocos ,  ab- 
+solutos, compostos,  ut  aporonupãucâr,  atupãmonguetaucâr. 
+
+Dos  Activos  feitos  Centros.   Cap.  XIIL 
+
+Os  verbos  activos  se  fazem  neutros  cie  maneira  que  depois 
+se  podem  tornar  a  fazer  activos  com  mo,  rò,  e  depois  tornar  a 
+fazer  neutros,  e  outra  vez  activos,  ut  aimorihâng,  ayemonlicing, 
+aimoyemonhâng ,  ayemonhemonhâng,  etc,  quanto  o  uso  do  fallar 
+o  soffrer.    Fazem-se  cie  três  maneiras : 
+
+í.  ^  A  primeira  com  yè,  yò  interposto,  ut  supra,  passivo 
+reciproco. 
+
+2.  ^[  A  segunda,  interposto  poro ,  e  ficão  absolutos,  perten- 
+centes a  homens  somente  cie  modo  que  poro  fique  por  accusa- 
+tivo  humano,  ut  aimonhâng,  faço,  aporomonhâng,  faço  homens, 
+i.  e.  generare. 
+
+As  vezes  se  collide  o  com  a  vogal  seguinte,  ut  poroerobiâr, 
+porerobiàr. 
+
+Este  verbo  aiábiqui,  que  é  fazer  de  mãos  ou  tratar  com  ás 
+mãos ,  se  soe  applicar  a  qualquer  cousa ,  ainda  que  não  seja 
+humana,  aporàbiqui  absolute,  ainda  que  também  este  parece 
+ter  algum  respeito  a  isso,  como  quem  diz:  faço  para  homens, 
+maxime  quando  significa  contrectare. 
+
+
+70  Dos  Activos  feitos  Neutros.     Cap.  XIII. 
+
+Também  se  pode  usar  cT  alguns  em  subjectam  materiam 
+respectu  sui  generis,  como  dizendo  dos  brutos  poromonliánga, 
+generare.  Das  aves  de  rapina  poropicíca,  capere  praedam ,  sed 
+haec  rarissime. 
+
+poro,  se  não  tem  atraz  outra  parte,  diz  moro,  vel  mborô,  ut 
+supra. 
+
+Também  com  verbos  neutros  se  põem  moro  absolute,  e 
+sempre  se  applica  a  homens,  ut  céma,  morocéma,  sahir  de  homens, 
+e  somente  se  usa  nos  tempos  que  não  tem  articulo,  e  assim 
+o  commum  é  usar-se  sempre  do  moro  n'estes  verbos  neutros  e 
+nomes  sem  lhe  porem  supposto  nenhum,  ut  tíng,  branco,  moro- 
+ting,  e  não  xemoroting,  nem  ymoroting ,  porque  então  usa-se  dos 
+simples,  ut  tíng ;  morojúb,  yjúb,  xejúb. 
+
+Nos  feitos  absolutos  de  activos  se  põem  suppostos  em  todas 
+as  pessoas,  ut  apor er eco,  vel  xeporerecô,  porque  muitos  d' estes 
+não  tem  articulo ,  ut  supra,  e  então  hão  de  ter  poro  ut  xepo- 
+rerobiâr,  e  ficando  absolutos  sem  supposto  tem  moro  somente. 
+
+3.  ^[  Quando  o  accusativo  não  é  somente  tocante  a  cousas 
+humanas ,  mete-se  qualquer  nome ,  e  ficão  também  absolutos, 
+ut  à/à,  como,  ambaeú,  como  cousas,  alguma  cousa,  apiraú,  como 
+peixe;  aicotúc,  furo,  anambicotúc,  furo  o:telhas,  ateçacotúc,  furo 
+olhos,  ambocotúc,  furo  mãos. 
+
+Estes  da  terceira  maneira,  para  serem  activos,  hão-lhe  de 
+exprimir  o  relativo  ç  ou  i  que  os  nomes  tiverem,  ut  ypô ,  ejus 
+manus. 
+
+aipocotúc,  furo-lhe  a  mão.  aipocotúc  Pedro,  furo  a  mão 
+a  Pedro,  activo;  tanto  monta  como  dizer  aicotâcipô ,  furo  ejus 
+manum. 
+
+ceçd,  ejus  oculus.  aceçacotúc ,  furo  ejus  oculum.  aceçacotúc 
+Pedro,  furo  os  olhos  a  Pedro. 
+
+Nos  que  serve  o  t  por  absoluto  e  relativo,  pôde  em  alguns 
+verbos  servir  o  t  por  relativo ,  como  iraquelles  de  que  segue 
+algum  proveito  á  pessoa  patiente,  ut  aimeêng ,  dou,  ta  ira, 
+filho,  ataimeêng  Pedro,  dou  filho  a  Pedro,  quasi  dicat:  faço  que 
+tenha  filho ,  dando-lhe  alguém  por  filho ,  como  fazem  os  irmãos 
+aos  irmãos. 
+
+N'estes   mesmos,   se  ha   cie  vir   dano  á  pessoa  patiente, 
+
+
+Dos  Activos  feitos  Neutros.     Cap.  XIII.  71 
+
+poem-se  i  por  relativo,  ut  aitaimeêng  Pedro,  activo,  dou  o  filho 
+cie  Pedro  a  outrem. 
+
+E  assim  se  ha  de  pôr  i  relativo  nos  mesmos  cie  t,  oncle 
+vem  dano,  ut  aitibinupa'* ,  açoutei-lhe  o  irmão,  et  sic  in 
+caeteris. 
+
+^f  O  mesmo  se  faz  com  o  relativo  i  n' estes  verbos  de  pro- 
+veito, repetindo-o,  quando  se  convertem  em  dano,  ut  aóba,  iaóba. 
+aiaomeêng  Pedro,  ciou  roupa  a  Pedro,  aiiaomeêng  Pedro ,  dou  a 
+roupa  cie  Pedro  a  outrem,  cò,  roça,  icô ,  ejus  roça.  akomeêng 
+Pedro,  dou  roça  a  Pedro,  aiicomeêng  Pedro,  dou  a  roça  cie  Pedro 
+a  outrem. 
+
+^  Quando  estes  nomes  interpostos  tem  accento  na  ultima, 
+ficão-se  sempre  inteiros,  ut  ambaeú. 
+
+Se  tem  accento  na  penúltima  e  encontrão  com  vogal,  per- 
+dem a  ultima  vogal ,  ut  ayoôc ,  tiro ,  pira,  pelle.  aipirôc,  tiro-lhe 
+a  pelle. 
+
+Se  encontrão  com  consoante,  perdem  toda  a  ultima  syllaba, 
+ut  oimondôc ,  aipimondôc,  corto-lhe  a  pelle. 
+
+Dos  Neutros. 
+
+Se  se  quizer  usar  doeste  modo  de  compor  nos  neutros  que 
+tem  artículos,  ha-se  de  perder  o  articulo,  ut  acanhem,  percle-se, 
+mbaê,  cousa.  xembaecanliêm,  ndembaecanliêm,  ymbaecanliêm,  per- 
+dem-se  ejus  cousas. 
+
+ociric,  corre,  çuguí,  sangue,  xeruguicirk ,  nderuguiciric, 
+çuguiciríc,  etc.  E  assim  ficão  com  a  conjugação  dos  verbos  que 
+não  tem  articulo  com  todas  suas  mudanças.  Nos  verbos  que 
+não  tem  articulo  de  seu  ainda  é  mais  usado. 
+
+N'estes  activos  feitos  absolutos  com  mbaêouporôe  em  outros 
+neutros  que  tem  articulo,  se  soe  muitas  vezes  perder  o  articulo, 
+com  esta  diíferença  que  com  o  articulo  significão  acto,  e  sem 
+elle  potencia,  ou  sciencia,  ou  inclinação,  e  costume,  ut 
+
+ambaecudb,  sei  actu  alguma  cousa. 
+
+xenibaecuáb ,  sou  entendido. 
+
+(imhaepotâr ,  quero  actu  aliquid. 
+
+xembaepotâ/r >  sou  querençoso. 
+
+itmbacfnoad,  doo-me  de  alguma  cousa  actu. 
+
+xembaemoaci ,  sou  dorido. 
+
+
+72  Da  Composição  dos  Verbos.     Cap.  XIV. 
+
+anheêng ,  fallo. 
+
+xenheêng ,  sei,  ou  posso  fallar. 
+
+aitãb ,  nado  actu. 
+
+xeitdb ,  sei  nadar. 
+
+aporonupa    ,  castigo. 
+
+xeporonupa^ ,  costumo  a  castigar. 
+Também  esta  partícula  ià  in  fine,  vel  iabi ,  significa  este 
+costume  de  fazer  alguma  cousa  muitas  vezes,  assim  n'estes 
+verbos  que  não  tem  articulo,  como  nos  neutros  que  o  tem,  ut 
+açoiâ,  costumo  ir  muitas  vezes,  xeporonupãiâ ,  xeporonupâiabi, 
+acostumo  açoutar  muitas  vezes,  acanhemiâ,  costumo  a  fugir  a 
+miude. 
+
+Dos  Verbos  em  oêr. 
+
+Destes  absolutos ,  e  dos  mais  neutros,  se  fazem  outros  que 
+tem  no  fim  oêr,  que  significão  muita  inclinação  a  uma  cousa, 
+ut  anheêng,  fallo,  xenheengixoêr ,  soufallador,  tenho  inclinação 
+a  fallar. 
+
+Os  acabados  em  consoante,  ou  i,  com  accento  na  penúltima, 
+fazem  ixoêr,  porque  depois  do  i  sempre  se  segue  x ,  e  não  ç,  et 
+propter  concursum,  ut  anheêng,  xenheengixoêr ;  aporopói,  xeporo- 
+poixoêr. 
+
+Os  acabados  em  vogal  com  accento  na  ultima  fazem  çoêr, 
+ut  ayerurê,  xeyeritreçoêr. 
+
+Os  que  tem  m,  n,  til,  in  ultima,  commummente  fazem  ncloêr, 
+porque  se  communica  c  com  zeura  com  nd,  ut  supra;  xenhe- 
+moirondoêr,  não  tem  articulos. 
+
+E  sobre  o  çoêr  se  pode  pôr  ià,  vel  iabi,  ut  xeyemoirondueriâ, 
+vel  iabi,  sou  inclinado  a  agastar-me  a  miude. 
+
+
+Da  Composição  dos  Verbos.     Cap.  XIV. 
+
+Os  verbos  alem  das  maneiras  de  composição  sobreditas  se 
+compõem  com  algumas  partes  da  oração,  e  na  conjugação  não 
+se  faz  caso  senão  da  ultima  terminação,  ut : 
+
+Com  advérbios,  aicuãb,  sei,  catú,  bem,  etê,  muito,  aicuacatú, 
+aicuabetê. 
+
+
+Da  Repetição  dos  Verbos.     Cap.  XV.  73 
+
+Com  outros  verbos,  aço,  vou,  aipotâr ,  quero,  açopotâr ,  ir 
+quero;  ar  aço ,  levo,  aipouçúb ;  arreceio,  araçopouçúb ;  arreceio 
+de  levar. 
+
+Da  mesma  maneira  nos  que  não  tem  articulos,  ut  xemaraâr, 
+cata ,  etê.  xemaraacatú,  xemaraâr  etê.  xerorib,  alegro-me,  aipotâr, 
+quero,  xeroripotâr ,  et  sic  in  caeteris,  que  é  quasi  como  quando 
+se  interpõem  o  nome,  servindo  um  dos  verbos  por  nome  inter- 
+posto, ut  açogebir,  açaucupoir >  ajanliemim. 
+
+Os  verbaes  compostos  por  si  mesmos  com  outros  no  mesmo 
+guarclão  a  regra  da  composição  dos  que  tem  o  accento  na  pe- 
+núltima, mas  tem  differente  significação,  da  que  tem  quando 
+são  feitos  verbos  compostos,  porque  n'estes  serve  o  nome  de 
+adverbio,  e  com  essa  significação  se  fica,  ut  arecô ,  tenho, 
+caiu ,  bem,  arecocatú ,  tenho  bem,  et  sic  in  reliquis  verbalibus. 
+Mas  compondo  o  mesmo  verbal,  o  cata  é  nome  e  significa  bom, 
+e  com  esta  significação  ficão,  ut  morabicára ,  morablcacatu,  bom 
+trabalhador,  i.  e.  trabalhador  que  é  bom  homem,  ou  homem 
+honrado,  morabicaroéra ,  morabicaroecatii ,  morabicaráma ,  mo- 
+rabicarartgatú,  morabicaramboéra,  morabicaramboegatú.  O  mesmo 
+é  em  morabicaçába,  e  no  verbal  em  ira  do  verbo  composto  ynupan- 
+gatupíra,  o  bem  castigado,  composto  cio  verbal  ynupaptra,  ynupa- 
+piçatú,  o  castigado  que  era  bom,  ynupapicatupoéra,  ynupapiroe- 
+rutíi.  yn upapicaturáma,  yn upaplrangatú ,  ynupapicaturamboéra. 
+
+Nos  de  mi  se  faz  no  pretérito  e  futuro,  ut  xeremimboepoéra, 
+xeremimboepoecatú,  o  bom  que  ensinei,  xeremimboerangatâ,  o  bom 
+que  hei  de  ensinar,  xeremimboeramboecatú. 
+
+Nos  nomes  que  nunca  se  fazem  advérbios,  também  se 
+guarda  no  presente  a  mesma  significação,  angaibára,  magro, 
+xeremipoiangaibám,  o  magro  que  convidei,  menibéca ,  fraco, 
+xeremipoimembéca,  o  fraco  que  convidei.  Porque  estes  e  outros 
+semelhantes  não  se  fazem  advérbios,  usus  docebit. 
+
+
+Da  Repetição  dos  Verbos.     Cap.  XV. 
+
+1.  Os  verbos  se  fazem  frequentativos  de  duas  maneiras. 
+Uma  é  significando  fazer-se  a  cousa  mais  de  uma  vez,  ut  araçô, 
+ar  açor  aço,  levo  mais  vezes. 
+
+
+74  Da  Repetição  dos  Verbos.     Cap.  XV. 
+
+Sempre  se  repetem  as  duas  syllabas  do  cabo,  e  por  isso,  se 
+o  verbo  é  dissyllabo,  repete-se  também  o  articulo,  ou  pronome, 
+senão  tem  articulo,  ut  aço,  açoaçô;  xepô,  xepoxepô;  sendo  accusa- 
+tivo,  xepoxepói,  dão-me  de  comer. 
+
+E  na  segunda  pessoa  singular,  e  na  primeira  das  do  plu- 
+ral, porque  é  já  trisyllabo,  repetem-se  duas,  não  mais,  ut 
+ereço,  ereçoreçô;  oroçô,  oroçoroçô. 
+
+^[  Estas  duas  ultimas,  que  se  repetem  no  indicativo,  se 
+repetem  sempre  no  cremento  do  verbo,  ut  aço,  açoaçóne,  xe- 
+çoxeçóreme,  oreçoreçóreme ,  yandeçondeçóreme ,  fazendo  conta  que 
+o  verbo  é  xeçô,  dissyllabo,  repetem-se  ambas,  ou  oreçô  poly- 
+s}7llabo,  e  repetem-se  as  duas  ultimas;  aimondô,  aimondomondô, 
+aimondomondóne,  mondomondóbo . 
+
+Nos  gerúndios,  que  se  pronuncião  contractos,  o  mesmo 
+é,  ut  ayapiti ,  ayapitipiti,  apitiapitiábo ;  mombeú,  mombeiibeú, 
+mombegoabegoábo,  porque  se  não  faz  caso  do  «,  como  se  dis- 
+sera apitipitíbo,  mombeubeúbo. 
+
+^  Na  construcção,  se  alguma  das  duas  repetidas  se  ha 
+de  perder,  necessário  repete-se  a  ultima  junto  com  o  accusa- 
+tivo,  ut  ayopê,  aquento,  ayopeyopê;  xepê,  quentão-me,  xepexepê; 
+ayopoyopói,  xepoxepói. 
+
+E  se  o  accusativo  é  polysyllabo,  repete-se  a  ultima  d'elle 
+com  o  verbo,  ut  oreperepê,  yandependepê ,  como  se  o  verbo 
+fosse  dissyllabo,  ut  xepê,  vel  polysyllabo,  ut  orepê. 
+
+Também  accrescentando-se  alguma  particula  no  fim,  não 
+se  faz  caso  mais  que  das  duas  ultimas  do  verbo,  ut  aço, 
+açonke,  açoaçonhê;  draçonhê,  araçoraçonhê. 
+
+Nos  acabados  em  vogal  com  accento  na  penúltima,  ou 
+em  consoante,  não  se  repete  a  ultima  letra,  ut  acái,  acaacdi; 
+ayopói,  ayopoyopói ;  apãb,  apaapãb;  açauçub,  açauçuçaiiçúb. 
+
+2.  f[  A  segunda  maneira  é ,  quando  se  significa  fazer 
+uma  cousa  successive,  ou  por  muitas  partes,  e  então  repe- 
+te-se a  ultima  somente  em  todos  os  verbos,  e  nos  outros, 
+porque  não  pode  ser  senão  no  nominativo,  faz-se  no  plural 
+somente,  no  activo  em  ambos  os  números,  ut  acêm,  saio, 
+aceacêm,  saio  muitas  vezes,  orocecêm,  saimos  successive,  oce- 
+cêm,  saem;  oçôc,  quebra-se,  oçooçôc,  quebra-se  muitas  vezes, 
+oçoçôc,    quebra-se  por  muitas  partes    simul,   vel   successive; 
+
+
+Da  Repetição  dos  Verbos.     Cap.  XV.  75 
+
+àimocôn,  engulo,  aimocomodm.  engulo  muitas  vezes,  ahnoeoeòn, 
+engulo  muitas  cousas  successive. 
+
+Quando  estes  que  tem  c  com  zeura,  neutros,  se  fazem 
+activos  com  mo,  ut  supra,  e  o  hão  de  mudar  em  nd,  não 
+se  muda  mais  que  o  que  está  junto  do  mò>  ut  ocie,  chegão, 
+oekie,  chegão  successive.  aimondicic,  faço  os  chegar  successive. 
+
+De  e  in  Fine  Dictionum. 
+
+Compoem-se  algumas  partes  da  oração  com  e  in  fine,  e 
+então  significa  difíerente  sentido  do  que  se  trata,  ut 
+ajúr ,  venho,  perguntando  a  um:  quem  te  mandou?  re- 
+sponde: o  jure,  vim  de  minha  vontade,  não  por  me  manda- 
+rem, e  com  aquelle  e  se  ha  de  conjugar,  como  se  faz  em 
+todas  as  mais  composições,  ut  ajurê ,  ajuréne  .  ta  jure,  não  se 
+fazendo  caso  da  terminação  do  verbo,  senão  do  adjuncto, 
+a i/J/(i)/.  ai/lianê,  anlmnâê ,  ut  supra,  na  regra  de  m,n;  aeêm, 
+aeemê,  acembê;  aedi,  aeallê,  o  qual  não  é  tanto  ter  dous  11,  como 
+exprimir-se  bem  um. 
+
+Com  advérbios,  eori,  hoje,  corte,  quasi  clicat  não  hontem, 
+senão  hoje. 
+
+Com  preposições,  yxupeê ,  a  elle ,  e  não  a  outrem, 
+yáoeboê,  a  mim,  e  não  a  outrem,  como  na  preposição. 
+
+Com  nomes  soe-se  pôr  aê,  e  é  o  mesmo,  ut  Pedro  aê,  Pe- 
+dro, e  não  outrem. 
+
+Com  os  pronomes  da  primeira  e  segunda  pessoa,  um  e 
+outro,  ut  xeê,  xeaê;  ore,  oreê,  oreaê ;  yandê.  yandeê,  yandeaê. 
+
+i^ y   vel  nliè. 
+
+Também  se  põem  id  nos  acabados  em  consoante,  e  nhè 
+com  os  de  vogal  composto,  e  significa  fazer- se  uma  cousa 
+sem  algum  fim,  ou  consideração ,  ut  ãimonhangi^y  faço  o,  não 
+mais.  sem  fim,  ainda  que  outro  repugne,  porque  quiz. 
+
+açonhêy  vou  sem  algum  fim,  e  nliè,  também  alem  do  'd. 
+aimonhangínhê .  como  se  soem  pôr  muitas  vezes  algumas  mo- 
+nosyllabas  juntas. 
+
+Também  in  serve  de  diminutivo,  maxime  nos  nomes,  ut 
+xejára ,  xejuri' ,  meu  senhorzinho,  xembaê,  xembaei'* ,  minhas 
+cousinhas. 
+
+
+76  De  alguns  Verbos  Irregulares  de  aê.     Cap.  XVI. 
+
+Também  significa  mágoa,    e  então  se  lhe  põem  waT  no 
+cabo,  xerubíma1* ,  ai  meu  pai. 
+
+
+De  opâb. 
+
+opâb  ás  vezes  é  terceira  .pessoa  do  verbo  apâb,  erepâb, 
+opâb,  acabar-se.  Ás  vezes  é  nome  e  significa  tudo,  todos, 
+com  seus  compostos  opâb,  opacatú,  opabe* ,  opabenM,  opaben- 
+gatú ,  opabi^ ,  opabingatú. 
+
+Tem  força  de  adverbio  para  fazer  as  mudanças  no  fim 
+do  verbo,  ut  supra,  mas  para  o  principio  tem  necessidade 
+de  substantivo  expresso,  ut  opâabâçóu,  opâabâjucáu. 
+
+Estando  só,  ha  de  ter  o  relativo,  ut  opâixóu ,  opâijucáu. 
+
+A  interrogação  pè  sempre  ha  de  estar  junto  com  elle,  ut 
+opápetiíri?  vierão  todos?  Sempre  ha  de  ter  o  no  principio, 
+ut  opâarúr,  todos  trago. 
+
+E  se  houver  de  ir  no  fim,  perde  o  o ,  e  fica  composto  com 
+o  verbo,  ut  arupâb,  trouxe  todos,  ou  tudo.  arupâbpirâ,  trouxe 
+todo  o  peixe. 
+
+Nos  gerúndios  e  supinos ,  se  for  composto ,  fará  como  os 
+verbos  em  b,  ut  aimondopâb,  ymondopába;  se  o  quizerem  fazer 
+nome,  pôr-se  ha  pà  somente,  in  fine,  ut  ymonãóbopà,  pirar- 
+mondóbopà. 
+
+
+De  alguns  Verbos  Irregulares  de  aé.    Cap.  XVI. 
+
+aê,  vel  aipoaê,   neutro,  como  em  latim:  inquam,  inquis, 
+inquit,  é  irregular  em  alguns  tempos. 
+
+aê,  digo.  naéy,  vel  aipondaéy ,    vel   nai- 
+
+pondaéy,  não  digo. 
+erê,  tu.  nderéi. 
+
+
+ei,  elle. 
+
+dei. 
+
+Plural. 
+
+oroê,  yaê,  nos. 
+
+ndoroéy,  niaéy,  nos  não, 
+
+peyê. 
+
+napeyéy. 
+
+et. 
+
+ndei. 
+
+De  alguns  Verbos  Irregulares  de  aê.     Cap.  XVI.  77 
+
+^[  Imperativo. 
+erê,  dize  tu.  Em  todos  os  mais  tempos  se- 
+
+tei,  diga  elle.  guem  a  conjugação. 
+
+^  Infinitivo. 
+
+e,   dicere. 
+
+^  Gerúndio  e  Supino. 
+
+viydba,  dizendo  eu.  vieeíma,  não  dizendo. 
+
+eyábo,  tu.  eeeíma.  ^[  Porque  se  forma  do 
+
+infinitivo  e  como  os  mais. 
+oyábo,  elle.  oeeíma. 
+
+Plural. 
+
+oroyábo,  yayábo.  oroeeíma,  yaeeíma. 
+
+peyábo.  peyeeíma. 
+
+oyábo.  oeeíma 
+
+Porque  é  neutro,  ut  supra. 
+
+^[  Verbaes  em  ára,  ába. 
+
+iára,  o  que  diz,  eçábà,  lugar,  tempo,  etc. 
+
+iába \,  passivo  simpliciter  dictum,  e  este  serve  por  ira,  e 
+por  mi,  ut  xeiábct \,  a  me  dictum. 
+
+^[  aipo,  que  se  junta  com  este  verbo,  quasi  quer  dizer 
+isto,  ou  assim,  aipoaê,  disse  isto,  disse  assim,  disse-o,  e 
+sempre  ha  de  ir  no  principio,  se  se  usar  d1  elle,  em  todos  os 
+tempos,  aipoerê,  aipotaê,  aipooyâbo. 
+
+^[  A  construcção  d1  este  verbo  aê  é  pôr-se  sempre  no  fim 
+das  outras  orações,  e  refere-se  á  cousa  assim,  como  se  disse. 
+Como  para  dizer:  digo  que  vou,  diz  açôaê,  vou  digo.  açóne- 
+ei,  irei  diz,  i.  e.  diz  que  hei  de  ir.  Diz  o  padre  que  vas,  toçôei- 
+ábarêendébe,  va;  diz  o  padre  a  ti,  et-sic  in  omnibus. 
+
+^f  O  gerúndio  alem  de  sua  própria  significação  que  é  di- 
+zendo, significa  eleganter  a  intenção,  e  é  muito  usado,  como 
+para  dizer:  sou  bom  para  ir  ao  ceo,  diz  aicôcatútaçóneibácu- 
+peoyábo,  sou  bom  va  eu  ao  ceo  dizendo. 
+
+igando-se  com  na  e  rua*,  in  fine,    alem   de  significar: 
+
+
+78  De  alguns  Verbos  Irregulares  de  aê.     Cap.  XVI. 
+
+não  ter  tal  intenção,  significa  também:  que  não  se  ha  de 
+effectuar  o  de  que  se  trata,  ut  ajúrtaxepóinaiiiyaborua^ > 
+venho  não  para  que  me  dem  de  comer.  Ao  pé  da  letra, 
+venho,  dar-me-hão  de  comer,  não  dizendo  eu,  não  porque 
+diga  eu.  E  alem  d^sso  dá  a  entender  que  lho  não  hão 
+de  dar. 
+
+oyepoçanongucârtapoeránenoyaboriia^ ,  cura-se  para  sarar, 
+mas  não  ha  de  sarar. 
+
+Outra  construcção  sua  é  juntar-se  com  supino  ou  gerún- 
+dio, e  não  significa  mais  que  o  que  o  verbo,  cujo  é  o  ge- 
+rúndio, e  sempre  se  prepoem,  ut  acepiâc ,  vejo,  aêcepiáca,  o 
+mesmo;  aço,  vou,  toco,  va,  teioçóbo ,  idem. 
+
+Assim  todos  os  seus  compostos  vão  a  gerúndio,  que  tem 
+diversas  significações,  ut  aecatúgitixóbo,  posso  eu  ir,  terceira 
+pessoa  ei,  vel  oecatú,  o  primeiro  é  mais  usado;  segunda  do 
+plural  peecatú.    aecatúcepiáea,   posso,  ou  sei  ve-lo. 
+
+ndaeteê,  vel  ndaetê,  e  ainda  por  isso  eu. 
+
+ndereteê,  tu. 
+
+ndeiteê,    elle,  ut  ndaeteêçaiiçúpa ,  e  ainda  por  isso  o  amo. 
+
+nãaeirankê,  negativo,  ainda  não,  sempre  o  ranhe  alem 
+do  gerúndio.  ndaéiçançiíparanM ,  ainda  o  não  amo,  ou 
+ndaeiranliê,  vel  ndaéi ,  somente  subintelligendo  o  gerúndio. 
+
+aetenhêçauçúpa ,  amo-o  frustra ,  tanto  como  açaiiçú- 
+tenliê. 
+
+aetenlieumêçaiiçúpa ,  não  o  ame  eu  debalde;  mas  n'esta 
+significação  não  se  usão  as  segundas  do  imperativo  senão 
+na  sua  própria  eretenJteumê ,  não  digas  debalde,  peyetenlieumê, 
+não  digais  debalde. 
+
+Em  seu  lugar  parecem  que  succedem  as  duas  muito  usa- 
+das eteumê,  peteumê,  que  significão :  guardai- vos  não,  ut  eteu- 
+mêeçóbo,  guarte  não  vas,  ou,  simpliciter,  não  vas,  que  é 
+o  imperativo,  ecommiê. 
+
+Estas  duas  ened* ,  penei'*,  vel  pei^,  também  parecem  im- 
+perativos de  aê ,  ut 
+
+eneíeçóbo,  penéipeçóbo ,  sus  vai,  ide,  que  tanto  monta 
+como  ecoai °,  pecoáin,  imperativos. 
+
+Também  se  juntão  com  o  presente  do  conjunctivo, 
+imperativo    e   permissivo,    eneUereçô,    peneltapeçô,    e     ainda 
+
+
+De  alguns  Verbos  Irregulares  de  aê.     Cap.  XVI.  79 
+
+com  a  segunda  e  terceira  pessoa,  ut  eneítaçóne,  sus  va  eu 
+embora,  néitoçô,  etc,  posto  que  nisto  tem-se  respeito  a  se 
+conceder  o  que  se  trata  á  segunda  pessoa  com  que 
+falíamos. 
+
+Também  se  diz  enei™,  vel  nei™  somente,  penei™,  subintel- 
+ligenclo  o  verbo. 
+
+teinhê,  também  in  tertia  de  taerihê,  também  se  junta 
+com  o  permissivo,  ut  teinhêtoçô,  mas  tem  esta  differença  do 
+gerúndio  que  o  gerúndio,  ut  teirihêoçóbc v,  embora  va-se, 
+ou  deixa-o  ir,  é  sendo  já  ido,  ou  indo-se.  teinhêtoçô,  não 
+sendo  ido. 
+
+aeumanímbaemonhánga  tanto  monta  como  aimonliâng- 
+umani™ ,  faço  de  vagar. 
+
+De  maneira  que,  sendo  ambos  affirmati vos ,  significa  de- 
+ter-se  muito  em  fazer  alguma  cousa,  ut  aeamanimbaegoábo, 
+detendo-me  muito  em  comer. 
+
+Sendo  qualquer  d'elles  negativo,  significa:  não  acabado 
+de  começar,  ut  ndáèiumammbaegoábo ,  ndaehimanímbaegoâbo- 
+ranhê,  aeumanímbaeueíma ,  ainda  não  acabo  de  começar  de 
+comer. 
+
+Finalmente  com  qualquer  particula  in  fine  de  aê  o  verbo 
+sempre  vai  a  gerúndio,  ut  aenliêuixóbo ,  aeiimãmiixóbo ,  i.  e. 
+açorihê,  açoumân. 
+
+tenaê,  composto,  tòn  no  principio  sem  nenhuma  mudança, 
+e  o  aê  conjugado,  quer  dizer  estar  fixo,  como  de  um  prego, 
+tenei,  está  fixo. 
+
+Também  se  faz  activo,  tenamoê,  tenimoyábo,  composto 
+também  com  mb,  rò,  ut  aimotên,  árotên. 
+
+ticoroê,  fiei,  vel  einhê,  in  plurali  tantum,  ser  muitos,  con- 
+juga-se  com  o  verbo,  e  o  tic  não  se  muda. 
+
+Usa-se  eleganter  do  futuro  do  conjunctivo,  éreme,  com  a 
+primeira  do  plural  yà  de  outro  verbo  em  lugar  do  futuro  do 
+mesmo  verbo,  ut  cetdoecáreme ,  ha  muitos  se  os  buscarem, 
+cetâyacecaéreme,  o  mesmo. 
+
+De  outras  Partículas  que  pedem  Gerúndio. 
+
+Outras  dicções  ha  que  pedem  gerúndio,  ut 
+memêj  meméte,  vel  memetené,  quanto  mais. 
+
+
+80  De  outros  Verbos  Irregulares.     Cap.  XVI. 
+
+auge,  rumbi,  então,  ou  depois  cTisto. 
+
+ijâ,  ainda  bem,  ijâoiemboémo,  ainda  bem  porque  o  ensinarão. 
+
+emonâ,  assim,  d' esta  maneira. 
+
+aeibê,  logo  em,  aquelle  ponto. 
+
+tè,  ecce,  eis  que,  teocíca,  eis  que  chegou. 
+
+E  com  estas  guardar  a  regra  do  optativo  e  pretérito 
+imperfeito  do  subjunctivo  que  se  lhe  hão  de  pôr,  logo  tem 
+o  mò  com  ellas,  etc,  ut 
+
+memétemonixêuixóbo ,.  quanto  mais  eu  houvera  cie  ir. 
+
+aeibémooçóbo,  logo  então  fora,  poderá  ir. 
+
+témoneaéremeocícamo ,  teraúmooú,  eis  se  chegara,  poderá 
+chegar  então,  e  fora  a  propósito. 
+
+tétemoouma* ,  terautêoú,  ó  se  chegasse,  se  acertasse  de 
+chegar. 
+
+emonâ,  aeibê,  auge  também  servem  para  a  regra  de  ad- 
+verbio. 
+
+De  raê. 
+
+raê  é  somente  da  terceira  pessoa,  significa:  diz  que, 
+dizem  que;  usa-se  d'elle  pondo  a  oração  assim  como  soa,  e 
+raê  in  fine,  ut 
+
+açôraê,  diz  que  vou,  ereçôraê,  diz  que  vas,  oçôraéne,  di- 
+zem que  irás,  ecoáíraê ,  imperativo,  diz  que  vas,  porque  se 
+communicão  as  linguagens  do  conjunctivo  e  imperativo: 
+vai,  vas,  faze,  faças,  tereçôraê,  diz  que  vas,  oçómoraémo, 
+diz  que  iria. 
+
+As  vezes  se  usa  d'elle  como  maravilhando-se  ou  caindo  na 
+conta,  e  então  ainda  que  tenha  ne,  não  é  futuro,  e  por 
+isso  se  não  põem  no  fim,  ut  arôceráneraê ,  em  fim  dizem, 
+que  fui? 
+
+De  outros  Verbos  Irregulares. 
+
+Estes  verbos  seguintes  mudão  algumas  letras,  e  não 
+guardão  a  regra  commum,  ut  patebit. 
+
+ajúr,  eu  venho,  erejúr,  tu,  oúr,  elle,  e  com  a  regra  do 
+adverbio  tilri ,  aquelle  vem,  o  qual  t  guarda  em  todos  os 
+tempos  que  não  tem  articulo,  ut  túreme.  fura,  tiiçãba. 
+
+
+De  outros  Verbos  Irregulares.     Cap.  XVI.  81 
+
+Gerúndio  uitú,  vindo  eu,  ejú,  tu,  ou,  ille,  plural  orojú, 
+yajú,  pejú,  ou. 
+
+Segunda  imperativa  ejôr,  vel  ejori,  pejôr ,  pejori,  e  por  isso 
+seu  composto  arúr  faz  erú,  vel  eruri. 
+
+Para  se  compor  com  mò,  ou  rò,  usa-se  da  terceira  pessoa, 
+ut  oúr,  amoúr,  aroúr,  et  melius  arúr,  colliso  o. 
+
+ajúb,  estou  deitado,  erejúb,  oiib ,  com  adverbio  tubi,  vel  túi, 
+o  qual  t  guarda  em  todos  os  tempos  que  não  tem  articulo ,  ut 
+túme ,  tuba,  tupdba,  gerúndio  uitúpa,  ejúpa,  oúpa,  plural  orojúpa, 
+pejúpa ,  oúpa,  compoem-se  com  mò  e  rò  sobre  a  terceira 
+pessoa,   ut  amoúb ,  arúb  pro  aroúb. 
+
+ain,  estou  sentado,  terceira  pessoa  com  adverbio  céni,  o 
+qual  ç  guarda  em  todos  os  tempos  que  não  tem  articulo,  ut 
+céneme,  cena,  gerúndio  uiténa,  estando  assentado,  eína,  oína, 
+plural  oroína,  yaína,  perna;  seus  compostos  aimê,  aindê  guar- 
+dão  o  mesmo. 
+
+aicô ,  com  todos  seus  compostos,  estou,  aicobê,  aicotébe™. 
+Na  terceira  pessoa  com  adverbio  cecóu,  o  qual  ç  guarda  por 
+todos  os  tempos  que  não  tem  articulos,  ut  cecóreme,  ceco,  cecoába, 
+gerúndio  uitecôbo,  estando  eu,  eicóbo,  oicóbo,  plural  oroicóbo,  ya- 
+icóbo,  peicóbo. 
+
+aiquê,  entro,  terceira  com  adverbio  ceiquéu,  o  qual  ç  guarda 
+em  todos  os  tempos  que  não  tem  articulo,  ut  cekpiéreme,  cei- 
+quê,  gerúndio  uiteiquébo,  vel  ulquébo ,  entrando  eu,  elquébo, 
+oiquébo. 
+
+apinô,  apoti ,  terceira  oepinô ,  oepoti,  com  adverbio  cepinón, 
+cepotm,  o  qual  ç  guarda  em  todos  os  tempos  que  não  tem  ar- 
+ticulo, ut  cepinóneme,  cepotíreme,  etc,  na  terceira  do  gerúndio 
+oepinómo,  oepotiábo. 
+
+a  ró,  eu  vou,  nas  segundas  do  imperativo  ecoái^,  pecoái^,  vai, 
+ide.  Aliquando  dicitur  ecoa,  quasi  indignanter ,  como :  vai  na 
+má  hora.     Negativo  ecoaumê. 
+
+Todos  estes  atraz  são  neutros,  ut  patet,  os  dous  seguintes 
+são  activos. 
+
+a/f/c,  eu  derrubo,  terceira  pessoa,  com  adverbio  ceitíci,  o 
+qual  ç  guarda  em  todos  os  tempos  que  não  tem  articulo,  ut 
+celtí cerne,  eeitíca. 
+
+
+82  De  outros  Verbos  Irregulares.     Cap.  XVI. 
+
+ajâr ,  eu  tomo,  erejâr,  tu,  ogoâY ,  ille,  com  adverbio  tári ,  o 
+qual  t  guarda  em  todos  os  tempos  que  não  tem  articulo,  ut 
+táreme,  tara,  gerúndio  tà,  verbal  mi,  mijara,  xeremijára. 
+
+Todos  os  t  e  ç  d'estes  verbos  são  relativos  que  se  hão 
+de  mudar  em  r,  com  o  caso  expresso,  etc,  e  os  que  tem  ç,  hão 
+de  ter  por  absoluto  t,  ut  supra  in  principio  dictum  est, 
+pag.  17  ut 
+
+ain,  téna,  teime, 
+
+aicô,  teco, 
+
+aiquê,  teiquê, 
+e  sobre  o  t  se  hão  de  formar  os  verbaes,  ut  tenclâba,  tecoára, 
+tecoába,  teiqiieçára,  teiqueçdba. 
+
+
+Laus   Deo. 
+
+
+^^  <âb^  <^A,  <^^>  <££B>  íÊ£áB>  e£B>  <^^  <£S*B  <B=B>  <^*^>  «Ss£b  ^%£l  <<^B  k=i?í£»  (s£<S>  < 
+
+
+vv 
+
+
+^ 
+
+
+^\íl/4hNjl//m 
+
+
+»    <&><*í>>    «S^C??    <'^5^    0<9'    <OÍ^)    <S 
+
+
+im#: 
+
+
+4^  ^^^/^^^^ 
+
+
+M^^^A^^^ 
+
+
+■^k07- 
+
+
+^ 
+
+
+^ 
+
+
+> 
+
+
+-^  ^^><S^K^Ú^6^^^ 
+
+
+xíW^>v  ^  >*L.  *A*  -*X  ^ 
+
+
+-•   Ay*    ^  ^   /y*     ---     *y*     -  -     ~y-  *y*     "     -y-     "     *y* 
+
+
+'tf^V^ 
+
+
+^^^^ 
+
+
+»     a.  X  Ju  JL  .^  ^  w»w  JL  */w  ?_  Ju  JL  *A*  JL  tA^^Wxii 
+
+
+2b£21« 
+
+
+^m  w  w  w 
+
+
+'      *W   TL   _A L   wW    J ^   JL   vA,    JL    wV/>,^  \Ar    JL    wV,  Jm.  vVr*  ^^  >A/y->^v(Vy^^X^t^^>/>ors 
+
+
+CH^     -w  w     Hi*  -        »y»      —   —      »-y  ~y->     -—    —     ~V<      —    -       »y 
+
+

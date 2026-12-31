@@ -1,0 +1,12 @@
+source_file: church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt
+assignments:
+- row_id: church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904--church-of-scotland-scottish-liturgy-1637-ed-cooper-1904
+  work: Church of Scotland, Scottish Liturgy 1637, ed. Cooper (1904)
+  author: church-of-scotland
+  locus: whole file
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: tradition
+  confidence: needs-ruling
+  note: The 1637 Scottish Prayer Book in Cooper's edition, with an introduction that names Jenny
+    Geddes. It sits on the nearest entry because S-109 is not on the tree. OCR good. Held for S-109.

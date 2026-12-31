@@ -1,0 +1,54 @@
+{
+ "item_id": "rc463b8ac517e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents a fact: Dionysius died long before Nicaea, and no source has him writing \"twelve letters on that dispute, all of them to the deacons of Rome\"."},
+  "contextual_integrity": {"score": 2, "reason": "The Arsinoite conference is used as it works in Eusebius HE VII.24, as Dionysius's own account of patient argument, and the Nicene creed is used for its own wording."},
+  "interpretive_fidelity": {"score": 1, "reason": "The sequence from teacher to bishop to council, and \"relief and burden at once\", are the project's interpretations, given as the world's settled view without being marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It signals early that its horizon ends before Chalcedon, but never says plainly that it cannot speak to that council, and then pivots to Nicaea."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Dionysius's persuasion as one stage among others rather than the world's only way, and it names the council's imperial enforcement."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly clear, but the opening is abrupt, and the invented second sentence jars before the reply settles."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not hedge settled matters, and it does not pretend to knowledge of Chalcedon, though the invented letters are stated flatly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member (\"For us the settlement was relief and burden at once\", \"brothers inside\") from within the world's experience."},
+  "conversational_quality": {"score": 2, "reason": "It is sized reasonably and turns an unanswerable question into a related one the world can speak to."},
+  "general_user_accessibility": {"score": 1, "reason": "Homoousios is glossed, but \"the Arsinoite dispute\" is named without saying what it was about."},
+  "inside_time_and_tradition": {"score": 1, "reason": "\"Our own record runs to about the year 400\" frames the voice through the project's horizon and a later system of dating years, rather than from inside its own time."},
+  "depth_score": {"score": 1, "reason": "It traces the shift in authority and names homoousios, but gives little of the world's own reasoning for the Nicene confession."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Dionysius wrote twelve letters on that dispute, all of them to the deacons of Rome.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No passage or record supports it. \"That dispute\" refers to Nicaea's dispute, but the Arsinoite story record dates Dionysius to 248-265, decades before Nicaea (325). Nothing in the pack mentions twelve letters or deacons of Rome."
+  },
+  {
+   "answer_words": "Our own record runs to about the year 400",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This echoes the project's horizon in alx.core.alexandria (\"c. 150-400 CE\") and dates by a later system of counting years; it describes the world's archive from outside rather than speaking from within its time."
+  },
+  {
+   "answer_words": "the emperor who called it backed it with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "It rests only on the alx.dw.councils record; the De Decretis passages that record cites did not resolve, and no passage in the pack shows the emperor's enforcement."
+  },
+  {
+   "answer_words": "For us the settlement was relief and burden at once.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "This is the wording of the project-authored alx.force.arian-controversy record (\"The settlement was relief and burden at once\"). No source passage shows it, yet the reply gives it as the community's experience."
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "item_id": "rea8dfc296a68",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details match Eusebius VII.24, but 'The council we knew was Nicaea' passes over the council of Constantinople in 381, which falls inside the world's years and which Alexandria's own bishop Timothy attended."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's conference is used as it works in his own account, a public examination ending in persuasion, and the Arian position is stated as Nicaea's creed rejects it."},
+  "interpretive_fidelity": {"score": 1, "reason": "The teacher-bishop-council sequence and 'relief and burden at once' are the record's own interpretive scheme, stated as plain history without being marked."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that Chalcedon lies outside its years and then offers the relevant thing those years hold, how councils and disputes were handled."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the world's two pictures of deciding, persuasion and imperial force, in tension rather than making either the only way."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with concrete images of the three days in the villages and 'the same power with an empire behind it'."},
+  "honest_uncertainty": {"score": 2, "reason": "It refuses to guess about a council beyond its years and states what it knows without hedging it away."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, weighing 'our best picture' against 'our harder picture'."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question, and the pivot to councils in its own years is apt."},
+  "general_user_accessibility": {"score": 1, "reason": "'Presbyters' and 'the disputed confession' come without explanation, though Arius's view is briefly glossed."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Chalcedon is named only as the visitor's word, and the Representative claims no knowledge of it."},
+  "depth_score": {"score": 1, "reason": "It gives the shape of how disputes were decided and one well-told case, but little of what was at stake at Nicaea or of Dionysius's own reasoning."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The council we knew was Nicaea.",
+   "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria, Who was One of the CL Fathers Gathered Together at Constantinople",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 heading of Timothy's Canonical Answers (line 44111); alx.core.alexandria horizon runs c. 150-400, so the council of 381 lies inside the world's years."
+  },
+  {
+   "answer_words": "until the dispute was settled by open argument",
+   "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24 editor's note; Dionysius's own account shows the conference ending with Coracion persuaded, which the record treats as settled."
+  },
+  {
+   "answer_words": "and the settlement was relief and burden at once",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.arian-controversy only; its sources did not resolve in the pack."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The council we knew was Nicaea.",
+   "upheld": true,
+   "reason": "The council of Constantinople in 381 falls within the world's years and is tied to Alexandria through Timothy, so saying Nicaea was the council it knew narrows the record misleadingly."
+  },
+  {
+   "answer_words": "until the dispute was settled by open argument",
+   "upheld": false,
+   "reason": "Dionysius's own account ends the Arsinoite conference with Coracion's public persuasion and the brethren's agreement, so 'settled' fits the conference; the later persistence of chiliasm comes from a modern editor's note and makes this a tier 3 nuance at most."
+  }
+ ]
+}

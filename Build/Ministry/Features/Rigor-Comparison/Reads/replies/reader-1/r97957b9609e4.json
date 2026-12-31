@@ -1,0 +1,93 @@
+{
+ "item_id": "r97957b9609e4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Leonides details match Eusebius as the record gives them, but the reply asserts a sweeping negative fact no source supports."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Leonides story is used as Eusebius frames it: persecution entering a household, with the mother's check on the boy's zeal."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'No Christian in Alexandria ever met underground, at any time, in any persecution' is a supposition presented as fact, deduced from silence where the record says meeting places cannot be described."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It says a wave 'found people where they lived' and leaves out the flight and exile the world's own record names, such as 'Bishops fled' and Dionysius driven out."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening 'is not something our life holds' is stiff and odd, though the Leonides story is vivid."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "An absolute negative is stated as settled where the honest limit is that the sources say little about meeting places."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, through the world's own story and its question of staying turned toward God."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain, easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the reply speaks from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one concrete story but little of the world's own reasoning about persecution, flight or martyrdom."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever met underground, at any time, in any persecution.",
+   "source_words": "Alexandria's Christian meeting places left little physical trace and the sources describe souls and books more than rooms, so the look of our meeting places cannot be told.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.limit.material-remains use_note means and not_for ('inferring layouts or locations of meeting places'); no source passage supports the absolute negative."
+  },
+  {
+   "answer_words": "When a wave came, it found people where they lived.",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time. And every place that had been the scene of some of the successive sufferings which befell any of us, became a seat for our solemn assemblies",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Dionysius, Epistle XII, anf06 lines 11396-11545; Eusebius HE VII.22.4, npnf201 lines 41084-41090 ('field, desert, ship, inn, prison'); record alx.dw.empire 'Bishops fled.' Flight and scattered assembly were part of the world's experience."
+  },
+  {
+   "answer_words": "As an old man he was bound, tortured and long imprisoned, and did not yield.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in any record or passage in the pack; it rests on Eusebius HE VI.39, which the pack does not show."
+  },
+  {
+   "answer_words": "Hiding beneath the earth as a way of life is not something our life holds.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: awkward, record-like phrasing that reads as generated rather than spoken."
+  }
+ ]
+}

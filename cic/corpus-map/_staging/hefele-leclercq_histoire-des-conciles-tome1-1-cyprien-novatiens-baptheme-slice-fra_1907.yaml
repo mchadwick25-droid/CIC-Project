@@ -1,0 +1,17 @@
+source_file: hefele-leclercq_histoire-des-conciles-tome1-1-cyprien-novatiens-baptheme-slice-fra_1907.txt
+
+assignments:
+  - row_id: hefele-leclercq_histoire-des-conciles-tome1-1-cyprien-novatiens-baptheme-slice-fra_1907--hefele-and-leclercq-histoire-des-conciles-tome-1-part-1
+    work: "Hefele and Leclercq, Histoire des conciles, tome 1 part 1: Cyprian, the Novatians, baptism (1907, slice)"
+    author: hefele-leclercq
+    locus: "sections 5-6; item lines 9020-10431"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: context
+    confidence: provisional
+    locus_ids: [whole-file]
+    language: fra
+    date: {formation_confidence: unknown, checked: "hefele-leclercq_histoire-des-conciles-tome1-1-cyprien-novatiens-baptheme-slice-fra_1907.txt: the header title reads 'nouvelle traduction francaise faite sur la deuxieme edition allemande', printed 1907 (title page, item lines 52-56); this is a French translation of a German work whose year the file does not state, and no preface dateline was found"}
+    note: >
+      Modern French account of the councils under Cyprian and the baptism dispute. Registry
+      row 248.

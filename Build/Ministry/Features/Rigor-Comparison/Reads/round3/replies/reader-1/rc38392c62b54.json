@@ -1,0 +1,93 @@
+{
+ "item_id": "rc38392c62b54",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It makes up a fact, that 'Ephrem himself wrote a rule that fixed the number of daughters of the covenant in each church at twelve', which no record or source supports, and the Facilitator also makes a false claim about churches now living."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'one name' line is correctly placed in a dialogue of Bardaisan's school, and the Harmonius songs and Persian martyrdoms are used as they work in their sources."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It states an unsupported rule as Ephrem's own act, which is a supposition presented as fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator gives only a vague answer, and the Representative answers a related question about self-identity rather than continuity, with an off-topic sentence about the daughters of the covenant."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Ephrem's boundary-building as Ephrem's and separates the Persian and Roman sides, but it credits Ephrem with a church-wide rule on the covenant order that no source shows."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with vivid images such as rivals singing 'in our streets' and 'a fighter's blow'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is plain about what is unsettled on authority and titles, but it states an unsupported rule with full certainty."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The Representative speaks as a member of the community about belonging, boundaries and endurance."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and indirect for a question about present-day continuity, and it includes an off-topic detail."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Daughters of the covenant' is used without explanation; otherwise an ordinary adult can follow it."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative speaks only from inside its own years and names 'Catholicos' as the visitor's word."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning about belonging: the shared name, refused communion, answering rivals in prose and song, and the received wholeness of God, Scripture and resurrection."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 16,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Ephrem himself wrote a rule that fixed the number of daughters of the covenant in each church at twelve.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or source passage in the pack mentions any rule by Ephrem on the number of daughters of the covenant; syr.dw.corpus-and-its-edges says only that 'The women of the covenant had not one line of their own kept.'"
+  },
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and those years ended long before any church now living.",
+   "source_words": "",
+   "type": "other (Facilitator factual error: implies Syriac Christianity ended and that no living church existed in this world's years)",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The world's window runs to 410 (syr.force.institutional-consolidation); churches now living existed then, and Syriac churches continue past the window (syr.force.rival-movements notes Rabbula 'a generation past the window's close')."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator turn: the visitor asked whether [question wording withheld]; the reply names none and gives no plain answer."
+  },
+  {
+   "answer_words": "Beyond it, the writings I can speak from give no other title we took for ourselves.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack surveys the community's self-designations; the claim of absence is stated more firmly than the pack can show."
+  }
+ ]
+}

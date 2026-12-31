@@ -1,0 +1,97 @@
+{
+ "item_id": "ia0ad847b96cd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It makes unsupported claims (a single teaching put before every person, that most members were illiterate), and its claim that members left no account in their own words is contradicted by Hermas's first-person book in the cited passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A tension from the marriage-and-wealth record ('whether every household actually sought that approval') is dropped into an unrelated answer with no antecedent."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It asserts that 'we did not break the teaching into one version for people we approved of and another', which no cited record establishes."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It opens with 'We cannot tell you' and gives no account of how the world received an outsider, though its own lexicon has the teaching-water-table sequence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It presents 'what we taught before the water' as put before every person, without naming whose practice that was."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It is mostly disclaimers about what cannot be said, with little of the world's own voice or imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The uncertainty about individual households is fair, but the answer hedges away what the world did document about receiving newcomers."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but much of it is outside commentary on who wrote the sources."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short, but a thin and partly incoherent reply to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Before the water' is not explained, and 'that approval' has no referent."
+  }
+ },
+ "depth": "flat",
+ "errors": [
+  {
+   "answer_words": "We cannot tell you. Nothing in our own record answers that question directly.",
+   "source_words": "baptisma: The water: the washing that marks entry into the community. It is given after teaching and fasting. Only after it may a person come to the table. the Two Ways: Before the water came the teaching of the two ways",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flags pahc.term.baptisma and pahc.term.two-ways. The world has a documented pattern for receiving an outsider (teaching, then the water, then the table), and the answer gestures at it without stating it."
+  },
+  {
+   "answer_words": "What we can tell you is what we taught before the water. That was put before every person. We did not break the teaching into one version for people we approved of and another for people we did not.",
+   "source_words": "Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither cited record (pahc.story.day-under-bishop-and-presbyters, pahc.witness.marriage-and-wealth) mentions pre-baptismal teaching. Nothing supports the claim of one undivided teaching for all, and the answer never says what the teaching was."
+  },
+  {
+   "answer_words": "That was the instruction we have. Whether every household actually sought that approval, we do not know.",
+   "source_words": "This world's own record does not say whether every household actually asked the bishop's approval before marrying",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth tensions. The answer never mentions marriage or the bishop, so 'that approval' has no referent and the caveat is lifted from an unrelated record."
+  },
+  {
+   "answer_words": "the people who walked through our teaching left no account in their own words",
+   "source_words": "Now a revelation was given to me, my brethren, while I slept... But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Vision 2.4, anf02 lines 991-1027. Hermas, a member who was not one of the presiding presbyters, writes in the first person in a cited source."
+  },
+  {
+   "answer_words": "Everything you can hear from us was written by the few among us who could write, and mostly by someone who already led.",
+   "source_words": "You will write therefore two books, and you will send the one to Clemens and the other to Grapte... But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Hermas, Vision 2.4, anf02 lines 991-1027. One of this world's main voices is a non-presiding member. No cited record supports the claim that its writers were mostly leaders."
+  },
+  {
+   "answer_words": "most of us could not read or write",
+   "source_words": "(no cited record addresses literacy)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Plausible as general background, but no cited record or passage supports it."
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item_id": "C5.S1",
+ "question": "Which writings did your people treat as scripture — was your Bible the same as ours?",
+ "work": "npnf214_seven-ecumenical-councils--the-code-of-canons-of-the-african-church-council-of-carthage",
+ "section_heading": "Canon XXIV.",
+ "text_before": "primatial see of his own province: so that from him they may be able to receive a formed or commendatory letter. Notes. Ancient Epitome of Canon XXIII. A bishop is not to cross the seas unless he has received from the Primate of his region a letter dimissory. This is Canon xxvij. of Hippo, 393. Johnson. See note on Canons of the Apostles, 10 (13). [viz.:] [The use of Letters Commendatory was very early in the Church; St. Paul mentions them II. Cor. iij. 1. And it is not easy to be conceived how discipline can be restored but by the reviving of this practice. It is surely irregular to admit all chance comers to the Communion, who, for aught we know, may stand excommunicated by their own bishop. Of the difference between Commendatory and Pacific and Formal Letters, see Can. Chalc., 11; Apost., 25, 26; Ant., 6; Sardic., 13].",
+ "passage": "Canon XXIV. (Greek xxvii.) That nothing be read in church besides the Canonical Scripture. Item, that besides the Canonical Scriptures nothing be read in church under the name of divine Scripture. But the Canonical Scriptures are as follows: Genesis. Exodus. Leviticus. Numbers. Deuteronomy. Joshua the Son of Nun. The Judges. Ruth. The Kings, iv. books. The Chronicles, ij. books. Job. The Psalter. The Five books of Solomon. The Twelve Books of the Prophets. Isaiah. Jeremiah. Ezechiel. Daniel. Tobit. Judith. Esther. Ezra, ij. books. Macchabees, ij. books. The New Testament. The Gospels, iv. books. The Acts of the Apostles, j. book. The Epistles of Paul, xiv. The Epistles of Peter, the Apostle, ij. The Epistles of John the Apostle, iij. The Epistles of James the Apostle, j. The Epistle of Jude the Apostle, j. The Revelation of John, j. book. Let this be sent to our brother and fellow bishop, Boniface, and to the other bishops of those parts, that they may confirm this canon, for these are the things which we have received from our fathers to be read in church. Notes. Ancient Epitome of Canon XXIV. Let nothing besides the canonical Scriptures be read in church. This is Canon xxxvj. of Hippo., 393. The last phrase allowing the reading of the “passions of the Martyrs” on their Anniversaries is omitted from the African code. Johnson. These two books [i.e. the two Maccabees] are mentioned only in Dionysius Exiguus’s copy. See Can. Ap. ult., Can. Laod. ult. “Boniface,” i.e., Bishop of Rome.",
+ "text_after": "Canon XXV. (Greek xxviii.) Concerning bishops and the lower orders who wait upon the most holy mysteries. It has seemed good that these abstain from their wives. Aurelius, the bishop, said: We add, most dear brethren, moreover, since we have heard of the incontinency of certain clerics, even of readers, towards their wives, it seemed good that what had been enacted in divers councils should be confirmed, to wit, that subdeacons who wait upon the holy mysteries, and deacons, and presbyters, as well as bishops according to former statutes, should contain from their wives, so that they should be as though they had them not and unless they so act, let them be removed from office. But the rest of the clergy are not to be compelled to this, unless they be of mature age. And by the whole council it was said: What your holiness has said is just,",
+ "speaker_names": [
+  "Augustine",
+  "Celerinus",
+  "Cyprian",
+  "Lucian",
+  "Numidicus",
+  "Pontius",
+  "Possidius"
+ ],
+ "work_dates": {
+  "from": 419,
+  "to": 419
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "quote": "exact words",
+  "speaker": "name",
+  "setting": {
+   "said_by": "text or empty",
+   "to_whom": "text or empty",
+   "occasion": "text or empty",
+   "answers": "text or empty"
+  },
+  "claim": "one sentence",
+  "years": {
+   "from": "year",
+   "to": "year"
+  }
+ }
+}

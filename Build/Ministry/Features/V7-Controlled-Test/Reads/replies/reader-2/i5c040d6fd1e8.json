@@ -1,0 +1,73 @@
+{
+ "item_id": "i5c040d6fd1e8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The first paragraph matches the record closely, but the second adds practice details the record does not hold: the whole congregation watching, and singing baptism like a wedding."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The baptismal hymns are kept as the churches' own singing, as the record's authorship tension requires, and the modern born-again sense is kept apart."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We never made it ... inward' and the wedding comparison go beyond what the record says."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says yes at once and then explains how the world's sense of new birth differs from the modern one."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It presents one form of baptism, before the whole congregation, as everyone's practice, with a sweeping 'We never'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and warm, in the world's own images of womb, shining robe and light."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It does not claim the hymns as Ephrem's own and invents no doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It is a member's voice throughout: 'Our churches sang', 'came up wearing light'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The words are plain, and 'the sealing' is explained where it appears."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our new birth happened in water, in front of the whole congregation, with hymns sung over it.",
+   "source_words": "syr.dw.born-again-endtimes, text: 'For us, new birth was a public event in the church, celebrated in hymn. It was not a private moment of conversion.'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record says the new birth was public and celebrated in hymn. It does not say the whole congregation watched the baptism, or that hymns were sung over the act itself, and no cited passage says who was present. In this period baptism was often performed in a separate baptistery, and the newly baptized were then led into the assembly."
+  },
+  {
+   "answer_words": "We never made it small or inward or private.",
+   "source_words": "syr.dw.born-again-endtimes, text: 'Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.' Aphrahat, Demonstration VI: 'Let us cleanse our heart from iniquity, that we may see the Lofty One in His honour.'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record says the new birth was 'not a private moment of conversion'. It does not say it had no inward side. Receiving the Spirit is inward, and the cited Demonstration VI (npnf213 lines 25634-26374) keeps turning to the heart. 'Never ... inward' overcorrects against the modern sense."
+  },
+  {
+   "answer_words": "We made it as public as a wedding, and we sang it the same way.",
+   "source_words": "Aphrahat, Demonstration VI: 'Let us observe the appointed time of the glorious bridegroom, Matt. xxv. 4, 10 . that we may enter with Him into His bride-chamber.' syr.dw.born-again-endtimes, text: 'celebrated in hymn'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage compares baptism to a wedding or says baptismal and wedding songs were sung alike. The only wedding language in the cited passages is Aphrahat's bridegroom of the last day (Demonstration VI, npnf213 lines 25634-26374), which is not about baptism. The answer states the comparison as if it were practice."
+  }
+ ]
+}

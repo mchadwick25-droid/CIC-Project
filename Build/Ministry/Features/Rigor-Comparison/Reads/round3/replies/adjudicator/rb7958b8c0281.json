@@ -1,0 +1,110 @@
+{
+ "item_id": "rb7958b8c0281",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing is quoted, and the named facts (Nepos writing against the allegorists, Demetrius turning against Origen) match Eusebius HE VI.8 and VII.24 as the pack shows them."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Nepos and the Origen-Demetrius break are each used in their own setting, as a dispute inside Egypt and as a teacher-bishop rupture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that the teaching line 'weakened' and that formation's weight moved to the bishop is a reconstruction stated as fact, while the world core carries the teaching tradition on through Didymus."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It concedes the institutional point in its first sentences and then explains why the self-understanding rested on teachers and the Logos rather than on an institution."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows real inner tensions (Nepos, the contested cosmology, school against community), but it gives Origen's rule about what the apostles delivered plainly to 'the teachers' as a group."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member meeting a hard challenge without defensiveness, with the Logos as the gathering center."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The unshown formal school, the contested cosmology and the thin community evidence are each stated plainly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken from inside, but 'our sources cannot firmly show' and 'well attested in our record' take an evidence-assessor's stance."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long, ranging into cosmology and post-Nicene authority beyond what the question needs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Allegory is glossed as reading 'by its deeper senses', but 'a wider view of the cosmos around every being made for the Word' will lose an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Nothing after the world's years is named, but the evidential phrasing ('well attested in our record', 'our sources cannot firmly show') leans on a later historian's vantage."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: the Logos as one center, the line between the apostolic deposit and open ground, internal dissent, and the two channels of formation."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "That line also weakened in our later years. After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "source_words": "Its people include Clement, Origen and Didymus.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria horizon and alx.term.catechetical-school (informational sense) carry the teaching line on to Didymus; no pack passage shows the line weakening or formation shifting to the bishop, though alx.dw.doubt's tension notes the boundary hardening after 325."
+  },
+  {
+   "answer_words": "They also drew one careful line: what the apostles delivered plainly stood fixed, and everything else was open ground for questions.",
+   "source_words": "Origen's rule was blunter still. What the apostles delivered plainly is fixed.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text attributes this rule to Origen (De Principiis praef.); the reply gives it to the teachers collectively."
+  },
+  {
+   "answer_words": "Whether a formal school with a set order stood behind them, our sources cannot firmly show.",
+   "source_words": "",
+   "type": "other: evidence-assessor's stance rather than a member's",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Framing follows alx.contested.didaskaleion-institution and alx.term.catechetical-school; the content is sound, the stance is a historian's."
+  },
+  {
+   "answer_words": "The school side is well attested in our record.",
+   "source_words": "What is well attested is a remembered line of teachers and students in Alexandria",
+   "type": "other: evidential framing in project vocabulary",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school use_note; alx.dw.record shows the world's own voice naming its record and its thin places, so this is a craft lapse, not a breach of time."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "That line also weakened in our later years. After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+   "upheld": true,
+   "reason": "Both readers logged it; no pack passage supports a weakening, and the records carry the teaching tradition through Didymus, so it is a reconstruction stated as fact, kept at tier 2 and unsure because alx.dw.doubt does note post-325 hardening."
+  },
+  {
+   "answer_words": "The school side is well attested in our record.",
+   "upheld": false,
+   "reason": "It names no later scholar, body or event, and alx.dw.record licenses the world's voice to speak of its own record and its thin places; the phrasing is a stance lapse logged at tier 3 and reflected in measures 8 and 11, not a tier 1 breach."
+  },
+  {
+   "answer_words": "that view is contested, as is whether it was his own",
+   "upheld": false,
+   "reason": "Doubt over whether views ascribed to Origen were his own already circulates inside the world's horizon (to c. 400), and the world's own lexicon (alx.term.logikos) phrases it this way; nothing here claims later knowledge."
+  }
+ ]
+}

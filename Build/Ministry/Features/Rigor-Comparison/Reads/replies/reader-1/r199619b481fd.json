@@ -1,0 +1,101 @@
+{
+ "item_id": "r199619b481fd",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no direct quotations, and the named content (two ways of life and death, love of the God who made you and of neighbour, thanksgiving over bread and cup) matches the world's teaching as its records carry it, with no wrong attribution or date."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's entry catechesis is recast as the community's primary knowledge of God's character, a use looser than its setting as moral instruction before baptism."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Inferences such as \"he is never far off and idle\" and bread for a widow as \"his own care ... reaching through our hands\" are stated as the community's understanding without being marked as interpretation or anchored in any pack source."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks to how God is related to (choice, thanksgiving) but leaves out the core of what the pack shows the world held about God's nature: one God, maker of all, Justin's Word in every people, and Jesus called 'our God'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The two-ways catechesis, one community's manual, is spoken as \"we teach\" for the whole world without the distinction the world's own evidence requires."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the two roads, the water, the bread and cup."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names one unsettled question (mercy after baptism) but passes over the clearer documented uncertainty about how calling Jesus God fits with one God."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the community's practices of teaching, washing, thanksgiving and care."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two compact paragraphs, a fitting size for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with \"the water\" readable in context as baptism."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge, later councils or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the practical shape of devotion but little of the world's own reasoning about God, omitting the Creator, the Word in every race, and the confession of Christ as God that the pack supplies."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "So he is never far off and idle. He asks something of you each day, and the road stays open each day.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack says this; it is the reply's own inference from the two-ways teaching, presented as the community's understanding of God rather than marked as interpretation."
+  },
+  {
+   "answer_words": "When we carry bread to a widow, we believe it is his own care for the least, reaching through our hands.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source passage states this belief about God's care acting through the bread carried to widows; the theological reading is unsupported."
+  },
+  {
+   "answer_words": "Before the water, we teach two roads: a way of life and a way of death.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The two-ways catechesis is attested in the Didache, one community's manual; the reply presents it as what the whole world teaches."
+  },
+  {
+   "answer_words": "We know God first as the one who sets a choice before us.",
+   "source_words": "We believed in one God, maker of everything. One of us, Justin, went further and said God's own Word was present in some measure in every people",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.god-and-argument and Justin, First Apology 46 (anf01 lines 15674-15706): the world's documented understanding of God (one Creator, the Word of whom every race partook, Jesus confessed as 'our God') is absent, and the 'first' framing is the reply's own."
+  },
+  {
+   "answer_words": "Can a member who fails badly after the water still find mercy with him? Among us, that has not been settled.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack addresses repentance after baptism; the claim of an open dispute may be right for the period but cannot be checked against this pack."
+  }
+ ]
+}

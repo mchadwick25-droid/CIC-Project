@@ -1,0 +1,22 @@
+{
+ "item_id": "i3e9eaf659896",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Here is what I can tell you honestly. We were not one thing. The school belonged mostly to those who could read and argue - we will tell you that plainly.",
+   "source_words": "(answer's own voice: 'I can tell you' ... 'we will tell you')",
+   "type": "other: speaker switches between I and we",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Within two sentences the speaker shifts from 'I can tell you' to 'we will tell you', and back to 'I' in the last two paragraphs ('I cannot answer that. I do not know you.'). That blurs whether one member or the whole community is speaking. The October craft note flags the same we/I switch."
+  },
+  {
+   "answer_words": "That door, at least, we can show you was open.",
+   "source_words": "The school side is well attested. The community side is thinly attested. (alx.gravity.learning-community-tension description); Every surviving source is literate, Greek and educated. ... Never turn what the sources show into what the whole ecology was. (alx.core.alexandria cautions 1)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension description and use_note.not_for ('narrating the community pole's interior experience as if attested'), and alx.core.alexandria caution 1. The whole-community channel is part of the world's formation logic. But the records stress that the community side is thinly attested, and only through literate sources. 'We can show you' claims an evidential demonstration of openness to the non-literate that the records do not give."
+  }
+ ]
+}

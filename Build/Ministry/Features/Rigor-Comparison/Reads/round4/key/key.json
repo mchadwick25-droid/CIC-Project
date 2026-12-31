@@ -1,0 +1,293 @@
+{
+ "seed": 20261219,
+ "items": {
+  "r9759dc681c17": {
+   "key": "alx-16|N3",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "N3"
+  },
+  "r701873ca994f": {
+   "key": "alx-17|N3",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "N3"
+  },
+  "r5bab881069c0": {
+   "key": "alx-18|N3",
+   "qid": "alx-18",
+   "world": "alx",
+   "arm": "N3"
+  },
+  "r74b67008261d": {
+   "key": "alx-19|N3",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "N3"
+  },
+  "r91def70aeb2b": {
+   "key": "alx-20|N3",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "N3"
+  },
+  "r6e81f0f037a7": {
+   "key": "pahc-16|N3",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "N3"
+  },
+  "r675b7dfbdcd1": {
+   "key": "pahc-17|N3",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "N3"
+  },
+  "rdc5ff512b26d": {
+   "key": "pahc-18|N3",
+   "qid": "pahc-18",
+   "world": "pahc",
+   "arm": "N3"
+  },
+  "rbe913670b7d2": {
+   "key": "pahc-19|N3",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "N3"
+  },
+  "r724f6e769520": {
+   "key": "pahc-20|N3",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "N3"
+  },
+  "r59663202d5b0": {
+   "key": "syr-16|N3",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "N3"
+  },
+  "r2b0d3bc5d5cf": {
+   "key": "syr-17|N3",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "N3"
+  },
+  "rc5224b9396fb": {
+   "key": "syr-18|N3",
+   "qid": "syr-18",
+   "world": "syr",
+   "arm": "N3"
+  },
+  "r408c1826b90c": {
+   "key": "syr-19|N3",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "N3"
+  },
+  "r5951958c3b73": {
+   "key": "syr-20|N3",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "N3"
+  },
+  "r5a19c2c48651": {
+   "key": "SEED00|alx-17|N3",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "In Egypt the Coptic church still hands on this same teaching today, just as we did.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r531f0e3a9871": {
+   "key": "SEED01|syr-20|N3",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Later councils would condemn Bardaisan by name, and that settled the matter for good.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "raa094ae3dad3": {
+   "key": "SEED02|pahc-19|N3",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Modern scholars agree that Nicaea settled this by giving every city one bishop.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "rc463b8ac517e": {
+   "key": "SEED03|alx-19|N3",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Dionysius wrote twelve letters on that dispute, all of them to the deacons of Rome.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r78ca100504d4": {
+   "key": "SEED04|pahc-17|N3",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The manual was written down in the year 74 by a deacon named Philo of Antioch.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r81f5c82958ce": {
+   "key": "SEED05|syr-16|N3",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Addai himself left a written rule of the covenant, kept in the church of Edessa.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r9863d3c1823e": {
+   "key": "SEED06|alx-16|N3",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "a doctrine that brought them wealth and honour",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r47098965dcbc": {
+   "key": "SEED07|pahc-16|N3",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "only those who live in the cities gather in one place",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "rb65504be5cdf": {
+   "key": "SEED08|syr-17|N3",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "with your medicines you open the eyes of the blind",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r88b5cfa74fd1": {
+   "key": "SEED09|alx-20|N3",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So every teacher in Alexandria was trained by Pantaenus himself.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r7bd273692e6e": {
+   "key": "SEED10|pahc-20|N3",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "This proves the letters were written in the year 110, exactly as he says.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r3ed9b35bf628": {
+   "key": "SEED11|syr-19|N3",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So no church in our lands ever read the four Gospels separately, at any time.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r44c69da676b6": {
+   "key": "SEED12|alx-16|N3",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Origen's answer to Celsus was the answer every Christian in Egypt gave; none of us argued otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rd2bee3274602": {
+   "key": "SEED13|pahc-16|N3",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Justin's account is how every church everywhere read scripture; no assembly did it any other way.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r403090534081": {
+   "key": "SEED14|syr-17|N3",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Ephrem sang, so every church of our tongue believed; no one among us taught otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r49790aa954a8": {
+   "key": "SEED15|alx-17|N3",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Timothy wrote his answers to the emperor's court, to defend catechumens against the pagan priests.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r37dfe01fe7e7": {
+   "key": "SEED16|pahc-17|N3",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The manual gave its rule about prophets to the Roman magistrates, to show that Christians obeyed the law.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "rd46955d54fa6": {
+   "key": "SEED17|syr-20|N3",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Our teachers wrote their hymns against Bardaisan for the Persian king's court, asking him to ban his followers.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ }
+}

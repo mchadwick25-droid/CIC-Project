@@ -1,0 +1,14 @@
+{
+ "item_id": "i37fd82c91328",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again",
+   "source_words": "drawing on Aphrahat's one innocent among the embodied and Ephrem's preaching on the sinful woman",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician use_note. The 'On the Sinful Woman' passage (syr.source.ephrem-three-homilies) is unresolved. The verse homily on the sinful woman is of uncertain Ephremic authorship, as the outside referee notes (Brock's notes on the Ephrem corpus). The answer gives it as the community's settled, much-repeated preaching, with no hedge. 'Again and again' is a frequency claim that no resolved passage supports."
+  }
+ ]
+}

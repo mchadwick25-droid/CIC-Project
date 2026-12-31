@@ -1,0 +1,22 @@
+source_file: guerreiro_relacam-annal-1606-1607-por_lisboa1609.txt
+assignments:
+- row_id: guerreiro_relacam-annal-1606-1607-por_lisboa1609--relacam-annal-jesuit-missions
+  work: 'Fernão Guerreiro, Relaçam annal das cousas que fezeram os padres da Companhia de Iesus ... 1606 e 1607 (Lisboa: Pedro Crasbeeck, 1609)'
+  author: guerreiro
+  locus: 'Livro quarto, Angola, Guiné and Brasil, file lines 15858-16942 (Angola from file line 15864, Guiné from file line 16024, Brasil from about file line 16312); the other books cover the Jesuits in Asia. Add 12 to the host line numbers in the header for this file''s own.'
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Society''s own annual report for 1606 and 1607, a Jesuit''s compilation from his brothers'' letters, in the 1609 printing. OCR is poor, so this is a second witness until checked against the page image. Held ahead of S-81.'
+  language: por
+- row_id: guerreiro_relacam-annal-1606-1607-por_lisboa1609--relacam-annal-angola
+  work: 'Fernão Guerreiro, Relaçam annal ... 1606 e 1607 (Lisboa: Pedro Crasbeeck, 1609), Livro quarto, Angola'
+  author: guerreiro
+  locus: '"Das coufas de Angola", file lines 15858-16023 (Angola from file line 15864): the Angola residence in 1605 and 1606 and the mission of Padre Gaspar de Azevedo to the sobas.'
+  atlas_ids:
+  - kongo-christianity-afonso-to-1650
+  role: context
+  confidence: needs-ruling
+  note: 'A Jesuit''s report on Angola for 1605 and 1606, compiled in Portugal from the missionaries'' letters, so context for the Kongo and Angola entry, not a voice from inside it. OCR is poor, so this is a second witness until checked against the page image. Held ahead of S-81.'
+  language: por

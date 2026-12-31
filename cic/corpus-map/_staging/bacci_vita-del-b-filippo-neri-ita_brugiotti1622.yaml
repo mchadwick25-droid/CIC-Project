@@ -1,0 +1,13 @@
+source_file: bacci_vita-del-b-filippo-neri-ita_brugiotti1622.txt
+assignments:
+- row_id: bacci_vita-del-b-filippo-neri-ita_brugiotti1622--bacci-vita-del-b-filippo-neri-1622
+  work: Bacci, Vita del B. Filippo Neri (1622)
+  author: bacci
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The first Life of Philip Neri (Rome, 1622), from the canonization processes, in Italian. Primary
+    original-language voice; OCR fair. Held for S-66.
+  language: ita

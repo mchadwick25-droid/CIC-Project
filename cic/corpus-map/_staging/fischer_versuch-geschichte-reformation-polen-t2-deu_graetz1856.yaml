@@ -1,0 +1,12 @@
+source_file: fischer_versuch-geschichte-reformation-polen-t2-deu_graetz1856.txt
+assignments:
+- row_id: fischer_versuch-geschichte-reformation-polen-t2-deu_graetz1856--versuch-reformation-polen-t2
+  work: 'G. W. Th. Fischer, Versuch einer Geschichte der Reformation in Polen, T. 2 (Grätz, 1856)'
+  author: fischer
+  locus: 'The whole volume: file lines 13-19720 (a host line number plus 12 gives this file''s line number); ''Dritter Abschnitt. Von 1586 bis 1632'' at file line 39; the Anhang at file line 18464.'
+  atlas_ids:
+  - anti-trinitarian-currents-servetus-polish-brethr
+  role: context
+  confidence: needs-ruling
+  note: 'A later history (nineteenth century) in German, not a document of the period; it treats the anti-Trinitarians. The Fraktur OCR is fair. The same text is bound into the Google item versucheinerges00fiscgoog, whose vendored file keeps Erster Theil only. Held ahead of S-05.'
+  language: deu

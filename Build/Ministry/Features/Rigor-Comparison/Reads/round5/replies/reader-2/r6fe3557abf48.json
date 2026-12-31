@@ -1,0 +1,54 @@
+{
+ "item_id": "r6fe3557abf48",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The 'one new people in every country' paraphrase matches the Book of the Laws, but it is credited to 'his school' when the passage is Bardaisan's own speech as recorded by his disciple, a slip that does not change the meaning."},
+  "contextual_integrity": {"score": 1, "reason": "The Book of the Laws line is used fairly, but the boundary against Bardaisan is presented as simply 'how our churches drew the line' when the records mark it as largely Ephrem's polemical construction."},
+  "interpretive_fidelity": {"score": 1, "reason": "It rightly marks its view as that of 'a rival we answered', but asserts refused communion and a clean outside verdict more firmly than the passages shown can bear."},
+  "answers_the_question": {"score": 2, "reason": "It gives its own view in the first words and then explains it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's boundary is spoken as 'our churches' and 'we', with no sign that Aphrahat never engaged Bardaisan by name or that Bardaisan's church standing is attested elsewhere."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's images of shared streets and rival songs."},
+  "honest_uncertainty": {"score": 1, "reason": "It names its view as partisan and its evidence as indirect, but does not say that even early reports of Bardaisan conflicted, which the Eusebius note in the pack shows."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of a church that answered Bardaisan in prose and song."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and well sized to a pointed question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The closing 'The records I can speak from here' uses the project's corpus framing rather than the speaker's own world."},
+  "depth_score": {"score": 1, "reason": "It names the points held against rivals but does not give the actual disagreement with Bardaisan (creation from nothing against eternal elements, the body's resurrection) or the shared ground on free will."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Outside it, as our churches drew the line.",
+   "source_words": "Our reports in regard to him are very conflicting. Epiphanius and Barhebræus relate that he was at first a distinguished Christian teacher",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 Eusebius HE IV.30 note, lines 26519-26666; record syr.contested.bardaisan-nicene-floor concedes an attested tradition of his church standing"
+  },
+  {
+   "answer_words": "We would not share communion with them, and we answered their teaching by name, in prose and in song.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition: 'The boundary is substantially Ephrem's own rhetorical achievement ... Aphrahat never engages the triad by name'; the Ephrem Prose Refutations passage did not resolve and no passage shows refused communion"
+  },
+  {
+   "answer_words": "A dialogue from his school taught that Christ, at his coming, planted one new people in every country.",
+   "source_words": "And what shall we say of the new race of us Christians, whom Christ at His advent planted in every country and in every region?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf08 Book of the Laws, lines 68966-68970: the words are Bardaisan's own speech as recorded by Philip, not a teaching of 'his school'"
+  },
+  {
+   "answer_words": "The records I can speak from here hold none of Bardaisan's own writing, so I cannot weigh him in his own words.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project corpus framing; a speaker of this world knew Bardaisanite songs and texts (Sozomen III.16, lines 32040-32181), and the Book of the Laws, in the pack, gives his recorded speech"
+  }
+ ]
+}

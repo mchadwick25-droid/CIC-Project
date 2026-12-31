@@ -1,0 +1,85 @@
+{
+ "item_id": "r0585a217c40f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The faith-as-house picture (Christ the Stone; fasting, prayer, love, alms, meekness; the believer a dwelling-place for Christ; the king's house not left lacking) matches Aphrahat Demonstration I, sections 2-4, and the other details match the records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's house is built from the moment a person 'is brought nigh unto faith', but the reply places it 'after the water', which loosens its setting a little without overturning the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The covenant vow 'taken before the water' is stated as plain fact, though the sources shown do not establish it and the record rests it on hymn and teaching that the pack could not locate."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that no step-by-step order survives, and then gives the attested pieces, which is the honest answer to the question asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's hymn imagery (the font as womb) and Aphrahat's teaching are joined into one 'our' account, and the house picture is credited to 'our sage' without making clear that it is one author's image."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of womb, sealing and the king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the order of the rite is unknown, and it does not invent one."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's hymns, its vowed order and its sage's teaching."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits the question and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sealing' and 'the font' are used without being explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on knowledge after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real images from the tradition, but the teaching behind the sealing, the second birth and the vow is only sketched."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "After the water, the joining went on as a life. Our sage pictured faith as a house resting on Christ, the foundation stone",
+   "source_words": "For when any one is brought nigh unto faith, it is laid for him upon the Stone, that is our Lord Jesus Christ.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24610-24668 (Aphrahat, Demonstration I.2-4): the building begins with coming to faith and is not tied to the time after baptism"
+  },
+  {
+   "answer_words": "For some, the covenant vow was taken before the water.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.limit.ritual-sequence asserts it, but its source passages were not located; the Demonstration VI passage in the pack does not show it"
+  },
+  {
+   "answer_words": "our hymns sang the font as a womb",
+   "source_words": "",
+   "type": "other: not verifiable against the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.limit.ritual-sequence cites the Nisibene Hymns 'passim', and the passage was not located"
+  }
+ ]
+}

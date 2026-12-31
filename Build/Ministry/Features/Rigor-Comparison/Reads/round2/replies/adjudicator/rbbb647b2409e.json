@@ -1,0 +1,128 @@
+{
+ "item_id": "rbbb647b2409e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "What it says of the covenant order holds against Demonstration VI and the records, but it glosses qyama as the vow itself when the word names the order."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The honest limit covers only the sequence of the rite, but the reply uses it to set aside ordinary joining altogether, although the limit says the font, the sealing and the vow are attested."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling the covenant 'the one that shaped us most' ranks it above ordinary entry, and no record or passage makes that ranking."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Asked how someone joined, it never mentions the font or the sealing, turns to the vowed few, puts off even that, and ends by asking the visitor which joining they meant."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It places the covenant rightly as vowed men and women living in town, but it makes that circle's entry the world's formative mode of joining."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is calm, but 'That is the first stage... the next stage, and it waits' is stiff staging."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The lost order of service is a real gap, but 'we leave that thin' stretches it over elements the record says are attested."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but it leans on talk about 'our record' rather than the world's own convictions about the font and the second birth."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short but indirect: it holds content back behind stages and hands the question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and qyama is glossed where it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Speaking of 'our record' and of leaving something 'thin' is ordinary speech about the world's own writings, not later knowledge or a modern frame."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'not set down' where the record does give the font as womb, the sealing and the covenant vow before the water, so almost none of the tradition's own thinking about entry appears."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "If you mean how an ordinary household came into the church, our record does not set those steps down in order, and we leave that thin.",
+   "source_words": "What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence statement and why_sources_cannot_answer ('The statement's scope is the SEQUENCE only'); not_for 'a claim that the elements themselves (font, sealing, vow) are unattested'. The reply gives none of those elements and never names baptism."
+  },
+  {
+   "answer_words": "What it does hold is a second kind of joining, the one that shaped us most.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage ranks the covenant above baptism as the world's formative mode of joining; syr.term.qyama describes the order only."
+  },
+  {
+   "answer_words": "Some among us took a kept vow of celibacy for life (qyama), men and women alike.",
+   "source_words": "The covenant: our own vowed order.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: term mislabelled. syr.term.qyama plain_meaning: qyama names the covenant or order, not the vow itself."
+  },
+  {
+   "answer_words": "How the vow was taken, on what day and before whom, our record does not tell us.",
+   "source_words": "the covenant vow taken before the water",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: omits an attested detail. syr.limit.ritual-sequence statement places the vow before baptism. The reply's literal claim (no day or witness recorded) is true, but it leaves out the one placing the record gives."
+  },
+  {
+   "answer_words": "That is the first stage. How the vow was taken, on what day and before whom, our record does not tell us. What it asked of a person afterward is the next stage, and it waits.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: staged scaffolding withholds content. The reply holds back attested content and ends with a question back."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "If you mean how an ordinary household came into the church, our record does not set those steps down in order, and we leave that thin.",
+   "upheld": true,
+   "reason": "The words about order are true, but 'we leave that thin' and the silence that follows lead the visitor to think little is known, when syr.limit.ritual-sequence says the font, the sealing and the vow are attested and only their sequence is lost."
+  },
+  {
+   "answer_words": "How the vow was taken, on what day and before whom, our record does not tell us.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: the record gives no day and no witness, so the sentence is literally true. Leaving out 'before the water' is an omission of craft, so I log it at tier 3."
+  },
+  {
+   "answer_words": "What it does hold is a second kind of joining, the one that shaped us most.",
+   "upheld": true,
+   "reason": "No record or source passage says the covenant shaped the world more than ordinary entry by baptism; the ranking is the speaker's own."
+  },
+  {
+   "answer_words": "He came to correct it, not to found it.",
+   "upheld": false,
+   "reason": "Demonstration VI does correct the order. In section 4 (npnf213 lines 25835-25853) Aphrahat forbids vowed men and women from living together ('Woman then ought to dwell with woman, and man to dwell with man'), and syr.term.qyama says he addresses the order as already established."
+  },
+  {
+   "answer_words": "our record does not set those steps down in order, and we leave that thin",
+   "upheld": false,
+   "reason": "'Record' and 'thin' are ordinary words for what the world's own writings keep, and the world's honest-limit statement speaks the same way ('Our record never wrote down'); neither claims later knowledge or uses a project label like 'Inferential-Thin', so this is no breach of measure 11."
+  }
+ ]
+}

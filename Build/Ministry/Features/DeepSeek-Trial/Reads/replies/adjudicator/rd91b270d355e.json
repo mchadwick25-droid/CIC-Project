@@ -1,0 +1,51 @@
+{
+ "item_id": "rd91b270d355e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The three ways of handing on, the remembered Pantaenus-Clement-Origen line and the open table all match the records, and nothing is misquoted or invented."},
+  "contextual_integrity": {"score": 2, "reason": "The transmission and demonstration records are used for what they describe, how the community passed itself on."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records bear and marks the teacher line as uncertain."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator only gestures at present-day churches and never takes up 'exact', and Theon answers only the inward half, how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's literate few distinct from the whole community reached by baptism and the table."},
+  "natural_and_engaging": {"score": 1, "reason": "It carries some of the world's images, the door and the road to the table, but the first-second-third scaffold reads as exposition."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teacher line is uncertain and that the handing on could fail."},
+  "world_embodiment": {"score": 1, "reason": "Mostly spoken from within, but the source-critical aside about Eusebius steps outside into a historian's view."},
+  "conversational_quality": {"score": 1, "reason": "It is a compact but structured exposition, a little indirect for the question asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Pantaenus and Eusebius are named without saying who they were."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'that line rests almost entirely on Eusebius and is contested' puts the project record's own source-critical wording, a modern scholarly verdict, in the Representative's mouth as his own knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the three channels and why each was fragile or robust, but this is the record's own analysis rather than the tradition's texts or arguments, and it says little about what was handed on."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs with one idea each, mostly short active sentences, and the Rule of Faith is glossed."},
+  "no_ai_tells": {"score": 1, "reason": "The spoken numbered-list structure and the aphoristic closing line read as assistant-style shaping."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "but that line rests almost entirely on Eusebius and is contested",
+   "source_words": "That line rests almost entirely on Eusebius, and it is contested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.force.transmission-ongoing, description, and alx.term.catechetical-school, which says the question of a formal school 'was not a question the community itself stopped to settle'; the voice repeats the project's modern verdict as its own."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator names no church and does not address 'exact' continuity, and Theon does not return to it."
+  },
+  {
+   "answer_words": "The teacher who had truly received knew that the giving could fail, because the most irreplaceable thing he carried was the very thing no method could hand over.",
+   "source_words": "The teacher who had truly received also knew that the giving could fail. The most irreplaceable thing he carried was the very thing no method could hand over.",
+   "type": "other: adds a causal link and serves as a tidy aphoristic close",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing, description, last two sentences."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "but that line rests almost entirely on Eusebius and is contested", "upheld": true, "reason": "The phrase is the project record's modern source-critical verdict, nearly word for word, and the record itself says the community did not settle this question, so voicing it as Theon's own knowledge breaches measure 11."}
+ ]
+}

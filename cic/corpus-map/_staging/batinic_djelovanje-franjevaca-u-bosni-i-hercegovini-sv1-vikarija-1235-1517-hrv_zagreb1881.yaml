@@ -1,0 +1,12 @@
+source_file: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-vikarija-1235-1517-hrv_zagreb1881.txt
+assignments:
+- row_id: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-vikarija-1235-1517-hrv_zagreb1881--batinic-djelovanje-sv1
+  work: 'Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak I: Vikarija 1235-1517 (Zagreb: Dionička tiskara, 1881)'
+  author: batinic
+  locus: 'The whole volume (file lines 13-11125): Predgovor at file line 293, chapters II-VII from file line 2617, the list of vicars at file lines 11025-11068. A host line number plus 3 gives the file line.'
+  atlas_ids:
+  - franciscan-order-era-6
+  role: context
+  confidence: needs-ruling
+  note: 'A later history written by a Bosnian Franciscan about his own vicariate to 1517; it is context for the order''s Bosnian province, not a witness from the period. Held ahead of S-25. The OCR is good, so quotes can be checked against the text directly.'
+  language: hrv

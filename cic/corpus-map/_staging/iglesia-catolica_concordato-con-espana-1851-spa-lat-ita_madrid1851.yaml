@@ -1,0 +1,16 @@
+source_file: iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851.txt
+assignments:
+- row_id: iglesia-catolica_concordato-con-espana-1851-spa-lat-ita_madrid1851--concordato-of-1851-between-the-holy-see-and-spain-madrid
+  work: Concordato of 1851 between the Holy See and Spain (Madrid, 1851)
+  author: iglesia-catolica
+  locus: the concordat in 46 articles, Latin from file line 545 (host line 533) and Spanish from file
+    line 568 (host line 556) to Article 46 at file line 3159 (host line 3147); the Apostolic Letters from
+    file line 3194 (host line 3182); the royal decrees to file line 4715
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: The Holy See's and the Spanish crown's own concordat of 1851, in Latin and Spanish, with the papal
+    letters confirming it and the royal decrees that carried it out. Held ahead of S-99 (Catholic Spain
+    and Portugal at home).
+  language: spa-lat-ita

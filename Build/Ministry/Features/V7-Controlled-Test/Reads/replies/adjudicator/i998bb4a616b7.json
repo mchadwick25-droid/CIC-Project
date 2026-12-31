@@ -1,0 +1,89 @@
+{
+ "item_id": "i998bb4a616b7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin 67 details (reading 'as long as time permits', memoirs of the apostles or prophets, prayers, thanksgiving over bread and cup) are right, but the claim that the writers were also the leaders is in no record, and the president's instruction is dropped from the order."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin 67 is used for what it is, a description of the Roman Sunday gathering, and the answer marks it 'In Rome', so the first reader's concern belongs under fidelity to the world rather than here."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It turns 'the few among us who could write' into 'the ones who led', and it states the bishop-or-elders difference without the reconstruction marker the story record carries."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early and plainly why no typical day can be shown and gives the Sunday gathering, but it leaves out weekly-life material Justin 67 does hold ('we always keep together', the wealthy helping the needy)."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The gathering is marked as Rome's, but 'That gathering is what we can show you' leans on one Roman writer's account where the eucharistia record says the form varied and Justin's account must not be read as the most representative."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own image of the table forming the community again into one body."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence of the non-literate majority is stated well, but the Inferential-Thin bishop-or-elders contrast is stated flatly, and the silence about the rest of the week is put a little more absolutely than Justin 67 allows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as one of the many who could not write ('Most of us could not', 'We returned to that table')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The length suits the question, but the last paragraph raises the bishop-or-elders point without saying what the difference was, so it ends on a loose end."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and eucharistia is explained when it first appears."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The writers among us were also the ones who led - the people who wrote letters to other churches, who carried correction across distances, who argued about whether one bishop or a council of elders should govern.",
+   "source_words": "Everything we left behind was written by the few among us who could write (pahc.limit.ordinary-majority statement); But you will read the words in this city, along with the presbyters who preside over the Church. (Hermas, Vision 2.4)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ruling on the readers' split (tier 3 against tier 2): tier 2. pahc.limit.ordinary-majority says only that the writers were the literate few. Hermas, Vision 2.4 (anf02 lines 991-1027) sets the writer beside 'the presbyters who preside', not among them, and Justin was not a presiding officer either. Making the writing class the leading class misstates whose voice the record carries, which is the very point the limit record makes."
+  },
+  {
+   "answer_words": "After that came prayers, and the thanksgiving meal",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things. Then we all rise together and pray",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: omission of a step. Justin, First Apology 67 (anf01 lines 16490-16535). The president's teaching comes between the reading and the prayers. That step is how a member who could not read had the text explained, which bears on the answer's own theme. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "The hours before it, the work that filled the rest of the week, what it meant to the person who could not read the scroll for themselves - we would rather tell you plainly that those details are missing than invent a day we cannot actually show you.",
+   "source_words": "And we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: leaves out material that was available. Justin, First Apology 67 (anf01 lines 16490-16535). Ruling on the readers' split (tier 2 flattened uncertainty against tier 3): tier 3. The things the answer names as missing (the hours, the work, what it meant to a non-reader) really are absent from the cited sources, so nothing false is said. The fault is that Justin's general lines on mutual reminding, help for the needy and keeping together were not offered, along with the marked reconstruction in pahc.story.day-under-bishop-and-presbyters."
+  },
+  {
+   "answer_words": "Whether you lived under a single bishop or a council of elders made a real difference.",
+   "source_words": "Inferential-Thin always, per Tier 4. ... Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters, divergence_note and text. Both readers rated this tier 2; ruled down to tier 3. The record's own approved tellable_as states the same thing as fact ('A member's ordinary day looked different under each of our two answers'), and so does its use_note. The answer's next sentence also gives the record's absent_detail ('we have no record of anyone who moved between the two'). What is lost is the reconstruction marker ('would have'), and the answer never says what the difference was. That is a real but small slip, not a misleading claim."
+  },
+  {
+   "answer_words": "That gathering is what we can show you.",
+   "source_words": "The fullest account (Justin's) must not be read as the most representative simply for being the most explained; which order was oldest or most widely kept, the record does not say.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.eucharistia evidential sense, and Didache 9-10 (anf07 lines 12954-13006), where the cup comes before the bread. The answer does say 'In Rome', so this is a matter of emphasis. It does not mark the account as one writer's description, written for outsiders."
+  }
+ ]
+}

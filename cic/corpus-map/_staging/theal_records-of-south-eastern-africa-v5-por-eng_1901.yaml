@@ -1,0 +1,12 @@
+source_file: theal_records-of-south-eastern-africa-v5-por-eng_1901.txt
+assignments:
+- row_id: theal_records-of-south-eastern-africa-v5-por-eng_1901--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. V (London: William Clowes and Sons for the Government of the Cape Colony, 1901)'
+  author: theal
+  locus: 'The papers of 1548-1608 from file line 11750; the 1563 order on the ecclesiastical administrator of Mozambique (Portuguese file lines 12614-12624, English file lines 12665-12672); the treaty of 1629 with the Monomotapa (Portuguese from file line 13945, its church article at file lines 13959-13962; English from file line 14113, the church article at file lines 14127-14132). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: 'Crown, viceregal and notarial papers in the original Portuguese with Theal''s English: context for the friar missions and the Mutapa mission, since the religious appear in them as subjects of royal orders and of the treaty, not as authors. The treaty article that the Monomotapa shall let the religious build churches and baptise is the passage for S-33. Ready to quote once checked against the scan; OCR fair. Held ahead of S-33 and S-81.'
+  language: por

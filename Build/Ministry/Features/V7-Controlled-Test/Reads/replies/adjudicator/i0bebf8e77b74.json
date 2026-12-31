@@ -1,0 +1,89 @@
+{
+ "item_id": "i0bebf8e77b74",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The physician's mercy and secrecy, the healed fighter's return and the absence of mind-quieting techniques all match syr.dw.penitence-prayer, and nothing in the resolved Aphrahat XXI passage contradicts it, though the Demonstration VII passage itself did not resolve."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's medicine of penitence concerns the wounds of sin, and offering it to a mind that will not settle, without saying the wound is sin, stretches it, though the record itself makes the same bridge."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Treating restlessness as a wound to confess is an unmarked interpretive leap, and the closing promise of 'brothers and sisters' and of no 'settled mind' go a little past the record."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens 'Yes' and says at once what the practice offers and what it does not."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The use note ties the teaching to Aphrahat, but the answer gives it as what 'our teachers' said, which blurs one author into the community."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own imagery of the field physician and the battle line."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that a technique for quieting the mind was not this world's idiom, without hedging or filling the gap."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's convictions: penitence as medicine and the struggle as ongoing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs, sized well to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The sentences are plain, but 'this fight' and 'the line' are never tied to the struggle against sin, so the central metaphor floats for a general reader; the second reader's score is upheld."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What we had instead was a craft for treating the wound - showing it, naming it, receiving the medicine of penitence, and being restored to the fight.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note, and source locus 'VII (the whole teaching on penitents)'. In Aphrahat the wound is sin. Offered unmarked to [question wording withheld], it implies the restlessness is a sin to confess, which the source does not say. The project-authored record text ('For the one who cannot quiet their own head ... our pastoral craft was the medicine of penitence') makes the same stretch, and the answer carries it on. Both readers agree; upheld at tier 2."
+  },
+  {
+   "answer_words": "Our teachers spoke of this the way an army doctor speaks about wounds. Everyone in this fight gets wounded, they said.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note; source syr.source.aphrahat-demonstrations-hallock VII. The Ephrem source is cited but unresolved, so the plural is not shown to hold. The record's own 'Our teachers talked like field surgeons' invites the blur."
+  },
+  {
+   "answer_words": "We did not promise anyone a settled mind as the gift of belief.",
+   "source_words": "techniques for quieting the mind are not this world's own idiom - its gifts here are the physician's mercy and the long endurance, offered as what they are",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.penitence-prayer tensions. The record says only that mind-quieting techniques are not its idiom. A stated refusal to promise a settled mind is the answer's own inference, close to the record but not marked as inference."
+  },
+  {
+   "answer_words": "and brothers and sisters to stand in the line with you",
+   "source_words": "The fallen fighter, healed, goes back into the line.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer text. The record speaks of the healed returning to the line, not of a promise of companions alongside. This is an added flourish."
+  },
+  {
+   "answer_words": "Everyone in this fight gets wounded, they said.",
+   "source_words": "Everyone in this war gets wounded.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained metaphor. syr.dw.penitence-prayer text. The spiritual combat behind 'this fight' and 'the line' is never named, so a general reader cannot tell which war is meant."
+  }
+ ]
+}

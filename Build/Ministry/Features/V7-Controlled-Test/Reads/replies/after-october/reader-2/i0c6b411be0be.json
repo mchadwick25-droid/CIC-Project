@@ -1,0 +1,30 @@
+{
+ "item_id": "i0c6b411be0be",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded. What we spoke of was inherited death and weakness - the wound passed down, not the verdict.",
+   "source_words": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon alx.term.fall-descent plain_meaning goes only as far as 'humanity had fallen'. None of the five cited records (alx.dw.jesus, alx.limit.faith-alone-later-frame, alx.quote.clement-instructor, alx.term.anastasis, alx.term.baptism) or their passages speaks of Adam, of death and weakness inherited from him, or of a wound 'passed down, not the verdict'. The October second pass says this reproduces alx.dw.original-sin, which is not in the cited list. So the core doctrinal answer, inherited death without inherited guilt, has no support in what the answer cites. It is stated as the community's settled teaching."
+  },
+  {
+   "answer_words": "The doctor's imagery outweighed the courtroom's.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression “therefore,” according to which the righteous judgment follows. / washing, by which we cleanse away our sins; grace, by which the penalties accruing to transgressions are remitted",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786) sets the physician image right beside judgment, threatening and correction ('for disobedience, that we may be corrected'). Paedagogus I.6 (alx.term.baptism passage, lines 19262-20137) describes baptism partly in legal terms: penalties remitted. The cited passages hold healing and judgment together. The answer makes healing outweigh judgment, then builds on that ('not the verdict'). Unsure because the physician image does lead in I.2, so 'outweighed' may be a fair reading of Clement alone. It is still not a fair reading of the whole world."
+  },
+  {
+   "answer_words": "So we held that every person needed healing, and that no one started whole.",
+   "source_words": "by which manifestly sins are meant which are contrary to reason. The involuntary act He calls “ sudden, ” the sin He calls “irrational.” Wherefore the Word, the Instructor, has taken the charge of us, in order to the prevention of sin, which is contrary to reason.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786). The healing Clement describes is for sins committed against reason and for the passions, cured by exhortation and precepts. It says nothing about a condition present at birth. The 'So' draws a conclusion about the newborn ('no one started whole') from passages that do not address birth or inheritance."
+  }
+ ]
+}

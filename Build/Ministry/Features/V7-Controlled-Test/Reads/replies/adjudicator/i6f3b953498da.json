@@ -1,0 +1,89 @@
+{
+ "item_id": "i6f3b953498da",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Persian suspicion, taxing and killing match Sozomen II.9, and the rivals, the Roman-side cost and the covenant match their records, but 'Everyone gave up other names' is the answer's own framing with no record behind it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Sozomen's persecution account, Aphrahat XXI's vexation at the taunt, and the choir tradition (marked as later accounts) are each used in their own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Recasting a boundary the church kept (refused communion) as a personal surrender 'everyone' made goes past syr.dw.one-church, and the absolute claim about women's writings is not marked as inference."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "From the first line it names concrete things given up: communion with rivals, safety and life in Persia, standing in Roman cities, and marriage for the vowed."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Persian and Roman costs and the covenant are kept distinct, but the opening presents refused communion as a universal personal sacrifice ('Everyone'), and the answer then hedges it without support."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly in voice, but dangling references ('that warning', 'the question', 'the sage') make parts read as if earlier sentences were cut."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the real gap about ordinary members' inner costs, but adds a doubt no record raises about whether 'every church in our world said the same thing', tied to a 'warning' never stated."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, in the world's own terms: the covenant, 'under that crown', the name, the two empires."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, and it jumps between topics, with a source-limits paragraph that breaks the flow."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', Marcion, Bardaisan and Mani go unintroduced, and the question the sage was troubled by is never stated."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Everyone gave up other names.",
+   "source_words": "The church handled them not with councils or force, in these years, but by keeping the line clear. We would not share their communion.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church text. The record describes a boundary the church kept, not a sacrifice every member made, and 'Everyone' makes it universal. The answer's own next paragraph ('at least where that warning was given') contradicts it. Both readers agree; upheld at tier 2."
+  },
+  {
+   "answer_words": "That was how it was done, at least where that warning was given. Whether every church in our world said the same thing, we cannot tell you.",
+   "source_words": "the church's response in-window was refutation and boundary, not coercion",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: dangling reference, plus a hedge the record does not raise. syr.dw.one-church positions. No warning has been mentioned, and the record states the boundary as the church's practice without regional doubt. The second reader's tier 2 is reduced to tier 3: the effect is confusion and a mild over-hedge, not a misleading claim about the world, and since Ephrem's refutations are one author's, caution about the whole network is not baseless."
+  },
+  {
+   "answer_words": "The sage said the question troubled him. He answered it from Scripture, not by claiming the prayers had worked.",
+   "source_words": "I have heard a reproach, which has greatly vexed me. ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained reference. Aphrahat Dem. XXI, npnf213 lines 27414-27992. The claim fits the source, but the answer never states the taunt or says who 'the sage' is."
+  },
+  {
+   "answer_words": "What that felt like from the inside, not one woman of our own wrote down. Not one line from any of them was kept.",
+   "source_words": "the inward texture of ordinary members' costs is thin in the record - what survives is the leaders' and the martyrs' price",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.cost-distance tensions. No cited record or resolved passage makes this absolute claim of absence; the Harvey source that might is not vendored. The first reader's tier 2 (unsure) is reduced to tier 3: an absence claim like this is very probably true for the covenant daughters of this window, and it invents no content. Its fault is that it is stated more absolutely than the cited material supports."
+  },
+  {
+   "answer_words": "Later accounts say the women's choirs sang our hymns in the churches, teaching the people what we believed.",
+   "source_words": "The story that Ephrem founded the women's choirs is later tradition, first told by Jacob of Serug; later accounts say covenant daughters sang the madrashe, and only later memory, first in Jacob of Serug, says Ephrem founded the choirs.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: reading-note craft. The answer handles the choirs correctly, as later accounts. But the project-authored use_note 'means' of syr.story.choirs-tradition states the Jacob of Serug point twice in one garbled sentence, and its absent_detail says 'sixth-century memory' while its telling dates Jacob's homily 'around the year 500'."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+source_file: osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911.txt
+assignments:
+- row_id: osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911--francisco-de-osuna-tercer-abecedario-espiritual-1527
+  work: Francisco de Osuna, Tercer abecedario espiritual (1527)
+  author: osuna
+  locus: file lines 39360-71922
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: A Spanish Franciscan's book of prayer (1527), the one Teresa of Ávila says taught her; in Spanish.
+    Primary original-language voice, OCR good. Held for S-06, as the Franciscan voice of the 1520s-30s.
+  language: spa

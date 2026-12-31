@@ -1,0 +1,102 @@
+{
+ "item_id": "re534ed04f92b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply quotes nothing, and none of its named facts contradicts the passages or the records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The school's slow, repeated depth-reading is spoken as what 'we' do, which stretches a practice attested for the literate few, though no source is turned against its own point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Red Sea to baptism reading and the slow rereading habit are given as the community's settled practice without anything in the pack showing them, a mild overreach."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence gives the purpose (to be changed) and the rest gives the approach directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The school's way of reading is blurred into the whole community's, though the closing line names the internal dispute over how far deeper reading may go."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of the door, the clearing eye and the Teacher."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the reach of the deeper reading is still argued, which the Nepos chapter in Eusebius supports."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about Scripture as the Word's address and the rule of faith."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Word himself' is used as the name of a person without saying who that is, which an ordinary reader may not follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing from after the world's years or from outside its tradition appears."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: a real surface, deeper senses placed by the Word, difficulty as teaching, and the handed-down faith as the bound."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "So we read slowly, and again, and a hard place is the Teacher asking us to look longer.",
+   "source_words": "treating the school's depth-formation as the whole community's",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension use_note not_for and description ('The school side is well attested. The community side is thin.'); alx.term.allegoria not_for 'presenting allegorical reading as the uncontested practice of all Egyptian Christians'"
+  },
+  {
+   "answer_words": "We read that crossing as the act of the same Word who now brings us out of slavery through the water of baptism.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows the Red Sea and baptism typology; alx.term.christological-reading senses.personal names only the crossing. The reading is not false (it has a scriptural root in 1 Cor. 10) but is not shown here."
+  },
+  {
+   "answer_words": "What the church has always taught and handed down holds every reading on its tether.",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.kanon-pisteos; the De Principiis preface passage did not resolve in the pack, and 'always' is a little stronger than the record."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We read the Scriptures to be changed by them.",
+   "upheld": false,
+   "reason": "Reading to be changed is the purpose the records give for Scripture heard through every channel, including the homily and the Psalm prayed aloud (alx.term.scripture-as-address senses.personal), so this sentence does not narrow the school's practice into the whole community's; the scope problem lies in the later 'we read slowly, and again' line."
+  },
+  {
+   "answer_words": "We read that crossing as the act of the same Word who now brings us out of slavery through the water of baptism.",
+   "upheld": false,
+   "reason": "The pack does not show it, but it is not false or more certain than the tradition can bear, since the crossing as baptism is a reading rooted in Scripture itself; under the rubric an uncovered claim is kept at tier 3, unsure, not tier 2."
+  },
+  {
+   "answer_words": "So we read slowly, and again, and a hard place is the Teacher asking us to look longer.",
+   "upheld": true,
+   "reason": "Slow, repeated reading of hard places is the literate school's practice; the learning-community record says the community side is thin and forbids treating the school's depth-formation as the whole community's, yet the reply gives it as what 'we' do."
+  }
+ ]
+}

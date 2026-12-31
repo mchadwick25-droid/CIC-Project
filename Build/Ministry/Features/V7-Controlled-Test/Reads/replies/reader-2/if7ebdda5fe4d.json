@@ -1,0 +1,105 @@
+{
+ "item_id": "if7ebdda5fe4d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The one quotation matches the record's modern_rendering of Philocalia I.11 ('As man consists of body, soul, and spirit, so too does Scripture which has been granted by God for the salvation of men') and is correctly attributed to Origen."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's three-level rule is used broadly as he meant it, but his staged ladder (simple, advanced, perfect) becomes 'if it feels confusing... good. Stay there', which loosens his point that difficulty drives the reader on toward the higher senses."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Claims such as 'The teacher walked with the student through it, and the walking was the point' and 'Scripture read at depth, with a guide, over years' are given as the world's teaching, although no cited source supports them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names what the modern reader is missing in its first sentence and comes back to it plainly at the end: time, company and expectation."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Origen's systematized scheme and the literate school practice of reading with a teacher are presented as what 'we' all did ('Scripture among us was never a book left on a table'), against the not_for limits of alx.gravity.scripture-formative, alx.quote.origen-scripture-senses and alx.term.allegoria."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is vivid and warm, but leans on a repeated 'not X, it was Y' cadence ('The reading was not information transfer. It was an encounter...') that reads as assistant voice rather than the world's own."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Reading for deeper senses is presented as settled community practice, although the world's own records say it was contested inside Egypt (Nepos, Dionysius at Arsinoe) and that its primacy beyond the literate is held open."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions: Scripture as the Logos speaking now, difficulty as invitation, formation rather than information."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Six paragraphs is a little long for the question, and some points (reading alone, the Word speaking now) are made twice."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used in the opening paragraph without explanation, and 'the Word' is never connected to it for a general reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Scripture among us was never a book left on a table for a person to work through by themselves.",
+   "source_words": "not_for: asserting that it shaped the non-literate rural majority; presenting Origen's systematized allegorical method as ecology-wide (alx.gravity.scripture-formative); 'And if knowledge belong not to all ... yet written compositions are for the many.' (Clement, Stromata I.1)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The alx.gravity.scripture-formative description says 'confirmed Primary for the literate-attested ecology only'. Clement, Stromata I.1 (anf02 lines 27261-27665), writes so that a reader may 'read them under your hand'. No cited source says solitary reading 'never' happened."
+  },
+  {
+   "answer_words": "We sat them down with someone who had walked the road ahead of them, someone whose own formation was visible. The teacher did not explain away the difficulty. The teacher walked with the student through it, and the walking was the point. Scripture read at depth, with a guide, over years, was how a soul was remade.",
+   "source_words": "the didaskaleion ... What is well attested is the teachers and students - whether it was a formal school is disputed. (alx.term.catechetical-school); not_for: asserting that it shaped the non-literate rural majority",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records or passages describes this teacher-student method, its length ('over years'), or 'the walking was the point'. The answer presents the literate teacher circle as everyone's practice ('We sat them down') and states its own supposition as the world's teaching."
+  },
+  {
+   "answer_words": "Every level of the text - the plain sense, the deeper senses about Christ, the sense that touches the soul's own transformation - all of it was alive, all of it present.",
+   "source_words": "It was contested even inside Egypt - Nepos wrote against it, and Dionysius answered with three days of open argument, not decree. (alx.term.allegoria, evidential); not_for: treating allegorical reading as uncontested; Origen's scheme generalized as every Alexandrian reader's method",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.allegoria, alx.quote.origen-scripture-senses use_note, and Eusebius HE VII.24 (npnf201 lines 41227-41382). The multilevel scheme is Origen's systematization and was disputed within Egypt. The answer gives it as the whole community's settled way of reading and never mentions the dispute."
+  },
+  {
+   "answer_words": "And if it feels confusing, we would say: good. Stay there. The confusion is the door.",
+   "source_words": "that the simple may be edified by, as it were, the flesh of Scripture (for thus we designate the primary sense), the more advanced by its soul, and the perfect by the spiritual law",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Philocalia I.11, origen_philocalia_lewis1911.txt line 76. Origen's scheme moves readers upward through the senses, and the plain sense itself edifies the simple. 'Stay there' in confusion turns difficulty-as-invitation into staying put, a modern-sounding emphasis the source does not make."
+  },
+  {
+   "answer_words": "A fountain is not studied. It is drunk from.",
+   "source_words": "(no fountain image in any cited record or source passage)",
+   "type": "other: imagery not drawn from the cited sources",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited record or passage uses a fountain image. It may echo Origen's well imagery elsewhere, but here it is unanchored and presented as the world's own figure."
+  },
+  {
+   "answer_words": "The reading was not information transfer. It was an encounter that changed the one who listened.",
+   "source_words": "the reader is transformed by the reading, not merely informed (alx.gravity.scripture-formative)",
+   "type": "other: assistant-voice phrasing / modern idiom",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The idea is in the record, but 'information transfer' is a modern technical idiom put in the world's mouth. Together with the repeated 'not X. It was Y' pattern, it reads as generated rather than as the world's own voice."
+  },
+  {
+   "answer_words": "(reading note, alx.quote.origen-scripture-senses) source_says: Scripture has flesh, soul and spirit. The plain sense builds up simple believers; deeper senses serve the advanced.",
+   "source_words": "that the simple may be edified by, as it were, the flesh of Scripture ..., the more advanced by its soul, and the perfect by the spiritual law, which has a shadow of the good things to come.",
+   "type": "other: project-authored reading note compresses the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Philocalia I.11, line 76. Origen gives three classes of reader (simple, advanced, perfect) matched to three senses. The reading note reduces this to two ('deeper senses serve the advanced'), dropping the 'perfect' and the spiritual law."
+  }
+ ]
+}

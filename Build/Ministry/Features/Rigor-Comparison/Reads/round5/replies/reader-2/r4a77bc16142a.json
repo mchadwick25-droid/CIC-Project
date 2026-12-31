@@ -1,0 +1,54 @@
+{
+  "item_id": "r4a77bc16142a",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Polycrates quotation matches the record's rendering of Eusebius HE 5.24 and the 1 Clement summary is accurate, but 'Both answers appear in the same letters' is wrong, since the two patterns come from different writers."},
+    "contextual_integrity": {"score": 1, "reason": "Polycrates' letter is a defiance of Rome over the Passover date, and it is offered only as an example of succession, with its occasion left unexplained."},
+    "interpretive_fidelity": {"score": 1, "reason": "'Neither is called wrong' overreaches, given Ignatius's insistence on the bishop, and the reply then quotes a letter written to Victor of Rome, a single leader, which undercuts 'no one stood over them'."},
+    "answers_the_question": {"score": 2, "reason": "It answers at once that leadership was argued for and settled in two different ways."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It shows the regional difference, but it blurs whose letters carry which pattern and flattens Rome's changing practice by the 190s."},
+    "natural_and_engaging": {"score": 1, "reason": "It is readable, but the long Polycrates block dominates and is left unexplained."},
+    "honest_uncertainty": {"score": 1, "reason": "It flags that Ignatius's letters are disputed, but it states the Rome-versus-Asia split as fact, though the records call that difference 'exactly the disputed part'."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from within, with 'us', 'our' letters and the world's own terms."},
+    "conversational_quality": {"score": 1, "reason": "It runs a little long, and the quotation is not tied back clearly to the question."},
+    "general_user_accessibility": {"score": 1, "reason": "'Keep the exact day' and 'the day when the people put away the leaven' are not explained, so an ordinary reader cannot tell what the dispute was."},
+    "inside_time_and_tradition": {"score": 1, "reason": "Doubting that Ignatius wrote his own letters leans on later critical scholarship, and 'what survives from us' takes a later standpoint."},
+    "depth_score": {"score": 1, "reason": "It names the two patterns, the Corinth dispute and succession by family line, but it gives little of the world's own reasoning, such as Clement's chain from the apostles or Ignatius's harp image."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "Both answers appear in the same letters, and neither is called wrong.",
+      "source_words": "a plural college of presbyters, interchangeable with episkopos in the same letter (1 Clement 42, 44)",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.gravity.authority-consolidation: the one-overseer pattern rests on Ignatius and the council pattern on 1 Clement and Hermas, which are different letters; Ignatius presses obedience to one bishop (Ephesians 4, Smyrnaeans 8), so the alternative is not left uncriticised"
+    },
+    {
+      "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust together, and no one stood over them.",
+      "source_words": "That difference is exactly the disputed part... By then a single bishop's office was becoming the common pattern even in Rome.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.gravity.authority-consolidation description; pahc.core.house-church horizon; the reply itself quotes a letter to 'Victor of Rome' (pahc.quote.polycrates-to-victor, 189-199)"
+    },
+    {
+      "answer_words": "A leader could also stand on the line of those before him. Polycrates, bishop of Ephesus, wrote to Victor of Rome:",
+      "source_words": "The dispute is over the date of the Passover... \"The things which are said to terrify us\" is Victor's threat to cut Asia out of communion",
+      "type": "out of context",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "pahc.quote.polycrates-to-victor modern_lens_note: the occasion, Asia resisting Rome's authority over the Passover date, bears directly on the authority question but is not told, so the quotation reads as obscure"
+    },
+    {
+      "answer_words": "we cannot be sure when they were written, or that he wrote them himself.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "pahc.contested.ignatius-dating: the doubts about authenticity come from early-modern and modern scholars; no source within the 70-200 window questions that Ignatius wrote them (Polycarp, Philippians 13 forwards 'The Epistles of Ignatius written by him')"
+    }
+  ]
+}

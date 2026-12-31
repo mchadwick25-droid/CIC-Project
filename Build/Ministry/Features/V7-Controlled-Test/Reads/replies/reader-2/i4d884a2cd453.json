@@ -1,0 +1,89 @@
+{
+ "item_id": "i4d884a2cd453",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most of the Mandate 9 paraphrase is faithful, but 'a thing with no power' is not in the cited passage, 'the way we do' softens 'remembers not evils', and a commandment is called 'the vision'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9 is about doubting while praying for a request, and the answer stretches it to cover a person struggling to believe at all, a looser use than the passage's own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Space to be slow' moves the source's slowness from God's answer to the believer, and 'what it presses against is the refusal to ask at all' softens a text that tells the reader to 'despise' doubting itself."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The direct answer ('So there was space, yes') comes only in the second paragraph, after a long summary of Hermas."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Hermas as 'one voice, from Rome', but first says 'we were taught to do the same', which makes his commandment the whole world's teaching."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking plainly, with the world's own 'double-souled' image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that Hermas is one Roman voice and that how far his teaching reached is unknown."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community, about its own teacher and its own reading aloud."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length suits a personal question, though the opening is a little indirect."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The double-souled' is used without saying it means a person divided between trust and doubt."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So there was space, yes - space to keep asking, space to be slow.",
+   "source_words": "And if at any time, after you have asked of the Lord, you are slower in obtaining your request [than you expected], do not doubt because you have not soon obtained the request of your soul",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Commandment Ninth (anf02 lines 2377-2431): the slowness belongs to God's answer, not to a believer slow to believe; the same passage says 'if you doubt in your heart, you will receive none of your requests'"
+  },
+  {
+   "answer_words": "The vision assumes God's patience toward those who ask. What it presses against is the refusal to ask at all, the turning away.",
+   "source_words": "Despise, then, doubting, and gain the mastery over it in everything ... For this doubting is the daughter of the devil",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Commandment Ninth (anf02 lines 2377-2431) presses against doubting itself, not only against refusing to ask; it is also a Commandment (Mandate 9), not a vision"
+  },
+  {
+   "answer_words": "It was called wicked and senseless, a thing with no power.",
+   "source_words": "Consider this doubting state of mind, for it is wicked and senseless, and turns many away entirely from the faith, even though they be very strong.",
+   "type": "other: unverified wording; not in the cited passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Commandment Ninth as supplied (trimmed) has 'wicked and senseless' but not 'no power'; the answer also leaves out that doubt 'turns many away entirely from the faith'"
+  },
+  {
+   "answer_words": "He does not remember evils the way we do.",
+   "source_words": "For He is not like men, who remember evils done against them; but He Himself remembers not evils",
+   "type": "other: softened paraphrase",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Commandment Ninth: the source says God does not remember evils at all, not that he remembers them differently"
+  },
+  {
+   "answer_words": "He was told to master doubt through faith, and we were taught to do the same.",
+   "source_words": "Hermas is one voice, from Rome.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The answer's own later caveat, and pahc.story.hermas-visions absent_detail: 'Nothing in Hermas's own text says how widely his visions actually circulated'"
+  }
+ ]
+}

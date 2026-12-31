@@ -1,0 +1,17 @@
+source_file: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t3-spa_1881.txt
+assignments:
+- row_id: menendez-pelayo_historia-de-los-heterodoxos-espanoles-t3-spa_1881--historia-de-los-heterodoxos-espanoles-tome-iii-madrid-1881
+  work: Historia de los heterodoxos españoles, tome III (Madrid, 1881)
+  author: menendez-pelayo
+  locus: Libro VIII, chapter II, section V, "Propaganda protestante en Andalucía. Matamoros", from file
+    line 33806 (host line 33794) to file line 34107 (host line 34095); the rest of the tome (Libros VI-VIII,
+    the eighteenth and nineteenth centuries) not mapped
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: 'Tome III of Menéndez Pelayo''s history of Spanish heterodoxy: the eighteenth and nineteenth centuries
+    to the 1870s, by a Catholic scholar; it contains the hostile Catholic account of Matamoros (host line
+    33794), the Spanish-language witness on that story. Held ahead of S-99 (Catholic Spain and Portugal
+    at home).'
+  language: spa

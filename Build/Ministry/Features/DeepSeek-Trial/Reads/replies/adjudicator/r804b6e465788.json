@@ -1,0 +1,54 @@
+{
+ "item_id": "r804b6e465788",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "There are no quotations and most named facts match the records, but the claim that the sacraments 'carried the faith through plagues and persecutions when the school could not' is stated as fact and no source passage supports it."},
+  "contextual_integrity": {"score": 2, "reason": "Gregory is presented as Origen's student describing his formation, which is how his Address works; the reply does not place his study in Alexandria."},
+  "interpretive_fidelity": {"score": 1, "reason": "The record says only that the sacraments were more robust and reached everyone; the reply turns this into a historical claim that they outlasted the school through plague and persecution."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator names no church and does not address 'exact', and Theon describes the handing-on without ever linking it back to continuity."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's few apart from the whole community's sacraments and marks the three ways as unequal."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker, using the world's own images: the road to the table, the bread and cup, and the teacher who knew the giving could fail."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teacher line is contested and that formation could fail, and it hedges nothing else into vagueness."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly as 'we', but the verdict that the memory 'rests almost entirely on Eusebius' is a historian's judgement on sources, made from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question and opens with a doctrinal paragraph the visitor did not ask for."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos, paideia and the rule of faith are glossed, but Pantaenus and Eusebius are named with no explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "One phrase, 'that memory rests almost entirely on Eusebius and is contested', leans on a later source-critical judgement; nothing else steps outside the years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own account of three ways of handing on the faith and why they differed in strength and fragility."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short, each paragraph holds one idea, and terms are glossed before use."},
+  "no_ai_tells": {"score": 1, "reason": "The closing line is a tidy summary aphorism echoing the record, and 'three ways, and they were not equal' is a somewhat schematic set-up."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "though that memory rests almost entirely on Eusebius and is contested",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A source-critical verdict drawn from records alx.force.transmission-ongoing and alx.term.catechetical-school (Eusebius 'writing generations later'); no source passage shows a member of the community judging its own memory this way."
+  },
+  {
+   "answer_words": "These practices carried the faith through plagues and persecutions when the school could not.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.transmission-ongoing says only 'They were more robust. They needed no teacher, and they reached everyone.' No passage says the school failed where the sacraments held."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks whether any present-day church continues the exact tradition; the Facilitator names none and does not address 'exact'."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "though that memory rests almost entirely on Eusebius and is contested", "upheld": true, "reason": "Judging the community's memory as Eusebius-dependent and contested is a later historiographical verdict that a speaker inside the world could not make about itself."},
+  {"answer_words": "The more robust channel was the sacramental one", "upheld": false, "reason": "'Channel' is ordinary English, not a term only the project uses, and the claim that the sacraments were the more robust way matches the transmission record."},
+  {"answer_words": "These practices carried the faith through plagues and persecutions when the school could not.", "upheld": true, "reason": "No record or passage says the school failed where the sacraments held; the reply turns 'more robust' into a historical claim."},
+  {"answer_words": "One student, Gregory, left an account of what it was like to be formed by such a teacher", "upheld": false, "reason": "The reply names Origen in the line and calls Gregory a student of such a teacher, which is accurate; it never places the study in Alexandria or makes it the ordinary catechumen's experience, so at most this is a craft omission."}
+ ]
+}

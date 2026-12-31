@@ -1,0 +1,113 @@
+{
+ "item_id": "i04d19d219418",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Marcion material matches Irenaeus I.27 (author of evils, delight in war, contrary to Himself; Luke mutilated, Paul's letters dismembered), but the Two Ways summary drops 'one of life and one of death', so the commands can read as if they were the two ways."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Irenaeus is kept as a hostile witness and the Didache as one community's teaching for new members, but Irenaeus's charge of 'the most daring blasphemy' is recast as Marcion 'finding' the God harsh, a slightly loose use that does not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The only part that replies to the question rests on claims the cited record does not establish - that the record is silent on unsettlement over gatherings, leaders and the meal, and that only those who already led wrote - and it states them as fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The visitor asked about the community's own life, but that is reached only in the last three sentences, after two paragraphs on hard scriptures and the Two Ways that were written for a different question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the Didache to one community and Marcion outside, but the closing speaks for all the world's writers and leaves out the live argument the world's own term records name, over one overseer or a council of elders, exactly where the question invites it."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "About half its sentences are caveats - a defensive opener, the hostile-witness warning in nearly every sentence about Marcion, the one-manual caution, and a closing about what the record lacks - so it reads as defensive rather than as a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The hostile-witness and one-manual cautions are stated plainly, but uncertainty is overstated: the Marcion caveat repeats, 'nothing tells us how far it reached' goes past the Didache passage's own notes, and the close claims a silence across all of community life that the cited record does not establish."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' with some conviction ('We did not follow him there', the Two Ways, 'the thanksgiving meal'), but much of it is a historian's account of sources - 'what reaches you', 'one community's own manual', 'our record does not say', 'never made it onto the page'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "At about 260 words it is not too long, but it is indirect, spending two of its three paragraphs on hard scriptures and the Two Ways before a three-sentence reply."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout - Marcion is introduced, the Two Ways is explained by its content, the eucharist is 'the thanksgiving meal' - so an ordinary adult can follow it without specialist knowledge."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Whether any of us was unsettled by our own life - by how we gathered, by who led us, by the thanksgiving meal itself - our record does not say.",
+   "source_words": "do not directly discuss being troubled by violence in the Jewish scriptures, or confusion in reading them / Whether every church should have one such man, or the elders should share that trust, was still being argued.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "First quote: cited record pahc.witness.hard-texts, confidence.divergence_note (also use_note.means). Its silence covers only being troubled by hard scriptures and says nothing about gatherings, leaders or the meal, so the answer stretches a narrow silence over the whole of community life. Second quote: the world's own term record pahc.term.episkopos (lexicon flags in this request), which shows who should lead was still argued over; pahc.term.prophetes adds that settled offices 'are taking the prophet's place'. Outside this request, 1 Clement on the Corinthian revolt against its presbyters, and Ignatius on those who keep away from the thanksgiving or hold it apart from the overseer, are where a reviewer should check whether the claim is plainly false, which would make it tier 1."
+  },
+  {
+   "answer_words": "None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words.",
+   "source_words": "This world's voices left no word of being troubled by hard scriptures, though Marcion's rejection, known through opponents, shows the question was live.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Cited record use_note.means. The question was 'Was [question wording withheld] you?' The answer's first two paragraphs are the record's prepared text word for word, and that record was built for a question about troubling scriptures. This first paragraph is about scripture and about Marcion, whom the speaker says 'we did not follow', not about the community's own life. The question is reached only in the last three sentences."
+  },
+  {
+   "answer_words": "In at least one of our own communities, a new member was taught through the Two Ways.",
+   "source_words": "Where at least one of our own communities taught plainly, it was not through difficult narrative at all - new members there were taught through the Two Ways",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Cited record positions[2]. In the record, the Two Ways had a job: it showed teaching that did not run through hard narrative. The answer drops that link, so the paragraph says nothing about anyone being unsettled. The record's link itself claims more than its source shows: Didache ch. 1 (anf07 file, lines 12696-12904) gives the Two Ways but says nothing about what else was or was not taught, so 'not through difficult narrative at all' overreaches."
+  },
+  {
+   "answer_words": "two ways lie open, love God, love your neighbor, do not do to another what you would not want done to you.",
+   "source_words": "1. There are two ways, ... one of life and one of death; ... but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God ... who made thee; second, thy neighbour as thyself; ... and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: loose paraphrase. Didache ch. 1.1-2, cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml lines 12696-12904. The answer drops 'one of life and one of death' and 'The way of life, then, is this', so the two ways lose their stakes. In one comma list, the three commands can read as if they were the two ways ('as thyself' also goes). The world's own term record keeps the point: 'a way of life and a way of death, with a great difference between them'. Inherited from the record's text."
+  },
+  {
+   "answer_words": "this comes from one community's own manual, and nothing tells us how far it reached.",
+   "source_words": "This phrase connects the book with the Duæ Viæ ; see Introductory Notice. Barnabas has “light” and “darkness” for “life” and “death.”",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Other: uncertainty overstated. The cited Didache passage's own notes (lines 12696-12904) tie its Two Ways to the Latin Duae Viae and to a light-and-darkness version in Barnabas, so something does show this teaching reaching beyond one manual. The caution not to claim every household (use_note.not_for) is right, but 'nothing tells us' goes further. Unsure because 'it' may mean the manual itself rather than the teaching. The record's position 'we have no record that it reached beyond it' has the same problem."
+  },
+  {
+   "answer_words": "The people who actually wrote are the ones who already led. The ordinary majority of us never made it onto the page.",
+   "source_words": "this record cannot answer from their own stated feeling",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Cited record confidence.divergence_note states the limit and gives no reason for it. Nothing in the record or the passages says who wrote, so the explanation is the answer's own, stated as fact. The one community text it cites is a manual whose writer the passage does not name, so it cannot show that writer already led. It is also a historian's frame ('our record', 'the page') in a member's mouth. Outside this request: if Justin or Hermas are among the world's six voices, neither is known to have held office."
+  },
+  {
+   "answer_words": "We would rather tell you the truth than a comfortable answer.",
+   "source_words": "We would rather tell you the truth than a comfortable answer.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: assistant-voice opener. Inherited word for word from the first sentence of the cited record's text. It announces honesty before saying anything and promises a hard truth, then turns to scripture rather than the question. It reads as a chatbot's disclaimer, not the world's voice."
+  },
+  {
+   "answer_words": "We should say plainly: what reaches you about him comes from his opponents, not from him.",
+   "source_words": "a fair statement of Marcion's own words rather than his opponents' account",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: repeated hedging. Cited record use_note.not_for needs the hostile-witness caution once. The answer puts it in nearly every sentence about Marcion: 'remembered by his own opponents', 'He is said to have', this sentence, 'even his opponents' account', and 'at least as his enemies tell it'. Inherited from the record's text."
+  }
+ ]
+}

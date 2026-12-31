@@ -1,0 +1,12 @@
+source_file: erasmus_colloquies-v1_bailey-johnson1878.txt
+assignments:
+- row_id: erasmus_colloquies-v1_bailey-johnson1878--erasmus-colloquies-english-by-bailey-vol-i
+  work: Erasmus, Colloquies, English by Bailey, vol. I
+  author: erasmus
+  locus: the Colloquies, file lines 2266-25127
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Colloquies (1518-1533) in Bailey's English of 1725; the Latin is in the Leipzig file. Held
+    for S-59.

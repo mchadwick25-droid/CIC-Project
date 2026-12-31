@@ -1,0 +1,73 @@
+{
+ "item_id": "i3fd486a7f2e8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "On the disagreement I side with the first reader: the Logos, New Song and Athanasius claims match the records, Athanasius's working life runs to 373 so 'near the end of our years' fits the man, and the Athanasius line matches both records' wording, though its passage is unresolved here and could not be re-verified against the vendored text."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's New Song and Athanasius's incarnation argument are each used for what they argue."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Interpretation is marked ('He meant', 'By that we meant'), but 'Everything we believed grew from that one claim' overreaches."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: Jesus is the Logos come in flesh to remake what was broken."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The teachers' intellectual theology is given as what 'we believed', though alx.dw.jesus warns that the sources are intellectual and not the whole community's faith."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and in the world's own images: the New Song, retuning, the doctor entering the sickness."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It guards theosis well ('as far as a creature can'), but it is silent on the record's own tension about subordinationist-sounding pre-Nicene language."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "A member speaking with conviction from inside the world's way of seeing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length fits a deep question, and it stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos is explained before it is used, and theosis is put in plain words without the term."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "That is the heart of it. Everything we believed grew from that one claim.",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus use_note.not_for and tension 'the intellectual register of the surviving sources vs the whole-community faith the sacraments carried'. The first reader's tier 2 is upheld. The reading note alx.term.logos shares the overreach ('the center this world's whole faith turns on'), so the two records pull against each other, and the answer followed the less careful one."
+  },
+  {
+   "answer_words": "Near the end of our years, Athanasius put our whole hope in one sentence: 'He was made man that we might be made God'.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions and use_note.not_for ('a claim that pre-Nicene writers spoke with later Nicene precision'); the Nicene Creed passage (npnf214 line 2412) anathematises those who say 'there was a time when the Son of God was not', which shows the dispute the world lived through. Both readers' tier 2 findings are upheld and merged. The answer runs from Clement to Athanasius as one unbroken claim and never names the century of clarification. That is a real gap on the question of who Jesus was."
+  },
+  {
+   "answer_words": "And for those who followed him, it meant nothing less than a shared life - God's own - opened to them.",
+   "source_words": "And for the people who followed him, it meant nothing less than a shared life - God's own - opened to them.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus text and use_note.not_for. The second reader's tier 2 is lowered to tier 3. The sentence is the reading note's own almost word for word, the scope concern is already logged in the first error, and here the answer has named Clement and Athanasius as its voices. The record's text conflicts with its own not_for, and that should be fixed in the record. The second reader's date-slip finding ('Near the end of our years') is not upheld, because Athanasius was active until 373. Their quotation-check finding is not logged as an error, because the wording matches both records, though it remains unverified against a resolved passage."
+  }
+ ]
+}

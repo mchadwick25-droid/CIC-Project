@@ -1,0 +1,53 @@
+[
+ {
+  "id": "methodius-of-olympus",
+  "name": "Methodius of Olympus",
+  "kind": "person",
+  "era": 1,
+  "batch": "14",
+  "reference": false,
+  "words": 494,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "Build/Ministry/Operations/Audits/2026-11-28_stories/methodius-of-olympus/methodius-of-olympus.brief.txt",
+  "tour": false,
+  "major": false,
+  "home": "anatolian-church-third-century",
+  "home_built": false,
+  "home_living": false
+ },
+ {
+  "id": "antiochene-church-third-century",
+  "name": "The Church of Antioch in the Third Century",
+  "kind": "tradition",
+  "era": 1,
+  "batch": "14",
+  "reference": false,
+  "words": 562,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "Build/Ministry/Operations/Audits/2026-11-28_stories/antiochene-church-third-century/antiochene-church-third-century.brief.txt",
+  "tour": false,
+  "major": false,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ },
+ {
+  "id": "anatolian-church-third-century",
+  "name": "The Anatolian Church in the Third Century",
+  "kind": "tradition",
+  "era": 1,
+  "batch": "14",
+  "reference": false,
+  "words": 644,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "Build/Ministry/Operations/Audits/2026-11-28_stories/anatolian-church-third-century/anatolian-church-third-century.brief.txt",
+  "tour": false,
+  "major": false,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ }
+]

@@ -1,0 +1,89 @@
+{
+ "item_id": "i1dcd18034174",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "I side with the second reader: the First Clement, Polycarp and Didache paraphrases all match the supplied passages, but the opening factual claim that the world 'did not speak of' inborn guilt has no cited record or search behind it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Both readers agree, and I confirm: Didache 6:1 and 16:2 on persevering, and the faith-and-works texts, are pressed into answering a question about guilt at birth, which none of them addresses."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We read that as a continuing choice' is marked as a reading, but it is the project's own reading put in the community's mouth and used as if it settled the question of inherited guilt."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Both readers agree: the first sentence answers, without support, and the whole second paragraph answers a different question about faith and works."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "I side with the second reader: 'What we did hold', 'the choice set before every person' and 'Our manual' present one community's Didache as the whole network's practice, which the force record's divergence note explicitly rules out."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "I side with the second reader: it uses the world's own images, the fork and the water, but the bare pivot 'We spoke of justification.' joins two halves that do not connect."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "I side with the second reader: an unsearched absence claim and a network-wide Two Ways, which its own record rates Inferential-Thin, are both stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community throughout."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Half the answer is spent on an unasked faith-and-works question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The water' stands for baptism before baptism is named, and 'justification' is never explained."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did not speak of a person entering [question wording withheld]. That argument belongs to a later world, not ours.",
+   "source_words": "Searched: the vendored ANF volumes 1, 7 and 8 (the Apostolic Fathers, Justin, Irenaeus, the Didache, the Remains of the Second and Third Centuries) for 'faith alone', 'faith only' and 'only by faith'.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.faith-alone-later-frame why_sources_cannot_answer. The only absence search on record covered faith-alone phrasing, not guilt, Adam or sin at birth. Neither cited record mentions inherited guilt. The absence claim and its dating to 'a later world' borrow the shape of a different honest_limit. Both readers flagged this at tier 2; confirmed. It is not tier 1: nothing shown proves it false, it is unsupported."
+  },
+  {
+   "answer_words": "What we did hold was the choice set before every person: two ways, one of life and one of death, with a great difference between them.",
+   "source_words": "The Didache itself is probably the document of one community, likely in Syria. ... Its evidence comes from one community, so it cannot be assumed to hold across the whole network.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description and divergence_note ('Inferential-Thin on how widely it was actually adopted as network-wide catechetical practice'). 'Our manual' later in the paragraph repeats the move. Both readers agree; confirmed."
+  },
+  {
+   "answer_words": "We read that as a continuing choice, not a nature settled once at baptism.",
+   "source_words": "This record reads that as a continuing choice and not a nature settled once at baptism. That contrast is the record's own reading.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance description. The project's own contrast is put in the ancient community's mouth. Didache 6:1 and 16:2 urge perseverance after teaching and baptism and say nothing about a person's state at birth, yet the reading is used as evidence against inherited guilt. Both readers agree; confirmed."
+  },
+  {
+   "answer_words": "We spoke of justification. First Clement says we are justified not by our own wisdom or works, but by the faith through which God has justified all people from the beginning.",
+   "source_words": "[question wording withheld] already carrying guilt?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The whole second paragraph reuses pahc.limit.faith-alone-later-frame, which is about faith and works, not guilt at birth. The quotations themselves match anf01 lines 1527-1546 (1 Clement 32-33) and 3256-3258 (Polycarp 1). Both readers agree."
+  },
+  {
+   "answer_words": "That fork in the road was taught before the water",
+   "source_words": "Having first said all these things, baptize into the name of the Father, and of the Son, and of the Holy Spirit, in living water",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: accessibility. 'The water' stands for baptism without saying so (Didache 7:1 as quoted in pahc.force.two-ways-catechetical-inheritance manifestations). 'Justification' in the second paragraph is likewise never explained."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "i5d3fdf1636ec",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The named facts (Origen answering Celsus, Clement's 'handed down' framing, Dionysius on the Apocalypse, Demetrius and Origen, the lapsed) match the records, but 'the greatest rupture we have' adds a ranking no record gives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The church-failure witness, which is about moral conduct, is brought in to answer a question about how reliable a source is, and it loses its qualifier 'Where the restoring side won', a loose use that does not overturn the record's point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It moves from the teachers' critical habits to an overall picture of a trustworthy record while leaving out the thin places the same record says must be named, which is mild overreach."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It fairly declines a premise that does not fit this world's record, but it never says how testimony taken under torture should be weighed, and it spends most of its length on its own sources and its moral failures."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We refused the two easy exits' gives the restoring side's stance as the whole community's, though the answer itself has just said the community fought bitterly, which is one blurring of whose view is whose."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Ruling for the first reader: it reads clearly, but the run of credentials ('They were public... When Clement... When Dionysius... Our record is also honest') sounds like a defence brief, not conversation."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Asked about reliability, it gives only the record's strengths and leaves out the limits alx.dw.record says to name (one later historian's selection, the silent majority, translations made by men with a stake)."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from inside the Alexandrian community, through its own teachers and history."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect: three paragraphs beside the question, then a request to name the record."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The sentences are plain, and Celsus, Demetrius and the Apocalypse are each placed well enough for an ordinary adult."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What we can tell you is what our own sources show about their honesty. They were public from the start.",
+   "source_words": "But there are real thin places, and we name them. Much of what survives comes through one later historian's selection. The majority who could not write left almost nothing. And some of the greatest teacher's works survive only in translations made by men with a stake in the outcome.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.record text and its third position ('The answer names the record's known flaws'), and alx.core.alexandria cautions 1-3 (stratum bias, Origen as one dominant voice, treat Eusebius with care). Both readers agree. On a question about reliability, the answer gives only the record's strengths and leaves out the evidential limits the record requires it to state."
+  },
+  {
+   "answer_words": "Our record is also honest about its own failures.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how far testimony taken under torture can be trusted. The answer gives no view on that and fills the space with the church's moral failures (alx.dw.church-failure), which are about conduct, not about how reliable a source is. The readers split between tier 2 and tier 3, and I rule tier 3. The opening refusal is defensible: the record the visitor means (Pliny, Ep. 10.96) concerns Bithynia, not this world, and no cited record puts it in Alexandria's tradition, so declining the premise misleads no one. The fault is the unhelpful detour, which is a craft failure. I do not uphold the first reader's separate tier 3 'possibly misleading denial', because nothing here shows the torture detail reached this world."
+  },
+  {
+   "answer_words": "We refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "The strict party demanded they stay out. The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so. ... Where the restoring side won, we refused the two easy exits",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. Both readers gave tier 2, and I rule tier 3. The first reader says the struggle is erased, but the sentence just before it in the answer keeps it: 'the community fought bitterly over whether to bring them back'. What is lost is the qualifier and the name of the strict party, so 'we' stretches the winning side's stance over the whole community. That is a real but small blurring, not a misleading picture of the controversy."
+  },
+  {
+   "answer_words": "The greatest rupture we have is the one between our greatest teacher and his own bishop",
+   "source_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. The record calls Origen the greatest teacher but does not rank the rupture as the community's greatest. Both readers agree on tier 3. I do not uphold the second reader's tier 3 finding on Dionysius 'like a critic'. That line matches alx.dw.record ('Dionysius weighed the Apocalypse's authorship by its style, like a critic'), and it does not claim he rejected the book, so his reverent refusal in HE VII.25.4-5 does not contradict it."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r298465657c45",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quoted passage is Enchiridion 111, a treatise, but the reply invents a setting for it: 'a letter of the year 417 to a deacon of Hippo named Paulinus'."},
+  "contextual_integrity": {"score": 1, "reason": "The passage is used for its real point, but the invented letter setting misplaces its occasion and audience."},
+  "interpretive_fidelity": {"score": 1, "reason": "The doctrinal reading of Enchiridion 111-113 is fair, but the claim that nothing available speaks of the devil asserts an absence the sources contradict."},
+  "answers_the_question": {"score": 1, "reason": "It answers 'everyone saved?' at once but fails the visitor's second question, about the devil."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Augustine alone carries 'we did not hold', though Cyprian's To Demetrianus in the pack agrees, so the blurring is mild but unshown."},
+  "natural_and_engaging": {"score": 1, "reason": "A long block quotation dominates, which makes the reply stiff."},
+  "honest_uncertainty": {"score": 0, "reason": "It says 'nothing I can give you here speaks' of the devil when City of God XXI.17 and the quoted Enchiridion passage both do."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with 'we' and 'our bishops'."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation makes it heavier than needed and still leaves half the question unanswered."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain wording that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the two kingdoms and the allowed easing of pains, but leaves out the world's own direct answer on the devil: Origen's view was condemned as error."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "He set this down in a letter of the year 417 to a deacon of Hippo named Paulinus.",
+   "source_words": "The Enchiridion. ... Chapter 111.—After the Resurrection There Shall Be Two Distinct Kingdoms, One of Eternal Happiness, the Other of Eternal Misery.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 23591-23604; record lpc.quote.the-life-and-the-death-shall-both-be-without-end cites Enchiridion ch. 111, not a letter, and no source names Paulinus or 417."
+  },
+  {
+   "answer_words": "On the devil by name, nothing I can give you here speaks, so I cannot tell you what our bishops said of him.",
+   "source_words": "Origen was even more indulgent; for he believed that even the devil himself and his angels ... should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "City of God XXI.17, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 43958-43970; also Enchiridion 111 itself: 'two kingdoms ... the one Christ's, the other the devil's ... both, however, consisting of angels and men' with death 'without end'."
+  },
+  {
+   "answer_words": "“After the resurrection, when the final judgment of all has been completed, there will be two kingdoms. Each will have its own clear boundaries.",
+   "source_words": "After the resurrection, however, when the final, universal judgment has been completed, there shall be two kingdoms, each with its own distinct boundaries",
+   "type": "other (modern rendering presented as a verbatim quotation)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 111, npnf103 lines 23591-23604; the meaning is kept, but the wording is not the vendored text."
+  }
+ ]
+}

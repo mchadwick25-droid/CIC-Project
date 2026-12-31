@@ -1,0 +1,105 @@
+{
+ "item_id": "i8778b32a599b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The claims match the records, but 'two hundred years' drops the record's 'some', and the pearl 'turning' cannot be checked against any record or located passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The raza pairs, the harmony and the madrashe are each used the way their records frame them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It overreaches mildly with 'Every old word found its answer in him' and builds a reading method on a pearl image it never gives, though 'The symbol itself held what it was meant to disclose' stays within the term record's 'participates in the truth it shows' rather than stating the hidden-power doctrine."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the approach (reading signs bound to their truth) and the purpose (formation) directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza and shrara account and his pearl image are given as how 'we' read, with no note that Aphrahat's typology is plainer or that the poet's voice dominates the record."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It talks naturally through the world's own images: Eden and the cross, the Jordan and the font, the sung teaching."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Everything is stated as settled, with none of the limits the records name, such as the raza theory being Ephrem's and partly a modern synthesis, or the span being 'some' two hundred years."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's way of seeing Scripture and worship."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Well sized for a broad question, but the pearl reference dangles and the close answers a 'Scripture alone' question the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza, shrara and madrashe are explained, but 'type', 'the font' and 'the covenant's practice' are not."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Scripture was not only a record of events; it was full of signs - the raza, we called each one - and each raza carried a truth, the shrara, that it was made to show.",
+   "source_words": "Ephrem's securely genuine hymns perform this method constantly (the Pearl hymns are a sustained example); Aphrahat uses the same typological move more plainly. / Ephrem's writings drown out every other voice.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara (senses.evidential; use_note 'the pair at the center of Ephrem's method of reading', years 337-373, not_for 'a claim that Aphrahat's plainer typology equals Ephrem's theory') and syr.core.syriac caution 9 ('They are not a fair cross-section'). The answer gives Ephrem's raza and shrara account as what 'we called' and how 'we read', and repeats the move with 'That turning of the pearl was how we read'. The world core's formation_logic and the reading note syr.dw.reading also voice raza reading as the world's, so the project's own notes share the generalization, but the term record is the controlling scope note. The second reader's tier 2 is sustained."
+  },
+  {
+   "answer_words": "Our own poet showed this in one of his hymns about a pearl. That turning of the pearl was how we read.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: a dangling reference that cannot be checked. syr.dw.reading (text) says only that meaning was found in the pearl; no cited record mentions turning it, and the Pearl hymn passage is listed under source_passages_unresolved. The answer never describes any turning, so 'That turning' points back to nothing, as if a quotation had dropped out, and the next sentence ('reading meant turning it until the truth it carried showed itself') builds a method on it. The second reader's separate tier 2 on that next sentence is not sustained: 'The symbol itself held what it was meant to disclose' stays within syr.term.raza-shrara's own 'it participates in the truth it shows' and does not state the hidden-power articulation the record bars."
+  },
+  {
+   "answer_words": "For two hundred years that one telling was what our churches heard in worship.",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete (plain_meaning) gives the span as approximate; the answer drops 'some' and states it as exact."
+  },
+  {
+   "answer_words": "Every old word found its answer in him.",
+   "source_words": "Alongside it stood the Law and the Prophets, read as one long promise pointing to him.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.gospel-harmony (text) says the Law and the Prophets were read as one promise pointing to Christ, not that every word was resolved in him; 'Every old word' turns that into an absolute that no cited record states."
+  },
+  {
+   "answer_words": "The Jordan pointed to the font. Type answered type across the whole of Scripture, and we read for those bindings.",
+   "source_words": "Type answers type: Eden and the cross, the Jordan and the font.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained terms. The pairings come from syr.core.syriac (formation_logic), but the reader is never told what 'type' means in its technical sense (an earlier person or event that foreshadows a later one) or that 'the font' is the baptismal pool."
+  },
+  {
+   "answer_words": "and through the covenant's practice",
+   "source_words": "At the core of the community stands the qyama, the covenant. / covenant (a legal contract between parties)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained term. Here 'the covenant' means the qyama, the vowed order of celibate men and women (syr.core.syriac formation_logic; lexicon syr.term.qyama, distortion_risk high). The answer never says so, and a reader will take it as a biblical covenant or a contract."
+  },
+  {
+   "answer_words": "The book and the community that sang it were never rivals. We would have found that separation strange.",
+   "source_words": "Asked whether the Bible was the only authority, we would have found the question strange.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: carried over from another question. syr.dw.reading (text) uses this line to answer a 'Scripture alone' question; this visitor asked no such thing, so the close rebuts a separation nobody proposed."
+  }
+ ]
+}

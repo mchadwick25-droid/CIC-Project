@@ -1,0 +1,48 @@
+{
+ "item_id": "r813858fcaf7f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The roll-call names (Abel, Jacob, Joseph, Moses, David, Jesus) and the doctrinal positions match Aphrahat XXI.22 and the records."},
+  "contextual_integrity": {"score": 1, "reason": "The anti-Marcion, anti-Bardaisan and anti-Mani boundary is given as plain fact, without the record's warning that it is one poet's polemic that flattens three distinct systems."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We read every word of Scripture as a raza' claims more than the sources show, and the summary of Bardaisan's cosmology is stated as settled although Eusebius's editor reports conflicting accounts of him."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly with what the community held about God's nature."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's polemical boundary and his raza method are presented as the whole world's view, and the persecution is not marked as Persian-side."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with concrete images such as arguments 'in the same streets, often in the same verse forms'."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly notes agreement with Bardaisan on free will, but it gives the characterization of the rival teachers as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and controversies."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to a broad question and stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and Mani are named with no word on who they were, though 'raza' is explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "All of it stays within the world's own years and controversies."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions (creation from nothing, free will against fate, raza, the roll-call) and its reasoning."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The rhetorical self-question ('What did we argue about among ourselves? Exactly these things') and 'notably' have an assistant-style cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "Our reports in regard to him are very conflicting. ... he apparently maintained always the supremacy of the one Christian God.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 editor's note, npnf201 lines 26519-26666; record syr.dw.god tensions: 'his polemic flattens three distinct systems'"
+  },
+  {
+   "answer_words": "We read every word of Scripture as a raza - a symbol bound to the truth it carries.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "record syr.gravity.raza-shrara-method, description; record syr.term.raza-shrara evidential sense"
+  },
+  {
+   "answer_words": "when we were asked the hardest question - where was God when the killing came",
+   "source_words": "This holds for the Persian side only.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "record syr.gravity.persecution-endurance, description"
+  }
+ ]
+}

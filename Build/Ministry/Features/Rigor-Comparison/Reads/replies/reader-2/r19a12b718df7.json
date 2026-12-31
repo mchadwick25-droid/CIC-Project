@@ -1,0 +1,93 @@
+{
+ "item_id": "r19a12b718df7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood details match the Chronicle (Abgar 'the great king', western wall, palace, more than two thousand dead, the church line), but 'Four court scribes' miscounts: the source names two scribes and two archivists ('prefects over the archives')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Chronicle is used as a civic archival record, which is right, but the reply leaves out that the surviving text is a much later compilation, which matters directly to a question about reliability."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'For the flood and the dead, it stands firm' and 'The king's own scribes wrote it down' claim more directness than a text compiled about 340 years later can bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It rejects the visitor's premise early and weighs its own outside record instead, but it never addresses how reliable a source obtained under torture would be."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Chronicle as strangers' testimony ('none of them ours') and does not make it speak for the community."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and conversational, with a fitting line of its own ('Our first memory of ourselves comes through strangers' hands')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps the dispute over the church line open, but it states the rest as firm without noting the late compilation."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('our city', 'our earliest trace') and renders a scholarly dispute in its own words ('some who search these records ask')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well and ends with a real question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and nothing assumes specialist knowledge."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later scholar or event, and renders the dispute in in-world terms."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives concrete record detail and the chain of scribes, but little reasoning about how to weigh sources beyond that one record."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "Four court scribes stand behind it, none of them ours.",
+   "source_words": "Now Mar Yahab Bar Shemesh, and Kajuma Bar Magartat, the scribes of Edessa, recorded this event, and the command of Abgar the king: and Bar Din and Bulid, who are prefects over the archives of Edessa, received and deposited it",
+   "type": "other: detail slip (two scribes and two archivists, not four scribes)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/chronicle-of-edessa_cowper.txt line 59. Also, 'none of them ours' goes slightly past the record, whose use_note not_for forbids 'a claim that the named scribes and archivists were Christians' but does not establish that they were not."
+  },
+  {
+   "answer_words": "The king's own scribes wrote it down, because a river flooded.",
+   "source_words": "it is an archival compilation made about 340 years later",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.edessa-flood-201, modern_contrast; syr.quote.the-scribes-and-the-prefects-over-the-archives use_note not_for: 'a claim that the text we hold is the original archival document rather than a copy'. The reply nowhere says the text we hold is a later copy."
+  },
+  {
+   "answer_words": "For the flood and the dead, it stands firm.",
+   "source_words": "a claim that the city's chronicle is an eyewitness account",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.edessa-flood-201 use_note not_for, which also lists 'a claim that the date is certainly 201'."
+  },
+  {
+   "answer_words": "A record wrung from believers under torture belongs to some other people's story.",
+   "source_words": "Afterwards, however, he commanded that the priests and conductors of the worship of God should be slain with the sword.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The world includes Persian-side communities whose martyr record (Sozomen II.9-14, npnf202 lines 28868-29198, cited in the world's records) tells of arrest and torture under Shapur II, so ruling out every torture-linked record as 'some other people's story' is broader than the sources support."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "item_id": "i0615c415bc1d",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "a new reach, with new tools: exile, synods, and letter-networks",
+   "source_words": "This was a new doctrinal-boundary scope. Its tools were exile, letter-networks, and synods.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.post-nicene-authority-shift description. The record calls the doctrinal-boundary scope new. It does not say the bishop's reach across Egypt was new, and it does not call the tools new. The answer turns a new kind of authority into a new territory and new instruments. The outside referee's point bears this out: Nicaea canon 6 confirms Alexandria's older authority over Egypt, and exile was an imperial penalty, often used against the Nicene bishop himself. Both De Decretis and the Festal Letters sources for this record are unresolved, so the answer's wording cannot be checked against them."
+  }
+ ]
+}

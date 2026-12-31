@@ -1,0 +1,22 @@
+{
+ "item_id": "if225a21eb519",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We did not speak in the borrowed language of Greek essence.",
+   "source_words": "the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god tensions. The record marks the avoidance of essence-language as especially Aphrahat's. The answer makes it an absolute statement about the whole world ('We did not'). The outside referee notes that Ephrem does use being/nature terms ('ituta, kyana, qnoma), so 'rarely, and warily' would be accurate and 'did not' is not."
+  },
+  {
+   "answer_words": "Our baptismal hymns sang the Father rejoicing with his Son and the Spirit over the baptized.",
+   "source_words": "the Father-with-Son-and-Spirit doxology in the baptismal cycle",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.was-jesus-god, source syr.source.ephrem-epiphany-hymns (unresolved, so it cannot be checked against vendored text). The outside referee notes that E. Beck doubted Ephrem's authorship of much of the Epiphany cycle (CSCO 186-187). If the cycle is not Ephrem's, its date and its place in this world's 325-373 window are uncertain. The answer presents it as the world's own hymnody without a hedge."
+  }
+ ]
+}

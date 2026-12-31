@@ -1,0 +1,93 @@
+{
+ "item_id": "r44a29c0143ec",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The house image matches Demonstration I.2-4, but 'each added in its turn' sets a sequence where Aphrahat simply lists what the dwelling requires, and the covenant's singing is stated as fact although it rests on later accounts."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's house image is used as it works in Demonstration I, as the shape of a believer's life built on faith."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says the covenant members' 'day had a clearer outline' and then gives only a list of services, which overstates what the sources show of a daily rhythm."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It offers the shape of a life and weekly practice, but never describes a day, and it leaves aside the one concrete account of days in the pack, Ephrem's famine year."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps ordinary believers, covenant members, women and the enslaved distinct, and names Aphrahat as 'our teacher' rather than the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own image of the house built for a king."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about women and the enslaved, but presents the covenant's singing as settled although the records say it rests only on later men's accounts."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the community's own practices and teacher."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fair length, but indirect: it begins by saying what it can show instead of answering what a day was like."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It explains 'qyama' and 'the covenant' and keeps to plain sentences."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years is claimed, and it speaks of 'our writings' from within."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Aphrahat's image and the covenant's service, but only the outline of how a life was lived, without the concrete daily texture the sources offer."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "on faith rose fasting, prayer, love, almsgiving and meekness, each added in its turn",
+   "source_words": "For the habitation of the house is required pure fasting, and it is made firm by faith. There is also needed for it pure prayer, and through faith is it accepted. Necessary for it too is love",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration I.4, lines 24648-24664: Aphrahat lists what the dwelling requires, a long list, not a sequence in which each is added in turn."
+  },
+  {
+   "answer_words": "Their service to the congregation was the fast, the watch, the vigil and the singing.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.f5-women-own-words divergence_note; syr.term.qyama evidential: 'later accounts say the daughters of the covenant were the choirs'."
+  },
+  {
+   "answer_words": "For the sons and daughters of the covenant, the qyama, the day had a clearer outline.",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.qyama evidential sense; no passage in the pack shows a daily outline for covenant members."
+  },
+  {
+   "answer_words": "What we can show is the shape our teachers set for a life, and the practices already in place when our writings begin.",
+   "source_words": "So having always practised the quiet life and for many years continuing to edify his visitors, at last he left his cell",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "palladius_lausiac-history_clarke1918.txt line 471 (Ephrem's famine year: beds in the porticoes, daily nursing and burying) is in the pack and gives concrete days; the reply sets the question aside."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "idbbc4d17d588",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The creed paragraph and the roll-call of the persecuted match their records and the Demonstration XXI taunt, but the Physician title, which the record gives to Jesus, is moved to God in general."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The polemic against Marcion, Bardaisan and Mani is given as plain description, though the record names it as one poet's rhetoric that flattens three systems."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mostly within the records, but the sketches of the rivals' teachings carry Ephrem's hostile reading without marking it as his."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with one good and just God, maker of all, and builds out God's character from there."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The doctrinal boundary that the record calls 'substantially one poet's rhetorical achievement' is spoken as what 'we held', so one author's view stands for the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and grounded in the world's own imagery: the roll-call, 'blood in our mouths', the physician who exists for wounds."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly says prayer did not stop the killing, but drops the record's named tension about polemic flattening the rivals and its note on the agreement with Bardaisan."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, on the Persian side under a hostile crown, with the community's convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three paragraphs suit a broad question, and each carries one facet of God."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan and Mani are named with no word on who they were, and 'our sage' is never identified."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god tensions, and not_for 'a neutral description of Marcion's, Bardaisan's, or Mani's own teachings'. The cited Eusebius IV.30 passage (npnf201 lines 26519ff.) also says that Ephraem's charge against Bardesanes 'seems to have arisen from a misunderstanding of his mythological forms; he apparently maintained always the supremacy of the one Christian God', and the chapter is about Bardaisan writing against the Marcionites. The answer gives Ephrem's polemical portrait as the community's settled view and does not mark it."
+  },
+  {
+   "answer_words": "We also knew God as the Physician.",
+   "source_words": "This world's voice names Jesus the Physician who does not reject the penitent",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician use_note and positions ('Jesus is the Physician'). The record's title is Christological and tied to 'the one innocent among the embodied'. The answer moves it to God in general without saying so. Its Aphrahat VII and Ephrem homily passages are unresolved."
+  },
+  {
+   "answer_words": "Taunted that our prayers had not stopped the killing, our sage did not claim they had.",
+   "source_words": "It happened one day, that a man, who is called wise amongst the Jews, questioned me",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unidentified speaker. Aphrahat, Demonstration XXI.1 (npnf213 lines 27414ff.). The answer never names Aphrahat or says who 'our sage' is, so a general reader cannot tell whose answer this was."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan ... Against Mani ...",
+   "source_words": "a certain Bardesanes, Bardesanes or Bardaisan (Greek, Βαρδησ€νης ), a distinguished Syrian scholar, poet, and theologian, who lived at the court of the king of Edessa",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained names. Three rival teachers are named with no word on who they were or when they lived. That is specialist knowledge for an ordinary adult."
+  }
+ ]
+}

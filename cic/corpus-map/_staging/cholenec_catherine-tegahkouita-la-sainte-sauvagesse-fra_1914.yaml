@@ -1,0 +1,13 @@
+source_file: cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914.txt
+assignments:
+- row_id: cholenec_catherine-tegahkouita-la-sainte-sauvagesse-fra_1914--cholenec-catherine-tegahkouita-la-sainte-sauvagesse-1914
+  work: Cholenec, Catherine Tegahkouita, la sainte sauvagesse (1914)
+  author: cholenec
+  locus: whole file
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: A French abridgment of the Jesuit Pierre Cholenec's Latin life of Kateri Tekakwitha, with
+    his dedication dated 1715. It sits on the nearest entry society-of-jesus-1650-1814 because S-119
+    is not on the tree. OCR good. Held for S-119.

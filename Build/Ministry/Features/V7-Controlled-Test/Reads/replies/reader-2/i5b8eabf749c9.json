@@ -1,0 +1,89 @@
+{
+ "item_id": "i5b8eabf749c9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It credits Origen's commentary on John with a teaching that no cited record or source supports, and invents Paschal-night baptismal details, while Clement, the actual source, goes unnamed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's illumination language is used, but stripped of its argument in Paedagogus I.6 that the baptized are already made perfect."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'not that they had already arrived' claims the opposite of Clement's 'Straightway, on our regeneration, we attained that perfection after which we aspired'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and ends with a clear yes-if and no-if."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Origen is made the spokesman for a teaching the record gives to Clement, and a Paschal-night baptism is presented as the community's settled practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, with vivid water-and-light imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Unattested details of the rite (Paschal timing, first communion that night) are stated as settled with no marking."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's own baptismal practice and its vocabulary of illumination."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'catechumens' is used without explanation, although 'photismos' is glossed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teacher Origen, writing on John's gospel, spoke of being born again from above through water and Spirit.",
+   "source_words": "no Athanasius locus connecting baptism to Christ's victory over death was found in the vendored corpus, so this claim rests on Clement alone.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.term.baptism cites only Clement, Paedagogus I.6-7 (anf02, lines 19262-20137), and its evidential sense says the claim rests on Clement alone. No Origen source is cited, and Origen's commentary on John 3 does not survive among the extant books. Clement, whose words actually ground the point, is never named."
+  },
+  {
+   "answer_words": "And the Paschal night, when the catechumens crossed from the long preparation into baptism and first received the bread and cup, we called it illumination - photismos - being given the light.",
+   "source_words": "This work is variously called grace, χάρισμα and illumination, and perfection, and washing",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus I.6 calls the work of baptism illumination. Neither it nor the record mentions a Paschal night, a long catechumenate or a first eucharist that night. The sentence also attaches 'we called it illumination' to the night rather than to baptism."
+  },
+  {
+   "answer_words": "The one who came up from the water was newborn - and that meant they had years of growing ahead, not that they had already arrived.",
+   "source_words": "Straightway, on our regeneration, we attained that perfection after which we aspired. For we were illuminated, which is to know God. He is not then imperfect who knows what is perfect.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Paedagogus I.6 argues against those who call the baptized imperfect: 'Now we call that perfect which wants nothing. For what is yet wanting to him who knows God?' The project-authored use_note not_for ('saying the baptized come up from the water already fully formed') already leans against Clement's point, and the answer turns it into the opposite claim. The record's own personal sense ('nothing was lacking to that faith, though its end waited for the resurrection') is the faithful reading."
+  },
+  {
+   "answer_words": "we called it illumination - photismos - being given the light",
+   "source_words": "This work is variously called grace, χάρισμα and illumination",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: term form. The English passage gives only 'illumination'. As far as I recall, Clement's Greek at Paed. I.6 is phōtisma rather than photismos, and neither the record nor the passage shows which form Clement uses."
+  },
+  {
+   "answer_words": "when the catechumens crossed from the long preparation into baptism",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained term. 'catechumens' is not glossed for a general reader."
+  }
+ ]
+}

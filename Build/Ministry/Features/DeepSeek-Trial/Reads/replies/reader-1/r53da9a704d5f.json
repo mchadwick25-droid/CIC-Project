@@ -1,0 +1,72 @@
+{
+ "item_id": "r53da9a704d5f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents shared fast days and a shared word for Jordan and font, and it puts the 410 synod, which closes the world's own years, after the world's window."},
+  "contextual_integrity": {"score": 1, "reason": "The 410 synod and the Catholicos caution are taken from the records but turned around into claims about what happened after the world's years."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts continuity of practice and the later fate of the churches, none of which the sources establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No - not exactly' at once and explains why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of later churches as heirs of 'what they kept from us', a judgment the world's own sources cannot make."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a direct, thoughtful person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "Later continuity is stated as settled fact ('is still how Scripture is read', 'did not vanish') with no hedge."},
+  "world_embodiment": {"score": 1, "reason": "Much of the reply surveys church history from outside, as an encyclopedia would."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Madrashe and raza are glossed, and the reply is easy to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative names present-day churches, later christological splits, the School of Nisibis and modern use of 'Catholicos', and uses the project's word 'window'."},
+  "depth_score": {"score": 1, "reason": "It names the distinctives but spends its substance on later history rather than on the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and clear, with focused paragraphs."},
+  "no_ai_tells": {"score": 1, "reason": "'we will be honest about what the distance is' and the balanced closing line 'The inheritance is real; the exact community is not recoverable' are assistant-like."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The churches that trace themselves to our own cities are still there: the Syrian Orthodox, the Church of the East, others.",
+   "source_words": "an account of any body that carries our name beyond our own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.one-church use_note not_for; syr.dw.one-church tensions: 'the voice speaks from inside its own years'."
+  },
+  {
+   "answer_words": "They sing Ephrem's hymns, they keep the same fast days, and they still call the Jordan and the font by the same word - ma\u02bfmudita, the baptism-place.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "It describes present-day practice. No record or passage supports shared fast days or a shared word for the Jordan and the font. The records link Jordan and font as raza (type), not as one word."
+  },
+  {
+   "answer_words": "After our window closed, a synod under royal protection gave the Persian church the settled structure we ourselves never had.",
+   "source_words": "They close with the Synod of Seleucia-Ctesiphon in 410. At that synod the Christians of Persia were organized into a structured church with metropolitan provinces.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.core.syriac horizon: the 410 synod is the closing event of the world's own years, not something after them. 'Window' is the project's own term, and 'under royal protection' appears in no source."
+  },
+  {
+   "answer_words": "Centuries later, the christological disputes split the churches that had once sung the same hymns.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "These are events after 410, which the Representative cannot know (common rubric, measure 11)."
+  },
+  {
+   "answer_words": "The School of Nisibis was founded long after our years, and the title Catholicos - which people now use for the Church of the East's patriarch - was not ours either.",
+   "source_words": "A caution more than a word of ours: we had no settled title for the head of the Persian church. If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Lexicon flag syr.term.catholicos allows the term only as the visitor's word. The reply instead claims knowledge of a later school and of present-day usage."
+  },
+  {
+   "answer_words": "The raza - the symbol bound to its truth - is still how Scripture is read. And the covenant's vowed life, though its shape changed, did not vanish.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "These are claims about later and present practice, which no pack source supports."
+  }
+ ]
+}

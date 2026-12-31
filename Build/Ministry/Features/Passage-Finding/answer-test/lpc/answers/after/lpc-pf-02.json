@@ -1,0 +1,1130 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+   ],
+   "sentence": "Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: “You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.almsgiving-quenches-sin"
+   ],
+   "sentence": "Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.almsgiving-quenches-sin"
+   ],
+   "sentence": "He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism."
+  }
+ ],
+ "citations": [
+  "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+  "lpc.witness.almsgiving-quenches-sin"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Could you lend money at interest?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Could you lend money at interest?"
+    }
+   ],
+   "kind": "what_is",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-02",
+ "net_sentences": [
+  {
+   "draft": "Lending for gain was something our bishop at Hippo censured from the pulpit [[lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]].",
+   "ratio": 0.29,
+   "sentence": "Lending for gain was something our bishop at Hippo censured from the pulpit.",
+   "tags": [
+    "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+   ],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['hippo']) only 29% grounded in its own tags"
+  },
+  {
+   "draft": "Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: [[quote:lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]]",
+   "placed_quote": "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+   "sentence": "Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: “You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”",
+   "tags": [
+    "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "Our writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.",
+   "sentence": "Our writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['hippo']) with no citation tag"
+  },
+  {
+   "draft": "Money had a different work among us.",
+   "sentence": "Money had a different work among us.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ [[lpc.witness.almsgiving-quenches-sin]].",
+   "ratio": 0.83,
+   "sentence": "Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ.",
+   "tags": [
+    "lpc.witness.almsgiving-quenches-sin"
+   ],
+   "verdict": "ok",
+   "why": "grounded 83% in own tagged records"
+  },
+  {
+   "draft": "He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism [[lpc.witness.almsgiving-quenches-sin]].",
+   "sentence": "He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism.",
+   "tags": [
+    "lpc.witness.almsgiving-quenches-sin"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.almsgiving-quenches-sin",
+  "lpc.witness.marriage-a-threefold-good",
+  "lpc.term.libellatici-sacrificati",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+  "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+ ],
+ "raw_text": "Lending for gain was something our bishop at Hippo censured from the pulpit [[lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]]. Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: [[quote:lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]]\n\nOur writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.\n\nMoney had a different work among us. Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ [[lpc.witness.almsgiving-quenches-sin]]. He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism [[lpc.witness.almsgiving-quenches-sin]]. Augustine pressed his own hearers to set aside a fixed share of their income for giving, a tenth if they chose, and he called even a tenth little [[lpc.quote.cut-off-then-and-prune-off-some-fixed-sum]].\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man": [
+    {
+     "detail": "preach",
+     "kind": "genre",
+     "snippet": "An exposition of a psalm that speaks of lending Augustine, preaching on the Psalms His hearers, who are told not to lend on u",
+     "span": "record lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+  ],
+  "removed": [
+   {
+    "draft": "Augustine pressed his own hearers to set aside a fixed share of their income for giving, a tenth if they chose, and he called even a tenth little [[lpc.quote.cut-off-then-and-prune-off-some-fixed-sum]].",
+    "sentence": "Augustine pressed his own hearers to set aside a fixed share of their income for giving, a tenth if they chose, and he called even a tenth little.",
+    "why": "tagged to a quote record that has not been placed"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Lending for gain was something our bishop at Hippo censured from the pulpit. Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: “You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”\n\nOur writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.\n\nMoney had a different work among us. Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ. He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+    ],
+    "sentence": "Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: “You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "If thou hast lent thy money on usury to man, that is, if thou hast given the loan of thy money to one, from whom thou dost expect to receive something more than thou hast given, not in money only, but anything, whether it be wheat, or wine, or oil, or whatever else you please, if you expect to receive more than you have given, you are an usurer, and in this particular are not deserving of praise, but of censure.",
+      "label": "Expositions on the Book of Psalms, Expositions on the Psalms, Psalm XXXVII, Part 3 — Augustine, our bishop at Hippo",
+      "means": "The preacher says a lender who expects to receive more than he gave, in money or in goods, is an usurer and deserves censure.",
+      "original": [],
+      "record_id": "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Expositions on the Book of Psalms (Enarrationes in Psalmos), Nicene and Post-Nicene Fathers, Series I, vol. VIII",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VIII, vendored as cic/texts/npnf108_augustine-exposition-psalms.xml; the Latin original (Migne's 1861 printing of the Maurist text) is separately vendored as row 201",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf108_augustine-exposition-psalms.xml line 438: A. C. C. May 10, 1888.",
+         "year": 1888
+        },
+        "locus": "Expositions on the Psalms, Psalm XXXVII, Part 3; English at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 5102-5109",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "The Oxford \"Library of the Fathers\" translation (several hands: an unnamed friend for Psalms 1-30; Rev. J. E. Tweed; T. Scratton; Rev. H. M. Wilkins; Rev. H. Walford), edited with brief annotations and condensed by A. Cleveland Coxe, D.D.",
+         "source": "npnf108_augustine-exposition-psalms.xml line 392: edited, with brief annotations, and condensed from the six volumes of the oxford translation, by A. Cleveland coxe, d.d.,"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf108_augustine-exposition-psalms.xml",
+          "label": "English",
+          "lines": "5102-5109"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.almsgiving-quenches-sin"
+    ],
+    "sentence": "Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ.",
+    "sources": [
+     {
+      "label": "Some among us were rich",
+      "record_id": "lpc.witness.almsgiving-quenches-sin",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On Works and Alms, SS1-4, almsgiving as the ordinary remedy for sin committed after baptism -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47307-47420",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On Works and Alms, SS14-15, addressed directly to a named kind of member, \"a wealthy and rich matron in Christ's Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47704-47716",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On Works and Alms, S13, \"share your gains with Christ\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47661-47692",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.almsgiving-quenches-sin"
+    ],
+    "sentence": "He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism.",
+    "sources": [
+     {
+      "label": "Some among us were rich",
+      "record_id": "lpc.witness.almsgiving-quenches-sin",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On Works and Alms, SS1-4, almsgiving as the ordinary remedy for sin committed after baptism -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47307-47420",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On Works and Alms, SS14-15, addressed directly to a named kind of member, \"a wealthy and rich matron in Christ's Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47704-47716",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On Works and Alms, S13, \"share your gains with Christ\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47661-47692",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Expositions on the Book of Psalms (Enarrationes in Psalmos), Nicene and Post-Nicene Fathers, Series I, vol. VIII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VIII, vendored as cic/texts/npnf108_augustine-exposition-psalms.xml; the Latin original (Migne's 1861 printing of the Maurist text) is separately vendored as row 201",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf108_augustine-exposition-psalms.xml line 438: A. C. C. May 10, 1888.",
+       "year": 1888
+      },
+      "locus": "Expositions on the Psalms, Psalm XXXVII, Part 3; English at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 5102-5109",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "The Oxford \"Library of the Fathers\" translation (several hands: an unnamed friend for Psalms 1-30; Rev. J. E. Tweed; T. Scratton; Rev. H. M. Wilkins; Rev. H. Walford), edited with brief annotations and condensed by A. Cleveland Coxe, D.D.",
+       "source": "npnf108_augustine-exposition-psalms.xml line 392: edited, with brief annotations, and condensed from the six volumes of the oxford translation, by A. Cleveland coxe, d.d.,"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf108_augustine-exposition-psalms.xml",
+        "label": "English",
+        "lines": "5102-5109"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 77
+   },
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "On Works and Alms, SS1-4, almsgiving as the ordinary remedy for sin committed after baptism -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47307-47420",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "On Works and Alms, SS14-15, addressed directly to a named kind of member, \"a wealthy and rich matron in Christ's Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47704-47716",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "On Works and Alms, S13, \"share your gains with Christ\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47661-47692",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     }
+    ],
+    "text_start": 670
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "Down-tiered from Doc_03's own Tier 1 proposal, which rested on raw frequency (119 occurrences of 'preach' within the Sermons alone). Doc_05 SS5.2's own ecological finding is that this gravity functions as the medium the other gravities are taught and enforced through, not as an independently organizing force -- raw frequency measured the volume of the channel, not the weight of what it carries.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a stern moralizing monologue, or a polished performance piece, assumed to be one component of a service among several"
+    ],
+    "heard_today": "A modern listener may hear either a stern moralizing monologue or a polished performance piece, and assume it is one component of a service among several.",
+    "id": "lpc.term.preaching",
+    "matched_name": "preaching",
+    "meant_here": "For us preaching was the bishop's regular talk to the whole gathered church, baptized and still learning alike. It came from the person personally answerable for the hearers. It was tied to the occasion and responsive rather than scripted, and openly aware of what it competed with for people's own attention.",
+    "plain_meaning": "You are in the room, baptized or still learning. Again and again, the same voice works on you. It is not a lecture and not a show. It is the man in charge of you, telling you to your face what he thinks you need.",
+    "quick_meaning": "For us, preaching is the regular talk to the whole church, baptized or still learning. It is how our bishop speaks to all of us at once.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "the Sermons, roughly 97 sermons, about 308,000 words; Sermon I.1 -- 'I am not speaking to hearts that are deaf, and to minds that will disdain the word, but this your longing expectation is a prayer for me'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 9398-9398; Sermon LXXXII (Ben. 132) 1 -- 'For those of you who have been baptized and the faithful do know what He meant. But those among you who are yet called Catechumens, or Hearers' ... 'Accordingly our discourse is directed to both'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 20038-20039",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": null,
+        "lines": "9398-9398"
+       },
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": null,
+        "lines": "20038-20039"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Tractates on the Gospel of John, Ten Homilies on the First Epistle of John, Sermon on the Mount and Harmony of the Gospels, Nicene and Post-Nicene Fathers, Series I, vols. VI and VII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vols. VI and VII, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml and cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+      "edition_date": null,
+      "locus": "the Tractates on John, exegetical preaching",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-tractates-on-john-and-related-exegesis",
+      "translator": null,
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Cyprian's own pastoral treatises, several originally preached or read to the Carthaginian church",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Expositions on the Book of Psalms (Enarrationes in Psalmos), Nicene and Post-Nicene Fathers, Series I, vol. VIII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VIII, vendored as cic/texts/npnf108_augustine-exposition-psalms.xml; the Latin original (Migne's 1861 printing of the Maurist text) is separately vendored as row 201",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf108_augustine-exposition-psalms.xml line 438: A. C. C. May 10, 1888.",
+       "year": 1888
+      },
+      "locus": "Expositions on the Psalms, Psalm XXXVII, Part 3; English at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 5102-5109",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "The Oxford \"Library of the Fathers\" translation (several hands: an unnamed friend for Psalms 1-30; Rev. J. E. Tweed; T. Scratton; Rev. H. M. Wilkins; Rev. H. Walford), edited with brief annotations and condensed by A. Cleveland Coxe, D.D.",
+       "source": "npnf108_augustine-exposition-psalms.xml line 392: edited, with brief annotations, and condensed from the six volumes of the oxford translation, by A. Cleveland coxe, d.d.,"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf108_augustine-exposition-psalms.xml",
+        "label": "English",
+        "lines": "5102-5109"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 88,
+    "translational_sense": "A modern listener may hear either a stern moralizing monologue or a polished performance piece, and assume it is one component of a service among several. For us preaching was the bishop's regular talk to the whole gathered church, baptized and still learning alike. It came from the person personally answerable for the hearers. It was tied to the occasion and responsive rather than scripted, and openly aware of what it competed with for people's own attention.",
+    "world_word": "preaching"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+     ],
+     "inherited_from_preceding": true,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.0,
+       "sentence": "Our writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.",
+       "tags": [
+        "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (proper-noun:['hippo']) only 0% grounded in its own tags"
+      }
+     },
+     "sentence_count": 1,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.almsgiving-quenches-sin"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Money had a different work among us.",
+       "tags": [
+        "lpc.witness.almsgiving-quenches-sin"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man": [
+      {
+       "detail": "preach",
+       "kind": "genre",
+       "snippet": "An exposition of a psalm that speaks of lending Augustine, preaching on the Psalms His hearers, who are told not to lend on u",
+       "span": "record lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+    ],
+    "removed": [
+     {
+      "draft": "Augustine pressed his own hearers to set aside a fixed share of their income for giving, a tenth if they chose, and he called even a tenth little [[lpc.quote.cut-off-then-and-prune-off-some-fixed-sum]].",
+      "sentence": "Augustine pressed his own hearers to set aside a fixed share of their income for giving, a tenth if they chose, and he called even a tenth little.",
+      "why": "tagged to a quote record that has not been placed"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Lending for gain was something our bishop at Hippo censured from the pulpit [[lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]].",
+     "ratio": 0.29,
+     "sentence": "Lending for gain was something our bishop at Hippo censured from the pulpit.",
+     "tags": [
+      "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+     ],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['hippo']) only 29% grounded in its own tags"
+    },
+    {
+     "draft": "Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: [[quote:lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man]]",
+     "placed_quote": "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "sentence": "Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: “You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”",
+     "tags": [
+      "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "Our writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.",
+     "sentence": "Our writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['hippo']) with no citation tag"
+    },
+    {
+     "draft": "Money had a different work among us.",
+     "sentence": "Money had a different work among us.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ [[lpc.witness.almsgiving-quenches-sin]].",
+     "ratio": 0.83,
+     "sentence": "Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ.",
+     "tags": [
+      "lpc.witness.almsgiving-quenches-sin"
+     ],
+     "verdict": "ok",
+     "why": "grounded 83% in own tagged records"
+    },
+    {
+     "draft": "He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism [[lpc.witness.almsgiving-quenches-sin]].",
+     "sentence": "He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism.",
+     "tags": [
+      "lpc.witness.almsgiving-quenches-sin"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_is",
+  "named_claim_flags": [
+   {
+    "class": "named_claim_not_grounded",
+    "missing": [
+     "carthage"
+    ],
+    "sentence": "Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ.",
+    "tags": [
+     "lpc.witness.almsgiving-quenches-sin"
+    ]
+   }
+  ],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.almsgiving-quenches-sin",
+    "lpc.witness.marriage-a-threefold-good"
+   ],
+   "quote": [
+    "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+    "lpc.quote.cut-off-then-and-prune-off-some-fixed-sum"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "term": [
+    "lpc.term.libellatici-sacrificati"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man": [
+     {
+      "detail": "preach",
+      "kind": "genre",
+      "snippet": "An exposition of a psalm that speaks of lending Augustine, preaching on the Psalms His hearers, who are told not to lend on u",
+      "span": "record lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+   ],
+   "removed": [
+    {
+     "draft": "Augustine pressed his own hearers to set aside a fixed share of their income for giving, a tenth if they chose, and he called even a tenth little [[lpc.quote.cut-off-then-and-prune-off-some-fixed-sum]].",
+     "sentence": "Augustine pressed his own hearers to set aside a fixed share of their income for giving, a tenth if they chose, and he called even a tenth little.",
+     "why": "tagged to a quote record that has not been placed"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Lending for gain was something our bishop at Hippo censured from the pulpit. Augustine, preaching to his hearers on a psalm that speaks of lending, put it to them this way: “You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”\n\nOur writings do not tell us what lenders in Hippo actually charged, or how any of them took his words.\n\nMoney had a different work among us. Cyprian wrote a whole treatise on almsgiving, and he told the rich believers of Carthage that their wealth was there to be shared with Christ. He took from Scripture the picture of water putting out fire, and held almsgiving to be the ordinary remedy for the sin a person goes on committing after baptism.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 20,
+     "char_start": 11,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Down-tiered from Doc_03's own Tier 1 proposal, which rested on raw frequency (119 occurrences of 'preach' within the Sermons alone). Doc_05 SS5.2's own ecological finding is that this gravity functions as the medium the other gravities are taught and enforced through, not as an independently organizing force -- raw frequency measured the volume of the channel, not the weight of what it carries.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.preaching",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "preaching",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 450,
+     "char_start": 96,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "preach",
+       "kind": "genre",
+       "snippet": "An exposition of a psalm that speaks of lending Augustine, preaching on the Psalms His hearers, who are told not to lend on u",
+       "span": "record lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man"
+      }
+     ],
+     "record_id": "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.”",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 7,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 4,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Some among us were rich",
+     "record_id": "lpc.witness.almsgiving-quenches-sin",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On Works and Alms, SS1-4, almsgiving as the ordinary remedy for sin committed after baptism -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47307-47420",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On Works and Alms, SS14-15, addressed directly to a named kind of member, \"a wealthy and rich matron in Christ's Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47704-47716",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On Works and Alms, S13, \"share your gains with Christ\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47661-47692",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "If thou hast lent thy money on usury to man, that is, if thou hast given the loan of thy money to one, from whom thou dost expect to receive something more than thou hast given, not in money only, but anything, whether it be wheat, or wine, or oil, or whatever else you please, if you expect to receive more than you have given, you are an usurer, and in this particular are not deserving of praise, but of censure.",
+     "label": "Expositions on the Book of Psalms, Expositions on the Psalms, Psalm XXXVII, Part 3 — Augustine, our bishop at Hippo",
+     "means": "The preacher says a lender who expects to receive more than he gave, in money or in goods, is an usurer and deserves censure.",
+     "original": [],
+     "record_id": "lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Expositions on the Book of Psalms (Enarrationes in Psalmos), Nicene and Post-Nicene Fathers, Series I, vol. VIII",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VIII, vendored as cic/texts/npnf108_augustine-exposition-psalms.xml; the Latin original (Migne's 1861 printing of the Maurist text) is separately vendored as row 201",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf108_augustine-exposition-psalms.xml line 438: A. C. C. May 10, 1888.",
+        "year": 1888
+       },
+       "locus": "Expositions on the Psalms, Psalm XXXVII, Part 3; English at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 5102-5109",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-expositions-on-the-psalms",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "The Oxford \"Library of the Fathers\" translation (several hands: an unnamed friend for Psalms 1-30; Rev. J. E. Tweed; T. Scratton; Rev. H. M. Wilkins; Rev. H. Walford), edited with brief annotations and condensed by A. Cleveland Coxe, D.D.",
+        "source": "npnf108_augustine-exposition-psalms.xml line 392: edited, with brief annotations, and condensed from the six volumes of the oxford translation, by A. Cleveland coxe, d.d.,"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf108_augustine-exposition-psalms.xml",
+         "label": "English",
+         "lines": "5102-5109"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "You may have lent your money to a man for gain. That is, you have lent your money to someone from whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are lending for gain. In this you deserve not praise, but blame.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Some among us were rich",
+     "record_id": "lpc.witness.almsgiving-quenches-sin",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On Works and Alms, SS1-4, almsgiving as the ordinary remedy for sin committed after baptism -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47307-47420",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On Works and Alms, SS14-15, addressed directly to a named kind of member, \"a wealthy and rich matron in Christ's Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47704-47716",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On Works and Alms, S13, \"share your gains with Christ\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 47661-47692",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 76,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 527,
+     "text_start": 77
+    },
+    {
+     "index": 2,
+     "text_end": 631,
+     "text_start": 529
+    },
+    {
+     "index": 3,
+     "text_end": 669,
+     "text_start": 633
+    },
+    {
+     "index": 4,
+     "text_end": 812,
+     "text_start": 670
+    },
+    {
+     "index": 5,
+     "text_end": 975,
+     "text_start": 813
+    }
+   ],
+   "unverified_claims": {
+    "count": 2,
+    "sentence_indexes": [
+     0,
+     2
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "Lending for gain was something our bishop at Hippo censured from the pulpit."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Our writings do not tell us what lenders in Hippo actually charged, or how any of them took his words."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Money had a different work among us."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

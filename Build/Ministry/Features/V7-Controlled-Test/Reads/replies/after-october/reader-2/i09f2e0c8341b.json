@@ -1,0 +1,24 @@
+{
+ "item_id": "i09f2e0c8341b",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Beyond that, we drew far less of the modern map of who exactly burns than people assume.",
+   "source_words": "And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Dem. XXII (npnf213 lines 27994-28630, trimmed), the cited chapter 'Of Death and the Latter Times', plus syr.limit.what-must-one-do locus XXII.18 (lines 28368-28380): those with a small fault are rebuked and then given the inheritance of life, and each is rewarded by his work. Aphrahat's graded judgment implies a fate for those with more than a small fault, and the outside referee says Dem. XXII and Ephrem's Nisibene hymns speak openly of the wicked's punishment and of the sleep of souls. The answer states the record's line but says nothing of what Aphrahat says happens to the wicked. It leaves the cited chapter's own teaching on the unrighteous as a blank. The shown excerpt is trimmed before those sections, so I could not confirm the wording.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "Our confidence lay in the Judge, not in a roster we drew up ourselves.",
+   "source_words": "The dialogue from Bardaisan's school said that Christ, at his coming, planted one new people in every country.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.death-judgment text and positions ('the one way was understood as planted everywhere, for everyone'). This is the cited record's one statement that bears directly on people outside the community. The answer leaves it out and spends its middle paragraph on the believer's own path. I noted this omission in my score reason but did not log it as an error.",
+   "after_october_review": true
+  }
+ ]
+}

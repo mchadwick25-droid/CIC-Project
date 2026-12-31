@@ -1,0 +1,46 @@
+{
+ "item_id": "re45c47c89e3b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation's last sentence reads 'delays the forgiveness of them all' where the source says the remission of all 'is hindered' (the record's rendering: 'blocks'), a misquotation that changes the meaning of a sin 'never forgiven'."},
+  "contextual_integrity": {"score": 2, "reason": "The sermon on Matthew 12:32 is used for the very question it addresses, to his own congregation."},
+  "interpretive_fidelity": {"score": 1, "reason": "'A hardened heart' is close to Augustine's 'impenitent heart', but the reply never says that for him the sin is refusing repentance through one's whole life, so a reader could take it as a single act or word."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once, 'Yes, one', and names the sin against the Holy Spirit."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Yes, one' gives Augustine's sermon as the world's teaching, though the source is one preacher, and Cyprian's quite different struggle over whether the lapsed could be forgiven is not mentioned."},
+  "natural_and_engaging": {"score": 1, "reason": "Direct but spare, a quotation with a one-line gloss and none of the sermon's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It is careful that the sermon names no one, but presents one bishop's reading as settled teaching for the whole world."},
+  "world_embodiment": {"score": 1, "reason": "It says 'his own congregation' and speaks briefly, but reads more as a citation than as a member explaining the world's own understanding."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The word spoken against the Holy Spirit' and 'the bond of this one sin' are not explained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It names the sin but leaves out Augustine's own reasoning: that it is the impenitent heart, held through one's whole life, against the remission of sins granted in the Church by the Holy Spirit."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "For the bond of this one sin delays the forgiveness of them all.",
+   "source_words": "because the remission of all is hindered by the bond of this one.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml lines 12755-12756 (Sermon XXI section 23); the record's modern_rendering reads 'blocks the forgiveness of them all'. 'Delays' implies the forgiveness eventually comes, against the same sentence's 'this sin is never forgiven'."
+  },
+  {
+   "answer_words": "Yes, one.",
+   "source_words": "a claim that every Christian in his world taught the same about this sin",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.quote.all-sins-then-are-forgiven-to-them, use_note not_for; the reply's answer to 'in your teaching' rests on one sermon of Augustine without marking it as his."
+  },
+  {
+   "answer_words": "He gave it as a warning about a hardened heart",
+   "source_words": "whoso throughout his whole life in the flesh ... shall have spoken ... with an impenitent heart, against that remission of sins which is granted in the Church, he speaks “a word” against the Holy Ghost.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf106 lines 12755-12756: the sin is impenitence kept up through one's whole life against the Church's remission of sins; 'a hardened heart' leaves out the whole-life condition that makes it unforgivable."
+  }
+ ]
+}

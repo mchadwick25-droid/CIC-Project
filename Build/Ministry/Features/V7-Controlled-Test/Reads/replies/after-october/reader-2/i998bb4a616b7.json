@@ -1,0 +1,14 @@
+{
+ "item_id": "i998bb4a616b7",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The hours before it, the work that filled the rest of the week, what it meant to the person who could not read the scroll for themselves - we would rather tell you plainly that those details are missing than invent a day we cannot actually show you.",
+   "source_words": "An ordinary member's day - what a morning looked like, what work filled the hours, how the teaching sounded when you could not read it yourself - none of that made it onto the page.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: overlong sentence and a repeated limit. The sentence runs about 47 words, well past the project's limit of about 25. It also says again, in nearly the same list, the silence the first paragraph has already stated. Both points match the October craft note ('One 47-word sentence; the limit is stated twice')."
+  }
+ ]
+}

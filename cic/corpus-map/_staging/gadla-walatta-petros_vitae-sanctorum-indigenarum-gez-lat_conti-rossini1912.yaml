@@ -1,0 +1,22 @@
+source_file: gadla-walatta-petros_vitae-sanctorum-indigenarum-gez-lat_conti-rossini1912.txt
+assignments:
+- row_id: gadla-walatta-petros_vitae-sanctorum-indigenarum-gez-lat_conti-rossini1912--acta-walatta-petros
+  work: 'Carlo Conti Rossini (ed.), Vitae sanctorum indigenarum I: Acta S. Walatta Petros (Gadla ''Emna Walatta Petros), CSCO Scriptores Aethiopici, series altera, tomus XXV (Rome: Karolus de Luigi, 1912)'
+  author: gadla-walatta-petros
+  locus: 'The Ge''ez Acta of Walatta Petros from file line about 342 to about 9376, with the editor''s Latin preface at file lines 159-334 (on its date and writer, file lines 267-273). Add 12 to the host line numbers in the header for this file''s own.'
+  atlas_ids:
+  - ethiopian-christianity-gondar-to-the-zemene-mesafint
+  role: tradition
+  confidence: needs-ruling
+  note: 'Shelved by its date of writing, 1673, within this entry''s window. The Ge''ez Life of Walatta Petros, edited from a codex copied in 1715. The editor''s Latin preface (file lines 267-273) says it was written in the community she founded at Afar Faras by an unnamed disciple who had not known her, in 1673, the twenty-ninth year after her death; it puts her death about 1644 (file lines 237-239). The Ge''ez OCR is garbled, so this is a second witness until checked against the page image. Held ahead of S-73.'
+  language: gez
+- row_id: gadla-walatta-petros_vitae-sanctorum-indigenarum-gez-lat_conti-rossini1912--acta-walatta-petros-context
+  work: 'Carlo Conti Rossini (ed.), Vitae sanctorum indigenarum I: Acta S. Walatta Petros (Gadla ''Emna Walatta Petros), CSCO Scriptores Aethiopici, series altera, tomus XXV (Rome: Karolus de Luigi, 1912)'
+  author: gadla-walatta-petros
+  locus: 'The Ge''ez Acta of Walatta Petros from file line about 342 to about 9376, with the editor''s Latin preface at file lines 159-334 (on its date and writer, file lines 267-273). Add 12 to the host line numbers in the header for this file''s own.'
+  atlas_ids:
+  - ethiopian-christianity-gragn-to-fasilides
+  role: context
+  confidence: needs-ruling
+  note: 'Written in 1673, after this entry''s window, about a woman who lived within it. The Ge''ez Life of Walatta Petros, edited from a codex copied in 1715. The editor''s Latin preface (file lines 267-273) says it was written in the community she founded at Afar Faras by an unnamed disciple who had not known her, in 1673, the twenty-ninth year after her death; it puts her death about 1644 (file lines 237-239). The Ge''ez OCR is garbled, so this is a second witness until checked against the page image. Held ahead of S-73.'
+  language: gez

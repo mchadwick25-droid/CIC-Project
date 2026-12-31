@@ -1,0 +1,102 @@
+{
+  "kind": "tradition",
+  "parts": 3,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
+    }
+  ],
+  "outcome": "released",
+  "usage": {
+    "research": 346847,
+    "research-check": 194274,
+    "research-mend": 173866,
+    "author": 838507,
+    "plan-seeker": 149854,
+    "plan-skeptic": 150936,
+    "seat-skeptic": 79757,
+    "seat-scholar": 79921,
+    "seat-seeker": 79003,
+    "seat-teacher": 79155,
+    "seat-reassessing": 78496,
+    "seat-pastor": 79693,
+    "claims-check": 145624,
+    "source-check": 195713,
+    "ai-skeptic": 77583,
+    "recheck-pastor": 78732,
+    "recheck-reassessing": 78994,
+    "recheck-teacher": 78444,
+    "recheck-seeker": 79654,
+    "recheck-skeptic": 77984,
+    "recheck-scholar": 79669,
+    "recheck": 135273,
+    "outside-mend": 110141,
+    "outside-check": 107119,
+    "apply-choice": 83620,
+    "card": 361597,
+    "batch-mend": 153645,
+    "batch-check": 153797,
+    "batch-apply": 116164,
+    "card-sync": 141012,
+    "card-check": 279701,
+    "card-fix": 122724,
+    "check": 427215,
+    "release": 49512
+  },
+  "reported": {
+    "research": 346847,
+    "research-check": 194274,
+    "research-mend": 173866,
+    "author": 119305,
+    "plan-seeker": 75152,
+    "plan-skeptic": 75663,
+    "seat-skeptic": 79757,
+    "seat-scholar": 79921,
+    "seat-seeker": 79003,
+    "seat-teacher": 79155,
+    "seat-reassessing": 78496,
+    "seat-pastor": 79693,
+    "claims-check": 145624,
+    "source-check": 195713,
+    "ai-skeptic": 77583,
+    "recheck-pastor": 78732,
+    "recheck-reassessing": 78994,
+    "recheck-teacher": 78444,
+    "recheck-seeker": 79654,
+    "recheck-skeptic": 77984,
+    "recheck-scholar": 0,
+    "recheck": 135273,
+    "outside-mend": 110141,
+    "outside-check": 107119,
+    "apply-choice": 83620,
+    "card": 361597,
+    "batch-mend": 153645,
+    "batch-check": 153797,
+    "batch-apply": 116164,
+    "card-sync": 141012,
+    "card-check": 279701,
+    "card-fix": 122724,
+    "check": 89956,
+    "release": 49512
+  },
+  "settled": [
+    "outside"
+  ]
+}

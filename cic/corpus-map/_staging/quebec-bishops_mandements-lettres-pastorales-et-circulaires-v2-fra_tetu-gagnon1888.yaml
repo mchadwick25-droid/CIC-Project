@@ -1,0 +1,11 @@
+source_file: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v2-fra_tetu-gagnon1888.txt
+assignments:
+- row_id: quebec-bishops_mandements-lettres-pastorales-et-circulaires-v2-fra_tetu-gagnon1888--mandements-vol-2
+  work: 'Mandements des évêques de Québec, vol. II'
+  author: quebec-bishops
+  locus: 'the mandements from the first bishop''s mandement d''entrée, file line 261'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: 'Vol. II of the Quebec bishops'' pastoral letters: Pontbriand, Briand, d''Esglis, Hubert and Bailly, 1741 to the early 1800s. Within this entry''s window (1650-1815).'

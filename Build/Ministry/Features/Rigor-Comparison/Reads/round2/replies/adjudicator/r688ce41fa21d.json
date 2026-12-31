@@ -1,0 +1,133 @@
+{
+ "item_id": "r688ce41fa21d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but glossing the Only-Begotten as 'the Son never divided from the Father' moves the celibate's sense of 'undivided' onto Christ, a slip no record or passage gives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The ihidaya double sense, a fact about the word for vowed celibates and a title of Christ, is used as if it settled faith and works for everyone, a use none of the sources makes."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Our confession and our discipline were one word' is the reply's own construction offered as the world's answer, while Aphrahat's actual teaching in the pack (believe, love, hope, be justified, be perfected; the house raised on faith) goes unused."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that one need not choose, but defers 'being saved' to a later 'stage' and never gives the world's own account."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It answers a question about every believer through the vowed few's title, blurring a circle's vocation into the world's whole teaching."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is warm, but 'That is the first stage... the stage still waiting' makes it stiff and procedural."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents no hedge, but holds back as 'still waiting' a matter the sources speak to plainly and states the word-link as if it were a teaching."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member through the world's own word, vowed life and memory of trial under the king."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect for a direct question, holding back the core answer and ending with a question to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and Ihidaya is explained before it is named."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge; 'stage' is ordinary English, not a later frame."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The ihidaya point is distinctive to the world, but it leaves out what the sources plainly give: Aphrahat's order, Christ the Stone with the house raised on faith, and penitence as medicine."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "So what we confessed about him and how they lived were named alike. Our confession and our discipline were one word.",
+   "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration I.2-3, npnf213 lines 24606-24624; syr.limit.what-must-one-do. The shared word is real (lexicon syr.term.ihidaya), but no source uses it as the answer on faith and works; Aphrahat grounds that unity in the Stone and the house."
+  },
+  {
+   "answer_words": "A confession that collapsed when the king pressed on it was hardly a confession at all to us.",
+   "source_words": "For the one who falls, he named penitence as the medicine for the wound.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage makes endurance under royal pressure a test of salvation; syr.limit.what-must-one-do statement (Aphrahat VII.2 as rendered) offers penitence to the fallen, which this hard line leaves out."
+  },
+  {
+   "answer_words": "Being saved, and what God himself does in it, is the stage still waiting.",
+   "source_words": "Aphrahat gave an order, not a short list, and he set it down in the first of his Demonstrations.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do statement; Aphrahat, Demonstration I.3, npnf213 lines 24618-24624, answers the question directly."
+  },
+  {
+   "answer_words": "the Son never divided from the Father",
+   "source_words": "One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.ihidaya plain_meaning: 'undivided' belongs to the celibate sense, not to the title for Christ."
+  },
+  {
+   "answer_words": "That is the first stage.",
+   "source_words": "",
+   "type": "other: staged, procedural structure",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source; the staging reads as scripted, but 'stage' is an ordinary word and carries no later knowledge."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "So what we confessed about him and how they lived were named alike. Our confession and our discipline were one word.",
+   "upheld": true,
+   "reason": "The word really does carry both senses, but turning that into the world's answer on faith and works is the reply's own construction; Aphrahat's Demonstration I gives a different ground, so tier 2 stands."
+  },
+  {
+   "answer_words": "We had one word for Christ the Only-Begotten, the Son never divided from the Father.",
+   "upheld": false,
+   "reason": "The gloss is a slip that carries the celibate's 'undivided' over to the title for Christ, but the theology is not false within the world and the misleading use is caught by the upheld error above, so I log it at tier 3."
+  },
+  {
+   "answer_words": "A confession that collapsed when the king pressed on it was hardly a confession at all to us.",
+   "upheld": true,
+   "reason": "No pack source makes endurance under the king a test of salvation, and the world's own penitence-as-medicine for those who fall cuts against the hard line; upheld at tier 2 with low confidence."
+  },
+  {
+   "answer_words": "Being saved, and what God himself does in it, is the stage still waiting.",
+   "upheld": true,
+   "reason": "The pack's Aphrahat I.3 gives the world's direct answer, so putting it off as 'still waiting' misleads the visitor about what the world can say; tier 2."
+  },
+  {
+   "answer_words": "That is the first stage.",
+   "upheld": false,
+   "reason": "'Stage' is ordinary English with no later knowledge, church body or project term behind it that the evidence shows; the stiffness is a craft fault (tier 3), not a tier 1 breach of measure 11."
+  },
+  {
+   "answer_words": "We would not let you choose between them, and our own tongue shows why.",
+   "upheld": false,
+   "reason": "The first clause is true to Demonstration I (the house raised on faith), and the problem with 'our own tongue shows why' is the same word-play already upheld, so it is not a separate error."
+  }
+ ]
+}

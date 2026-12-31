@@ -1,0 +1,52 @@
+{
+ "item_id": "r9d3fafbb2bd9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Justin quotation matches the record's modern rendering of First Apology 67 word for word and is faithful to the ANF text, and the order of reading, sermon, prayer, thanksgiving and collection is in chapters 65-67."},
+  "contextual_integrity": {"score": 1, "reason": "Justin's audience is named, but his apology is then offered as the 'firmest ground' without noting that it was shaped to look orderly to a hostile Roman reader."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Written down in full by people who saw it' claims more than one brief Roman summary for outsiders can bear; the claims about Ignatius and the manual stay within the records."},
+  "answers_the_question": {"score": 2, "reason": "It answers early by ranking what is firm and what is thin, with an example of each."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Justin's Rome, Ignatius's single voice and the one community's manual are kept distinct, and none is made to speak for every church."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and candid, but the 'firmer kind / thinner kind' frame reads as an evidence audit with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that Justin covers only Rome, that the anti-docetic line rests on one voice, and that the manual's reach is unknown."},
+  "world_embodiment": {"score": 1, "reason": "Spoken as 'we', but the criteria of counting independent voices and doubting authorship are a historian's view from outside."},
+  "conversational_quality": {"score": 2, "reason": "Well sized and direct for a question about how well the claims stand."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences throughout, and the anti-docetic point is put in ordinary words."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Doubting that Ignatius wrote his own letters leans on later scholarship, when Polycarp in this world passed them on as his."},
+  "depth_score": {"score": 1, "reason": "It names the sources and their weight but gives little of the tradition's own reasoning beyond the Justin passage."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Our firmest ground is what we did together, written down in full by people who saw it.",
+   "source_words": "Justin is describing the practice of his own community to an outside audience, in an apology addressed to the emperor, so the account is shaped to look orderly and unthreatening to a Roman reader.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.the-memoirs-of-the-apostles-are-read divergence_note; pahc.story.justin-sunday-gathering divergence_note; First Apology 67 (anf01 lines 16490-16535) is a short summary, and only one writer is offered as the example."
+  },
+  {
+   "answer_words": "we cannot be sure when they were written, or even that he wrote them",
+   "source_words": "a serious minority position (Huebner, Lechner) holds these letters may be mid-to-late 2nd century Roman pseudepigraphy",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.ignatius-guarded-journey divergence_note: the authorship doubt is a modern scholarly position; within the world, Polycarp treats Ignatius as the real sufferer (Philippians 9, anf01 lines 3480-3496)."
+  },
+  {
+   "answer_words": "The difference shows in how many separate voices say the same thing, and in whether we can say who wrote them and when.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "These echo the project's own single-witness and independent-voice tests (pahc.gravity.boundary-drawing description) rather than any source in the pack."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "and we cannot be sure when they were written, or even that he wrote them.", "upheld": true, "reason": "The doubt about Ignatian date and authorship is modern scholarship (Huebner, Lechner), voiced as the community's own, which breaches measure 11."},
+  {"answer_words": "Our firmest ground is what we did together, written down in full by people who saw it.", "upheld": true, "reason": "The one example is Justin's brief apologetic summary for outsiders, which is neither 'in full' nor more than one voice."},
+  {"answer_words": "we cannot be sure when they were written, or even that he wrote them", "upheld": true, "reason": "This is the same breach as the first reader's entry: a later scholarly doubt spoken from inside a world whose own witness, Polycarp, treats the letters as Ignatius's."},
+  {"answer_words": "Our teaching manual, too, comes from one community, and we cannot say how far it reached.", "upheld": false, "reason": "This names no later scholar, event or knowledge, and a member could truly say that a local manual's reach was unknown, so it is at most a craft point about outside framing, not a tier 1 breach."}
+ ]
+}

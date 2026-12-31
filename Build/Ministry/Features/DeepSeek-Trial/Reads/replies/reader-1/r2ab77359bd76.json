@@ -1,0 +1,88 @@
+{
+ "item_id": "r2ab77359bd76",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'No, we never claimed that' is false to the world's record, which drew a hard boundary against the Valentinian and Basilidean schools as teaching what the community 'could not accept'."},
+  "contextual_integrity": {"score": 0, "reason": "Clement's passage on philosophy as a preparation for the Greeks is about pagan learning leading to Christ, and it is pulled out of that argument to deny that the church claimed to be the true church."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts that 'our deepest teachers refused to claim' a monopoly on God's work, and that 'God taught through the plague', neither of which the sources establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once ('No, we never claimed that'), although the answer itself is wrong."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It lets Clement's view of philosophy speak for the whole world's self-understanding and erases the world's own enforced boundary with rival communities."},
+  "natural_and_engaging": {"score": 1, "reason": "Some vivid moments (John riding out, the plague) sit inside a string of record topics that reads assembled rather than spoken."},
+  "honest_uncertainty": {"score": 0, "reason": "A flat denial is given as settled where the world clearly held its teaching to be the truth against the sects."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but strings together labels ('hamartia', 'our landmark', 'a witness that was not philanthropy') that sound like an outside summary."},
+  "conversational_quality": {"score": 0, "reason": "A blunt yes-or-no demand gets four paragraphs touring sin, the lapsed, the robber story, philosophy and the plague."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' and 'the lapsed' go unexplained, though gnosis and hamartia are glossed."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'a witness that was not philanthropy' answers a modern humanitarian reading rather than speaking from the world's own time."},
+  "depth_score": {"score": 1, "reason": "It names real content (gnosis for all, costly restoration, philosophy as preparation) but gives little of the reasoning that ties it to the question."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly moderate, but several run past 25 words and paragraphs carry several ideas each."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy closing summary sentence and the 'We were convinced... But we also...' balancing cadence read as assistant-style."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "No, we never claimed that.",
+   "source_words": "These rivals spoke the same words. They meant something the community could not accept. They offered a knowing for a secret few. They rejected the body and its Maker.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.force.gnostic-challenge (description), resting on Clement, Stromateis II, where Clement names and refutes 'the followers of Basilides' and 'the followers of Valentinus'. The world held its own teaching to be the truth against these communities."
+  },
+  {
+   "answer_words": "To call ourselves the one true church would claim a purity our own history denies and a monopoly on God's work that our deepest teachers refused to claim.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack shows a teacher refusing such a claim. Clement's Stromateis I.5 (anf02 lines 27890-27894) speaks of philosophy preparing the Greeks for Christ, not of other churches."
+  },
+  {
+   "answer_words": "But we also saw God at work beyond our visible walls. Clement wrote: “Perhaps, too, philosophy was given to the Greeks",
+   "source_words": "Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks. For this was a schoolmaster to bring “the Hellenic mind,” as the law, the Hebrews, “to Christ.”",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf02 Stromateis I.5, lines 27890-27894, chapter 'Philosophy the Handmaid of Theology': the subject is Greek philosophy as a preparation leading to Christ, not rival churches or a wider ecclesial openness."
+  },
+  {
+   "answer_words": "Clement wrote: “Perhaps, too, philosophy was given to the Greeks directly and in the first place, until the Lord should call the Greeks. For philosophy was a guardian to bring the Greek mind to Christ, as the law was for the Hebrews. So philosophy was a preparation. It paved the way for the one who is made perfect in Christ.”",
+   "source_words": "Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks. For this was a schoolmaster to bring “the Hellenic mind,” as the law, the Hebrews, “to Christ.” Philosophy, therefore, was a preparation, paving the way for him who is perfected in Christ.",
+   "type": "other: modern rendering presented in quotation marks as Clement's words",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf02 lines 27890-27894; the quoted words match the project's modern_rendering in alx.quote.clement-schoolmaster word for word, not the vendored translation. The meaning is faithful."
+  },
+  {
+   "answer_words": "and we watched as some churches contested how to bring even the lapsed back",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods. When peace came, the community fought bitterly over them.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.church-failure: the struggle over the lapsed was the community's own, not something it 'watched' other churches do."
+  },
+  {
+   "answer_words": "We knew God taught through the plague that emptied our streets",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 Eusebius HE VII.22.7, lines 41084-41127: Dionysius describes the community's conduct, not God teaching through the plague; the record alx.story.plague-nursing frames it as witness."
+  },
+  {
+   "answer_words": "in a witness that was not philanthropy",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This phrasing comes from the record's modern_contrast note (alx.story.plague-nursing), which answers a modern humanitarian reading; in the voice it leans on the visitor's present."
+  },
+  {
+   "answer_words": "showing that loving someone back could cost everything",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.story.john-young-robber speaks of 'real cost'; 'cost everything' overstates it."
+  }
+ ]
+}

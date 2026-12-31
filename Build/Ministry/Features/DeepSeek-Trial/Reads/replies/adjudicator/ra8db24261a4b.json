@@ -1,0 +1,37 @@
+{
+ "item_id": "ra8db24261a4b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Leonides's death is set 'when the boy was seventeen' where Eusebius and the record have him not yet seventeen, a slip of detail that does not change the point, while the other named facts (Dionysius's plague letter, Potamiaena, the waves of persecution) hold."},
+  "contextual_integrity": {"score": 1, "reason": "Dionysius's letter is used fairly, but 'stayed in the streets' borrows the streets from his picture of the heathen, and the household as a place of formation is turned into meeting in houses."},
+  "interpretive_fidelity": {"score": 1, "reason": "The main conclusion is sound, but a school 'that drew students from across the world' and critics who 'knew exactly where to find' Clement and Origen go beyond what the sources bear."},
+  "answers_the_question": {"score": 2, "reason": "It says no at once and backs it with specific evidence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It presents 'a visible community' as the steady state of the whole church without marking that the record is that of the literate Alexandrian few."},
+  "natural_and_engaging": {"score": 1, "reason": "It is vivid and concrete, but the framing is combative ('we will not let it stand', 'it makes good theater')."},
+  "honest_uncertainty": {"score": 1, "reason": "It admits that some hid, fled or died, but flattens the open question of whether a formal school existed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with its own people and events: Leonides, Dionysius, Potamiaena."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long for a yes-or-no question, with a list of persecution facts before it reaches the underground point."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, and the named people come with enough context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Constantine and every other reference fall inside the world's years."},
+  "depth_score": {"score": 2, "reason": "It draws on the world's own episodes: Leonides, the plague letter, Potamiaena and the teachers' public argument."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences with one idea to a paragraph, readable at B2."},
+  "no_ai_tells": {"score": 1, "reason": "'Here is what our record actually shows' and the neat dismissive close read as stock rebuttal framing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 6},
+ "errors": [
+  {"answer_words": "Origen's own father, Leonides, was beheaded when the boy was seventeen.", "source_words": "Leonides, father of the sixteen-year-old Origen, was arrested and held for beheading ... Origen, not yet seventeen", "type": "other: wrong detail (age)", "tier": 1, "confidence": "fairly sure", "evidence": "Record alx.story.leonides-martyrdom text; Eusebius HE VI.2, npnf201 lines 32520-32565."},
+  {"answer_words": "Clement and Origen taught openly enough that pagan critics knew exactly where to find them and what to argue against.", "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "Origen, Contra Celsum praef. 1, anf04 lines 35870ff.: Celsus attacked Christians in general and Origen answered him later; nothing in the pack shows critics targeting Clement or Origen in person."},
+  {"answer_words": "and ran a school that drew students from across the world", "source_words": "What is well attested is a remembered line of teachers and students in Alexandria, while that a formal school stood behind it rests almost entirely on Eusebius.", "type": "flattened uncertainty", "tier": 2, "confidence": "sure", "evidence": "Record alx.term.catechetical-school, use_note and divergence_note (formation_confidence Contested)."},
+  {"answer_words": "We met in houses, yes - the ordinary homes where most formation happened.", "source_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist.", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "Record alx.term.oikos senses.informational: the household is the place of daily formation, set apart from the Eucharist, not the place of assembly; not_for warns against 'a small family in a private home'."},
+  {"answer_words": "our people stayed in the streets to nurse the sick while others ran", "source_words": "they cast them out into the streets when they were half dead", "type": "other: detail shifted", "tier": 3, "confidence": "fairly sure", "evidence": "Eusebius HE VII.22.7-10, npnf201 lines 41084-41127."}
+ ],
+ "error_rulings": [
+  {"answer_words": "Origen's own father, Leonides, was beheaded when the boy was seventeen.", "upheld": true, "reason": "Eusebius and the record have Origen sixteen and 'not yet seventeen' when his father died, so 'seventeen' is a wrong detail, though a small one."},
+  {"answer_words": "Clement and Origen taught openly enough that pagan critics knew exactly where to find them and what to argue against.", "upheld": false, "reason": "Not upheld as tier 1 invention, since Origen was publicly known and answered a pagan critic in the open; the claim overreaches for Clement and is re-logged here at tier 2 as a claim beyond the source."},
+  {"answer_words": "and ran a school that drew students from across the world", "upheld": true, "reason": "The record holds the formal school as contested and resting almost wholly on Eusebius, and 'from across the world' has no support in the pack."},
+  {"answer_words": "ran a school that drew students from across the world", "upheld": true, "reason": "Same claim as above: the contested school is stated as settled fact."},
+  {"answer_words": "We met in houses, yes - the ordinary homes where most formation happened.", "upheld": true, "reason": "The oikos record makes the household the place of daily formation, not of the assembly, and warns against reading it as a private home."},
+  {"answer_words": "Teachers were arrested.", "upheld": false, "reason": "Arrest of teachers in the persecutions is a general claim that the record's 'Teachers' fathers were beheaded' does not contradict, and Eusebius reports Origen imprisoned under Decius, so it is not misleading."}
+ ]
+}

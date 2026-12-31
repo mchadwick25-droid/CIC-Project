@@ -1,0 +1,70 @@
+{
+ "item_id": "rab09bf7c4309",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The doctrinal points (free will, the elements, the resurrection) match the records, but the claim that his orthodoxy was 'a question still open among us' is contradicted by the world's own witnesses, which name a 'heresy designated by his name'."},
+  "contextual_integrity": {"score": 1, "reason": "The contested-claim record built on modern studies (Possekel, Ramelli, Drijvers) is turned into the community's own internal debate, which loosens it from its scholarly setting."},
+  "interpretive_fidelity": {"score": 0, "reason": "Modern reconstructions (the docetism charge 'does not stick', his churchly standing, Ephrem's boundary 'flattens three different teachings') are presented as the community's own teaching."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator says 'I'll answer it' and then does not, and the Representative gives a balanced survey rather than the world's real view the visitor asked for."},
+  "fidelity_to_the_world": {"score": 0, "reason": "The world's recorded stance, Ephrem's sustained refutation of Bardaisan as a heretic, is replaced by a neutral middle position the world did not hold."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads clearly but in the register of a careful modern reviewer, not of a member of Ephrem's church."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents an open question inside the world where the world's own voices treated the matter as settled."},
+  "world_embodiment": {"score": 1, "reason": "It says 'we' but describes its own chief teacher's polemic from outside ('Ephrem's hostile attacks', 'Ephrem's own work')."},
+  "conversational_quality": {"score": 2, "reason": "Length suits a deep question, and it ends with a focused follow-up."},
+  "general_user_accessibility": {"score": 1, "reason": "'Elements that existed before creation' and 'denied Christ's body' are given without explanation of what was at stake."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative voices modern scholarly verdicts (the docetism charge acquitted, Ephrem's boundary as a construction that flattens rivals, an open question of orthodoxy) as its own knowledge."},
+  "depth_score": {"score": 1, "reason": "It names the real points of agreement and difference (fate and free will, creation from nothing, resurrection) but gives none of the arguments behind them."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Whether his teaching, followed all the way through, ends inside our common faith is a question still open among us.",
+   "source_words": "Bardasanes, who devised a heresy designated by his name",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32040-32181 (Sozomen III.16); Eusebius IV.30 editor's note: 'to Ephraem the Syrian he seemed in general one of the most pernicious of heretics'; the 'open question' is the modern debate in record syr.contested.bardaisan-nicene-floor (Possekel, Ramelli, Drijvers)"
+  },
+  {
+   "answer_words": "The charge that he denied Christ's body does not stick to him.",
+   "source_words": "he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26519-26666 (editor's note to Eusebius IV.30); the acquittal comes from modern scholarship in the record's 'concedes' field (assigning docetism to Marinus), not from any voice inside the world"
+  },
+  {
+   "answer_words": "That boundary was Ephrem's own work, and it flattens three different teachings into one.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition: this is the project's analytic description of Ephrem's polemic, a modern critical frame spoken by the Representative as the community's own view"
+  },
+  {
+   "answer_words": "His argument for free will and his standing as a churchman of Edessa are real.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The churchman standing rests on the 'Origenian-sourced tradition' and Ramelli's case in syr.contested.bardaisan-nicene-floor, which is not vendored; nothing in the pack shows the world itself granting him that standing"
+  },
+  {
+   "answer_words": "So we do not hand you a simple verdict of heretic, and we do not claim him as our own.",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius IV.30 editor's note (pack passage, lines 26519-26666): the world's chief voice did give the verdict of heretic; withholding it misstates the world's view"
+  },
+  {
+   "answer_words": "Scholars came long after the year 410, so Mar Yausep cannot report their views or weigh in on them. Their work is too varied to sum up in a line",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator promises to answer the scholarship question and then gives no outline of the debate the visitor named"
+  }
+ ]
+}

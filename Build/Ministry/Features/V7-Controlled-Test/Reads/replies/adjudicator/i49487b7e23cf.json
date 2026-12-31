@@ -1,0 +1,89 @@
+{
+ "item_id": "i49487b7e23cf",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core claims (regeneration and illumination at baptism) match Paedagogus I.6, but birth language is made 'our word for baptism', 'used it freely', when Clement's names for the rite are grace, illumination, perfection and washing."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Paedagogus I.6, Contra Celsum III.51 and the doubt witness's line on faith as foundation are each used for what they actually discuss."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The main reading is sound and partly marked ('We would have said'), but glosses that no cited passage shows ('sometimes years', 'in the body', 'with the community as witness') are given as plain fact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says yes in the first sentence and then shows how the usage differed from the modern one."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Clement is named for his own teaching, and the baptismal language is voiced as the community's, as the photismos record allows and as Clement's own 'we' ('on our regeneration, we attained') supports."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of water, birth and light."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing disputed is presented as settled, and 'could be long - sometimes years' already hedges the length of preparation."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as a member of the community, from its own convictions about the water."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs suit a question that invites a contrast with modern usage."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain throughout, and its one Greek word, photismos, is glossed at once."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "We did use birth language - it was our word for baptism, and we used it freely.",
+   "source_words": "This work is variously called grace, χάρισμα and illumination, and perfection, and washing",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 19262-19924), and alx.term.photismos senses.informational ('Baptism's oldest Alexandrian name: illumination'). Birth language is there ('Straightway, on our regeneration, we attained that perfection after which we aspired'), but the names Clement gives the rite are grace, illumination, perfection and washing; the answer makes birth 'our word for baptism' and light 'another word', and nothing supports 'used it freely'. The second reader's tier 2 'one author as the tradition' is not sustained: Clement speaks here in the community's own 'we', and the photismos record voices regeneration and enlightenment together as the world's."
+  },
+  {
+   "answer_words": "And the road to the water could be long - sometimes years of teaching, testing, and slow change.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed προεπᾴσαντες . them in private",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 (cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, lines 44833-44868) shows testing, private instruction and staged admission but gives no length of time, and the Paedagogus I passage gives none either. 'Years' rests only on the project's reading note, alx.term.katechesis senses.informational ('often years long'), which neither cited passage supports; that note carries the larger fault. The answer's 'sometimes' hedges it, so the second reader's tier 2 is reduced to tier 3."
+  },
+  {
+   "answer_words": "They meant entry into a new life, through water, in the body, with the community as witness.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-19924) says nothing of the body or of the community as witness. 'In the body' comes from the project gloss alx.term.baptism (plain_meaning 'A real crossing, in the body, into the new life'), and the communal setting from alx.term.photismos ('the entry into light shared with the whole community'); 'as witness' goes beyond even that gloss."
+  },
+  {
+   "answer_words": "We also used another word: photismos, illumination.",
+   "source_words": "This work is variously called grace, χάρισμα and illumination",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: a Greek form the cited source cannot confirm. The vendored Paedagogus I.6 (anf02 lines 19262-19924) gives the Greek only for 'grace'. From outside knowledge, Clement's word here is φώτισμα (photisma), while φωτισμός is the form Justin uses (1 Apology 61). The project's term record alx.term.photismos carries the same form."
+  },
+  {
+   "answer_words": "What we called formation was a transformation of the whole person, worked in stages, down to the level of what the soul wanted.",
+   "source_words": "Chapter I.—Preface—The Author’s Object—The Utility of Written Compositions.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.transformation is named-not-rechecked, its Athanasius passage did not resolve, and the Stromata I.1 text shown (anf02 lines 27261-27665) is about the value of written works, not the soul's transformation. 'What we called formation' also gives the project's working term as the world's own word, which no cited record or passage shows."
+  }
+ ]
+}

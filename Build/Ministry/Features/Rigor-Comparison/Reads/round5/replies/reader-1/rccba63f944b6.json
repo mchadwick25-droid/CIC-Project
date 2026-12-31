@@ -1,0 +1,70 @@
+{
+ "item_id": "rccba63f944b6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat titles are all present and correctly attributed, but the words in quotation marks are a restructured rendering, with an added 'He is' three times, not the translation's own wording."},
+  "contextual_integrity": {"score": 1, "reason": "The confession is lifted from Demonstration XVII's reply to Jewish objections, where Aphrahat also grants 'that He is man' and argues that the name God was given to Moses, so the setting that shapes what 'God' means here is lost."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than Aphrahat's sentence says and marks its idiom as 'our own way of speaking', not a philosopher's definition."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers who Jesus was for the community, and the rest fills it out."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps 'the Persian sage' and 'the poet' distinct, but 'our teachers said' that God is better sung than taken apart spreads one teacher's theme (Ephrem's) across the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own imagery: the Pearl, the Lamp, the woven Gospel, the dead given back."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the resurrection was held 'by trust in a witness we had received, not by any eyes of our own'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's confession, worship and martyr memory."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a broad question and ends with a fair question back."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage', 'the poet' and 'one woven Gospel' are never named or explained, and a visitor cannot tell who they are."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from inside its own years and frontier, with no later bodies, events or present-day framing."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own titles, its scriptural idiom, its one-narrative Gospel and its resurrection hope, not a generic outline."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "\u201cIt is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.\u201d",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp; and by many (such) names is He surnamed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Demonstration XVII.2, lines 27115-27119: the quoted words split one sentence into four and add 'He is' three times; the titles and meaning are unchanged."
+  },
+  {
+   "answer_words": "To us, Jesus is God, and we said so in our own way of speaking. the Persian sage says:",
+   "source_words": "(This is) a reply against the Jews ... while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord, yet it is not in any novel fashion ... When He chose Moses ... he called him God.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XVII.1-3 (lines 27096ff.): the confession is part of a polemical reply that also grants Christ's manhood and grounds the title 'God' in its use for righteous men; the record's own use_note warns against detaching it from that setting."
+  },
+  {
+   "answer_words": "What he is, our teachers said, is better sung than taken apart.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god cites Ephrem's Pearl hymns for this, and that passage did not resolve; nothing in the pack's Aphrahat passages says it, so 'our teachers' is not shown to be more than one voice."
+  },
+  {
+   "answer_words": "the poet confesses him as the Only-Begotten who was with God and came to dwell among us",
+   "source_words": "The poet confesses the Only-Begotten who was with Deity and came to dwell among us.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god; the cited Ephrem 'On Our Lord' passage did not resolve, so this cannot be checked against the source."
+  },
+  {
+   "answer_words": "His rising was our pledge that the place of the dead must give its dead back.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Ephrem passage did not resolve; the pack's Aphrahat Demonstration VIII passage argues from the seed, not from Christ's rising as pledge."
+  },
+  {
+   "answer_words": "the Persian sage ... the poet ... one woven Gospel",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft (accessibility): the names Aphrahat and Ephrem and the word 'harmony' are never given, so the visitor cannot tell who or what is meant; 'the Persian sage' also begins its sentence in lower case."
+  }
+ ]
+}

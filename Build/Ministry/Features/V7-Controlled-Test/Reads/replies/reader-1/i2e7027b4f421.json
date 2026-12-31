@@ -1,0 +1,97 @@
+{
+ "item_id": "i2e7027b4f421",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no misquotations, but the record's name for Jesus (the Physician) is moved onto God, and 'repents' is softened to 'is sorry'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's personal reply to a Jewish sage's taunt in Demonstration XXI is recast as the whole community's reply, with the roll-call that carried his argument cut out."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing claims that the community 'sang what God is more than we defined it' and argued only to keep boundaries have no support in the cited records or passages."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with the community's picture of God (one, good and just, maker of all) and stays on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The boundary against Marcion, Bardaisan and Mani is given as 'we held', even though the record's own tension calls it largely one poet's polemic, and Aphrahat's answer is voiced as 'we meant'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The Physician image is vivid, but stray double periods and missing pieces ('He exists for them..', 'had.. The persecuted') make the text read as cut and pasted."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It drops the record's warning that Ephrem's polemic flattens three distinct systems, and the Eusebius note shows Bardaisan's views were disputed, yet the rivals' positions are stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, in its own images of the Physician and the long line of the persecuted."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length suits a deep question, and it flows as a spoken reply."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan and Mani are named with no word on who they were, which a general reader will need."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our sense of what God is like came most clearly in what we called him when we most needed him. We called him the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician (record text); This world's voice names Jesus the Physician who does not reject the penitent (use_note)",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: attribution shifted from Jesus to God. syr.dw.physician text and use_note.means name Jesus, not God the Father, as the Physician."
+  },
+  {
+   "answer_words": "And God does not reject the one who is sorry.",
+   "source_words": "And he does not reject the one who repents - the only thing that keeps a wound from healing is the shame that hides it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text; its use_note not_for lists 'an unconditional acceptance that bypasses repentance', and its tension says the welcome 'runs through repentance'. 'Sorry' weakens repentance."
+  },
+  {
+   "answer_words": "When people taunted us that our prayers had not stopped the killing, we did not claim they had.. The persecuted, we meant, were not abandoned.",
+   "source_words": "The sage, taunted that our prayers had not stopped the killing, did not claim they had. ... The persecuted, he meant, were not abandoned. (record); It happened one day, that a man, who is called wise amongst the Jews, questioned me (Aphrahat XXI.1)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.suffering text; Aphrahat, Demonstration XXI.1, npnf213 lines 27414-27992. The reply was one author's, given in a dispute with one questioner."
+  },
+  {
+   "answer_words": "He exists for them.. ... we did not claim they had.. The persecuted, we meant, were not abandoned. They stood in a long line that ran through Scripture.",
+   "source_words": "He answered with a roll-call: Abel was murdered, and his blood cried out. Jacob was persecuted, and fled. Joseph was persecuted ... Jesus was persecuted, and the martyrs came after him.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: broken text. The double periods mark spliced cuts, and 'a long line' is left without the roll-call that names it (syr.dw.suffering text)."
+  },
+  {
+   "answer_words": "What we would not do is take God apart like a puzzle to be solved. We sang what God is more than we defined it. ... But the arguments were to keep the boundaries clear, not to dissect what lay inside them.",
+   "source_words": "Among ourselves we argued about exactly these things: creation, freedom, the body's worth, the resurrection.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage states a refusal to define God, or a claim that the arguments only kept boundaries. syr.dw.god says the arguments were about the substance itself."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems (record tension); Our reports in regard to him are very conflicting. ... he apparently maintained always the supremacy of the one Christian God. (Eusebius IV.30 note)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god tensions; Eusebius HE IV.30, npnf201 lines 26519-26666. The Ephrem refutations and the Book of Laws passages are unresolved, so the characterization of Bardaisan rests on uncited polemic."
+  }
+ ]
+}

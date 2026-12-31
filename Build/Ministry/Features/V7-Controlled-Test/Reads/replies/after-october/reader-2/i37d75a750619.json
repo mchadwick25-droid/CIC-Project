@@ -1,0 +1,30 @@
+{
+ "item_id": "i37d75a750619",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Third: The Egypt exclusion. We say Egypt and Alexandria are outside this world. That rests substantially on Roger Bagnall's papyrological argument from silence",
+   "source_words": "the exclusion is carried forward as this build's working scope, disclosed rather than defended as certain. (pahc.contested.egypt-exclusion, concedes)",
+   "type": "other: anachronism - the build's scoping decision and a 2009 scholar put in the mouth of a c. 70-200 member",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.egypt-exclusion presents the exclusion as the build's own scoping decision, resting on Bagnall's Early Christian Books in Egypt (2009). The answer has the community itself 'say' Egypt is outside 'this world', cite a modern papyrologist, and defend 'our geographic boundary'. That is build reasoning, not anything the world's members held or could know. The October second pass (n 10, rigor_note) flagged exactly this. I counted it only in my world_embodiment score and did not log it."
+  },
+  {
+   "answer_words": "A scholar could argue the disagreement was not felt as sharply as we present it, or that Rome's plural presbyters were already moving toward a single leader by the window's end.",
+   "source_words": "The c. 200 close is directional, not universal: by then a single bishop's office has become the dominant emerging pattern even in Rome (pahc.core.house-church, horizon)",
+   "type": "other: the record's own statement presented as a hypothetical outside objection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church horizon. The world's own core record already says that by c. 200 the single bishop was the dominant emerging pattern even in Rome. The answer presents this as something only a sceptical scholar 'could argue'. That understates the record's own position, although the rebuttal 'neither was settled within the window' does stay within caution 2."
+  },
+  {
+   "answer_words": "We would defend our discipline about what we do not say. We never claim a closed canon existed. We never claim persecution was empire-wide or systematic.",
+   "source_words": "(no source; craft defect within the answer itself)",
+   "type": "other: length / lecture (craft)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The October second pass (n 10) rated it succinct POOR and understandable POOR: 613 words, about 380 beyond need. The answer runs to a numbered three-part brief followed by a five-item list of refusals. It reads as the system auditing itself, not as a member answering a visitor."
+  }
+ ]
+}

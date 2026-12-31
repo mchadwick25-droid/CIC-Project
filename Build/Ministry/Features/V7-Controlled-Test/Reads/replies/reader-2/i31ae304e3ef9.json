@@ -1,0 +1,97 @@
+{
+ "item_id": "i31ae304e3ef9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin 67 material matches, but 'We nourished our faith, animated our hope, and made our confidence more steadfast through the sacred words' is an unattributed near-quotation of Tertullian (Apology 39), from no cited source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman account is given as the whole world's practice, and 1 Clement 42 (about church order) is made to carry a claim about scripture and testimony."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Formation, not information' and 'Neither one stood below the other' claim more than the sources can bear, and Justin's own proof-from-prophecy reading cuts against 'not information'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the approach (aloud, together, then explained) and a purpose at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It drops the record's 'in Rome' and turns one Roman writer's account into how 'we' read."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural, but 'The purpose was formation, not information' is a modern slogan with an assistant cadence, and the third paragraph repeats the first."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Everything is stated as settled and world-wide, with no sign that this rests on one Roman account or that the apostolic writings were still unfixed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of a gathered, listening community."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length fits the question, though the third paragraph adds little."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We nourished our faith, animated our hope, and made our confidence more steadfast through the sacred words.",
+   "source_words": "the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: unattributed borrowing from an uncited source. Neither cited record nor passage contains this. It closely follows Tertullian, Apology 39 ('with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast'), a Carthaginian writer who is not cited here, and it is presented as this world's own voice. The cited Justin 67 says only instruction and exhortation to imitation."
+  },
+  {
+   "answer_words": "We read aloud, together, on the day we gathered.",
+   "source_words": "in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.reading-scripture position 1 and Justin, First Apology 67 (anf01 lines 16490-16535). The practice is attested for Justin's Rome, but the answer drops 'in Rome' and generalizes it. The record's own text also omits 'in Rome', so the generalizing starts in the project-authored record."
+  },
+  {
+   "answer_words": "The purpose was formation, not information.",
+   "source_words": "One of us, Justin, read the prophets at length, watching for how their own words already pointed toward Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.reading-scripture (citing First Apology 31-53) and Justin 67 ('exhorts to the imitation of these good things'). Justin 67 supports formation, but Justin's own reading of the prophets is argument and proof, which is information. The either/or slogan is a modern frame the sources do not give."
+  },
+  {
+   "answer_words": "Neither one stood below the other.",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870), cited by pahc.witness.scripture-and-testimony. The passage is about appointing church officers and says nothing about the relative standing of apostolic writings and oral testimony. The claim comes from the project-authored record and has no support in its cited passage."
+  },
+  {
+   "answer_words": "Reading was not a private thing done alone with a scroll.",
+   "source_words": "One of us, Justin, read the prophets at length",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.witness.reading-scripture text. The sources show that public reading happened, not that private reading did not. The answer's own picture of Justin studying the prophets at length implies private reading, so the flat denial overstates."
+  },
+  {
+   "answer_words": "It was a community act - spoken into the room, received by everyone at once, then explained.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: repetition (craft). Justin, First Apology 67. The third paragraph restates the first paragraph's description almost point for point and adds nothing."
+  }
+ ]
+}

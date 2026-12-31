@@ -1,0 +1,113 @@
+{
+ "item_id": "ifcd27f0756af",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Gregory quotation matches the modern rendering word for word, and the rendering is faithful to anf06 lines 3017-3021, but 'some did' and 'even at cost' slip from the record's 'many gave way' and 'even at the deathbed', and 'built the whole method on questions' has no source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's praise of his teacher at Caesarea becomes 'one of our students', the catechumenate's screening becomes a space for questions, and the lapsed controversy is turned into a warrant for doubters."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Lines like 'Struggle was not failure' and 'That honesty about our own struggle left room for yours' are interpretation presented as the world's teaching, and none is marked as such."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'Yes' and goes on to say where a struggling person would stand."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "The school's knowing-impulse is presented as the whole community's, and restoring the lapsed is told as simply what 'we' did, dropping the strict party and the record's own limit, 'where the restoring side won'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is warm and uses the world's spark image, but several lines fall into generic aphorism ('Struggle was not failure. It was where the work happened.')."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "The bitter fight over the lapsed and the reconstructed, community-wide status of the knowing-impulse are both presented as settled, and no uncertainty is stated anywhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from the world's convictions about pistis, formation and metanoia."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and speaks to the visitor directly."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Pistis and metanoia are explained in passing, and the sentences are plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teachers built the whole method on questions.",
+   "source_words": "This is the conviction that Christian life means genuinely KNOWING God, and being changed by that knowing. It is not merely holding right beliefs. To believe was only the beginning.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.knowing-impulse, description. The cited Gregory passage (anf06 Address VI, lines 2912-3083) shows Origen winning pupils by praising philosophy and by friendship ('he lauded the lovers of philosophy with large laudations'; 'the stimulus of friendship was also brought to bear upon us'). Nothing cited says the whole method was built on questions."
+  },
+  {
+   "answer_words": "One of our students, Gregory, said that while he studied under a teacher, love was kindled in him",
+   "source_words": "evidence for the school at Alexandria, when Gregory studied under Origen at Caesarea",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.gregory-spark, use_note.not_for; its reading card: 'One gifted pupil's praise, at Caesarea, not the ordinary student's experience.' The answer makes him 'one of our students' and uses his farewell praise as evidence of what 'our teachers' did for those who struggle, with no place, no teacher's name, and no sign that the text is praise. The reading card itself checks out against the passage."
+  },
+  {
+   "answer_words": "The soul was made to know God, and to go on being drawn deeper.",
+   "source_words": "This is attested for the school tradition. Its presence in the broader community is a reconstruction, stated as such.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.force.knowing-impulse, description. The answer gives this school conviction, and 'Belief was a beginning, and growing from it meant asking', as the whole community's stance toward a struggling believer. It leaves out the record's own statement that the community-wide version is a reconstruction."
+  },
+  {
+   "answer_words": "And you stayed near - listening, asking, testing what you heard - inside a community that prayed.",
+   "source_words": "certain persons appointed to make inquiries regard ing the lives and behaviour of those who join them, in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.source.origen-contra-celsum III.51, anf04 lines 44833-44868; alx.term.katechesis, evidential sense. In the source it is the community that tests the candidate ('tested the souls of those who wish to become their hearers'), and the inquiry exists to keep people of bad life out. The answer reverses who tests and leaves out the screening, which is exactly what bears on whether there was room for someone who struggled."
+  },
+  {
+   "answer_words": "Struggle was not failure. It was where the work happened.",
+   "source_words": "To believe was only the beginning. The soul was made to know God and to go on being drawn deeper.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.knowing-impulse, description. No cited record or passage speaks of struggle or doubt as the place where formation happens. This is an unmarked maxim, in assistant cadence, offered as the world's teaching."
+  },
+  {
+   "answer_words": "When people gave way under persecution - and some did - we brought them back through repentance, even at cost.",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods. When peace came, the community fought bitterly over them. The strict party demanded they stay out. The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure, text; its positions add 'restoration of the fallen prevailed over rigorism - with real struggle'. The answer shrinks 'many' to 'some', blurs 'even at the deathbed' into 'even at cost', and drops the bitter fight and the strict party, so a contested decision reads as a settled 'we'. The cited Origen passage (Contra Celsum III.51) adds that the lapsed came back only 'after a greater interval' and never to 'any office or post of rank'."
+  },
+  {
+   "answer_words": "We did not pretend failure away, and we did not make the failed unforgivable.",
+   "source_words": "Where the restoring side won, we refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure, text. The answer reuses the record's sentence but cuts its limiting clause, 'Where the restoring side won'. That turns one side's position in a fight into the whole church's stance. The use_note.not_for also excludes 'a claim that the church always chose well'."
+  },
+  {
+   "answer_words": "That honesty about our own struggle left room for yours.",
+   "source_words": "the asker's wound (a church that protected harm-doers) meets a record of a church that fought about exactly this and did not always choose well",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure, tensions and use_note.means. The record is about the church's own failures (Demetrius against Origen, the lapsed under persecution, coercion after Nicaea), not about believers who doubt. The answer recasts the restoring of people who sacrificed under persecution as room for someone who struggles to believe, and does not mark the analogy as its own."
+  }
+ ]
+}

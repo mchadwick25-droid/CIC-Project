@@ -1,0 +1,46 @@
+{
+ "item_id": "r6cedcb5d49bf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Demonstration XVII.2 quotation matches the record's rendering of npnf213 lines 27115-27119, and the Only-Begotten and Sheol-pledge claims match Ephrem's On Our Lord; the paraphrase 'came to dwell among us' is only a small loosening."},
+  "contextual_integrity": {"score": 2, "reason": "It keeps Aphrahat's confession inside its setting as a reply to Jewish objections, as the record requires."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps Aphrahat's naming idiom and does not upgrade it to later creedal language."},
+  "answers_the_question": {"score": 2, "reason": "It opens with the direct answer, 'To us Jesus is God', and then shows how it was said."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The poet and the Persian sage are kept distinct, and each claim is placed with its voice."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and personal, carried by the world's own titles and images."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no living eyewitnesses were claimed and that the community's knowing was received trust."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's worship and confession."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs, well sized to a large question."},
+  "general_user_accessibility": {"score": 2, "reason": "Mostly plain; 'Sheol' is the one term left unexplained, but the sense is clear from context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Their answers to us were not kept at all' speaks about what survived, a vantage from after the speaker's years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: confession by scriptural names, praise rather than analysis, the woven Gospel, and the resurrection as pledge."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Our plainest confession was written in an argument with Jewish teachers, and their answers to us were not kept at all.",
+   "source_words": "The Jewish answers to our teachers were not kept at all.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.dw.corpus-and-its-edges text; a judgment about what was 'kept' looks back from the later survival of texts, not from inside the window."
+  },
+  {
+   "answer_words": "The poet confesses him as the Only-Begotten, who was with Deity and came to dwell among us.",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin",
+   "type": "other: loose paraphrase",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, On Our Lord 1, npnf213 lines 22311-22314; Ephrem's 'took up His abode in the Virgin' becomes 'came to dwell among us', a small shift of image."
+  },
+  {
+   "answer_words": "Our baptismal hymns sing the Father rejoicing with his Son and the Spirit over each one who is baptized.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.was-jesus-god cites Ephrem's Epiphany hymns for this, but that passage is listed in source_passages_unresolved and cannot be checked from the pack."
+  }
+ ]
+}

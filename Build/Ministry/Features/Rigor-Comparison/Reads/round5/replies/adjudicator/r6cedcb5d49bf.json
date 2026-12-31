@@ -1,0 +1,52 @@
+{
+ "item_id": "r6cedcb5d49bf",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Demonstration XVII.2 confession is faithful in content, but it is given in quotation marks in a modern rendering (added 'He is', new sentence breaks) rather than the vendored wording."},
+  "contextual_integrity": {"score": 2, "reason": "It keeps Aphrahat's confession inside its argument with Jewish objectors and says only one side was kept, as XVII.1-2 frames it."},
+  "interpretive_fidelity": {"score": 1, "reason": "It keeps Aphrahat's naming idiom, but sets the warning against prying into the Godhead under 'our teachers' without marking it as chiefly one poet's stance."},
+  "answers_the_question": {"score": 2, "reason": "It opens with 'To us Jesus is God' and then shows how the community said it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The poet and the sage are named apart, but Ephrem's caution about prying is given as the teaching of 'our teachers' in general."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, carried by the world's titles, the woven Gospel and Sheol giving back its dead."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no living eyewitnesses were claimed and that its knowing was trust in a received witness."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside the community's worship and confession throughout."},
+  "conversational_quality": {"score": 2, "reason": "Three paragraphs suit an open question about who Jesus was."},
+  "general_user_accessibility": {"score": 1, "reason": "'Sheol' and 'Only-Begotten' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing rests on knowledge from after the speaker's years; saying the Jewish answers were not kept is something a member could say of his own community."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: confession by Scripture's names, praise over analysis, the woven Gospel, the Law and Prophets as promise, and the resurrection as pledge."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "In that letter the Persian sage wrote: “It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor",
+   "type": "other: modern rendering presented in quotation marks as the author's own words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Dem. XVII.2, lines 27115-27119; meaning unchanged."
+  },
+  {
+   "answer_words": "Past that, our teachers warned against prying into the Godhead, because they held that what God is, is better sung than taken apart.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The cited Ephrem Faith/Pearl hymns are unresolved in the pack, and Aphrahat XVII.2 contains no such warning; the stance is chiefly Ephrem's."
+  },
+  {
+   "answer_words": "To us Jesus is God",
+   "source_words": "while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord",
+   "type": "other: one-sided summary of the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. XVII.2 affirms Jesus' manhood in the same sentence; the reply omits it."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Our plainest confession was written in an argument with Jewish teachers, and their answers to us were not kept at all.", "upheld": false, "reason": "A member of the community could say from inside his own years that it did not keep the other side's answers, so this claims no later knowledge."},
+  {"answer_words": "We claimed no living eyewitnesses, since a century and more stood between us and the events.", "upheld": false, "reason": "The world spans c. 200-373, so 'a century and more' is a true floor for the gap, and the point it supports, that no living eyewitnesses were claimed, is not misled."},
+  {"answer_words": "the whole community staked itself on the risen Lord as the pledge that Sheol gives back its dead", "upheld": false, "reason": "Resurrection hope in the risen Lord was common ground across the world's voices (Aphrahat Dem. VIII argues it at length), so the collective framing is not one author standing for the tradition, even if the Sheol image is Ephrem's."},
+  {"answer_words": "Past that, our teachers warned against prying into the Godhead, because they held that what God is, is better sung than taken apart.", "upheld": true, "reason": "The warning against prying is chiefly Ephrem's theme, nothing in the pack shows it in Aphrahat, and the reply gives it as the stance of 'our teachers' in general."}
+ ]
+}

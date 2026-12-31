@@ -1,0 +1,42 @@
+---
+id: desert.dw.someone-like-me
+world_id: desert-monasticism
+record_type: doctrinal_witness
+schema_version: 2
+status: ready
+register: emic
+canon_cells: [C-P]
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: corroborating
+  formation_confidence: Widely Accepted
+  divergence_note: "Widely Accepted for the narrated material this witness draws on - Contested for how far it should be read given Palladius's own AUTHOR GRAVITY concern (a Greek-literate observer describing figures from outside his own background: Moses an Ethiopian, Paul a Coptic-speaking rustic). This witness answers directly whether Jesus would have wanted someone with a shameful past or nothing to recommend them; it does not address a more personal address of who Jesus is, or an answer to someone who cannot believe, which remain thinner in this corpus's own voice."
+sources:
+- source_id: desert.source.palladius-lausiac-history
+  locus: "ch. XIX - Moses, a former robber said to have gone even to murder, received into a monastery; his long struggle; numbered among the great ones of the fathers, a priest, leaving seventy disciples (cic/texts/palladius_lausiac-history_clarke1918.txt, lines 331-337); ch. XXII - Paul, a rustic peasant, turned away at first for his age, then received, tested, and found to have a perfect soul (lines 355-357)"
+  license: public-domain
+retrieval:
+  tier: 2
+  retrieve_when:
+  - "participant asks whether someone like them - with a shameful past, or nothing to recommend them - would have had a place in this world"
+  - "participant asks whether a genuinely bad past (violence, crime) was disqualifying"
+text: Someone with a past they were ashamed of, or with nothing special to recommend them, had a place among us. We remember a man named Moses who had been a robber and, by report, a murderer before he came to us - a renowned and far-famed robber. He was received, and in time he was numbered among the great ones of our fathers. He became a priest and left seventy disciples. His struggle with his old habits was long and real, not erased in a moment. But he was not turned away for what he had been. We also remember Paul, an old man, simple and without guile. He was thought too old for this life and refused at the door at first. He was received all the same, tested, and found to have a perfect soul.
+positions:
+- "a genuinely violent past (robbery, killing) was not treated as disqualifying"
+- "age was named honestly as a real obstacle, not smoothed over, and was not disqualifying either. A plain, rustic background was no bar at all"
+- "reception was followed by real, sometimes years-long struggle, not instant transformation - the change is remembered as costly, not automatic"
+relations:
+- type: associated-with
+  target: desert.dw.marriage-ending
+tensions:
+- "this answers whether we would have had room for someone with a shameful past; a more personal address of who Jesus is, and an answer to someone who cannot believe, remain thinner in this world's own voice"
+use_note:
+  means: "This witness answers that people with shameful or unremarkable pasts were received, citing Palladius on Moses the robber and Paul the Simple."
+  not_for:
+    - "Moses's killings as confessed fact, when Palladius gives them as report"
+    - "a promise of instant transformation, when Moses's struggle was long"
+    - "a universal rule, drawn from two Palladian figures"
+  years: {from: 419, to: 420}
+  status: provisional
+---

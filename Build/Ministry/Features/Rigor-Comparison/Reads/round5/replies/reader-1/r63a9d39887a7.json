@@ -1,0 +1,46 @@
+{
+ "item_id": "r63a9d39887a7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The plague details all check against Eusebius VII.22: Dionysius writing to his churches, 'the most of our brethren', many dying, and no names given."},
+  "contextual_integrity": {"score": 2, "reason": "The plague letter is used, as it works in its setting, as a bishop's report to his own flock, and the reply notes that framing."},
+  "interpretive_fidelity": {"score": 2, "reason": "Its claims stay within what the sources bear, and its comparison of an insider's pull with a forced witness is offered as a principle, not as a fact about any text."},
+  "answers_the_question": {"score": 1, "reason": "It rightly rejects the premise, since no such record is among the world's sources, but then mostly turns to the reliability of its own sources instead of the visitor's point about testimony under torture."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the bishop's view as his own and separates the school's well-attested voice from the community's thin one."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but somewhat flat and disclaimer-led, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what cannot be known and does not invent a source to weigh."},
+  "world_embodiment": {"score": 1, "reason": "Much of it is a historian's source criticism ('well attested', 'thin in our sources') instead of a member speaking from inside the world's own habits of weighing testimony."},
+  "conversational_quality": {"score": 2, "reason": "It is sized appropriately and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'How many died, or what the sickness was, cannot be recovered' and 'thin in our sources' speak from the standpoint of later historians working on what survived."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of source criticism but not the world's own critical practice, such as Dionysius weighing the Apocalypse's authorship, which is in the pack and bears directly on judging testimony."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "how many died, or what the sickness was, cannot be recovered.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This rests on the project record alx.story.plague-nursing, absent_detail ('the disease's identity, are not recoverable'), which reflects a modern historian's position. A member of the world living through the plague would not speak of its facts as unrecoverable."
+  },
+  {
+   "answer_words": "The teaching of the few in the school is well attested, while the worshipping community as a whole is thin in our sources and hard to see from its own side.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "These are close to the project's own words in alx.gravity.learning-community-tension ('The school side is well attested. The community side is thin.'), a modern judgment about what evidence survives. It is voiced as the Representative's own view."
+  },
+  {
+   "answer_words": "What we can tell you is how our own account of ourselves is built, and where it needs care.",
+   "source_words": "Some before us have set aside and rejected the book altogether, criticising it chapter by chapter ... But I could not venture to reject the book, as many brethren hold it in high esteem.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius VII.25 (npnf201 lines 41384-41644) shows the world's own way of weighing a disputed testimony. The reply turns away from the visitor's question about forced testimony and does not use this material."
+  }
+ ]
+}

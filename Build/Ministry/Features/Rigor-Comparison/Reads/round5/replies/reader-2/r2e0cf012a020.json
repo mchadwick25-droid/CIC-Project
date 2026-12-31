@@ -1,0 +1,30 @@
+{
+ "item_id": "r2e0cf012a020",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It makes no quotation and asserts no named fact that a source contradicts."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only that its record does not show the practice, which the empty pack can bear."},
+  "answers_the_question": {"score": 1, "reason": "It declines the picture at once, but gives no account of how believers did meet or what danger they faced, so it answers only in part."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for the world as a single 'we' and does not separate the Roman-side city from the Persian side, where the question would matter."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but flat and a little defensive ('we will not paint that picture for you'), with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the silence of its record plainly, but 'regularly or at all' leans toward a flat denial rather than an absence of evidence."},
+  "world_embodiment": {"score": 1, "reason": "The 'we' is present, but nothing of the world's own practices or convictions appears."},
+  "conversational_quality": {"score": 1, "reason": "Two sentences are a fragment for a question that invites a word on how this world actually lived under pressure."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it easily."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'nothing we can speak from here' and gives no content of the tradition at all."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Nothing we can speak from here tells of our believers going underground, regularly or at all, so we will not paint that picture for you.",
+   "source_words": "",
+   "type": "other (retreat into silence: gives no account of how this world's believers did gather or faced danger)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The pack holds only syr.term.catholicos and no source passages; the reply adds nothing about the world's own practice to set against the visitor's picture."
+  }
+ ]
+}

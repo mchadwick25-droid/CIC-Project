@@ -1,0 +1,46 @@
+{
+  "item_id": "r0ac59e729bac",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The long quotation from Epistle LXXII.21 changes Cyprian's key reason, 'because there is no salvation out of the Church', into 'because there is no martyrdom outside the Church'."},
+    "contextual_integrity": {"score": 1, "reason": "The heretic-baptism passage is placed in its setting, but the Address to Demetrianus, written to a pagan who never believed, is used to say that a believer who has lost salvation is not finished while he lives."},
+    "interpretive_fidelity": {"score": 1, "reason": "Moving from Cyprian's words about heretics and unbelievers to a general 'yes, you could lose your salvation' is interpretation not clearly marked as such."},
+    "answers_the_question": {"score": 2, "reason": "It answers 'yes' in its first words and then explains what losing meant."},
+    "fidelity_to_the_world": {"score": 0, "reason": "'Yes, we held that you could' makes Cyprian's view the world's view and is silent on Augustine's teaching in the same pack that perseverance to the end, once given, 'cannot be lost'."},
+    "natural_and_engaging": {"score": 1, "reason": "The framing reads naturally with the ark image, but a very long block quotation makes it stiff."},
+    "honest_uncertainty": {"score": 1, "reason": "A question on which the world's two bishops pull in different directions is presented as one settled 'we held'."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, with the world's convictions on the one body, the other altar and the tear of schism."},
+    "conversational_quality": {"score": 1, "reason": "The quotation is longer than the question needs and makes the reply read like a reading."},
+    "general_user_accessibility": {"score": 1, "reason": "Phrases like 'baptized in his own blood', 'a den of robbers' and 'adulterous water' are left unexplained."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from Cyprian's years and names nothing later."},
+    "depth_score": {"score": 2, "reason": "It gives Cyprian's own arguments and images: the ark, the stranger, the other altar, and the call to repent while still in this world."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 12, "supported": 9},
+  "errors": [
+    {
+      "answer_words": "Not even the baptism of public confession and blood can help a heretic to salvation, because there is no martyrdom outside the Church.",
+      "source_words": "But if not even the baptism of a public confession and blood can profit a heretic to salvation, because there is no salvation out of the Church",
+      "type": "misquoted",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Cyprian, Epistle LXXII (to Jubaianus) 21, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 38899-38919; the record's own modern_rendering also reads 'no salvation outside the Church'"
+    },
+    {
+      "answer_words": "Yes, we held that you could.",
+      "source_words": "many people may have it, but none can lose it ... This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Augustine, On the Gift of Perseverance ch. 10, cic/texts/npnf105_augustine-anti-pelagian-writings.xml lines 21812-21813; the reply's support is Cyprian alone and the tension with Augustine is not shown"
+    },
+    {
+      "answer_words": "Lost, though, did not mean finished while a person still lived. Cyprian warned a pagan who persecuted us of a judgment with no end, and in the same treatise he pressed that man to turn, telling him no repentance is too late for one still in this world.",
+      "source_words": "we exhort you while you have the power, while there yet remains to you something of life, to make satisfaction to God, and to emerge from the abyss of darkling superstition ... into the bright light of true religion.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Cyprian, To Demetrianus 25, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 46296-46303: addressed to a pagan who never believed, not to one who lost salvation he had"
+    }
+  ]
+}

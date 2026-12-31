@@ -1,0 +1,40 @@
+{
+ "item_id": "r7257248b99d6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Arsinoe details (presbyters and teachers, any who wished, morning to evening, three days) and the Demetrius episode match Eusebius."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's conference and Demetrius's accusation are each used as they work in Eusebius's account."},
+  "interpretive_fidelity": {"score": 1, "reason": "The post-Nicene bishop using 'exile, letter-networks, and synods' is stated as fact on records whose Athanasius sources did not resolve, though it is otherwise marked as the world's own reading."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and lays out how authority was established in each period."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and bishop distinct, shows their tension, and holds persuasion and enforcement both as the world's own without resolving them."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member speaking, with the world's image of a teacher 'trusted because others could see that he saw'."},
+  "honest_uncertainty": {"score": 2, "reason": "It states that the ways 'did not replace one another cleanly' and owns the unresolved tension without inventing doubt."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within as 'among us' and 'ours', with the world's convictions about truth and love."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long for a conversational turn, with six paragraphs."},
+  "general_user_accessibility": {"score": 1, "reason": "'Didaskalos' is explained, but 'rule of faith', 'synods' and 'the disputed confession' are not."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from within its own years, through Nicaea and its aftermath."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds of authority, its tensions, and its own judgment between the two pictures."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the Arsinoe and Nicaea sentences run long with stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'better one / harder one' balance reads slightly as a tidy summary close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "The bishop of Alexandria became, in those years, the enforcer of the agreed faith across Egypt, with exile, letter-networks, and synods as his tools.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Rests only on record alx.force.post-nicene-authority-shift, whose Athanasius sources did not resolve in the vendored text"
+  },
+  {
+   "answer_words": "At Nicaea, bishops from across the world ruled on the disputed confession for all",
+   "source_words": "",
+   "type": "other: slight overstatement of attendance",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.councils 'bishops from everywhere'; De Decretis source unresolved in the pack"
+  }
+ ]
+}

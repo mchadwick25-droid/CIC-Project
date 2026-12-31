@@ -1,0 +1,14 @@
+{
+ "item_id": "ic071ffe1e967",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The Arsinoite villages appear in our pages only in their bishop's own account of persuading them, never in their own voice.",
+   "source_words": "the whole-community channel that reaches the non-literate majority",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records (alx.dw.church-failure, alx.force.apostolic-tradition, alx.term.katechesis, alx.term.photismos) or their passages mentions the Arsinoite villages, a bishop persuading them, or what was at issue. The nearest cited material, alx.force.apostolic-tradition manifestations, speaks only of the non-literate majority in general. The detail may be historically grounded elsewhere (Dionysius and Nepos's followers), but nothing cited here supports it. An ordinary reader is also not told who the villagers were or what they were persuaded of."
+  }
+ ]
+}

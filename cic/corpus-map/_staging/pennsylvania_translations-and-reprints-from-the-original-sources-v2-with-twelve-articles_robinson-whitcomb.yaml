@@ -1,0 +1,12 @@
+source_file: pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt
+assignments:
+- row_id: pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb--the-twelve-articles-of-the-peasants-english-in-translations
+  work: The Twelve Articles of the Peasants (English), in Translations and Reprints II.6
+  author: pennsylvania
+  locus: file lines 9214-9505
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: The Twelve Articles of 1525 in English. Held for S-50.

@@ -1,0 +1,89 @@
+{
+ "item_id": "i9d90b6151a71",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No source passage resolved, but every claim matches the cited records, and nothing is quoted or named wrongly."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The apostolic-deposit witness is used as framed, with its documentary gap kept, and the Athanasius book list is rightly left out."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'They needed no teacher' goes past what the world's own record can bear, since baptism came after the instruction of the catechumenate, which the force record itself names."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names the evidence early (memory of unbroken practice, agreement among the churches in communion, the rule of faith matching the apostolic writings) and admits the gap."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "'Our teachers' is the record's own phrasing and fair for Alexandrian teachers on apostolic tradition, so I do not count it as one author made into the world; the dropped Origen citation is logged as a craft error instead."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but abstract and stiff: the opening list sentence is garbled, and the last paragraph is a schematic three-part breakdown."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly the gap between the apostles and the first witnesses, and that no documentary proof was kept."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The first two paragraphs speak from within, but the last recites the project's analytic 'transmission force' (three mechanisms, robust, brittle) as if the community were describing itself."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The third paragraph describes channels of transmission instead of evidence, a little indirect for what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Rule of faith' is never explained, and 'general, unobjected practice' and 'formal memory, precise and brittle' are hard going."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The sacramental practices - baptism, the Eucharist, the calendar - were more robust; they needed no teacher, and they reached everyone.",
+   "source_words": "the catechumenate and calendar as self-transmitting practice",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing description and manifestations. Its cited sources (Gregory's Address, Eusebius HE V.10-VI.6) are unresolved and do not address the sacraments. Both readers' tier 2 is upheld. The reading note has this tension inside it: it counts the catechumenate (instruction before baptism) as a sacramental channel and also says the sacraments 'needed no teacher'. The answer repeats the note without qualification, and a visitor would read it as baptism needing no teaching."
+  },
+  {
+   "answer_words": "The rule of faith is the one our teachers named outright as the apostles' deposit, handed down.",
+   "source_words": "Origen says plainly that the church's teaching is 'transmitted in orderly succession from the apostles, and remaining in the Churches to the present day'",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: drops the one concrete witness. alx.dw.apostolic text; alx.source.origen-de-principiis praef. is unresolved. The answer keeps the record's general 'our teachers' but cuts the Origen statement, which is the only concrete piece of evidence the record offers for a question that asks for evidence. The first reader called this 'one author as the tradition'. I do not uphold that type, because 'our teachers' is the record's own wording."
+  },
+  {
+   "answer_words": "The passing-on itself we can describe. It worked through three ways.",
+   "source_words": "This force is how the world passed itself on within the horizon. It worked through three mechanisms.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: project analysis recited in the member's voice, and off the question. alx.force.transmission-ongoing description. This merges the two readers' tier 3 findings: the paragraph adds no evidence for the question asked, and it voices an outsider's classification as the community's own self-description."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: garbled sentence. alx.dw.apostolic text, copied from the record: the list runs into the gloss and the verb, and 'unobjected' is an opaque word. Both readers agree."
+  },
+  {
+   "answer_words": "The Rule of Faith, and later the Creed, was formal memory, precise and brittle.",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. alx.term.kanon-pisteos plain_meaning is available, but the rule of faith is never explained. The second reader's further finding on 'we cannot give you what we did not keep' is not upheld: in context it means records never made, which agrees with the record's 'did not think to show'."
+  }
+ ]
+}

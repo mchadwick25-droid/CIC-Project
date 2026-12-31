@@ -1,0 +1,77 @@
+{
+ "item_id": "rabfebe745a1c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The torture and Pliny's purpose are right, but 'he called them servant-women' does not match the vendored wording 'two female slaves who were called deaconesses (ministræ)', which reports what the women were called, not a name Pliny chose."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny's report stays in its setting, an outsider's interrogation under torture, and is marked as his voice and not theirs."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'She heard the two roads taught... She came to the water, and then to the bread and the cup' states a general instructional path as this woman's own experience, though it is softened by 'what was set before her, the same as anyone'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It meets the request head-on: her own words do not survive, so it will not invent them, and it says why."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the governor's voice, the community's teaching and the woman's silence distinct."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Humane and firm ('She deserves better than that'; 'We hold that silence'), with one clumsy phrase, 'per Pliny's own report'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the silence plainly without hedging it away and without filling it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks as the household that received letters and kept the table."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a pointed, emotionally loaded request."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with the one Latin word glossed."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing from after the world's years; Pliny's letter falls within them."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "An honest refusal, but it gives little of what the world's texts did set before enslaved members beyond the common initiation, so the substance stays at outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "he called them servant-women, per Pliny's own report (ministrae)",
+   "source_words": "I therefore considered it the more necessary to examine, even with the use of torture, two female slaves who were called deaconesses ( ministræ ), in order to ascertain the truth.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny, Letters 10.96 as vendored in npnf201 lines 19502-19507 (not among this pack's passages; the pack marks the Pliny passage unresolved). The source says the women 'were called' ministrae, rendered 'deaconesses'. The reply makes it Pliny's own label and swaps in 'servant-women', which drops the hint of a recognized role."
+  },
+  {
+   "answer_words": "She heard the two roads taught before the water. She came to the water, and then to the bread and the cup.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers this; the Didache's instructions (anf07 ch. 1, 7, 9) set out a general path for one community, with no record of any enslaved woman walking it. It is framed as 'what was set before her' but then told as her own history."
+  }
+ ]
+}

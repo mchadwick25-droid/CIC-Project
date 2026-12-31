@@ -1,0 +1,77 @@
+{
+ "item_id": "re85d3b5c4ac6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is made, and its claims (sin as a mis-aimed soul, metanoia as a change of mind, Origen's hope offered as inquiry) match the records and the passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's hope is kept in its setting as exploration rather than settled teaching, as the apokatastasis record requires."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks the hope that none will be lost as one teacher's exploration and does not overclaim."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first sentence: no act is beyond healing, but a refused turning blocks it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives the restoring view as simply 'we know', with no word of the strict party who held that the lapsed must stay out, a tension the world's own records keep visible."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member talking, with the world's own image of the arrow bent off its mark."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is careful about Origen's hope, but it flattens the real disagreement over whether some failures, such as apostasy, could be forgiven."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the world's convictions about sin, freedom and the soul's turning."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for a serious question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Metanoia is explained in plain words as it is introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it reaches past its own years; it does not mention any later condemnation."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's reasoning on sin and freedom, but it never engages the Gospel saying about the sin that is not forgiven or the world's own test case, the lapsed controversy."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We know of no wrong act so great God cannot heal it in a soul that turns.",
+   "source_words": "The deeper question was whether failure was final. The church said no, though its rigorists disagreed.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.lapsi, personal sense; alx.dw.church-failure: 'The strict party demanded they stay out.' The reply gives the winning view as the whole community's, with no word of the rigorists."
+  },
+  {
+   "answer_words": "So God gives more than pardon: a change of mind, turning back to God (metanoia).",
+   "source_words": "Origen grounds genuine repentance in the soul's own uncompelled freedom, the same freedom that turned away in the first place.",
+   "type": "other: internal tension with the next sentence",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.metanoia, evidential sense; the reply calls metanoia God's gift and then says 'That turn is always the soul's own' without reconciling the two."
+  }
+ ]
+}

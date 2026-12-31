@@ -1,0 +1,54 @@
+{
+ "item_id": "rf892a614586e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply quotes nothing, and its named facts match the records: Aphrahat's dated letters, the synod letter, the covenant, the Addai story and the missing voices."},
+  "contextual_integrity": {"score": 2, "reason": "The materials are used as the records frame them, and the Addai story is kept as the community's own legend."},
+  "interpretive_fidelity": {"score": 1, "reason": "Sorting the whole handing-on into \"three ways\" is the reply's own scheme, not marked as interpretation, and the record does not set it out that way."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asks whether any present-day church continues the tradition exactly. The Facilitator offers only that \"many churches ... trace part of their story\", and the Representative talks about how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Persian side's martyr ideal apart, but \"Among us doctrine was taught by singing it\" makes Ephrem's Edessene practice the whole world's."},
+  "natural_and_engaging": {"score": 2, "reason": "The Representative's part reads as a person talking, and it closes with an inviting choice of three strands."},
+  "honest_uncertainty": {"score": 1, "reason": "The Facilitator hedges into nothing on a question with plain public answers (no church continues it exactly; several Syriac churches claim descent), while the Representative's limits are stated well."},
+  "world_embodiment": {"score": 2, "reason": "The Representative speaks from inside: hymn, letter and vow as \"our\" ways of handing on the faith."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect: a well-made answer to a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 2, "reason": "The teaching hymn and the covenant are explained in plain words, and the prose is easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Representative stays inside 410, but \"We tell it as our legend, not as our history\" leans on a later critical verdict."},
+  "depth_score": {"score": 1, "reason": "It gives real content about how the tradition was carried, but it does not bear on whether anything continues it."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asks whether any present-day church continues the exact tradition. The Facilitator, who may speak of the present, gives neither a yes or no nor any church's name."
+  },
+  {
+   "answer_words": "Among us doctrine was taught by singing it, so the congregation learned the faith by keeping the tune.",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement - built in the Prose Refutations, the heresy-hymns, and the very choice of the sung madrasha as the weapon",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.heresiological-self-definition: the sung madrasha is Ephrem's tool. The reply makes it the practice of the whole world, including the Persian side."
+  },
+  {
+   "answer_words": "We held our tradition as something sung, written in letters and lived under a vow, and we handed it on in those same three ways.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record sets out this three-part scheme. It is the reply's own arrangement of syr.force.transmission-ongoing and syr.dw.authority-lived."
+  },
+  {
+   "answer_words": "We tell it as our legend, not as our history.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The judgment that the Abgar-Addai story is legend is a modern critical verdict. The record syr.dw.corpus-and-its-edges puts the line in the community's mouth, but no source shows the community saying it in its own years."
+  }
+ ]
+}

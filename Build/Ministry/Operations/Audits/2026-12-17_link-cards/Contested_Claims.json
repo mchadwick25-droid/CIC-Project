@@ -1,0 +1,41 @@
+{
+ "id": "latin-american-catholicism-twentieth-century.remhi-genocide",
+ "item": "E-30",
+ "tradition": "latin-american-catholicism-twentieth-century (IX.62)",
+ "kind": "contested_claim",
+ "claim": "That what happened in Guatemala in the first half of the 1980s was genocide, and the weight of REMHI's phrase \"ciertas características genocidas\" (\"certain genocidal characteristics\").",
+ "formation_confidence": "Contested",
+ "built": "2026-12-17, before any sentence on the word, as the ruling (Q12 a) requires. Built only from the one report that was opened.",
+ "sides": [
+  {
+   "side": "REMHI's own wording",
+   "says": "The forms of violence the report analysed \"have certain genocidal characteristics\". It does not say the events were genocide without qualification.",
+   "where": "REMHI (ODHAG), Guatemala: Nunca Mas, vol. 4, p. 489, archive.org copy REMHI-TOMO-4_djvu.txt, lines 85149-85150",
+   "words": "Todas esas formas de violencia, que han sido analizadas a lo largo del Informe REMHI, tienen ciertas características genocidas."
+  },
+  {
+   "side": "Intent left open",
+   "says": "The report says the analysis of intent and of the decisions behind the acts should be later work, which could not be done from victims' testimony alone.",
+   "where": "same page, lines 85150-85153",
+   "words": "El análisis de la intencionalidad y de las decisiones que llevaron a cabo esas acciones debería correponder a un trabajo posterior que no ha podido llevarse a cabo solamente con la investigación basada en los testimonios de las víctimas."
+  },
+  {
+   "side": "The definition the report uses, and its limit",
+   "says": "It sets out Article 2 of the 1948 Convention, which names acts committed with the intent to destroy, in whole or in part, a national, ethnic, racial or religious group. It calls that definition limited, because it leaves out ideological differences as a cause, and still useful for Guatemala in the early 1980s.",
+   "where": "same chapter, lines 85087-85110",
+   "words": "No obstante lo limitado de esta definición -al dejar fuera las diferencias ideológicas como una de las causas para que se produzcan actos de este tipo- es útil considerarla en el análisis de lo sucedido en Guatemala durante la primera mitad de los años 80"
+  },
+  {
+   "side": "The army's stated aim, as the report's footnote quotes Amnesty International (1987)",
+   "says": "General Ríos Montt answered that the army had no policy of razing the land, but of razing communists. The footnote adds that it was said he admitted the killings in private, and that the problem was that everyone there was a guerrilla. This is Amnesty's report, quoted by REMHI, not REMHI's own finding.",
+   "where": "same page, footnote text, lines 85132-85140; the OCR is garbled at its start, and the reading here is the best the text allows",
+   "words": "el general Ríos Montt contestó que no tenían una política de arrasar la tierra, sino de arrasar comunistas. Se dijo que, privadamente, había reconocido las matanzas y había admitido en una ocasión ... que estaban matando gente, asesinando mujeres y niños ya que el problema era que todos eran guerrilleros allí Amnistía Internacional (1987)"
+  }
+ ],
+ "not_opened": [
+  "Any later report, court ruling or scholarly study on whether the events were genocide. None was opened, so no side from them is shown.",
+  "Any account from the army or the state of the 1980s other than the Amnesty quotation in the REMHI footnote."
+ ],
+ "scope": "All four sides come from the one REMHI report, including its quotation of Amnesty International. No source arguing for or against the word, apart from REMHI, has been opened. The Contested grade rests on the dispute being named in ruling Q12.",
+ "settled": "Nothing. The card shows the REMHI wording, marks the line Contested, and gives no verdict."
+}

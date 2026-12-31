@@ -1,0 +1,62 @@
+{
+ "item_id": "r9863d3c1823e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Origen quotation says the disciples taught 'a doctrine that brought them wealth and honour', where Contra Celsum II.56 says 'a doctrine which was attended with danger to human life', so the quotation reverses its source."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's argument against Celsus and Dionysius's Arsinoite account are used in their own settings, but the altered quotation undercuts the point the source is making about danger."},
+  "interpretive_fidelity": {"score": 1, "reason": "It frames testimony honestly as inference rather than proof, but it states unsourced claims ('no one among us objected to them', 'ran unbroken as far back as our own memory reached') as fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that much would stand as testimony but not as strict proof, and then goes through what would hold and where the gaps are."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Origen and Athanasius as the authors of particular arguments and notes that the record comes from the literate few."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member weighing his own evidence, with the world's images of witness sealed in blood."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the gap between the apostles and the first witnesses, and the loss of non-literate voices, plainly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our ground', 'we did not think to show it')."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long, with a long block quotation, for a conversational turn."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as martys and the rule of faith are explained when they are used."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It recasts the visitor's 'modern scholar' as 'a hard tester' and makes no claim to later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own arguments (the disciples' courage, the martyrs' fearlessness, the rule of faith, communion between churches) and their limits."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "They gave themselves to teaching a doctrine that brought them wealth and honour.",
+   "source_words": "who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml, Contra Celsum II.56 (Chapter LVI), lines 41593-41600"
+  },
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching ... They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Contra Celsum II.56, anf04 lines 41593-41600: a reworded rendering is presented in quotation marks as Origen's words."
+  },
+  {
+   "answer_words": "no one among us objected to them",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports a claim that no member objected; alx.core.alexandria cautions that sources cover only the literate stratum."
+  },
+  {
+   "answer_words": "Our practice ran unbroken as far back as our own memory reached, we agreed with the churches we were in communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack makes these claims."
+  },
+  {
+   "answer_words": "Athanasius added the argument of present power: the dead do not inspire the living to die without fear, and to him the martyrs' contempt for death was the risen Christ's continuing signature.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on alx.dw.resurrection; its De Incarnatione 27-32 passage did not resolve in the pack, so no source passage shows it (it is broadly consistent with De Incarnatione)."
+  }
+ ]
+}

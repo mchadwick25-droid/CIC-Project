@@ -1,0 +1,85 @@
+{
+ "item_id": "re2e1811ba61e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Gregory details are broadly true to his Address but are not in the pack, and 'and go home' adds a plan his Address does not plainly state."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's farewell thanks to Origen at Caesarea is used as an anecdote about 'us' in Alexandria, which loosens its setting though it does not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling itself 'the voice of the Christians of Alexandria' claims more than a voice built from the literate few can bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a one-line identity, then turns the question into a teaching on the soul and a question back, so the visitor's real question is only partly met."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks as the voice of all Alexandrian Christians, though the world's own core record says every source is literate and Greek and must not be turned into what all Egypt was."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and personal, using the world's own image of the direction a soul faces."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says nothing of the voice's limits (whose words survive, whose do not) at the point where the visitor asks what it really is."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's conviction that a person is what they are being turned toward."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and conversational, sized to a brief question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our greatest teacher' and 'Gregory' are not identified, so a general reader may not follow who is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real idea from the tradition (the soul as the whole person, known by its direction) but little else of substance."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "We are the voice of the Christians of Alexandria, those who read the Scriptures here and were changed by them.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions (1) and thinness (women, those who could not read, rural Coptic Egypt are silent)"
+  },
+  {
+   "answer_words": "He had meant to pass through Caesarea toward law at Beirut and go home, but he stayed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack record or passage covers Gregory's Address V; the Berytus plan is attested there, but 'and go home' is not clearly his stated intention"
+  },
+  {
+   "answer_words": "The teacher, he tells us, asked the kind of questions that would not let a mind rest where it was resting.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Attributed report of Gregory's Address with no supporting passage in this pack; plausible for Address VI-VII but unverifiable here"
+  }
+ ]
+}

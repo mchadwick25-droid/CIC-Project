@@ -1,0 +1,12 @@
+source_file: lukaszewicz_o-koscielach-braci-czeskich-wielkopolska-pol_poznan1835.txt
+assignments:
+- row_id: lukaszewicz_o-koscielach-braci-czeskich-wielkopolska-pol_poznan1835--o-koscielach-braci-czeskich
+  work: 'Józef Łukaszewicz, O kościołach Braci czeskich w dawnej Wielkiejpolsce (Poznań: Pompejusz, 1835)'
+  author: lukaszewicz
+  locus: 'The whole volume: file lines 13-30459 (a host line number plus 12 gives this file''s line number); preface at file lines 72-122; chapters from file line 155.'
+  atlas_ids:
+  - czech-churches-last-century
+  role: context
+  confidence: needs-ruling
+  note: 'A later history (nineteenth century) of the Czech Brethren''s churches in Great Poland, built on the Leszno archive; context, not the Brethren''s own voice. The year rests on the host record; the OCR is fair. Held ahead of S-05.'
+  language: pol

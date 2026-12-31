@@ -1,0 +1,14 @@
+source_file: richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883.txt
+assignments:
+- row_id: richemont_histoire-de-mademoiselle-le-gras-louise-de-marillac-fra_poussielgue1883--histoire-de-mademoiselle-le-gras-louise-de-marillac-1883
+  work: Histoire de Mademoiselle Le Gras (Louise de Marillac) (1883)
+  author: richemont
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A life of Louise de Marillac published without an author's name (catalogues name the comtesse
+    de Richemont), in French, quoting her letters; written long after the entry's window, so context.
+    OCR good. Held for S-27.
+  language: fra

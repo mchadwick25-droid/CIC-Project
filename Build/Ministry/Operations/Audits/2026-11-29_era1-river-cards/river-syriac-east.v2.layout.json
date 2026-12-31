@@ -1,0 +1,1242 @@
+{
+ "id": "river-syriac-east",
+ "lane": 1,
+ "title": "Syriac East",
+ "dates": "From about 172 to today",
+ "datesNote": "The span starts at Tatian's break with the church, which Eusebius's Chronicle sets in the twelfth year of Marcus Aurelius, about 172. The Chronicle of Edessa's year for the birth of Bardaisan, about 154, is earlier and dates only his birth. The river has no end date. The tree's entries carry it to dated evidence from 2015 for the Syriac diaspora, 2017 for the Malankara churches and 2025 for the Maronite Church. The tree's own years for each entry only place it on the map.",
+ "shortDescription": "Syriac East carries the Christians who worshiped in Syriac, the language of Edessa, as their churches spread east to India and China and west into Lebanon. The tree follows it to today in the Assyrian Church of the East, the Chaldean Catholic, Syriac Orthodox and Maronite churches, and the St Thomas Christians of India.",
+ "timeline": [
+  {
+   "when": "Before the record is clear",
+   "headline": "What the founding stories say",
+   "witness": "Eusebius of Caesarea, Church History, and the Doctrine of Addai, a later work",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Eusebius writes that Abgar, who ruled the nations beyond the Euphrates, was ill with a disease no human skill could cure. Hearing of Jesus, he sent a message asking him to heal him.",
+     "reference": "Eusebius, Church History I.13.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9467-9472",
+     "note": "Eusebius tells it in his own voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Jesus answered with a letter. In it he said he would send one of his disciples to cure the king, and promised salvation to the king and all his house.",
+     "reference": "Eusebius, Church History I.13.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9474-9478"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says that after Jesus rose and went up into heaven, Thomas, one of the twelve apostles, sent Thaddeus, one of the seventy disciples, to Edessa to preach.",
+     "reference": "Eusebius, Church History I.13.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9480-9496; I.13.10, lines 9594-9601",
+     "note": "In the account Eusebius copies, Judas, who was also called Thomas, sends Thaddeus, an apostle, one of the Seventy (I.13.10, lines 9594-9601)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says he took the letters from the archives of Edessa, where the registers hold the acts of Abgar, and translated them word for word from the Syriac.",
+     "reference": "Eusebius, Church History I.13.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9498-9500, 9519-9524",
+     "note": "He gives the king's letter and Jesus's answer in full, at I.13.6-9, lines 9551-9593."
+    },
+    {
+     "when": "in the three hundred and fortieth year",
+     "text": "In the account Eusebius copies, Thaddeus lodges with Tobias and heals Abgar by laying his hand on him. Abgar then orders the citizens to gather to hear Thaddeus preach.",
+     "reference": "Eusebius, Church History I.13.11-20, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 9631, 9679-9681, 9767-9772",
+     "note": "The healing is told in the account's own voice. The year ends the account in Eusebius's copy and does not name the era it counts from."
+    },
+    {
+     "when": "in the three hundred and forty-third year of the kingdom of the Greeks",
+     "text": "The Doctrine of Addai tells the story at greater length. In the reign of Tiberius, it says, King Abgar, son of Ma'nu, sent a letter to Jesus at Jerusalem. After the ascension, Judas Thomas sent Addai, one of the seventy-two apostles, to Abgar.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt lines 23, 25, 29",
+     "note": "A later work. Eusebius's copy gives the three hundred and fortieth year."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Doctrine of Addai says Addai built a church in Edessa and churches in the villages around it, and appointed deacons and elders in them. Before he died, it says, he put Aggai in his place, made Palut an elder and Abshelama a deacon.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 75",
+     "note": "The work gives no year."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Doctrine says that years after Abgar's death one of his sons asked Aggai for gold headbands. Aggai refused, and the son had his legs broken as he sat expounding in the church. Aggai died before he could lay his hand on Palut.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt lines 87-89",
+     "note": "The work gives no year."
+    },
+    {
+     "when": "date unknown",
+     "text": "The Doctrine says Palut went to Antioch, where its bishop, Serapion, gave him the hand of the priesthood, the laying on of hands that makes a priest. Serapion, it says, had received it from Zephyrinus, bishop of Rome.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt line 89",
+     "note": "The work gives no year."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown to about 250",
+   "headline": "Historians differ on how early the church reached Persia",
+   "witness": "Wigram and Labourt, historians of the Church of the East; the old sources held here do not settle it",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that the gospel reached Mesopotamia, Adiabene and the later Persian Empire from teachers based at Edessa, a fit nursing mother, he says, for the churches of Persia and Armenia.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 1275-1292",
+     "note": "Wigram was an Anglican priest and head of the Archbishop of Canterbury's mission to the Assyrian Christians.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that a sixth-century history of the bishops of Adiabene acknowledges Adai as the apostle of Adiabene and Assyria, and says he ordained Pqida as its first bishop in 104. Wigram sees no reasonable ground for refusing Adai's historical character, though he thinks the history makes it almost impossible to identify him with the apostle Thaddeus.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 1370-1381, 1414-1423",
+     "note": "The history is by Mshikha-Zkha, a compiler who names lost authorities (Wigram, lines 1374-1376). The year 104 is that history's, as Wigram reads it.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Labourt, in Le christianisme dans l'empire perse, summarizes his belief that the Persian empire held no organized Christian communities before the Sassanid dynasty. The church of the Roman Empire, he says, reached the Tigris only about 250.",
+     "reference": "Labourt, Le christianisme dans l'empire perse sous la dynastie sassanide, cic/texts/labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt lines 1687-1696",
+     "note": "Labourt wrote in French; the tree's entry notes that he also wrote for a Catholic reference work. Wigram names Labourt and Westphal as the two who treat the old traditions cavalierly (lines 1331-1346).",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, agrees with much of the criticism of Labourt and Westphal, and summarizes that the bishop Papa, about 300, is a definite and important turning point in the church's history, though not its starting point.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 1331-1351",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "About 154",
+   "headline": "Bardaisan is born, and later writes in Syriac",
+   "witness": "The Chronicle of Edessa, whose last entries fall under the emperor Justinian, for his birth; Eusebius of Caesarea, Church History, for his writings",
+   "lines": [
+    {
+     "when": "in the year 465 of the Greeks, about 154",
+     "text": "Bardaisan, whom the Chronicle calls Bardesanes, is born.",
+     "reference": "Chronicle of Edessa 6, cic/texts/chronicle-of-edessa_cowper.txt line 49",
+     "note": "The Chronicle names the month Tammuz. Counted from the start of the era of the Greeks, in 312 BC."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Bardaisan, a most able man and a most skillful disputant in the Syriac tongue, wrote dialogues against the followers of Marcion and others, in his own language. His pupils, Eusebius says, translated them into Greek.",
+     "reference": "Eusebius, Church History IV.30.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26525-26527, 26633-26639",
+     "note": "Eusebius also says Bardesanes first followed Valentinus and afterward refuted him (IV.30.3, lines 26652-26656)."
+    }
+   ]
+  },
+  {
+   "when": "About 172",
+   "headline": "Tatian leaves the church and weaves the four Gospels into one",
+   "witness": "Tatian himself; Irenaeus, his opponent, writing not long after; Eusebius and Epiphanius, who wrote later",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Tatian says he was born in the land of the Assyrians. He was first taught in the doctrines of the Greeks, he says, and afterward in the faith he now proclaims.",
+     "reference": "Tatian, Address to the Greeks 42, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 7457-7464"
+    },
+    {
+     "when": "after Justin's death",
+     "text": "Irenaeus says that after Justin's death Tatian left the church and, puffed up by the thought of being a teacher, made up a teaching of his own.",
+     "reference": "Irenaeus, Against Heresies I.28.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33664-33668",
+     "note": "The motive is his opponent's judgment."
+    },
+    {
+     "when": "the twelfth year of Marcus Aurelius, about 172",
+     "text": "Eusebius's Chronicle names Tatian a heretic, one judged to have left the church's faith for a teaching of his own.",
+     "reference": "Eusebius, Chronicle, in Jerome's Latin, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 42910-42912, 43059-43060"
+    },
+    {
+     "when": "after Justin's death",
+     "text": "Epiphanius says Tatian crossed from Rome to the East after Justin's death and set up his school first in Mesopotamia, the land between the rivers.",
+     "reference": "Epiphanius, Panarion 46.1, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 15997-16002",
+     "note": "Of the old sources held here, only Epiphanius names the place. He wrote about two centuries later, and he sets the school about the twelfth year of Antoninus, whom he calls Pius (lines 15999-16000)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Tatian puts together a combination and collection of the Gospels and names it the Diatessaron, Greek for through four. Eusebius, writing about 150 years later, says some still have it.",
+     "reference": "Eusebius, Church History IV.29.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26424-26433, 26479"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Doctrine of Addai, Edessa's founding story, pictures a great crowd gathering each day for prayer and for the reading of the Old and New Testament and of the Diatessaron.",
+     "reference": "Doctrine of Addai, cic/texts/addai_doctrine-of-addai.txt lines 65, 219",
+     "note": "A later work, set in the time of the apostles. The word is the St Petersburg manuscript's reading, which confirms the first editor's guess (line 219)."
+    }
+   ]
+  },
+  {
+   "when": "About 201",
+   "headline": "A flood at Edessa destroys the Christians' church",
+   "witness": "The Chronicle of Edessa, whose last entries fall under the emperor Justinian",
+   "lines": [
+    {
+     "when": "November of the year 513 of the Greeks, in the reign of Severus, about 201",
+     "text": "After a great and violent rain in the night, the river breaks down Edessa's western wall. King Abgar watches the water by torchlight from a tower. The flood overthrows his palace, destroys the temple of the church of the Christians, and kills more than two thousand people, many of them asleep.",
+     "reference": "Chronicle of Edessa 8, cic/texts/chronicle-of-edessa_cowper.txt line 53",
+     "note": "Counted from the start of the era of the Greeks, in 312 BC."
+    },
+    {
+     "when": "at the time",
+     "text": "The city's scribes record the flood and the king's command, and the keepers of the archives store the record.",
+     "reference": "Chronicle of Edessa 8, cic/texts/chronicle-of-edessa_cowper.txt line 59"
+    }
+   ]
+  },
+  {
+   "when": "About 336 to 344",
+   "headline": "A teacher in Persia writes to those vowed to God, and the Persian king turns on the church",
+   "witness": "Aphrahat, in his own letters, and Sozomen, a Greek church historian of the next century",
+   "lines": [
+    {
+     "when": "the six hundred and forty-eighth year of Alexander, about 336 or 337",
+     "text": "Aphrahat, a teacher in Persia, writes the first ten of his twenty-two discourses.",
+     "reference": "Aphrahat, Demonstration XXII.25, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28554-28561",
+     "note": "Counted from 312 BC. The year runs from autumn to autumn, so it falls in 336 or 337; the translator's note says 337."
+    },
+    {
+     "when": "date unknown",
+     "text": "Aphrahat writes of the holy ones who have taken up virginity that they keep watch, sing psalms and pray, give their goods to the poor, and dwell apart from the daughters of Eve.",
+     "reference": "Aphrahat, Demonstration VI.1-2, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25779-25781, 25802-25808",
+     "note": "The tree's entry calls these men and women the vowed, the daughters and sons of the covenant."
+    },
+    {
+     "when": "date unknown",
+     "text": "Sozomen says that as the Christians grew in number, formed churches and appointed priests and deacons, the Magi, the priests who guarded the Persian religion, were deeply angered.",
+     "reference": "Sozomen, Church History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28873-28877"
+    },
+    {
+     "when": "date unknown",
+     "text": "Sozomen says Jewish people, also offended, brought charges to King Shapur against Symeon, bishop of the royal cities Seleucia and Ctesiphon: that he was a friend of the Roman emperor and told him Persian affairs. Shapur believed them, taxed the Christians heavily to make them give up their faith, then ordered their priests killed and their churches pulled down.",
+     "reference": "Sozomen, Church History II.9, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 28885-28899",
+     "note": "Sozomen's own remark on why the accusers acted is left out. The acts of the Persian martyrs give the king's reason in his own mouth (in Braun's German, cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt lines 1575-1578)."
+    },
+    {
+     "when": "the six hundred and fifty-fifth year of the Greeks, about 343 or 344",
+     "text": "Aphrahat writes his last twelve letters, in the thirty-fifth year of the Persian king.",
+     "reference": "Aphrahat, Demonstration XXII.25, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 28554-28561",
+     "note": "Counted from 312 BC. The year runs from autumn to autumn, so it falls in 343 or 344; the translator's note says 344."
+    },
+    {
+     "when": "date unknown",
+     "text": "In his own day, Aphrahat writes, many declare their faith and are killed.",
+     "reference": "Aphrahat, Demonstration XXI.23, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27988-27991"
+    }
+   ]
+  },
+  {
+   "when": "About 337 to 373",
+   "headline": "Nisibis passes to Persia, and Ephrem moves to Edessa",
+   "witness": "The Chronicle of Edessa, and Socrates and Sozomen, Greek church historians of the next century",
+   "lines": [
+    {
+     "when": "the year 649 of the Greeks, about 337 or 338",
+     "text": "Jacob, bishop of Nisibis, dies.",
+     "reference": "Chronicle of Edessa 17, cic/texts/chronicle-of-edessa_cowper.txt line 77",
+     "note": "Counted from 312 BC. The Chronicle gives no month."
+    },
+    {
+     "when": "363",
+     "text": "The new Roman emperor, his army in danger of starving inside Persia, makes peace and gives up Nisibis.",
+     "reference": "Socrates, Church History III.22, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 11679-11697",
+     "note": "Socrates wrote in the next century."
+    },
+    {
+     "when": "date unknown",
+     "text": "When Nisibis is handed to the Persians, Ephrem withdraws to Edessa, where he spends the rest of his life.",
+     "reference": "Barhadbeshabba, Cause of the Foundation of the Schools, cic/texts/barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt lines 20435-20438",
+     "note": "Barhadbeshabba wrote more than two centuries later."
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that the college at Edessa owed its foundation to Ephrem and became the center of theological and Western culture for the Christians of the East. There were, as far as we know, no Christian schools in Persia, so one who wanted learning crossed the frontier.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 7315-7331",
+     "note": "Wigram was an Anglican priest and head of the Archbishop of Canterbury's mission to the Assyrian Christians.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Sozomen says Bardaisan's son Harmonius put opinions of the Greek philosophers into songs. Ephrem, afraid the Syrians would take them up, wrote hymns to the same tunes by the church's teaching. From then on, Sozomen says, the Syrians sang Ephrem's hymns.",
+     "reference": "Sozomen, Church History III.16, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 32085-32103",
+     "note": "Sozomen wrote in the next century."
+    },
+    {
+     "when": "the ninth of June, the year 684 of the Greeks, about 373",
+     "text": "Ephrem dies. Palladius calls him the deacon of the church of Edessa.",
+     "reference": "Chronicle of Edessa 30, cic/texts/chronicle-of-edessa_cowper.txt line 103; Palladius, Lausiac History 40, cic/texts/palladius_lausiac-history_clarke1918.txt line 471",
+     "note": "Counted from 312 BC; June falls in 373."
+    }
+   ]
+  },
+  {
+   "when": "About 410 to 424",
+   "headline": "The Persian king frees the church, its bishops meet at the capital, and a later synod bars appeals to the West",
+   "witness": "The acts of the synods, in Chabot's French; Wigram for the sweep",
+   "lines": [
+    {
+     "when": "in the 11th year of King Yazdegerd's reign, about 410",
+     "text": "King Yazdegerd has ordered the churches his fathers destroyed to be rebuilt, the prisoners freed, and the priests, the leaders and all the holy covenant to go about freely and without fear.",
+     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 16155-16166; the dating lines 16412, 16422, 16211-16212",
+     "note": "The year is worked out from the acts' own date, the eleventh year of Yazdegerd, at the Epiphany and the first of Shebat, counting his years from August 399."
+    },
+    {
+     "when": "date unknown",
+     "text": "The acts say the king's grant came about in the time of Mar Isaac, bishop of Seleucia, through the work of the bishop Marutha and of the bishops of the Romans. They call Marutha the go-between of peace and concord between East and West.",
+     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 16168-16169, 16226-16237"
+    },
+    {
+     "when": "at the feast of the Epiphany",
+     "text": "The bishops reach the capital at the feast of the Epiphany, and King Yazdegerd orders Isaac and Marutha to gather them in the great church. Forty bishops accept the letter sent from the West: one bishop to a city, no longer two or three, and the feasts kept together.",
+     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 16412-16422, 16519-16534"
+    },
+    {
+     "when": "date unknown",
+     "text": "The acts rank the see of Nisibis, Ephrem's old city, third, after Seleucia and Beit Laphat. Its bishop, Hosea, is a metropolitan, a bishop over the bishops of a region, and he signs the acts.",
+     "reference": "Synod of Isaac, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 17712-17727, 17746, 17861"
+    },
+    {
+     "when": "410",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that at this council the church was put formally into the position of a recognized melet, a community the state tolerates under its own head, in the Persian kingdom.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 4810, 4836-4840",
+     "note": "Wigram dates the council to the feast of Epiphany, 410, on line 4810. Wigram's word is melet; the card glosses it.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "424",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that a council under Dad-Ishu, the catholicos or head of the Church of the East, declared the church absolutely independent and its patriarch, a chief bishop, its supreme head. This declared, he says, an independence that already existed.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 6139-6140, 6195-6204, 6243-6247",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "The acts of the synod of Dadisho rule that Eastern bishops may not complain before the Western patriarchs about their own patriarch.",
+     "reference": "Synod of Dadisho, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 19310-19311",
+     "note": "The acts give no year here; Wigram dates the council to the spring of 424 (lines 6139-6140). The acts name Isaac and Yahbalaha as their fathers (line 18780)."
+    }
+   ]
+  },
+  {
+   "when": "Date unknown, then from about 488",
+   "headline": "Edessa's school of the Persians is closed, and a school opens at Nisibis",
+   "witness": "The Chronicle of Edessa and Barhadbeshabba, who wrote about 600; Wigram for the sweep",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Barhadbeshabba says that when the commentaries of Theodore of Mopsuestia, whom he calls the Interpreter, were put into Syriac and reached the school at Edessa, its teacher Cyoré had rest with all his disciples, and the saints studied the Interpreter's writings.",
+     "reference": "Barhadbeshabba, Cause of the Foundation of the Schools, cic/texts/barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt lines 20487, 20547-20551",
+     "note": "Barhadbeshabba wrote about the year 600 and gives no year here. He tells it before the closing of the school at Edessa."
+    },
+    {
+     "when": "the year 800 of the Greeks, about 488 or 489",
+     "text": "The Chronicle of Edessa says the school of the Persians was eradicated from Edessa.",
+     "reference": "Chronicle of Edessa 73, cic/texts/chronicle-of-edessa_cowper.txt line 189",
+     "note": "Counted from 312 BC. Wigram gives 489 (line 8213)."
+    },
+    {
+     "when": "489",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that in 489 the emperor Zeno ordered the school of the Persians at Edessa dispersed and told the bishop of Edessa to purge his city of Nestorian venom. The church of the Empire, he says, turned its back on the church beyond the border.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 8212-8240",
+     "note": "Wigram says the Church of the East later accepted the name Nestorian, a label others gave it (lines 15281-15285).",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Barhadbeshabba says Barsauma calmed Narsai, who agreed to found a school at Nisibis. Many came to it, he writes, including most of the brothers from the school at Edessa.",
+     "reference": "Barhadbeshabba, Cause of the Foundation of the Schools, cic/texts/barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt lines 20738-20743",
+     "note": "Barhadbeshabba wrote about the year 600."
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that Bar-soma set up the destroyed university again at Nisibis under an able head, Narses, and that it became the nursery of patriarchs and bishops for later generations.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 8250-8258",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "About 522 to 612",
+   "headline": "Edessa drives out those who reject the synod of Chalcedon, and the Syriac churches part over the person of Christ",
+   "witness": "The Chronicle of Edessa, John of Ephesus and the acts of the synods; Wigram for the sweep",
+   "lines": [
+    {
+     "when": "July of the year 833 of the Greeks, about 522",
+     "text": "Paul, bishop of Edessa, who would not accept the synod of Chalcedon, leaves Edessa for exile, and Asclepius takes his place.",
+     "reference": "Chronicle of Edessa 89, cic/texts/chronicle-of-edessa_cowper.txt line 221",
+     "note": "Counted from 312 BC. Chalcedon was the council of bishops at which the church of the Roman Empire fixed its teaching about the person of Christ."
+    },
+    {
+     "when": "December of the year 834 of the Greeks, about 522",
+     "text": "Asclepius expels the Eastern monks, and the monks allied with them, because they did not consent to the synod of Chalcedon.",
+     "reference": "Chronicle of Edessa 90, cic/texts/chronicle-of-edessa_cowper.txt line 223",
+     "note": "Counted from 312 BC."
+    },
+    {
+     "when": "date unknown",
+     "text": "John of Ephesus says James, that is Jacob Baradaeus, received the high priesthood of the city of Edessa, and Theodore that of Hirtha of the Saracens.",
+     "reference": "John of Ephesus, Lives of the Eastern Saints 49, cic/texts/john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt lines 26280-26282",
+     "note": "The Lives give no year in this line."
+    },
+    {
+     "when": "585",
+     "text": "A synod of the Church of the East defends the books and teaching of Theodore of Mopsuestia against those who attacked him.",
+     "reference": "Synod of Isho'yahb I, canon 2, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 26548-26550, 26570-26571, 26584-26585",
+     "note": "The year is in Chabot's heading to the synod, Ann. 585 (line 26550)."
+    },
+    {
+     "when": "612",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that in 612, after four years without a catholicos, an effort was made to win leave to elect one. In that year, he says, the church adopted a new formula of two natures, two qnumi and one parsopa, or person, in Christ.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 12289-12292, 13601-13603",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "A statement drawn up for the debate before the Persian king says that Severus and his disciples have left the foundation of the faith. They teach, it says, that Christ is one nature and one person.",
+     "reference": "Synodicon orientale, Appendix III, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt lines 39362-39365",
+     "note": "The editor, Chabot, places the debate in 612 (lines 37350-37356)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that the Monophysites, those who hold that Christ has one nature, had a metropolitan consecrated for them and were thenceforward practically organized as a distinct melet, a community under its own head, in the Persian kingdom.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 12662-12665",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "Date unknown to 845",
+   "headline": "The Church of the East reaches India and China",
+   "witness": "Cosmas, a traveler; the stone at Xi'an, in Legge's English; the letter of the patriarch Timothy",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Cosmas, an Alexandrian traveler, writes that in the country called Male, where the pepper grows, there is a church, and at Calliana a bishop appointed from Persia.",
+     "reference": "Cosmas Indicopleustes, Christian Topography III, cic/texts/cosmas-indicopleustes_christian-topography_mccrindle1897.txt lines 7208-7211",
+     "note": "The tree's entry dates Cosmas to about 550; these lines give no year. He does not say the church on the pepper coast was under Persia."
+    },
+    {
+     "when": "in the reign of the emperor T'ai Tsung, who ruled 627 to 649",
+     "text": "The stone says that in the reign of T'ai Tsung a man of the highest virtue called Olopun came from the kingdom of Ta Ts'in.",
+     "reference": "The Nestorian Monument, paragraph II.7 (Legge), cic/texts/legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt lines 1008-1012",
+     "note": "Legge puts the years 627 to 649 beside the emperor's name in brackets. Olopun is a Syriac name, Legge says (line 1036). The tree's entry gives the name Alopen."
+    },
+    {
+     "when": "781",
+     "text": "The stone was set up in the second year of the period Chien-chung, which Legge gives as 781, in the time of the priest Ning-shu, who had charge of the Illustrious Communities of the East.",
+     "reference": "The Nestorian Monument (Legge), cic/texts/legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt lines 3444-3448"
+    },
+    {
+     "when": "date unknown",
+     "text": "The patriarch Timothy writes to the monks of Mar Maron that the addition \"You were crucified for us\" to the Thrice-Holy hymn is not used in the countries of the sunrise. He names the Indians, the Chinese, the Tibetans and the Turks among those under his see.",
+     "reference": "Timothy I, letter, in Mingana, cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt lines 1685-1692",
+     "note": "Mingana gives Timothy's years as 779 to 823 (line 1685)."
+    },
+    {
+     "when": "the sixth year of Wu Tsung, 845",
+     "text": "An edict of the emperor Wu Tsung orders the men who teach the religions of foreign nations, those of Ta Ts'in among them, more than three thousand persons, to resume the ways of ordinary life.",
+     "reference": "The Nestorian Monument, lecture (Legge), cic/texts/legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt lines 4264-4265, 4345-4350",
+     "note": "Legge gives the year 845 in his note (line 4358). The edict is Wu Tsung's, as Legge quotes it. Legge adds his own judgment on what followed (line 4393); it is not used here."
+    }
+   ]
+  },
+  {
+   "when": "The 630s and after",
+   "headline": "Both churches come under Arab rule",
+   "witness": "Michael the Syrian, patriarch of Antioch in the 1100s; Wigram for the sweep",
+   "lines": [
+    {
+     "when": "the year 942 of the Greeks, about 630",
+     "text": "Michael the Syrian records that the patriarch Athanasius died and was laid in the monastery of the Garoumayé, and that John, his disciple, called of the Sedra, was ordained in his place.",
+     "reference": "Michael the Syrian, Chronicle XI, cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt lines 32307-32311",
+     "note": "Counted from 312 BC. Michael wrote about five hundred years later."
+    },
+    {
+     "when": "in the fifth year of Omar",
+     "text": "Michael says the Romans fought the Arabs on the river Yarmuk, were cut to pieces and abandoned the region.",
+     "reference": "Michael the Syrian, Chronicle XI.6, cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt lines 32415-32418",
+     "note": "Michael wrote about five hundred years later."
+    },
+    {
+     "when": "date unknown",
+     "text": "Michael says the patriarch John ordained Constantinus bishop for the faithful of Edessa, and that Amr, the emir of the Arabs, wrote to the patriarch John.",
+     "reference": "Michael the Syrian, Chronicle XI, cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt lines 32754-32755, 32990-32998"
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that the Church of the East and the Jacobites each made terms with the Arab rulers. They kept the right to exist on payment of tribute and to keep their churches but not build new ones, and they were free of military service.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 15288-15299",
+     "note": "Wigram's word for the Syriac Orthodox is Jacobites.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in An Introduction to the History of the Assyrian Church, summarizes that the Church of the East now became a melet, a community under its own head, in the Muslim state, separate from the church of Constantinople and from that of Antioch, and content to be so.",
+     "reference": "Wigram, An Introduction to the History of the Assyrian Church, cic/texts/wigram_introduction-to-the-history-of-the-assyrian-church-100-640_1910.txt lines 15321-15332",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "About 853 to 1256",
+   "headline": "Under the caliphs, the patriarchs of the East, and the West Syriac chroniclers",
+   "witness": "Bar Hebraeus, in the 1200s, for the Church of the East; Michael the Syrian, patriarch from the 1160s, for the West Syriac church",
+   "lines": [
+    {
+     "when": "the year 238 of the Arabs, about 853",
+     "text": "Bar Hebraeus says Theodosius, from Beth Garmai, was ordained catholicos at Seleucia, on the second Sunday of the Lenten fast.",
+     "reference": "Bar Hebraeus, Chronicon Ecclesiasticum II, cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt lines 10963-10969",
+     "note": "The year 238 of the Arabs began on 23 June 852, as the editors note (lines 10968-10969), so Lent in that year fell in 853."
+    },
+    {
+     "when": "date unknown",
+     "text": "A church law given under the name of the patriarch Theodosius tells the bishops of great provinces, China and India among them, to send the patriarch a letter of communion every sixth year.",
+     "reference": "Canon of Theodosius, in Assemani, cic/texts/assemani_bibliotheca-orientalis-tomus3-pars2-de-syris-nestorianis-lat_1728.txt lines 34471, 34477-34485",
+     "note": "The tree's entry dates Theodosius 853 to 858. The canon is quoted in Abdisho's collection."
+    },
+    {
+     "when": "the year 654 of the Arabs, about 1256",
+     "text": "Bar Hebraeus says the catholicos Sabrisho Bar Masihi, who had held the office thirty-one years, died on a Saturday, and that Makkikha, metropolitan of Nisibis, succeeded him.",
+     "reference": "Bar Hebraeus, Chronicon Ecclesiasticum II, cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt lines 21141-21157",
+     "note": "The editors count the Arab year as 1256 (line 21153)."
+    },
+    {
+     "when": "1166 to 1199",
+     "text": "Michael the Syrian is patriarch of Antioch for the Syriac Orthodox church from 1166 to 1199. His chronicle names the older Syriac chronicles it draws on, marking where the chronicles of John of Asia and Zacharias the Rhetor begin.",
+     "reference": "Michael the Syrian, Chronicle, cic/texts/michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt line 1; vol. 2, cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt line 2169",
+     "note": "The years are in the title of Chabot's edition."
+    },
+    {
+     "when": "in the late 1100s",
+     "text": "Michael writes that the Maronites, a church of the Lebanese mountains, ordain a patriarch and bishops of their own from their monastery, and that they confess one will in Christ.",
+     "reference": "Michael the Syrian, Chronicle XI, cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt lines 39339-39341",
+     "note": "Michael wrote in the late 1100s. The monastery of the Maronites is the one he names earlier in the passage."
+    }
+   ]
+  },
+  {
+   "when": "About 1281 to 1317",
+   "headline": "A monk from China becomes catholicos under the Mongols, and Rabban Sawma travels to Rome",
+   "witness": "The History of Mar Yahballaha and Rabban Sawma, written soon after 1317, in Budge's English; Bar Hebraeus as Budge quotes him",
+   "lines": [
+    {
+     "when": "the year 1592 of the Greeks, about 1281",
+     "text": "Bar Hebraeus says the catholicos Mar Denha died at Baghdad. Of two monks who had come from China by the command of Kublai Khan, one, Yahballaha, was then made catholicos, after a royal edict and the gathering of twenty-four bishops.",
+     "reference": "Bar Hebraeus, as quoted in Budge, The Monks of Kublai Khan, cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt lines 2803-2839",
+     "note": "Counted from 312 BC: Denha died in the month Shebat, which falls in 1281. Budge gives 1280 for the Greek year."
+    },
+    {
+     "when": "date unknown",
+     "text": "Rabban Sawma, a monk of the Church of the East, tells the cardinals at Rome that the Mongols and the catholicos have sent him to the pope about the matter of Jerusalem, with letters.",
+     "reference": "The Monks of Kublai Khan, ch. 7, cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt lines 7149-7152"
+    },
+    {
+     "when": "date unknown",
+     "text": "Sawma celebrates the Eucharist for the king of England, who takes communion. Back in Rome, Sawma receives it from the hand of the pope.",
+     "reference": "The Monks of Kublai Khan, ch. 7, cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt lines 7648-7651, 7855-7857",
+     "note": "No year is given in these lines."
+    },
+    {
+     "when": "the year 1629 of the Greeks, 13 November, 1317",
+     "text": "The history of the patriarchs by Sliba says Yahballaha III died on a Saturday, 13 November, and that his seat then stood empty three months and eight days.",
+     "reference": "Sliba ibn Yuhanna, Lives of the Patriarchs of the East, cic/texts/amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt lines 11219-11225",
+     "note": "Counted from 312 BC: November of year 1629 falls in 1317."
+    },
+    {
+     "when": "1301",
+     "text": "In Malabar, a scribe finishes a book for the church and names in it the patriarch Yahballaha, the Turk, as head of the Catholic Church of the East, and Jacob as bishop of the holy see of the Apostle Thomas.",
+     "reference": "Colophon of a Syriac book copied in Malabar, in Mingana, cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt lines 3519-3535",
+     "note": "The year is Mingana's statement of the colophon (line 3519)."
+    }
+   ]
+  },
+  {
+   "when": "About 1317 to 1553",
+   "headline": "Wigram tells of Timur's ravages, bishops go out to India, and the patriarchate divides",
+   "witness": "Wigram, summarizing; the bishops of India, writing in 1504; Assemani, who lists the patriarchs",
+   "lines": [
+    {
+     "when": "date unknown",
+     "text": "Wigram, in The Assyrians and their Neighbours, summarizes that Timur's ravages desolated Mesopotamia and Adiabene and drove the Christians to the mountains of Hakkari.",
+     "reference": "Wigram, The Assyrians and their Neighbours, synopsis of chapter VII, cic/texts/wigram_assyrians-and-their-neighbours_1929.txt lines 358-362",
+     "note": "Wigram's chapter itself starts at about line 6529. The synopsis is his own.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in The Assyrians and their Neighbours, summarizes that the church lost all its outlying provinces and survived only in northern Iraq and Persia, with a hereditary patriarchate that divided in the sixteenth century into a mountain part and a plain part.",
+     "reference": "Wigram, The Assyrians and their Neighbours, synopsis of chapter VII, cic/texts/wigram_assyrians-and-their-neighbours_1929.txt lines 369-377",
+     "note": "Wigram's chapter itself starts at about line 6529. The synopsis is his own.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "the year 1801 of Alexander, about 1490",
+     "text": "A history of the Indian bishops says three Christian men came from India to the catholicos, asking for bishops. He ordained two monks bishops, Thomas and John, and sent them to India with the Indians.",
+     "reference": "History of the bishops of India, in Mingana, cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt lines 1797-1800, 1821-1826",
+     "note": "Counted from 312 BC, the year falls in 1489 or 1490; Mingana gives 1490 (line 1798)."
+    },
+    {
+     "when": "Easter, the year 1815 of the Greeks, 1504",
+     "text": "Jacob, one of four bishops for India, writes that the catholicos Elijah ordained them in the monastery of Mar John the Egyptian, near Gazarta of Zabdai, on the second day of Easter.",
+     "reference": "Note of Jacob, bishop for India, in Mingana, cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt lines 2057-2066",
+     "note": "Counted from 312 BC: Easter of year 1815 falls in 1504. Mingana prints the year in his own brackets."
+    },
+    {
+     "when": "date unknown",
+     "text": "The bishops write to the catholicos from Malabar that all the Christians there were greatly pleased with them, and they name the country Malabar. The history that goes with the letter says Elijah died before it reached him, and that Simon succeeded him.",
+     "reference": "Letter of the bishops of India, in Mingana, cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt lines 1866-1868, 1894-1899, 1921-1926",
+     "note": "The letter's year is not in these lines."
+    },
+    {
+     "when": "1552 to 1553",
+     "text": "Assemani writes that Simeon Bar-Mama, nephew of an earlier Simeon, seized the patriarchal seat in 1552, when the catholics asked the pope to give them the monk Sulaka as patriarch. Sulaka reached Rome on 18 November 1552, made his profession of faith on 20 February, and was proclaimed patriarch of the Chaldeans of Mosul by Pope Julius III on 9 April.",
+     "reference": "Assemani, Bibliotheca Orientalis III.1, list of the patriarchs of the East, cic/texts/assemani_bibliotheca-orientalis-tomus3-pars1-de-scriptoribus-syris-nestorianis-lat_1725.txt lines 101042-101047, 101063-101076",
+     "note": "Assemani wrote in 1725, from Rome. Andreas Masius, who saw Sulaka at Rome, tells the same story in a letter (Assemani, Bibliotheca Orientalis III.1, lines 56347-56350)."
+    },
+    {
+     "when": "date unknown",
+     "text": "Wigram, in The Assyrians and their Neighbours, summarizes that from then on there were two lines of patriarchs of the East, the Shimun line in the mountains and the Elia line in the plain.",
+     "reference": "Wigram, The Assyrians and their Neighbours, cic/texts/wigram_assyrians-and-their-neighbours_1929.txt lines 7459-7461",
+     "confidence": "Dominant Modern Reconstruction"
+    }
+   ]
+  },
+  {
+   "when": "1445 to 1516",
+   "headline": "The Maronites and Rome",
+   "witness": "Assemani, who prints the bull of 1445; the acts of the Fifth Lateran Council",
+   "lines": [
+    {
+     "when": "1445",
+     "text": "Assemani prints a bull of Pope Eugenius IV, dated 1445, given after the profession of faith of Timothy, metropolitan of the Chaldeans of Cyprus, and of Isaac, envoy of Elias, bishop of the Maronites in Cyprus. It orders that these peoples be called Chaldeans and no longer Nestorians, and that no one call their metropolitan, the Maronite bishop, or their clergy and peoples heretics.",
+     "reference": "Assemani, Bibliotheca Orientalis III.2, cic/texts/assemani_bibliotheca-orientalis-tomus3-pars2-de-syris-nestorianis-lat_1728.txt lines 29209-29216",
+     "note": "Assemani wrote in 1728, at Rome. The Maronites are the church of the Lebanese mountains; Michael the Syrian mentions them above."
+    },
+    {
+     "when": "1516",
+     "text": "The acts of the Fifth Lateran Council record that the envoy of the patriarch of the Maronites of Mount Lebanon presented and read his mandate, and that obedience to the pope was given by the envoys.",
+     "reference": "Acts of the Fifth Lateran Council, in Mansi 32, cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901.txt lines 63557-63558, 63569-63571, 63581-63582",
+     "note": "The acts date the session at which the mandate is read to 19 December 1516 (lines 63557-63558)."
+    }
+   ]
+  },
+  {
+   "when": "About 1681 to 1852",
+   "headline": "Rome receives the plain line, and the mountain line stays outside",
+   "witness": "Badger, an English churchman at Mosul, writing in 1852; Wigram for the sweep",
+   "lines": [
+    {
+     "when": "1681",
+     "text": "Badger writes that the pope made Yoosef, the first of that name, Patriarch of the Chaldeans at Diarbekir in 1681, a new division. Badger writes that missionaries from Rome had often tried to bring the two patriarchs of the old church, one seated at Mosul or Alkosh and the other at Kochanes, to acknowledge the pope.",
+     "reference": "Badger, The Nestorians and their Rituals, vol. 1, cic/texts/badger_nestorians-and-their-rituals-v1_1852.txt lines 7968-7972, 7989-7991",
+     "note": "Badger was an English clergyman who disliked Rome's work among these churches, as the tree's own entry notes. The pope's act is his account."
+    },
+    {
+     "when": "30 April 1778",
+     "text": "Hormizd, who later took the name Hanna and the rank of Mutran, writes in his autobiography that in 1778, the day after his uncle died of plague at Alkosh, he embraced all that the holy church believes and rejected all that she rejects.",
+     "reference": "Autobiography of Mutran Hanna, in Badger, cic/texts/badger_nestorians-and-their-rituals-v1_1852.txt lines 8048-8060, 8072-8074",
+     "note": "Badger adds that his name was Hormuzd, changed to Hanna at his ordination (lines 8072-8074). Wigram dates the final submission of the Elia line to the same year (next line)."
+    },
+    {
+     "when": "1778",
+     "text": "Wigram, in The Assyrians and their Neighbours, summarizes that in 1778 the Elia line in Mosul made a final submission to the pope.",
+     "reference": "Wigram, The Assyrians and their Neighbours, cic/texts/wigram_assyrians-and-their-neighbours_1929.txt lines 7498-7500",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "date unknown",
+     "text": "Badger writes that the pope recognized Mutran Hanna as supreme head over all the Chaldeans, let him use a seal of office and act as patriarch if he admitted none of his relations to office, and later sent him a pallium. Badger judges this ended the old order of passing the patriarchate within a family.",
+     "reference": "Badger, The Nestorians and their Rituals, vol. 1, cic/texts/badger_nestorians-and-their-rituals-v1_1852.txt lines 8645-8650, 8749-8753, 8755-8760",
+     "note": "The pallium is the band of office a pope sends a patriarch."
+    }
+   ]
+  },
+  {
+   "when": "1599 to 1847",
+   "headline": "Malabar: Portugal and Rome press the Thomas Christians, and they take two roads",
+   "witness": "The acts of the Synod of Diamper; the community's own papers of 1787 and its own history, printed in 1873",
+   "lines": [
+    {
+     "when": "at the Synod of Diamper, 1599",
+     "text": "A Portuguese book of 1606 says that, as the synod of Diamper ended, priests said with great feeling that they would no longer name their Patriarch of Babylon, who had governed them so many years, in the service or at Mass.",
+     "reference": "Gouvea, Jornada do Arcebispo de Goa, cic/texts/gouvea_jornada-do-arcebispo-de-goa-por_1606.txt lines 10194-10197",
+     "note": "Gouvea wrote on the archbishop's side. The year 1599 is the synod's, which the decrees printed by Hough carry."
+    },
+    {
+     "when": "1599",
+     "text": "The decrees of the Synod of Diamper forbid the church to acknowledge the Patriarch of Babylon or any head but the pope, on pain of excommunication. The Patriarchs of Babylon, the decree says, are Nestorians, heads of a cursed sect.",
+     "reference": "Synod of Diamper, in Hough, cic/texts/hough_history-of-christianity-in-india-v2_1839.txt lines 31641-31643, 31663-31665"
+    },
+    {
+     "when": "1599",
+     "text": "The synod condemns many Syriac books of the diocese, which it says were written by Nestorian heretics and other sects, forbids all Christians to read them, and commands that they be destroyed.",
+     "reference": "Synod of Diamper, in Hough, cic/texts/hough_history-of-christianity-in-india-v2_1839.txt lines 31939-31940, 31948-31951"
+    },
+    {
+     "when": "date unknown",
+     "text": "The people of the hill country gather in the church and swear on the Gospels, before a crucifix on the altar, never again to acknowledge the Jesuit archbishop, Francesco Garzia, as their prelate. An Italian Carmelite writes this down in 1666.",
+     "reference": "Sebastiani, Prima speditione all'Indie Orientali, cic/texts/sebastiani_prima-speditione-indie-orientali-ita_1666.txt lines 567-570, 663-666",
+     "note": "Sebastiani was a Carmelite sent by Rome. He gives no year here; the tree's link to the Society of Jesus gives 1653, citing only these lines. The Angamaly document of 1787 recalls the same oath, at Muttancherry."
+    },
+    {
+     "when": "date unknown",
+     "text": "The community's own history, printed in 1873, says another Carmelite bishop came, sent by the pope, who used flattering words and bribes to deceive them. Later called the Bishop of Verapoly, he governed the followers of an earlier bishop, and from then on the pope regularly sent bishops to Verapoly.",
+     "reference": "Abstract of a brief history of the Syrians in Malabar, in Whitehouse, cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt lines 19221-19227",
+     "note": "The tree's entry calls the two parties in Malabar after 1665 the two obediences."
+    },
+    {
+     "when": "1665",
+     "text": "The community's own history says that in 1665, by the direction of Ignatius of Antioch, Mar Gregorius arrived in Malabar, and that by the laying on of his hands Mar Thomas the Great was lawfully consecrated, having been only nominated before.",
+     "reference": "Abstract of a brief history of the Syrians in Malabar, in Whitehouse, cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt lines 19232-19234",
+     "note": "The history is the community's own, printed by an English chaplain in 1873."
+    },
+    {
+     "when": "1685",
+     "text": "Philipos, a priest of Kottayam, writes that in 1685, when Mar Evanious came, those who left Rome through him were called the New Party, and those who still clung to Rome the Old Party.",
+     "reference": "Philipos, The Syrian Christians of Malabar, cic/texts/philipos_syrian-christians-of-malabar_howard1869.txt lines 2184-2190",
+     "note": "Philipos wrote in the 1860s, as a priest of the Great Church at Kottayam."
+    },
+    {
+     "when": "1708",
+     "text": "The community's own history says that in 1708, by the direction of Mar Alea, Gabriel, a Nestorian bishop, arrived. He taught that the Messiah has two natures and two substances, which caused much dispute, and some Syrians and Roman Catholics joined him.",
+     "reference": "Abstract of a brief history of the Syrians in Malabar, in Whitehouse, cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt lines 19247-19250"
+    },
+    {
+     "when": "1 February 1787",
+     "text": "The Church people of Malankara, gathered in the large church at Angamaly, write that their forefathers received the faith from the apostle Thomas and were ruled by Chaldaic Syrian bishops until the metropolitan Mar Abraham died in 1596.",
+     "reference": "The Angamaly document of 1787, in Whitehouse, cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt lines 19286-19297"
+    },
+    {
+     "when": "1 February 1787",
+     "text": "The Angamaly document of 1787 says the Paulists, as it calls the Jesuits, stopped other Syrians from coming and oppressed the people.",
+     "reference": "The Angamaly document of 1787, in Whitehouse, cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt lines 19299-19301"
+    },
+    {
+     "when": "1 February 1787",
+     "text": "The Angamaly document of 1787 says the community's forefathers assembled at Muttancherry and swore that neither they nor their descendants would ever have anything to do with the Paulists.",
+     "reference": "The Angamaly document of 1787, in Whitehouse, cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt lines 19303-19305"
+    },
+    {
+     "when": "1 February 1787",
+     "text": "The Angamaly document of 1787 says that in future the church will have no bishop but from among its own people. Representatives of eighty-four churches sign it.",
+     "reference": "The Angamaly document of 1787, in Whitehouse, cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt lines 19380-19383, 19407-19409"
+    },
+    {
+     "when": "May 1847",
+     "text": "The patriarch of Antioch writes that his predecessor Elias consecrated Mar Koorillos and sent him to India to expel Matthew, whom he calls an impostor and a heretic, and to keep from him all the flock of Mar Thomas.",
+     "reference": "The Patriarch's letter of May 1847, in Philipos, cic/texts/philipos_syrian-christians-of-malabar_howard1869.txt lines 2562-2582, 2590-2595",
+     "note": "The patriarch's charge against Matthew is his own. The tree's entry calls Matthew's reform the Mar Thoma reform of 1836."
+    }
+   ]
+  },
+  {
+   "when": "Before 1892 to 1915",
+   "headline": "Missions, a turn to Russia, and the war",
+   "witness": "Two members of the Archbishop of Canterbury's mission, writing in 1892; Wigram, who later led it; Naayem, a priest of Urfa",
+   "lines": [
+    {
+     "when": "before 1892",
+     "text": "Maclean and Browne write that the Archbishop of Canterbury's Assyrian Mission was sent at the repeated request of the people themselves, to help them restore their own old church, not to draw them away from it.",
+     "reference": "Maclean and Browne, The Catholicos of the East and his People, preface, cic/texts/maclean-browne_catholicos-of-the-east-and-his-people_1892.txt lines 210-216",
+     "note": "The tree's entry dates the mission from 1886. The authors were members of the mission."
+    },
+    {
+     "when": "before 1892",
+     "text": "Maclean and Browne list Mar Shimun as Patriarch and Catholicos of the East, who lives at Qudshanis.",
+     "reference": "Maclean and Browne, The Catholicos of the East and his People, cic/texts/maclean-browne_catholicos-of-the-east-and-his-people_1892.txt lines 9509-9511"
+    },
+    {
+     "when": "1896",
+     "text": "Wigram, in The Assyrians and their Neighbours, summarizes that in 1896 the part of the church living in Persia submitted to a mission sent to educate them by the Russian Orthodox church.",
+     "reference": "Wigram, The Assyrians and their Neighbours, cic/texts/wigram_assyrians-and-their-neighbours_1929.txt lines 8064-8067",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "September 1915",
+     "text": "Wigram, in The Assyrians and their Neighbours, summarizes that in September 1915, with the Turks blockading their mountain plateau, the patriarch Mar Shimun went down to Urmi to ask the Russian commander for the promised help. He was told none could come, and went back to his people.",
+     "reference": "Wigram, The Assyrians and their Neighbours, cic/texts/wigram_assyrians-and-their-neighbours_1929.txt lines 9764-9795",
+     "note": "Wigram led the mission and writes as its friend. His own account of 1915 is not neutral.",
+     "confidence": "Dominant Modern Reconstruction"
+    },
+    {
+     "when": "1915",
+     "text": "Naayem, a Chaldean priest of Urfa, the ancient Edessa, writes that early in 1915 he was in his parish at Urfa, and that the faces of the Turks changed and became more threatening. He puts the number of Christians wiped out in the two years of the deportations at two million.",
+     "reference": "Naayem, Shall This Nation Die?, cic/texts/naayem_shall-this-nation-die_1921.txt lines 785-800, 4218-4222",
+     "note": "Naayem's count is his own, written in 1921. The tree's entry calls the killings the Sayfo, the sword. The name does not occur in Naayem's book (searched for Sayfo, Seyfo and Seifo)."
+    }
+   ]
+  }
+ ],
+ "influential": {
+  "traditions": [
+   {
+    "id": "syriac-edessa-nisibis",
+    "years": "about 201 to about 410",
+    "why": "Edessa and Nisibis are where the river first shows dated Christian life: the flood that destroyed the Christians' church at Edessa, Aphrahat's letters to the vowed, Ephrem's hymns, and the synod of 410. Wigram calls Edessa the nursing mother of the Church of the East.",
+    "reference": "Chronicle of Edessa 8, line 53; Wigram, An Introduction to the History of the Assyrian Church (1910), lines 1275-1292 (Dominant Modern Reconstruction)"
+   },
+   {
+    "id": "persian-church-of-the-east-early",
+    "years": "410 to 424",
+    "why": "Wigram summarizes that the synod of 410 put the church into the position of a recognized community under its own head, and that the council of 424 declared it independent.",
+    "reference": "Wigram, 1910, lines 4836-4840 and 6199-6204 (Dominant Modern Reconstruction); the tree's link persian-church-of-the-east-early--the-church-of-the-east-under-persia, Documented"
+   },
+   {
+    "id": "the-church-of-the-east-under-persia",
+    "years": "424 to the Arab conquest",
+    "why": "The acts of its synods survive in one collection, and Wigram summarizes that the school at Nisibis became the nursery of its patriarchs and bishops.",
+    "reference": "Synodicon orientale, cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt; Wigram, 1910, lines 8250-8258 (Dominant Modern Reconstruction); the tree's link antiochene-exegetical-christianity-chrysostom-ce--the-church-of-the-east-under-persia, Documented"
+   },
+   {
+    "id": "syriac-orthodox-west-syriac-christianity",
+    "years": "about 522 to the Arab conquest",
+    "why": "The Chronicle of Edessa records its bishop who would not accept the synod of Chalcedon sent into exile and the monks who refused it driven out; Wigram says the Monophysites in Persia became practically a distinct community.",
+    "reference": "Chronicle of Edessa 89-90, lines 221 and 223; Wigram, 1910, lines 12662-12665 (Dominant Modern Reconstruction); the tree's link byzantine-imperial-church-justinianic--syriac-orthodox-west-syriac-christianity, Documented"
+   },
+   {
+    "id": "syriac-orthodox-under-islam",
+    "years": "from about 630",
+    "why": "Michael the Syrian records the line of its patriarchs running on across the Arab conquest.",
+    "reference": "Michael the Syrian, Chronicle XI, lines 32307-32311; the tree's link syriac-orthodox-west-syriac-christianity--syriac-orthodox-under-islam, Documented"
+   },
+   {
+    "id": "the-church-of-the-east-on-the-silk-road",
+    "years": "in the reign of T'ai Tsung to 845",
+    "why": "The stone at Xi'an tells of Olopun's coming in the reign of T'ai Tsung, and an edict of 845 orders the foreign teachers, those of Ta Ts'in among them, back to ordinary life.",
+    "reference": "Legge, The Nestorian Monument, lines 1008-1012 and 4345-4350"
+   },
+   {
+    "id": "syriac-renaissance",
+    "years": "1166 to 1199",
+    "why": "Michael the Syrian was patriarch of Antioch for the Syriac Orthodox church in these years, and his chronicle names the older Syriac chronicles it draws on.",
+    "reference": "Michael the Syrian, Chronicle, vol. 3, line 1, and vol. 2, line 2169; the tree's link syriac-orthodox-west-syriac-christianity--syriac-renaissance, Documented"
+   },
+   {
+    "id": "maronite-christianity",
+    "years": "late 1100s",
+    "why": "Michael the Syrian writes that the Maronites, a church of the Lebanese mountains, ordain a patriarch and bishops of their own.",
+    "reference": "Michael the Syrian, Chronicle XI, lines 39339-39341; the tree's link maronite-christianity--maronite-christianity-era-6, Documented"
+   },
+   {
+    "id": "maronite-christianity-era-6",
+    "years": "1445 to 1516",
+    "why": "Assemani prints a bull of 1445 about the Maronites of Cyprus, and the acts of the Fifth Lateran Council record the obedience given in the name of the Maronite patriarch of Mount Lebanon.",
+    "reference": "Assemani, Bibliotheca Orientalis III.2, lines 29209-29216; Mansi 32, lines 63557-63558, 63569-63571 and 63581-63582; the tree's link latin-papal-church-avignon-to-lateran-v--maronite-christianity-era-6, Documented"
+   },
+   {
+    "id": "church-of-the-east-under-the-mongols",
+    "years": "about 1281 to 1317",
+    "why": "The history of Yahballaha and Rabban Sawma tells of a Church of the East catholicos raised under Mongol rule and of Sawma's journey to Rome.",
+    "reference": "The Monks of Kublai Khan, lines 2803-2839 and 7149-7152; the tree's link church-of-the-east-under-the-mongols--latin-papal-church-gregorian, Documented"
+   },
+   {
+    "id": "church-of-the-east-timur-to-hakkari",
+    "years": "about 1317 to 1552",
+    "why": "Wigram summarizes that Timur's ravages drove the Christians of Mesopotamia into the mountains of Hakkari and left the church only in northern Iraq and Persia.",
+    "reference": "Wigram, The Assyrians and their Neighbours (1929), lines 358-377 (Dominant Modern Reconstruction); the tree's link church-of-the-east-under-the-mongols--church-of-the-east-timur-to-hakkari, Documented"
+   },
+   {
+    "id": "church-of-the-east-schism-of-1552",
+    "years": "1552 to 1553",
+    "why": "The patriarchate divided: Assemani writes that Simeon Bar-Mama took the seat while Sulaka went to Rome and was proclaimed patriarch there, and Wigram says two lines of patriarchs followed.",
+    "reference": "Assemani, Bibliotheca Orientalis III.1, lines 101042-101076; Wigram, 1929, lines 7459-7461 (Dominant Modern Reconstruction); the tree's link church-of-the-east-timur-to-hakkari--church-of-the-east-schism-of-1552, Documented"
+   },
+   {
+    "id": "st-thomas-christians-1300-1517",
+    "years": "1301 to 1504",
+    "why": "A book copied in Malabar in 1301 names the patriarch of the Church of the East and its metropolitan of the see of St Thomas, and the patriarchs sent bishops to India about 1490 and in 1504.",
+    "reference": "Mingana, lines 3519-3535, 1797-1800 and 2057-2066; the tree's link church-of-the-east-timur-to-hakkari--st-thomas-christians-1300-1517, Documented"
+   },
+   {
+    "id": "st-thomas-christians-under-portuguese-pressure-d",
+    "years": "from 1599",
+    "why": "The Synod of Diamper in 1599 forbade the church to acknowledge the Patriarch of Babylon and ordered its Syriac books destroyed, and the people of the hill country later swore never again to accept the Jesuit archbishop.",
+    "reference": "Hough, lines 31641-31643 and 31939-31940; Sebastiani, lines 567-570 and 663-666; the tree's link the-tridentine-church--st-thomas-christians-under-portuguese-pressure-d, Documented"
+   },
+   {
+    "id": "st-thomas-christians-two-obediences",
+    "years": "1665 to 1787",
+    "why": "The community's own history says Mar Thomas the Great was consecrated in 1665 and a Carmelite bishop of Verapoly came from Rome. In 1787 the Church people of Malankara wrote that in future they would have no bishop but from among themselves.",
+    "reference": "Whitehouse, lines 19232-19234, 19221-19227 and 19380-19383; the tree's link st-thomas-christians-under-portuguese-pressure-d--st-thomas-christians-two-obediences, Documented"
+   },
+   {
+    "id": "church-of-the-east-three-patriarchates",
+    "years": "1681 to 1778",
+    "why": "Badger writes that the pope made a patriarch of the Chaldeans at Diarbekir in 1681, and Wigram says that in 1778 the Elia line at Mosul made its final submission to the pope.",
+    "reference": "Badger, lines 7989-7991; Wigram, 1929, lines 7498-7500 (Dominant Modern Reconstruction); the tree's link church-of-the-east-schism-of-1552--church-of-the-east-three-patriarchates, Widely Accepted"
+   },
+   {
+    "id": "church-of-the-east-chaldean-consolidation",
+    "years": "before 1892 to 1896",
+    "why": "Two members of the Archbishop of Canterbury's Assyrian Mission describe it as sent at the people's own request to help restore their old church, and Wigram says that in 1896 the part of the church in Persia submitted to a Russian Orthodox mission.",
+    "reference": "Maclean and Browne, lines 210-216; Wigram, 1929, lines 8064-8067 (Dominant Modern Reconstruction); the tree's link church-of-the-east-chaldean-consolidation--victorian-church-of-england, Documented"
+   },
+   {
+    "id": "the-sayfo-and-the-syriac-diaspora",
+    "years": "1915 to today",
+    "why": "Wigram writes that in 1915 the Assyrians of the mountains, driven from their valleys and blockaded, asked the Russians in vain for help, and Naayem counts two million Christians wiped out in 1915 and 1916; the tree's entry carries the Syriac Orthodox and Church of the East communities, mostly in exile, to the present.",
+    "reference": "Wigram, 1929, lines 9752-9795 (Dominant Modern Reconstruction); Naayem, lines 4218-4222; the tree's link church-of-the-east-chaldean-consolidation--the-sayfo-and-the-syriac-diaspora, Widely Accepted"
+   },
+   {
+    "id": "the-malankara-churches-orthodox-and-jacobite",
+    "years": "the tree's entry gives 1912 to today",
+    "why": "The tree's entry says the St Thomas Christian community divided in 1912 into an independent Orthodox church and a Jacobite church loyal to Antioch, and that both litigated in India's Supreme Court, in 2017 again.",
+    "reference": "The tree's entry the-malankara-churches-orthodox-and-jacobite, fields why and livingEvidence; the tree's link st-thomas-christians-under-portuguese-pressure-d--the-malankara-churches-orthodox-and-jacobite, Widely Accepted"
+   }
+  ],
+  "people": [
+   {
+    "id": "bardaisan-of-edessa",
+    "years": "about 154",
+    "why": "Eusebius calls him a most able man and a most skillful disputant in Syriac who wrote dialogues against the followers of Marcion; the tree's link says Ephrem complained that he fashioned hymns and joined them with tunes.",
+    "reference": "Eusebius, Church History IV.30.1, lines 26525-26527; the tree's link bardaisanite-current--syriac-edessa-nisibis, Documented"
+   },
+   {
+    "id": "tatian",
+    "years": "about 172",
+    "why": "Irenaeus says he left the church and made up a teaching of his own, and Edessa's founding story pictures a crowd reading his Diatessaron.",
+    "reference": "Irenaeus, Against Heresies I.28.1, lines 33664-33668; Doctrine of Addai, line 65"
+   },
+   {
+    "id": "ephrem-the-syrian",
+    "years": "to about 373",
+    "why": "Sozomen says he wrote hymns in the church's teaching to the tunes of Harmonius's songs, and that from then on the Syrians sang his hymns. Wigram says the college at Edessa owed its foundation to him.",
+    "reference": "Sozomen, Church History III.16, lines 32085-32103; Wigram, 1910, lines 7315-7331 (Dominant Modern Reconstruction)"
+   },
+   {
+    "id": "narsai",
+    "years": "date unknown",
+    "why": "Barhadbeshabba says Narsai agreed to found a school at Nisibis, and many came to it from Edessa.",
+    "reference": "Barhadbeshabba, Cause of the Foundation of the Schools, lines 20738-20743"
+   },
+   {
+    "id": "barsauma-of-nisibis",
+    "years": "Wigram gives 489",
+    "why": "Wigram summarizes that Bar-soma set up the destroyed university again at Nisibis.",
+    "reference": "Wigram, 1910, lines 8250-8258 (Dominant Modern Reconstruction)"
+   },
+   {
+    "id": "jacob-baradaeus",
+    "years": "date unknown",
+    "why": "John of Ephesus says James, who is Jacob Baradaeus, received the high priesthood of the city of Edessa.",
+    "reference": "John of Ephesus, Lives of the Eastern Saints 49, lines 26280-26282"
+   },
+   {
+    "id": "alopen",
+    "years": "in the reign of T'ai Tsung",
+    "why": "The stone at Xi'an names Olopun, the tree's Alopen, as the man of the highest virtue who came from Ta Ts'in.",
+    "reference": "The Nestorian Monument, lines 1008-1012"
+   },
+   {
+    "id": "timothy-i-of-baghdad",
+    "years": "Mingana gives 779 to 823",
+    "why": "His letter names the Indians, the Chinese, the Tibetans and the Turks among the peoples under his see.",
+    "reference": "Mingana, lines 1685-1692 (Dominant Modern Reconstruction for the years)"
+   }
+  ]
+ },
+ "legacy": [
+  "Theodoret, bishop of Cyrrhus, says he found more than two hundred copies of Tatian's one-book Gospel held in honor in his churches. He put them all away and brought in the Gospels of the four evangelists.",
+  "The Diatessaron survives in an Arabic copy made from Syriac, which names itself the Gospel that Tatianus compiled.",
+  "The tree's entry for the Sayfo and the Syriac diaspora says the Syriac Orthodox Church and the Church of the East live on, mostly outside the lands where they began, with the Syriac Orthodox patriarch at Damascus.",
+  "The tree's entries show other branches alive in recent years: the Malankara churches, both parties to a case in India's Supreme Court in 2017, and the Maronite Church, whose patriarchate issued a statement in April 2025."
+ ],
+ "uncertain": [
+  "How it began. Eusebius says Thomas sent Thaddeus to Edessa, and he gives the king's letter to Jesus and Jesus's answer as copied from Edessa's archives. The Doctrine of Addai, a later work, tells it with the preacher called Addai. Both tellings come from Edessa's own account, and no source held here tells it from outside.",
+  "The year of the founding story. Eusebius's copy ends with the three hundred and fortieth year and does not name the era. The Doctrine of Addai gives the three hundred and forty-third year of the kingdom of the Greeks, in the reign of Tiberius. Neither gives a year in our counting.",
+  "How early the church reached Persia. Wigram, who trusts a sixth-century history of the bishops of Adiabene, finds Adai a real person, who ordained the first bishop of Adiabene in 104. Labourt thinks the Persian empire held no organized Christian communities before the Sassanid dynasty, and dates the spread of the church to about 250. Wigram agrees with Labourt that the bishop Papa is a turning point, and disagrees that he is the starting point.",
+  "The year of the flood. The Chronicle of Edessa sets it in November of the year 513 of the Greeks, which is 201. The translator's note says Dionysius places the flood in 216.",
+  "When Bardaisan lived. The Chronicle of Edessa gives his birth in the year 465 of the Greeks. The translator's note cites another Syriac text that has him famous in the year 479.",
+  "Where Tatian taught. Only Epiphanius, writing about two centuries later, says he crossed to the East and set up his school in Mesopotamia. Epiphanius says he fell into his error after he had gone East; Irenaeus says only that he left the church after Justin's death. Epiphanius sets the school in the twelfth year of Antoninus, whom he calls Pius, where Eusebius's Chronicle has the twelfth year of Marcus Aurelius.",
+  "Where the Diatessaron was read. Only Edessa's late founding story, the Doctrine of Addai, pictures Edessa's people reading it. The word is a reading of its manuscripts: the first editor guessed it, and the St Petersburg manuscript confirms the guess.",
+  "Why the king of Persia turned on the Christians. Sozomen says the Magi were angered when the Christians grew in number, and that the king believed a charge that their bishop was a friend of the Roman emperor. The Syriac acts of the Persian martyrs put the king's reason in his own mouth: that the bishop would make his people servants of the emperor, who shared their faith.",
+  "Why the Persian king changed course in 410. The acts of the synod say his grant came about in the time of Isaac, through the work of the bishop Marutha, the go-between of peace and concord between East and West. Socrates, a generation later, has the Roman emperor send Marutha to the Persian king. No held line gives the king's own reason.",
+  "The year of the election of Yahballaha. Bar Hebraeus, as Budge quotes him, gives the year 1592 of the Greeks, and Budge counts it as 1280. The month, Shebat, puts the election in 1281. Mingana numbers the patriarch Yahballaha V where Budge and the tree number him III.",
+  "Which line came from Sulaka. Wigram calls the mountain line the Shimun line and the plain line the Elia line. The tree's entry says later writers disagree about which line descends from the man Rome made patriarch in 1553.",
+  "Whose voice tells the later centuries. After about 1300 the held record of the Church of the East comes mostly from outside it: Assemani at Rome, Badger and Wigram as Anglicans, Labourt, who also wrote for a Catholic reference work. The tree's entry for the Church of the East under the Mongols points to one inside text, the history of Yahballaha and Sawma, and no history of the church written by one of its own members before 1931 is held here.",
+  "The thin record. The sources held here say little of the churches of this river between about 201 and 312, and the tree has no entry for the Syriac Orthodox church between 1300 and 1915. The tree's own entry calls the silence after about 1300 one that Syriac communities experienced as erasure. No text on India before 1301, or on the Kollam copper plates, is held here. After 1915 the card has only the tree's own entries, which carry the river to today; no source for those years is held here."
+ ],
+ "briefSources": [
+  {
+   "title": "Church History, Book I on the letters of Abgar and Jesus, Book IV on Tatian and Bardesanes",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "The Doctrine of Addai",
+   "file": "cic/texts/addai_doctrine-of-addai.txt"
+  },
+  {
+   "title": "The Chronicle of Edessa",
+   "file": "cic/texts/chronicle-of-edessa_cowper.txt"
+  },
+  {
+   "title": "Address to the Greeks",
+   "author": "Tatian",
+   "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+  },
+  {
+   "title": "Against Heresies, Book I, chapter 28",
+   "author": "Irenaeus of Lyon",
+   "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+  },
+  {
+   "title": "Chronicle, in Jerome's Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "Panarion 46, on Tatian",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+  },
+  {
+   "title": "Compendium of Heretical Fables I.20, on the Diatessaron",
+   "author": "Theodoret of Cyrrhus",
+   "file": "cic/texts/theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864.txt"
+  },
+  {
+   "title": "The Diatessaron, from the Arabic",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "Demonstrations",
+   "author": "Aphrahat",
+   "file": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml"
+  },
+  {
+   "title": "Church History",
+   "author": "Socrates and Sozomen",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "The Cause of the Foundation of the Schools",
+   "author": "Barhadbeshabba",
+   "file": "cic/texts/barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt"
+  },
+  {
+   "title": "Lausiac History",
+   "author": "Palladius",
+   "file": "cic/texts/palladius_lausiac-history_clarke1918.txt"
+  },
+  {
+   "title": "Synodicon orientale, acts of the synods of the Church of the East, in French",
+   "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt"
+  },
+  {
+   "title": "Lives of the Eastern Saints",
+   "author": "John of Ephesus",
+   "file": "cic/texts/john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt"
+  },
+  {
+   "title": "Chronicle, volume 2, in French",
+   "author": "Michael the Syrian",
+   "file": "cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt"
+  },
+  {
+   "title": "Chronicle, volume 3, in French",
+   "author": "Michael the Syrian",
+   "file": "cic/texts/michael-the-syrian_chronique-tome3-livres-xii-xxi-fra_chabot1905.txt"
+  },
+  {
+   "title": "Chronicon Ecclesiasticum, volume 3, in Latin",
+   "author": "Bar Hebraeus",
+   "file": "cic/texts/barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877.txt"
+  },
+  {
+   "title": "Bibliotheca Orientalis III.1",
+   "author": "J. S. Assemani",
+   "file": "cic/texts/assemani_bibliotheca-orientalis-tomus3-pars1-de-scriptoribus-syris-nestorianis-lat_1725.txt"
+  },
+  {
+   "title": "Bibliotheca Orientalis III.2",
+   "author": "J. S. Assemani",
+   "file": "cic/texts/assemani_bibliotheca-orientalis-tomus3-pars2-de-syris-nestorianis-lat_1728.txt"
+  },
+  {
+   "title": "Lives of the Patriarchs of the East, Latin translation",
+   "author": "Sliba ibn Yuhanna",
+   "file": "cic/texts/amr-ibn-matta_de-patriarchis-nestorianorum-commentaria-pars-altera-ara-lat_gismondi1896-1897.txt"
+  },
+  {
+   "title": "The Monks of Kublai Khan, on Yahballaha III and Rabban Sawma",
+   "file": "cic/texts/yahballaha-sauma_monks-of-kublai-khan_budge1928.txt"
+  },
+  {
+   "title": "The Nestorian Monument of Hsi-an Fu",
+   "author": "translated by James Legge",
+   "file": "cic/texts/legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt"
+  },
+  {
+   "title": "Christian Topography",
+   "author": "Cosmas Indicopleustes",
+   "file": "cic/texts/cosmas-indicopleustes_christian-topography_mccrindle1897.txt"
+  },
+  {
+   "title": "Acts and Decrees of the Synod of Diamper, in Hough, History of Christianity in India, volume 2",
+   "file": "cic/texts/hough_history-of-christianity-in-india-v2_1839.txt"
+  },
+  {
+   "title": "Jornada do Arcebispo de Goa",
+   "author": "Antonio de Gouvea",
+   "file": "cic/texts/gouvea_jornada-do-arcebispo-de-goa-por_1606.txt"
+  },
+  {
+   "title": "Prima speditione all'Indie Orientali",
+   "author": "Giuseppe di Santa Maria Sebastiani",
+   "file": "cic/texts/sebastiani_prima-speditione-indie-orientali-ita_1666.txt"
+  },
+  {
+   "title": "Lingerings of Light in a Dark Land, with the Malankara documents of 1787 and the community's own history",
+   "author": "Thomas Whitehouse",
+   "file": "cic/texts/whitehouse_lingerings-of-light-in-a-dark-land_1873.txt"
+  },
+  {
+   "title": "The Syrian Christians of Malabar",
+   "author": "Edavalikel Philipos, ed. G. B. Howard",
+   "file": "cic/texts/philipos_syrian-christians-of-malabar_howard1869.txt"
+  },
+  {
+   "title": "The Nestorians and their Rituals, volume 1",
+   "author": "George Percy Badger",
+   "file": "cic/texts/badger_nestorians-and-their-rituals-v1_1852.txt"
+  },
+  {
+   "title": "The Catholicos of the East and his People",
+   "author": "A. J. Maclean and W. H. Browne",
+   "file": "cic/texts/maclean-browne_catholicos-of-the-east-and-his-people_1892.txt"
+  },
+  {
+   "title": "Shall This Nation Die?",
+   "author": "Joseph Naayem",
+   "file": "cic/texts/naayem_shall-this-nation-die_1921.txt"
+  },
+  {
+   "title": "The Early Spread of Christianity in India (Bulletin of the John Rylands Library)",
+   "author": "Alphonse Mingana",
+   "file": "cic/texts/mingana_early-spread-of-christianity-in-india_mingana1926.txt"
+  },
+  {
+   "title": "Acts of the Fifth Lateran Council, in Mansi 32",
+   "file": "cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-32-1438-1549-lat_welter-facsimile1901.txt"
+  },
+  {
+   "title": "Acts of the Persian martyrs, in German",
+   "author": "translated by Oskar Braun",
+   "file": "cic/texts/persian-martyr-acts_ausgewahlte-akten-persischer-martyrer-bkv22-deu_braun1915.txt"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "An Introduction to the History of the Assyrian Church, or the Church of the Sassanid Persian Empire, 100-640 A.D.",
+   "author": "W. A. Wigram",
+   "year": "1910",
+   "publisher": "SPCK, London",
+   "note": "The Church of the East in Persia to 640, by a priest of the Archbishop of Canterbury's mission to the Assyrians."
+  },
+  {
+   "title": "The Assyrians and their Neighbours",
+   "author": "W. A. Wigram",
+   "year": "1929",
+   "publisher": "G. Bell and Sons, London",
+   "note": "The Assyrians from Timur to the war of 1914 to 1918, by the same author."
+  },
+  {
+   "title": "Le christianisme dans l'empire perse sous la dynastie sassanide (224-632)",
+   "author": "Jérôme Labourt",
+   "year": "1904",
+   "publisher": "Lecoffre, Paris",
+   "note": "The Church of the East in Persia to 632, in French."
+  },
+  {
+   "title": "The Early Spread of Christianity in India (Bulletin of the John Rylands Library 10)",
+   "author": "Alphonse Mingana",
+   "year": "1926",
+   "publisher": "John Rylands Library, Manchester",
+   "note": "Documents on the Church of the East in India, among them a colophon of 1301 and the bishops' letter of 1504, in English."
+  },
+  {
+   "title": "The Nestorian Monument of Hsi-an Fu",
+   "author": "James Legge (translator)",
+   "year": "1888",
+   "publisher": "Trubner, London",
+   "note": "An English translation of the stele of 781 at Xi'an, with a lecture on the church in China."
+  },
+  {
+   "title": "A Short History of Syriac Literature",
+   "author": "William Wright, ed. McLean",
+   "year": "1894",
+   "publisher": "Black, London",
+   "note": "Syriac literature of the Church of the East, the Syriac Orthodox and the Maronites."
+  },
+  {
+   "title": "The Syrian Church in India",
+   "author": "G. M. Rae",
+   "year": "1892",
+   "publisher": "Blackwood, Edinburgh",
+   "note": "The Thomas Christians from their origins to the nineteenth century."
+  },
+  {
+   "title": "Early Eastern Christianity",
+   "author": "F. C. Burkitt",
+   "year": "1904",
+   "publisher": "Murray, London",
+   "note": "Edessa and Syriac Christianity, among them Bardaisan and the Acts of Thomas."
+  },
+  {
+   "title": "The Nestorian Monument in China",
+   "author": "P. Y. Saeki",
+   "year": "1916",
+   "publisher": "SPCK, London",
+   "note": "The stele of 781 and the church in China under the Tang."
+  },
+  {
+   "title": "The Lesser Eastern Churches",
+   "author": "Adrian Fortescue",
+   "year": "1913",
+   "publisher": "Catholic Truth Society, London",
+   "note": "The Assyrian, Chaldean, Syrian and Indian churches, by a Catholic priest."
+  },
+  {
+   "title": "A History of Eastern Christianity",
+   "author": "Aziz S. Atiya",
+   "year": "1968",
+   "publisher": "Methuen, London",
+   "note": "Copts, Ethiopians, Syriac Orthodox, Church of the East, Armenians, Thomas Christians and Maronites."
+  },
+  {
+   "title": "The Church of the East: A Concise History",
+   "author": "Wilhelm Baum and Dietmar Winkler",
+   "year": "2003",
+   "publisher": "RoutledgeCurzon, London",
+   "note": "The Church of the East from its origins to the modern period."
+  },
+  {
+   "title": "The Martyred Church: A History of the Church of the East",
+   "author": "David Wilmshurst",
+   "year": "2011",
+   "publisher": "East and West Publishing, London",
+   "note": "The Church of the East, strongest on the fourteenth to nineteenth centuries."
+  },
+  {
+   "title": "A History of Christianity in Asia, volume 1: Beginnings to 1500",
+   "author": "Samuel Hugh Moffett",
+   "year": "1992",
+   "publisher": "Harper San Francisco; second edition Orbis, 1998",
+   "note": "Christianity in Asia to 1500, among them Persia, India and China."
+  },
+  {
+   "title": "The Scattered Pearls: A History of Syriac Literature and Sciences",
+   "author": "Ignatius Aphrem I Barsoum, tr. Matti Moosa",
+   "year": "2003",
+   "publisher": "Gorgias Press",
+   "note": "Syriac literature and sciences, East and West, by a Syriac Orthodox patriarch."
+  },
+  {
+   "title": "History of Christianity in India, volume 1",
+   "author": "A. M. Mundadan",
+   "year": "1984",
+   "publisher": "Church History Association of India, Bangalore",
+   "note": "India to about 1542."
+  },
+  {
+   "title": "The Modern Assyrians of the Middle East",
+   "author": "John Joseph",
+   "year": "2000",
+   "publisher": "Brill, Leiden",
+   "note": "The Assyrians from the nineteenth century to the end of the twentieth."
+  }
+ ]
+}

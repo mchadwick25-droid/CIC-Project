@@ -1,0 +1,32 @@
+{
+ "item_id": "r2cee5ed552f3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every claim restates the original-sin record faithfully, with no quotations to misquote."},
+  "contextual_integrity": {"score": 2, "reason": "The record is used within its stated scope."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'No.' turns the record's absence ('We did not speak of guilt at birth') into a firmer denial than the sources record."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of the teachers' shared view without making one author speak for all."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but spare, with little of the world's own imagery beyond the physician."},
+  "honest_uncertainty": {"score": 1, "reason": "It leaves out the open Origen question and the unexplained custom of infant baptism, both of which bear on the answer."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('We believed')."},
+  "conversational_quality": {"score": 2, "reason": "It is short and direct, sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline (inherited death and weakness, ratified fall, physician frame) with none of the teachers' own reasoning or texts."},
+  "readability_northstar": {"score": 2, "reason": "It uses short, active sentences with one idea to a paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "Nothing in it reads as generic assistant phrasing."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "'original sin' is not a phrase this world used; the question is answered from what its teachers said about the fall",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "record alx.dw.original-sin tensions and not_for ('a defined theology of infant baptism, which they received as custom'); the infant-baptism and Origen questions are left out"
+  }
+ ]
+}

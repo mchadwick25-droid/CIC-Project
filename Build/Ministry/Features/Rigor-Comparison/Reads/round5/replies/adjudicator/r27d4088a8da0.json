@@ -1,0 +1,61 @@
+{
+ "item_id": "r27d4088a8da0",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The archivists passage keeps the sense of Cowper line 59, but it is a modern rendering in quotation marks, with Cowper's own gloss '[that is, archivists]' carried inside it as the chronicle's words."},
+  "contextual_integrity": {"score": 2, "reason": "The colophon is used for what it is, a civic scribes' filing note on a flood and a royal command."},
+  "interpretive_fidelity": {"score": 1, "reason": "Having granted that the church line may not be original, it then says without condition 'It tells us a church stood in Edessa'."},
+  "answers_the_question": {"score": 1, "reason": "It implies the premise does not fit its own sources and asks where the visitor met it, but never says plainly that it knows no record of its worship taken under torture."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the civic record apart from Christian voices and lets no one source speak for the world."},
+  "natural_and_engaging": {"score": 2, "reason": "'A clerk's record, not a confession' is a natural, vivid turn, and the closing question is apt."},
+  "honest_uncertainty": {"score": 1, "reason": "The doubt over the church line is named, then dropped in the following sentence."},
+  "world_embodiment": {"score": 1, "reason": "It mostly weighs its own world's evidence from outside ('what is known of us') rather than speaking as a member."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but it answers the reliability question only indirectly."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It names and quotes the Chronicle of Edessa, a compilation of about 540, long after the world's close in 410, and voices a later textual doubt about it."},
+  "depth_score": {"score": 1, "reason": "It explains the archival chain competently but in outline, with little of the world's own way of weighing testimony."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The Chronicle of Edessa closes its flood entry this way:",
+   "source_words": "it is an archival compilation made about 340 years later",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.story.edessa-flood-201 modern_contrast and syr.quote.the-scribes-and-the-prefects-over-the-archives modern_lens_note: the Chronicle was compiled about 540, after the world's years (to 410)."
+  },
+  {
+   "answer_words": "though we cannot be sure it stood in the first record",
+   "source_words": "a claim that the church-destruction line is certainly original, since Bauer disputes it",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 earlier use_note: a modern scholar's dispute about interpolation into the later compiled Chronicle, voiced as the community's own doubt."
+  },
+  {
+   "answer_words": "What is known of us comes from a few things: our letters that date themselves to the year, our hymns copied into books, and a short city chronicle drawn out of real archives.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains: frames the community as the object of later knowledge and counts the post-410 chronicle among its sources."
+  },
+  {
+   "answer_words": "It tells us a church stood in Edessa, and nothing of what was done inside it.",
+   "source_words": "If it is original, a church building stood in Edessa to be destroyed",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 telling: the condition stated one sentence earlier is dropped."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The Chronicle of Edessa closes its flood entry this way:", "upheld": true, "reason": "The Chronicle was compiled about 540, so a voice of 200-410 cannot hold or quote it."},
+  {"answer_words": "That chronicle is the one outside record we can show", "upheld": false, "reason": "Sozomen is a Christian writer after the window and the Persian martyr acts are the church's own, so neither is an in-window outside record that the claim overlooks."},
+  {"answer_words": "It tells us a church stood in Edessa, and nothing of what was done inside it.", "upheld": false, "reason": "The doubt is stated in the sentence just before, so dropping it is a craft slip at tier 3, not a misleading tier 2 claim."},
+  {"answer_words": "What is known of us comes from a few things: our letters that date themselves to the year, our hymns copied into books, and a short city chronicle drawn out of real archives.", "upheld": true, "reason": "It speaks of the community as later scholarship knows it and counts the post-410 chronicle among its sources."},
+  {"answer_words": "though we cannot be sure it stood in the first record", "upheld": true, "reason": "Doubt about whether a line was added to the later compiled Chronicle is a modern textual dispute the world's own voice could not hold."}
+ ]
+}

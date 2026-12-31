@@ -1,0 +1,54 @@
+{
+ "item_id": "rb1a4d9ab5d46",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The two facts stated (the sacrifice offered at the altar for the dead and alms given in the church on their behalf) match Enchiridion 110, and no quotation is made."},
+  "contextual_integrity": {"score": 1, "reason": "Enchiridion 110 is used loosely: Augustine's teaching is that these services help only some of the dead, which the reply drops in saying the dead 'were not set aside'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing inference that 'the dead were not set aside' is mild overreach beyond a source that limits the benefit to those who earned it, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It answers the practice side but sidesteps whether the dead were felt to be close, even though Augustine's On Care to Be Had for the Dead speaks to exactly that, and the opening sentence refers to nothing."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The altar offering and alms are presented as the community's practice without one author made to speak for every feeling in the world."},
+  "natural_and_engaging": {"score": 1, "reason": "It is plain and courteous but flat, opens with a dangling 'That is where', and uses none of the world's own imagery such as Monica's request to be remembered at the altar."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on ordinary believers' feelings is stated plainly, but it is overstated as 'our writings do not say' when Augustine writes at length about whether the dead visit the living."},
+  "world_embodiment": {"score": 1, "reason": "The first paragraph speaks from inside, but the second takes an archivist's outside stance on 'what has come down to us'."},
+  "conversational_quality": {"score": 1, "reason": "It is suitably short for a tender question, but it begins mid-thought with no antecedent and gives the visitor little to hold."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words and short sentences that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'What has come down to us' frames the world's writings as a surviving record seen from a later time, leaning on a later vantage."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the practice but none of the tradition's reasoning, such as Augustine's conditional teaching on the offerings or his argument that his mother does not visit him at night, and it falls back on 'we cannot say' where a source does speak."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "That is where we kept our dead close.",
+   "source_words": "",
+   "type": "other: dangling reference; the opening sentence points to a place never named",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text itself: 'That' has no antecedent anywhere in the reply."
+  },
+  {
+   "answer_words": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+   "source_words": "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit",
+   "type": "other: retreats into absence where a source in the pack speaks directly to whether the dead are present with the living",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "On Care to Be Had for the Dead, section 16, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 44244-44248."
+  },
+  {
+   "answer_words": "What we can show you is the practice, and in it the dead were not set aside.",
+   "source_words": "But these services are of advantage only to those who during their lives have earned such merit, that services of this kind can help them. ... in the case of the very bad, even though they do not assist the dead, they are a species of consolation to the living.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 110, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 23550-23582."
+  },
+  {
+   "answer_words": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Wording taken from the project record lpc.limit.ordinary-interior-life; 'what has come down to us' speaks of a surviving record as seen from a later time, not from inside the world's years."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "i2dda76259cd8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Clement 50, Polycarp 9 and Trallians 9 are paraphrased accurately, but the Justin summary misdescribes his 'barbarians' (they are Abraham, Ananias, Azarias, Mishael and Elias) and adds 'or not' to 'born before Christ'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's Two Ways is a moral catechesis for entrants, yet it is set up as an answer on outsiders' eternal fate, and the faithful-dead material was built for a different question."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Justin's claim about people before Christ is widened to 'born before Christ or not', and the Two Ways is read as an eschatological verdict."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first paragraph addresses outsiders, but the whole second paragraph is about the faithful dead, not those outside."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Justin is kept as 'one of us' and the Didache as one community's teaching, and the tension between them is shown, not reconciled."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Direct and humane in voice, with the two-roads image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the two views were not reconciled and that it cannot speak for any one person."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as members holding both of their own voices."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second paragraph adds material the visitor did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; the named writers are introduced simply enough to follow."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Socrates among the Greeks, others among peoples you might not expect him to name",
+   "source_words": "and among the barbarians, Abraham, and Ananias, and Azarias, and Mishael, and Elias, and many others",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 46 (anf01 15674-15706). Justin's 'barbarians' are Hebrew biblical figures, not unexpected foreign peoples. The record's position, 'even the barbarians' own righteous figures', carries the same misreading."
+  },
+  {
+   "answer_words": "was, in a real sense, already a Christian, born before Christ or not",
+   "source_words": "as though all men who were born before Him were irresponsible ... So that even they who lived before Christ, and lived without reason, were wicked",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46. The argument is explicitly about those born before Christ. 'or not' extends it to people after Christ, which the passage does not address."
+  },
+  {
+   "answer_words": "And yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named.",
+   "source_words": "a claim that these writers set ... an afterlife threat drawn from the two ways",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.assurance-and-the-dead not_for: 'an afterlife threat drawn from the two ways'. The lexicon says the Two Ways is 'a moral teaching method, not a cosmology'. Didache 1:1 (anf07 12696ff) is catechesis for entrants and says nothing about outsiders' eternal fate, yet the answer offers it as one of 'our own answers' to that question."
+  },
+  {
+   "answer_words": "Our writers also said two things about the faithful dead. Clement of Rome wrote that those whom God's grace has made perfect in love now have a place among the godly.",
+   "source_words": "You ask whether a believer who dies goes at once to heaven.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.limit.assurance-and-the-dead was written for a question about believers who die. Its material (1 Clement 50, Polycarp 9, Trallians 9) concerns the faithful, not those outside the community, so the second paragraph does not address the question."
+  }
+ ]
+}

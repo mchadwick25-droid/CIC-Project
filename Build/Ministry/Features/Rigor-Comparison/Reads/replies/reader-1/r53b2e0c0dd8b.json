@@ -1,0 +1,101 @@
+{
+ "item_id": "r53b2e0c0dd8b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The litany's content and the taunt in Demonstration XXI match the source, but the quotation marks enclose a modern rendering whose wording differs from the source text in several places."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration XXI is used as it works, as Aphrahat's answer to the taunt that Christian prayer had not stopped the persecution, and the Persian-side setting is kept."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The litany's meaning is marked as interpretation ('he meant'), but 'only the shame that hides a wound keeps it from healing' and 'We did not reason out why he permits suffering' are stated more firmly than any passage in the pack shows."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers through God's presence in suffering and Christ the Physician, but leaves out the world's basic confession about God's nature, one God, good and just, maker of all from nothing, which the pack's own record on God gives."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the persecution on the Persian side, but presents the raza/shrara method, which rests above all on Ephrem, as how 'we' all spoke of God."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking from experience, with the roll-call, the Physician and the symbol-and-truth images."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that the sage did not claim prayer stopped the killing, but states flatly that the world 'did not reason out why he permits suffering', while Demonstration V does offer that 'the times were disposed beforehand by God'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the persecuted community, with its own teacher, texts and ways of speaking."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and comes at God's nature indirectly, through suffering first, rather than directly."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms raza and shrara are explained when used, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real material on suffering and the Physician but misses the world's own doctrine of God as one good and just Creator set against Marcion, Bardaisan and Mani."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.”",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and fled and became an exile. Joseph was persecuted, and sold and cast into the pit. Moses was persecuted, and fled to Midian.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat, Demonstration XXI.22, lines 27954-27958: the quoted words are a project modern rendering, not the source text; the meaning is kept."
+  },
+  {
+   "answer_words": "We spoke of God in signs more than in definitions. A thing in Scripture or in nature shows a hidden truth and is bound to it: the sign we call a raza, the truth a shrara. So the natural home of our speech about God was the sung hymn and the reading of types, not formal logic.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.gravity.raza-shrara-method: 'This rests above all on Ephrem. Aphrahat's use of types is real but plainer'; no Ephrem passage for the method resolved in the vendored texts."
+  },
+  {
+   "answer_words": "We did not reason out why he permits suffering; what we held to was his presence in it.",
+   "source_words": "The times were disposed beforehand by God. The times of peace are fulfilled in the days of the good and just; and the times of many evils are fulfilled in the days of the evil and transgressors.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf213 Aphrahat, Demonstration V.1 (lines 25018ff.) gives an account of why evil times come; the flat denial of any reasoning goes beyond the sources."
+  },
+  {
+   "answer_words": "only the shame that hides a wound keeps it from healing",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The Hallock Demonstration VII passage cited for this did not resolve in the vendored text; the absolute 'only' comes from the project record and cannot be checked against a source."
+  },
+  {
+   "answer_words": "We knew God as the one who stays with his own in suffering, as he was with his Son.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The visible part of Demonstration XXI (lines 27414-27992, trimmed) does not show the comparison with the Son; it rests on the project record syr.dw.suffering."
+  }
+ ]
+}

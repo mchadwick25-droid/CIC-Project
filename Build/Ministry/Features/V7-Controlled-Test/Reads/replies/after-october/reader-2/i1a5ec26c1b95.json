@@ -1,0 +1,14 @@
+{
+ "item_id": "i1a5ec26c1b95",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "communities divided by teaching we called false",
+   "source_words": "If you want the hardest true thing about us, it is this: we never agreed on who should lead.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.what-we-never-settled text. The three cited records name the Corinth deposition and the unsettled question of leadership. None of them or their passages mentions communities split over false teaching. My filed error flagged 'sin after baptism' in the same list and missed this clause. It may well be true of the wider world (for example, Ignatius against false teachers), but nothing cited grounds it."
+  }
+ ]
+}

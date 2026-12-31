@@ -1,0 +1,15 @@
+source_file: anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874.txt
+assignments:
+- row_id: anchieta-jose-de_arte-de-grammatica-da-lingoa-mais-usada-na-costa-do-brasil-por-tup_platzmann1874--arte-de-grammatica-da-lingua-mais-usada-na-costa-do-brasil
+  work: Arte de grammatica da lingua mais usada na costa do Brasil (Platzmann's 1874 issue)
+  author: anchieta-jose-de
+  locus: the grammar from file line 576 (host line 564) to 'Laus Deo' at file line 4906 (host line 4894);
+    Platzmann's Prolegomena at file lines 332-573
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary in its own language: a Jesuit missionary''s grammar of Tupi, in Platzmann''s newly printed
+    1874 issue; a witness to how the mission worked in the Indians'' own language rather than to doctrine.
+    OCR good in the body; Tupi forms need the page image. Held ahead of S-82.'
+  language: por

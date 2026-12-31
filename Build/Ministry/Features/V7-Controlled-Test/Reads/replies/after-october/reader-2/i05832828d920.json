@@ -1,0 +1,33 @@
+{
+ "item_id": "i05832828d920",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "someone read aloud from the memoirs the apostles wrote down",
+   "source_words": "and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535) says only 'the memoirs of the apostles'. It does not say the apostles wrote them down themselves. Saying they did shortens the chain. The record's divergence_note warns against that: the chain is 'always at least one remove'. The wording comes from the record text of pahc.witness.how-we-know.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "We cannot tell you which memoirs were read in every household",
+   "source_words": "all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: the setting is shifted. Justin, First Apology 67 (anf01 lines 16490-16535) puts the reading at the assembly, where all 'gather together to one place'. Nothing cited speaks of reading in households, so the disclaimer suggests a household setting the source does not give.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "We cannot tell you that the chain from the apostles to us stayed unbroken everywhere, or that everyone among us heard the same texts read. Those writings were read aloud when we gathered.",
+   "source_words": "a claim that the direct chain to eyewitnesses stayed secure throughout this world's window",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: repetition. 'everyone among us heard the same texts read' repeats the sentence before it ('whether the same ones reached all of us'). 'Those writings were read aloud when we gathered' repeats the first paragraph's point about reading. The October second pass counted about 40 words beyond need. The not_for in pahc.witness.how-we-know is honored in one sentence; the paragraph spends three.",
+   "after_october_review": true
+  }
+ ]
+}

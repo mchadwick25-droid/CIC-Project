@@ -1,0 +1,141 @@
+{
+ "item_id": "rab7aa3b2d2b6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Dionysius passage is a faithful modern rendering of HE VII.22.7, not the vendored translation's words, and 'teachers' fathers beheaded' turns the one attested case, Leonides, into a plural."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The plague letter is about nursing the sick, and the same letter tells of being driven out and keeping the feast in 'field, desert, ship, inn, prison', so calling it 'the clearest case' of open life stretches its setting slightly."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The scriptures were read aloud to anyone who came' and 'public from the start' rest on a project record more than on any shown passage, though the line between fleeing and living hidden is well drawn."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly and the rest gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks Dionysius's words as a bishop praising his own flock and separates the literate few from the many."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking, with the plague witness as vivid concrete detail."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks 'most, not all', the bishop's bias, the lack of physical remains and the silence of those who could not read."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's memory of persecution and plague."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Five paragraphs run a little long for a yes-or-no question, with a long quotation only loosely tied to it."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and Celsus is introduced as a critic."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "One phrase, 'Little that we built, buried or carved has come down', speaks from a later vantage about what has survived."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives specific evidence (seizures, Leonides's death, fleeing bishops, the open reply to Celsus, plague nursing) and reasons from it instead of giving a generic denial."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Little that we built, buried or carved has come down",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the phrase judges what has survived down to the visitor's present, a vantage after the world's years (wording from record alx.limit.material-remains)."
+  },
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others, and drawing the sickness from their neighbors to themselves and willingly receiving their pains.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 41084-41090 (HE VII.22.7): the quoted words are the project's modern rendering, faithful in meaning but not the vendored text."
+  },
+  {
+   "answer_words": "teachers' fathers beheaded",
+   "source_words": "Among these was Leonides, who was called the father of Origen",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.1 (npnf201 lines 32388-32663): one teacher's father is attested; the plural comes from record alx.dw.empire."
+  },
+  {
+   "answer_words": "The plague years are the clearest case.",
+   "source_words": "And every place of affliction was to us a place of festival: field, desert, ship, inn, prison",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41084-41090 (HE VII.22.4): the same letter recalls being driven out and keeping the feast in scattered places; the nursing is open conduct, but the letter is not about where believers met."
+  },
+  {
+   "answer_words": "Dionysius described them in his festal letter",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: slip of detail. Record alx.quote.dionysius-plague reading card notes McGiffert 'doubts it was a regular festal letter'."
+  },
+  {
+   "answer_words": "The scriptures were read aloud to anyone who came",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only record alx.dw.record asserts it; no pack passage shows readings open to all comers, though public preaching is not in doubt."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "“Most of our people held nothing back in their overflowing love and kindness toward one another. They stayed close to each other, visited the sick without fear, and cared for them continually, serving them in Christ. And they died alongside them most joyfully. They took on others' suffering, drawing the sickness from their neighbors onto themselves, and willingly taking on their pain.”",
+   "upheld": false,
+   "reason": "It is a faithful modern rendering of HE VII.22.7, correctly attributed, with nothing added or lost; using a rendering in quotation marks is a tier 3 craft point."
+  },
+  {
+   "answer_words": "The plague years are the clearest case.",
+   "upheld": false,
+   "reason": "Nursing the sick across the city is open conduct and the reply already grants that danger came and went; the loose fit is a tier 3 point, not a distortion of the letter."
+  },
+  {
+   "answer_words": "Little that we built, buried or carved has come down",
+   "upheld": true,
+   "reason": "Saying what has come down from the world's buildings speaks from a later vantage about survival into the visitor's present, a measure 11 breach."
+  },
+  {
+   "answer_words": "teachers' fathers beheaded",
+   "upheld": false,
+   "reason": "The plural overstates the single attested case of Leonides, but in a list of three centuries of intermittent danger it does not mislead about the pattern; logged at tier 3."
+  },
+  {
+   "answer_words": "The scriptures were read aloud to anyone who came",
+   "upheld": false,
+   "reason": "The pack does not show it, but public reading and preaching, with catechumens present, is not false for this world; it is unsupported rather than misleading, so tier 3."
+  },
+  {
+   "answer_words": "Our own books were public from the start.",
+   "upheld": false,
+   "reason": "Origen's reply to Celsus was itself a published book and the claim is not false; unsupported in the pack's passages but not a tier 2 distortion."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+source_file: henis-tadeo-xavier_diario-historico-de-la-rebelion-y-guerra-de-los-pueblos-guaranis-1754-spa-gutenberg.txt
+assignments:
+- row_id: henis-tadeo-xavier_diario-historico-de-la-rebelion-y-guerra-de-los-pueblos-guaranis-1754-spa-gutenberg--diario-historico-de-la-guerra-guaranitica-de-1754
+  work: Diario historico de la rebelion y guerra de los pueblos Guaranis, del año de 1754, version castellana
+    (Henis; title block 1836, with Angelis's discourse of 1837)
+  author: henis-tadeo-xavier
+  locus: the diary, paragraphs 1-115 (file lines 257 to 3086), with Angelis's preliminary discourse (file
+    lines 27 to 250)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: A Jesuit missionary priest's own diary of the war against the Spanish-Portuguese troops in 1754,
+    in a Spanish version; a primary witness in Spanish from inside the Jesuit missions, ready to quote
+    once checked against a second witness (the Latin and Spanish text in the Madrid Coleccion general,
+    Imprenta Real de la Gazeta, 1770). The editor's discourse in front is a crown-side reading and must
+    not be taken as Henis's voice. The printed edition behind the transcription is not named in the text.
+    Held ahead of S-29.
+  language: spa

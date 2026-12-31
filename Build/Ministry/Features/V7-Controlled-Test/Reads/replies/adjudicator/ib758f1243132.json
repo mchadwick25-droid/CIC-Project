@@ -1,0 +1,81 @@
+{
+ "item_id": "ib758f1243132",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'He meant it as mockery' gives Pliny a motive no cited record supports, and 'He described it as common yet harmless' gives him a judgement that the record assigns to his informants."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Pliny's official report, gathered under interrogation and 'silent on the physical place', is recast as mockery and then used as evidence that the community was not hidden, which changes what the source is."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Its conclusion that the catacombs are later is supported, but it reaches 'not hidden underground' by an inference from Pliny that the source cannot bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'No' and gives the reason at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the governor's outsider view distinct from the community's own, and places the catacombs in a later world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Short, plain and spoken in a natural voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the catacombs and that Pliny did not see the meetings himself, but it presents the informants' 'common yet harmless' as Pliny's own view."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member throughout, using the world's own word ekklesia."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a simple factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with ekklesia explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He described it as common yet harmless.",
+   "source_words": "then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: wrong attribution of whose view. pahc.witness.outsider-view positions and tensions ('informants who called their own meal harmless'). The words are the informants' claim as Pliny recorded it, not his own judgement; he concluded he found 'nothing but a depraved and immoderate superstition'. The Pliny passage is unresolved. The project-authored record text contains the same slip ('He described it as common yet harmless'). The second reader's finding is upheld."
+  },
+  {
+   "answer_words": "He meant it as mockery.",
+   "source_words": "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what his own informants told him ... He wrote that he found nothing but a depraved and immoderate superstition.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view tensions, text and sources (Pliny Ep. 10.96, passage unresolved). No cited record describes the report as mockery; the record calls it an outsider's honest description from informants. His contempt ('depraved ... superstition') is not intent to mock, and the answer does not even quote that line. Both readers upheld at tier 1; confidence set at fairly sure because the record does show his scorn."
+  },
+  {
+   "answer_words": "It still shows we were visible enough to be mocked, not hidden underground.",
+   "source_words": "this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.limit.material-remains source locus (Pliny 10.96-97). A report obtained through informants and torture says nothing about where the community met and cannot show it was not hidden. Both readers upheld."
+  },
+  {
+   "answer_words": "We met in houses.",
+   "source_words": "Beyond that - an ordinary day, an ordinary meal, what our houses really looked like - none of that has come down to us.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.material-remains statement, why_sources_cannot_answer and nearest_material (pahc.core.house-church). The limit record itself speaks of 'our houses' and points to the world's house-church core record; its caution is about what the houses looked like and what archaeology can show, and the failed oikos candidate concerns the household as a forming pattern, not whether gatherings met in houses. The statement is unmarked but not misleading in scope. Both readers' tier 2 is downgraded to tier 3."
+  }
+ ]
+}

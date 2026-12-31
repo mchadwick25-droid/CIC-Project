@@ -1,0 +1,30 @@
+{
+ "item_id": "idc10ad9d5e9b",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The road we have just walked with you is the road our literate sources describe - the school's road, the teachers' road. It reached the few who could read and argue.",
+   "source_words": "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension manifestations put baptism in the whole-community channel, not in the school's. Origen, Contra Celsum III.51 (anf04 lines 44833-44868) describes how 'The Christians' test and admit everyone 'who wish to become their hearers', which is the church's ordinary entry process and not a school for a literate few. Contra Celsum I.9 (anf04 lines 36325-36595) contrasts 'only a very few individuals' who study with 'the great multitude of believers' who are reformed through faith. The answer wrongly makes the catechumenate and baptism the school's road for the few."
+  },
+  {
+   "answer_words": "Clement's book called the Paedagogus - the Instructor - was written for the already baptized, not for those still preparing.",
+   "source_words": "It is, however, one and the self-same word which rescues man from the custom of this world in which he has been reared, and trains him up in the one salvation of faith in God.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Paed. I.1 (anf02 lines 18661-18731) speaks to people being drawn out of pagan custom, which fits converts as well as the baptized. Paed. I.6 addresses the baptized. alx.term.katechesis states the post-baptismal reading flatly, but the outside referee notes that the work's audience is debated (Marrou, SC 70), so it should be put as 'most likely'."
+  },
+  {
+   "answer_words": "or for the villages up the river where Coptic was spoken",
+   "source_words": "The school side is well attested. The community side is thinly attested.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension description. No cited record or passage mentions Coptic or the villages of the river valley. The detail is historically plausible but has no ground in the cited material."
+  }
+ ]
+}

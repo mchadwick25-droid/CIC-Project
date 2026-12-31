@@ -1,0 +1,28 @@
+source_file: semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655.txt
+assignments:
+- row_id: semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655--history-of-china-stele
+  work: The History of that Great and Renowned Monarchy of China (London, 1655, English)
+  author: semedo-alvaro
+  locus: Part I, chapter 31, on the ancient stone found near Siganfu and its inscription (file line 9473
+    to 10150, host lines 9462-10139)
+  atlas_ids:
+  - china-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The English translation of Semedo's Jesuit account of the finding of the stone, by an unnamed
+    translator; the English is the translator's, not Semedo's own words, so it is a second witness beside
+    the Spanish of 1642. The OCR is fair to poor and quotes need the page image.
+  language: eng
+- row_id: semedo-alvaro_history-of-the-great-and-renowned-monarchy-of-china_london1655--history-of-china-church-of-the-east
+  work: The History of that Great and Renowned Monarchy of China (London, 1655, English)
+  author: semedo-alvaro
+  locus: 'Part I, chapter 31: the stone''s Syriac letters and the inscription (file line 9724 to 10150,
+    host lines 9713-10139)'
+  atlas_ids:
+  - the-church-of-the-east-on-the-silk-road
+  role: context
+  confidence: needs-ruling
+  note: A seventeenth-century Jesuit reading of the Church of the East's Tang-dynasty stone, in an English
+    translation; context for how the monument was first understood. The OCR is fair to poor and quotes
+    need the page image.
+  language: eng

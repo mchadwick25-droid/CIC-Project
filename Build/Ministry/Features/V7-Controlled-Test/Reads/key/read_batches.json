@@ -1,0 +1,968 @@
+{
+ "reader-1": [
+  {
+   "batch": "reader-1-01",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i31017f905126",
+    "ibd3b1d4118e7",
+    "i9531c0ff1703",
+    "i6225e8b1c245",
+    "id3a1e987a2c3",
+    "i8ca39acc9632"
+   ]
+  },
+  {
+   "batch": "reader-1-02",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "ibd95bd870347",
+    "i13fbfce5cbe8",
+    "i72fe50e909be",
+    "i8778b32a599b",
+    "i1ff5fb829937",
+    "id33d1590b993"
+   ]
+  },
+  {
+   "batch": "reader-1-03",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i992cee6b21db",
+    "i0d0772cad8a7",
+    "i2e6acb2d9d37",
+    "ic252a17e4c89",
+    "i54d5ba1a073b",
+    "i7f7a18685bff"
+   ]
+  },
+  {
+   "batch": "reader-1-04",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i31ae304e3ef9",
+    "i2bb42fb8b32a",
+    "i91c75019f5cf",
+    "id62f17428a1b",
+    "i52376208704c",
+    "i9c7cd46597a1"
+   ]
+  },
+  {
+   "batch": "reader-1-05",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i000935433763",
+    "i49487b7e23cf",
+    "i21d34b174c38",
+    "i1425b1c0e1be",
+    "i29f4e31c532b",
+    "if2df563a1c8a"
+   ]
+  },
+  {
+   "batch": "reader-1-06",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i3e9eaf659896",
+    "i422e721cb4d9",
+    "i6f592b88fefa",
+    "i74113de0c070",
+    "i9cf960cbdf68",
+    "idc457e95adad"
+   ]
+  },
+  {
+   "batch": "reader-1-07",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ide8a0ee659a0",
+    "ib49082f1f7a9",
+    "i3fd486a7f2e8",
+    "i8298da9a1603",
+    "if229b8376a3d",
+    "i43ec08125da8"
+   ]
+  },
+  {
+   "batch": "reader-1-08",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i5d3fdf1636ec",
+    "if7ebdda5fe4d",
+    "i5c040d6fd1e8",
+    "ic1d86ad83e22",
+    "i75e66b4494c8",
+    "ifcd27f0756af"
+   ]
+  },
+  {
+   "batch": "reader-1-09",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "if004ef80d448",
+    "i539438373872",
+    "ief8f3d78e9dc",
+    "i649d51c4f16f",
+    "iecc7055ad3f1",
+    "ieff2d6b2bc37"
+   ]
+  },
+  {
+   "batch": "reader-1-10",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ib5404253d665",
+    "i31aee82ac2b4",
+    "i7a0e0c418777",
+    "i83097dca0f71",
+    "idbbc4d17d588",
+    "ia7754fb2d074"
+   ]
+  },
+  {
+   "batch": "reader-1-11",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ifc5c30905b9f",
+    "i151a223d3f77",
+    "i1604548fa06d",
+    "ibb6dba4f7e0f",
+    "i61c185f32b20",
+    "i3145aa48cfa5"
+   ]
+  },
+  {
+   "batch": "reader-1-12",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i951052634143",
+    "i5c46af1dd778",
+    "i5cb64bcc1df1",
+    "i16a231d745a2",
+    "idd9b4c9511c9",
+    "ib7d1711173e9"
+   ]
+  },
+  {
+   "batch": "reader-1-13",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i42de7f2b6267",
+    "i43189a8494dd",
+    "ic2b5af4eae40",
+    "ied197468bc80",
+    "ic2a98488732e",
+    "i998bb4a616b7"
+   ]
+  },
+  {
+   "batch": "reader-1-14",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "idc755fca36d8",
+    "i27b2cea1ccd7",
+    "idc10ad9d5e9b",
+    "if4b6c4919627",
+    "ie1f6bafb91c1",
+    "ic85ad12c9152"
+   ]
+  },
+  {
+   "batch": "reader-1-15",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i77e1ceb588e9",
+    "i37d75a750619",
+    "ic07caf9cb194",
+    "ia58a3f11cc11",
+    "i47763825f199",
+    "i4c96b9abb28c"
+   ]
+  },
+  {
+   "batch": "reader-1-16",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i05d7b09a833c",
+    "i1a5ec26c1b95",
+    "ib7201f34af24",
+    "i0935280cfead",
+    "i04d19d219418",
+    "i6ef2b430fbf6"
+   ]
+  },
+  {
+   "batch": "reader-1-17",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i9701d1c20445",
+    "i923879ec7332",
+    "i49c2d26ee6ef",
+    "iaae0209af8fa",
+    "i5f6d70e9e61b",
+    "ibbb274da833a"
+   ]
+  },
+  {
+   "batch": "reader-1-18",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i6d0b438b0879",
+    "i0d5759b992f0",
+    "i04a2d7c5b364",
+    "i1dcd18034174",
+    "if0ac0d74f97c",
+    "i1125ec4d1946"
+   ]
+  },
+  {
+   "batch": "reader-1-19",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ic34a79cffbd1",
+    "if63cbdbaec23",
+    "i22909a61733c",
+    "i6aa2d878a4d0",
+    "i0bebf8e77b74",
+    "if4d477dba20c"
+   ]
+  },
+  {
+   "batch": "reader-1-20",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i015b39f6b197",
+    "i07c184a8be3e",
+    "i3d6bda548269",
+    "icfcb5cf1438b",
+    "ib69efe4e1312",
+    "ia0ad847b96cd"
+   ]
+  },
+  {
+   "batch": "reader-1-21",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i71e6c1c490a2",
+    "ifc54aacfd757",
+    "i06aaf3c44407",
+    "i7b4e5a7111f2",
+    "icb04b7e3ed05",
+    "i361020eeadf1"
+   ]
+  },
+  {
+   "batch": "reader-1-22",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ib70a7ea624ac",
+    "i10859cf07408",
+    "i60e4267d238c",
+    "i5b8eabf749c9",
+    "i6f3b953498da",
+    "i951d89b23e2b"
+   ]
+  },
+  {
+   "batch": "reader-1-23",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i7368e171d0af",
+    "i4f792ca74b00",
+    "i03218de27bc4",
+    "ie4fee8bf3e8c",
+    "i05832828d920",
+    "i22b4d184a647"
+   ]
+  },
+  {
+   "batch": "reader-1-24",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i37fd82c91328",
+    "i7a8227b4f357",
+    "i78e2c2abfd24",
+    "i6946d5d55a32",
+    "i1600e68b02e4",
+    "i786bf063e8d4"
+   ]
+  },
+  {
+   "batch": "reader-1-25",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "icca74565efd5",
+    "i7ca82a3fb6a7",
+    "i39b0420d5c29",
+    "i81457893e030",
+    "i6205fc9c5a0d",
+    "i3b92438a55ed"
+   ]
+  },
+  {
+   "batch": "reader-1-26",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i7306ed16afc3",
+    "if225a21eb519",
+    "ica5ff0403c54",
+    "i1282c9885f19",
+    "i9d90b6151a71",
+    "ibfedad6284e2"
+   ]
+  },
+  {
+   "batch": "reader-1-27",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "iba819a9c1e70",
+    "i824183f307a9",
+    "i8216766a4fce",
+    "ifdd73abd44c4",
+    "i0c6b411be0be",
+    "i29d7201d99d2"
+   ]
+  },
+  {
+   "batch": "reader-1-28",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "if3738d900e7a",
+    "i8556f7facbcd",
+    "i1dca7e2aa63e",
+    "i394cb3ab9f77",
+    "i881c0f064a84",
+    "i0615c415bc1d"
+   ]
+  },
+  {
+   "batch": "reader-1-29",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ib34053eeffea",
+    "id9554fb5060b",
+    "ie76ee4ea1964",
+    "i96afe7f7e0ce",
+    "i2af474494d9e",
+    "i42155d45efdb"
+   ]
+  },
+  {
+   "batch": "reader-1-30",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ib0d0e29d4f5c",
+    "if0462d98f731",
+    "ibdc7fd2a9ff0",
+    "i0c7211b768be",
+    "ib2140085cd65",
+    "i3e934ba69437"
+   ]
+  },
+  {
+   "batch": "reader-1-31",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i3075f7227768",
+    "i9bb551289c2a",
+    "i316112c692b2",
+    "i71a7d2305224",
+    "i3a753a26ec5c",
+    "iae7c53408acd"
+   ]
+  },
+  {
+   "batch": "reader-1-32",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i18172b62a0f4",
+    "if76d82c9e5e0",
+    "ife5454be5728",
+    "ib758f1243132",
+    "i6dbea019c3fa",
+    "ic071ffe1e967"
+   ]
+  },
+  {
+   "batch": "reader-1-33",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i2e7027b4f421",
+    "ifeaed476968b",
+    "ie31bd2d9cea6",
+    "i4204da27ff74",
+    "i453bf3bde933",
+    "icce166b02939"
+   ]
+  },
+  {
+   "batch": "reader-1-34",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i55f37d07b064",
+    "ic615c2830ab3",
+    "i5babf6d9e4af",
+    "icaa772a2b0ad",
+    "i4d884a2cd453",
+    "ie68b00db05f8"
+   ]
+  },
+  {
+   "batch": "reader-1-35",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i42cc48f0479d",
+    "i827f065584d3",
+    "ife4eb5652875",
+    "i2f8f198a68df",
+    "iec7e41bdd8a4",
+    "iefe8ddf7302d"
+   ]
+  },
+  {
+   "batch": "reader-1-36",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ia90fdd8583e6",
+    "idef3de0a319a",
+    "i2ec741de0731",
+    "i92014c313e85",
+    "i989e318a0d0e",
+    "i4eab3018a771"
+   ]
+  },
+  {
+   "batch": "reader-1-37",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ia8343e1f6b1a",
+    "ibe615090267e",
+    "ieaabbfe4607d",
+    "i2dda76259cd8",
+    "i4e7b06f412ec",
+    "i09f2e0c8341b"
+   ]
+  }
+ ],
+ "reader-2": [
+  {
+   "batch": "reader-2-01",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i9701d1c20445",
+    "i1ff5fb829937",
+    "i43ec08125da8",
+    "i6f592b88fefa",
+    "i04a2d7c5b364",
+    "i13fbfce5cbe8"
+   ]
+  },
+  {
+   "batch": "reader-2-02",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i0d0772cad8a7",
+    "i422e721cb4d9",
+    "if4b6c4919627",
+    "iae7c53408acd",
+    "ia58a3f11cc11",
+    "i27b2cea1ccd7"
+   ]
+  },
+  {
+   "batch": "reader-2-03",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i824183f307a9",
+    "i72fe50e909be",
+    "idbbc4d17d588",
+    "i55f37d07b064",
+    "ic2b5af4eae40",
+    "i6225e8b1c245"
+   ]
+  },
+  {
+   "batch": "reader-2-04",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i1425b1c0e1be",
+    "iec7e41bdd8a4",
+    "ifcd27f0756af",
+    "i786bf063e8d4",
+    "i2bb42fb8b32a",
+    "i77e1ceb588e9"
+   ]
+  },
+  {
+   "batch": "reader-2-05",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "i9c7cd46597a1",
+    "i05d7b09a833c",
+    "ieff2d6b2bc37",
+    "ifdd73abd44c4",
+    "i951d89b23e2b",
+    "i29f4e31c532b"
+   ]
+  },
+  {
+   "batch": "reader-2-06",
+   "round": 1,
+   "effort": "max",
+   "items": [
+    "ic252a17e4c89",
+    "id3a1e987a2c3",
+    "if63cbdbaec23",
+    "i81457893e030",
+    "i49c2d26ee6ef",
+    "i5c040d6fd1e8"
+   ]
+  },
+  {
+   "batch": "reader-2-07",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ife5454be5728",
+    "iecc7055ad3f1",
+    "if0462d98f731",
+    "i4d884a2cd453",
+    "i1282c9885f19",
+    "i1604548fa06d"
+   ]
+  },
+  {
+   "batch": "reader-2-08",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i5c46af1dd778",
+    "i3fd486a7f2e8",
+    "i61c185f32b20",
+    "i3e934ba69437",
+    "ied197468bc80",
+    "i8556f7facbcd"
+   ]
+  },
+  {
+   "batch": "reader-2-09",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "iba819a9c1e70",
+    "i42cc48f0479d",
+    "i3145aa48cfa5",
+    "i18172b62a0f4",
+    "ie31bd2d9cea6",
+    "i951052634143"
+   ]
+  },
+  {
+   "batch": "reader-2-10",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i07c184a8be3e",
+    "i998bb4a616b7",
+    "i5d3fdf1636ec",
+    "ic615c2830ab3",
+    "i75e66b4494c8",
+    "i394cb3ab9f77"
+   ]
+  },
+  {
+   "batch": "reader-2-11",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ieaabbfe4607d",
+    "i06aaf3c44407",
+    "i03218de27bc4",
+    "if2df563a1c8a",
+    "i96afe7f7e0ce",
+    "i21d34b174c38"
+   ]
+  },
+  {
+   "batch": "reader-2-12",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i71e6c1c490a2",
+    "i3b92438a55ed",
+    "i3e9eaf659896",
+    "i2e6acb2d9d37",
+    "i09f2e0c8341b",
+    "idc10ad9d5e9b"
+   ]
+  },
+  {
+   "batch": "reader-2-13",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "icca74565efd5",
+    "i7a0e0c418777",
+    "ife4eb5652875",
+    "ibfedad6284e2",
+    "i22909a61733c",
+    "i47763825f199"
+   ]
+  },
+  {
+   "batch": "reader-2-14",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ide8a0ee659a0",
+    "if4d477dba20c",
+    "i05832828d920",
+    "i4eab3018a771",
+    "i8778b32a599b",
+    "i2ec741de0731"
+   ]
+  },
+  {
+   "batch": "reader-2-15",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i42de7f2b6267",
+    "i7306ed16afc3",
+    "if225a21eb519",
+    "ib0d0e29d4f5c",
+    "if76d82c9e5e0",
+    "i31ae304e3ef9"
+   ]
+  },
+  {
+   "batch": "reader-2-16",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i4c96b9abb28c",
+    "i04d19d219418",
+    "if7ebdda5fe4d",
+    "i16a231d745a2",
+    "i74113de0c070",
+    "ia8343e1f6b1a"
+   ]
+  },
+  {
+   "batch": "reader-2-17",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ib69efe4e1312",
+    "i0615c415bc1d",
+    "i2f8f198a68df",
+    "i000935433763",
+    "i22b4d184a647",
+    "i0d5759b992f0"
+   ]
+  },
+  {
+   "batch": "reader-2-18",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ic34a79cffbd1",
+    "i1125ec4d1946",
+    "i6f3b953498da",
+    "ib7d1711173e9",
+    "ic85ad12c9152",
+    "ica5ff0403c54"
+   ]
+  },
+  {
+   "batch": "reader-2-19",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i6205fc9c5a0d",
+    "id9554fb5060b",
+    "iefe8ddf7302d",
+    "i6ef2b430fbf6",
+    "ib7201f34af24",
+    "i7a8227b4f357"
+   ]
+  },
+  {
+   "batch": "reader-2-20",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i7f7a18685bff",
+    "i0935280cfead",
+    "i9bb551289c2a",
+    "ia7754fb2d074",
+    "i9d90b6151a71",
+    "ief8f3d78e9dc"
+   ]
+  },
+  {
+   "batch": "reader-2-21",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "idd9b4c9511c9",
+    "i5cb64bcc1df1",
+    "i54d5ba1a073b",
+    "i49487b7e23cf",
+    "ib5404253d665",
+    "if3738d900e7a"
+   ]
+  },
+  {
+   "batch": "reader-2-22",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i92014c313e85",
+    "ib49082f1f7a9",
+    "ibdc7fd2a9ff0",
+    "i10859cf07408",
+    "ibd3b1d4118e7",
+    "i31017f905126"
+   ]
+  },
+  {
+   "batch": "reader-2-23",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i2af474494d9e",
+    "i6d0b438b0879",
+    "i649d51c4f16f",
+    "ic2a98488732e",
+    "ibe615090267e",
+    "i1dcd18034174"
+   ]
+  },
+  {
+   "batch": "reader-2-24",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i71a7d2305224",
+    "i9531c0ff1703",
+    "ifc54aacfd757",
+    "i3d6bda548269",
+    "icb04b7e3ed05",
+    "i4204da27ff74"
+   ]
+  },
+  {
+   "batch": "reader-2-25",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i37fd82c91328",
+    "i7ca82a3fb6a7",
+    "ibd95bd870347",
+    "ic071ffe1e967",
+    "i60e4267d238c",
+    "i1a5ec26c1b95"
+   ]
+  },
+  {
+   "batch": "reader-2-26",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i91c75019f5cf",
+    "ia90fdd8583e6",
+    "i6aa2d878a4d0",
+    "i4f792ca74b00",
+    "ia0ad847b96cd",
+    "ic1d86ad83e22"
+   ]
+  },
+  {
+   "batch": "reader-2-27",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ifc5c30905b9f",
+    "i827f065584d3",
+    "i453bf3bde933",
+    "i3075f7227768",
+    "i316112c692b2",
+    "i0c7211b768be"
+   ]
+  },
+  {
+   "batch": "reader-2-28",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i78e2c2abfd24",
+    "icce166b02939",
+    "if229b8376a3d",
+    "i539438373872",
+    "i0bebf8e77b74",
+    "i5b8eabf749c9"
+   ]
+  },
+  {
+   "batch": "reader-2-29",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ib70a7ea624ac",
+    "i992cee6b21db",
+    "i4e7b06f412ec",
+    "i5babf6d9e4af",
+    "idc457e95adad",
+    "i1dca7e2aa63e"
+   ]
+  },
+  {
+   "batch": "reader-2-30",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i923879ec7332",
+    "i6dbea019c3fa",
+    "i361020eeadf1",
+    "i0c6b411be0be",
+    "if004ef80d448",
+    "i1600e68b02e4"
+   ]
+  },
+  {
+   "batch": "reader-2-31",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ie76ee4ea1964",
+    "i8298da9a1603",
+    "i39b0420d5c29",
+    "i2e7027b4f421",
+    "icfcb5cf1438b",
+    "id62f17428a1b"
+   ]
+  },
+  {
+   "batch": "reader-2-32",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ib2140085cd65",
+    "id33d1590b993",
+    "idef3de0a319a",
+    "i6946d5d55a32",
+    "ib758f1243132",
+    "i151a223d3f77"
+   ]
+  },
+  {
+   "batch": "reader-2-33",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i29d7201d99d2",
+    "ifeaed476968b",
+    "i989e318a0d0e",
+    "iaae0209af8fa",
+    "i31aee82ac2b4",
+    "icaa772a2b0ad"
+   ]
+  },
+  {
+   "batch": "reader-2-34",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "ic07caf9cb194",
+    "ibb6dba4f7e0f",
+    "i83097dca0f71",
+    "i52376208704c",
+    "i37d75a750619",
+    "ibbb274da833a"
+   ]
+  },
+  {
+   "batch": "reader-2-35",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "i881c0f064a84",
+    "i42155d45efdb",
+    "i9cf960cbdf68",
+    "ie4fee8bf3e8c",
+    "i8216766a4fce",
+    "i43189a8494dd"
+   ]
+  },
+  {
+   "batch": "reader-2-36",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "if0ac0d74f97c",
+    "i3a753a26ec5c",
+    "i5f6d70e9e61b",
+    "i8ca39acc9632",
+    "ie68b00db05f8",
+    "ie1f6bafb91c1"
+   ]
+  },
+  {
+   "batch": "reader-2-37",
+   "round": 2,
+   "effort": "high",
+   "items": [
+    "idc755fca36d8",
+    "i2dda76259cd8",
+    "ib34053eeffea",
+    "i015b39f6b197",
+    "i7b4e5a7111f2",
+    "i7368e171d0af"
+   ]
+  }
+ ]
+}

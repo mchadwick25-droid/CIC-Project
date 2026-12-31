@@ -1,0 +1,1531 @@
+{
+ "pass_code": "WE",
+ "pass_type": "full",
+ "date": "2026-12-10",
+ "region": "Western, Southern and Northern Europe",
+ "era": 10,
+ "network_note": "archive.org, vatican.va and api.parliament.uk were refused by the session proxy; no online text was opened; every V is a Library file",
+ "candidates": [
+  {
+   "id": "WE-01",
+   "title": "The European Pentecostal churches, 1906 to c. 2010",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Scandinavia, Britain and Ireland, Germany, the Netherlands, Switzerland, Italy, France",
+   "countries": [
+    "Norway",
+    "Sweden",
+    "Denmark",
+    "Finland",
+    "United Kingdom",
+    "Ireland",
+    "Germany",
+    "Netherlands",
+    "Switzerland",
+    "Italy",
+    "France"
+   ],
+   "river": "Global Revival & Pentecostal",
+   "rows_overlapping": [
+    "azusa-street-and-early-pentecostalism",
+    "global-south-pentecostal-christianity",
+    "charismatic-renewal-and-the-jesus-movement",
+    "african-diaspora-and-reverse-mission-churches-in"
+   ],
+   "evidence": [
+    {
+     "item": "T. B. Barratt, In the Days of the Latter Rain (London, 1909), cic/texts/barratt_in-the-days-of-the-latter-rain_1909.txt, lines 5664-5740, 7440-7446, 6892-6893",
+     "state": "V"
+    },
+    {
+     "item": "Confidence (Sunderland, ed. A. A. Boddy, 1908-1926)",
+     "state": "S"
+    },
+    {
+     "item": "Evangelii Harold (Stockholm, from 1916); the Berlin Declaration (1909); Elim Evangel; Apostolic Church papers",
+     "state": "S"
+    },
+    {
+     "item": "Kay and Dyer (eds.), European Pentecostalism (Brill, 2011); Hollenweger, The Pentecostals (1972); Bundy, Visions of Apostolic Mission (2009); Wakefield, Alexander Boddy (2007)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "barratt_in-the-days-of-the-latter-rain_1909.txt"
+   ],
+   "library_lacks": [
+    "Confidence",
+    "a Swedish, Norwegian or German Pentecostal paper",
+    "the Berlin Declaration 1909",
+    "Elim and Apostolic Church papers",
+    "every study"
+   ],
+   "reach": "inside reach to 1930; cite and link after",
+   "earlier_ruling": null,
+   "recommendation": "Enter as a tradition, Tier 2, on Barratt; Tier 1 once Confidence and one Swedish or German own text are held",
+   "question": {
+    "text": "How should Europe's Pentecostal churches come onto the tree?",
+    "options": [
+     "(a) One row, 1906 to c. 2010",
+     "(b) Widen the Azusa row to Europe",
+     "(c) Hold for a second own text"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-02",
+   "title": "The Protestant churches in East Germany, 1945 to 1991 (with Leipzig, 9 October 1989)",
+   "kind": "tradition",
+   "span": "1945-1991",
+   "region": "the Soviet zone and the German Democratic Republic",
+   "countries": [
+    "Germany"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-confessing-church",
+    "the-mainline-century-liberal-and-neo-orthodox",
+    "persecuted-church-worlds-of-the-communist-era-in",
+    "the-ecumenical-movement-and-the-wcc"
+   ],
+   "evidence": [
+    {
+     "item": "Federation of Evangelical Churches in the GDR, order of 1969; Eisenach synod 1971; meeting of 6 March 1978; Leipzig peace prayers and 9 October 1989",
+     "state": "S"
+    },
+    {
+     "item": "Goeckel, The Lutheran Church and the East German State (Cornell, 1990); Besier, Der SED-Staat und die Kirche (1993-95); Pollack, Kirche in der Organisationsgesellschaft (1994)",
+     "state": "S"
+    },
+    {
+     "item": "Stockholm 1925 report, German speakers (background before 1933), cic/texts/life-and-work_stockholm-conference-1925-official-report_bell1926.txt line 32448 on",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "nothing after 1930 for Germany"
+   ],
+   "library_lacks": [
+    "every own text and study named"
+   ],
+   "reach": "cite and link only (R4)",
+   "earlier_ruling": "Global Sweep V1.0 (2026-11-09), section 6 and Not swept: left to the North Europe sweep; no ruling",
+   "recommendation": "Name now; enter once one German own text and one study are opened; tell Leipzig 1989 as its story",
+   "question": {
+    "text": "What shape?",
+    "options": [
+     "(a) One row for the East German churches, 1945-1991",
+     "(b) One row for German Protestantism after 1945, east and west",
+     "(c) A gap story only (Leipzig, 1989)"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-03",
+   "title": "Catholic Ireland in the twentieth century",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Ireland, north and south",
+   "countries": [
+    "Ireland",
+    "United Kingdom"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "catholic-church-long-nineteenth-century",
+    "the-post-vatican-ii-parish-world"
+   ],
+   "evidence": [
+    {
+     "item": "Legion of Mary Handbook; Irish Ecclesiastical Record; 1937 Constitution art. 44; Ferns (2005), Ryan (2009), Murphy (2009) reports",
+     "state": "S"
+    },
+    {
+     "item": "Whyte, Church and State in Modern Ireland 1923-1979 (1980); Fuller, Irish Catholicism since 1950 (2002); Hogan, The Irish Missionary Movement (1990)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "nothing for Ireland after 1906"
+   ],
+   "library_lacks": [
+    "all named sources"
+   ],
+   "reach": "inside reach to 1930 (the Record, the Directory); state reports: terms to check; rest cite and link",
+   "earlier_ruling": "Eras 7-9 sweep S-14 (2026-12-04), option (b): Catholic Ireland rows",
+   "recommendation": "Enter as the era 10 row of the Irish Catholic line; source first",
+   "question": {
+    "text": "How should Ireland be told in era 10?",
+    "options": [
+     "(a) One era 10 row, Catholic Ireland",
+     "(b) Wait until the S-14 rows are built",
+     "(c) No row; two stories (WE-23, WE-24)"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-04",
+   "title": "Catholic Spain: the Republic, the civil war, Franco and the transition, 1931 to 1978",
+   "kind": "tradition",
+   "span": "1931-1978",
+   "region": "Spain",
+   "countries": [
+    "Spain"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-catholic-church-pius-x-to-the-council"
+   ],
+   "evidence": [
+    {
+     "item": "Joint letter of the Spanish bishops, 1 July 1937; Dilectissima Nobis (1933); Concordat of 1953; Joint Assembly 1971",
+     "state": "S"
+    },
+    {
+     "item": "Montero Moreno (1961); Lannon (OUP, 1987); Callahan (CUA, 2000); Raguer (2001)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "nothing for Spain after 1906"
+   ],
+   "library_lacks": [
+    "all named sources"
+   ],
+   "reach": "cite and link (R1, R4)",
+   "earlier_ruling": "Eras 7-9 sweep S-99: Catholic Spain and Portugal at home, 1650-1906, held; the want on the wants list",
+   "recommendation": "Name now; enter once the 1937 letter and one study are opened; a voice from the other side is required",
+   "question": {
+    "text": "Which shape?",
+    "options": [
+     "(a) Name now, enter when sourced, as its own row",
+     "(b) Join to the S-99 hold as one line across eras 8 to 10",
+     "(c) A story inside the Pius X row only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-05",
+   "title": "Catholic Action and the Young Christian Workers",
+   "kind": "tradition (movement) or named line",
+   "span": "c.1905-1960s",
+   "region": "Italy, Belgium, France, Germany, Spain",
+   "countries": [
+    "Italy",
+    "Belgium",
+    "France",
+    "Germany",
+    "Spain"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-catholic-church-pius-x-to-the-council",
+    "catholic-lay-renewal-worlds-catholic-worker-foco",
+    "the-liturgical-movement",
+    "latin-american-base-communities"
+   ],
+   "evidence": [
+    {
+     "item": "Acta Apostolicae Sedis 20 (1928), cic/texts/acta-apostolicae-sedis_v20-lat_1928.txt lines 17550-17636 (letter to Cardinal Van Roey, 15 August), 22453-22513, 15486-15529",
+     "state": "V"
+    },
+    {
+     "item": "Cardijn's writings; the JOC manual of 1925",
+     "state": "S"
+    },
+    {
+     "item": "Horn, Western European Liberation Theology: The First Wave (OUP, 2008)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "acta-apostolicae-sedis_v2-lat_1910.txt",
+    "acta-apostolicae-sedis_v18-lat_1926.txt",
+    "acta-apostolicae-sedis_v20-lat_1928.txt"
+   ],
+   "library_lacks": [
+    "Acta of 1905, 1922, 1931",
+    "Cardijn and JOC prints",
+    "Horn"
+   ],
+   "reach": "inside reach to 1930; cite and link after",
+   "earlier_ruling": "V2.0 section 1B: new ecclesial movements kept as lines; Catholic Action not tested",
+   "recommendation": "Named line in the Pius X row now, on the held letters; decide on a row once Cardijn is read",
+   "question": {
+    "text": "Where does it sit?",
+    "options": [
+     "(a) A named line in the Pius X row",
+     "(b) Its own row as a movement",
+     "(c) A fifth name in the Catholic Lay Renewal row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-06",
+   "title": "The Nordic folk churches in the twentieth century",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "the Nordic countries",
+   "countries": [
+    "Sweden",
+    "Norway",
+    "Denmark",
+    "Finland",
+    "Iceland"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "laestadianism-and-the-nordic-revivals",
+    "the-haugean-awakening",
+    "the-ecumenical-movement-and-the-wcc"
+   ],
+   "evidence": [
+    {
+     "item": "Stockholm Conference 1925 report, lines 268, 314, 1130, 32448",
+     "state": "V"
+    },
+    {
+     "item": "Bell, Documents on Christian Unity 1920-24, contents line 635 (Reply of the Bishops of the Church of Sweden)",
+     "state": "V"
+    },
+    {
+     "item": "Barratt 1909 (Norway)",
+     "state": "V"
+    },
+    {
+     "item": "Kirkens Grunn (1942); Danish bishops' letter 1943; Soderblom, Hallesby, Aulen 1930; Sundkler (1968); Hassing (2014)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "life-and-work_stockholm-conference-1925-official-report_bell1926.txt",
+    "bell_documents-on-christian-unity-1920-24_1924.txt",
+    "barratt_in-the-days-of-the-latter-rain_1909.txt",
+    "yelverton_mass-in-sweden-lat-swe-eng_yelverton1920.txt"
+   ],
+   "library_lacks": [
+    "any Nordic own-voice text of era 10 in a Nordic language"
+   ],
+   "reach": "inside reach to 1930; cite and link after",
+   "earlier_ruling": "Eras 7-9 sweep S-19: hold until one Nordic own-voice text is vendored",
+   "recommendation": "Hold with S-19 and rule the two together",
+   "question": {
+    "text": "How to proceed?",
+    "options": [
+     "(a) Hold with S-19",
+     "(b) Enter an era 10 row now on the Stockholm report",
+     "(c) No row; Norway 1942 as a gap story only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-07",
+   "title": "The Church of Scotland, 1906 to the union of 1929 and after",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Scotland",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "ecumenical-community-worlds-taize-and-iona"
+   ],
+   "evidence": [
+    {
+     "item": "Bell, Documents 1920-24: the Church of Scotland Act 1921, contents line 615, text from line 9275",
+     "state": "V"
+    },
+    {
+     "item": "Basis and Plan of Union (1929); Buchan and Smith, The Kirk in Scotland 1560-1929 (1930)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "bell_documents-on-christian-unity-1920-24_1924.txt"
+   ],
+   "library_lacks": [
+    "1929 union papers",
+    "Buchan and Smith",
+    "a study of the century"
+   ],
+   "reach": "inside reach to 1930",
+   "earlier_ruling": "Eras 7-9 sweep S-02, option (a): one row per era for the Presbyterian story",
+   "recommendation": "Enter as the era 10 row of S-02, built on 1921 and 1929",
+   "question": {
+    "text": "Row or extension?",
+    "options": [
+     "(a) A short era 10 row",
+     "(b) Run the era 9 row to 1929",
+     "(c) A story only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-08",
+   "title": "The Dutch Reformed and Neo-Calvinist churches after 1906",
+   "kind": "tradition",
+   "span": "1906-c.2010",
+   "region": "Netherlands",
+   "countries": [
+    "Netherlands"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "dutch-neo-calvinism-secession-churches"
+   ],
+   "evidence": [
+    {
+     "item": "Bavinck, The Philosophy of Revelation (1909), header",
+     "state": "V"
+    },
+    {
+     "item": "Synod of Assen 1926; the Liberation of 1944; the union of 2004",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "bavinck_philosophy-of-revelation_1909.txt",
+    "bavinck_magnalia-dei-nld_1909.txt"
+   ],
+   "library_lacks": [
+    "anything after 1909"
+   ],
+   "reach": "inside reach to 1930",
+   "earlier_ruling": "S-100 stands as named; gate D-Q2 named the Protestant families after 1906 as open gaps",
+   "recommendation": "Hold with S-100; name the want",
+   "question": {
+    "text": "How to proceed?",
+    "options": [
+     "(a) Hold with S-100",
+     "(b) A short era 10 row on Bavinck now"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-09",
+   "title": "The British Free Churches in the twentieth century",
+   "kind": "named, no source held yet (would be a tradition)",
+   "span": "1906-c.2010",
+   "region": "Britain",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "nineteenth-century-methodism",
+    "nineteenth-century-baptists",
+    "nineteenth-century-quakerism-separations",
+    "the-salvation-army"
+   ],
+   "evidence": [
+    {
+     "item": "Bell, Documents 1920-24: Free Church answers to the Lambeth Appeal, lines 571-583, 6062-6075",
+     "state": "V"
+    },
+    {
+     "item": "Methodist Deed of Union (1932); Hastings, A History of English Christianity 1920-1985",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "bell_documents-on-christian-unity-1920-24_1924.txt"
+   ],
+   "library_lacks": [
+    "everything after 1924"
+   ],
+   "reach": "inside reach to 1930; cite and link after",
+   "earlier_ruling": "Gate D-Q2 (2026-11-08), option (a): named as an open receiver gap",
+   "recommendation": "Keep named; add Bell's papers to its evidence",
+   "question": {
+    "text": "Row now or later?",
+    "options": [
+     "(a) Keep named until a study is opened",
+     "(b) One family row now"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-10",
+   "title": "Fatima, 1917",
+   "kind": "story inside a tradition",
+   "span": "1917-1930",
+   "region": "Portugal",
+   "countries": [
+    "Portugal"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-catholic-church-pius-x-to-the-council",
+    "catholic-church-long-nineteenth-century"
+   ],
+   "evidence": [
+    {
+     "item": "O Seculo, 15 October 1917; pastoral letter of the Bishop of Leiria, 13 October 1930; Lucia's memoirs",
+     "state": "S"
+    },
+    {
+     "item": "Bennett, When the Sun Danced (2012)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "inside reach for the 1917 press and the 1930 letter",
+   "earlier_ruling": "None",
+   "recommendation": "Add once a Portuguese text of 1917 or 1930 is held; tag Contested",
+   "question": {
+    "text": "Where?",
+    "options": [
+     "(a) A story inside the Pius X row",
+     "(b) A gap story",
+     "(c) A search name only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-11",
+   "title": "The Lateran Treaty, 1929",
+   "kind": "story inside a tradition",
+   "span": "1929",
+   "region": "Italy and the Vatican",
+   "countries": [
+    "Italy",
+    "Vatican City"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-catholic-church-pius-x-to-the-council"
+   ],
+   "evidence": [
+    {
+     "item": "Acta Apostolicae Sedis 21 (1929)",
+     "state": "S"
+    },
+    {
+     "item": "Pollard, The Vatican and Italian Fascism 1929-32 (CUP, 1985)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "mercati_raccolta-di-concordati-ita-fra-lat_1919.txt (stops before 1929)"
+   ],
+   "library_lacks": [
+    "AAS 21 (1929)"
+   ],
+   "reach": "inside reach (R1)",
+   "earlier_ruling": "None",
+   "recommendation": "Add; put AAS 21 on the wants list",
+   "question": {
+    "text": "Story or line?",
+    "options": [
+     "(a) A story",
+     "(b) One line"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-12",
+   "title": "\"With burning concern\", 1937, and Bishop von Galen's sermons, 1941",
+   "kind": "story inside a tradition",
+   "span": "1933-1945",
+   "region": "Germany",
+   "countries": [
+    "Germany",
+    "Vatican City"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-catholic-church-pius-x-to-the-council",
+    "the-confessing-church"
+   ],
+   "evidence": [
+    {
+     "item": "Mit brennender Sorge (AAS 29, 1937); Reichskonkordat (1933); Galen's sermons of 1941",
+     "state": "S"
+    },
+    {
+     "item": "Lewy, The Catholic Church and Nazi Germany (1964)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link (R1)",
+   "earlier_ruling": "None",
+   "recommendation": "Add as one story, cite and link, with the limits said",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) One story in the Pius X row",
+     "(b) A row beside the Confessing Church",
+     "(c) Two stories"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-13",
+   "title": "Rome condemns the Sillon (1910) and the Action francaise (1926)",
+   "kind": "story inside a tradition",
+   "span": "1910-1926",
+   "region": "France",
+   "countries": [
+    "France",
+    "Vatican City"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-catholic-church-pius-x-to-the-council"
+   ],
+   "evidence": [
+    {
+     "item": "Acta Apostolicae Sedis 2 (1910), lines 32369-32441",
+     "state": "V"
+    },
+    {
+     "item": "Acta Apostolicae Sedis 18 (1926), lines 21388-21420",
+     "state": "V"
+    },
+    {
+     "item": "Decree of 29 December 1926; Sangnier's writings; Prevotat (2001)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "acta-apostolicae-sedis_v2-lat_1910.txt",
+    "acta-apostolicae-sedis_v18-lat_1926.txt",
+    "put_n10-rus_1928.txt"
+   ],
+   "library_lacks": [
+    "Sangnier",
+    "Maurras's side",
+    "Prevotat"
+   ],
+   "reach": "inside reach",
+   "earlier_ruling": "None",
+   "recommendation": "Add now from the held Acta, one-sided sourcing said plainly",
+   "question": {
+    "text": "One story or two?",
+    "options": [
+     "(a) One story",
+     "(b) Two stories",
+     "(c) Wait for Sangnier's own words"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-14",
+   "title": "Humanae vitae, 1968",
+   "kind": "story inside a tradition",
+   "span": "1968",
+   "region": "Rome",
+   "countries": [
+    "Vatican City"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-post-vatican-ii-parish-world",
+    "the-anglican-communion-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Humanae vitae (AAS 60, 1968); bishops' conference statements",
+     "state": "S"
+    },
+    {
+     "item": "Lambeth 1930 report (the Anglican ruling on the same question)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "lambeth-conference_1930-encyclical-letter-resolutions-and-reports_spck1930.txt"
+   ],
+   "library_lacks": [
+    "the encyclical"
+   ],
+   "reach": "cite and link (R1)",
+   "earlier_ruling": "None",
+   "recommendation": "Add as cite and link",
+   "question": {
+    "text": "Story or line?",
+    "options": [
+     "(a) A story in the Post-Vatican-II row",
+     "(b) A line only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-15",
+   "title": "The Prayer Book rejected by Parliament, 1927 and 1928",
+   "kind": "story inside a tradition",
+   "span": "1927-1928",
+   "region": "England",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-anglican-communion-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "The Christian East 9:4 (winter 1928), lines 560-561",
+     "state": "V"
+    },
+    {
+     "item": "Hansard, Commons, 15 December 1927 and 14 June 1928; the 1928 book; Bell, Randall Davidson (1935)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "christian-east_v9-no4-winter-1928.txt",
+    "christian-east_v10-no1-spring-1929.txt"
+   ],
+   "library_lacks": [
+    "Hansard",
+    "the 1928 book"
+   ],
+   "reach": "inside reach by date; Hansard licence to confirm",
+   "earlier_ruling": "None on the episode; the Anglican row entered at G-78",
+   "recommendation": "Add once Hansard or the 1928 book is held",
+   "question": {
+    "text": "How should the Church of England at home be told?",
+    "options": [
+     "(a) Stories inside the Anglican Communion row",
+     "(b) Its own row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-16",
+   "title": "Women ordained priests in the Church of England, 1992 to 1994",
+   "kind": "story inside a tradition",
+   "span": "1992-1994",
+   "region": "England",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-anglican-communion-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Priests (Ordination of Women) Measure 1993; General Synod proceedings, 11 November 1992",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "None",
+   "recommendation": "Add as cite and link",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) A story inside the Anglican row",
+     "(b) A gap story across churches"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-17",
+   "title": "The Malines Conversations, 1921 to 1925",
+   "kind": "story inside a tradition",
+   "span": "1921-1925",
+   "region": "Belgium and England",
+   "countries": [
+    "Belgium",
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-ecumenical-movement-and-the-wcc",
+    "the-anglican-communion-twentieth-century",
+    "the-catholic-church-pius-x-to-the-council"
+   ],
+   "evidence": [
+    {
+     "item": "Bell, Documents 1920-24, lines 17531-17545 (Mercier's letter of 18 January 1924)",
+     "state": "V"
+    },
+    {
+     "item": "Acta Apostolicae Sedis 20 (1928), lines 59-592 (Mortalium animos)",
+     "state": "V"
+    },
+    {
+     "item": "Halifax, The Conversations at Malines 1921-1925 (1930)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "bell_documents-on-christian-unity-1920-24_1924.txt",
+    "acta-apostolicae-sedis_v20-lat_1928.txt",
+    "christian-east (8 issues name Malines)"
+   ],
+   "library_lacks": [
+    "Halifax 1930"
+   ],
+   "reach": "inside reach",
+   "earlier_ruling": "None",
+   "recommendation": "Add now",
+   "question": {
+    "text": "Which row?",
+    "options": [
+     "(a) The Ecumenical Movement",
+     "(b) The Anglican Communion",
+     "(c) The Pius X row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-18",
+   "title": "The Bonn Agreement, 1931",
+   "kind": "story inside a tradition",
+   "span": "1925-1931",
+   "region": "the Netherlands, Germany, Switzerland, England",
+   "countries": [
+    "Netherlands",
+    "Germany",
+    "Switzerland",
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-anglican-communion-twentieth-century",
+    "old-catholic-churches-union-of-utrecht"
+   ],
+   "evidence": [
+    {
+     "item": "Lambeth Conference 1930 report, lines 3331-3350, 8631-8648",
+     "state": "V"
+    },
+    {
+     "item": "The agreement of 2 July 1931; Moss, The Old Catholic Movement (1948)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "lambeth-conference_1930-encyclical-letter-resolutions-and-reports_spck1930.txt"
+   ],
+   "library_lacks": [
+    "the 1931 text"
+   ],
+   "reach": "inside reach for the road to it; the agreement is 1931",
+   "earlier_ruling": "V2.0 1A lists the Old Catholics among era 9 rows with no pick-up",
+   "recommendation": "Add as a story; link from the Old Catholic row",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) A story in the Anglican row with a link",
+     "(b) Extend the Old Catholic row to 1931"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-19",
+   "title": "The Fellowship of St Alban and St Sergius, 1927-28",
+   "kind": "story inside a tradition",
+   "span": "1927-1928",
+   "region": "England and Paris",
+   "countries": [
+    "United Kingdom",
+    "France"
+   ],
+   "river": "Greek East & Orthodoxy",
+   "rows_overlapping": [
+    "emigre-orthodoxy-and-the-paris-school"
+   ],
+   "evidence": [
+    {
+     "item": "The Christian East 9:2 (summer 1928), lines 3503-3519; 10:3 (autumn 1929), lines 529-548; 11:3 (autumn 1930), lines 3168, 3205",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "christian-east 1920-1930 (44 issues)",
+    "put_n01 to n25"
+   ],
+   "library_lacks": [
+    "the Fellowship's own journal",
+    "Zernov"
+   ],
+   "reach": "inside reach",
+   "earlier_ruling": "None",
+   "recommendation": "Add now",
+   "question": {
+    "text": "Story or line?",
+    "options": [
+     "(a) A story in the Paris row",
+     "(b) One line"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-20",
+   "title": "Norway, 1942: the bishops and pastors lay down their state offices",
+   "kind": "gap story (a story inside WE-06 later)",
+   "span": "1942",
+   "region": "Norway",
+   "countries": [
+    "Norway"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-confessing-church"
+   ],
+   "evidence": [
+    {
+     "item": "Kirkens Grunn (1942); Austad (1974); Hassing (2014)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link (R4)",
+   "earlier_ruling": "None",
+   "recommendation": "Add once the Norwegian text is opened",
+   "question": {
+    "text": "Now or with the row?",
+    "options": [
+     "(a) A gap story now",
+     "(b) Hold for the Nordic row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-21",
+   "title": "The Dutch churches' protest of July 1942 and the arrest of the Catholic Jews",
+   "kind": "gap story",
+   "span": "1942",
+   "region": "Netherlands",
+   "countries": [
+    "Netherlands"
+   ],
+   "river": "cross-church",
+   "rows_overlapping": [
+    "the-catholic-church-pius-x-to-the-council"
+   ],
+   "evidence": [
+    {
+     "item": "Telegram of 11 July 1942; pastoral letter of 26 July 1942; Snoek, The Grey Book (1969)",
+     "state": "S"
+    },
+    {
+     "item": "Acta Apostolicae Sedis 20 (1928), lines 5906-5945: the Amici Israel decree (background)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "acta-apostolicae-sedis_v20-lat_1928.txt (background only)"
+   ],
+   "library_lacks": [
+    "the 1942 texts"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "None",
+   "recommendation": "Add once the pastoral letter is opened",
+   "question": {
+    "text": "Story, Who, or both?",
+    "options": [
+     "(a) A gap story",
+     "(b) A Who for Edith Stein instead",
+     "(c) Both"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-22",
+   "title": "The Kreisau Circle",
+   "kind": "gap story",
+   "span": "1940-1945",
+   "region": "Germany",
+   "countries": [
+    "Germany",
+    "Poland"
+   ],
+   "river": "cross-church",
+   "rows_overlapping": [
+    "the-confessing-church"
+   ],
+   "evidence": [
+    {
+     "item": "Moltke's letters; Delp's prison writings; van Roon (1971)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "None",
+   "recommendation": "Name now; add once one own text is opened",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) A gap story on Moltke's last letters",
+     "(b) A line in the Confessing Church row",
+     "(c) A search name only"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-23",
+   "title": "Northern Ireland: the churches in the Troubles",
+   "kind": "gap story",
+   "span": "1965-1998",
+   "region": "Northern Ireland",
+   "countries": [
+    "United Kingdom",
+    "Ireland"
+   ],
+   "river": "cross-church",
+   "rows_overlapping": [
+    "ecumenical-community-worlds-taize-and-iona"
+   ],
+   "evidence": [
+    {
+     "item": "Wilson's BBC interview, 8 November 1987; Corrymeela papers; Gallagher and Worrall (1982); Bruce (1986); Brewer, Higgins and Teeney (2011)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "None",
+   "recommendation": "Name now; Mark picks the episode",
+   "question": {
+    "text": "Which episode?",
+    "options": [
+     "(a) Gordon Wilson at Enniskillen, 1987",
+     "(b) Corrymeela, 1965",
+     "(c) Alec Reid, 1988"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-24",
+   "title": "The Irish abuse reports, 2009",
+   "kind": "story inside a tradition",
+   "span": "2005-2010",
+   "region": "Ireland",
+   "countries": [
+    "Ireland"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-post-vatican-ii-parish-world",
+    "catholic-lay-renewal-worlds-catholic-worker-foco"
+   ],
+   "evidence": [
+    {
+     "item": "Ferns Report (2005); Ryan Report (May 2009); Murphy Report (November 2009); Benedict XVI, letter of 19 March 2010",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "government reports (terms to check); the letter cite and link",
+   "earlier_ruling": "None",
+   "recommendation": "Add as cite and link, from the inquiries' findings",
+   "question": {
+    "text": "Shape?",
+    "options": [
+     "(a) A story inside the Irish or Post-Vatican-II row",
+     "(b) One gap story for the whole crisis, with the NA pass"
+    ],
+    "recommended": "b"
+   }
+  },
+  {
+   "id": "WE-25",
+   "title": "The Dutch Catechism (1966) and the Pastoral Council",
+   "kind": "story inside a tradition",
+   "span": "1966-1980",
+   "region": "Netherlands",
+   "countries": [
+    "Netherlands"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "the-post-vatican-ii-parish-world"
+   ],
+   "evidence": [
+    {
+     "item": "De Nieuwe Katechismus (1966); acts of the Pastoral Council (1968-70); Coleman (1978)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "None",
+   "recommendation": "Name now; add when sourced",
+   "question": {
+    "text": "Story or line?",
+    "options": [
+     "(a) A story",
+     "(b) A named line"
+    ],
+    "recommended": "b"
+   }
+  },
+  {
+   "id": "WE-27",
+   "title": "Bishop Bell against area bombing, 1944",
+   "kind": "story inside a tradition",
+   "span": "1944",
+   "region": "England",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-anglican-communion-twentieth-century",
+    "the-confessing-church"
+   ],
+   "evidence": [
+    {
+     "item": "Hansard, Lords, 9 February 1944",
+     "state": "S"
+    },
+    {
+     "item": "Bell as editor of two held volumes (headers)",
+     "state": "V"
+    }
+   ],
+   "library_holds": [
+    "bell_documents-on-christian-unity-1920-24_1924.txt",
+    "life-and-work_stockholm-conference-1925-official-report_bell1926.txt"
+   ],
+   "library_lacks": [
+    "the speech"
+   ],
+   "reach": "Hansard; licence to confirm",
+   "earlier_ruling": "None",
+   "recommendation": "Add once Hansard is opened",
+   "question": {
+    "text": "Story or Who?",
+    "options": [
+     "(a) A story in the Anglican row",
+     "(b) A Who for Bell once held"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-28",
+   "title": "The Church in Wales disestablished, 1920",
+   "kind": "story inside a tradition",
+   "span": "1912-1920",
+   "region": "Wales",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Protestant & Evangelical",
+   "rows_overlapping": [
+    "the-anglican-communion-twentieth-century",
+    "the-1904-07-revival-family-wales-mukti-india-pyo"
+   ],
+   "evidence": [
+    {
+     "item": "Fowell and Dibdin, The Welsh Disestablishment Bill, 1912 (header and content note)",
+     "state": "V"
+    },
+    {
+     "item": "Welsh Church Act 1914; Morgan, The Span of the Cross (1999)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "fowell-dibdin_welsh-disestablishment-bill_1912.txt"
+   ],
+   "library_lacks": [
+    "the Act",
+    "a chapel-side Welsh text",
+    "Morgan"
+   ],
+   "reach": "inside reach",
+   "earlier_ruling": "Eras 7-9 sweep S-20, option (a)",
+   "recommendation": "Add once the Act and one Welsh chapel voice are held",
+   "question": {
+    "text": "Which row?",
+    "options": [
+     "(a) The Welsh chapel row (S-20)",
+     "(b) The Anglican row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-29",
+   "title": "The Bible Students under National Socialism",
+   "kind": "story inside a tradition",
+   "span": "1933-1945",
+   "region": "Germany and Austria",
+   "countries": [
+    "Germany",
+    "Austria"
+   ],
+   "river": "Non-Nicene Traditions",
+   "rows_overlapping": [
+    "jehovah-s-witnesses-bible-students"
+   ],
+   "evidence": [
+    {
+     "item": "Declaration of June 1933; letters of October 1934; Garbe, Between Resistance and Martyrdom (2008)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "V2.0 1A and 1C: a register row with no era 10 pick-up",
+   "recommendation": "Name now; add across the era line once Garbe is opened",
+   "question": {
+    "text": "Where?",
+    "options": [
+     "(a) A story on the era 9 row",
+     "(b) A gap story"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-30",
+   "title": "Who: sources now held for people scored WANTED; new Who proposals",
+   "kind": "who",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "several",
+   "rows_overlapping": [
+    "the-mainline-century-liberal-and-neo-orthodox",
+    "the-catholic-church-pius-x-to-the-council",
+    "the-liturgical-movement",
+    "the-ecumenical-movement-and-the-wcc",
+    "emigre-orthodoxy-and-the-paris-school"
+   ],
+   "evidence": [
+    {
+     "item": "Held now for WANTED rows: Barth (2 files), Tyrrell (4), Loisy (4), Beauduin (2), Bultmann (1), Tillich (1), Oldham (2), Bulgakov (2 and Put'), Florovsky (Put' 9), Pius XI (AAS 1926, 1928)",
+     "state": "V"
+    },
+    {
+     "item": "New, held: Barratt (own book); Mercier (pastoral of 1908 inside Tyrrell 1908; letter of 1924 in Bell)",
+     "state": "V"
+    },
+    {
+     "item": "New, held under a title: the Archbishop of Upsala at Stockholm 1925 (Soderblom); the Bishop of Manchester at Lausanne 1927 (Temple)",
+     "state": "V for the title, S for the name"
+    },
+    {
+     "item": "Schweitzer 1906 and 1911, by file name",
+     "state": "V (file held; text not read)"
+    },
+    {
+     "item": "C. S. Lewis, Edith Stein, Chesterton, Cardijn, Escriva, Congar, de Lubac, Rahner, Bloom and others",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "files named in the section"
+   ],
+   "library_lacks": [
+    "own texts for every person in list C"
+   ],
+   "reach": "mixed: inside reach for Chesterton, Underhill, von Hugel, Pethrus; cite and link for the rest",
+   "earlier_ruling": "Who scan 2026-11-12 (run before the Library batches of 2026-11-15)",
+   "recommendation": "Re-score the ten held WANTED rows; admit Barratt and Mercier as Whos, thin lives flagged",
+   "question": {
+    "text": "Re-score now?",
+    "options": [
+     "(a) Re-score all era 10 WANTED rows",
+     "(b) Re-score the ten in table A",
+     "(c) Leave until the cards are written"
+    ],
+    "recommended": "b"
+   }
+  },
+  {
+   "id": "WE-31",
+   "title": "The newer Catholic movements of Europe (Schoenstatt, Legion of Mary, Opus Dei, Cursillo, Communion and Liberation, Neocatechumenal Way, Sant'Egidio)",
+   "kind": "named, no source held yet",
+   "span": "1914-c.2010",
+   "region": "Germany, Ireland, Spain, Italy",
+   "countries": [
+    "Germany",
+    "Ireland",
+    "Spain",
+    "Italy"
+   ],
+   "river": "Latin West & Catholicism",
+   "rows_overlapping": [
+    "catholic-lay-renewal-worlds-catholic-worker-foco",
+    "the-catholic-church-pius-x-to-the-council",
+    "the-catholic-church-in-africa-twentieth-century"
+   ],
+   "evidence": [
+    {
+     "item": "Each body's founding text; Faggioli, Sorting Out Catholicism (2014)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link (first prints of Schoenstatt and the Legion may be inside reach)",
+   "earlier_ruling": "V2.0 section 1B: keep as lines in IX.7 / IX.47",
+   "recommendation": "Name all seven now; write lines when sourced",
+   "question": {
+    "text": "Lines or a row?",
+    "options": [
+     "(a) Seven named lines in the Catholic Lay Renewal row",
+     "(b) Opus Dei as its own row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-32",
+   "title": "Black-majority churches in Britain before the \"reverse mission\" (Caribbean-led churches from 1948-53)",
+   "kind": "named, no source held yet",
+   "span": "c.1906-c.2010",
+   "region": "England",
+   "countries": [
+    "United Kingdom"
+   ],
+   "river": "Global Revival & Pentecostal",
+   "rows_overlapping": [
+    "african-diaspora-and-reverse-mission-churches-in",
+    "caribbean-churches-of-slavery-and-emancipatio"
+   ],
+   "evidence": [
+    {
+     "item": "Calley (1965); Gerloff (1992); Aldred (2005)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "Global Sweep LA-7 names IX.25 (diaspora in Britain) as an overlap; no ruling",
+   "recommendation": "Name now; when sourced, widen and rename the Reverse Mission row",
+   "question": {
+    "text": "Widen or separate?",
+    "options": [
+     "(a) Widen and rename the row",
+     "(b) A separate row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-33",
+   "title": "The Romani (Gypsy) Pentecostal revival, from the 1950s",
+   "kind": "named, no source held yet",
+   "span": "1950s-c.2010",
+   "region": "France, Spain, Portugal, Britain",
+   "countries": [
+    "France",
+    "Spain",
+    "Portugal",
+    "United Kingdom"
+   ],
+   "river": "Global Revival & Pentecostal",
+   "rows_overlapping": [
+    "global-south-pentecostal-christianity"
+   ],
+   "evidence": [
+    {
+     "item": "Vie et Lumiere; Le Cossec; Williams (1991); Thurfjell and Marsh (2014); Canton Delgado (2004)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [
+    "all"
+   ],
+   "reach": "cite and link",
+   "earlier_ruling": "None",
+   "recommendation": "Name now; test as a tradition when the studies are opened",
+   "question": {
+    "text": "Own item or a line?",
+    "options": [
+     "(a) Name as its own item",
+     "(b) A line inside WE-01"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-34",
+   "title": "Orthodox and Oriental churches in Western Europe beyond Paris (Finland 1923, Sourozh, the Syriac diaspora)",
+   "kind": "named, no source held yet (Finland: one held witness)",
+   "span": "1917-c.2010",
+   "region": "Finland, Britain, Sweden, Germany, the Netherlands, France",
+   "countries": [
+    "Finland",
+    "United Kingdom",
+    "Sweden",
+    "Germany",
+    "Netherlands",
+    "France"
+   ],
+   "river": "Greek East & Orthodoxy",
+   "rows_overlapping": [
+    "emigre-orthodoxy-and-the-paris-school",
+    "the-sayfo-and-the-syriac-diaspora",
+    "the-greek-church-and-the-ecumenical-patriarchate",
+    "the-russian-orthodox-church-council-patriarchate-and-reunion"
+   ],
+   "evidence": [
+    {
+     "item": "The Christian East 4:4 (November 1923), lines 2380-2390; 5:2 (May 1924), lines 1213-1218; 8:2 (June 1927), line 1477; 3:3, line 1560",
+     "state": "V"
+    },
+    {
+     "item": "Bloom and Sophrony; Syriac and Armenian diasporas; Atto (2011)",
+     "state": "S"
+    }
+   ],
+   "library_holds": [
+    "christian-east 1920-1930",
+    "put_n01 to n25",
+    "zankov 1928, 1929"
+   ],
+   "library_lacks": [
+    "everything after 1930"
+   ],
+   "reach": "inside reach to 1930; cite and link after",
+   "earlier_ruling": "Global Sweep E1 and E3b entered the Russian and Greek rows; Finland not named",
+   "recommendation": "Add the Finnish line now; name the rest",
+   "question": {
+    "text": "Where does Finland's Orthodox church sit?",
+    "options": [
+     "(a) A line in the Greek Church and Ecumenical Patriarchate row",
+     "(b) A line in the Russian row",
+     "(c) Its own small row"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "WE-35",
+   "title": "Labels and search names (17 groups)",
+   "kind": "label or search name",
+   "span": "era 10",
+   "region": "the region",
+   "countries": [],
+   "river": "several",
+   "rows_overlapping": [
+    "the-post-vatican-ii-parish-world",
+    "the-catholic-church-pius-x-to-the-council",
+    "the-confessing-church",
+    "the-ecumenical-movement-and-the-wcc",
+    "the-mainline-century-liberal-and-neo-orthodox",
+    "the-anglican-communion-twentieth-century",
+    "the-1904-07-revival-family-wales-mukti-india-pyo",
+    "emigre-orthodoxy-and-the-paris-school",
+    "catholic-lay-renewal-worlds-catholic-worker-foco",
+    "ecumenical-community-worlds-taize-and-iona",
+    "the-liturgical-movement",
+    "african-diaspora-and-reverse-mission-churches-in"
+   ],
+   "evidence": [
+    {
+     "item": "Census text search, this pass",
+     "state": "V"
+    }
+   ],
+   "library_holds": [],
+   "library_lacks": [],
+   "reach": "not applicable",
+   "earlier_ruling": "None",
+   "recommendation": "Add as search names with the row's own words as basis",
+   "question": {
+    "text": "All or some?",
+    "options": [
+     "(a) Add all",
+     "(b) Only names not in a row title"
+    ],
+    "recommended": "a"
+   }
+  }
+ ],
+ "holds": [
+  {
+   "id": "H-1",
+   "title": "The Oxford Group and Moral Re-Armament",
+   "earlier_ruling": "Gate 2026-11-08, G-72: held pending Section A",
+   "new_evidence": "none"
+  },
+  {
+   "id": "H-2",
+   "title": "The evangelical student movement (Inter-Varsity Fellowship 1928)",
+   "earlier_ruling": "Gate 2026-11-08, G-79(c): held one mark short",
+   "new_evidence": "none"
+  },
+  {
+   "id": "H-3",
+   "title": "L'Abri",
+   "earlier_ruling": "Gate 2026-11-08, G-66: left out, a single carrier",
+   "new_evidence": "none"
+  },
+  {
+   "id": "H-4",
+   "title": "The British house churches and the Alpha course",
+   "earlier_ruling": "V2.0 section 1B: a line in the Charismatic Renewal row; Alpha not named",
+   "new_evidence": "none"
+  },
+  {
+   "id": "H-5",
+   "title": "Era 9 rows of the region with no era 10 successor, not reached: Anglo-Catholics, Salvation Army, Brethren, Moravians, Waldensians, confessional Lutheran free churches, Christadelphians",
+   "earlier_ruling": "V2.0 section 1A",
+   "new_evidence": "none"
+  }
+ ]
+}

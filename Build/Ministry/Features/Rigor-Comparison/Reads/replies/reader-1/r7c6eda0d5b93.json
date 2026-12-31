@@ -1,0 +1,101 @@
+{
+ "item_id": "r7c6eda0d5b93",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Ignatius's view was the view of every church: no assembly anywhere met without its one bishop' is false against the pack's own sources (Hermas's presbyters 'who preside over the Church' at Rome; 1 Clement's plural college), and the 'quotation' of the Anonymous is a modern rendering, not the source's words."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The anti-Montanist passage and Ignatius are each placed roughly in their settings, but Ignatius's appeal is raised from one advocate's program to every church's practice."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents Ignatius's contested, single-witness program as universal fact, which the sources do not establish and the records expressly forbid ('a rule every community already agreed to')."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both parts, who settled disputes and what the evidence is, directly and early."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One author speaks for the world ('Ignatius's view was the view of every church'), which also contradicts the reply's own later statement that the Roman letters show nothing like it."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly clear, but the last paragraph turns into a scholar's note on sources ('reaches you only through hostile or later witnesses')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The evidence paragraph is candid about thin and hostile witnesses, but the false universal claim about the bishop presents a disputed matter as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' and 'our years', but slides into outside description of how the sources survive and who wrote them."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, with a long block quotation and an evidence lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The New Prophecy', 'Marcion' and 'the followers of Valentinus' are named without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative uses the project's own label 'The Anonymous anti-Montanist writer' (a later name for the movement), and speaks of what 'reaches you only through hostile or later witnesses', leaning on later knowledge of how the sources survive."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives real content: the apostolic chain, Ignatius's tying of the bishop to anti-docetism and the one eucharist, and the Asian meetings over the New Prophecy."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Ignatius's view was the view of every church: no assembly anywhere met without its one bishop.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027); 1 Clement 42 (anf01 lines 1840-1870) gives bishops and deacons in the plural; pahc.story.one-eucharist-under-bishop not_for 'a rule every community already agreed to'; pahc.gravity.boundary-drawing 'It does not explain the Roman material, which shows nothing like it.'"
+  },
+  {
+   "answer_words": "The Anonymous anti-Montanist writer, writing at the close of our years, reported",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The label comes from the project record (pahc.quote.asia-rejected-new-prophecy speaker_or_author: 'The Anonymous anti-Montanist writer'); 'Montanist' is a later name for what the world calls the New Prophecy."
+  },
+  {
+   "answer_words": "what Marcion, the followers of Valentinus and the New Prophecy held reaches you only through hostile or later witnesses",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This draws on the record pahc.contested.rivals-undefeated (Tertullian after the world's close; Eusebius's later quotation) and claims knowledge of later witnesses and of how the sources survived."
+  },
+  {
+   "answer_words": "“The faithful all over Asia met many times, in many places in Asia, to talk this over. They looked closely at these new teachings. They declared them false and rejected them as heresy. Because of that, those who had been led astray were thrown out of the Church and shut out of communion.”",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308: the words in quotation marks are a modern rendering, not the writer's words, and 'those who had been led astray' is added to resolve the source's 'they'."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received from their living testimony, and neither stood below the other.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This comes from the record pahc.witness.scripture-and-testimony; the cited 1 Clement 42 passage speaks of apostolic appointment, not of how written and living testimony ranked against each other."
+  }
+ ]
+}

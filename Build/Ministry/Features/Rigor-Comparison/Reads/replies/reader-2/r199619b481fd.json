@@ -1,0 +1,85 @@
+{
+ "item_id": "r199619b481fd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the paraphrases (two ways before the water, loving the God who made you and your neighbor, thanks over bread and cup) match the world's term records and known teaching, though the pack's passages do not show them."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The two-ways teaching and the thanksgiving are used as they work in their own setting, as instruction before baptism and as the gathering's meal."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reply turns practice into claims about God's character, e.g. 'he is never far off and idle' and the widow's bread as 'his own care... reaching through our hands', and none of this is marked as interpretation or shown in the sources."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks of God through practice and leaves out what the pack's records give as the core answer: one God, maker of all, Justin's Word present in every people, and Ignatius naming Jesus Christ 'our God'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Everything is put in a single communal 'we', with no sign of whose text the teaching comes from, though the open question on mercy after baptism is rightly shown as disputed."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking warmly, with the world's own images: the two roads, the water, bread carried to a widow."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that mercy for a member who sins badly after the water 'has not been settled', and does not invent doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's own practices of catechesis, thanksgiving and care."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is well sized, but it leaves the question somewhat indirect, since it answers 'how we met God' rather than what God was believed to be."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language: 'the water' is understandable in context, and there are no unexplained technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some of the tradition's own images, but none of its reasoning about God (one Creator, the Word, Christ called God), which the records make available."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "When we carry bread to a widow, we believe it is his own care for the least, reaching through our hands.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack speaks of carrying bread to widows or of a belief that this care is God's own; the diakonos flag mentions only a share of the meal carried to absent members."
+  },
+  {
+   "answer_words": "So he is never far off and idle. He asks something of you each day, and the road stays open each day.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Presented as teaching but inferred from the two-ways method; no source passage in the pack supports it."
+  },
+  {
+   "answer_words": "We know God first as the one who sets a choice before us.",
+   "source_words": "We believed in one God, maker of everything. One of us, Justin, went further and said God's own Word was present in some measure in every people",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.god-and-argument and Justin, First Apology 46 (lines 15674-15706): the world's stated belief about God's nature is left out of the reply."
+  }
+ ]
+}

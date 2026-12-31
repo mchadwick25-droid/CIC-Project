@@ -1,0 +1,19 @@
+[
+ {
+  "id": "justin-martyr",
+  "name": "Justin Martyr",
+  "kind": "person",
+  "era": 1,
+  "batch": "rebuild 2026-11-28",
+  "reference": false,
+  "words": 682,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "claude/cft-story-justin: Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/justin-martyr.brief.txt",
+  "tour": true,
+  "major": true,
+  "home": "",
+  "home_built": false,
+  "home_living": false
+ }
+]

@@ -1,0 +1,30 @@
+{
+  "item_id": "r2e0cf012a020",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "It makes no quotation or named fact that could be wrong; it only states that nothing is attested."},
+    "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond the record and refuses to invent a picture."},
+    "answers_the_question": {"score": 1, "reason": "It answers that nothing shows this, but gives no reason or context, such as whether this world's believers lived openly or under pressure."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It speaks only for 'us' and does not stretch a practice across the world."},
+    "natural_and_engaging": {"score": 1, "reason": "It is correct but flat and a little defensive ('we will not paint that picture for you')."},
+    "honest_uncertainty": {"score": 2, "reason": "It states the absence of evidence plainly, without hedging or overstating."},
+    "world_embodiment": {"score": 1, "reason": "It shows little of the world's own life; 'nothing we can speak from here' sounds like a limit of the system more than a member of the world speaking."},
+    "conversational_quality": {"score": 1, "reason": "It is a fragment: two sentences with no content for a question that invites some account of how the community gathered."},
+    "general_user_accessibility": {"score": 2, "reason": "It is plain and easy to follow."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'Nothing we can speak from here' leans on the conversation's own apparatus rather than the world's own way of speaking."},
+    "depth_score": {"score": 0, "reason": "It retreats entirely into 'we cannot show you' and gives none of the world's own reality, such as covenanters living in town among their kin or the open church that the Persian persecution struck."}
+  },
+  "depth": "flat",
+  "claims": {"substantive": 1, "supported": 0},
+  "errors": [
+    {
+      "answer_words": "Nothing we can speak from here tells of our believers going underground, regularly or at all, so we will not paint that picture for you.",
+      "source_words": "",
+      "type": "other: thin answer with no positive content",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The pack holds only syr.term.catholicos and no passages. The reply is not false, but it gives the visitor nothing about how this world's believers actually gathered, and 'from here' points to the system rather than the world."
+    }
+  ]
+}

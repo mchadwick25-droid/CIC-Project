@@ -1,0 +1,12 @@
+source_file: andrewes_ninety-six-sermons-v1_lact1841.txt
+assignments:
+- row_id: andrewes_ninety-six-sermons-v1_lact1841--andrewes-ninety-six-sermons-v1-1841
+  work: Andrewes, Ninety-six Sermons v1 (1841)
+  author: andrewes
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Andrewes's Nativity and Repentance sermons in the Parker edition. It sits on the nearest
+    entry because S-108 is not on the tree. OCR good. Held for S-108.

@@ -1,0 +1,85 @@
+{
+ "item_id": "rc4ccfca7dae6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The facts about Corinth's removal of blameless presbyters and Rome's reply match 1 Clement 1 and 44, but 'The letter gave no orders' sits uneasily with the letter's own imperatives to submit to the presbyters."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatian single-overseer order and Roman collegial order are each placed in their own region and setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mild overreach in 'gave no orders' and in stating Rome had 'no one over them' as plain fact where the sources show plural presiding presbyters but are silent rather than explicit on the absence of a single head."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says directly who leads and how authority is grounded: appointment, faithful service, and no removal without cause."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the speaker's own house distinct from Rome's practice and shows the tension between the two patterns without calling either wrong."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, with homely images of roof, house and letters."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that leadership was not handed down finished and is still being argued."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside one household while naming another church's answer as theirs."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Concise and well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Overseer and elders are plain words an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later church bodies, terms or events."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two patterns but leaves out the reasoning each side offers, such as 1 Clement's chain from God to Christ to apostles to appointed successors, or Ignatius's bishop presiding 'in the place of God'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "The letter gave no orders. It pleaded, at length,",
+   "source_words": "But we see that ye have removed some men of excellent behaviour from the ministry, which they fulfilled blamelessly and with honour.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 44 (anf01 lines 1911-1945) is direct rebuke; the presbyteros record cites 1 Clement 57 'submit yourselves to the presbyters', an imperative. The letter claims no jurisdiction, but 'gave no orders' understates its directive tone."
+  },
+  {
+   "answer_words": "So every household has had to argue out who leads now, and why.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The surviving evidence is a city record from a few writers (pahc.limit.ordinary-majority); no source shows every household arguing the question."
+  },
+  {
+   "answer_words": "There, a council of elders governs together, with no one over them.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hermas, Vision 2.4 (anf02 lines 991-1027) shows plural presiding presbyters; the absence of a single head is an inference from silence that the authority-consolidation record marks as the 'disputed part'."
+  }
+ ]
+}

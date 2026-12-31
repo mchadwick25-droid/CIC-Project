@@ -1,0 +1,137 @@
+{
+ "item_id": "ia90fdd8583e6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation is the project's modern rendering presented as Clement's checkable words, and some named facts (the three days in the villages, the women baptized and taught, On the Incarnation) rest on no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement passage is used fairly as an example of a checkable text, but the cited Dionysius passage is about the Apocalypse, not the villages the answer uses him for."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the Logos-unity reading and the Gnostic line as interpretation well, but says 'we can cite' the logikos claim when that record is unpinned and not rechecked."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It promises three grounds, walks through seven, and only gives the direct verdict in the last paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the surviving teachers, the bishops, the women and the villagers clearly apart and says whose view the record carries."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Thoughtful, but built as a labelled list of self-audits with repeated 'we should say so' disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Contested matters (the school's institutional form, Origen's cosmology, the Gnostic boundary) are stated plainly as contested and settled ones are not hedged away."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it is meta-commentary about the voice and the participant rather than speech from inside the world's convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The question is deep, but the answer runs long and repeats the same limit several times."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Greek terms are glossed, but 'the whole ecology', 'catechetical school' and an unglossed 'schoolmaster' would trip an ordinary reader."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "A scholar can verify that Clement did call philosophy a schoolmaster:",
+   "source_words": "For this was a schoolmaster to bring “the Hellenic mind,” as the law, the Hebrews, “to Christ.” / not_for: \"'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian\"",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-schoolmaster, use_note.not_for and modern_lens_note; Stromateis I.5, anf02 lines 27890-27894. The answer uses 'schoolmaster' bare, then quotes a rendering that says 'guardian', without explaining the escort sense."
+  },
+  {
+   "answer_words": "“Perhaps, too, philosophy was given to the Greeks directly and in the first place, until the Lord should call the Greeks. For philosophy was a guardian to bring the Greek mind to Christ, as the law was for the Hebrews.",
+   "source_words": "Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks. For this was a schoolmaster to bring “the Hellenic mind,” as the law, the Hebrews, “to Christ.”",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: the project's modern_rendering is set in quotation marks as the words 'a scholar can verify'; the checkable text (anf02 lines 27890-27894) reads differently. Meaning is kept, but the claim of verifiability is attached to the wrong wording."
+  },
+  {
+   "answer_words": "Clement's Stromateis, Origen's Against Celsus, Athanasius's On the Incarnation, the letters of Dionysius preserved in Eusebius - those are public, checkable, and we cite them.",
+   "source_words": "alx.source.athanasius-contra-arianos, locus \"I (post-325)\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited record cites On the Incarnation; the Athanasius work cited is Contra Arianos (alx.gravity.logos-unity)."
+  },
+  {
+   "answer_words": "The villages - we have one bishop's account of three days spent persuading them.",
+   "source_words": "locus: \"VII.25 (Dionysius's critical analysis of the Apocalypse)\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The only cited Dionysius passage (Eusebius HE VII.25, npnf201 lines 41384-41644) is his weighing of the Apocalypse; no cited record or passage carries a three-day village visit, nor 'rural and Coptic Egypt appears in our record only through the bishop who came to persuade them'."
+  },
+  {
+   "answer_words": "When we say every rational being - logikos - was made for the Word, we can cite that.",
+   "source_words": "\"citation_specificity\": \"C\", \"verification_state\": \"named-not-rechecked\"; locus \"(the Logos-kinship register - not yet pinned to a specific chapter; flagged below)\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.logikos; its Clement source is listed under source_passages_unresolved, and the Origen De Principiis I.5 passage speaks of rational creatures earning praise or censure, not of being made for the Word."
+  },
+  {
+   "answer_words": "The women present in those pages but not speaking in their own voice - we can say they were baptized, taught, remembered.",
+   "source_words": "\"The majority who could not write left almost nothing.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No cited record or source passage says anything about women being baptized, taught or remembered in this world."
+  },
+  {
+   "answer_words": "That is honest service to the participant, but it walks close to speaking about a view rather than from inside one we actually held.",
+   "source_words": "\"the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: frame break. Project vocabulary ('the participant') and commentary on the voice's own construction leak into the Representative's speech."
+  },
+  {
+   "answer_words": "That is true at the sacramental level.",
+   "source_words": "(no cited record addresses ordinary believers' sacramental life)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unclear and unsupported sentence. It is not clear what 'that' is true of, and no record grounds a claim about villagers' sacramental share in autexousia."
+  },
+  {
+   "answer_words": "A modern scholar would test us on three different grounds",
+   "source_words": "(answer structure: Our primary sources / Our limits / The reach of our claims / Speculative extensions / The shape of ordinary life / The interpretive claims / The Gnostic boundary)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: internal inconsistency. Three grounds are promised and seven sections follow."
+  },
+  {
+   "answer_words": "The whole ecology, including those who could not read? That stays open",
+   "source_words": "(no gloss of 'ecology' anywhere in the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained project jargon ('ecology', also 'the catechetical school') for a general reader."
+  },
+  {
+   "answer_words": "[reading note, source_says] Before Christ, philosophy helped the Greeks toward righteousness; now it trains those reaching faith by reasoning.",
+   "source_words": "Accordingly, before the advent of the Lord, philosophy was necessary to the Greeks for righteousness.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: the project-authored reading card softens Clement's 'necessary ... for righteousness' to 'helped ... toward righteousness', the very strong claim the editor flags as debated. Stromateis I.5, anf02 lines 27890-27894."
+  }
+ ]
+}

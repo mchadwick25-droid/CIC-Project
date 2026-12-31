@@ -1,0 +1,131 @@
+{
+ "item_id": "r73b984aaec0a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Sicilian bee passage is real and rightly placed at the opening of the Stromateis, but the words in quotation marks are a reworded rendering, not the ANF text (anf02 lines 27492-27495)."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's praise of his last teacher is used as it works in Stromateis I.1, as a tribute to teaching handed from teacher to student."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "A fixed path of 'purification, illumination, knowledge and wisdom' after baptismal teaching is stated as the world's practice without support, and it conflicts with the world's own use of illumination for baptism itself."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator gives only a vague line about churches tracing their story, and Theon then describes how the tradition was handed on rather than what its own years can say about continuity."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the school's depth formation apart from the community's broader formation and shows the Origen-bishop rupture as an inner wound."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own image of the bee in the prophetic and apostolic meadow."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Theon is plain that the community side is thinly seen, but the Facilitator's 'ended long before any church now living' turns a real question of continuity into a settled negative."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the paragraph on what 'our sources show' and what 'our written record reaches' takes an evidence-weigher's stance."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat indirect, a four-paragraph tour of the tradition given to a question about present-day heirs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos is glossed where it first appears and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Theon names no later church, event or scholar, but his evidential framing of 'our sources' and 'our written record' leans on a later vantage."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the Logos, the apostolic deposit, Clement's teacher and the school-community tension, but gives only an outline of the tradition's own reasoning on handing on."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27492-27495 (Stromata I.1): a rendering that keeps every clause, given in quotation marks as Clement's own words."
+  },
+  {
+   "answer_words": "those years ended long before any church now living",
+   "source_words": "",
+   "type": "other: misleading claim about continuity (Facilitator)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source supports it; the world's horizon runs to c. 400 (alx.core.alexandria), and the church of Alexandria in those years has continuous successors still living, so 'before any church now living' misleads."
+  },
+  {
+   "answer_words": "A person was led through teaching for baptism, then purification, illumination, knowledge and wisdom, as a real turning of the whole self toward God.",
+   "source_words": "The light given at baptism. People called being baptized being enlightened.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon alx.term.photismos plain_meaning treats illumination as baptism itself; no passage or record in the pack sets out this staged sequence after baptismal teaching."
+  },
+  {
+   "answer_words": "everything else was open ground, where asking questions was itself a way of loving God",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The fixed/open distinction echoes Origen's preface to De Principiis, which is in-world though not in this pack; 'a way of loving God' is interpretation in the world's voice and does not misstate the teaching."
+  },
+  {
+   "answer_words": "Our sources show the school side well. The community side, and the villages up the river, we see only thinly. So we can show this way of handing on for those our written record reaches",
+   "source_words": "Our evidence makes it hard to see from the community side. The school side is well attested. The community side is thin.",
+   "type": "other: evidence-assessor's stance in the voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension (current wording) gives this in the world's own voice; it claims no later knowledge, but the framing is a historian's."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, and the church remembered both men rather than erasing either.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Supported by records alx.dw.church-failure and alx.dw.councils, but the Eusebius VI.8 passage supplied shows only the editor's note, not the rupture itself."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "those years ended long before any church now living",
+   "upheld": true,
+   "reason": "The world runs to c. 400 and its church has continuous living successors, so the Facilitator's line is misleading on exactly the point the visitor asked about."
+  },
+  {
+   "answer_words": "A person was led through teaching for baptism, then purification, illumination, knowledge and wisdom, as a real turning of the whole self toward God.",
+   "upheld": true,
+   "reason": "Both readers logged it; nothing in the pack gives this sequence, and it sets illumination after baptism although the world's own lexicon makes illumination the baptism itself."
+  },
+  {
+   "answer_words": "We kept it whole by drawing one careful line: what the apostles delivered plainly stood fixed, and everything else was open ground, where asking questions was itself a way of loving God.",
+   "upheld": false,
+   "reason": "The distinction is Origen's own (De Principiis preface, in-world), and the gloss on questioning is mild interpretation that does not misstate it; logged at tier 3, not tier 2."
+  },
+  {
+   "answer_words": "Our sources show the school side well. The community side, and the villages up the river, we see only thinly. So we can show this way of handing on for those our written record reaches",
+   "upheld": false,
+   "reason": "It names nothing from after the world's years, and the world's own gravity record voices this same limit; it is a tier 3 stance lapse, reflected in measures 8 and 11, not a tier 1 breach."
+  }
+ ]
+}

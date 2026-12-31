@@ -1,0 +1,6 @@
+{"story": "irenaeus-of-lyon", "findings": [
+  {"quote": "About 180 he wrote five books against the followers of Valentinus, who claimed a secret teaching deeper than the apostles'.", "bar": 6, "why": "Card shortDescription: an opponent's report in the card's own voice; the brief credits it to Irenaeus."},
+  {"quote": "Whether Rome then had a single bishop at its head, historians still argue, and Peter Lampe argues that it had none until near the end of the second century.", "bar": 27, "why": "Card uncertain: a modern work's argument and date, not held, stated on the card outside modernWorks."},
+  {"quote": "Eusebius's Chronicle sets the persecution beside the seventh year of Marcus Aurelius, which led some to date it earlier.", "bar": 27, "why": "Timeline note contradicted by its source, which says the notice is placed after the seventh year, not opposite it."},
+  {"quote": "Jerome, in a later commentary on Isaiah, is the first to call him a martyr; his Lives of Illustrious Men does not.", "bar": 27, "why": "Timeline line rests only on an editor's note about a work not held."}
+]}

@@ -1,0 +1,17 @@
+source_file: gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878.txt
+assignments:
+- row_id: gaffarel-paul_histoire-du-bresil-francais-au-seizieme-siecle-fra_1878--histoire-du-bresil-francais-au-seizieme-siecle
+  work: Histoire du Bresil francais au seizieme siecle (1878)
+  author: gaffarel-paul
+  locus: 'the Genevan colonists (file lines 9418-11810); the execution of the three Genevans (file lines
+    11947-12334); the appendix: Barre''s letters (from file line 15716), Villegaignon''s correspondence
+    including the letter to Calvin (file lines 16233-17304), extracts from Crespin (from file line 18026)'
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: context
+  confidence: needs-ruling
+  note: A secondary study of 1878 by a French historian, valuable here for printing the documents of the
+    mission in its appendix (Villegaignon's letters, Barre's letters, Crespin's account); a later reading,
+    not a witness of 1556-58. The OCR is good; documents are quoted from the primary editions where those
+    are held.
+  language: fra

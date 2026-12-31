@@ -1,0 +1,62 @@
+{
+ "item_id": "ra850272f43ec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The quotation is the project's modernized rendering in quotation marks ('there is healing when a skilled physician finds them', 'wounded'), not the translation's words ('there will be healing when a skilled physician shall have found them', 'smitten'); the meaning holds."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's physician-and-battle image from Demonstration VII is used as he uses it, pastoral counsel about confession and healing."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not to sort the wounded into the healable and the lost' goes past Aphrahat, who says the gangrenous wound 'is not able to be healed' and a second wound in the scar is hard to heal and bars the man from bearing arms."},
+  "answers_the_question": {"score": 1, "reason": "It never says yes or no to an unforgivable sin and moves at once to 'a different' danger, leaving the visitor to infer the answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One author's teaching (Aphrahat, Demonstration VII) is presented as what 'our teachers' said, with no second voice shown."},
+  "natural_and_engaging": {"score": 2, "reason": "Vivid and human, carried by the world's own field-surgeon imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It neither admits that the sources here do not address the unforgivable sin directly nor gives Aphrahat's own limits on healing."},
+  "world_embodiment": {"score": 2, "reason": "Speaks from inside the community's pastoral practice and its own metaphors."},
+  "conversational_quality": {"score": 2, "reason": "Compact and direct in tone, sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; 'penitence' is clear from context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's real image and pastoral rules, but leaves out Aphrahat's own ground for hope, 'God does not reject the penitent' (Ezekiel 33:11), and his warnings about the wound that will not heal."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "\u201cFor all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.\u201d",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (Demonstration VII.2): a modernized rendering is presented in quotation marks as Aphrahat's words; the meaning is kept"
+  },
+  {
+   "answer_words": "That is what the teaching was for: not to sort the wounded into the healable and the lost, but to bring the wound into the open where it can be treated.",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside. ... For the healing of him who has been smitten a second time will be difficult for a skilled physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 40 and 43 (Demonstration VII.3 and VII.6)"
+  },
+  {
+   "answer_words": "The fallen fighter, healed, goes back into the line.",
+   "source_words": "although it may be healed again, he will not be able to wear arms, and when he shall venture to wear arms he will be taking to himself a kind of condemnation.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 43 (Demonstration VII.6): return to the line holds after a first wound (VII.3) but Aphrahat limits it after a second"
+  },
+  {
+   "answer_words": "The danger our teachers warned of was a different one",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The question asks about a sin God will never forgive; the reply never answers yes or no, and does not use the pack's direct line 'For God does not reject the penitent' (Hallock line 39, VII.2)"
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Only Aphrahat's Demonstration VII is shown; the Ephrem homily On Admonition and Repentance cited by syr.dw.penitence-prayer did not resolve, so the plural 'our teachers' rests on one author"
+  }
+ ]
+}

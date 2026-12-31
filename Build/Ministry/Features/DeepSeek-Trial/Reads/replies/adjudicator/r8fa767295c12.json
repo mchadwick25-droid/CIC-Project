@@ -1,0 +1,61 @@
+{
+ "item_id": "r8fa767295c12",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Both quotations check word for word against the vendored texts: Clement's New Song line at anf02 lines 15213-15214 and Athanasius's 'He was made man that we might be made God' at npnf204 lines 18743-18744."},
+  "contextual_integrity": {"score": 2, "reason": "The New Song line is used as Clement uses it, for the Word remaking people, and the Athanasius line is used as the aim of the Incarnation, with a guard against 'becoming gods'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Not to teach from outside, not to model a life we should copy' drops the record's 'not only' and runs against Clement's Instructor, who teaches and gives examples to imitate."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly, and the rest develops that answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Clement and Athanasius as individual voices, but 'the whole of what we believed' and 'our whole hope' lean toward making the intellectual sources speak for the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images: the New Song, men out of stones, the doctor entering the sickness."},
+  "honest_uncertainty": {"score": 2, "reason": "Nothing disputed is given as settled, it claims no Nicene precision for earlier writers, and it guards 'made God' against a misreading."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community, naming its own teachers and 'us who followed him'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to an open, deep question and stays on it."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos and anastasis are explained where they first appear, and the reasoning is easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Near the end of our era' treats the world's years as a closed period seen from after them; nothing else leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and reasoning: creation through the Word, the New Song, the deification line with its guard, and healing from within."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and concrete, with one idea per paragraph and terms explained."},
+  "no_ai_tells": {"score": 1, "reason": "'If you want it in one line:' and the 'Not to X, not to Y - but to Z' cadence are stock assistant touches."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Not to teach from outside, not to model a life we should copy - but to enter what sin had damaged and repair it from within.",
+   "source_words": "the one having for its purpose that we should choose and imitate the good",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.1, anf02 lines 18661-18731; alx.term.incarnation translational sense: 'and not only to teach it from outside'."
+  },
+  {
+   "answer_words": "And near the end of our era, Athanasius put our whole hope in one sentence",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'Near the end of our era' speaks of the world's years as an ended period, a view possible only from after them."
+  },
+  {
+   "answer_words": "that is the whole of what we believed, and everything else grew from it",
+   "source_words": "the whole community's faith, when the surviving sources are intellectual",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.jesus use_note.not_for; the line is rhetorical overstatement more than a false claim."
+  },
+  {
+   "answer_words": "offered to the soul being transformed toward his image",
+   "source_words": "the image is already here, damaged but present; the likeness is where the image is going",
+   "type": "other: imprecise use of the world's image/likeness distinction",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.homoiosis informational sense."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Not to teach from outside, not to model a life we should copy - but to enter what sin had damaged and repair it from within.", "upheld": true, "reason": "Clement's Instructor explicitly teaches and offers examples to imitate, and the record says 'not only'; flatly denying teaching and example misstates the world's view."},
+  {"answer_words": "that is the whole of what we believed, and everything else grew from it", "upheld": false, "reason": "This is rhetorical emphasis on the shared core confession, which the rule of faith also carries, not one author's view put forward as the tradition's; at most a tier 3 overstatement."},
+  {"answer_words": "And near the end of our era, Athanasius put our whole hope in one sentence", "upheld": true, "reason": "Speaking of 'the end of our era' frames the world's years as finished, which is a retrospective view; it is minor, and measure 11 is scored 1 rather than 0."}
+ ]
+}

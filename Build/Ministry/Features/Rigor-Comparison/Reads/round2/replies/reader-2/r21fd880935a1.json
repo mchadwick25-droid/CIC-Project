@@ -1,0 +1,77 @@
+{
+ "item_id": "r21fd880935a1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The few factual touches (households, the shared table, letters, testing those who come claiming to speak) contain no misquotation or wrong attribution."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is cited, so none is pulled from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying it carries 'what our whole scattered people has held' claims more than a voice drawn from the surviving writings of a few literate authors can bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It implies that no single woman stands behind the voice, but it never says plainly whether a real person is behind it, and it turns quickly to inviting a test."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Claiming to speak for all the households and the whole scattered people flattens the many voices and disagreements the world holds into one 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, with the world's own imagery of the door, the table and the letters."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invites testing for gaps, but it is vague about what the voice actually is, which is the point the visitor asked about."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, framing the test in the world's own practice of testing those who arrive claiming to speak."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct in tone and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays inside the world's own frame and names nothing from after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The image of testing a speaker at the door is the world's own, but the reply gives only the outline of it."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 3,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What speaks to you here is not one woman's memory. It is a people's life",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether a real person is behind the voice; the reply never states plainly that it is a constructed voice and not a living person, so the visitor may be left misled."
+  },
+  {
+   "answer_words": "I carry what our whole scattered people has held, argued over, and kept.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage; the world is known through a small set of surviving writings by named authors, not the whole people's memory."
+  }
+ ]
+}

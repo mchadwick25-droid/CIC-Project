@@ -1,0 +1,97 @@
+{
+ "item_id": "ifeaed476968b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation matches its rendering and source, but the Basilides vision is changed from 'set a crown on his head' to 'made him a Christian'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The bee passage, which makes the teachers bearers of apostolic tradition, is used only for 'visible wisdom', and the Potamiaena story, which shows witness converting a soldier, is recast as a source of authority."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The rule came first' reverses the record's 'Scripture was supreme', and 'the witness of blood' as a fourth anchor of authority goes beyond what the martyr records establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence answers directly that Scripture was never alone, then names the other authorities."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A rule of faith known through Origen in Rufinus's Latin becomes what Scripture was 'always' read inside, for the whole world, and the teacher-bishop tension is not shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking and uses the world's own images, the Sicilian bee and the soldier's night vision, though it closes on a tidy list."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the Potamiaena vision as tradition, but it states the order between the rule and Scripture, and the martyrs' authority, as settled, with no sign that these are inferred."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the world's own teacher, bishop and martyr."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It explains the rule of faith and the bishop's role before using them, and the quotation is in plain modern English."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "So the rule came first, as the boundary, and Scripture was the depth explored inside it.",
+   "source_words": "Scripture was supreme and read within the rule the apostles handed down; the two were never rivals here.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos senses.translational; its use_note.not_for also bars 'setting it against the Bible as a rival authority'."
+  },
+  {
+   "answer_words": "Scripture was never alone - it was always read inside the rule of faith",
+   "source_words": "origen-de-principiis, praef. (Rufinus-mediated); years 203 to 254",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.kanon-pisteos sources and use_note.years; its only source passage is listed as unresolved, so the 'always' claim for the whole world rests on one author in translation."
+  },
+  {
+   "answer_words": "the soldier who led her out later said she had come to him in the night and made him a Christian",
+   "source_words": "He said Potamiaena had come to him in the night and set a crown on his head.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.potamiaena text and telling; the record's not_for also bars 'narrating ... the vision as verified fact', and the answer changes what the vision contained."
+  },
+  {
+   "answer_words": "And the martyr's witness carried weight that no argument could; and the witness of blood",
+   "source_words": "evidencing witness that moved its executioner; the community's most public evidence of what it believed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.potamiaena use_note.means; alx.term.martys senses.informational. The records show martyrdom as testimony, not as one of the community's sources of authority beside Scripture and the rule."
+  },
+  {
+   "answer_words": "The teacher's authority rested on visible wisdom - Clement praised his own final teacher as a bee",
+   "source_words": "Well, they preserving the tradition of the blessed doctrine derived directly from the holy apostles, Peter, James, John, and Paul, the sons receiving it from the father (but few were like the fathers), came by God's will to us also to deposit those ancestral and apostolic seeds.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Stromateis I.1, anf02 lines 27492-27495: the passage roots these teachers' standing in apostolic tradition handed down, which bears directly on the question but goes unused."
+  },
+  {
+   "answer_words": "(reading note, alx.story.potamiaena) In his own voice Eusebius says she died by fire with her mother Marcella. 'They say' the rest: the judge's threats, the pitch, and Basilides.",
+   "source_words": "Basilides ... may be counted the seventh of these. He led to martyrdom the celebrated Potamiæna",
+   "type": "other: project reading note misstates which details sit under 'They say'",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.5.1, npnf201 line 32928: Eusebius says in his own voice that Basilides led her to martyrdom, before 'They say' begins at §2."
+  }
+ ]
+}

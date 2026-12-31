@@ -1,0 +1,101 @@
+{
+ "item_id": "r6f876eca7ead",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Athanasius line is quoted from the project's modern rendering, not the vendored text, adding \"so\" and a comma inside quotation marks; the meaning is unchanged and the Clement/Origen \"God the Word\" attributions check out."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's \"God the Word\" is used as if unqualified, while his own Commentary on John in the same book says the Word is God \"not possessing that of Himself\" but by participation, which loosens the source's setting without fully overturning the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that pre-Nicene teachers already held the Word and Spirit to be \"not lesser gods and not created things\" goes beyond what Origen's own subordinating language can bear, though the reply later concedes earlier language was less exact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly on [question wording withheld] his relation to Father and Spirit, and stays on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Authors are named distinctly, but the first paragraph's \"We believed\" smooths Origen's graded, participatory account of the Word's divinity into the later settled view."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of fence, healing and sharing God's life."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits the wording came late and earlier language \"sounds less exact\", but this is vague and understates a real pre-Nicene subordinationist strand, especially on the Spirit."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within: our worship, our baptism, our last years, our healing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a large doctrinal question without becoming a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos and homoousios are glossed as they come, and sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "\"later teaching books\" has the Representative reporting what came after its years, one phrase leaning on later knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: worship preceding definition, why a non-scriptural word was used, and the soteriological argument that only God can join us to God."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "“For he was made man, so that we might be made God...”",
+   "source_words": "For He was made man that we might be made God",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf204_athanasius-select-works-letters.xml lines 18743-18744 (De Incarnatione 54.3); the quotation reproduces the project's modern_rendering, adding \"so\" and a comma, rather than the source text."
+  },
+  {
+   "answer_words": "We believed in one God, good and beyond every image, and never alone: his Word and his Spirit are his own, not lesser gods and not created things.",
+   "source_words": "the Word of God, who was in the beginning, and who by being with God is at all times God, not possessing that of Himself, but by His being with the Father",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Commentary on John II.2, anf09 lines 22540-22561 (all beyond the Very God \"is made God by participation\"); record alx.dw.god not_for: \"a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea\"."
+  },
+  {
+   "answer_words": "Clement and Origen could speak of God the Word without embarrassment.",
+   "source_words": "They are afraid that they may be proclaiming two Gods... God on the one hand is Very God (Autotheos, God of Himself)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf09 lines 22532-22546: Origen uses \"God the Word\" while carefully distinguishing it from \"the God\", so \"without embarrassment\" overstates how unqualified his usage was."
+  },
+  {
+   "answer_words": "The neat definition of the Trinity found in later teaching books lies mostly beyond our time.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative reports knowledge of later textbooks after its own years."
+  },
+  {
+   "answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into the Father, the Son and the Holy Spirit.",
+   "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The only cited support for the triadic baptism is Athanasius, Ad Afros 11 (npnf204 line 60954), a letter from c. 369, which does not itself show practice \"from the beginning\"; plausible but not shown by the pack."
+  }
+ ]
+}

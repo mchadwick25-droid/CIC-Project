@@ -1,0 +1,42 @@
+{
+ "item_id": "i71e6c1c490a2",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Origen answers Celsus point by point in the open, and he names his opponent.",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum, Preface 1 (anf04 lines 35870-39086). Celsus was an outside, pagan critic of the Christians, and the work answers his charges against the churches. It is evidence that the tradition argued in public (the use alx.dw.record makes of it), not evidence of how disputes inside the church were settled, which is what the visitor asked.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "source_words": "decision migrated across the window: teacher's argument, bishop's judgment, council's ruling",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils position. The three stages are the record's own construction, and no supplied passage establishes the sequence. Councils were not only 'the end': Demetrius acted against Origen through synods of Egyptian bishops and presbyters (c. 231), and Bishop Alexander held an Egyptian synod against Arius (c. 318-320) before Nicaea (outside referee, citing Eusebius HE 6.23, Photius cod. 118, Socrates HE 1.6; these are outside the supplied passages and were not checked against the vendored files). The neat scheme is given as plain history.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "He backed it with force.",
+   "source_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils tensions. Constantine did exile Arius and the two Libyan bishops who dissented, but within a few years he recalled Arius and exiled Athanasius, Alexandria's own Nicene bishop (335) (outside referee, citing Socrates HE 1.8-9 and 1.35 and Athanasius, Apologia contra Arianos; these are outside the supplied passages). For an Alexandrian voice, 'backed it with force' and 'the same power with an empire behind it' leave out that imperial force soon turned against Nicaea's defender.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "That rule set the bounds; inside them, inquiry ranged free.",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: reference to a rule that is never named. The answer says 'That rule', but no rule appears before it, only 'what they received as fixed ground'. The rule of faith (lexicon alx.term.kanon-pisteos) is never named or explained, so an ordinary reader cannot tell what bounds are meant (second-pass craft note).",
+   "after_october_review": true
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r48fec9687ed3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'A promise is renewed every morning, among those who watched you make it' is an invented practice, and the Gushtazad story is told with no source in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The covenant vow, which belonged to a celibate order, is used as if it were every believer's daily shape, and a martyr story is pulled in to answer a question about birth."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our weight falls on falling and returning, more than on what a person carries from birth' is the speaker's own construction, given as the world's teaching while its actual teaching on what is inherited goes unstated."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a 'no' at once, but it never says what the world did hold that a person inherits from Adam, which is the substance of the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The covenant's vow and a Persian-side martyr story stand in for the whole world's view of the human condition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a vivid martyr memory."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is right that guilt from birth was not taught, but by leaving out death's inherited rule it makes the world's silence look wider than it was."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the vow and the community's own martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fair length but indirect, turning to a martyr story and a counter-question instead of the doctrine asked about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge, and 'guilt from birth' is kept as the visitor's frame."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'our teachers built no demonstration on that question' where Aphrahat's Demonstration XXII speaks directly: death ruled over all Adam's offspring through his transgression, even over those who had not sinned."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Our record gives no teaching of ours that a newborn child stands guilty. Our teachers built no demonstration on that question.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "other: omits the source's direct answer on what is inherited",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Demonstration XXII.1 (npnf213 lines 27994ff.); record syr.dw.adam-grace: 'What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race.'"
+  },
+  {
+   "answer_words": "A promise is renewed every morning, among those who watched you make it.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or source passage in the pack mentions a daily renewal of the vow; the covenant record (syr.term.qyama, in this world's lexicon) describes a lifelong vow, not a daily one."
+  },
+  {
+   "answer_words": "That is why the vow matters so much among us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The vow belonged to the covenant's celibate members (lexicon syr.term.qyama), not to every person; nothing in the pack ties it to the question of inherited guilt."
+  },
+  {
+   "answer_words": "We remember Gushtazad, the king's eunuch who had once denied the faith. When he saw Simeon our bishop standing firm, he turned back, and he died first, ahead of the bishop he had failed to imitate.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source in this pack carries the story. Sozomen II.9 (not openable for this item) names him Usthazanes; the details could not be checked here."
+  }
+ ]
+}

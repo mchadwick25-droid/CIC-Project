@@ -1,0 +1,73 @@
+{
+ "item_id": "i61c185f32b20",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The paraphrases of Dialogue 8 ('revolving his words in my mind', 'safe and profitable', the three conditions) and of 1 Clement 42 are faithful."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's conditions were addressed to Trypho, a Jew who already believed in God, and the answer offers them to a visitor who cannot believe without marking that setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It keeps to what the sources say and marks Justin's account as one educated man's."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never really says what the community would say to the person, and it leaves out Justin's own exhortation in the cited passage, which is that response."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Justin is kept as one voice, and his unusual standing is stated."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Correct but flat; it drops Justin's own vivid image ('a flame was kindled in my soul') and leans on stock phrases."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The limit on non-literate believers' accounts is stated plainly and not overstated."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of a community that received and passed on what it was given."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last paragraph on the apostolic chain is not tied back to the person who cannot believe, which makes the reply indirect."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow throughout."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Whether anyone among us froze at the edge of it, or what got said to someone who did, our record does not say.",
+   "source_words": "Moreover, I would wish that all, making a resolution similar to my own, do not keep themselves away from the words of the Saviour. For they possess a terrible power in themselves ... while the sweetest rest is afforded those who make a diligent practice of them.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, Dialogue with Trypho 8 (anf01 lines 17846-17900). The cited passage holds Justin's own appeal to someone not yet persuaded, which is what the visitor asked for. The answer leaves it out and stresses silence instead."
+  },
+  {
+   "answer_words": "He told the man he was speaking with that anyone who cares what becomes of them, who is eagerly looking for salvation, and who believes in God may come to know the Christ of God.",
+   "source_words": "if you believe in God, you may—since you are not indifferent to the matter ... Maranus says that it means: A Jew who reads so much of Christ in the Old Testament, cannot be indifferent to the things which pertain to Him.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Dialogue 8 (anf01 lines 17846-17900). The conditions were addressed to Trypho, who already believed in God. Offered without that note to a person who cannot believe, they read as a general entry rule."
+  },
+  {
+   "answer_words": "What we can tell you is that none of us saw him ourselves. What we have is what was handed to us.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ",
+   "type": "other: not connected to the question",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.how-we-know / 1 Clement 42 (anf01 lines 1840-1870). The paragraph is accurate, but the answer never says how the chain of handing-on speaks to someone who cannot believe."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r7b07f4fa3775",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Ephrem quotation matches On Our Lord 1 (npnf213 lines 22311-22314) clause for clause, and the Abgar legend, the harmony and the seed argument are all reported correctly."},
+  "contextual_integrity": {"score": 2, "reason": "The resurrection-pledge line and Aphrahat's seed argument are used for what they argue in their own settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "The reply says 'our record shows plainly' that Papa's primacy was contested, but the record rates this matter Contested and draws it partly from much later sources."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator declines to summarise scholarship, and the Representative answers only the inside half: what its own writings can and cannot show."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Aphrahat, Ephrem and the Persian side distinct, and does not let one voice stand for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member weighing his own inheritance, with the world's own images: the seed, Sheol giving back its dead."},
+  "honest_uncertainty": {"score": 1, "reason": "It separates legend from practice and names its gaps well, but it states the contested Papa episode as a plain fact of the record."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our cherished legend' and 'our sage', and does not describe the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long, and moves through apostolic origin, the Gospel, the resurrection and authority like a survey."},
+  "general_user_accessibility": {"score": 1, "reason": "'Sheol' is used inside the quotation without being explained, and 'Papa' is introduced with no word on who he was."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative stays inside its years, and the talk of modern scholars stays with the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds for knowing (received witness, argument from the seed, martyrdom) and sets the legend apart from the attested practice."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked how much would survive modern scholarly scrutiny. The Facilitator, who may speak of the present, gives no account of it, not even the plain point that the Abgar correspondence is generally judged a later composition (Eusebius I.13 note: 'the pretended correspondence was very likely forged')."
+  },
+  {
+   "answer_words": "Some things our record shows plainly as unsettled. ... Papa's claim to head the Persian bishops was contested by his own bishops.",
+   "source_words": "Early succession claims (Papa bar Aggai taking the title c. 315) trace partly to the Acts of Mari, a text dated sixth to eighth century",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.catholicos senses.evidential; syr.gravity.authority-ambiguity is rated formation_confidence 'Contested'. GEDSH, the source given, is not vendored. The episode rests partly on late sources and is not something 'our record shows plainly'."
+  },
+  {
+   "answer_words": "We called it the Gospel of the Mixed, Ewangeliyon da-Mhallete, though we cannot say how early that name was used.",
+   "source_words": "a claim that the Diatessaron's Syriac name is securely dated to our years",
+   "type": "other: internal tension",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.diatessaron-normative not_for. 'We called it' asserts the community's use of the name, while the same sentence concedes its date is uncertain."
+  }
+ ]
+}

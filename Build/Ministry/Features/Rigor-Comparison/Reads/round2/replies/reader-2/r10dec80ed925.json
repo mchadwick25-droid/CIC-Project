@@ -1,0 +1,93 @@
+{
+ "item_id": "r10dec80ed925",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no misquotations, but the archery picture is given as the world's own image of sin when the pack's Clement passages frame sin as 'contrary to reason' and healed by a physician, and the archery comes only from a project term record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or pulled from its setting; the medicinal-over-juridical framing follows the record's reading of Clement's Instructor."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'An arrow that misses is guilty of nothing' and 'not a sentence' push past the sources, which keep sin under 'righteous judgment' and forgiveness even while the doctor's imagery leads."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that guilt at birth was not how they spoke, then says what they held instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the world's common ground without making one teacher's speculation the world's teaching, and it rightly leaves Origen's soul-descent aside."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and personal, carried by a single image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "No disputed matter is presented as settled, and the world's own non-use of 'guilt at birth' is stated plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, through the world's convictions about the image, formation and baptism."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia is glossed before use, and the sentences are short and plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It leaves out the record's core content (a real, universal fall from Adam, inherited as death and weakness, and ratified by each soul) and Clement's own physician image, replacing them with an etymological picture."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Our word for sin is missing the mark (hamartia), and the picture is archery.",
+   "source_words": "by which manifestly sins are meant which are contrary to reason. ... the paternal Word is the only Pæonian physician of human infirmities, and the holy charmer of the sick soul.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786): the world's attested image is the physician and sin as irrational; the archery picture rests only on the project term record alx.term.hamartia (named-not-rechecked)"
+  },
+  {
+   "answer_words": "An arrow that misses is guilty of nothing; it has not landed where it was sent.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression “therefore,” according to which the righteous judgment follows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786); record alx.dw.original-sin position 'Each soul's own consent is involved. The fall is ratified, not just suffered.'"
+  },
+  {
+   "answer_words": "it is a wound in direction, not a sentence.",
+   "source_words": "The penalty of death was real, but the need was to be turned back, not only forgiven.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.hamartia senses.translational ('not only'), and record alx.dw.original-sin ('The doctor's imagery outweighed the courtroom's', which means outweighed, not replaced)"
+  },
+  {
+   "answer_words": "Sin is that aim bent toward lesser goods that cannot fill it, a real condition we all share.",
+   "source_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded. Our teachers spoke of inherited death and weakness.",
+   "type": "other: omission of the inherited fall that the question turns on",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.original-sin text and positions; the reply never says the condition comes from a fall or is inherited"
+  }
+ ]
+}

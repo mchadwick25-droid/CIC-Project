@@ -1,0 +1,61 @@
+{
+  "kind": "story",
+  "parts": 1,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "PASS"
+    },
+    {
+      "stage": "outside",
+      "result": "PASS"
+    }
+  ],
+  "outcome": "released",
+  "usage": {
+    "author": 66000,
+    "seat-plan-seeker": 79101,
+    "seat-plan-skeptic": 78965,
+    "author-fable": 120000,
+    "seat-brief-scholar": 80587,
+    "seat-brief-pastor": 81060,
+    "seat-brief-teacher": 80479,
+    "seat-brief-reassessing": 80310,
+    "seat-brief-seeker": 80879,
+    "seat-brief-skeptic": 80207,
+    "claims-check": 122489,
+    "source-check": 85000,
+    "recheck": 81000,
+    "listen": 92000,
+    "ai-skeptic": 79294,
+    "last-check": 85000,
+    "recheck-reword": 66000
+  },
+  "reported": {
+    "author": 10000,
+    "seat-plan-seeker": 79101,
+    "seat-plan-skeptic": 78965,
+    "author-fable": 120000,
+    "seat-brief-scholar": 80587,
+    "seat-brief-pastor": 81060,
+    "seat-brief-teacher": 80479,
+    "seat-brief-reassessing": 80310,
+    "seat-brief-seeker": 80879,
+    "seat-brief-skeptic": 80207,
+    "claims-check": 122489,
+    "source-check": 85000,
+    "recheck": 81000,
+    "listen": 92000,
+    "ai-skeptic": 79294,
+    "last-check": 85000,
+    "recheck-reword": 66000
+  }
+}

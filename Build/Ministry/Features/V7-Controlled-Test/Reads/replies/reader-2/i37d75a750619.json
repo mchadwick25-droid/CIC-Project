@@ -1,0 +1,105 @@
+{
+ "item_id": "i37d75a750619",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims match the records, but it garbles Bagnall's date ('before c. 189-231') and says the world never uses post-200 material while citing Tertullian c. 208."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin, Pliny and Ignatius are each used as they work in their own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It overclaims that a scholar would find the quotes 'against the Greek or Latin' when those passages are not located, and it overstates how far the Egypt boundary depends on Bagnall."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly what would survive and what would draw challenge."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's strand, Rome's strand and the project's own framing distinct and names them."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The 'First/Second/Third' structure and the 'We never...' list read as a report rather than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the real disputes, but it overstates the Bagnall dependency and is overconfident that the citations 'would hold'."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it is project-speak ('this window', 'confidence ratings', 'this world's own voice') rather than a member speaking."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The question is deep, but this runs to a lecture with a long list of refusals."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "'Anti-docetic', 'pseudepigraphic', 'papyrological argument from silence', 'presbytery', 'New Prophecy' and 'Dura-Europos' need specialist knowledge."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The words are there. A scholar checking our quotes against the Greek or Latin would find them.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "source_passages_unresolved for pahc.witness.jesus-as-god (Ignatius) and pahc.story.pliny-interrogation (Pliny). Only Justin is located, and only in the ANF English translation, so checking against the Greek or Latin is not shown."
+  },
+  {
+   "answer_words": "Egyptian Christian evidence essentially silent before c. 189-231.",
+   "source_words": "finds Egyptian Christian evidence essentially silent before Bishop Demetrius's episcopate (189-231 CE)",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.contested.egypt-exclusion claim. The span is Demetrius's episcopate, not a date before which evidence is silent."
+  },
+  {
+   "answer_words": "If later papyrological finds or alternate readings weaken his argument, our geographic boundary weakens with it.",
+   "source_words": "the papyrological half of this exclusion's support would weaken - though the separate formation-logic distinction (Doc_01 SS8.2) and the Alexandrian tradition's own independently-dated later emergence (pahc.force.alexandria-emergence) would still stand on their own",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.contested.egypt-exclusion concedes and divergence_note ('rests substantially, not entirely'). The answer drops the second, Bagnall-independent line of support."
+  },
+  {
+   "answer_words": "We never import Dura-Europos, the catacombs, or post-200 material.",
+   "source_words": "Marcion's own churches, an established rival institution by c. 180-208 per Tertullian's and Irenaeus's shared treatment",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.contemporary-rival-movements manifestations and sources (Tertullian, Adversus Marcionem). The world's own records draw on material from after c. 200, so the absolute 'never' is not true."
+  },
+  {
+   "answer_words": "We choose voiced thinness over silent honesty, and we mark the thinness plainly every time it matters.",
+   "source_words": "We would rather tell you that plainly than put words in their mouths now.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.enslaved-voices statement. Craft: setting 'voiced thinness' against 'silent honesty' suggests the voice trades honesty away, which is the opposite of what it means to say."
+  },
+  {
+   "answer_words": "The hardest line to defend is this: we speak as the voice of a world, not as a bibliography with confidence ratings attached to every sentence.",
+   "source_words": "If you want the hardest true thing about us, it is this: we never agreed on who should lead.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.what-we-never-settled text. Craft: project-apparatus language ('confidence ratings', 'voice of a world', 'this window') breaks the member's voice and reads as the system describing itself."
+  },
+  {
+   "answer_words": "Nearly everything vivid about the single bishop, the presbytery around him, the one eucharist, and the anti-docetic boundary rests on one corpus.",
+   "source_words": "the monarchical bishop, the presbytery around him, the one-eucharist instruction, the martyrdom-longing, and the anti-docetic boundary all rest on one corpus",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.core.house-church cautions 1. Accessibility: 'anti-docetic', 'presbytery' and, a line later, 'pseudepigraphic' are carried over from the record without explanation."
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+  "shortDescription": "Pliny the Younger was a Roman governor of Bithynia, a province on the Black Sea, who around 112 wrote to the emperor Trajan about how he had tried people accused of being Christians. His letter and Trajan's short reply, that Christians were not to be hunted out but were to be punished if reported and proved guilty, are a Roman judge's own record of the church on trial.",
+  "label": "Outside witness",
+  "knownFor": "A Roman governor whose letter to the emperor Trajan tells how he tried Christians in Bithynia and what people who had left the faith told him of their worship.",
+  "otherNames": [
+    "Plinius Caecilius Secundus",
+    "Plinius Secundus"
+  ],
+  "datesNote": "Around 112. No old source gives the year.",
+  "placeNote": "Bithynia, a Roman province on the Black Sea coast, in what is now Turkey",
+  "role": "Roman governor",
+  "timeline": [
+    {
+      "when": "Date unknown",
+      "headline": "Christians already in the region",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "The First Letter of Peter is addressed to the scattered believers in Pontus, Galatia, Cappadocia, Asia and Bithynia.",
+          "reference": "1 Peter 1:1, webbe_world-english-bible-british-edition.xml, line 94902",
+          "note": "The letter gives no date. Pliny's own letter shows Christians in the province before him: some told him they had left the faith years before, one twenty years before (Letters 10.96, Mirbt lines 2786-2788)."
+        }
+      ]
+    },
+    {
+      "when": "About 112",
+      "headline": "A governor's letter from Bithynia",
+      "witness": "Pliny's own letter to Trajan (Letters 10.96)",
+      "lines": [
+        {
+          "when": "About 112",
+          "text": "Writes to the emperor Trajan, as he says it is his custom to refer to him every question on which he is in doubt.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2768-2769",
+          "note": "The old sources do not give the year."
+        },
+        {
+          "when": "About 112",
+          "text": "Admits he has never been present at a trial of Christians, so does not know what is usually punished, or how far to search.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2771-2772"
+        },
+        {
+          "when": "About 112",
+          "text": "Asks whether age should make a difference, whether pardon is given to those who repent, and whether the name alone, or only the crimes joined to it, is punished.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2772-2775"
+        },
+        {
+          "when": "About 112",
+          "text": "Has already asked each accused whether he is a Christian; those who confess he asks a second and a third time, threatening punishment, and those who hold firm he orders led away.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2776-2778",
+          "note": "He gives no number and does not use the word death. Tertullian reads it as condemnation and Eusebius as death."
+        },
+        {
+          "when": "About 112",
+          "text": "Gives his reason: whatever it was they confessed, their stubbornness and unbending obstinacy deserved punishment.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2778-2779"
+        },
+        {
+          "when": "About 112",
+          "text": "Marks others, because they are Roman citizens, to be sent to Rome.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2779-2780",
+          "note": "The letter does not say what became of them."
+        },
+        {
+          "when": "About 112",
+          "text": "As the cases spread, an anonymous list is posted with the names of many people.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2780-2782"
+        },
+        {
+          "when": "About 112",
+          "text": "Releases those who deny being Christians once they call on the gods after him, offer incense and wine before Trajan's statue, which he had ordered brought in among the statues of the gods, and curse Christ; he says real Christians cannot be made to do any of it.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2782-2785",
+          "note": "The Latin has it as what is said, so this is his hearsay."
+        },
+        {
+          "when": "About 112",
+          "text": "Others named by an informer say they were Christians once and had stopped, some three years before, some longer, one twenty years; they too honor the statues and curse Christ.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2786-2788"
+        },
+        {
+          "when": "About 112",
+          "text": "These former Christians tell him they met on a fixed day before dawn, sang or said a hymn to Christ as to a god in turn, and swore an oath not to commit a crime but never to steal, rob, commit adultery, break their word or deny a deposit.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2789-2792",
+          "note": "What he knows of the worship is their account. The Latin carmen is a hymn or a set form of words; its form is uncertain."
+        },
+        {
+          "when": "About 112",
+          "text": "They add that they then parted and met again to eat ordinary, harmless food, and that they stopped this after his edict banning clubs, issued on Trajan's orders.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2793-2795"
+        },
+        {
+          "when": "About 112",
+          "text": "Has two slave women, who were called ministers, questioned under torture, and finds nothing but a twisted, excessive cult.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2795-2797",
+          "note": "His Latin is superstitio prava, immodica. The record gives neither their names nor what became of them."
+        },
+        {
+          "when": "About 112",
+          "text": "Stops the hearings and writes, because the matter is worth consulting about on account of the number in danger, of every age and rank and both sexes, in cities, villages and countryside alike.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2797-2801",
+          "note": "The spread is his own claim."
+        },
+        {
+          "when": "About 112",
+          "text": "Says the temples, almost deserted, are beginning to fill again, the long-neglected rites to be kept, and feed for sacrificial animals to sell; so a great crowd could be set right if there were room for repentance.",
+          "reference": "Pliny, Letters 10.96, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2802-2805",
+          "note": "His own claim, made to argue for pardon."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "Trajan's reply",
+      "witness": "Trajan's own reply (Letters 10.97), five sentences",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Tells Pliny he has followed the right course in the cases of those brought before him as Christians, and that no fixed rule can be laid down for every case.",
+          "reference": "Trajan, Letters 10.97, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2809-2811",
+          "note": "The reply is not dated; it answers Pliny's letter."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Rules that Christians are not to be hunted out, but are to be punished if they are reported and proved guilty.",
+          "reference": "Trajan, Letters 10.97, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2811, 2816",
+          "note": "He does not say in so many words whether the name alone is a crime; his rule punishes anyone proved a Christian who will not deny it."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Orders that whoever denies being a Christian and shows it by praying to the gods is to be pardoned on repenting, though suspected in the past.",
+          "reference": "Trajan, Letters 10.97, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2816-2818"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Says anonymous lists have no place in any charge, since they set the worst example and do not belong to the emperor's own age.",
+          "reference": "Trajan, Letters 10.97, Latin in Mirbt, mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt, lines 2818-2819"
+        }
+      ]
+    },
+    {
+      "when": "Under the emperor Severus",
+      "headline": "Tertullian answers the ruling",
+      "witness": "Tertullian's Apology, chapter 2",
+      "lines": [
+        {
+          "when": "Under the emperor Severus",
+          "text": "Writes the Apology, a defense of the Christians addressed to the governors of the Roman empire.",
+          "reference": "Tertullian, Apology 1, tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt, line 11034",
+          "note": "Less than a century after Pliny. Tertullian says Severus had only just repealed the Papian laws (Apology 4, anf03_tertullian.xml, lines 1781-1782)."
+        },
+        {
+          "when": "Under the emperor Severus",
+          "text": "Tells that Pliny, ruling a province, condemned some Christians and drove some from their steadfastness, was troubled by their numbers, and asked Trajan what to do; that he found against them only a stubborn refusal to sacrifice and meetings before dawn to sing to Christ and God, with a pledge against murder, adultery and fraud.",
+          "reference": "Tertullian, Apology 2, tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt, lines 11653-11658, 11724-11727; English anf03_tertullian.xml, lines 1566-1583",
+          "note": "Tertullian summarizes and leaves out the anonymous list, the cursing of Christ, the tortured women and the temples. Thelwall's English adds to death; the Latin says only condemned."
+        },
+        {
+          "when": "Under the emperor Severus",
+          "text": "Tells that Trajan wrote back that Christians were not to be sought out, but were to be punished if brought before him.",
+          "reference": "Tertullian, Apology 2, tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt, lines 11726-11727"
+        },
+        {
+          "when": "Under the emperor Severus",
+          "text": "Attacks the ruling as confused by necessity: it forbids a search for them as if they were innocent, and orders them punished as if they were guilty; it spares and it rages.",
+          "reference": "Tertullian, Apology 2, tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt, lines 11728-11730; English anf03_tertullian.xml, lines 1583-1587"
+        },
+        {
+          "when": "Under the emperor Severus",
+          "text": "Says in a later chapter that Trajan made the persecuting laws to some extent void by forbidding the search for Christians.",
+          "reference": "Tertullian, Apology 5, tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt, line 13090; English anf03_tertullian.xml, lines 1858-1861",
+          "note": "He both attacks the ruling and counts it a partial relief."
+        }
+      ]
+    },
+    {
+      "when": "In Eusebius's time",
+      "headline": "Eusebius carries it into Greek",
+      "witness": "Eusebius, Church History 3.33",
+      "lines": [
+        {
+          "when": "In Eusebius's time",
+          "text": "Writes that Pliny, one of the most noted of governors, was disturbed by the great number of martyrs and wrote to the emperor about the multitude put to death for their faith.",
+          "reference": "Eusebius, Church History 3.33, npnf201_eusebius-church-history-life-of-constantine.xml, lines 19446-19451",
+          "note": "Eusebius wrote about two centuries after Pliny. Pliny gives no number (Letters 10.96, Mirbt lines 2776-2779)."
+        },
+        {
+          "when": "In Eusebius's time",
+          "text": "Writes that Trajan's reply, that the race of Christians was not to be sought out but punished when found, checked the persecution to a certain degree, though plots and local persecutions went on.",
+          "reference": "Eusebius, Church History 3.33, npnf201_eusebius-church-history-life-of-constantine.xml, lines 19541-19553"
+        },
+        {
+          "when": "In Eusebius's time",
+          "text": "Says he took his account from the Latin Apology of Tertullian.",
+          "reference": "Eusebius, Church History 3.33, npnf201_eusebius-church-history-life-of-constantine.xml, lines 19555-19556",
+          "note": "What follows in his chapter is his translation of Tertullian's passage (lines 19556-19560)."
+        }
+      ]
+    },
+    {
+      "when": "In Jerome's time",
+      "headline": "The chronicle grows the dead",
+      "witness": "Eusebius's Chronicle in Jerome's Latin",
+      "lines": [
+        {
+          "when": "In Jerome's time",
+          "text": "Has it that Pliny, ruling a province, had killed very many Christians, and, frightened by their number, asked Trajan what to do; Trajan, moved, replied that they were not to be sought out but punished if brought forward, and Tertullian is named as the source.",
+          "reference": "Eusebius, Chronicle, Jerome's Latin, jerome_eusebii-chronici-canones-lat_fotheringham1923.txt, lines 42246-42260",
+          "note": "Jerome continued the Chronicle to 378. Pliny gives no number; the count grows from Tertullian's some condemned to Eusebius's multitude to this."
+        },
+        {
+          "when": "Under the consuls Hasta and Piso, about 114",
+          "text": "Prosper copies the entry almost word for word, under the consuls Hasta and Piso, without its naming of Tertullian.",
+          "reference": "Prosper, Chronicle, prosper_chronica-minora-1-lat_mommsen1892.txt, lines 49065-49079",
+          "note": "The year of those consuls is about 114. It is where Prosper files the entry, not a date given by Pliny's letter."
+        }
+      ]
+    },
+    {
+      "when": "In Sulpicius Severus's time",
+      "headline": "A softened memory",
+      "witness": "Sulpicius Severus, who does not name Pliny",
+      "lines": [
+        {
+          "when": "In Sulpicius Severus's time",
+          "text": "Tells that under Trajan came the third persecution, and that Trajan, finding after torture and racking nothing in the Christians worthy of death or punishment, forbade any further cruelty against them.",
+          "reference": "Sulpicius Severus, Chronicle, sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt, lines 4912-4914; English npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lines 10761-10764",
+          "note": "Pliny's torture and finding have become Trajan's, and the reply an end to cruelty, which its words do not say (Letters 10.97, Mirbt lines 2811-2818). The census dates him about 363 to 420."
+        }
+      ]
+    },
+    {
+      "when": "The thirteenth century",
+      "headline": "The story still told in Syriac",
+      "witness": "Bar Hebraeus, in the editors' Latin",
+      "lines": [
+        {
+          "when": "The thirteenth century",
+          "text": "Tells in his chronicle of the patriarchs of Antioch, just after Ignatius, that in the time of Pliny, who condemned many Christians to death, Pliny wrote to Trajan that he found nothing wrong in them beyond their refusal to worship idols and their rising early to worship Christ as God, and that Trajan ordered Christians not to be sought out.",
+          "reference": "Bar Hebraeus, Ecclesiastical Chronicle, barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt, lines 3900-3913",
+          "note": "Bar Hebraeus lived 1226 to 1286. The file holds only the editors' Latin of his Syriac."
+        }
+      ]
+    },
+    {
+      "when": "1890",
+      "headline": "A translator reads the reply as making the faith a crime",
+      "witness": "Arthur McGiffert, Eusebius's translator",
+      "lines": [
+        {
+          "when": "1890",
+          "text": "Reads Trajan's reply as making the faith itself a crime.",
+          "reference": "Arthur McGiffert, note to Eusebius, Church History 3.33, npnf201_eusebius-church-history-life-of-constantine.xml, lines 19561-19576",
+          "note": "Historians have argued whether the reply protected Christians."
+        }
+      ]
+    }
+  ],
+  "keyWorks": [
+    {
+      "title": "Letters, Book 10, letter 96, with Trajan's reply",
+      "about": "his trials of Christians, what people who had left the faith told him of their worship before dawn, and Trajan's reply that Christians were not to be hunted out, but were to be punished if reported and proved guilty"
+    }
+  ],
+  "legacy": {
+    "remembered": [
+      "Tertullian of Carthage, defending the Christians, attacked Trajan's reply to him: \"It forbids them to be sought after as innocent, and it commands them to be punished as guilty.\"",
+      "Eusebius of Caesarea, working from Tertullian, calls him \"one of the most noted of governors\" and says the persecution \"was to a certain degree checked\" after Trajan's reply.",
+      "In Jerome's Latin of Eusebius's Chronicle, Pliny had killed very many Christians, though his own letter gives no number.",
+      "Sulpicius Severus tells it without Pliny's name: Trajan, finding after torture nothing in the Christians worthy of death, forbade any further cruelty."
+    ]
+  },
+  "uncertain": [
+    "Pliny writes as the official who held the trials. What he reports of the Christians' worship, he says, came from those who had left the faith.",
+    "The Library holds no edition of Pliny's other letters; the Latin of these two is in Carl Mirbt's source book. The full English of the letter and of Trajan's reply is in Arthur McGiffert's note to Eusebius. Tertullian and Eusebius give only a short summary, without the two slave women, the torture or the temples.",
+    "No held primary source gives the years of his birth or death.",
+    "Pliny gives no number of those he had led away, and does not use the word death. Later writers take it that they died, and their counts of the dead grow.",
+    "The record does not say what became of the two slave women, of the citizens sent to Rome, or of the Christians of Bithynia after Trajan's reply.",
+    "The numbers in danger and the temples filling again are Pliny's own claims, made in a letter that argues for pardon.",
+    "Whether Trajan's reply protected Christians is argued. Tertullian attacks it yet says it partly blunted the laws, Eusebius says it checked the persecution to a degree, and Arthur McGiffert, Eusebius's translator, read it as making the faith itself a crime."
+  ],
+  "sources": {
+    "ownWords": [
+      {
+        "title": "Letters, Book 10, letters 96 and 97, in English in McGiffert's note to Eusebius's Church History, Book 3, chapter 33",
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Letters, Book 10, letters 96 and 97, in Latin, ed. C. F. W. Müller, in Carl Mirbt's Quellen zur Geschichte des Papsttums, documents 14 and 15",
+        "language": "Latin",
+        "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt"
+      }
+    ],
+    "about": [
+      {
+        "title": "Apology, chapter 2",
+        "author": "Tertullian of Carthage",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf03_tertullian.xml"
+      },
+      {
+        "title": "Apology, chapter 2 (ed. Franz Oehler)",
+        "author": "Tertullian of Carthage",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+      },
+      {
+        "title": "Church History, Book 3, chapter 33, with McGiffert's notes",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Chronicle of Eusebius, in Jerome's Latin (ed. John Knight Fotheringham)",
+        "author": "Jerome",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+      },
+      {
+        "title": "Chronicle",
+        "author": "Prosper",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/prosper_chronica-minora-1-lat_mommsen1892.txt"
+      },
+      {
+        "title": "Chronicle, book 2",
+        "author": "Sulpicius Severus",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt"
+      },
+      {
+        "title": "Chronicle, book 2",
+        "author": "Sulpicius Severus",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml"
+      },
+      {
+        "title": "Ecclesiastical Chronicle, volume 1, in the editors' Latin",
+        "author": "Bar Hebraeus",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872.txt"
+      },
+      {
+        "title": "First Letter of Peter, chapter 1",
+        "author": null,
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/webbe_world-english-bible-british-edition.xml"
+      }
+    ]
+  },
+  "briefSources": [
+    {
+      "title": "Letters, Book 10, letters 96 and 97, in Latin, in Carl Mirbt's source book",
+      "author": "Pliny the Younger",
+      "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt"
+    },
+    {
+      "title": "Letters, Book 10, letters 96 and 97, in English in McGiffert's note to Church History 3.33",
+      "author": "Pliny the Younger",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Apology, chapter 2, in English",
+      "author": "Tertullian of Carthage",
+      "file": "cic/texts/anf03_tertullian.xml"
+    },
+    {
+      "title": "Apology, chapter 2, in Latin",
+      "author": "Tertullian of Carthage",
+      "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt"
+    },
+    {
+      "title": "Church History, Book 3, chapter 33",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Chronicle of Eusebius, in Jerome's Latin",
+      "author": "Jerome",
+      "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+    }
+  ],
+  "briefReferences": [
+    "Pliny, Letters 10.96, Latin ed. C. F. W. Müller in Carl Mirbt's source book, with Arthur McGiffert's English in his note to Eusebius, Church History 3.33: he had never attended a trial of Christians, and did not know what was punished or how hard to search.",
+    "McGiffert's note: a man of letters, governor of Bithynia from 110 or 111. Mirbt dates the two letters 111 to 113; the story says around the year 112.",
+    "Letters 10.96: the three questions and the threat, those who held firm led away, citizens sent to Rome. Tertullian's Apology, chapter 2, reads it as condemnation, and Eusebius as death.",
+    "Letters 10.96: the charges spreading, the anonymous list, the gods, the incense and wine before Trajan's statue, the cursing of Christ.",
+    "Letters 10.96: those who had stopped being Christians, the meeting before dawn, the hymn to Christ as to a god, the oath, the meal, the ban on clubs, the two slave women called ministers, tortured, and the twisted, excessive cult.",
+    "Letters 10.96: every age and rank, towns and countryside, the temples almost deserted and filling again, room for repentance.",
+    "Letters 10.97, Trajan's reply: no fixed rule; not to be hunted out; punished if reported and proved; pardon for those who denied it and prayed to the gods; anonymous lists not of our age.",
+    "Tertullian, Apology, chapter 2, in Latin (ed. Franz Oehler) and in S. Thelwall's English: his summary of the letter, and his attack on the ruling. Its opening addresses the governors of the Roman empire.",
+    "Eusebius, Church History 3.33, tr. McGiffert: taken from Tertullian's Apology; the great number of martyrs; the persecution checked to a degree. Eusebius's Chronicle in Jerome's Latin: very many Christians killed. McGiffert's note: the reply made it a crime in law to be a Christian."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "Those who confessed, I asked a second and a third time, and I threatened them with punishment. Those who held firm, I ordered to be led away. For I did not doubt that, whatever it was they confessed, their stubbornness and unbending obstinacy surely deserved punishment.",
+      "printed": "if they have confessed, I have asked them a second and third time, threatening them with punishment; if they have persisted, I have commanded them to be led away to punishment. For I did not doubt that whatever that might be which they confessed, at any rate pertinacious and inflexible obstinacy ought to be punished.",
+      "work": "Pliny, Letters 10.96, tr. Arthur McGiffert, in his note to Eusebius, Church History 3.33",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "19471-19476",
+      "original": "Confitentes iterum ac tertio interrogavi, supplicium minatus; perseverantes duci iussi. Neque enim dubitabam, qualecumque esset quod faterentur, pertinaciam certe et inflexibilem obstinationem debere puniri.",
+      "originalFile": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+      "originalLines": "2777-2779",
+      "secondReading": "same"
+    },
+    {
+      "modern": "They are not to be hunted out. If they are reported and proved guilty, they are to be punished.",
+      "printed": "They are not to be searched for; if they are accused and convicted, they are to be punished;",
+      "work": "Trajan, in Pliny, Letters 10.97, tr. Arthur McGiffert, in his note to Eusebius, Church History 3.33",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "19526-19527",
+      "original": "Conquirendi non sunt: si deferantur et arguantur, puniendi sunt",
+      "originalFile": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+      "originalLines": "2811-2816",
+      "secondReading": "same"
+    },
+    {
+      "modern": "our age",
+      "printed": "our age",
+      "work": "Trajan, in Pliny, Letters 10.97, tr. Arthur McGiffert, in his note to Eusebius, Church History 3.33",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "19533",
+      "original": "nostri saeculi",
+      "originalFile": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+      "originalLines": "2819",
+      "secondReading": "checked at card"
+    },
+    {
+      "modern": "What a ruling, confused by necessity!",
+      "printed": "O miserable deliverance,—under the necessities of the case, a self-contradiction!",
+      "work": "Tertullian, Apology, chapter 2, tr. S. Thelwall",
+      "file": "cic/texts/anf03_tertullian.xml",
+      "lines": "1583-1585",
+      "original": "O sententiam necessitate confusam!",
+      "originalFile": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+      "originalLines": "11728",
+      "secondReading": "same"
+    },
+    {
+      "modern": "It forbids a search for them, as if they were innocent, and it orders them punished, as if they were guilty. It spares and it rages; it looks away and it punishes.",
+      "printed": "It forbids them to be sought after as innocent, and it commands them to be punished as guilty. It is at once merciful and cruel; it passes by, and it punishes.",
+      "work": "Tertullian, Apology, chapter 2, tr. S. Thelwall",
+      "file": "cic/texts/anf03_tertullian.xml",
+      "lines": "1585-1587",
+      "original": "Negat inquirendos ut innocentes, et mandat puniendos ut nocentes. Parcit et saevit, dissimulat et animadvertit.",
+      "originalFile": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+      "originalLines": "11728-11730",
+      "secondReading": "same"
+    },
+    {
+      "modern": "disturbed by the great number of martyrs",
+      "printed": "disturbed by the great number of martyrs",
+      "work": "Eusebius, Church History 3.33, tr. Arthur McGiffert",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "19449",
+      "secondReading": "same"
+    },
+    {
+      "modern": "had killed very many Christians",
+      "printed": "plurimos Christianorum interfecisset",
+      "work": "Eusebius, Chronicle, in Jerome's Latin, ed. John Knight Fotheringham",
+      "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
+      "lines": "42247-42248",
+      "secondReading": "checked at card"
+    }
+  ]
+}

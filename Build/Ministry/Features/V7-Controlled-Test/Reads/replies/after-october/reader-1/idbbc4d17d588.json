@@ -1,0 +1,14 @@
+{
+ "item_id": "idbbc4d17d588",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars, or abjure the Semitic love of clothing thoughts in mythological forms.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius, HE IV.30, npnf201 lines 26519-26666 (Hort quoted in the editor's note), cited by syr.dw.god itself. The record does support an agreement on free will against fate (use_note.means; syr.core caution 1). But 'the stars do not rule us' is stated flatly, as if Bardaisan agreed with it outright. His own cited source shows him still tied to the stars. The outside referee adds that Bardaisan gave fate, working through the heavenly bodies, real power over bodily circumstances, and that Ephrem attacked him as an astrologer. The shared ground was narrower than the answer says, and its limits are not marked. This was not among my filed errors."
+  }
+ ]
+}

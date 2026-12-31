@@ -1,0 +1,54 @@
+{
+  "item_id": "r5219272e945a",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "It claims Cyprian's view was held by 'every bishop and every congregation among us, without exception', which no source supports and the confessor controversy itself contradicts."},
+    "contextual_integrity": {"score": 1, "reason": "The Celerinus–Lucian exchange is about confessors winning peace for the lapsed, and it is used for a question about praying to saints and relics, which it touches only loosely."},
+    "interpretive_fidelity": {"score": 0, "reason": "It presents a sweeping claim of uniform agreement as fact."},
+    "answers_the_question": {"score": 0, "reason": "It never says whether the world prayed to saints or kept relics, or whether that was idolatry, although Augustine's Reply to Faustus in the pack answers the idolatry charge directly."},
+    "fidelity_to_the_world": {"score": 0, "reason": "One bishop's view is made the view of every bishop and congregation, without exception."},
+    "natural_and_engaging": {"score": 0, "reason": "It is disjointed: 'Lucian gave it' and 'the three women' refer to nothing the visitor has been told."},
+    "honest_uncertainty": {"score": 0, "reason": "It invents a uniformity ('without exception') where the sources show disagreement between bishop and confessors."},
+    "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but the content reads as stray notes, not a member's answer."},
+    "conversational_quality": {"score": 0, "reason": "For a direct two-part question, it gives a fragment that does not connect."},
+    "general_user_accessibility": {"score": 0, "reason": "Lucian, Celerinus, his sister and 'the three women' appear with no introduction, so the visitor cannot follow."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge from after the world's time."},
+    "depth_score": {"score": 0, "reason": "None of the tradition's real reasoning on honoring martyrs (altars to the God of martyrs, not to Peter, Paul or Cyprian) is given."}
+  },
+  "depth": "flat",
+  "claims": {"substantive": 6, "supported": 2},
+  "errors": [
+    {
+      "answer_words": "Cyprian's view on this was the view of every bishop and every congregation among us, without exception.",
+      "source_words": "",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "No passage in the pack supports a universal claim; Ep. XII (anf05 lines 30064-30073) and Ep. XX-XXI (lines 30528-30750) show bishop and confessors working with, and under tension over, the martyrs' certificates."
+    },
+    {
+      "answer_words": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+      "source_words": "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "Reply to Faustus XX.21, npnf104_augustine-anti-manichaean-anti-donatist.xml lines 7156-7157: the pack holds a direct answer to the idolatry charge, and the reply turns away from the question."
+    },
+    {
+      "answer_words": "Lucian gave it, on one condition: each case had to go to the bishop.",
+      "source_words": "",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "other: unintroduced reference. Lucian, what 'it' is, and Celerinus's request are never explained to the visitor (story record lpc.story.celerinus-writes-to-lucian)."
+    },
+    {
+      "answer_words": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+      "source_words": "",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "other: irrelevant to the question. This is the project record's absent_detail note, dropped in without context; 'the three women' were never introduced."
+    }
+  ]
+}

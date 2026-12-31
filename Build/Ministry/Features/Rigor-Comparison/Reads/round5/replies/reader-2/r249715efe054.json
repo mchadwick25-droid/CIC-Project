@@ -1,0 +1,54 @@
+{
+  "item_id": "r249715efe054",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Clement 'Sicilian bee' passage keeps its meaning, but it is a modernized rendering inside quotation marks rather than the wording of Stromata I.1."},
+    "contextual_integrity": {"score": 2, "reason": "Clement's tribute is used correctly as a personal tribute to a teacher, not as evidence of an office."},
+    "interpretive_fidelity": {"score": 1, "reason": "The shift of formation toward the bishop after Origen's break and after Nicaea is a project reconstruction rated 'Dominant Modern Reconstruction', and it is stated as plain fact."},
+    "answers_the_question": {"score": 2, "reason": "It addresses the challenge directly: the record shows teachers and students, and the world's self-understanding rests on the teacher bond, not on an institution."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement's voice and the Eusebian succession apart and does not let one author speak for all."},
+    "natural_and_engaging": {"score": 2, "reason": "The bee image makes it concrete, and it reads as a person talking."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the institutional question cannot be settled from its sources."},
+    "world_embodiment": {"score": 1, "reason": "The first and last paragraphs read as a historian weighing source dependence, not as a member speaking."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to the question, and the Facilitator's handoff is brief."},
+    "general_user_accessibility": {"score": 2, "reason": "'Didaskalos' is glossed, and the names are introduced in context."},
+    "inside_time_and_tradition": {"score": 0, "reason": "Theon gives the modern verdict that the succession 'rests almost entirely on Eusebius' in the project's own lexicon wording, and he answers the modern 'loose circle' thesis ('we do not call it a loose circle either'), after the Facilitator has said he cannot weigh in."},
+    "depth_score": {"score": 2, "reason": "It gives the world's own account of a teacher's authority and Clement's own words about his teacher."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "What it shows well is the teachers and their students. That a formal school stood behind them, with an unbroken line of heads running from Pantaenus through Clement and Origen and on, rests almost entirely on Eusebius.",
+      "source_words": "What our sources show well is the teachers and students. That it was a formal school rests almost entirely on Eusebius.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "The words come from project lexicon alx.term.catechetical-school (plain_meaning), and the judgment comes from modern scholarship (alx.contested.didaskaleion-institution held_against: 'Modern scholarship divides... van den Broek 1995...'), here voiced by the Representative."
+    },
+    {
+      "answer_words": "So we do not call it an established institution, and we do not call it a loose circle either.",
+      "source_words": "Scholars came long after the year 400, so Theon cannot report their views or weigh in on them.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "Theon takes a position on van den Broek's modern 'loose circle' thesis, which the Facilitator's own framing in the reply rules out."
+    },
+    {
+      "answer_words": "After the break between Origen and Demetrius, and as the bishop's authority grew after Nicaea, the weight of formation moved toward the bishop's teaching.",
+      "source_words": "",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Project record alx.gravity.learning-formation carries formation_confidence 'Dominant Modern Reconstruction', and no source passage supports it; the reply states it as plain fact."
+    },
+    {
+      "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+      "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Clement, Stromata I.1, anf02 lines 27492-27495: a modernized rendering is given in quotation marks as Clement's words; the meaning is kept."
+    }
+  ]
+}

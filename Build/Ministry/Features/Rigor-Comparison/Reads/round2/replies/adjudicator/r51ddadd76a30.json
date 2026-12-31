@@ -1,0 +1,120 @@
+{
+ "item_id": "r51ddadd76a30",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted and the Corinth case is right in outline, but 'It sent a long letter, pleading' leaves out the messengers Rome sent and the letter's direct command that the authors of the sedition 'submit yourselves to the presbyters'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement is cast as a plea alone, which loosens its own commanding tone, though the core point that Rome had no means to force Corinth survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'the letters are the settling' turns one channel into the whole process, an unmarked generalisation the sources do not support."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no single judge settled disputes and then gives its evidence, answering both parts of the question directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the overseer's authority local, but presents letter-writing as the world's whole way of settling and passes over the Asian meetings that examined and expelled the New Prophecy."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Direct and vivid, with a concrete case and a candid close."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names an honest limit about Corinth's response, but states flatly that settling happened by letter when the pack shows meetings in Asia that declared a teaching false and expelled its followers."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a household with its overseer, its table and the letters it receives."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs sized to a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; 'overseer' is clear from its setting."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words reaches past the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Corinth case and the anti-docetic boundary in outline but none of the sources' own reasoning, such as Clement's appeal to the apostolic chain of appointment or the Asian process of examining and expelling."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "No one settled it the way a judge settles a case. We wrote to each other.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Anti-Montanist Anonymous, anf07 line 11308 (records pahc.quote.asia-rejected-new-prophecy and pahc.witness.god-and-argument): within the world's years, repeated meetings across Asia examined, rejected and expelled; the reply reduces all settling to correspondence."
+  },
+  {
+   "answer_words": "Because the letters are the settling.",
+   "source_words": "subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308; the pack also shows Ignatius's bishop-centred refusal of rival tables (pahc.story.one-eucharist-under-bishop). Letters were one means of settling, not the settling itself."
+  },
+  {
+   "answer_words": "Rome did not send a judge. It sent a long letter, pleading, with no power to make Corinth obey.",
+   "source_words": "Ye therefore, who laid the foundation of this sedition, submit yourselves to the presbyters ... Send back speedily to us in peace and with joy these our messengers to you: Claudius Ephebus and Valerius Bito, with Fortunatus",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 57 and 59, anf01 lines 2335-2337 and 2395-2399 (outside the pack's passages): the letter commands as well as pleads, and Rome sent messengers to bring back word. The absence of any power to compel stands, so this is a loosening of tone rather than a false claim."
+  },
+  {
+   "answer_words": "A letter came, it was read aloud at the table, and the household weighed it.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 67 (anf01 16490-16535) speaks of memoirs and prophets read at the Sunday gathering, not of letters weighed by a household at the table."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "No one settled it the way a judge settles a case. We wrote to each other.",
+   "upheld": true,
+   "reason": "Both readers logged it; anf07 line 11308 shows in-window meetings across Asia that examined, rejected and expelled, which the reply's letters-only picture leaves out."
+  },
+  {
+   "answer_words": "Because the letters are the settling.",
+   "upheld": true,
+   "reason": "Both readers logged it (the second with the preceding question attached); no source makes letters the whole process, and the Asian meetings show another means."
+  },
+  {
+   "answer_words": "Rome did not send a judge. It sent a long letter, pleading, with no power to make Corinth obey.",
+   "upheld": false,
+   "reason": "Downgraded to tier 3: the vendored 1 Clement (ch. 57, 59) does command submission and names messengers, so 'pleading' is loose, but Rome had no coercive power and the point does not change; the first reader's quoted 'through us' wording is in a portion missing from the vendored ANF text."
+  },
+  {
+   "answer_words": "It sent a long letter, pleading, with no power to make Corinth obey.",
+   "upheld": false,
+   "reason": "Same span as the first reader's entry, logged by the second reader; ruled the same way, as a tier 3 loosening rather than a tier 2 error."
+  },
+  {
+   "answer_words": "Did Corinth listen? We were never told.",
+   "upheld": false,
+   "reason": "1 Clement 59 asks Corinth to send word back and no reply survives in the sources; a later report that the letter was still read at Corinth shows the letter was honoured, not that the dispute was resolved, so 'never told' about the outcome is a fair statement of the silence."
+  }
+ ]
+}

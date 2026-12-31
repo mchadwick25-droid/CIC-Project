@@ -1,0 +1,81 @@
+{
+ "item_id": "if229b8376a3d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The penitence and pastor material matches the records and Demonstration X, but 'We have no letter addressing that' overstates the absence, since Aphrahat does address pastors who fail and physicians who turn the penitent away."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration X and the penitence teaching are used as pastoral exhortation, which is what they are, and the answer itself marks them as warnings rather than records."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It asserts that women and enslaved people 'are exactly the ones who would have borne that kind of failure hardest', a supposition the honest-limit records forbid presenting as known."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It separates individual sin from communal failure and answers the question that was actually asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the sage's teaching distinct from what the community as a whole recorded, and names whose voices are missing."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member, with the field-surgeon and shepherd imagery carried naturally."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the gap plainly ('or perhaps never wrote') without hedging it into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, owning 'our record' and 'our teachers'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long, and the closing disclaimer ('I will not invent a process...') adds a self-referential beat that was not needed."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our Persian sage' and 'this war' and 'the line' are never explained for a reader who does not know Aphrahat's imagery of spiritual combat."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "We have no letter addressing that.",
+   "source_words": "whosoever brings not back his flock carefully, is likened to the hireling who has no care for the sheep",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration X.1 (npnf213, lines 26853-27094) addresses the failing pastor, and the penitence record's 'The physician must not turn you away' (syr.dw.penitence-prayer, from Hallock VII) addresses the case of being shut out. The answer's own next paragraph partly concedes this, but the flat denial stands."
+  },
+  {
+   "answer_words": "are exactly the ones who would have borne that kind of failure hardest.",
+   "source_words": "Of their days inside our own churches we can tell you nothing true.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-enslaved statement and its not_for ('a claim that describes enslaved people's lives in these churches'); syr.limit.f5-women-own-words not_for ('a claim that the record shows how women felt about their lives'). The supposition is stated as fact."
+  },
+  {
+   "answer_words": "What we did not keep - or perhaps never wrote - was any account of what happened when the failure ran the other way",
+   "source_words": "No enslaved person among us left a word that was kept, and our writers did not describe their lives.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited honest_limit or absence record models the absence of accounts of communal failure. The two cited limits cover only enslaved people's and women's voices, so this wider absence claim rests on no record."
+  },
+  {
+   "answer_words": "Our Persian sage wrote that the good shepherd gives himself for the flock",
+   "source_words": "the disciple of our Good Shepherd, who gave Himself in behalf of His sheep",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained reference. 'Our Persian sage' (Aphrahat) is never named or introduced, and 'this war' and 'the line' in the first paragraph are not explained as spiritual struggle (Demonstration X.1; syr.dw.penitence-prayer text)."
+  }
+ ]
+}

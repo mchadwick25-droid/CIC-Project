@@ -1,0 +1,34 @@
+{
+ "item_id": "G119",
+ "reader": "R4",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "The tenth chapter of the Gospel of John. Of the shepherd, and the hireling, and the thief.",
+ "text_before": "of men, when any one treads on your foot, does not the head say, “You are treading upon me?” No one has trodden on your head, or on your tongue; it is above, in safety, no harm has happened unto it; and yet because by the bond of charity there is unity from the head even to the feet, the tongue does not separate itself therefrom, but says, “You are treading upon me;” when no one has touched it. As then the tongue, which no one has touched, says, “You are treading upon me;” so Christ, the Head, which no one treadeth on, said, “I was an hungred, and ye gave Me meat.” And to them who did not so, He said, “I was an hungred, and ye gave Me no meat.” And how did He finish? Thus; “These shall go into everlasting burning, but the righteous into life eternal.”",
+ "passage": "3. When our Lord then was speaking on this occasion, He said, that He is “the Shepherd,” He said also that He is “the Door.” You find them both in that place, both “I am the Door” and “I am the Shepherd.” In the Head He is the Door, the Shepherd in the Body. For He saith to Peter, in whom singly He formeth the Church; “Peter, lovest thou Me?” He answered, “Lord, I do love Thee.” “Feed My sheep.” And a third time, “Peter, lovest thou Me?” “Peter was grieved because He asked him the third time;” as though He who saw the conscience of the denier, saw not the confessor’s faith. He had known him always, had known him even when Peter had not known himself. For he did not know himself at that time when he said, “I will be with Thee even unto death;” and how infirm he was he knew not. Just as it constantly happens in fact to invalids, that the sick man knows not what is going on within him, but the physician knows; when yet the former is suffering from the very sickness, and the physician is not. The physician can better tell what is going on in another, than he who is sick what is going on in himself. Peter then was at that time the invalid, and the Lord the Physician. The former declared that he had strength, when he had not; but the Lord touching the pulse of his heart, declared that he should deny Him thrice. And so it came to pass, as the Physician foretold, not as the sick presumed. Therefore, after His resurrection the Lord questioned him, not as being ignorant with what a heart he would confess the love of Christ, but that he might by a threefold confession of love, efface the threefold denial of fear.",
+ "text_after": "4. Therefore doth the Lord require this of Peter, “Peter, lovest thou Me?” As though, “What wilt thou give Me, what wilt thou do for Me, seeing that thou lovest Me?” What was Peter to do for his Lord risen again, and going into heaven, and sitting on the right hand of the Father? As if He had said, “This shalt thou give Me, this shalt thou do for Me, if thou lovest Me, feed My sheep; enter in by the Door, not go up by another way.” Ye heard when the Gospel was being read, “He that entereth in by Door, is the shepherd; but he that goeth up another way, is a thief and a robber; and he seeketh to disperse, and to scatter, and to spoil.” Who is he that entereth in by the Door? He that entereth in by Christ. Who is he? He who imitateth",
+ "proposal": {
+  "speaker": "Cyprian",
+  "setting": {
+   "said_by": "Cyprian",
+   "to_whom": "his hearers",
+   "occasion": "a sermon on John 10, the shepherd, the door and the hireling",
+   "answers": "the Lord's question to Peter 'Lovest thou me?' asked three times after the resurrection"
+  },
+  "claim": "The passage shows that Augustine calls Peter the sick man and the Lord the physician, and says three confessions of love answer three denials."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

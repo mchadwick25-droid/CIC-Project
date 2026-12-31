@@ -1,0 +1,93 @@
+{
+ "item_id": "rf3241559e97d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The eucharist, the cup-before-bread order and the Domitian story match their sources, but 'when the emperor sent for Jesus' relatives' slightly recasts Hegesippus, where they 'were informed against' and Evocatus brought them."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The grandsons' story is fairly marked as the Lord's own family, but its late, second-hand source (Hegesippus, perhaps eighty years on) goes unmentioned, and a reconstruction labelled Inferential-Thin is given as 'what we can say'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The bishop-versus-elders contrast is a project reconstruction (Inferential-Thin) presented as plain knowledge, and 'one glimpse' of working life overstates how little the sources hold."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It mostly explains why a typical working day cannot be shown, then turns to the gathering day, so the question is only partly answered."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the two leadership patterns and the varied order of the meal distinct, and does not make one shape universal."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is readable but stiff in places, and the dangling 'this reading aloud' breaks the flow."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that ordinary days are poorly recorded, but it does not mark the leadership contrast as reconstruction or say that the Domitian story is a late report."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member with 'we' and 'our rooms', from inside the world's practice."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat indirect and leans on caveats before giving content."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'This reading aloud' points back to something never introduced, which leaves the reader confused."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything cited falls within the world's years and tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the table, leadership and the grandsons' hands, but little of the tradition's own reasoning about daily life, and it leans on 'we cannot show you' more than the sources require."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "None of us saw the Lord ourselves, so this reading aloud was how what the apostles received reached us.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology LXVII (anf01 lines 16490-16535). The reply never introduces the reading, so 'this reading aloud' refers to nothing (other: dangling reference, content dropped)."
+  },
+  {
+   "answer_words": "What we can say is that the day looked different depending on who led a household: in some, life centered on a single, named bishop, and in others on a council of long-serving elders.",
+   "source_words": "Inferential-Thin always, per Tier 4. The most fully composite story in this repository",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters confidence. The record frames this as a reconstruction of community leadership. The reply presents it as what is known and says 'household' where the sources speak of churches (Magnesians 6; 1 Clement 44)."
+  },
+  {
+   "answer_words": "Of working life we have one glimpse, and it belongs to the Lord's own family.",
+   "source_words": "And the wealthy among us help the needy",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology LXVII. Other passages in the pack also touch members' means and needs (the collection; Grapte admonishing widows and orphans in Hermas Vision 2.4), so 'one glimpse' overstates the silence."
+  },
+  {
+   "answer_words": "When the emperor sent for Jesus' relatives, he found two farmers with calloused hands",
+   "source_words": "These were informed against, as belonging to the family of David, and Evocatus brought them before Domitian Cæsar",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hegesippus, anf08 line 71558. A small recasting, and the late second-hand transmission the record flags is not mentioned (other: unflagged late report)."
+  }
+ ]
+}

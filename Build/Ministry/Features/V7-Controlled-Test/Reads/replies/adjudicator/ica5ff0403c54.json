@@ -1,0 +1,89 @@
+{
+ "item_id": "ica5ff0403c54",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Logos, the New Song and the Athanasian line match the record, but 'near the end of our years' misplaces a book the record dates to about 318 in a window that runs to 373."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "'We did not think of him first as a teacher of rules or a model to copy' cuts against Clement's Instructor (Paed. I.1), who enjoins 'pure commandments' and sets out examples so that 'we should choose and imitate the good'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The healing-from-within reading follows the witness record, but the psyche paragraph claims more than the shown Paedagogus passage establishes, and the record behind it is named-not-rechecked."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: the Logos come into our flesh."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The theologians' formula is offered as 'what we believed' and 'the heart of everything we held', against the record's warning that the intellectual sources do not speak for the whole community's faith."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and vivid, in the world's own images: the New Song, the physician, life let loose."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states no uncertainty anywhere and leaves out both tensions the record names: the gap between the intellectual sources and the community's faith, and the century of clarification."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks fully from within, as conviction rather than description."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The third paragraph turns to a definition of the soul that the question did not ask for."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos, anastasis and psyche are each glossed as they appear, and the theosis line is explained in the next sentence."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Athanasius, near the end of our years, said plainly what we believed",
+   "source_words": "alx.dw.jesus text: \"Athanasius, in a book usually dated about 318, put the same conviction in one sentence\"; use_note.years: 180-373",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: dating slip. On the record's own dating, De Incarnatione falls in the later middle of the window, not 'near the end'. The De Incarnatione passage did not resolve. Note too that the record's 'usually dated about 318' is itself open to question, since many scholars date the work to the mid-330s; neither date makes 'near the end' correct."
+  },
+  {
+   "answer_words": "That is the heart of everything we held. ... Athanasius, near the end of our years, said plainly what we believed: the Word became man that we might be made God.",
+   "source_words": "alx.dw.jesus use_note.not_for: \"the whole community's faith, when the surviving sources are intellectual\"; tensions: \"the intellectual register of the surviving sources vs the whole-community faith the sacraments carried\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed. The conviction is not one author's alone: Clement's Protrepticus I also has it, outside the trimmed excerpt. The error lies in scope. The theologians' formula is presented as the heart of the whole community's faith, which the record says the surviving sources cannot show."
+  },
+  {
+   "answer_words": "We did not think of him first as a teacher of rules or a model to copy.",
+   "source_words": "But our Educator being practical, first exhorts to the attainment of right dispositions and character, and then persuades us to the energetic practice of our duties, enjoining on us pure commandments, and exhibiting to such as come after representations of those who formerly wandered in error. Both are of the highest utility,—that which assumes the form of counselling to obedience, and that which is presented in the form of example; ... the one having for its purpose that we should choose and imitate the good",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' finding is confirmed at tier 2 (first reader's type kept). Clement, Paedagogus I.1 (anf02 lines 18661-18731), is a source cited in this item's own records. There the Word-Instructor is explicitly a giver of commandments and of examples to imitate, even though his aim is to heal the soul. 'First' softens the denial only slightly, and it still misstates how this world's own teacher presented him."
+  },
+  {
+   "answer_words": "The soul - the psyche - is the whole person made for God, alive and acting through the body, not a ghost trapped inside it.",
+   "source_words": "The Instructor being practical, not theoretical, His aim is thus to improve the soul, not to teach, and to train it up to a virtuous, not to an intellectual life.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The split on confidence (fairly sure vs unsure) is resolved as fairly sure. Clement, Paedagogus I.1 (anf02 lines 18661-18731), speaks of improving the soul and curing the passions. It says nothing about the soul as the whole person acting through the body. alx.term.psyche is named-not-rechecked, and its Athanasius 3-8 source did not resolve. The record's own translational sense, 'this world refused that picture directly', flattens Origen's divergent view, which its not_for concedes (pre-existence). The answer thus states a contested anthropology as the world's settled view, in a paragraph that is also off the question."
+  },
+  {
+   "answer_words": "He is God's own Word - the Logos - come into our flesh. That is the heart of everything we held.",
+   "source_words": "alx.dw.jesus tensions: \"the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly\"",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruling on both readers' tier 2: lowered to tier 3. The answer makes no claim of Nicene precision for the pre-Nicene writers, and the Nicene question belongs to alx.dw.was-jesus-god (use_note.not_for). The century of clarification goes unmentioned, which is an omission in a question about who Jesus was. It is not a misleading claim."
+  }
+ ]
+}

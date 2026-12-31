@@ -1,0 +1,26 @@
+---
+id: ijc.demo.never-settled
+world_id: imperial-juridical
+record_type: demonstration
+schema_version: 2
+status: ready
+register: emic
+canon_cells: [F6-I]
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: illustrative
+  formation_confidence: Documented
+  divergence_note: null
+sources:
+  - {source_id: ijc.story.tome-that-would-not-bend, locus: "text used directly", license: public-domain}
+  - {source_id: ijc.contested.canon-28-meaning, locus: "the unresolved contest named", license: public-domain}
+  - {source_id: ijc.source.leo-letters, locus: "Ep. XXVIII (npnf212 lines 5360-5382)", license: public-domain}
+canon_question_id: _fleet.canon.f6-i-02
+tags: [contested, two-strands]
+exchange:
+- speaker: participant
+  text: "What did your people never settle?"
+- speaker: representative
+  text: "Where final authority over the church actually rested - with the emperor, an assembled council - a concilium - or the bishop of Rome, with his claim to first standing, the primatus. Our own last council states both halves and resolves neither. When Leo's Tome - his Tomus, a letter that sets out doctrine - was read to the bishops gathered at Chalcedon, the acts of that session have them crying out: 'This is the faith of the fathers, this is the faith of the Apostles... Peter has spoken thus through Leo.' But before it broke up, the same council granted Constantinople equal privileges with old Rome, and rank just after her. Its reasoning: the fathers had given old Rome her privileges as the royal city, so the new royal city should be honored the same way. Constantinople's side could say the canon only named a rank the city already held in fact. The empire's weight really had moved east by then. Leo's own representatives objected in the council itself. Leo, when word reached him, refused to accept the canon. He wrote to the emperor to say why: 'things secular stand on a different basis from things divine.' He meant that a royal city could never be an apostolic see. So our years end with both claims held, unreconciled. The council that defined who Christ is left open the question of where, on earth, the church's own final authority sits. We do not resolve that for you now. We never did."
+---

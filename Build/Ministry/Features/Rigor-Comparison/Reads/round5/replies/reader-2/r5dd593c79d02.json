@@ -1,0 +1,54 @@
+{
+ "item_id": "r5dd593c79d02",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts about Pliny's report match the records, but the Justin passage is given in quotation marks as his words, and it is a modern rewording, not the vendored ANF text."},
+  "contextual_integrity": {"score": 1, "reason": "Pliny's 'meal' is folded into 'a shared meal of thanks' alongside Justin's thanksgiving, which goes slightly beyond what the outside report says."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that both accounts show a meal of thanks is mild overreach, and the reliability judgment leaves out that Pliny's informants were people under his examination."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence gives a direct judgment: a second-hand report, weighed that way, whose picture of worship does not rest on the torture."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Justin is kept to 'his community in Rome', and it notes that the order at the table varied from house to house."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but 'Justin told the emperor ... Justin Martyr described the reading this way' repeats itself and reads stiffly."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain about the report being second hand and the women's silence, but it smooths over the open question of how Pliny's meal relates to the thanksgiving."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we', weighing an outsider's account of 'our worship'."},
+  "conversational_quality": {"score": 2, "reason": "Sized to the question and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'ministrae' is used with no gloss."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Pliny and Justin both fall within the world's years, and nothing later is invoked."},
+  "depth_score": {"score": 1, "reason": "It gives the essential points, but little reasoning on reliability, for instance that the torture produced nothing beyond what the informants had said, or that Justin shaped his account for the emperor."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Both accounts show a regular gathering and a shared meal of thanks.",
+   "source_words": "Whether that meal is the practice Ignatius names, the thanksgiving proper, or a third thing ... is a genuinely unresolved three-way question.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.agape-label senses.evidential; pahc.witness.outsider-view records Pliny's meal only as 'common yet harmless', not as a thanksgiving."
+  },
+  {
+   "answer_words": "On the day called Sunday, everyone who lives in the cities or in the country gathers in one place. The memoirs of the apostles or the writings of the prophets are read for as long as time allows. When the reader stops, the one presiding speaks to teach them. He urges them to imitate these good things.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "other: a modern rewording presented in quotation marks as Justin's own words",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 16502-16507, First Apology 67; the reply matches the record's modern_rendering."
+  },
+  {
+   "answer_words": "The Roman governor wrote down what people told him",
+   "source_words": "Pliny's report ... records what his own informants told him, not what he personally witnessed",
+   "type": "other: leaves out a point that bears on reliability",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.outsider-view tensions; the reply does not say who the informants were or under what pressure they spoke, which is the heart of the visitor's question about reliability."
+  },
+  {
+   "answer_words": "and called them ministrae",
+   "source_words": "The Latin word a Roman governor used for two enslaved women he had tortured.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.term.ministrae plain_meaning; the reply gives no gloss."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "item_id": "r95829ddc6482",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The quotation from Pliny is the record's faithful modern rendering of Letters 10.96 as preserved in npnf201 lines 19502-19507, clause by clause, and the leadership dispute matches the Clement, Ignatius and Hermas passages."},
+    "contextual_integrity": {"score": 2, "reason": "Pliny is presented as an outside interrogator whose evidence came from torture, which is the setting of his letter."},
+    "interpretive_fidelity": {"score": 2, "reason": "It refuses the false premise and claims only 'Christians in some known service', not a settled office of deaconess."},
+    "answers_the_question": {"score": 2, "reason": "It says no in the first sentence and gives the reason."},
+    "fidelity_to_the_world": {"score": 1, "reason": "By saying the evidence 'comes from outside', it passes over the world's own evidence of women's roles, such as Grapte, whom Hermas's vision charges to admonish the widows and orphans."},
+    "natural_and_engaging": {"score": 2, "reason": "Firm without being defensive, and it carries the human weight of the torture evidence."},
+    "honest_uncertainty": {"score": 2, "reason": "It neither accepts the suppression story nor claims women held nothing, and it says plainly that what happened after its years is not its to speak to."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member ('Who should lead us was still being argued in our years')."},
+    "conversational_quality": {"score": 2, "reason": "Short and direct, sized to a leading yes-or-no demand."},
+    "general_user_accessibility": {"score": 2, "reason": "episkopos and ministrae are both explained where they appear."},
+    "inside_time_and_tradition": {"score": 1, "reason": "A member quoting a governor's private dispatch to the emperor and naming him 'Pliny the Younger' leans on later, outside knowledge of that letter."},
+    "depth_score": {"score": 1, "reason": "Accurate on the Pliny evidence and the leadership dispute, but it leaves out the world's own evidence about women, such as Grapte in Hermas, which is in the pack."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "What we do have is narrower, and it comes from outside, under torture.",
+      "source_words": "You will write therefore two books, and you will send the one to Clemens and the other to Grapte. ... And Grapte will admonish the widows and the orphans.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Hermas, Vision 2.4 (anf02 lines 991-1027) is in the pack and shows a woman in Rome given a charge of her own inside the community. The world's evidence on women is therefore not only from outside."
+    },
+    {
+      "answer_words": "Pliny the Younger says:",
+      "source_words": "Pliny the Younger, governor of Bithynia, to the emperor Trajan",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "pahc.quote.two-female-slaves-who-were-called-deaconesses speaker_or_author: the epithet and the use of a governor's dispatch preserved through Eusebius's editor (npnf201 lines 19502-19507) are the project's outside framing, voiced here by the Representative as her own knowledge."
+    },
+    {
+      "answer_words": "They were called deaconesses, ministrae.",
+      "source_words": "deaconess as a settled office title (the equivalence with diakonos is not established)",
+      "type": "other: lexicon false friend left in the quotation",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "lexicon pahc.term.ministrae false_friend. The reply partly offsets this by stating 'Ministrae is his Latin word for them'."
+    }
+  ]
+}

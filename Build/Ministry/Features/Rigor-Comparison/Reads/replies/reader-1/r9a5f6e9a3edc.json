@@ -1,0 +1,93 @@
+{
+ "item_id": "r9a5f6e9a3edc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The named facts match the records and passages (the seed image, Persian martyr bishops, the Abgar legend as unconfirmed), but Aphrahat's seed argument is said to answer whether the resurrection 'really happened', when in Demonstration VIII it answers how the dead rise and with what body."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration VIII is aimed at people who already grant 'that the dead shall rise' and dispute the body, so presenting it as the answer to a doubter of the resurrection itself shifts its occasion slightly."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the records bear, marks the Abgar story as legend and leaves the date of the harmony's name open."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator promises to answer and then does not, and the Representative answers only obliquely by naming the community's kind of knowing and its one plainly legendary claim."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Aphrahat's and Ephrem's roles distinct, confines persecution to 'the Persian side', and treats the rivals as neighbours in particular places."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The Representative speaks as a person with the world's own images (the seed, the woven Gospel, neighbours who sound right)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly the gap of a century and more, the legend's lack of support and the uncertain date of the harmony's name."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's own convictions about received witness and testing by life and death."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A Facilitator preamble plus five paragraphs runs a little long, and the reply comes at the question indirectly."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly plain, but 'tahwyata' and 'the Gospel of the Mixed' arrive with little help, and the last sentence's 'belongs to it' is hard to parse."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative's words stay inside the world's years and do not cite later scholars or present-day framing."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own epistemology (received witness, argument from Scripture, testing by rivals and martyrdom) with real texts and distinctions."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 18,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage answered the doubter with the Apostle's picture of a seed that must die before it comes to life.",
+   "source_words": "At all times controversies arise on this matter, how the dead shall rise and with what body they shall come ? ... “We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.”",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VIII.1-2, npnf213 lines 26376-26851: the seed argument answers people who accept the resurrection and dispute the body, not a doubter of whether the resurrection happened."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Syriac Christianity",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator wording; record syr.core.syriac bounds this world at c.200-410, not Syriac Christianity as such, so the phrase implies that Syriac Christianity itself ended (other: misleading scope in Facilitator framing)."
+  },
+  {
+   "answer_words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The Facilitator promises an answer and then gives only the generic 'Scholars study these same sources closely and still disagree on many points', with no assessment of what would survive scrutiny."
+  },
+  {
+   "answer_words": "Even the name we gave the harmony, the Gospel of the Mixed, belongs to it, though we cannot say how early that name was used.",
+   "source_words": "The name Ewangeliyon da-Mhallete, the Gospel of the Mixed, belongs to it, though we cannot say how early it was used.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.gospel-harmony: there 'it' is the harmony; in the reply, placed after the legend sentences, 'belongs to it' reads as if the name belongs to the Abgar legend, and 'the name we gave' asserts the name as the world's own while also saying its date is unknown (other: ambiguous reference)."
+  }
+ ]
+}

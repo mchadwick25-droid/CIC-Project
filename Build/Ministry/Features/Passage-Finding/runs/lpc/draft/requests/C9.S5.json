@@ -1,0 +1,53 @@
+{
+ "item_id": "C9.S5",
+ "question_wordings": [
+  "Your church used power against Christians who disagreed. Defend that.",
+  "What happened to the temples and the old gods once you had the power?",
+  "Did you burn heretics? Books?",
+  "Once you had power, did you persecute the way you'd been persecuted?",
+  "Did Christians destroy the Library of Alexandria? Did you kill Hypatia?",
+  "Did you force people to convert once you could?",
+  "Was the church ever on the side of the torturer in your time?"
+ ],
+ "question_label": "Power against dissenters once they had it: heretics, books, temples, forced conversion, Hypatia, the torturer's side",
+ "gated_proposal": {
+  "quote": "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?",
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, replying in his own voice",
+   "to_whom": "Petilian the Donatist and his party",
+   "occasion": "A written answer to Petilian's letters",
+   "answers": "Whether using lawful authority against the Donatists breaks Christ's command not to resist evil"
+  },
+  "claim": "The passage shows that Augustine defended removing impious men from usurped seats by lawful authority as compatible with Christ's command not to resist evil.",
+  "years": {
+   "from": 400,
+   "to": 401
+  },
+  "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+  "line_start": 16167,
+  "line_end": 16179,
+  "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:v.v.iv.xix#02"
+ },
+ "narrowed_at_gate": true,
+ "passage_in_context": {
+  "section_heading": "Chapter 19",
+  "text_before": "your separation. For it cannot be maintained that, as the weakness of the flesh is excused when it yields before the violence of persecution, so truth also ought to yield to falsehood. Furthermore, if you are suffering persecution, why do you not retire from the cities in which you are, that you may fulfill the instructions which you quote out of the gospel? But if you are not suffering persecution, why are you unwilling to reply to us? Or if the fact be that you are afraid lest, when you should have made reply, you then should suffer persecution, in that case how are you following the example of those preachers to whom it was said, \"Behold, I send you forth as sheep in the midst of wolves?\" To whom it was also further said \"Fear not them which kill the body, but are not able to kill the soul.\"",
+  "passage": "And how do you escape the charge of acting contrary to the injunction of the Apostle Peter, who says, \"Be ready always to give an answer to every man that asketh you a reason of the faith and hope that is in you?\" And, lastly, wherefore are you ever eager to annoy the Catholic Churches by the most violent disturbances, whenever it is in your power, as is proved by innumerable instances of simple fact? But you say that you must defend your places, and that you resist with cudgels and massacres and with whatever else you can. Wherefore in such a case did you not hearken to the voice of the Lord, when He says, \"But I say unto you, that ye resist not evil\"? Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God? For you would not say that the false prophets suffered persecution at the hands of Elijah, in the same sense that Elijah suffered persecution from the wickedest of kings? Or that because the Lord was scourged by His persecutors, therefore those whom He Himself drove out of the temple with scourges are to be put in comparison with His sufferings? It remains, therefore, that we should acknowledge that there is no other question requiring solution, except whether you have been pious or impious in separating yourselves from the communion of the whole world. For if it shall be found that you have acted impiously, you would not be surprised if there should be no lack of ministers of God by whom you might be scourged, seeing that you suffer persecution not from us, but as it is written, from their own abominations.",
+  "text_after": "Chapter 20.—44. Petilianus said: \"The Lord Christ cries again from heaven to Paul, ‘Saul, Saul, why persecutest thou me? It is hard for thee to kick against the pricks.’ He was then called Saul, that he might afterwards receive his true name in baptism. But for you it is not hard so often to persecute Christ in the persons of His priests, though the Lord Himself cries out, ‘Touch not mine anointed.’ Reckon up all the deaths of the saints, and so often have you murdered Christ, who lives in each of them. Lastly, if you are not guilty of sacrilege, then a saint cannot be a murderer.\" 45. Augustin answered: Defend yourselves from the charge of the persecution which those men suffered at the hands of your party who separated themselves from you with the followers of Maximianus, and therein you will find our defence. For if you say"
+ },
+ "corpus_map_row": {
+  "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist",
+  "work": "Answer to the Letters of Petilian, the Donatist",
+  "author": "augustine",
+  "date": {
+   "start": 400,
+   "end": 401,
+   "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml div2 5.5 heading: circa a.d. 400, second book c. 401; P1: about 400",
+   "formation_confidence": "Widely Accepted"
+  },
+  "source_file": "npnf104_augustine-anti-manichaean-anti-donatist.xml"
+ },
+ "source_record": "lpc.source.augustine-answer-to-petilian",
+ "years_note": ""
+}

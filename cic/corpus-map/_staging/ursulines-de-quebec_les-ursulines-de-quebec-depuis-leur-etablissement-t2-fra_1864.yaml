@@ -1,0 +1,13 @@
+source_file: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t2-fra_1864.txt
+assignments:
+- row_id: ursulines-de-quebec_les-ursulines-de-quebec-depuis-leur-etablissement-t2-fra_1864--ursulines-t2
+  work: Les Ursulines de Québec, tome 2 (1864)
+  author: ursulines-de-quebec
+  locus: the whole volume
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: The Quebec Ursulines' history of their own house, 1700-1759, compiled from the convent's annals
+    in the 1860s, after the entry's window. S-13 is not yet on the tree; whether the entry takes the text
+    is the tree's question. French. OCR good.

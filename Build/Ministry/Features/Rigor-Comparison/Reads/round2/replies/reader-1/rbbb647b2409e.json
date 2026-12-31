@@ -1,0 +1,93 @@
+{
+ "item_id": "rbbb647b2409e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "What it says about the covenant order matches the records, but it says the record does not tell when the vow was taken, although the record places the vow 'before the water'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The honest limit on the order of the rite is stretched to cover the attested pieces of joining (font, sealing, vow before baptism), which that limit expressly leaves out of its scope."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It under-claims: it treats ordinary joining as unknown, although the records hold its elements, and it never mentions baptism at all."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines the step-by-step account fairly, but it does not give the known pieces of becoming a Christian and turns instead to the vowed few."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The covenant order is placed rightly, as vowed men and women living in town among their kin, distinct from ordinary members."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Plain and clear, but the 'first stage... next stage, and it waits' framing is stiff."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names a real gap (no order of service), but it widens that gap into silence about attested matters."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world about its own covenant order and its own record."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is sized well, but it holds back content behind a staged structure and asks the visitor to clarify."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The terms are explained in plain words before or as they are used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'our record does not set those steps down' where the records do hold the font, the sealing and the covenant vow taken before baptism."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "If you mean how an ordinary household came into the church, our record does not set those steps down in order, and we leave that thin.",
+   "source_words": "What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence statement and use_note.not_for 'a claim that the elements themselves (font, sealing, vow) are unattested'; baptism is never mentioned in the reply"
+  },
+  {
+   "answer_words": "How the vow was taken, on what day and before whom, our record does not tell us.",
+   "source_words": "the covenant vow taken before the water",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence statement: the record does place the vow in relation to baptism, though not by day or witness"
+  },
+  {
+   "answer_words": "Some among us took a kept vow of celibacy for life (qyama), men and women alike.",
+   "source_words": "The covenant: our own vowed order.",
+   "type": "other: term mislabelled",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning: qyama names the covenant or order, not the vow itself"
+  },
+  {
+   "answer_words": "That is the first stage. ... What it asked of a person afterward is the next stage, and it waits.",
+   "source_words": "",
+   "type": "other: meta scaffolding withholds content",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text"
+  }
+ ]
+}

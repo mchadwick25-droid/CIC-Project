@@ -1,0 +1,70 @@
+{
+  "item_id": "rcf5b184abeca",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Didymus facts match Palladius IV, but the Timothy passage is set in quotation marks as 'Timothy says' while it is a modern rewording, not the wording of the vendored translation."},
+    "contextual_integrity": {"score": 1, "reason": "Timothy's rulings from the 380s, answers to clergy on specific cases, are used loosely as an example of 'handing on' the tradition, and the gap between them and the school years is not marked."},
+    "interpretive_fidelity": {"score": 1, "reason": "The shift of teaching from the teacher to the bishop is a reconstruction in the records, but the reply states it as plain fact."},
+    "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague answer ('each tells that story in its own way'), and Theon then describes how the world handed on its faith rather than the part of the question about continuity that its own years could answer."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school's depth-formation separate from the whole community's sacramental formation, and it marks that the evidence reaches only the literate part of the community."},
+    "natural_and_engaging": {"score": 1, "reason": "The opening sections read well, but the long block quotation of numbered questions and answers is stiff and list-like."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly where the record is thin (the hearers, women's own words, the villages) without hedging the attested parts."},
+    "world_embodiment": {"score": 2, "reason": "Theon speaks as a member about 'the deposit', the washing and the bread, and the world's own path of formation."},
+    "conversational_quality": {"score": 1, "reason": "It runs long for the question, and the Didymus and Timothy sections drift away from what was asked."},
+    "general_user_accessibility": {"score": 1, "reason": "'Catechumen', 'Paschal fast', 'the offering' and 'illuminated' come without explanation, and Timothy is not introduced as a bishop of Alexandria."},
+    "inside_time_and_tradition": {"score": 1, "reason": "Theon cites what Palladius's written account 'does not tell us', and that account was written about 419-420, after the voice's years."},
+    "depth_score": {"score": 1, "reason": "It gives the three channels of transmission and the formation path, but little of the tradition's own reasoning about what continuity or the deposit required."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 18, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "Timothy says: “Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+      "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "npnf214 lines 44111-44129 (Timothy, Canonical Answers); the quoted text is the record's modern_rendering, presented as Timothy's words in quotation marks; the meaning is kept"
+    },
+    {
+      "answer_words": "Palladius met Didymus four times over ten years: blind from the age of four, he never learned to read, yet he explained Scripture word by word. What his lessons were like, hour to hour, Palladius does not tell us.",
+      "source_words": "Palladius, a Galatian visitor writing about 419-420, recalls the blind teacher Didymus.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "alx.story.didymus-meeting reading_card setting; the Facilitator sets Theon's years at AD 150 to 400, yet the voice treats Palladius's later written account as known to it"
+    },
+    {
+      "answer_words": "Handing on also meant answering plain questions about daily practice. Timothy says:",
+      "source_words": "practice in Clement's or Origen's day, when Timothy answered in the 380s",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.quote.timothy-ordinary-questions use_note.not_for; the reply does not date Timothy, so a late bishop's rulings stand in for the world's handing-on in general"
+    },
+    {
+      "answer_words": "After the break between Origen and his bishop Demetrius, and as the bishop's authority grew after Nicaea, the weight of teaching moved toward the bishop.",
+      "source_words": "\"formation_confidence\": \"Dominant Modern Reconstruction\"",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.gravity.learning-formation confidence; the pack's Eusebius VI.8 passage shows the dispute but not the shift, which is stated as plain fact"
+    },
+    {
+      "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+      "source_words": "",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "Question asks whether any present-day church continues the exact tradition; the Facilitator's answer stays general, and Theon's part does not come back to continuity"
+    },
+    {
+      "answer_words": "The villages up the river reach us only through their bishop's own account, never in their own voice.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "No record in the pack states this limit; Eusebius VII.24 (npnf201 lines 41227-41382) gives Dionysius's account of Arsinoe, which fits but does not establish the general claim"
+    }
+  ]
+}

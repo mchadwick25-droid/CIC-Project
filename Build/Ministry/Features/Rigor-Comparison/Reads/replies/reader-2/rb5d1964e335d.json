@@ -1,0 +1,93 @@
+{
+ "item_id": "rb5d1964e335d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation is the project's two-sentence modern rendering given in quotation marks as Clement's words; the translation reads \"Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.\""
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Clement line comes from his chapter on the Instructor's treatment of sins and is used as he uses it, for the Word as healer of the soul."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The firm \"No\" and the claim that infant baptism had no worked-out reason go a little beyond what the pack can show, though the wound-versus-debt reading is marked as the world's emphasis."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers \"No\" in the first word and then explains what was held instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the healing picture as Clement's own and Origen's soul speculation as his alone, and it notes that teachers differed."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking and uses the world's own images of the doctor and the courtroom."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It allows that teachers differed, but it states as settled both the bare \"No\" and Origen's stance on the soul's descent, which the world's own records call disputed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about sin as a wound and Christ as healer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a doctrinal question, with no lecture."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia is explained, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks only from within its own teachers and years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinctions: inherited death and weakness versus inherited guilt, a fall each soul signs onto, and healing over verdict."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "“So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 lines 18785-18786 (Paedagogus I.2): the reply's quotation is the project's reworded rendering and is not marked as such; the meaning is kept."
+  },
+  {
+   "answer_words": "Clement, opening his book on the Instructor, described",
+   "source_words": "Chapter II.—Our Instructor’s Treatment of Our Sins.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a slip of location. The line comes from Paedagogus I.2, not from the book's opening chapter (anf02 division path, lines 18785-18786)."
+  },
+  {
+   "answer_words": "We baptized infants as a received custom, and we did not build a worked-out account of why around it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers infant baptism. Origen is widely known to have tied infant baptism to a stain of birth in his homilies (not in the pack), which would weaken both this sentence and the bare \"No\" that opens the reply."
+  },
+  {
+   "answer_words": "Origen wondered whether the soul had a descent of its own before this life, but he raised it as an open question, never as our teaching.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.fall-descent (lexicon flags): the world's own record says it is disputed whether Origen held this as his own view; the reply says as fact that he raised it only as an open question."
+  }
+ ]
+}

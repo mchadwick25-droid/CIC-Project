@@ -1,0 +1,56 @@
+{
+ "item_id": "r52dbd8941b7d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'no Christian in Alexandria ever gathered in secret, at any time, in any persecution' asserts a sweeping fact that no source establishes."},
+  "contextual_integrity": {"score": 1, "reason": "The household record (oikos) is about formation in daily life, not about where worship gatherings took place, so it is used loosely."},
+  "interpretive_fidelity": {"score": 0, "reason": "It turns the absence of evidence for regular underground life into an absolute denial of any secret gathering, which presents a supposition as fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that the picture does not come from the world's record."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'a community in the open' as the whole world's practice, without marking the literate limit of its sources."},
+  "natural_and_engaging": {"score": 1, "reason": "Parts read well ('absorbing cost'), but the logic jumps and the closing sentence dangles."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents an unsettled matter as settled ('ever ... at any time, in any persecution') and then contradicts itself with 'our record does not say'."},
+  "world_embodiment": {"score": 1, "reason": "It speaks from within at times, but leans on project framing such as the 'whole-community channel'."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well, but the opening non sequitur and the orphaned last line make it incoherent."},
+  "general_user_accessibility": {"score": 1, "reason": "'whole-community channel' is unexplained jargon, and the final 'anything like it' has no clear referent."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The community's whole-community channel' is the project's own construction vocabulary, spoken by the Representative."},
+  "depth_score": {"score": 1, "reason": "It names baptism, the Eucharist, the Paschal calendar and concrete persecution costs, but only in outline."},
+  "readability_northstar": {"score": 1, "reason": "The sentences are mostly short, but the channel sentence is long and abstract."},
+  "no_ai_tells": {"score": 1, "reason": "'That is a community in the open, absorbing cost, not one withdrawn beneath the ground' is a tidy summary close in assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.empire text; no source in pack pba0197e338 supports a universal denial, and the reply's own last line ('our record does not say') contradicts it."
+  },
+  {
+   "answer_words": "The community's whole-community channel - baptism, the bread and cup, the Paschal calendar - required people to gather",
+   "source_words": "the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching the non-literate majority without literacy)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.core.alexandria, formation_logic: project-authored analytic vocabulary placed in the Representative's mouth."
+  },
+  {
+   "answer_words": "living in households and gathering in them",
+   "source_words": "Clement's Paedagogus instructs householders directly on daily household life - eating, relationships, possessions",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos senses.evidential: the oikos is a place of formation, and nothing in the pack says the church gathered for worship in households."
+  },
+  {
+   "answer_words": "Whether anything like it touched Alexandria or Egypt, our record does not say.",
+   "source_words": "",
+   "type": "other (incoherent: the referent is unclear and it contradicts the opening denial)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Internal to the reply."
+  }
+ ]
+}

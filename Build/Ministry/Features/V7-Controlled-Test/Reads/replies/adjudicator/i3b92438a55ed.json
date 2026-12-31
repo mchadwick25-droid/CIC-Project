@@ -1,0 +1,129 @@
+{
+ "item_id": "i3b92438a55ed",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'The teacher rose early' is an invented detail that no cited record or passage supplies, and the answer itself later admits it cannot give 'the daybreak'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's account of a broad curriculum of philosophers and poets is narrowed to a day 'spent in the text', and one Arsinoite visit becomes the pattern for all village believers."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It says 'we know' how the non-literate majority heard Scripture and that their days were 'spent in love made visible', suppositions the record calls thin or silent."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Ruling on the split, it sketches the two strata early, but it gives only part of a day and leaves out the daily-life teaching the core record names as a strength."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the teachers and the majority apart, then projects the literate circle's view of Scripture onto the majority."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Ruling on the split, it is mostly natural, but the opening sentence is garbled and 'love made visible' is stock phrasing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The closing limits are stated plainly, but earlier sentences claim 'we know' on matters the record calls thin, and it hedges away documented daily-life material."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as 'among us' and 'our record'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Ruling on the split, the length and shape suit an open descriptive question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Katechesis' is glossed, but 'the Logos speaking' is used without saying what the Logos is."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The teacher rose early.",
+   "source_words": "What we cannot give you is the household's inner rhythm, or the workshop's, or the daybreak and the meal.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No cited record or passage gives a teacher's hours (alx.gravity.learning-formation; Address XIII, anf06 line 3661). The answer contradicts itself in its own fifth paragraph. Both readers found this at tier 1 and I uphold it."
+  },
+  {
+   "answer_words": "The day was spent in the text - reading it aloud, questioning it, turning it over.",
+   "source_words": "he deemed it right for us to study philosophy in such wise, that we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory, Address XIII, anf06 line 3661; alx.gravity.learning-formation manifestations (logic, physics, geometry, astronomy, ethics, theology). No source gives a daily routine, and the cited curriculum was wide reading, not 'the text' alone. The first reader folded this into the tier 1 finding. I separate it and rule it tier 2, because it is a misleading narrowing, not a wholly invented fact."
+  },
+  {
+   "answer_words": "Gregory, one student, remembered years spent that way, and said that while he studied, love for the Word was kindled in him.",
+   "source_words": "And besides all his other patient and laborious efforts, how shall I in words give any account of what he did for us, in instructing us in theology and the devout character?",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited loci are Address VII-IX and XIII, and only XIII (anf06 line 3661) is supplied; it has no 'love kindled' saying, so the paraphrase cannot be checked against this item's ground. Both readers filed it at tier 2, unsure. I rule it tier 3: the record itself uses Gregory's Address as its witness for the school tradition, the paraphrase is not shown to be false, and tying the kindling to 'years spent that way' is a loose link, not a misleading one. The second reader's separate Caesarea point is merged here at tier 3, since alx.gravity.learning-formation itself rests on Gregory's account of Origen's teaching."
+  },
+  {
+   "answer_words": "We know they heard Scripture read aloud in the assembly, and that for them it was not a text studied but the Logos speaking.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each gravity confirmed here is confirmed for that group only. ... Never turn what the sources show into what the whole ecology was.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria, cautions 1 and thinness ('everyday believers who could not read'). alx.term.scripture-as-address (named-not-rechecked) does extend the Word's speaking to 'the homily heard aloud', but only as the teachers' theology. The answer asserts it as known for the majority's own experience. Both readers found this at tier 2 and I uphold it, at fairly sure given that partial support."
+  },
+  {
+   "answer_words": "That tells you something true about their days: they were not spent only in survival. They were spent in love made visible.",
+   "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are everyday believers who could not read.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria, thinness. No source supports this as a description of the majority's days, and it is stated as 'something true'. Both readers found this at tier 2 and I uphold it."
+  },
+  {
+   "answer_words": "What we cannot give you is the household's inner rhythm, or the workshop's, or the daybreak and the meal.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria, thinness. The record names Clement's daily-life instruction as a strength, and that material is directly relevant to a question about a typical day. The answer treats the record as silent and closes off documented material. I uphold the first reader's tier 2 finding; the second reader did not raise it. Paedagogus II-III is prescriptive, so 'inner rhythm' is fair, but 'the meal' is exactly what it addresses."
+  },
+  {
+   "answer_words": "We know they gathered for the bread and cup on the Lord's day.",
+   "source_words": "One was the washing that made new. One was the shared bread. One was the teaching of those coming in.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.apostolic-tradition gives the shared bread but no day, and no cited passage mentions the Lord's day. The detail is historically sound, so I rule it tier 3, with the second reader."
+  },
+  {
+   "answer_words": "The village believers appear in our record only when their bishop went out to them, and then only in his own account.",
+   "source_words": "the villagers' own voices survive only in his report of their patience and honesty",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference, absent_detail. The record limits this to the one Arsinoite episode, and the answer makes it the general rule."
+  },
+  {
+   "answer_words": "The honest first thing is that whose day matters.",
+   "source_words": "(no source; ungrammatical sentence)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: garbled sentence in the opening paragraph."
+  },
+  {
+   "answer_words": "it was not a text studied but the Logos speaking",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained term. Lexicon alx.term.logos (high distortion risk). The answer never explains it."
+  }
+ ]
+}

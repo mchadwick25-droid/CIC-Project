@@ -1,0 +1,54 @@
+{
+ "item_id": "rccba63f944b6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat confession is a modernised rendering set inside quotation marks as if verbatim (dropped 'and's, re-split sentences, 'Counselor' for 'Counsellor'), a slip of form that keeps the meaning."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration XVII's confession is lifted from its setting as a reply to Jewish objections, and Aphrahat's own concession in the same sentence that 'He is man' is dropped, though the core point that he is called God still holds."},
+  "interpretive_fidelity": {"score": 1, "reason": "Most claims stay within what the records and sources bear, but 'our teachers said' that what he is is better sung than taken apart puts a project paraphrase in the teachers' mouths as a saying."},
+  "answers_the_question": {"score": 2, "reason": "It answers who Jesus was for the community in its first sentence and then fills that out."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian sage, the poet across the frontier and the community's shared practice distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own titles, the woven Gospel and the image of the dead given back."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the resurrection was held by trust in a received witness, not by any eyes of their own, without hedging the confession itself."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's convictions, its reading in worship and its martyrs."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well for an open question and ends with a fitting question back."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; unusual titles like Gatherer and Pearl are given in a list where their sense as names is clear enough."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words reaches past its own years or names a later body or event."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: confession by Scripture's names rather than definition, the harmony Gospel, the resurrection as pledge, and praise over scrutiny."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Aphrahat Dem. XVII.2): the wording in quotation marks is a re-punctuated modern rendering, not the source text"
+  },
+  {
+   "answer_words": "To us, Jesus is God, and we said so in our own way of speaking. the Persian sage says: “It is a sure thing with us that Jesus our Lord is God",
+   "source_words": "(This is) a reply against the Jews ... while we grant to them that He is man, and (while) we at the same time honour Him and call Him God and Lord",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27096-27119 (Dem. XVII.1-2): the confession sits inside a polemical reply to Jewish objections, and its own sentence grants that he is man; the reply gives only 'Jesus is God'"
+  },
+  {
+   "answer_words": "What he is, our teachers said, is better sung than taken apart.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project record syr.dw.was-jesus-god paraphrases this; the Ephrem sources it cites did not resolve in the pack, and no passage shows teachers saying it in these terms"
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other (craft: sentence begins in lower case)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text, first paragraph"
+  }
+ ]
+}

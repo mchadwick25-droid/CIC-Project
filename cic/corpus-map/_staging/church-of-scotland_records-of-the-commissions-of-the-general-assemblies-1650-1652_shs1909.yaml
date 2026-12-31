@@ -1,0 +1,18 @@
+source_file: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909.txt
+assignments:
+- row_id: church-of-scotland_records-of-the-commissions-of-the-general-assemblies-1650-1652_shs1909--the-records-of-the-commissions-of-the-general-assemblies-of
+  work: The Records of the Commissions of the General Assemblies of the Church of Scotland holden in Edinburgh
+    in 1650, in St. Andrews and Dundee in 1651 and in Edinburgh in 1652 (Scottish History Society, vol.
+    LVIII, 1909)
+  author: church-of-scotland
+  locus: file lines 1191-27586 (the Register of the Commission of 1650, host lines 1179-27574); the 1651
+    register (from file line 27587) and the 1652 register (from file line 28427) are not on this row
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: tradition
+  confidence: needs-ruling
+  note: The Commission's own register of 1650, the last year of the entry's window (1560-1650). By the
+    shelf rule (the date of writing decides the row), the registers of 1651 and 1652, written after the
+    window, are not shelved here; they wait, with no shelf, for S-02's era 8 row, as does Lord Guthrie's
+    introduction of 1909. Held ahead of S-02.
+  language: eng

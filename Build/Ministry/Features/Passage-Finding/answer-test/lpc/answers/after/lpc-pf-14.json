@@ -1,0 +1,866 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.since-therefore-a-righteous-man-serving-it"
+   ],
+   "sentence": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.since-therefore-a-righteous-man-serving-it"
+   ],
+   "sentence": "Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: “A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.”"
+  },
+  {
+   "record_ids": [
+    "lpc.limit.ordinary-interior-life"
+   ],
+   "sentence": "They keep what a bishop argued, almost never what an ordinary believer lived through from inside."
+  }
+ ],
+ "citations": [
+  "lpc.limit.ordinary-interior-life",
+  "lpc.quote.since-therefore-a-righteous-man-serving-it"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Could a Christian be a soldier?"
+   },
+   {
+    "order": 2,
+    "text": "Could you kill in a war?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Could a Christian be a soldier?"
+    },
+    {
+     "order": 2,
+     "text": "Could you kill in a war?"
+    }
+   ],
+   "kind": "what_is",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-14",
+ "net_sentences": [
+  {
+   "draft": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent [[lpc.quote.since-therefore-a-righteous-man-serving-it]].",
+   "ratio": 0.56,
+   "sentence": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent.",
+   "tags": [
+    "lpc.quote.since-therefore-a-righteous-man-serving-it"
+   ],
+   "verdict": "ok",
+   "why": "grounded 56% in own tagged records"
+  },
+  {
+   "draft": "Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: [[quote:lpc.quote.since-therefore-a-righteous-man-serving-it]]",
+   "placed_quote": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+   "sentence": "Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: “A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.”",
+   "tags": [
+    "lpc.quote.since-therefore-a-righteous-man-serving-it"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "So killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did [[lpc.quote.since-therefore-a-righteous-man-serving-it]].",
+   "ratio": 0.33,
+   "sentence": "So killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did.",
+   "tags": [
+    "lpc.quote.since-therefore-a-righteous-man-serving-it"
+   ],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['moses']) only 33% grounded in its own tags"
+  },
+  {
+   "draft": "That does not make every war just, or every order a clean one.",
+   "sentence": "That does not make every war just, or every order a clean one.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "His argument rests on obedience, and on the wars of Scripture that he held God commanded.",
+   "sentence": "His argument rests on obedience, and on the wars of Scripture that he held God commanded.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "How many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell.",
+   "sentence": "How many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "They keep what a bishop argued, almost never what an ordinary believer lived through from inside [[lpc.limit.ordinary-interior-life]].",
+   "ratio": 0.67,
+   "sentence": "They keep what a bishop argued, almost never what an ordinary believer lived through from inside.",
+   "tags": [
+    "lpc.limit.ordinary-interior-life"
+   ],
+   "verdict": "ok",
+   "why": "grounded 67% in own tagged records"
+  }
+ ],
+ "offered": [
+  "lpc.limit.ordinary-interior-life",
+  "lpc.witness.remembered-at-the-altar",
+  "lpc.term.compel-them-to-come-in",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.since-therefore-a-righteous-man-serving-it",
+  "lpc.quote.remember-me-at-the-lords-altar",
+  "lpc.witness.no-one-may-take-his-own-life",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.term.schism",
+  "lpc.story.the-death-of-cyprian",
+  "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+  "lpc.quote.that-man-therefore-obtains-heaven"
+ ],
+ "raw_text": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent [[lpc.quote.since-therefore-a-righteous-man-serving-it]]. Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: [[quote:lpc.quote.since-therefore-a-righteous-man-serving-it]]\n\nSo killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did [[lpc.quote.since-therefore-a-righteous-man-serving-it]]. That does not make every war just, or every order a clean one. His argument rests on obedience, and on the wars of Scripture that he held God commanded.\n\nHow many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell. They keep what a bishop argued, almost never what an ordinary believer lived through from inside [[lpc.limit.ordinary-interior-life]].\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.since-therefore-a-righteous-man-serving-it": [
+    {
+     "detail": "Faustus",
+     "kind": "name",
+     "snippet": ". Whether a righteous man may fight as a soldier A reply to Faustus's objections to the morality of the Old Testament wars August",
+     "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+    },
+    {
+     "detail": "Old",
+     "kind": "name",
+     "snippet": "dier A reply to Faustus's objections to the morality of the Old Testament wars Augustine, writing in his own voice Reply to",
+     "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.since-therefore-a-righteous-man-serving-it"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent. Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: “A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.”\n\nSo killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did. That does not make every war just, or every order a clean one. His argument rests on obedience, and on the wars of Scripture that he held God commanded.\n\nHow many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell. They keep what a bishop argued, almost never what an ordinary believer lived through from inside.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it"
+    ],
+    "sentence": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent.",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?",
+      "label": "Reply to Faustus the Manichaean, Reply to Faustus the Manichaean, Book XXII, section 75 — Augustine, our bishop at Hippo",
+      "means": "Augustine argues that a righteous man who fights at his king's order may be innocent even if the command is unjust, and that much more is a man blameless who wars on God's own authority, as he says Moses did.",
+      "original": [],
+      "record_id": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": null,
+        "locus": "Reply to Faustus the Manichaean, Book XXII, section 75; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": "English",
+          "lines": "8142-8147"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it"
+    ],
+    "sentence": "Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: “A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?",
+      "label": "Reply to Faustus the Manichaean, Reply to Faustus the Manichaean, Book XXII, section 75 — Augustine, our bishop at Hippo",
+      "means": "Augustine argues that a righteous man who fights at his king's order may be innocent even if the command is unjust, and that much more is a man blameless who wars on God's own authority, as he says Moses did.",
+      "original": [],
+      "record_id": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": null,
+        "locus": "Reply to Faustus the Manichaean, Book XXII, section 75; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": "English",
+          "lines": "8142-8147"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.limit.ordinary-interior-life"
+    ],
+    "sentence": "They keep what a bishop argued, almost never what an ordinary believer lived through from inside.",
+    "sources": [
+     {
+      "label": "We can tell you what was decided about a person, and how carefully, and by whom",
+      "record_id": "lpc.limit.ordinary-interior-life",
+      "record_type": "honest_limit",
+      "sources": [
+       {
+        "author": null,
+        "edition": null,
+        "edition_date": null,
+        "locus": "this world's own thin_topics field: 'No source anywhere in this world's own vendored corpus is authored by an ordinary lay believer writing about ordinary congregational life as such'",
+        "rights_status": null,
+        "source_id": "lpc.core.latin-pastoral-congregational-christianity",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Book IX, Chapter VI, SS14, Augustine's own weeping at his own baptism at Milan, 387, before he held any office -- the one first-person exception, disclosed rather than omitted -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 13731-13732",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-confessions",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "J. G. Pilkington, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": null,
+      "locus": "Reply to Faustus the Manichaean, Book XXII, section 75; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": "English",
+        "lines": "8142-8147"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 101
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.since-therefore-a-righteous-man-serving-it"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.since-therefore-a-righteous-man-serving-it"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "1": {
+       "sentence": "That does not make every war just, or every order a clean one.",
+       "tags": [
+        "lpc.quote.since-therefore-a-righteous-man-serving-it"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "sentence": "His argument rests on obedience, and on the wars of Scripture that he held God commanded.",
+       "tags": [
+        "lpc.quote.since-therefore-a-righteous-man-serving-it"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.limit.ordinary-interior-life"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "How many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell.",
+       "tags": [
+        "lpc.limit.ordinary-interior-life"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.since-therefore-a-righteous-man-serving-it": [
+      {
+       "detail": "Faustus",
+       "kind": "name",
+       "snippet": ". Whether a righteous man may fight as a soldier A reply to Faustus's objections to the morality of the Old Testament wars August",
+       "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+      },
+      {
+       "detail": "Old",
+       "kind": "name",
+       "snippet": "dier A reply to Faustus's objections to the morality of the Old Testament wars Augustine, writing in his own voice Reply to",
+       "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent [[lpc.quote.since-therefore-a-righteous-man-serving-it]].",
+     "ratio": 0.56,
+     "sentence": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent.",
+     "tags": [
+      "lpc.quote.since-therefore-a-righteous-man-serving-it"
+     ],
+     "verdict": "ok",
+     "why": "grounded 56% in own tagged records"
+    },
+    {
+     "draft": "Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: [[quote:lpc.quote.since-therefore-a-righteous-man-serving-it]]",
+     "placed_quote": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "sentence": "Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: “A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.”",
+     "tags": [
+      "lpc.quote.since-therefore-a-righteous-man-serving-it"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "So killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did [[lpc.quote.since-therefore-a-righteous-man-serving-it]].",
+     "ratio": 0.33,
+     "sentence": "So killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did.",
+     "tags": [
+      "lpc.quote.since-therefore-a-righteous-man-serving-it"
+     ],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['moses']) only 33% grounded in its own tags"
+    },
+    {
+     "draft": "That does not make every war just, or every order a clean one.",
+     "sentence": "That does not make every war just, or every order a clean one.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "His argument rests on obedience, and on the wars of Scripture that he held God commanded.",
+     "sentence": "His argument rests on obedience, and on the wars of Scripture that he held God commanded.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "How many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell.",
+     "sentence": "How many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "They keep what a bishop argued, almost never what an ordinary believer lived through from inside [[lpc.limit.ordinary-interior-life]].",
+     "ratio": 0.67,
+     "sentence": "They keep what a bishop argued, almost never what an ordinary believer lived through from inside.",
+     "tags": [
+      "lpc.limit.ordinary-interior-life"
+     ],
+     "verdict": "ok",
+     "why": "grounded 67% in own tagged records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_is",
+  "named_claim_flags": [
+   {
+    "class": "named_claim_not_grounded",
+    "missing": [
+     "hippo"
+    ],
+    "sentence": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent.",
+    "tags": [
+     "lpc.quote.since-therefore-a-righteous-man-serving-it"
+    ]
+   }
+  ],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.remembered-at-the-altar",
+    "lpc.witness.no-one-may-take-his-own-life",
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "honest_limit": [
+    "lpc.limit.ordinary-interior-life"
+   ],
+   "quote": [
+    "lpc.quote.since-therefore-a-righteous-man-serving-it",
+    "lpc.quote.remember-me-at-the-lords-altar",
+    "lpc.quote.who-that-has-any-human-feeling-would-refuse-to-forgive-them",
+    "lpc.quote.that-man-therefore-obtains-heaven"
+   ],
+   "story": [
+    "lpc.story.the-psalms-on-the-wall",
+    "lpc.story.the-death-of-cyprian"
+   ],
+   "term": [
+    "lpc.term.compel-them-to-come-in",
+    "lpc.term.schism"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.since-therefore-a-righteous-man-serving-it": [
+     {
+      "detail": "Faustus",
+      "kind": "name",
+      "snippet": ". Whether a righteous man may fight as a soldier A reply to Faustus's objections to the morality of the Old Testament wars August",
+      "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+     },
+     {
+      "detail": "Old",
+      "kind": "name",
+      "snippet": "dier A reply to Faustus's objections to the morality of the Old Testament wars Augustine, writing in his own voice Reply to",
+      "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.since-therefore-a-righteous-man-serving-it"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent. Augustine, answering Faustus's charge that the wars of the Old Testament were immoral, argued it this way: “A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.”\n\nSo killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did. That does not make every war just, or every order a clean one. His argument rests on obedience, and on the wars of Scripture that he held God commanded.\n\nHow many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell. They keep what a bishop argued, almost never what an ordinary believer lived through from inside.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 100,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "Faustus",
+       "kind": "name",
+       "snippet": ". Whether a righteous man may fight as a soldier A reply to Faustus's objections to the morality of the Old Testament wars August",
+       "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+      },
+      {
+       "detail": "Old",
+       "kind": "name",
+       "snippet": "dier A reply to Faustus's objections to the morality of the Old Testament wars Augustine, writing in his own voice Reply to",
+       "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+      }
+     ],
+     "record_id": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 0,
+     "surface": "Our bishop at Hippo held that a righteous man could fight at his king's order and still be innocent.",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 637,
+     "char_start": 107,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "Faustus",
+       "kind": "name",
+       "snippet": ". Whether a righteous man may fight as a soldier A reply to Faustus's objections to the morality of the Old Testament wars August",
+       "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+      },
+      {
+       "detail": "Old",
+       "kind": "name",
+       "snippet": "dier A reply to Faustus's objections to the morality of the Old Testament wars Augustine, writing in his own voice Reply to",
+       "span": "record lpc.quote.since-therefore-a-righteous-man-serving-it"
+      }
+     ],
+     "record_id": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "record_type": "quote",
+     "repeat": true,
+     "sentence_index": 1,
+     "surface": "“A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "We can tell you what was decided about a person, and how carefully, and by whom",
+     "record_id": "lpc.limit.ordinary-interior-life",
+     "record_type": "honest_limit",
+     "sources": [
+      {
+       "author": null,
+       "edition": null,
+       "edition_date": null,
+       "locus": "this world's own thin_topics field: 'No source anywhere in this world's own vendored corpus is authored by an ordinary lay believer writing about ordinary congregational life as such'",
+       "rights_status": null,
+       "source_id": "lpc.core.latin-pastoral-congregational-christianity",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Book IX, Chapter VI, SS14, Augustine's own weeping at his own baptism at Milan, 387, before he held any office -- the one first-person exception, disclosed rather than omitted -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 13731-13732",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?",
+     "label": "Reply to Faustus the Manichaean, Reply to Faustus the Manichaean, Book XXII, section 75 — Augustine, our bishop at Hippo",
+     "means": "Augustine argues that a righteous man who fights at his king's order may be innocent even if the command is unjust, and that much more is a man blameless who wars on God's own authority, as he says Moses did.",
+     "original": [],
+     "record_id": "lpc.quote.since-therefore-a-righteous-man-serving-it",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": null,
+       "locus": "Reply to Faustus the Manichaean, Book XXII, section 75; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": "English",
+         "lines": "8142-8147"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the soldier is innocent, because his position makes obedience his duty. Since this is so, how much more must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he can never require what is wrong.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "We can tell you what was decided about a person, and how carefully, and by whom",
+     "record_id": "lpc.limit.ordinary-interior-life",
+     "record_type": "honest_limit",
+     "sources": [
+      {
+       "author": null,
+       "edition": null,
+       "edition_date": null,
+       "locus": "this world's own thin_topics field: 'No source anywhere in this world's own vendored corpus is authored by an ordinary lay believer writing about ordinary congregational life as such'",
+       "rights_status": null,
+       "source_id": "lpc.core.latin-pastoral-congregational-christianity",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Book IX, Chapter VI, SS14, Augustine's own weeping at his own baptism at Milan, 387, before he held any office -- the one first-person exception, disclosed rather than omitted -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 13731-13732",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 100,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 738,
+     "text_start": 101
+    },
+    {
+     "index": 2,
+     "text_end": 891,
+     "text_start": 740
+    },
+    {
+     "index": 3,
+     "text_end": 954,
+     "text_start": 892
+    },
+    {
+     "index": 4,
+     "text_end": 1044,
+     "text_start": 955
+    },
+    {
+     "index": 5,
+     "text_end": 1156,
+     "text_start": 1046
+    },
+    {
+     "index": 6,
+     "text_end": 1254,
+     "text_start": 1157
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     2
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "So killing in war, for him, could be done without guilt by a man under orders, and still more by one acting on God's own command, as he held Moses did."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "That does not make every war just, or every order a clean one."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "His argument rests on obedience, and on the wars of Scripture that he held God commanded."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "How many of our own people served in the ranks, and what any of them felt in battle, our writings do not tell."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

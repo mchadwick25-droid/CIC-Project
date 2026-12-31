@@ -1,0 +1,50 @@
+{
+ "item_id": "re7e1e662538c",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Monica's request is a faithful clause-by-clause rendering of Confessions IX.xi.27, attributed to Augustine's record, and the altar offerings and alms match Enchiridion 110."},
+  "contextual_integrity": {"score": 2, "reason": "Monica's request is used as it works in Confessions IX.xi.27-28, a deathbed letting-go of her planned burial, and Enchiridion 110 for offerings for the dead."},
+  "interpretive_fidelity": {"score": 2, "reason": "The reading that she held to remembrance at the altar rather than a place for her body is what the passage and Augustine's own comment in section 28 support."},
+  "answers_the_question": {"score": 1, "reason": "It answers the 'in their own words' part directly, but says almost nothing about what life was like for women."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the record's episcopal and urban limits clear and does not let one family's story stand for all women."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, with the image of the body laid anywhere and remembrance at the altar."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the limits plainly, on women's voices and on country women, and refuses to invent."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside: 'we did keep our dead in mind there', 'our two cities'."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, with Monica and Augustine introduced in context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It is honest and grounded but gives one woman's words and little else of what the texts show about women's lives, even other sayings of Monica in the same chapter."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The nearest we come is one woman's request, kept by her son.",
+   "source_words": "she said to us inquiringly, “Where was I?” Then looking intently at us stupefied with grief, “Here,” saith she, “shall you bury your mother.”",
+   "type": "other: understates what the record holds",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Confessions IX.xi.27, cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195: the same chapter reports several more of Monica's sayings, all still through her son."
+  },
+  {
+   "answer_words": "the women of the countryside, who spoke another tongue",
+   "source_words": "the language many ordinary people spoke there, which was not the one we were taught in",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.limit.rural-punic-berber-life says 'many'; the reply's phrasing can be read as all countryside women."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The nearest we come is one woman's request, kept by her son.",
+   "upheld": false,
+   "reason": "The claim errs toward understating, not over-claiming, and it marks the words as Augustine's report; it is a tier 3 matter, not a misleading tier 2 one."
+  },
+  {
+   "answer_words": "the women of the countryside, who spoke another tongue",
+   "upheld": false,
+   "reason": "The phrase can be read restrictively, and the reply immediately says it carries nothing of their lives in detail, so the slip from 'many' is tier 3 at most."
+  }
+ ]
+}

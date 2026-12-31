@@ -1,0 +1,89 @@
+{
+ "item_id": "i78e2c2abfd24",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The baptistery and the textual channel match the record, but 'no remains identified' and the surviving font go beyond what the record states."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The chronicle's church line is invoked without its setting (the flood of 201, compilation some 340 years later, a disputed line), so it reads as a plain fact."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It mostly claims what the records bear, but it hardens Edessa's 'almost nothing' into nothing identified and turns a standing baptistery into a surviving font."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names the physical evidence at once: the Nisibis baptistery, and almost nothing at Edessa."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Nisibis and Edessa distinct and does not inflate the cathedral reconstruction."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The prose is clipped, and the dangling 'That one archived sentence' makes the second paragraph read as stitched together."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It calls the chronicle's church line 'our earliest hard trace' as settled, though the record holds open whether the line is original (the Bauer dispute)."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, of 'our bishop', 'our letters' and 'our hymns'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to a concrete question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'That one archived sentence' and 'our bishop and the siege' point to things the reader has not been told about."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "That one archived sentence is our earliest hard trace.",
+   "source_words": "Whether the line is original, or was added later by another hand, is not settled. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). syr.story.edessa-flood-201 telling, paragraph 3; use_note not_for 'a claim that the church-destruction line is certainly original, since Bauer disputes it'."
+  },
+  {
+   "answer_words": "No foundation of it has been excavated, and no remains identified.",
+   "source_words": "At Edessa, almost nothing: the modern city sits directly on the ancient one, and the church the flood destroyed lives only in a chronicler's line.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). syr.dw.remains text and position 'Edessa's remains from our years lie out of reach beneath the living city'. The record says 'almost nothing', and the answer's own previous sentence says the same. The use_note supports only the narrower point that the flood-destroyed church has not been excavated, and 'it' has no clear antecedent."
+  },
+  {
+   "answer_words": "That font was real, and it is still there.",
+   "source_words": "A baptistery still stands there. Its own inscription dates it securely to the years of our bishop and the siege.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader; the second reader was silent). syr.dw.remains text. The record says the baptistery building stands and says nothing about the font surviving, so the answer changes what physical evidence it claims. The kayaalp source is not vendored, so the record is the only check."
+  },
+  {
+   "answer_words": "That one archived sentence is our earliest hard trace.",
+   "source_words": "the church the flood destroyed lives only in a chronicler's line",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). Other: dangling reference. The answer never mentions the flood, the chronicle's church line or the year before it points to 'that one archived sentence' (syr.dw.remains text; syr.story.edessa-flood-201 telling)."
+  },
+  {
+   "answer_words": "dated by its own words to the years of our bishop and the siege",
+   "source_words": "Its own inscription dates it securely to the years of our bishop and the siege.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (second reader). Other: unexplained reference. The bishop and the siege are never named or dated, so a general reader cannot place the building (syr.dw.remains text)."
+  }
+ ]
+}

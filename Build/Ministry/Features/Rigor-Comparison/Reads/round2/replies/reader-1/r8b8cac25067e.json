@@ -1,0 +1,93 @@
+{
+ "item_id": "r8b8cac25067e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Ephrem answering rival song in its own form matches Sozomen III.16, but 'They sang their teaching' is stretched to all three rivals, and the Papa / Miles / Aqib-Alaha episode is not in the pack and cannot be checked."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen's account, about Harmonius's songs, is widened to cover Marcion and Mani and turned into a general model for how all doctrine was settled."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The dispute was won or lost in the singing' is put as fact, though the reply itself later admits it cannot tell whether the people were persuaded."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both parts early: no single seat settled it, and the evidence is the surviving hymns and refutations."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It presents Ephrem's hymn contest as the world's way of settling doctrine, though the records call that boundary largely Ephrem's own construction and note that Aphrahat never names the three rivals."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, using the world's own picture of argument by song."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the missing voice of ordinary households, but states the singing contest's decisive role and the precedence quarrel without any hedge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world ('our own streets', 'among us')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized for a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Papa, Miles of Susa, Aqib-Alaha and 'the synod' come with no explanation of who or what they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays within its own years, placing the synod 'at the edge of our life'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a real mechanism (answering song with song) but little of what was actually argued or how bishops or teachers judged it."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Our rivals were known by name in our own streets: Bardaisan, Marcion, Mani. They sang their teaching, so Ephrem answered them in the same form",
+   "source_words": "Bardasanes, who devised a heresy designated by his name, ... and Harmonius, his son. ... was the first to subdue his native tongue to meters and musical laws; these verses he delivered to the choirs",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE III.16, npnf202 lines 32040-32103: the sung rival teaching is that of Bardaisan's son Harmonius; nothing in the pack says Marcion's or Mani's followers taught by song."
+  },
+  {
+   "answer_words": "The dispute was won or lost in the singing, and in which songs the people kept.",
+   "source_words": "From that period the Syrians sang the odes of Ephraim according to the law of the ode established by Harmonius.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE III.16, npnf202 lines 32094-32103, a later Greek historian's report about one contest; it does not show that doctrinal disputes generally were decided this way, and the reply itself later says the record cannot tell whether the people were persuaded."
+  },
+  {
+   "answer_words": "Papa claimed to stand first, and Miles of Susa and Aqib-Alaha withstood him.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in this pack names Papa, Miles of Susa or Aqib-Alaha; the episode and especially the pairing of names cannot be checked against any listed source."
+  },
+  {
+   "answer_words": "That was set in order only from outside, at the synod, at the edge of our life.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in this pack covers the synod; the term is left unexplained for a general visitor."
+  }
+ ]
+}

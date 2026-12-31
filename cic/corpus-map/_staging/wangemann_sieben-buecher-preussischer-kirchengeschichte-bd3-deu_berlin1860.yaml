@@ -1,0 +1,12 @@
+source_file: wangemann_sieben-buecher-preussischer-kirchengeschichte-bd3-deu_berlin1860.txt
+assignments:
+- row_id: wangemann_sieben-buecher-preussischer-kirchengeschichte-bd3-deu_berlin1860--wangemann-sieben-bucher-preussischer-kirchengeschichte-bd-3-1860
+  work: Wangemann, Sieben Bücher Preussischer Kirchengeschichte, Bd. 3 (1860)
+  author: wangemann
+  locus: whole file
+  atlas_ids:
+  - confessional-lutheran-revival-emigrations
+  role: context
+  confidence: needs-ruling
+  note: Documented account of the struggle for the Lutheran church in Prussia after the Union of
+    1817. It sits on the nearest entry because S-105 is not on the tree. OCR good. Held for S-105.

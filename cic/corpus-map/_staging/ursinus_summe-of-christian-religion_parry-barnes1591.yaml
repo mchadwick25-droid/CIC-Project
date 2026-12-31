@@ -1,0 +1,13 @@
+source_file: ursinus_summe-of-christian-religion_parry-barnes1591.txt
+assignments:
+- row_id: ursinus_summe-of-christian-religion_parry-barnes1591--ursinus-the-summe-of-christian-religion-english-by-parry
+  work: Ursinus, The Summe of Christian Religion, English by Parry (1591)
+  author: ursinus
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Ursinus's lectures on the Heidelberg Catechism in Elizabethan English (Oxford, 1591). OCR fair.
+    Held for S-32.

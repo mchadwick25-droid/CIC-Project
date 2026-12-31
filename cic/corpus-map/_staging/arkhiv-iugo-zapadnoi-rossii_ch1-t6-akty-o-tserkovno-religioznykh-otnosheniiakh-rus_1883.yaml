@@ -1,0 +1,22 @@
+source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883.txt
+assignments:
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883--acts-on-church-relations-the-brest-years
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 6, Акты о церковно-религіозныхъ отношеніяхъ в Юго-Западной Руси (Кіевъ: Типографія Г. Т. Корчакъ-Новицкаго, 1883)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of the Brest years: the register of Bishop Terletsky''s lawsuits with its entry for the protest at the Brest synod of 23 October 1596 (the document begins at file line 13689; the entry is at file line 13848) and the 1597 Lutsk pleadings that cite the Brest decree (file lines 14568 and 14857). Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - the-union-of-brest-and-ruthenian-greek-catholic-
+  role: tradition
+  confidence: needs-ruling
+  note: 'Original acts in Ruthenian chancery language, the voice of the Orthodox side in the years after the union. The Brest protest appears only as an entry in a register, not as its text. The OCR is fair; check quotations against the scan before use. Also holds material for S-74 (Patriarch Theophanes and the hierarchy of 1620).'
+  language: rus
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t6-akty-o-tserkovno-religioznykh-otnosheniiakh-rus_1883--acts-on-church-relations-the-1620-hierarchy-and-mohyla
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 6, Акты о церковно-религіозныхъ отношеніяхъ в Юго-Западной Руси (Кіевъ: Типографія Г. Т. Корчакъ-Новицкаго, 1883)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of 1620-1648: the 1620-1621 acts at file lines 27509-28433 (the protest of the Bishop of Lutsk of 14 January 1620 at file line 27512; the arrest order for Ioil Kurtsevich of 15 March 1621 at file lines 28244-28274, whose text calls the patriarch who consecrated him an impostor), the Kyiv brotherhood''s letter to the tsar of 10 April 1625 naming Patriarch Theophanes (file lines 30530-30582), and the documents on Peter Mohyla as Pechersk archimandrite (file lines 31975-33341). Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - the-kyiv-mohyla-orthodox-revival
+  role: tradition
+  confidence: needs-ruling
+  note: 'Original acts in Ruthenian chancery language on the Orthodox hierarchy after 1620, the Lutsk and Kyiv brotherhoods and Mohyla before he became metropolitan. A primary voice ready to quote once checked against the scan; the OCR is fair. Also holds material for S-74.'
+  language: rus

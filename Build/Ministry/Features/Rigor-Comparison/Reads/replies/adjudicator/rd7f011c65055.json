@@ -1,0 +1,113 @@
+{
+ "item_id": "rd7f011c65055",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Aphrahat confession keeps every title of Demonstration XVII.2 (npnf213 27115-27119) in the record's modern rendering, and the other named facts (the setting against the Jews, Sheol's dead, the seed of hope) match the records and passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "It keeps Aphrahat's confession inside its polemical reply to Jewish objections, as the source frames it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We stood with that council's faith' says for the whole world what the record limits to the Roman-side church."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with 'To us, Jesus is God' and then says how the community named, read and worshipped him."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "After quoting the Persian sage as one of 'us', it says 'We stood with that council's faith', blurring the Roman and Persian sides the records keep apart."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking in the world's own idiom: the chain of names, the font, praise over dissection."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the Nicaea tradition as unconfirmed and says only one side of the argument was kept."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside worship, the woven Gospel, the font and the guarding of the mystery."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits an open question about who Jesus was."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Sheol is glossed, but 'the one woven Gospel' and 'the great council of Nicaea' are used without explanation for a general reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'though no writing from that time confirms it' weighs the documentary evidence for 325 as a later historian would, rather than as a member living a generation after the council."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: naming by Scripture's titles rather than definition, the Trinity known from the font, the resurrection as pledge, and a mystery better sung than dissected."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "We stood with that council's faith, but our native tongue for it was praise.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.was-jesus-god use_note not_for 'a claim that the Persian-side church formally took up the council's faith in our years' and its position 'our Roman-side church stood with the great council's faith'; the reply's 'We' follows a quotation from the Persian sage as one of 'us'."
+  },
+  {
+   "answer_words": "though no writing from that time confirms it",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.jacob-nicaea modern_contrast (the claim rests on later sources and reconstructed lists); the phrase takes the vantage of a later reader assessing surviving documents."
+  },
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other (rendering shown as quotation): npnf213 Aphrahat Demonstration XVII.2, lines 27115-27119; the record's modern rendering, content intact."
+  },
+  {
+   "answer_words": "He wrote that confession in an argument with Jewish teachers",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf213 Demonstration XVII.1, lines 27115-27119: the opponents are 'the Jews', not specifically teachers."
+  },
+  {
+   "answer_words": "Our poet confesses him as the Only-Begotten, who was with the Godhead and came to dwell among us.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other (loose paraphrase): the record cites Ephrem's On Our Lord, which did not resolve in the pack; the record itself uses 'came to dwell among us'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We stood with that council's faith, but our native tongue for it was praise.",
+   "upheld": true,
+   "reason": "The record limits Nicene adherence to the Roman-side church and bars the claim for the Persian side; the reply's 'we' covers both."
+  },
+  {
+   "answer_words": "Our teachers warned against prying into the Godhead, because they held that what God is, is better sung than dissected.",
+   "upheld": false,
+   "reason": "The record states this for 'our teachers', and the reply does not present it as the whole world's settled doctrine; attributing a chiefly Ephremic emphasis to teachers in the plural is at most a slight blur, not a tier 2 distortion."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+source_file: goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902.txt
+assignments:
+- row_id: goetze_die-zwoelf-artikel-der-bauern-1525-in-historische-vierteljahrschrift-v5-deu_1902--die-zwolf-artikel-der-bauern-1525-ed-gotze
+  work: Die zwölf Artikel der Bauern (1525), ed. Götze
+  author: goetze
+  locus: file lines 554-2584
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: The Twelve Articles of the Swabian peasants (Memmingen, March 1525) in a critical text of the
+    1525 prints, in German. Primary voice, OCR good. Held for S-50, a gap story.
+  language: deu

@@ -1,0 +1,13 @@
+source_file: holland-society-of-new-york_year-book-1888-1889-with-leiden-exhibition-catalogue_1888-1889.txt
+assignments:
+- row_id: holland-society-of-new-york_year-book-1888-1889-with-leiden-exhibition-catalogue_1888-1889--leiden-exhibition-catalogue
+  work: 'The Pilgrim Fathers: Exhibition of Documents at Leiden (catalogue of August 1888)'
+  author: holland-society-of-new-york
+  locus: the catalogue only, file lines 6214 to 7445; the rest of the Year Book is not assigned
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: A Leiden catalogue of 1888 describing the Leiden documents on the Pilgrims; Dutch with English.
+    A list of documents, not their text. Held ahead of S-01.
+  language: nld-eng

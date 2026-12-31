@@ -1,0 +1,101 @@
+{
+ "item_id": "rdf5b0cb18999",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Gushtazad story is not in the pack at all, and its detail that he was killed 'before Simeon's eyes' goes beyond the usual accounts, though the broad outline (a household officer who lapsed, repented on seeing Simeon, and died before him) matches the known martyr tradition."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The martyr story is used fairly as a story of a lapse and a return, but it is made to stand in for a doctrinal answer that the pack gives directly in Aphrahat's Demonstration VII."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Drawing 'the fall we dreaded most did not close the door' from one martyr's story is a reasonable reading, but the claim that apostasy was 'the sin most feared' is asserted without support."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers only by implication and late, and never gives the world's own direct teaching from the pack that 'God does not reject the penitent'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One martyr story is made to carry the world's whole view, and the reply misses Aphrahat's teaching on penitence, the obvious voice of this world on the point."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is told as a story and ends with a fair question back, but 'So the first stage is this' is stiff and unexplained."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly that it holds no list of unforgivable sins, but it says nothing about the Gospel saying on blasphemy against the Spirit, which a visitor will likely have in mind, and the vivid execution detail is given as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the persecuted Persian church about its own bishop and martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is sized well, but it comes at the question sideways through a story and leaves the doctrinal question half answered."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain short sentences; the double tax and the king are clear enough from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the Representative's years or into another tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one telling story but none of the tradition's own reasoning, such as Aphrahat's medicine of penitence, the physician image, or his use of Ezekiel 33:11."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "He was put to death before Simeon's eyes, ahead of the bishop he had failed to imitate.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers Gushtazad; in the usual martyr tradition he was executed before Simeon, but the claim that Simeon saw it is not established; also 'failed to imitate' is not how his earlier lapse is framed."
+  },
+  {
+   "answer_words": "Among us, the sin most feared was denying the faith under pressure.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source ranks sins or names apostasy as the sin most feared."
+  },
+  {
+   "answer_words": "Our record gives no teaching that lists a sin God will never forgive. It gives a man who fell and stood again.",
+   "source_words": "For God does not reject the penitent, for Ezekiel the prophet said: \"I take no delight in the death which the sinner dieth, but that he may turn from his evil way and live\" (33:11).",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "aphrahat_demonstrations-2-7_hallock1932.txt line 39 (Dem. VII.2): the world has a direct teaching on the question, and the reply leaves it out, offering only a story."
+  },
+  {
+   "answer_words": "Then Simeon our bishop was brought before the king for refusing the double tax. Gushtazad saw him standing firm and turned back to the faith he had abandoned.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the evidence pack; it matches the broad martyr tradition about Simeon bar Sabbae, but it cannot be checked here."
+  },
+  {
+   "answer_words": "So the first stage is this.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: 'first stage' refers to nothing earlier in the reply and reads like a stray piece of a planned structure."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "r4384f9f7912d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the named facts (plural contested bishops, the covenant vow, executed clergy, the vacancy after Barba'shmin) match the records and the Sozomen passage."},
+  "contextual_integrity": {"score": 1, "reason": "The record on how Scripture reached the community (worship, the harmony, teachers, the covenant's practice) is repurposed loosely as an account of teachers' authority."},
+  "interpretive_fidelity": {"score": 1, "reason": "The causal claim that the seat stood empty 'because taking it meant near-certain death' is stated as fact, though the force record says the interior of the vacancy is attested nowhere, and the ruling that the record 'does not show' how bishops were chosen ignores Aphrahat's own account of pastors being chosen."},
+  "answers_the_question": {"score": 1, "reason": "It names the paths of authority early but says little about how leadership was actually established, and falls back on 'our record does not show'."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian side distinct and presents authority as plural and unsettled, not as one uniform order."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but reads as a compressed inventory, with little of the world's own imagery such as the shepherd."},
+  "honest_uncertainty": {"score": 1, "reason": "Uncertainty is stated, but it is slightly overstated where Aphrahat's Demonstration on Pastors does speak to how pastors were chosen."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'us' but in the register of a survey of the evidence rather than a member's conviction."},
+  "conversational_quality": {"score": 1, "reason": "It is sized acceptably but packed into a few overlong sentences."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Gospel harmony', 'the covenant' and Barba'shmin are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The phrase 'thinly documented' is the project's evidential vocabulary rather than the voice of a member of the world."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the three paths but none of the tradition's reasoning, such as Aphrahat's shepherd teaching or Nisibis's remembered bishops."},
+  "readability_northstar": {"score": 0, "reason": "The opening sentence runs to about fifty words with colons and semicolons, and the average sentence length is around thirty words."},
+  "no_ai_tells": {"score": 1, "reason": "The colon-and-semicolon enumeration and the evidence-audit phrasing ('we can show the vow and the service, not a settled rule') read as generic summary rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "How a bishop was chosen or installed, our record does not show.",
+   "source_words": "And when they had learned the manners of pastors, they were chosen for the pastoral office.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration X (Of Pastors), npnf213 lines 26853-27094, shows the sage's own teaching on how pastors were chosen; record syr.dw.authority-lived says authority came 'by being made a bishop'."
+  },
+  {
+   "answer_words": "after Barba‘shmin the chief seat stood empty for some twenty years because taking it meant near-certain death",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.shapur-persecution, description; no source passage in the pack names Barba'shmin or the vacancy, so the cause is stated more firmly than any shown source bears."
+  },
+  {
+   "answer_words": "The covenant’s formal structure is thinly documented",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.qyama, senses.evidential: the voice borrows the project's evidential wording instead of speaking from within the world."
+  },
+  {
+   "answer_words": "teachers, through whom Scripture reached us together with worship, the Gospel harmony, and the covenant’s practice",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.reading is about how Scripture was received, not about how teachers held authority; syr.dw.authority-lived describes teachers' authority as being 'found trustworthy over time'."
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "item_id": "rb6de2b0e7752",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Every title in the Aphrahat quotation is right, but the words inside the quotation marks are the project's modern rendering, not the source translation's wording ('and the King', 'Counsellor')."},
+  "contextual_integrity": {"score": 2, "reason": "It places the confession explicitly in its setting as a reply to Jewish objections."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims what the sources bear and keeps Aphrahat's naming register distinct from essence language."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph says directly who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It attributes the confession to the Persian sage and the baptismal hymns to the community's singing, without making one author the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member speaking, with the world's own images of the woven Gospel, Sheol and praise."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no living eyewitnesses were claimed, without hedging the confession itself."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's worship, baptism and confession."},
+  "conversational_quality": {"score": 2, "reason": "Well sized for an open question about Jesus."},
+  "general_user_accessibility": {"score": 2, "reason": "Sheol and the woven Gospel are explained, and an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is named or assumed."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: the chain of Scripture titles, the woven Gospel, the resurrection as pledge, the second birth, and the guarded mystery."},
+  "readability_northstar": {"score": 2, "reason": "Short paragraphs and mostly clear sentences at B2 level."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's own speaker, with no stock assistant phrasing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "“It is a sure thing with us that Jesus our Lord is God, the Son of God, the King, and the King's Son. He is Light of Light, Creator, and Counselor. He is Guide, the Way, Redeemer, and Shepherd. He is Gatherer, the Door, the Pearl, and the Lamp.”",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Pack passage Dem. XVII.2, npnf213 lines 27115-27119; the quoted words follow record syr.quote.aphrahat-sure-thing's modern_rendering rather than the source text. The meaning is kept."
+  }
+ ]
+}

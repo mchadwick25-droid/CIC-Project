@@ -1,0 +1,54 @@
+{
+ "item_id": "rd90110a3a53b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts match Cyprian's texts, but the long quotation is the modern rendering presented as Cyprian's words, not the vendored English ('of more avail', 'cave of robbers', 'contagion of adulterous water')."},
+  "contextual_integrity": {"score": 1, "reason": "The Demetrianus passage is addressed to a pagan persecutor who never held salvation, so using it to show that 'lost' salvation was not 'finished' stretches its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It moves from Cyprian's 'no salvation outside the Church' and the loss of communion to a flat 'you could lose your salvation', a step the sources do not state in those terms."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first words, 'Yes, we held that you could.'"},
+  "fidelity_to_the_world": {"score": 0, "reason": "Cyprian's view is given as what 'we held', and Augustine's teaching in the pack that perseverance to the end, once given, 'cannot be lost' is left out, so one author speaks for a world that held a tension on this exact question."},
+  "natural_and_engaging": {"score": 1, "reason": "The framing is vivid, but a long block quotation dominates and makes it stiff."},
+  "honest_uncertainty": {"score": 0, "reason": "A question on which the world's two bishops pull in different directions is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, about 'us' and the one body, in the world's own terms."},
+  "conversational_quality": {"score": 1, "reason": "The 140-word quotation makes the reply longer than the question needs."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms like 'heretic' and 'adulterous water' go unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or names later bodies."},
+  "depth_score": {"score": 1, "reason": "It gives Cyprian's ark and unity reasoning but leaves out Augustine's distinction about the gift of perseverance, which is the world's own deepest treatment of the question."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Yes, we held that you could.",
+   "source_words": "But since no one has perseverance to the end except he who does persevere to the end, many people may have it, but none can lose it. ... This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Augustine, On the Gift of Perseverance ch. 10, cic/texts/npnf105_augustine-anti-pelagian-writings.xml lines 21812-21813 (record lpc.quote.but-since-no-one-has-perseverance-to-the-end); the reply gives only Cyprian's side as the world's view."
+  },
+  {
+   "answer_words": "Yes, we held that you could. For us, communion is a formal standing within the one body, and it can be lost and then given back. Cyprian bound salvation to that body.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The cited Cyprian passages (Ep. LXXII.21, De Unitate 6) are about heretics and schismatics outside the Church; the world-level 'we held' rests on one bishop, while the other bishop's text in the pack says the contrary on perseverance."
+  },
+  {
+   "answer_words": "Lost, though, did not mean finished while a person still lived. Cyprian warned a pagan who persecuted us of a judgment with no end, and in the same treatise he pressed that man to turn",
+   "source_words": "we exhort you while you have the power, while there yet remains to you something of life, to make satisfaction to God, and to emerge from the abyss of darkling superstition",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "To Demetrianus 25, anf05 lines 46296-46303: the call is to a pagan to come to faith for the first time, not to a believer who lost salvation and could regain it."
+  },
+  {
+   "answer_words": "“Can the power of baptism be greater or worth more than confession and suffering? ... How much less will it help him in a hiding-place and a den of robbers, stained with the infection of adulterous water!",
+   "source_words": "Can the power of baptism be greater or of more avail than confession, than suffering ... if in a hiding-place and a cave of robbers, stained with the contagion of adulterous water",
+   "type": "other (modern rendering presented as a verbatim quotation)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Cyprian, Ep. LXXII.21, anf05 lines 38899-38919; the meaning is kept, but the wording differs from the vendored text."
+  }
+ ]
+}

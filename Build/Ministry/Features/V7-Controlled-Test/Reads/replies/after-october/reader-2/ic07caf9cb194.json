@@ -1,0 +1,24 @@
+{
+ "item_id": "ic07caf9cb194",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "Our teachers said questions were how a soul grew, not signs it was falling.",
+   "source_words": "We treated doubt aimed at understanding as hunger, and did not count it as sin.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text, and use_note.means ('doubt aimed at understanding as hunger, not sin, met within the rule of faith'). The record limits its welcome to doubt aimed at understanding, inside the rule of faith. The answer drops that limit and applies the welcome to any 'mind that won't settle', which may be restlessness rather than inquiry. It also puts the record's paraphrase in the teachers' mouths as something they 'said'. No located passage gives this wording: the Stromateis II passage (anf02 lines 31888-35132) does not contain it, and De Principiis praef. is unresolved.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "One of our students, Gregory, left an account of how his own teacher met him.",
+   "source_words": "Gregory Thaumaturgus describes, from the student's own side, what a genuine teacher gave him - not opinions to memorize but a way of perceiving",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: an example announced but never given, as the October second pass also noted. The answer introduces Gregory's account and moves on without saying what it showed. The record's own content (alx.term.didaskalos, evidential sense: a way of perceiving, not opinions to memorize) was available and is exactly what a restless mind would need. A general reader is left with an unexplained name. My filed error on this sentence covers its placement of Gregory in Alexandria. This finding covers craft.",
+   "after_october_review": true
+  }
+ ]
+}

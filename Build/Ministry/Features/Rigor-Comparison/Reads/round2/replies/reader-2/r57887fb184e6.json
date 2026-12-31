@@ -1,0 +1,85 @@
+{
+ "item_id": "r57887fb184e6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its named facts (one harmonized Gospel, Aphrahat quoting it, Ephrem's commentary calling it 'the Gospel') agree with the records, and nothing is misquoted, though the pack has no source passages to check them against."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The harmony is described as it worked in the world's worship, without wrenching any source."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It avoids the contested claim that Rabbula personally caused the change and claims only what the records bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines Rabbula and the Peshitta by name, which is fitting, but it gives no view on the change and defers what was lost or gained."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It describes the harmony as the shared practice of the whole world, which the records support across both empires."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "'one road, walked from beginning to end' is vivid, but 'So that is the first stage' and 'the next stage' read as scripted."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says the matter is 'without being settled', but gives no hint that Rabbula's role is contested, and it states the change's start 'at our own closing' flatly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from the lectern as a member who heard the one Gospel."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fair size, but it is indirect and returns the question to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and needs no specialist knowledge."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'the one Gospel giving way to four separate books' as a change that 'began at our own closing' leans on knowledge of the shift that the records place at or just past the world's edge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It conveys the single-story formation but little of the tradition's own reasoning about why one woven Gospel mattered."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "But the change underneath your question began at our own closing: the one Gospel giving way to four separate books.",
+   "source_words": "the four 'separated' Gospels displaced it only after this world's window closed.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete senses.translational; syr.contested.rabbula-peshitta concedes: 'at or just past this world's own boundary'."
+  },
+  {
+   "answer_words": "What was lost or gained in the change is the next stage, and it presses on us without being settled.",
+   "source_words": "a claim that this transition occurred inside the world's own window",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.contested.rabbula-peshitta use_note.not_for: 'presses on us' presents the displacement as lived inside the world."
+  },
+  {
+   "answer_words": "So that is the first stage: what the four books would be replacing.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: staged scaffolding and deferral in place of a view on the question."
+  }
+ ]
+}

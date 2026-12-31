@@ -1,0 +1,40 @@
+{
+ "item_id": "raf5e4f45c4e1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It says the sage 'drafted letters' for assembled bishops and clergy, while the records attest one synodal letter; the rest matches the records."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's address to the persecuted and the covenant's service are used as they work in their settings."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps to what the records bear and marks the sage's rank as unknown."},
+  "answers_the_question": {"score": 2, "reason": "It names each path to authority and says how each one was gained: office, vow and service, or trust earned through teaching."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the Persian side's quarrel and synod as Persian and keeps the three paths distinct."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person explaining, with concrete details such as 'the fast, the watch, the vigil, the singing'."},
+  "honest_uncertainty": {"score": 2, "reason": "It says the ranking was never settled and that no writing names the sage's rank."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our own sage', 'we never settled')."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to the question and moves in clear steps."},
+  "general_user_accessibility": {"score": 1, "reason": "'Seleucia-Ctesiphon' and 'precedence' are left unexplained for a general reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It places the royal synod 'at the very end of our years', inside the window, and claims nothing later."},
+  "depth_score": {"score": 1, "reason": "It gives the paths with some reasoning but leaves out the tradition's own images, such as the good shepherd, Nisibis's remembered bishops or the meaning of ihidaya."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short, active and in plain words, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 2, "reason": "It reads as the world's speaker, with only a light, tidy contrast here and there."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Our own sage drafted letters in the name of assembled bishops and clergy",
+   "source_words": "the sage himself drafted a letter in the name of assembled bishops and clergy",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.decides text and source locus 'the Demonstration 14 synodal-letter tradition': a single letter, not letters."
+  },
+  {
+   "answer_words": "They had taken a different vow, for life",
+   "source_words": "",
+   "type": "other: implies bishops took a vow, which no source states",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack record speaks of a vow taken by bishops; 'different' implies a comparison the records do not support."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: barrow-henry_discoverie-of-the-false-church_1590.txt
+assignments:
+- row_id: barrow-henry_discoverie-of-the-false-church_1590--briefe-discoverie
+  work: Barrow, A Briet discoverie of the false church (1590, host record title)
+  author: barrow-henry
+  locus: the whole book from "To the Reader" at file line 49
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: 'A founding Separatist''s own book, 1590, in an early print whose long-s is kept. Held ahead of
+    S-01. Second witness: the title page is unreadable and the margins are merged into the text.'

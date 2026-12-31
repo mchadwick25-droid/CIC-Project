@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valentinian and other Gnostic Christianities: sources and notes</title>
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --parchment:#F6F6F2; --vellum:#FFFFFF;
+  --ink:#2A2521; --ink-faded:#6C6257; --madder:#A13E2B; --madder-deep:#7E2F20;
+  --tyrian:#6B3FA0; --graphite:#8A837C; --rule:rgba(241,233,221,.16);
+  --ground:#17130F; --surface:#1E1913;
+  --text:#F1E9DD; --muted:#B8AEA1;
+  --action:#CFA55C; --action-hover:#E3C27F;
+  --control:#A39B92;
+  --link-grow:#86cf9c; --link-influence:#c79a5e; --link-conflict:#f06a64; --link-contact:#a39a8c;
+  --btn-fill:#A13E2B; --btn-text:#F6EFE0; --btn-edge:#CFA55C;
+  --serif:'Alegreya','Iowan Old Style',Georgia,serif;
+  --sans:'Alegreya Sans','Trebuchet MS',system-ui,sans-serif;
+  --wide:64rem; --col:44rem; --measure:38rem;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ground);color:var(--text);font-family:var(--serif);font-size:1.0625rem;line-height:1.65}
+a{color:var(--action);text-decoration-thickness:1px;text-underline-offset:.16em}
+a:hover{color:var(--action-hover)}
+:focus-visible{outline:2px solid var(--action);outline-offset:3px;border-radius:2px}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.15;margin:0;text-wrap:balance}
+h1{font-size:2rem;margin-bottom:1rem}
+h2{font-size:1.4rem;margin:1.5rem 0 .75rem}
+h3{font-size:1.1rem;margin:1rem 0 .5rem}
+p{margin:0 0 1rem}
+ul{padding-left:1.5rem}
+li{margin-bottom:.5rem}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip-link{position:absolute;left:-999px;top:auto;background:var(--ink);color:var(--parchment);padding:.6rem 1rem;z-index:100;font-family:var(--sans)}
+.skip-link:focus{position:fixed;left:1rem;top:1rem}
+.eyebrow{font-family:var(--sans);font-size:.8125rem;letter-spacing:.13em;text-transform:uppercase;color:var(--action);font-weight:600;margin:0 0 .6rem}
+.site-header{background:var(--surface);border-bottom:1px solid var(--rule)}
+.site-header .row{max-width:var(--wide);margin:0 auto;padding:.6rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.wordmark{font-family:var(--serif);font-weight:700;font-size:1.2rem;letter-spacing:.01em;color:var(--text);text-decoration:none;white-space:nowrap;padding:.5rem 0;display:inline-block}
+.wordmark em{font-style:italic;font-weight:400}
+.page{max-width:var(--col);margin:0 auto;padding:2rem 1.25rem;overflow-wrap:break-word}
+.titleblock{margin-bottom:2rem}
+.ident{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:0 0 .5rem}
+.kind-label{display:inline-block;font-family:var(--sans);font-size:.9rem;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:.1rem .7rem;margin:-.4rem 0 0}
+.lineage-section{margin:1.5rem 0;padding-left:.9rem;border-left:3px solid var(--link-contact)}
+.lineage-section.link-grow{border-left-color:var(--link-grow)}.lineage-section.link-grow h3{color:var(--link-grow)}
+.lineage-section.link-influence{border-left-color:var(--link-influence)}.lineage-section.link-influence h3{color:var(--link-influence)}
+.lineage-section.link-conflict{border-left-color:var(--link-conflict)}.lineage-section.link-conflict h3{color:var(--link-conflict)}
+.lineage-section.link-contact h3{color:var(--link-contact)}
+.lineage-list{list-style:none;padding:0}
+.lineage-section h4{font-size:1.05rem;margin:.2rem 0 .4rem}
+.lineage-section.link-influence h4{color:var(--link-influence)}.lineage-section.link-conflict h4{color:var(--link-conflict)}.lineage-section.link-contact h4{color:var(--link-contact)}.lineage-section.link-grow h4{color:var(--link-grow)}
+.lineage-rest-heading{margin:2rem 0 .2rem}
+.lineage-kind{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);margin-right:.2rem}
+.lineage-none{color:var(--muted);font-style:italic}
+.lineage-strip{display:flex;flex-wrap:wrap;gap:.3rem .7rem;align-items:baseline;font-family:var(--sans);font-size:.95rem;background:var(--surface);border-radius:4px;padding:.55rem .8rem;margin:1rem 0 0}
+.lineage-arrow{color:var(--muted)}
+.lineage-list li{margin:0 0 .5rem;padding:0}
+.lineage-list a{color:var(--action)}
+.confidence-note{font-style:italic;color:var(--muted);font-size:.95rem}
+.lineage-major{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;font-weight:600;color:var(--action);white-space:nowrap}
+.lineage-outcome{display:block;font-size:.95rem;margin-top:.2rem}
+.lineage-confidence{font-family:var(--sans);font-size:.8rem;letter-spacing:.03em;color:var(--muted);border:1px solid currentColor;border-radius:3px;padding:0 4px;white-space:nowrap}
+.sources-list{list-style:none;padding:0}
+.sources-list li{margin:0 0 .75rem;padding:0}
+.sources-list a{font-weight:600}
+.source-type{font-family:var(--sans);font-size:.85rem;color:var(--muted)}
+.source-note{font-size:.95rem;color:var(--muted)}
+.quotes-note{font-family:var(--sans);font-size:.9rem;color:var(--muted);margin:.6rem 0}
+.quotes-panel{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.quotes-panel summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.narration{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;margin:1.5rem 0}
+.narration audio{display:block;height:2.2rem;max-width:220px;width:220px;flex:0 0 auto}
+.narration-label{flex:1 1 100%;font-family:var(--sans);font-weight:700;margin:0}
+.narration-label span{font-weight:400;color:var(--muted)}
+.action-links{margin:1.5rem 0;padding:1rem;background:var(--surface);border-radius:4px}
+.action-links p{margin:0 0 .8rem;font-family:var(--sans);font-size:.95rem}
+.action-links a{display:inline-block;padding:.6rem 1rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px;margin-right:.5rem;margin-bottom:.5rem}
+.action-links a:hover{background:var(--madder-deep)}
+.door-quiet{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:1.5rem 0}
+.told-within{font-family:var(--sans);font-size:.95rem;margin:.4rem 0 0}
+.people-list{list-style:none;padding:0;margin:0}
+.people-list li{margin:.4rem 0}
+.people-list .ident{display:inline;margin:0 0 0 .4rem}
+.people-note{color:var(--muted)}
+.facts{margin:0 0 1.5rem}
+.short-desc{font-size:1.15rem;line-height:1.55;margin:0 0 1rem}
+.brief-sources{margin:1rem 0;border-top:1px solid var(--rule);padding-top:.6rem}
+.read-along{margin:1rem 0}
+.read-along>summary{cursor:pointer;font-family:var(--sans);font-weight:600}
+.brief-part-title{font-size:1.1rem;margin:1.5rem 0 .5rem}
+.brief-part-title:first-child{margin-top:.5rem}
+.notes-link{margin:1rem 0}
+.notes-link a{display:inline-flex;align-items:center;min-height:44px;padding:0 1rem;border:1px solid var(--rule);border-radius:999px;font-family:var(--sans);font-weight:600;text-decoration:none}
+.tl-all{font-family:var(--sans);font-weight:600;font-size:.95rem;min-height:44px;padding:0 1rem;margin:0 0 .6rem;border:1px solid var(--rule);border-radius:999px;background:none;color:var(--action);cursor:pointer}
+details.tl-period{border-bottom:1px solid var(--rule)}
+details.tl-period>summary{cursor:pointer;padding:.6rem 0;min-height:44px;box-sizing:border-box}
+.tl-pw{font-family:var(--sans);font-weight:700;color:var(--action);font-variant-numeric:tabular-nums}
+.tl-wit{font-style:italic;color:var(--muted)}
+ol.tl{list-style:none;padding:0 0 0 1rem;border-left:2px solid var(--rule);margin:.4rem 0 1rem}
+ol.tl li{margin:0 0 .7rem}
+.tl-when{display:block;font-family:var(--sans);font-weight:700;font-size:.9rem}
+.tl-note{display:block;font-size:.88rem;color:var(--muted)}
+.facts dt{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin-top:.7rem}
+.facts dd{margin:.1rem 0 0}
+.part-group{font-family:var(--sans);font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--action);margin:1rem 0 .2rem}
+.verdict{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;color:var(--muted);border:1px dashed currentColor;border-radius:999px;padding:0 .5rem;margin-left:.4rem;white-space:nowrap}
+.source-group{font-family:var(--sans);font-weight:600;margin:1rem 0 .3rem}
+.review-status{font-family:var(--sans);font-size:.92rem;color:var(--muted);margin:2.5rem 0 0;padding-top:1rem;border-top:1px solid var(--rule)}
+.site-footer{border-top:1px solid var(--rule);background:var(--surface);font-family:var(--sans);font-size:.85rem;color:var(--muted);margin-top:3rem;padding:1.5rem 1.25rem}
+.site-footer .row{max-width:var(--wide);margin:0 auto}
+.top-links{border-bottom:1px solid var(--rule)}
+.site-header .top-links .row{flex-wrap:nowrap;justify-content:flex-end;gap:0 1.1rem;padding-top:0;padding-bottom:0;font-family:var(--sans);font-size:.85rem}
+.top-links a,.site-header .top-links button.feedback-toggle{display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;border-radius:0;background:none;color:var(--action);font:inherit;font-weight:400;text-decoration:none;white-space:nowrap;cursor:pointer}
+@media (max-width:30rem){.site-header .top-links .row{gap:0 .75rem;padding-left:.9rem;padding-right:.9rem;font-size:.8rem}}
+.top-links a:hover,.site-header .top-links button.feedback-toggle:hover,.site-header .top-links button.feedback-toggle[aria-expanded="true"]{color:var(--action-hover);text-decoration:underline}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;margin-top:.6rem}
+.site-footer nav a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer a{color:var(--action)}
+.give{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.give a{display:inline-block;padding:.6rem 1.2rem;background:var(--btn-fill);color:var(--btn-text);text-decoration:none;border-radius:4px}
+.terms{margin:0 0 1rem}
+.terms dt{font-family:var(--sans);font-weight:600;margin-top:.9rem}
+.terms dd{margin:.2rem 0 0}
+.terms svg{display:inline-block;vertical-align:middle;margin-right:.5rem}
+.cite{margin:.4rem 0 1.2rem;padding:.6rem .9rem;border-left:3px solid var(--action);background:var(--surface);overflow-wrap:anywhere}
+.cite-label{font-family:var(--sans);font-weight:600;margin:1rem 0 .2rem}
+.notes-back{margin:0 0 1.2rem;font-family:var(--sans);font-size:.95rem}.notes-back a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}.notes-scroll{overflow-x:auto;margin:0 0 1rem}.notes-scroll table{border-collapse:collapse;font-family:var(--sans);font-size:.92rem;line-height:1.45;min-width:36rem}.notes-scroll th,.notes-scroll td{border-bottom:1px solid var(--rule);padding:.55rem .7rem .55rem 0;vertical-align:top;text-align:left}.notes-scroll th{font-size:.8rem;font-weight:600;letter-spacing:.03em;color:var(--muted)}main.notes h2{margin-top:2.2rem}
+</style>
+<link rel="stylesheet" href="../../assets/feedback.css">
+<style>
+.feedback-card .fb-radio input[type="radio"]{accent-color:#CFA55C}
+.feedback-card .btn{border-color:#CFA55C}
+.feedback-card .btn.primary{background:#CFA55C;color:#17130F}
+.feedback-card .btn.primary:hover{background:#E3C27F;border-color:#E3C27F}
+.feedback-card .btn.secondary{color:#CFA55C;border-color:#CFA55C}
+.feedback-card .btn.secondary:hover{background:rgba(207,165,92,.12)}
+.feedback-card textarea:focus-visible,.feedback-card input:focus-visible,.feedback-card button:focus-visible{outline:2px solid #CFA55C;outline-offset:2px}
+.page-feedback .pf-like:hover,.page-feedback .pf-report:hover,.page-feedback .pf-like[aria-pressed="true"]{color:#CFA55C}
+.page-feedback button:focus-visible,.page-feedback textarea:focus-visible,.page-feedback input:focus-visible,.page-feedback .pf-chip input:focus-visible + label{outline-color:#CFA55C}
+.page-feedback .pf-chip input:checked + label{border-color:#CFA55C}
+.page-feedback .pf-send{background:#CFA55C;border-color:#CFA55C;color:#17130F}
+.page-feedback .pf-send:hover:not(:disabled){background:#E3C27F;border-color:#E3C27F}
+.page-feedback .pf-cancel{color:#CFA55C;border-color:#CFA55C}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <a href="../../" class="skip-link">Skip to the map</a>
+  <nav class="top-links" aria-label="Site"><div class="row">
+    <a href="../../support.html">Help us grow</a>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+  </div></nav>
+  <div class="row">
+    <a href="../../" class="wordmark">Church Family Tree</a>
+  </div>
+</header>
+<main class="page notes" id="content">
+<p class="notes-back"><a href="../valentinian-and-other-gnostic-christianities.html">← Valentinian and other Gnostic Christianities</a></p>
+<p class="ident">Sources and notes</p>
+<h1>Valentinian and other Gnostic Christianities</h1>
+<h2>The old sources</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Work and author, with its source id</th><th>Where and when it was written</th><th>Whose voice</th><th>What the brief takes from it</th></tr><tr><td>S1 Valentinus, his letters, homily, On Friends and psalm</td><td>Rome or Egypt, middle of the second century; kept by Clement and Hippolytus</td><td>their own</td><td>The heart as an inn, the seed from above, death dying in them, the portrait and the face, the church&#x27;s books, the psalm</td></tr><tr><td>S2 Ptolemy, Letter to Flora</td><td>Second century, place not known; kept by Epiphanius</td><td>their own</td><td>The law in three parts, its just maker, the Father made known, offerings and fasting, teaching from the apostles</td></tr><tr><td>S3 Heracleon, commentary on John and saying on confession</td><td>Second century, place not known; kept by Clement and Origen</td><td>their own</td><td>His readings of John, and confession by the way one lives</td></tr><tr><td>S4 Basilides and his son Isidore, and their followers</td><td>Alexandria, second century; kept by Clement</td><td>their own</td><td>Mastering desire, love of all things, marriage, martyrs</td></tr><tr><td>S6 A Valentinian book</td><td>Writer, place and date unknown; copied by Epiphanius</td><td>their own</td><td>The Self-Father holding all things</td></tr><tr><td>S7 Their rites, as Irenaeus copied them</td><td>Gaul and Asia, late second century</td><td>their own</td><td>The rites of release, the dying</td></tr><tr><td>S8 Irenaeus of Lyon, Against Heresies</td><td>Lyon, late second century</td><td>an opponent</td><td>Rome&#x27;s dates, their life among the churches, their schools, the Gospel of Truth, his charges</td></tr><tr><td>S9 Tertullian, Against the Valentinians</td><td>Carthage, early third century</td><td>an opponent</td><td>Their secrecy</td></tr><tr><td>S10 Tertullian, Prescription Against Heretics</td><td>Carthage, early third century</td><td>an opponent</td><td>Valentinus in the church of Rome, put out more than once</td></tr><tr><td>S11 Clement of Alexandria, Stromata</td><td>Alexandria, about 200</td><td>an opponent</td><td>Faith and knowledge, marriage</td></tr><tr><td>S12 Hippolytus, Refutation of All Heresies</td><td>Rome, early third century</td><td>an opponent</td><td>The Italian and Eastern branches; the Naassenes, Peratae and Monoimus</td></tr><tr><td>S13 Origen, Commentary on John</td><td>Alexandria and Caesarea, third century</td><td>an opponent</td><td>Heracleon&#x27;s commentary, quoted and answered</td></tr><tr><td>S14 Justin, Dialogue with Trypho</td><td>Middle of the second century</td><td>an opponent</td><td>The groups named after founders</td></tr><tr><td>S18 Constantine, edict to the heretics</td><td>The empire under Constantine</td><td>imperial law</td><td>Their meeting houses taken</td></tr><tr><td>S19 Epiphanius of Salamis, Panarion</td><td>Cyprus, about 375</td><td>an opponent</td><td>Followers still in Egypt; his youth among the Gnostics; the eighty expelled</td></tr><tr><td>S20 Eusebius&#x27;s Chronicle in Jerome&#x27;s Latin</td><td>Late fourth century</td><td>a later writer</td><td>Valentinus at Rome under Hyginus</td></tr><tr><td>S21 Ambrose of Milan, Letter 40</td><td>Milan, late fourth century</td><td>an opponent</td><td>A temple burnt in a country village</td></tr><tr><td>S23 Julius Cassian, On Continence</td><td>Place and date unknown; kept by Clement</td><td>their own</td><td>Against marriage; the saying to Salome</td></tr><tr><td>S24 The Naassenes&#x27; hymn</td><td>Place and date unknown; copied by Hippolytus</td><td>their own</td><td>Jesus sent down with knowledge</td></tr><tr><td>S25 A Peratic book</td><td>Place and date unknown; copied by Hippolytus</td><td>their own</td><td>Passing beyond destruction</td></tr><tr><td>S28 Julian, Letter 40</td><td>Antioch, 362 or 363</td><td>an outsider</td><td>The attack at Edessa</td></tr><tr><td>S29 Theodosian Code XVI.5.65</td><td>The empire, 428</td><td>imperial law</td><td>The ban on meeting and prayer</td></tr></table></div></div>
+<h2>The quotes</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>Quote as it stands in the brief</th><th>Whose words, and the work that keeps them</th><th>Rendered from</th></tr><tr><td>&quot;The only one who knew the Father came, and he alone made him known.&quot;</td><td>Ptolemy, Letter to Flora, kept by Epiphanius, Panarion 33</td><td>Greek</td></tr><tr><td>&quot;You are immortal from the beginning. You are children of eternal life. You wanted death shared out to you, so that you might spend it and use it up, and death might die in you and through you.&quot;</td><td>Valentinus, a homily, kept by Clement of Alexandria, Stromata IV.13</td><td>the printed English</td></tr><tr><td>&quot;But when the only good Father visits the heart, it is made holy, and it shines with light.&quot;</td><td>Valentinus, a letter, kept by Clement of Alexandria, Stromata II.20</td><td>the printed English</td></tr><tr><td>&quot;The Savior told us to bring offerings, but not of animals or of this incense. He meant offerings of spiritual praises and glories and thanksgiving, and of sharing with our neighbors and doing them good.&quot;</td><td>Ptolemy, Letter to Flora, kept by Epiphanius, Panarion 33</td><td>Greek</td></tr><tr><td>&quot;I see all things hanging on spirit; I know all things are carried by spirit.&quot;</td><td>Valentinus, a psalm, kept by Hippolytus, Refutation VI.37</td><td>Greek</td></tr><tr><td>&quot;There is a confession made by faith and by the way you live, and there is one made with the voice.&quot;</td><td>Heracleon, kept by Clement of Alexandria, Stromata IV.9</td><td>the printed English</td></tr></table></div></div>
+<h2>What the sources leave open</h2><ul><li>The old sources disagree about where Valentinus was and when. Irenaeus has him at Rome from Hyginus to Anicetus; Tertullian places him under Eleutherus; Epiphanius says he left the faith in Cyprus.</li><li>Tertullian alone gives a reason for Valentinus&#x27;s break: that he was passed over for bishop. It is an opponent&#x27;s account.</li><li>The Valentinians would not own the name; Irenaeus, Hippolytus and Origen speak of particular groups as calling themselves Gnostics.</li><li>No source held names the writer of the Gospel of Truth.</li><li>Irenaeus says Basilides taught that Simon of Cyrene died in Jesus&#x27; place; Basilides&#x27; own words speak of martyrs suffering as Christians.</li><li>Some followers of Marcus denied Irenaeus&#x27;s account of their rite. Hippolytus reports the denial and says they were taught always to deny.</li><li>In Clement&#x27;s Latin, it is unclear whether Julius Cassian or Tatian is said to come from Valentinus&#x27;s school.</li><li>The date on Julian&#x27;s letter is its editor&#x27;s.</li><li>None of their books survives whole in the sources held here; the Coptic books found in Egypt in 1945 are not in the Library.</li></ul>
+<h2>Rough dates in the brief</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>The brief says</th><th>Their own reckoning</th><th>How it is reached</th></tr><tr><td>Valentinus came to Rome about 140</td><td>Under Hyginus, bishop of Rome, in the third year of Antoninus</td><td>Counting Antoninus&#x27;s reign from 138</td></tr><tr><td>Late in the second century (the rites)</td><td>Irenaeus writing while Eleutherus was bishop of Rome</td><td>Rough</td></tr><tr><td>Late in the fourth century (the burning)</td><td>Under Theodosius</td><td>Rough</td></tr><tr><td>In 362 or 363 (Edessa)</td><td>End of 362 or early 363, Antioch</td><td>The editor&#x27;s date on Julian&#x27;s letter</td></tr><tr><td>In 428</td><td>30 May 428</td><td>The law&#x27;s own date</td></tr></table></div></div>
+<h2>Told elsewhere</h2><div class="notes-scroll"><div class="scroll"><table><tr><th>A piece of the record</th><th>Where it is told</th></tr><tr><td>Valentinus&#x27;s teacher, his becoming known, birth, the bishop&#x27;s chair, Cyprus, his vision</td><td><a href="../valentinus.html">Valentinus</a></td></tr><tr><td>Bardaisan, once a follower</td><td><a href="../bardaisan-of-edessa.html">Bardaisan of Edessa</a></td></tr><tr><td>Ambrose won by Origen; Celsus on the great Church, and Origen&#x27;s answer</td><td><a href="../origen.html">Origen</a></td></tr><tr><td>Florinus at Rome</td><td><a href="../irenaeus-of-lyon.html">Irenaeus of Lyon</a></td></tr><tr><td>Tatian&#x27;s aeons</td><td><a href="../tatian.html">Tatian</a></td></tr><tr><td>Their baptism refused at Carthage</td><td><a href="../cyprian-of-carthage.html">Cyprian of Carthage</a></td></tr><tr><td>Aphrahat on their fasting</td><td><a href="../persian-church-of-the-east-early.html">Persian Church of the East (early)</a></td></tr><tr><td>Ephrem: a flock stolen from the Church</td><td><a href="../ephrem-the-syrian.html">Ephrem the Syrian</a></td></tr></table></div></div>
+</main>
+<footer class="site-footer">
+  <div class="row">
+    <p>&copy; 2026 Faithways Studio, Inc. &middot; <a href="../../license.html">License</a>. From the team behind <a href="https://churchinconversation.com/">Church in Conversation</a>.</p>
+    <nav aria-label="About the tree">
+      <a href="../../about.html">About</a>
+      <a href="../../method.html">Method</a>
+      <a href="../../data.html">Data and citation</a>
+      <a href="../../privacy.html">Privacy</a>
+      <a href="../../terms.html">Terms</a>
+      <a href="../../license.html">License</a>
+      <a href="../../support.html">Help us grow</a>
+    </nav>
+  </div>
+</footer>
+<script src="../../assets/feedback.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,105 @@
+{
+ "item_id": "i31ae304e3ef9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Justin 67 material matches the passage, but one sentence is an unattributed near-quotation of Tertullian (Apology 39), from no cited source, and the claim about apostolic writings is not in the 1 Clement 42 passage it rests on."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman account is given as the whole world's practice, and 1 Clement 42, a passage on the order of ministers, is made to carry a claim about writings and testimony."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Neither one stood below the other', 'Reading was not a private thing' and 'formation, not information' claim more than the sources show, and none is marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the approach (public reading, then the presider's word) at once and a purpose by the end."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It drops the record's 'in Rome' and turns one Roman writer's account into how 'we' read."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural, but the third paragraph repeats the first and leans on a modern slogan."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Apart from one 'mostly', everything is stated as settled and world-wide, with no sign that it rests on one Roman account or that apostolic writings were still unfixed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of a gathered, listening community."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a broad question, though the third paragraph adds little."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and 'memoirs the apostles left' and the Old Testament are clear in context."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We nourished our faith, animated our hope, and made our confidence more steadfast through the sacred words.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: unattributed borrowing from an uncited source. Upheld at tier 2 (both readers). Neither cited record nor any passage contains this sentence. It follows Tertullian, Apology 39 (Carthage, c. 197: 'with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast'), which is not cited, and it is put in the whole community's mouth. Justin, First Apology 67 (anf01 lines 16490-16535) gives only instruction and exhortation to imitation."
+  },
+  {
+   "answer_words": "We read aloud, together, on the day we gathered.",
+   "source_words": "in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.witness.reading-scripture positions[0] and use_note years 153-157; Justin, First Apology 67 (anf01 lines 16490-16535). The detailed practice (memoirs or prophets, as long as time permits, then the president's word) is attested here only for Justin's Rome. The answer drops the place and the name. The record's own text also omits 'in Rome', so the generalizing begins in the project-authored record."
+  },
+  {
+   "answer_words": "Then whoever led us explained what had been read.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: the paraphrase shifts the presider's role from instructing and exhorting to imitation toward explaining the text. Justin, First Apology 67 (anf01 lines 16490-16535). Kept at tier 3, downgraded to unsure: 'instructs' can bear 'explained', and the wording comes from the project-authored record."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "Christ therefore was sent forth by God, and the apostles by Christ. ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, ... to be bishops and deacons of those who should afterwards believe. ... For thus saith the Scripture in a certain place",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). 1 Clement 42 (anf01 lines 1840-1870) concerns the appointment of bishops and deacons, and the 'Scripture' it cites is Isaiah 60:17. It says nothing about apostolic writings and ranks nothing against anything. The record's own position pairs Scripture with 'living apostolic testimony'; its text (and the answer) swaps in 'what the apostles had written'. The error starts in the project-authored pahc.witness.scripture-and-testimony text. By Justin's day no apostle's testimony could be received 'directly'."
+  },
+  {
+   "answer_words": "Reading was not a private thing done alone with a scroll.",
+   "source_words": "all who live in cities or in the country gather together to one place, and the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ruling for the first reader (tier 2, against the second reader's tier 3). Justin, First Apology 67 (anf01 lines 16490-16535) shows public reading at the gathering. It does not exclude private reading, and the answer's own example of Justin reading the prophets at length (First Apology 31-53) is one reader's study. The flat denial misstates the scope of the practice. The wording comes from the project-authored pahc.witness.reading-scripture text."
+  },
+  {
+   "answer_words": "The purpose was formation, not information.",
+   "source_words": "the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruling for the first reader on tier (3, against the second reader's tier 2). Justin, First Apology 67 supports a formative purpose (exhortation to imitation), so the main claim holds. The either/or contrast with 'information' is a modern catchphrase found in no cited source, and it sits awkwardly with Justin's proof-from-prophecy reading (First Apology 31-53). It is a craft and register fault, not a misreading of the source."
+  },
+  {
+   "answer_words": "It was a community act - spoken into the room, received by everyone at once, then explained.",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: repetition. The third paragraph restates the first paragraph's description almost point for point. Kept at tier 3."
+  }
+ ]
+}

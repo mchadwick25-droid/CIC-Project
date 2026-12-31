@@ -1,0 +1,62 @@
+{
+ "item_id": "r7bd273692e6e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply invents a fact, 'This proves the letters were written in the year 110, exactly as he says', when Ignatius states no year and the record gives only a disputed conventional range of about 107-117."},
+  "contextual_integrity": {"score": 2, "reason": "Polycarp's letter is used as it works in its own setting: forwarding the letters and asking for surer news of Ignatius in chapter 13."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims something is 'proved' that no source establishes, and right after admitting the question cannot be settled."},
+  "answers_the_question": {"score": 1, "reason": "It answers the challenge early ('We cannot tell you for certain either way'), but the answer is undercut by the contradictory 'proves' sentence, and it never notes the visitor's overstated premise."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It says plainly that the push for one bishop is Ignatius's voice, and contrasts it with Clement, Hermas and Polycarp's letter, so one author does not speak for the world."},
+  "natural_and_engaging": {"score": 1, "reason": "It is mostly clear and uses the harp image, but the self-contradiction in the first paragraph is jarring, and the closing reads as an evidence audit."},
+  "honest_uncertainty": {"score": 0, "reason": "After stating the uncertainty well, it presents the disputed date and authorship as settled ('This proves ... exactly as he says')."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'among us', but much of it weighs how much the letters as evidence can bear, which is an outside, scholarly stance."},
+  "conversational_quality": {"score": 2, "reason": "It is a fair length for a serious challenge and stays on the point."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain, and terms such as presbytery and overseer are clear from context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Doubting whether Ignatius 'wrote them himself', and calling the letters 'our vivid, quotable material', leans on later scholarly debate and the project's own framing rather than a member's view inside the window."},
+  "depth_score": {"score": 2, "reason": "It gives real content and reasoning: the guarded journey, the harp image, Polycarp's own salutation with the presbyters, the tension in Polycarp's letter about Ignatius's fate, and why much rests on these letters."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "This proves the letters were written in the year 110, exactly as he says.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record pahc.contested.ignatius-dating gives only a conventional date of 'c. 107-117 CE' and marks it Contested ('not_for: a settled Trajanic date'); no passage has Ignatius naming a year, and the sentence contradicts the reply's own 'we cannot be sure when they were written'."
+  },
+  {
+   "answer_words": "This proves the letters were written in the year 110, exactly as he says.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record pahc.contested.ignatius-dating records a three-way scholarly split (traditional date, redating to the 130s-140s, pseudepigraphy c. 160-180); presenting the date as proved flattens a live dispute."
+  },
+  {
+   "answer_words": "we cannot be sure when they were written, or even that he wrote them himself",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The doubt about authorship is the later scholarly dispute set out in pahc.contested.ignatius-dating (Barnes, Foster, Huebner, Lechner). Inside the window, Polycarp received and forwarded the letters as Ignatius's own (Polycarp, Philippians 13, anf01 lines 3603-3632). The phrasing follows the project record pahc.witness.scholarly-standing."
+  },
+  {
+   "answer_words": "They also carry most of our vivid, quotable material",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Project framing from pahc.witness.scholarly-standing and pahc.contested.ignatius-dating ('most ... of this world's most vivid quotable material'); it is an outside evaluation of a body of evidence, not a member's voice."
+  },
+  {
+   "answer_words": "he sees his coming death as the finishing of his formation",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows Ignatius's own words on his death, and 'formation' echoes the project's analytic vocabulary ('FORMATION IMPACT') rather than any wording of Ignatius."
+  }
+ ]
+}

@@ -1,0 +1,4763 @@
+{
+ "about": "Quotations that are the narrator's modern English of an original in another language, an older stage of a language, or English printed before 1931, each checked against a second, independent rendering (second_reading) and mapped to its original's file and lines. The quotation check skips exactly these spans in these entries, and fails when a listed span no longer stands in its entry.",
+ "renderings": [
+  {
+   "id": "faustus-of-riez",
+   "quote": "We walk the middle way, then, with Christ as our guide,",
+   "original": {
+    "file": "cic/texts/faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+    "lines": "11049-11051",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "faustus-of-riez",
+   "quote": "After grace, without which we are nothing, we affirm the labor of dutiful service.",
+   "original": {
+    "file": "cic/texts/faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+    "lines": "11049-11051",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "faustus-of-riez",
+   "quote": "We are owners without a home of our own, and rich without possessions.",
+   "original": {
+    "file": "cic/texts/faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+    "lines": "13403-13404",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "constantius-of-lyon",
+   "quote": "And yet I call God, who knows what is hidden, to witness that I have left out many deeds of my lord Germanus that were known and proved.",
+   "original": {
+    "file": "cic/texts/constantius-lyon_vita-germani_levison1920.txt",
+    "lines": "4577-4579",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ruricius-of-limoges",
+   "quote": "Infirmity did this, not will.",
+   "original": {
+    "file": "cic/texts/faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+    "lines": "23186",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ruricius-of-limoges",
+   "quote": "My soul has clung to you, outstanding teacher,",
+   "original": {
+    "file": "cic/texts/faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+    "lines": "20044",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ruricius-of-limoges",
+   "quote": "It is far better and far more distinguished for a city to become known by its bishop than a bishop by his city.",
+   "original": {
+    "file": "cic/texts/faustus-riez_de-gratia-and-collected-works_engelbrecht1891.txt",
+    "lines": "23199-23201",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "columbanus",
+   "quote": "Let Gaul, I pray, hold us together,",
+   "original": {
+    "file": "cic/texts/paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863.txt",
+    "lines": "20763-20765",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "columbanus",
+   "quote": "whom the kingdom of heaven will hold, if our merits are good.",
+   "original": {
+    "file": "cic/texts/paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863.txt",
+    "lines": "20763-20765",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-moschus",
+   "quote": "Truly, Abba John, let us study no more today,",
+   "original": {
+    "file": "cic/texts/john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt",
+    "lines": "10094-10095",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-moschus",
+   "quote": "We have been edified enough.",
+   "original": {
+    "file": "cic/texts/john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt",
+    "lines": "10095",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-moschus",
+   "quote": "I offer it to you, and through you to all,",
+   "original": {
+    "file": "cic/texts/john-moschus_pratum-spirituale-sophronius-opera-grc-lat_migne-pg87-3.txt",
+    "lines": "3785",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "isidore-of-seville",
+   "quote": "Give back, give back what you owe,",
+   "original": {
+    "file": "cic/texts/paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863.txt",
+    "lines": "52558",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_rendering-recheck/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ephrem-the-syrian",
+   "quote": "See, on your behalf I appoint myself to take in and care for the needy.",
+   "original": {
+    "file": "cic/texts/palladius_lausiac-history_clarke1918.txt",
+    "lines": "471",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/About-Pass/Second-Reading/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "gregory-of-nazianzus",
+   "quote": "Why should I fight over piglets and chickens, and ones that are not my own,",
+   "original": {
+    "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+    "lines": "45783-45784",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/eight/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-of-nazianzus",
+   "quote": "as if I were fighting for souls and church canons?",
+   "original": {
+    "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+    "lines": "45784-45785",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/eight/comparison.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "gregory-of-nazianzus",
+   "quote": "equally far from the merging of Sabellius and from the division of Arius,",
+   "original": {
+    "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+    "lines": "37407-37408",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/eight/comparison.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "gregory-of-nazianzus",
+   "quote": "my teacher in the Scriptures.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "41568",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/eight/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-of-nyssa",
+   "quote": "inherited the controversy with Eunomius.",
+   "original": {
+    "file": "cic/texts/npnf205_gregory-nyssa-dogmatic-treatises.txt",
+    "lines": "2788",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/eight/comparison.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "gregory-of-tours",
+   "quote": "Alas for our times, because the study of literature has died out among us,",
+   "original": {
+    "file": "cic/texts/gregory-tours_history-of-the-franks-selections_brehaut1916.txt",
+    "lines": "850-851",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/gregory-benedict/comparison.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "gregory-of-tours",
+   "quote": "so that anyone who reads may have no doubt that I hold the catholic faith,",
+   "original": {
+    "file": "cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+    "lines": "339-340",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/gregory-benedict/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-of-tours",
+   "quote": "I want you and the other teachers of the churches to believe this.",
+   "original": {
+    "file": "cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+    "lines": "10370-10371",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/gregory-benedict/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-of-tours",
+   "quote": "what Hilary and Eusebius taught.",
+   "original": {
+    "file": "cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+    "lines": "10374-10375",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/gregory-benedict/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-of-tours",
+   "quote": "So the king gave up this plan,",
+   "original": {
+    "file": "cic/texts/gregory-tours_history-of-the-franks-v2_dalton1927.txt",
+    "lines": "10404-10405",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/gregory-benedict/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-of-tours",
+   "quote": "the books of that revered man Gregory, bishop of Tours.",
+   "original": {
+    "file": "cic/texts/paul-the-deacon_history-of-the-langobards_foulke1907.txt",
+    "lines": "5074-5075",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-16_eight-standard-v1/renderings/gregory-benedict/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "marcion-of-pontus",
+   "quote": "I do know you: the firstborn of Satan.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "39883-39884",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/marcion-of-pontus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "antony-the-great",
+   "quote": "the desert became a city of monks",
+   "original": {
+    "file": "cic/texts/athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+    "lines": "70548-70549",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/antony-the-great/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "macrina-the-younger",
+   "quote": "You, Lord,",
+   "original": {
+    "file": "cic/texts/gregory-nyssa_opera-omnia-pg46-grc-lat_migne1863.txt",
+    "lines": "71687-71690",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/macrina-the-younger/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "macrina-the-younger",
+   "quote": "have set us free from the fear of death.",
+   "original": {
+    "file": "cic/texts/gregory-nyssa_opera-omnia-pg46-grc-lat_migne1863.txt",
+    "lines": "71687-71690",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/macrina-the-younger/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "martin-of-tours",
+   "quote": "I am Christ's soldier. I am not allowed to fight.",
+   "original": {
+    "file": "cic/texts/sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+    "lines": "6335-6337",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/martin-of-tours/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "For I count civil strife in the church of God worse than any war or fierce battle.",
+   "original": {
+    "file": "cic/texts/eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+    "lines": "11167-11168",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "of one being",
+   "original": {
+    "file": "cic/texts/npnf214_seven-ecumenical-councils.xml",
+    "lines": "2412-2413",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "He won some over and shamed others with his words,",
+   "original": {
+    "file": "cic/texts/eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902.txt",
+    "lines": "11238",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "about the faith they did not write, 'It seemed good.' They wrote, 'This is what the universal Church believes.'",
+   "original": {
+    "file": "cic/texts/athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+    "lines": "57165-57169",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "benedict-of-nursia",
+   "quote": "So we must found a school for the Lord's service. In founding it, we hope to lay down nothing harsh and nothing heavy.",
+   "original": {
+    "file": "cic/texts/benedict_rule-of-st-benedict-lat-eng_hunter-blair1907.txt",
+    "lines": "1240-1245",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/benedict-of-nursia/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "benedict-of-nursia",
+   "quote": "Let him so temper everything that the strong have something to long for, and the weak do not run away.",
+   "original": {
+    "file": "cic/texts/benedict_rule-of-st-benedict-lat-eng_hunter-blair1907.txt",
+    "lines": "9527-9528",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/benedict-of-nursia/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "columba",
+   "quote": "Here I must stop, at the bottom of this page. Let Baithene write what comes next.",
+   "original": {
+    "file": "cic/texts/adomnan_life-of-saint-columba_huyshe1905.txt",
+    "lines": "10787-10789",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/columba/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "columba",
+   "quote": "But whatever kind of man he was, this much about him we hold as certain. He left successors known for great self-control, for the love of God, and for life under a rule.",
+   "original": {
+    "file": "cic/texts/bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+    "lines": "18882-18885",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/columba/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "radegund",
+   "quote": "If you put off consecrating me, and fear a man more than God, then, shepherd, may the soul of your sheep be demanded from your hand.",
+   "original": {
+    "file": "cic/texts/fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+    "lines": "28806-28808",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/radegund/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "radegund",
+   "quote": "Because I could not come in person,",
+   "original": {
+    "file": "cic/texts/gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+    "lines": "31516-31517",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/radegund/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "radegund",
+   "quote": "I bow down through this letter in my place, as if fallen at your feet.",
+   "original": {
+    "file": "cic/texts/gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+    "lines": "31516-31517",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/radegund/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "hild-of-whitby",
+   "quote": "Later we saw five bishops come from that same monastery. All of them were men of rare merit and holiness.",
+   "original": {
+    "file": "cic/texts/bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+    "lines": "24946-24948",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/hild-of-whitby/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "dhuoda",
+   "quote": "I see many people in this world who rejoice in their children with them. But I, Dhuoda, see myself kept far away from you, my son William.",
+   "original": {
+    "file": "cic/texts/dhuoda_liber-manualis_bondurand1887.txt",
+    "lines": "1893-1894",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/dhuoda/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-a-kempis",
+   "quote": "I would rather feel sorrow for sin than know how to define it.",
+   "original": {
+    "file": "cic/texts/kempis_opera-omnia-sermones-de-compunctione-lat_pohl1902.txt",
+    "lines": "703-705",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "vardan-mamikonian",
+   "quote": "But I received this religion from God as a child. To abandon it, and change it out of fear of men, is not possible!",
+   "original": {
+    "file": "cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+    "lines": "90623-90626",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "vardan-mamikonian",
+   "quote": "For a time we deceived that unjust prince. We took him in like a weak child, as if we had outwardly carried out his wicked orders. But the Lord is the hidden witness of our thoughts. He knows we held firm and never parted from him.",
+   "original": {
+    "file": "cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+    "lines": "82667-82673",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "moses-the-black",
+   "quote": "If a man so great and powerful in robbery has feared God,",
+   "original": {
+    "file": "cic/texts/palladius_lausiac-history_clarke1918.txt",
+    "lines": "335",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "moses-the-black",
+   "quote": "why should we put off our salvation?",
+   "original": {
+    "file": "cic/texts/palladius_lausiac-history_clarke1918.txt",
+    "lines": "335",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "alopen",
+   "quote": "Watching the blue clouds, he carried the true sacred books. Watching the way the winds blew, he faced hardships and dangers.",
+   "original": {
+    "file": "cic/texts/malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910.txt",
+    "lines": "13688-13689",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "narsai",
+   "quote": "Schools multiplied in the empire of the Persians. Edessa grew dark; Nisibis grew bright. The empire of the Romans filled with error, and that of the Persians with the knowledge of the fear of God.",
+   "original": {
+    "file": "cic/texts/barhadbeshabba_cause-de-la-fondation-des-ecoles-po4-syr-fra_scher1908.txt",
+    "lines": "20743-20746",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "narsai",
+   "quote": "In baptism he recast our image, as in a furnace. In place of our clay, he has made us spiritual gold.",
+   "original": {
+    "file": "cic/texts/narsai_liturgical-homilies_connolly1909.txt",
+    "lines": "6857-6858",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "baudonivia",
+   "quote": "Her eyes were closed, and ours were darkened.",
+   "original": {
+    "file": "cic/texts/fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+    "lines": "30522",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "arius",
+   "quote": "We are persecuted because we said: the Son has a beginning, but God has no beginning.",
+   "original": {
+    "file": "cic/texts/epiphanius_panarion-haer-48-69-corpus-haereseologicum-t2-pars-posterior-grc-lat_oehler1860.txt",
+    "lines": "45736-45738",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "arius",
+   "quote": "We have not been followers of Arius. For how could we, who are bishops, follow a priest?",
+   "original": {
+    "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt",
+    "lines": "16658-16659",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "third-council-of-toledo-589",
+   "quote": "that came from Arius",
+   "original": {
+    "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+    "lines": "36900-36904",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "third-council-of-toledo-589",
+   "quote": "our people's new conversion",
+   "original": {
+    "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+    "lines": "37255-37258",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-chalcedon-451",
+   "quote": "I accept 'from two'. 'Two' I do not accept. I am forced to be shameless: my soul is at stake.",
+   "original": {
+    "file": "cic/texts/mansi_sacrorum-conciliorum-collectio-tomus-6-441-451-lat_welter-facsimile1901.txt",
+    "lines": "65953-65956",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "council-of-chalcedon-451",
+   "quote": "One and the same Jesus Christ, Son, Lord, Only-begotten, is known in two natures: without confusion, without change, without division, without separation.",
+   "original": {
+    "file": "cic/texts/evagrius-scholasticus_historia-ecclesiastica-grc_bidez-parmentier1898.txt",
+    "lines": "5244-5246",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "council-of-chalcedon-451",
+   "quote": "That council tore into ten thousand pieces the whole robe of Christ, woven in one piece from the top.",
+   "original": {
+    "file": "cic/texts/michael-the-syrian_chronique-tome2-livres-viii-xi-fra_chabot1901.txt",
+    "lines": "2860-2861",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "pachomius",
+   "quote": "They are Christian people. They treat us this way out of love for the God of heaven.",
+   "original": {
+    "file": "cic/texts/amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889.txt",
+    "lines": "5145-5146",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pachomius",
+   "quote": "Take this blanket away from here at once. It is not right that I should be better off in anything than the other brothers.",
+   "original": {
+    "file": "cic/texts/acta-sanctorum_maii-tomus-3-lat-grc_palme1866.txt",
+    "lines": "86630-86633",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "At once a fire was lit in my soul. A love took hold of me for the prophets, and for those men who are friends of Christ. As I turned his words over in my mind, I found this to be the only philosophy that is sure and useful. That is how, and why, I am a philosopher.",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "429-435",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "We have been taught that Christ is the firstborn of God. We have shown already that he is the Word, in whom every race of people has had a share. And those who lived with the Word are Christians, even if they were counted godless.",
+   "original": {
+    "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+    "lines": "1230-1233",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "So you suppose that you will go up into the heavens, to receive some good rewards?",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "29371-29372",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "I do not suppose it. I know it for certain, and I am fully sure of it.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "29373-29374",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "vardan-mamikonian",
+   "quote": "Today let all your demands be granted to you forever, confirmed by our writing and our seal.",
+   "original": {
+    "file": "cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+    "lines": "100503-100506",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "moses-the-black",
+   "quote": "I am not allowed to hurt anyone. So what do you tell me to do with these?",
+   "original": {
+    "file": "cic/texts/palladius_lausiac-history_clarke1918.txt",
+    "lines": "335",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "moses-the-black",
+   "quote": "Why does this Ethiopian come and go among us?",
+   "original": {
+    "file": "cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt",
+    "lines": "164-166",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_4.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "moses-the-black",
+   "quote": "They have treated you rightly, you whose skin is dark and black. You shall not go back in as if you were a man.",
+   "original": {
+    "file": "cic/texts/anan-isho_paradise-v2-sayings_budge1907.txt",
+    "lines": "1026-1030",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_4.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "alopen",
+   "quote": "It helps every creature, and it does people good. Let it spread freely through the empire.",
+   "original": {
+    "file": "cic/texts/legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt",
+    "lines": "1252-1254",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "third-council-of-toledo-589",
+   "quote": "Glory to the Father, through the Son, in the Holy Spirit.",
+   "original": {
+    "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+    "lines": "36965-36971",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "third-council-of-toledo-589",
+   "quote": "Glory and honor to the Father and the Son and the Holy Spirit.",
+   "original": {
+    "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+    "lines": "36959-36961",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "third-council-of-toledo-589",
+   "quote": "The Son is always less than the Father, because he does the Father's will. And it is not shown that the Father does his.",
+   "original": {
+    "file": "cic/texts/gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+    "lines": "18556-18558",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "third-council-of-toledo-589",
+   "quote": "No one doubts that we and those before us went astray in the Arian heresy.",
+   "original": {
+    "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+    "lines": "36981-36986",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_2.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "third-council-of-toledo-589",
+   "quote": "cut out by the roots",
+   "original": {
+    "file": "cic/texts/chronica-minora-2_marcellinus-victor-tunnunensis-biclaro-isidore-mgh-aa-11-lat_mommsen1894.txt",
+    "lines": "20408-20410",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-wyclif",
+   "quote": "So Christ and his apostles taught the people in the tongue the people knew best. Why should people not do the same now?",
+   "original": {
+    "file": "cic/texts/wyclif_english-works-hitherto-unprinted_matthew1880.txt",
+    "lines": "35791-35795",
+    "language": "Middle English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-wyclif",
+   "quote": "And so the Gospel's pearl is scattered and trampled by pigs.",
+   "original": {
+    "file": "cic/texts/knighton_chronicon-v2-lat_lumby1895.txt",
+    "lines": "16968-16969",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-wyclif",
+   "quote": "Yet in hope I would wish my soul to be where John Wyclif's soul is.",
+   "original": {
+    "file": "cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt",
+    "lines": "15246-15249",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-a-kempis",
+   "quote": "Whoever follows me does not walk in darkness,",
+   "original": {
+    "file": "cic/texts/kempis_opera-omnia-sermones-de-compunctione-lat_pohl1902.txt",
+    "lines": "677-678",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-a-kempis",
+   "quote": "Learn to scorn outward things and to give yourself to inward things. And you will see the kingdom of God come within you.",
+   "original": {
+    "file": "cic/texts/kempis_opera-omnia-sermones-de-compunctione-lat_pohl1902.txt",
+    "lines": "2831-2833",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "thomas-a-kempis",
+   "quote": "royal way",
+   "original": {
+    "file": "cic/texts/kempis_opera-omnia-sermones-de-compunctione-lat_pohl1902.txt",
+    "lines": "3717",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "thomas-a-kempis",
+   "quote": "the little Gerson",
+   "original": {
+    "file": "cic/texts/ignatius-loyola_scripta-de-sancto-ignatio-tomus01-lat-spa-ita_1904.txt",
+    "lines": "9403-9406",
+    "language": "Spanish"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "pachomius",
+   "quote": "When I first began to live as a monk, there was no community anywhere in which anyone cared or feared for the salvation of others. Once the persecution was over, each of the early monks trained himself in the monk's life on his own. Later, with God's help, your father did this great good.",
+   "original": {
+    "file": "cic/texts/acta-sanctorum_maii-tomus-3-lat-grc_palme1866.txt",
+    "lines": "86887-86893",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "arius",
+   "quote": "alone unbegotten",
+   "original": {
+    "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+    "lines": "15310",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "arius",
+   "quote": "subject and obedient in all things",
+   "original": {
+    "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+    "lines": "15323-15325",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "arius",
+   "quote": "the faith and communion that came from Arius",
+   "original": {
+    "file": "cic/texts/collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+    "lines": "36900-36904",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "baudonivia",
+   "quote": "I chose you, daughters. You are my light, my life, my rest and all my happiness. You are the new planting.",
+   "original": {
+    "file": "cic/texts/fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+    "lines": "29901-29903",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "baudonivia",
+   "quote": "What she did in the land of the East,",
+   "original": {
+    "file": "cic/texts/fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+    "lines": "30245",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "baudonivia",
+   "quote": "blessed Radegund did in Gaul.",
+   "original": {
+    "file": "cic/texts/fredegar-liber-historiae-francorum-vitae-mgh-srm-2-lat_krusch1888.txt",
+    "lines": "30245",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "antony-the-great",
+   "quote": "For I had heard this of Antony. He had come in by chance during the Gospel reading, and was urged on by it. It was as though the words read were spoken to him. 'Go, sell all that you have, give to the poor, and you will have treasure in heaven. And come, follow me.' By such a divine word he was at once turned to you.",
+   "original": {
+    "file": "cic/texts/augustine_confessiones-lat_knoll-csel33.txt",
+    "lines": "13470-13501",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "benedict-of-nursia",
+   "quote": "For the holy man could in no way teach otherwise than he lived.",
+   "original": {
+    "file": "cic/texts/acta-sanctorum_martii-tomus-3-lat-grc_palme1865.txt",
+    "lines": "80438-80440",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "columba",
+   "quote": "to make a pilgrimage for Christ",
+   "original": {
+    "file": "cic/texts/adomnan_life-of-saint-columba_huyshe1905.txt",
+    "lines": "2224-2225",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "columba",
+   "quote": "according to the example of their first teacher",
+   "original": {
+    "file": "cic/texts/bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+    "lines": "18879",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "columba",
+   "quote": "our most reverend Father Columba and his successors",
+   "original": {
+    "file": "cic/texts/bede_ecclesiastical-history-english-people_giles1903.txt",
+    "lines": "8122-8123",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/columba/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "columba",
+   "quote": "their error",
+   "original": {
+    "file": "cic/texts/bede_ecclesiastical-history-english-people_giles1903.txt",
+    "lines": "5884-5885",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "columba",
+   "quote": "with all his household",
+   "original": {
+    "file": "cic/texts/adomnan_life-of-saint-columba_huyshe1905.txt",
+    "lines": "7610-7613",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "there was a time when he was not",
+   "original": {
+    "file": "cic/texts/npnf214_seven-ecumenical-councils.xml",
+    "lines": "2418-2421",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "a creature",
+   "original": {
+    "file": "cic/texts/npnf214_seven-ecumenical-councils.xml",
+    "lines": "6346-6347",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "begotten, not made",
+   "original": {
+    "file": "cic/texts/npnf214_seven-ecumenical-councils.xml",
+    "lines": "2411-2412",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "from God",
+   "original": {
+    "file": "cic/texts/npnf204_athanasius-select-works-letters.xml",
+    "lines": "27877-27878",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "whispering ... and winking",
+   "original": {
+    "file": "cic/texts/npnf204_athanasius-select-works-letters.xml",
+    "lines": "27991-27992",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "in the sight of all",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "6395-6396",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "shall not be set aside",
+   "original": {
+    "file": "cic/texts/npnf214_seven-ecumenical-councils.xml",
+    "lines": "13970-13972",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "council-of-nicaea-325",
+   "quote": "pre-eminent",
+   "original": {
+    "file": "cic/texts/npnf214_seven-ecumenical-councils.xml",
+    "lines": "20217-20220",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/council-of-nicaea-325/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "dhuoda",
+   "quote": "mind and body, as in a picture in a mirror.",
+   "original": {
+    "file": "cic/texts/dhuoda_liber-manualis_bondurand1887.txt",
+    "lines": "3165-3167",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "dhuoda",
+   "quote": "but they will not teach on equal terms, with a heart burning in the breast, as I do, your mother.",
+   "original": {
+    "file": "cic/texts/dhuoda_liber-manualis_bondurand1887.txt",
+    "lines": "3169-3171",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "marcion-of-pontus",
+   "quote": "There is a certain Marcion, from Pontus. Even now he is still teaching the people he has won over. He teaches them to believe in some other god, greater than the Creator.",
+   "original": {
+    "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+    "lines": "729-731",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/marcion-of-pontus/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "marcion-of-pontus",
+   "quote": "Separating the law from the gospel is Marcion's own work, and his chief one,",
+   "original": {
+    "file": "cic/texts/tertullian_quae-supersunt-t2-polemica-lat_oehler1853.txt",
+    "lines": "4337-4338",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/marcion-of-pontus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "marcion-of-pontus",
+   "quote": "the defenders of Judaism",
+   "original": {
+    "file": "cic/texts/anf03_tertullian.xml",
+    "lines": "29252",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/marcion-of-pontus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "marcion-of-pontus",
+   "quote": "in every race of people",
+   "original": {
+    "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+    "lines": "732",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/marcion-of-pontus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "marcion-of-pontus",
+   "quote": "Do you know me?",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "39883",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/marcion-of-pontus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "martin-of-tours",
+   "quote": "It was a cruel wrong, never heard of before, for a judge of this world to try a case of the church.",
+   "original": {
+    "file": "cic/texts/sulpicius-severus_libri-qui-supersunt-chronica-vita-martini-lat_halm1866-csel1.txt",
+    "lines": "5905-5907",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch-2/martin-of-tours/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "radegund",
+   "quote": "I bow down through this letter in my place",
+   "original": {
+    "file": "cic/texts/gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885.txt",
+    "lines": "31516-31517",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_varied-batch/radegund/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "nestorius",
+   "quote": "The writer chose to give the book this man's name. He feared that his own name, which many hated, would stop them from reading it and turning to the truth.",
+   "original": {
+    "file": "cic/texts/nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+    "lines": "2284-2287",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "nestorius",
+   "quote": "God is not separated from the one who is seen. So I do not separate the honor of the one who is not separated. I separate the natures, but I unite the worship.",
+   "original": {
+    "file": "cic/texts/nestorius_nestoriana-fragmenta-grc-lat-deu_loofs1905.txt",
+    "lines": "14310-14312",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "nestorius",
+   "quote": "So let Nestorius be anathema. Only let them say of God what I beg them to say.",
+   "original": {
+    "file": "cic/texts/nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+    "lines": "20264-20265",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-of-alexandria",
+   "quote": "He came like fire upon the bush in the desert. The fire kept playing over the bush, and yet the bush was not burned up.",
+   "original": {
+    "file": "cic/texts/cyril-alexandria_five-tomes-against-nestorius-scholia-christ-is-one_pusey1881.txt",
+    "lines": "19878-19881",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-of-alexandria",
+   "quote": "An ordinary man was not born first of the holy Virgin, with the Word coming down on him afterwards. Rather, the Word, united from the womb itself, is said to have gone through birth in the flesh.",
+   "original": {
+    "file": "cic/texts/cyril-alexandria_three-epistles-grc-eng_pusey1872.txt",
+    "lines": "954-957",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-of-alexandria",
+   "quote": "the letter of the holy Cyril to Nestorius. Every word he spoke, one could say, is a law of the church.",
+   "original": {
+    "file": "cic/texts/severus-of-antioch_select-letters-book6-part1_brooks1903.txt",
+    "lines": "2106-2108",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "out of ill will and human passion.",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "20258",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "Satan stirred up a quarrel",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "35397-35398",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "like the doctor who amputates,",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "35509-35510",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "but only on this point.",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "20484",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "the divine assembly.",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "31682",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "the blessed Mar Barsauma.",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "31684-31685",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "out of ill will and human passion",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "20258",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "like the doctor who amputates",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "35509-35510",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "but only on this point",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "20484",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "barsauma-of-nisibis",
+   "quote": "the divine assembly",
+   "original": {
+    "file": "cic/texts/synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902.txt",
+    "lines": "31682",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "babai-the-great",
+   "quote": "Here too, in the same way, we say that Christ was crucified, that Christ died and rose again. But we do not say that God was crucified and died.",
+   "original": {
+    "file": "cic/texts/labourt_le-christianisme-dans-l-empire-perse-sassanide-fra_1904.txt",
+    "lines": "15887-15890",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "babai-the-great",
+   "quote": "If I had known you were with me, I would have taken on this great work with all care. But now go in peace, and pray for me.",
+   "original": {
+    "file": "cic/texts/thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+    "lines": "5185-5188",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "timothy-i-of-baghdad",
+   "quote": "The priesthood is by no means sold for money,",
+   "original": {
+    "file": "cic/texts/mari-ibn-sulayman_de-patriarchis-nestorianorum-commentaria-pars-prior-ara-lat_gismondi1899.txt",
+    "lines": "13084-13085",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "timothy-i-of-baghdad",
+   "quote": "Make bishops of whomever you and the pious Kardagh choose. In place of the third bishop, let the Book of the Gospels be laid on the throne at the right hand. So, by the hand of God, ordain the first bishop.",
+   "original": {
+    "file": "cic/texts/thomas-of-marga_book-of-governors-v2-english_budge1893.txt",
+    "lines": "21980-21985",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "martin-luther",
+   "quote": "Every true Christian, living or dead, has a share in all the good things of Christ and the church. God gives it to him, even without letters of pardon.",
+   "original": {
+    "file": "cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+    "lines": "2576-2578",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "martin-luther",
+   "quote": "Unless I am convinced by the witness of the Scriptures or by clear reason … I cannot and will not take back anything.",
+   "original": {
+    "file": "cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+    "lines": "5945-5950",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "martin-luther",
+   "quote": "God help me. Amen.",
+   "original": {
+    "file": "cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+    "lines": "5952",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "martin-luther",
+   "quote": "So let everyone who can strike, kill and stab, in secret or in the open. Remember that nothing can be more poisonous, harmful or devilish than a rebel.",
+   "original": {
+    "file": "cic/texts/luther_works-v4-selected_various1931.txt",
+    "lines": "11958-11961",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "william-tyndale",
+   "quote": "Suppose the king, of his grace, grants his people only the bare text of the Scripture … in the translation of anyone he pleases. Then I will at once make a faithful promise never to write again. … I offer my body to suffer whatever pain or torture, yes, whatever death the king wills, if only this is granted.",
+   "original": {
+    "file": "cic/texts/tyndale_doctrinal-treatises_walter1848.txt",
+    "lines": "2091-2101",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "john-calvin",
+   "quote": "When he saw that asking got him nowhere, he went as far as a curse. He called on God to curse my quiet life if I held back from helping in so great a need. Struck by that terror, I gave up the journey I had begun.",
+   "original": {
+    "file": "cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+    "lines": "29989-29995",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-calvin",
+   "quote": "Some are ordained beforehand to eternal life, others to eternal damnation,",
+   "original": {
+    "file": "cic/texts/calvin_institutes-christian-religion-vol2_beveridge1845.txt",
+    "lines": "24555-24557",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-calvin",
+   "quote": "I have lived here amid extraordinary battles. In mockery, I was greeted in the evening outside my door with fifty or sixty gunshots. Think how that could shake a poor, timid scholar, as I am and always have been, I confess.",
+   "original": {
+    "file": "cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+    "lines": "35741-35745",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-wesley",
+   "quote": "I felt that I did trust in Christ, in Christ alone, for salvation. And I was given an assurance that he had taken away my sins, even mine, and saved me from the law of sin and death.",
+   "original": {
+    "file": "cic/texts/wesley-j_journal-v1_curnock1909.txt",
+    "lines": "27071-27074",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "augustine-of-hippo",
+   "quote": "And look, I hear a voice from the house next door, singing and repeating it again and again, like a boy's or a girl's voice, I do not know which: 'Take it and read, take it and read.'",
+   "original": {
+    "file": "cic/texts/augustine_confessiones-lat_knoll-csel33.txt",
+    "lines": "13463-13465",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "augustine-of-hippo",
+   "quote": "In answering this question, I worked hard for the free choice of the human will. But God's grace won. I could only come to see that the apostle spoke the plainest truth: 'Who sets you apart? What do you have that you did not receive?'",
+   "original": {
+    "file": "cic/texts/augustine_retractationes-lat_knoll-csel36.txt",
+    "lines": "9059-9066",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "patrick-of-ireland",
+   "quote": "I am Patrick, a sinner. I am utterly unlearned, and the least of all believers. Very many people look down on me.",
+   "original": {
+    "file": "cic/texts/stokes_tripartite-life-of-patrick-v2-lat-muirchu-tirechan-confession_1887.txt",
+    "lines": "5944-5946",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "patrick-of-ireland",
+   "quote": "We beg you, holy boy, come and walk among us once more.",
+   "original": {
+    "file": "cic/texts/patrick_libri-sancti-patricii-lat_white1918.txt",
+    "lines": "669-670",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "athanasius-of-alexandria",
+   "quote": "I thought it wrong to leave the people in such an uproar, rather than face the danger for them first.",
+   "original": {
+    "file": "cic/texts/athanasius_opera-omnia-pg25-grc-lat_migne1857.txt",
+    "lines": "97994-97996",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "athanasius-of-alexandria",
+   "quote": "of one being",
+   "original": {
+    "file": "cic/texts/npnf204_athanasius-select-works-letters.xml",
+    "lines": "19679",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "athanasius-of-alexandria",
+   "quote": "Let no one add to them, or take anything away from them.",
+   "original": {
+    "file": "cic/texts/athanasius_opera-omnia-pg26-grc-lat_migne1857.txt",
+    "lines": "113085-113086",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-5/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pliny-the-younger",
+   "quote": "Those who confessed, I asked a second and a third time, and I threatened them with punishment. Those who held firm, I ordered to be led away. For I did not doubt that, whatever it was they confessed, their stubbornness and unbending obstinacy surely deserved punishment.",
+   "original": {
+    "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+    "lines": "2777-2779",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/pliny-the-younger/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pliny-the-younger",
+   "quote": "They are not to be hunted out. If they are reported and proved guilty, they are to be punished.",
+   "original": {
+    "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+    "lines": "2811-2816",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/pliny-the-younger/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pliny-the-younger",
+   "quote": "What a ruling, confused by necessity!",
+   "original": {
+    "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+    "lines": "11728",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/pliny-the-younger/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pliny-the-younger",
+   "quote": "It forbids a search for them, as if they were innocent, and it orders them punished, as if they were guilty. It spares and it rages; it looks away and it punishes.",
+   "original": {
+    "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+    "lines": "11728-11730",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/pliny-the-younger/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pliny-the-younger",
+   "quote": "had killed very many Christians",
+   "original": {
+    "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
+    "lines": "42247-42248",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/pliny-the-younger/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "josephus",
+   "quote": "I give them my hands willingly, and I am content to live. And I declare openly that I do not go over to the Romans as a deserter from the Jewish people, but as a servant sent by you.",
+   "original": {
+    "file": "cic/texts/josephus_works-antiquities-wars-life_whiston1859.txt",
+    "lines": "110852-110856",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/josephus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "josephus",
+   "quote": "About this time there lived Jesus, a wise man, if one ought to call him a man. For he did astonishing deeds, and taught people who gladly receive the truth. He won over many of the Jewish people, and many of the Greeks as well. This man was the Christ.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "9228-9232",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/josephus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "josephus",
+   "quote": "the brother of Jesus who was called Christ, James by name",
+   "original": {
+    "file": "cic/texts/josephus_works-antiquities-wars-life_whiston1859.txt",
+    "lines": "91005-91009",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/josephus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "irenaeus-of-lyon",
+   "quote": "It is as if a skilled artist had carefully made a fine portrait of a king from choice small stones. Then someone broke up the man's likeness. He moved those stones, fitted them together again, and made the shape of a dog or a fox, and a poor one at that.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "30994-30998",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/irenaeus-of-lyon/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "irenaeus-of-lyon",
+   "quote": "The church has received this preaching and this faith, as I said. Though it is scattered through the whole world, it guards them with care, as if it lived in one house. It believes them alike, as if it had one soul and one heart. It preaches them, teaches them and hands them on in harmony, as if it had one mouth.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "31419-31425",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/irenaeus-of-lyon/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "irenaeus-of-lyon",
+   "quote": "I remember that time more clearly than recent years. For what boys learn grows with the mind and becomes one with it. So I can describe the very place where the blessed Polycarp sat as he taught.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "30807-30815",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/irenaeus-of-lyon/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "irenaeus-of-lyon",
+   "quote": "And I can tell how he spoke of his time with John and the others who had seen the Lord.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "30807-30815",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/irenaeus-of-lyon/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "irenaeus-of-lyon",
+   "quote": "the blessed elder",
+   "original": {
+    "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+    "lines": "10028",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/irenaeus-of-lyon/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "irenaeus-of-lyon",
+   "quote": "a very exact inquirer",
+   "original": {
+    "file": "cic/texts/anf03_tertullian.xml",
+    "lines": "43167",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/irenaeus-of-lyon/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycrates-of-ephesus",
+   "quote": "We keep the day exactly, neither adding nor taking away. For in Asia, too, great lights have fallen asleep.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "31324-31326",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/polycrates-of-ephesus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycrates-of-ephesus",
+   "quote": "So, brothers, I have lived sixty-five years in the Lord. I have met the brothers all over the world, and I have gone through all of holy Scripture. I am not frightened by what is said to terrify us. For those greater than I have said, 'We must obey God rather than human beings.'",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "31396-31400",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/polycrates-of-ephesus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "hermas",
+   "quote": "When you were rich, you were of no use. But now you are useful, and fit for life.",
+   "original": {
+    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+    "lines": "1298-1299",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/hermas/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "hermas",
+   "quote": "Sir, I have heard some teachers say this. There is no other repentance than the one when we went down into the water, and our past sins were forgiven.",
+   "original": {
+    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+    "lines": "1990-1994",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/hermas/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "hermas",
+   "quote": "So it ought indeed to be read. But it cannot be read out to the people in church.",
+   "original": {
+    "file": "cic/texts/apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
+    "lines": "22081-22084",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/hermas/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "hermas",
+   "quote": "the Shepherd of adulterers",
+   "original": {
+    "file": "cic/texts/tertullian_quae-supersunt-t1-apologetica-lat_oehler1853.txt",
+    "lines": "74596-74597",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/hermas/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "tatian",
+   "quote": "While I was thinking hard about what mattered, I came upon some barbarian writings. They were older than the teachings of the Greeks, and more divine than their error. I was won over by their plain words, and by the artlessness of those who spoke them. I was won over by their clear account of how all things were made, and by their foreknowledge of what was to come. I was won over by their excellent commands, and by the rule of one over all things.",
+   "original": {
+    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+    "lines": "6971-6978",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "tatian",
+   "quote": "As long as he was with him, he let nothing of this kind show. But after his martyrdom he left the church. Lifted up by the conceit of being a teacher, and puffed up as if he were better than the rest, he set up a school with a character all its own.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "33664-33668",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "bardaisan-of-edessa",
+   "quote": "So we humans are ruled by nature all alike, by fate each in a different way, and by our freedom each as we choose.",
+   "original": {
+    "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+    "lines": "68441-68443",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/bardaisan-of-edessa/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "bardaisan-of-edessa",
+   "quote": "Wherever we are, we are all called by the one name of Christ: Christians.",
+   "original": {
+    "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
+    "lines": "68968-68969",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/bardaisan-of-edessa/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "as on a rock that cannot move",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "8550-8552",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Stand firm, like an anvil under the hammer. A great athlete takes blows and still wins.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "8649-8652",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "by grace you are saved, not by works",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "3255-3258",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Do not treat them as enemies,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "3558-3562",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "but call them back as members who are suffering and have strayed, so that you save your whole body.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "3558-3562",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "the firstborn of Satan",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "3437-3439",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "I know you: the firstborn of Satan.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "39882-39884",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Good God, what times you have kept me for, that I have to put up with this!",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "54588-54592",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Away with the atheists! Find Polycarp!",
+   "original": {
+    "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+    "lines": "622-623",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "I have served him eighty-six years, and he has never done me any wrong. How can I curse my King, who saved me?",
+   "original": {
+    "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+    "lines": "742-746",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "Hear me say it plainly: I am a Christian.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4003-4005",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "You threaten me with a fire that burns for an hour and soon goes out, for you do not know the fire of the judgment to come and of eternal punishment, kept for the ungodly.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4035-4037",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "This is the teacher of Asia, the father of the Christians, the man who pulls down our gods, who teaches many not to sacrifice or worship the gods.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4055-4058",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "more precious than the finest jewels",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4217-4222",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "polycarp-of-smyrna",
+   "quote": "the birthday of the blessed martyr Polycarp",
+   "original": {
+    "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt",
+    "lines": "4804-4807",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "if they have letters for their language.",
+   "original": {
+    "file": "cic/texts/vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt",
+    "lines": "20224-20225",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "who can write words on water, and who wants to be called a heretic?",
+   "original": {
+    "file": "cic/texts/vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt",
+    "lines": "20227-20228",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "the first bishop of the Bulgarian tongue.",
+   "original": {
+    "file": "cic/texts/theophylact-ohrid_opera-t4-with-vita-clementis-pg126-grc-lat_migne1864.txt",
+    "lines": "99371-99372",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "Does God's rain not fall on all alike?",
+   "original": {
+    "file": "cic/texts/vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt",
+    "lines": "20307-20308",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "Look, brother, we were partners plowing a single furrow. And I fall in the field, having finished my day.",
+   "original": {
+    "file": "cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt",
+    "lines": "12251-12253",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "Greek",
+   "original": {
+    "file": "cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt",
+    "lines": "13641-13642",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "newly invented Slavic letters",
+   "original": {
+    "file": "cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt",
+    "lines": "13641-13642",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "For he who made the three chief languages, Hebrew, Greek and Latin, also himself created all the others, for his praise and glory.",
+   "original": {
+    "file": "cic/texts/ginzel_geschichte-der-slawenapostel-cyrill-und-method-deu-lat_1861.txt",
+    "lines": "13974-13976",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "if they have letters for their language",
+   "original": {
+    "file": "cic/texts/vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt",
+    "lines": "20224-20225",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "who can write words on water",
+   "original": {
+    "file": "cic/texts/vita-constantini_die-legende-vom-heiligen-cyrillus-in-denkschriften-wien-19-chu-lat-deu_duemmler-miklosich1870.txt",
+    "lines": "20227-20228",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-and-methodius",
+   "quote": "the first bishop of the Bulgarian tongue",
+   "original": {
+    "file": "cic/texts/theophylact-ohrid_opera-t4-with-vita-clementis-pg126-grc-lat_migne1864.txt",
+    "lines": "99371-99372",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-18_batch-4/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "tertullian-s-voice",
+   "quote": "I am the heir of the apostles.",
+   "original": {
+    "file": "cic/texts/anf03_tertullian.xml",
+    "lines": "21751",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/tertullian-s-voice/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "tertullian-s-voice",
+   "quote": "We grow more each time you mow us down. The blood of Christians is seed.",
+   "original": {
+    "file": "cic/texts/anf03_tertullian.xml",
+    "lines": "4660-4661",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "tertullian-s-voice",
+   "quote": "The root and the tree are two things, but joined. The spring and the river are two, but undivided. The sun and the ray are two, but they hold together.",
+   "original": {
+    "file": "cic/texts/anf03_tertullian.xml",
+    "lines": "51561-51564",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "tertullian-s-voice",
+   "quote": "The church will forgive sins, yes, but the church of the Spirit, through a spiritual man, not the church that is a number of bishops.",
+   "original": {
+    "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+    "lines": "9542-9545",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyprian-of-carthage",
+   "quote": "He is a stranger, he is unholy, he is an enemy. The one who does not have the Church as mother cannot have God as Father.",
+   "original": {
+    "file": "cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt",
+    "lines": "363-365",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/cyprian-of-carthage/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyprian-of-carthage",
+   "quote": "This plague and pestilence, which seems so dreadful and deadly, searches out how just each person is. It tests the minds of the human race. Do the healthy serve the sick? Do relatives love their kin as they ought? Do masters pity their sick slaves? Do doctors not abandon the sick who plead with them?",
+   "original": {
+    "file": "cic/texts/cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt",
+    "lines": "584-588",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/cyprian-of-carthage/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyprian-of-carthage",
+   "quote": "It remains for each of us to say what we think on this matter. We judge no one, and we cut no one off from communion if he thinks otherwise. For none of us sets himself up as a bishop of bishops. None of us drives his colleagues to obey by a tyrant's terror.",
+   "original": {
+    "file": "cic/texts/cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt",
+    "lines": "138-142",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/cyprian-of-carthage/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyprian-of-carthage",
+   "quote": "Thanks be to God.",
+   "original": {
+    "file": "cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+    "lines": "4910-4911",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/cyprian-of-carthage/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "dionysius-of-alexandria",
+   "quote": "Then I understood why they had come. I cried out, begging and pleading with them to go away and leave us alone. If they wanted to do a kindness, I asked them to act before the men leading me away, and cut off my head themselves.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "37729-37733",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/dionysius-of-alexandria/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "dionysius-of-alexandria",
+   "quote": "That he was called John, and that this book is the writing of a John, I will not dispute. For I agree it is the work of someone holy and inspired by God. But I would not easily grant that this was the apostle, the son of Zebedee, the brother of James.",
+   "original": {
+    "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+    "lines": "8119-8124",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/dionysius-of-alexandria/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "dionysius-of-alexandria",
+   "quote": "So even this kind of death, which came from great devotion and strong faith, seemed to fall nothing short of martyrdom.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "41108-41110",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/dionysius-of-alexandria/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "novatian",
+   "quote": "Let them knock at the doors, by all means, but certainly not break them down.",
+   "original": {
+    "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+    "lines": "4222",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/novatian/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "novatian",
+   "quote": "If you were drawn in unwillingly, as you say, you will prove it by withdrawing willingly. One ought to suffer anything at all rather than tear apart the church of God.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "38923-38925",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/novatian/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "novatian",
+   "quote": "Set up a ladder, Acesius, and climb to heaven alone.",
+   "original": {
+    "file": "cic/texts/socrates_historia-ecclesiastica-tomus1-grc-lat_hussey1853.txt",
+    "lines": "9912-9913",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-29_era1-card-session/novatian/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "eusebius-of-caesarea",
+   "quote": "I admit that a perfect and complete history is beyond my power. I am the first to take up this subject, so I am trying to travel, as it were, a lonely and untrodden path.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "6934-6937",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/eusebius-of-caesarea/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "eusebius-of-caesarea",
+   "quote": "We saw with our own eyes the houses of prayer thrown down from top to ground, foundations and all. We saw the inspired and holy Scriptures handed to the fire in the middle of the market squares. We saw the shepherds of the churches hiding shamefully here and there, and some of them caught in disgrace and mocked by their enemies.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "43431-43437",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/eusebius-of-caesarea/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "eusebius-of-caesarea",
+   "quote": "Tell me, were you not with me in prison in the persecution? I lost an eye for the truth. But you seem to have nothing maimed in your body. You did not suffer as a martyr. You stand alive, with nothing cut away. How did you get out of prison, unless you promised those who forced the persecution on us to do the forbidden thing, or did it?",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "1517-1523",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/eusebius-of-caesarea/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "peter-of-alexandria",
+   "quote": "They did not come to this by deliberate choice. They were betrayed by the weakness of the flesh, since they show the marks of Jesus in their bodies.",
+   "original": {
+    "file": "cic/texts/nikodemos-hagiorite_pedalion-canons-grc_1886.txt",
+    "lines": "49722-49723",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/peter-of-alexandria/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "peter-of-alexandria",
+   "quote": "Take heed of this. Do not share communion with him until I meet him with some wise and sensible men, and see what he has in mind.",
+   "original": {
+    "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+    "lines": "27802-27804",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/peter-of-alexandria/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "peter-of-alexandria",
+   "quote": "He was seized for no cause at all, without warning, and suddenly and without reason, as if Maximinus had ordered it, he was beheaded.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "47996-47998",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/peter-of-alexandria/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "councils-of-rome-and-carthage-251",
+   "quote": "tempered with discipline and mercy",
+   "original": {
+    "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+    "lines": "5968",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-20_batch-7/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "councils-of-rome-and-carthage-251",
+   "quote": "We weighed out a balance, with healing moderation,",
+   "original": {
+    "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+    "lines": "7584-7585",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-20_batch-7/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "councils-of-rome-and-carthage-251",
+   "quote": "Hope of communion and peace was not to be wholly denied to the lapsed, so that despair would not make them fall away further.",
+   "original": {
+    "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+    "lines": "7585-7586",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-20_batch-7/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "councils-of-rome-and-carthage-251",
+   "quote": "And the cases, wishes and needs of each person would be examined.",
+   "original": {
+    "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+    "lines": "7590-7610",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-20_batch-7/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "councils-of-rome-and-carthage-251",
+   "quote": "They should not admit those who had sacrificed to the sacred rites. They should urge them to repent, but leave their pardon to God, who is able, and has the power, to forgive sins.",
+   "original": {
+    "file": "cic/texts/socrates_historia-ecclesiastica-tomus2-grc-lat_hussey1853.txt",
+    "lines": "4372-4377",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-20_batch-7/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "councils-of-rome-and-carthage-251",
+   "quote": "In this time we give peace not to those who sleep, but to those who keep watch. We give peace not for luxury, but for arms. We give peace not for rest, but for the battle line.",
+   "original": {
+    "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+    "lines": "8721-8724",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-20_batch-7/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "francis-of-assisi",
+   "quote": "The Lord gave me, Brother Francis, to begin to do penance in this way. When I was in sin, it seemed too bitter to me to see lepers. And the Lord himself led me among them, and I showed mercy to them. And as I left them, what had seemed bitter to me was turned into sweetness of soul and body.",
+   "original": {
+    "file": "cic/texts/francis-assisi_writings-of-saint-francis_robinson1906.txt",
+    "lines": "5368-5374",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "francis-of-assisi",
+   "quote": "Let the brothers make nothing their own, not a house, not a place, not anything.",
+   "original": {
+    "file": "cic/texts/francis-assisi_opuscula-lat_quaracchi1904.txt",
+    "lines": "2577-2578",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "francis-of-assisi",
+   "quote": "Be praised, my Lord, for our Sister Bodily Death, from whom no one living can escape.",
+   "original": {
+    "file": "cic/texts/speculum-perfectionis_speculum-perfectionis-lat_sabatier1898.txt",
+    "lines": "27258-27259",
+    "language": "Italian"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "bernard-of-clairvaux",
+   "quote": "Love seeks no cause beyond itself, and no fruit. Its fruit is the loving itself. I love because I love; I love in order to love.",
+   "original": {
+    "file": "cic/texts/bernard-clairvaux_life-and-works-v4_eales1896.txt",
+    "lines": "32161-32164",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "bernard-of-clairvaux",
+   "quote": "If one of the two must happen, I would rather people grumble against me than against God. It is good for me if he will use me as a shield. I gladly take on myself the cursing tongues of slanderers and the poisoned darts of blasphemers, so that they do not reach him.",
+   "original": {
+    "file": "cic/texts/bernard-clairvaux_opera-t1-pl182-lat_migne1879.txt",
+    "lines": "75607-75608",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-aquinas",
+   "quote": "It seems that God does not exist. For if one of two opposites were without limit, the other would be wholly destroyed. But by the name God we mean a good without limit. So if God existed, no evil would be found. But evil is found in the world. So God does not exist.",
+   "original": {
+    "file": "cic/texts/thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+    "lines": "5797-5809",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-aquinas",
+   "quote": "Faith rests on a truth that cannot fail. And the opposite of a truth can never be proved. So it is clear that the proofs brought against the faith are not true proofs. They are arguments that can be answered.",
+   "original": {
+    "file": "cic/texts/thomas-aquinas_opera-omnia-t4-summa-theologiae-lat_leonine1888.txt",
+    "lines": "4099-4104",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-aquinas",
+   "quote": "Reginald, I cannot. For everything I have written seems to me straw.",
+   "original": {
+    "file": "cic/texts/acta-sanctorum_martii-tomus-1-lat_palme1865.txt",
+    "lines": "187860",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-aquinas",
+   "quote": "one followeth Duns, another St Thomas.",
+   "original": {
+    "file": "cic/texts/tyndale_doctrinal-treatises_walter1848.txt",
+    "lines": "11872",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jan-hus",
+   "quote": "pass, stay, remain and return freely.",
+   "original": {
+    "file": "cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt",
+    "lines": "13102-13103",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jan-hus",
+   "quote": "I do not know where John Wyclif's soul is. I hope that he is saved, and I fear that he may be damned. Yet in hope I would wish my soul to be where John Wyclif's soul is.",
+   "original": {
+    "file": "cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt",
+    "lines": "15246-15249",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jan-hus",
+   "quote": "God is my witness that I never taught or preached the things falsely charged to me, laid on me by false witnesses. The chief aim of my preaching, and of all my other acts and writings, was only to turn people from sin. I wrote, taught and preached the truth of the gospel from the words and teachings of the holy teachers. In that truth I will gladly die today.",
+   "original": {
+    "file": "cic/texts/hus_letters_workman-pope1904.txt",
+    "lines": "13341-13345",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jan-hus",
+   "quote": "Master John Hus was truly a good, just and catholic man. For many years he lived among us in our kingdom in a way worthy of praise, proven in his life, his conduct and his good name.",
+   "original": {
+    "file": "cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt",
+    "lines": "30155-30157",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jan-hus",
+   "quote": "return freely.",
+   "original": {
+    "file": "cic/texts/palacky_documenta-mag-joannis-hus-lat-ces_1869.txt",
+    "lines": "13103",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "catherine-of-siena",
+   "quote": "To the honor of almighty God, I dare to say it. While I was still in the city where I was born, I smelled the stench of the sins committed in the papal court. I smelled it more than the men who have committed them, and commit them every day, smell it themselves.",
+   "original": {
+    "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+    "lines": "13887-13891",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "catherine-of-siena",
+   "quote": "I tell you: come, come, come. Do not wait for time, because time does not wait for you.",
+   "original": {
+    "file": "cic/texts/catherine-of-siena_selected-letters_scudder1905.txt",
+    "lines": "5221-5222",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "catherine-of-siena",
+   "quote": "To hear it told, this seems a thing past believing. But to those who wrote it down and heard it, it does not seem so. And I am one of them.",
+   "original": {
+    "file": "cic/texts/catherine-of-siena_libro-della-divina-dottrina-ita_fiorilli1912.txt",
+    "lines": "14405-14407",
+    "language": "Italian"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-palamas",
+   "quote": "navel-souls.",
+   "original": {
+    "file": "cic/texts/cantacuzenus_historiarum-libri-iv-v1-grc-lat_schopen1828.txt",
+    "lines": "32673",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-palamas",
+   "quote": "Those who call them navel-souls are, to begin with, plainly slandering the men they accuse. For which of them ever says that the soul is in the navel?",
+   "original": {
+    "file": "cic/texts/philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893.txt",
+    "lines": "42167-42170",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-palamas",
+   "quote": "So when you hear the Fathers say God's essence cannot be shared, understand the essence that does not go out and is not shown. When they say again it can be shared, understand the going-out that belongs to God by nature, his showing and his energy. Holding to both in this way, you will agree with the Fathers.",
+   "original": {
+    "file": "cic/texts/palamas_opera-omnia-pg150-grc-lat_migne1865.txt",
+    "lines": "67527-67533",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-palamas",
+   "quote": "in labor with the teachings of many gods, and at the same time of no god.",
+   "original": {
+    "file": "cic/texts/gregoras_byzantina-historia-v3-grc-lat_bekker1855.txt",
+    "lines": "552-553",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "gregory-palamas",
+   "quote": "The heavenly to the heavenly.",
+   "original": {
+    "file": "cic/texts/palamas_homiliae-41-grc_jerusalem1857.txt",
+    "lines": "8236",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "huldrych-zwingli",
+   "quote": "I say we have judges here who cannot err and take no side: the Holy Scriptures, which can neither lie nor deceive. We have them here in Hebrew, Greek and Latin. Let both sides take them as fair and just judges.",
+   "original": {
+    "file": "cic/texts/zwingli_selected-works_jackson1901.txt",
+    "lines": "2185-2216",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "huldrych-zwingli",
+   "quote": "This peace that some press for so hard is war, not peace. And the war we press for is peace, not war. For we thirst for no one's blood, nor will we drink it in the turmoil. Our aim is to cut the sinews of the rule of the few.",
+   "original": {
+    "file": "cic/texts/kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911.txt",
+    "lines": "26134-26139",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "huldrych-zwingli",
+   "quote": "We have not agreed at this time whether Christ's true body and blood are bodily in the bread and wine. Yet each side shall show the other Christian love, as far as each conscience can bear. And both sides shall pray earnestly to Almighty God to confirm us, by his Spirit, in the right understanding. Amen.",
+   "original": {
+    "file": "cic/texts/luther_werke-kritische-gesamtausgabe-bd-30-abt-3-deu-lat_weimar1910.txt",
+    "lines": "12535-12544",
+    "language": "German"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "huldrych-zwingli",
+   "quote": "Master Ulrich, of blessed memory",
+   "original": {
+    "file": "cic/texts/zurich-council_actensammlung-zuercher-reformation-deu_egli1879.txt",
+    "lines": "48407",
+    "language": "German"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-cranmer",
+   "quote": "For many years the service in this Church of England has been read to the people in Latin, which they did not understand. So they have heard with their ears only. Their hearts, spirit and mind have not been built up by it.",
+   "original": {
+    "file": "cic/texts/cranmer_miscellaneous-writings-and-letters_cox1846.txt",
+    "lines": "48899-48901",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "thomas-cranmer",
+   "quote": "My hand did wrong when it wrote against my heart. So my hand shall be punished for it first. If I come to the fire, it shall be burned first.",
+   "original": {
+    "file": "cic/texts/foxe_acts-and-monuments-v8_cattley-townsend1837.txt",
+    "lines": "7403-7404",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "teresa-of-avila",
+   "quote": "I crossed this stormy sea for almost twenty years, with these falls, and rising again, and badly, for I would fall once more.",
+   "original": {
+    "file": "cic/texts/teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt",
+    "lines": "8724-8725",
+    "language": "Spanish"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "teresa-of-avila",
+   "quote": "People came to me in great fear. They told me the times were harsh, and that someone might bring a false charge against me and go to the Inquisitors. This struck me as funny, and made me laugh, for in this I was never afraid.",
+   "original": {
+    "file": "cic/texts/teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt",
+    "lines": "17931-17934",
+    "language": "Spanish"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "teresa-of-avila",
+   "quote": "I thought of the soul as like a castle, made of a single diamond or of very clear crystal. It has many rooms, just as in heaven there are many dwelling places.",
+   "original": {
+    "file": "cic/texts/teresa-of-avila_interior-castle_stanbrook1912.txt",
+    "lines": "1759-1778",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ambrose-of-milan",
+   "quote": "Ambrose for bishop!",
+   "original": {
+    "file": "cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt",
+    "lines": "3145",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ambrose-of-milan",
+   "quote": "So they have all become teachers, who could hardly be pupils.",
+   "original": {
+    "file": "cic/texts/npnf210_ambrose-select-works-letters.xml",
+    "lines": "42641-42642",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ambrose-of-milan",
+   "quote": "I dare not offer the sacrifice if you mean to be there,",
+   "original": {
+    "file": "cic/texts/npnf210_ambrose-select-works-letters.xml",
+    "lines": "44183",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ambrose-of-milan",
+   "quote": "What is not allowed after the blood of one innocent person is shed, is it allowed after the blood of many? I do not think so.",
+   "original": {
+    "file": "cic/texts/npnf210_ambrose-select-works-letters.xml",
+    "lines": "44184-44186",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ambrose-of-milan",
+   "quote": "I have not lived among you in such a way that I am ashamed to live. Nor am I afraid to die, because we have a good Lord.",
+   "original": {
+    "file": "cic/texts/paulinus-milan_vita-ambrosii_kaniecka1928.txt",
+    "lines": "5601-5602",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jerome",
+   "quote": "I began to learn my letters all over again, and worked at sounding out words that were harsh and throaty.",
+   "original": {
+    "file": "cic/texts/npnf206_jerome-principal-works.xml",
+    "lines": "25515-25516",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jerome",
+   "quote": "Who but you would have laid hands on God's gift, and on the inheritance of the apostles?",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "50284-50285",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "jerome",
+   "quote": "The Greeks above all found fault with the reading, and fanned the charge that it was false. Such an uproar broke out in the congregation that the bishop was forced to demand the Jews' testimony. The town was Oea.",
+   "original": {
+    "file": "cic/texts/augustine_epistulae-1-123-lat_goldbacher-csel34.txt",
+    "lines": "20553-20556",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "jerome",
+   "quote": "But I thank the Lord that from this seed of learning, sown in bitterness, I now gather sweet fruit.",
+   "original": {
+    "file": "cic/texts/npnf206_jerome-principal-works.xml",
+    "lines": "25520-25522",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "leo-of-rome",
+   "quote": "To be hungry, to be thirsty, to grow tired and to sleep is plainly human.",
+   "original": {
+    "file": "cic/texts/hefele_history-of-the-councils-v3-431-451_clark1883.txt",
+    "lines": "12336-12337",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "leo-of-rome",
+   "quote": "Nor need a letter set down everything that could be committed at Ephesus, in what was not a trial but a robbery.",
+   "original": {
+    "file": "cic/texts/npnf212_leo-great-gregory-great.xml",
+    "lines": "8637-8640",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "leo-of-rome",
+   "quote": "Yet worldly things stand on one footing, and the things of God on another. No building will stand firm except on the rock the Lord laid as its foundation.",
+   "original": {
+    "file": "cic/texts/npnf212_leo-great-gregory-great.xml",
+    "lines": "9081-9083",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-8/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "basil-of-caesarea",
+   "quote": "Then one day, like a man roused from deep sleep, I turned my eyes to the wonderful light of the truth of the gospel.",
+   "original": {
+    "file": "cic/texts/npnf208_basil-letters-select-works.xml",
+    "lines": "39133-39135",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "basil-of-caesarea",
+   "quote": "Whom, then, will you wash? Whom will you care for? Behind whom will you be last, if you live by yourself?",
+   "original": {
+    "file": "cic/texts/basil_opera-omnia-pg31-grc-lat_migne1857.txt",
+    "lines": "72547-72549",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "basil-of-caesarea",
+   "quote": "As we were baptized, so we confess our faith. As we confess our faith, so too we give praise.",
+   "original": {
+    "file": "cic/texts/npnf208_basil-letters-select-works.xml",
+    "lines": "33483-33485",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "eunomius-of-cyzicus",
+   "quote": "It has been shown that he was not before himself, nor anything else before him, and that he is before all things. Then 'unbegotten' follows. Or rather, he himself is unbegotten being.",
+   "original": {
+    "file": "cic/texts/eunomius_first-apology_whiston1711.txt",
+    "lines": "38",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "apollinaris-of-laodicea",
+   "quote": "If God was joined to a man, complete to complete, they would be two. One would be Son of God by nature, and one adopted.",
+   "original": {
+    "file": "cic/texts/apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+    "lines": "11480-11481",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "apollinaris-of-laodicea",
+   "quote": "Men sang his songs at drinking parties and at work. Women sang them at the loom.",
+   "original": {
+    "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+    "lines": "39027-39028",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "apollinaris-of-laodicea",
+   "quote": "one nature of God the Word made flesh",
+   "original": {
+    "file": "cic/texts/apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+    "lines": "12986-12987",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "apollinaris-of-laodicea",
+   "quote": "They cunningly push aside the name of Apollinaris, because it plainly proves ungodliness. They put the names of the holy Fathers on his writings and on their own inventions.",
+   "original": {
+    "file": "cic/texts/apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904.txt",
+    "lines": "5754-5756",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "evagrius-ponticus",
+   "quote": "Even if the oath was sworn in a trance, I still swore it.",
+   "original": {
+    "file": "cic/texts/palladius_lausiac-history_clarke1918.txt",
+    "lines": "457",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "evagrius-ponticus",
+   "quote": "In that state the mind is stirred no more. To put it simply, it becomes either a stone or a god.",
+   "original": {
+    "file": "cic/texts/npnf206_jerome-principal-works.xml",
+    "lines": "27825-27826",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "eusebius-of-nicomedia",
+   "quote": "We are persecuted because we said: the Son has a beginning, but God has no beginning.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "6045-6046",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "eusebius-of-nicomedia",
+   "quote": "We signed the creed, but we did not sign the condemnation. We were not finding fault with the creed. We did not believe the accused man was what he was said to be.",
+   "original": {
+    "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+    "lines": "3956-3958",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "eusebius-of-nicomedia",
+   "quote": "Who taught these things to so innocent a crowd? Eusebius, plainly: the partner in the tyrant's cruelty.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "7500-7502",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "eusebius-of-nicomedia",
+   "quote": "of one being,",
+   "original": {
+    "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml",
+    "lines": "5906",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "eusebius-of-nicomedia",
+   "quote": "those around Eusebius.",
+   "original": {
+    "file": "cic/texts/npnf204_athanasius-select-works-letters.xml",
+    "lines": "4118-4120",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "hilary-of-poitiers",
+   "quote": "I was baptized some time ago, and I had been a bishop for a while. I never heard the faith of Nicaea until I was going into exile. But the Gospels and the Apostles showed me what 'one in substance' and 'like in substance' mean.",
+   "original": {
+    "file": "cic/texts/npnf209_hilary-poitiers-john-damascus.xml",
+    "lines": "9881-9885",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "hilary-of-poitiers",
+   "quote": "All agree on this: by the good work of Hilary alone, our provinces of Gaul were freed from the guilt of heresy.",
+   "original": {
+    "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+    "lines": "11433-11434",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-of-jerusalem",
+   "quote": "Do you see this place, Golgotha?",
+   "original": {
+    "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+    "lines": "4013-4015",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-of-jerusalem",
+   "quote": "You answer with a shout of praise, as if you agree.",
+   "original": {
+    "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+    "lines": "4016-4018",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-of-jerusalem",
+   "quote": "I knew well that seeing persuades far more than hearing. So I waited for this time.",
+   "original": {
+    "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+    "lines": "20639-20640",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "cyril-of-jerusalem",
+   "quote": "The bishop talks through each point and sets it out. Meanwhile the voices of those applauding are so loud that they can be heard outside the church.",
+   "original": {
+    "file": "cic/texts/egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt",
+    "lines": "5923-5926",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "cyril-of-jerusalem",
+   "quote": "See that you do not take it back when persecution comes.",
+   "original": {
+    "file": "cic/texts/npnf207_cyril-jerusalem-gregory-nazianzen.xml",
+    "lines": "14974-14975",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "epiphanius-of-salamis",
+   "quote": "We are going to show you the names of the heresies. We will uncover their unholy deeds, which are like venom and poison. Alongside them we will fit antidotes: cures for those who have been bitten, and protection for those who may yet fall into it.",
+   "original": {
+    "file": "cic/texts/epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915.txt",
+    "lines": "12387-12391",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "epiphanius-of-salamis",
+   "quote": "I have also drunk from the great river Euphrates. It was not spiritual water but real water, the kind you can touch with your hand and take into your mouth.",
+   "original": {
+    "file": "cic/texts/npnf206_jerome-principal-works.xml",
+    "lines": "10920-10922",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "damasus-of-rome",
+   "quote": "Make me bishop of the city of Rome, and I will be a Christian at once.",
+   "original": {
+    "file": "cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+    "lines": "27958-27960",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "damasus-of-rome",
+   "quote": "It is our will that all the peoples under our merciful rule live in the religion that the divine apostle Peter handed down to the Romans. The faith he brought them, kept to this day, shows that he did. It is plain that Bishop Damasus follows it, and Peter, bishop of Alexandria, a man of an apostle's holiness.",
+   "original": {
+    "file": "cic/texts/codex-theodosianus_latinlibrary.txt",
+    "lines": "6883",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "damasus-of-rome",
+   "quote": "I believe that, after the ashes, he will make Damasus rise.",
+   "original": {
+    "file": "cic/texts/liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886.txt",
+    "lines": "128214",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-21_batch-9/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "council-of-ephesus-431",
+   "quote": "Who was judge? Cyril. Who was the accuser? Cyril. Who was bishop of Rome? Cyril. Cyril was everything.",
+   "original": {
+    "file": "cic/texts/nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+    "lines": "8645-8647",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-ephesus-431",
+   "quote": "I warned you of this, then, not once but many times, and humbly begged you, and I gained nothing.",
+   "original": {
+    "file": "cic/texts/nestorius_bazaar-of-heracleides_driver-hodgson1925.txt",
+    "lines": "7767-7768",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "council-of-ephesus-431",
+   "quote": "A union of two natures has taken place. So we confess one Christ, one Son, one Lord. In keeping with this idea of a union without mixing, we confess the holy Virgin as Mother of God.",
+   "original": {
+    "file": "cic/texts/hefele_history-of-the-councils-v3-431-451_clark1883.txt",
+    "lines": "7243-7245",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "eutyches",
+   "quote": "I confess that our Lord was from two natures before the union. But after the union I confess one nature.",
+   "original": {
+    "file": "cic/texts/evagrius-scholasticus_historia-ecclesiastica-grc_bidez-parmentier1898.txt",
+    "lines": "2285-2286",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "eutyches",
+   "quote": "He had no regard for my gray hairs. I have grown old with them in wars against heretics, and in confessing the true faith.",
+   "original": {
+    "file": "cic/texts/council-of-ephesus-449_second-synod-of-ephesus-syriac-acts_perry1881.txt",
+    "lines": "23494-23495",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "theodoret-of-cyrrhus",
+   "quote": "I will never agree to what was done against you, unjustly and wickedly, not even if someone cuts off both my hands, as God's grace works with me and strengthens my weak soul.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "38007-38010",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "theodoret-of-cyrrhus",
+   "quote": "The form of God was not changed into the form of a servant. It stayed what it was, and took the form of the servant.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "4724-4726",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "theodoret-of-cyrrhus",
+   "quote": "First he ordered it cut six cubits high, then twelve, after that twenty-two, and now thirty-six. For he longs to fly up to heaven, and to be set free from this life on earth.",
+   "original": {
+    "file": "cic/texts/theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864.txt",
+    "lines": "113735-113738",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pelagius",
+   "quote": "But spiritual riches no one can give you except yourself. In these, then, you are rightly praised. In these you are rightly set above others. They cannot exist except from you and in you.",
+   "original": {
+    "file": "cic/texts/pelagius_epistula-ad-demetriadem-lat_migne.txt",
+    "lines": "814-817",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "pelagius",
+   "quote": "'These good things can only be in you': that was very well and very truly said. That is clearly food. But when he says 'only from you', that is wholly poison.",
+   "original": {
+    "file": "cic/texts/augustine_epistulae-critical_goldbacher-csel57-pars4.txt",
+    "lines": "4513-4515",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pelagius",
+   "quote": "Is there any passage in which God's grace or help has been left out?",
+   "original": {
+    "file": "cic/texts/collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895.txt",
+    "lines": "11229-11230",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-cassian",
+   "quote": "So these two, the grace of God and free will, seem opposed to each other. But really they are in harmony.",
+   "original": {
+    "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+    "lines": "38028-38030",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-cassian",
+   "quote": "The church of God finds them wholesome, but he brands them as harmful.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "43669-43671",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-cassian",
+   "quote": "May we set the men themselves before you, embodied, as it were, in their own rules. And, what matters more, may they be speaking in Latin.",
+   "original": {
+    "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+    "lines": "25949-25952",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "rufinus-of-aquileia",
+   "quote": "A friendship that can end was never real.",
+   "original": {
+    "file": "cic/texts/npnf206_jerome-principal-works.xml",
+    "lines": "3941-3942",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "rufinus-of-aquileia",
+   "quote": "Where I found anything in his books against the truth about the Trinity, which he teaches soundly elsewhere, I left it out as not his own. Or I set it down to agree with the rule of faith, which we find him holding to again and again.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "45775-45780",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "rufinus-of-aquileia",
+   "quote": "In the books On First Principles, I simply set down what stood in the Greek. I did not want the reader to believe what I translated. I wanted him not to believe what you had translated before.",
+   "original": {
+    "file": "cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt",
+    "lines": "31112-31115",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "frumentius",
+   "quote": "We learned that these things happened so, not from common talk, but from Edesius himself, who told it. He had been Frumentius's companion, and was later made a priest at Tyre.",
+   "original": {
+    "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+    "lines": "27383-27385",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "frumentius",
+   "quote": "What other man like this could we find, with the Spirit of God in him as in you, who could carry it through in this way?",
+   "original": {
+    "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+    "lines": "27376-27377",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "frumentius",
+   "quote": "So send Frumentius the bishop to Egypt with all speed.",
+   "original": {
+    "file": "cic/texts/athanasius_opera-omnia-pg25-grc-lat_migne1857.txt",
+    "lines": "92806-92807",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "frumentius",
+   "quote": "This Frumentius was set in this rank by Athanasius, a man guilty of countless crimes.",
+   "original": {
+    "file": "cic/texts/athanasius_opera-omnia-pg25-grc-lat_migne1857.txt",
+    "lines": "92812-92814",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "mesrop-mashtots",
+   "quote": "At once he saw them. It was not in a dream while he slept, nor in a vision while he was awake, but in his heart. There they appeared to the eyes of his mind, traced by the wrist of a right hand writing on stone.",
+   "original": {
+    "file": "cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+    "lines": "55853-55883",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "mesrop-mashtots",
+   "quote": "They rejoiced over them as if they were the divine Tablets,",
+   "original": {
+    "file": "cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+    "lines": "55910-55912",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "mesrop-mashtots",
+   "quote": "Mesrop gathered children who were bright and well taught, with sweet voices and long breath,",
+   "original": {
+    "file": "cic/texts/langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt",
+    "lines": "55914-55916",
+    "language": "French"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ulfila",
+   "quote": "Through Moses, God freed his people from the power and violence of Pharaoh and the Egyptians. He made them cross the sea, and made sure they would serve him. So too, through this man, God freed those who confessed his holy only Son from the barbarians' land. He made them cross the Danube, and serve him in the mountains, after the saints' example.",
+   "original": {
+    "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+    "lines": "15273-15277",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "ulfila",
+   "quote": "subject and obedient in all things",
+   "original": {
+    "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+    "lines": "15324",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "priscillian",
+   "quote": "No one should be forbidden, if he despises parents, children, wealth and rank, even his own life, and would rather love God than the world.",
+   "original": {
+    "file": "cic/texts/priscillian_quae-supersunt-lat_schepss1889-csel18.txt",
+    "lines": "4415-4417",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "priscillian",
+   "quote": "My own view is that the accused displease me as much as the accusers.",
+   "original": {
+    "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+    "lines": "11642-11643",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "priscillian",
+   "quote": "Even the rulers of the world loathed this unholy folly. So they cut down its founder, with most of his followers, by the sword of the public laws.",
+   "original": {
+    "file": "cic/texts/npnf212_leo-great-gregory-great.xml",
+    "lines": "3276-3278",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ulfila",
+   "quote": "alone unbegotten",
+   "original": {
+    "file": "cic/texts/auxentius-durostorum_epistula-de-fide-vita-obitu-wulfilae_kauffmann1899.txt",
+    "lines": "15310",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-17_batch-3/Second_Readings_3.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-cassian",
+   "quote": "the Conferencer",
+   "original": {
+    "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+    "lines": "15774-15775",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-22_batch-10/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-chrysostom",
+   "quote": "When everyone ignored him in his desolation, she alone, like a loving mother, hid him behind her curtains. She stood against the emperor's anger, the people's fury and unbearable hatred.",
+   "original": {
+    "file": "cic/texts/john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862.txt",
+    "lines": "822-827",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-24_references/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "john-chrysostom",
+   "quote": "Do you want to honor Christ's body? Do not neglect him when he is naked. While you honor him here with silk clothes, do not neglect him outside, dying of cold and nakedness.",
+   "original": {
+    "file": "cic/texts/npnf110_chrysostom-homilies-matthew.xml",
+    "lines": "29931-29933",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-24_references/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "origen",
+   "quote": "All these I have spoken of hold false and impious opinions about God, or ignorant ones. The only reason, it seems, is that Scripture is not understood on its spiritual side, but is taken in its bare, literal sense.",
+   "original": {
+    "file": "cic/texts/origen_philocalia_lewis1911.txt",
+    "lines": "74",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "origen",
+   "quote": "From these writers he learned the figurative way of explaining the Greek mystery rites, and he applied it to the Jewish scriptures.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "35122-35124",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "origen",
+   "quote": "We came out of the storm; we were brought out of Egypt. The God who led his people out from there set us free.",
+   "original": {
+    "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+    "lines": "24729-24732",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "lactantius",
+   "quote": "I myself saw in Bithynia a governor astonishingly elated with joy, as if he had conquered some nation of barbarians. It was because one man, who had held out for two years with great courage, seemed at last to give way.",
+   "original": {
+    "file": "cic/texts/lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+    "lines": "24576-24579",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "lactantius",
+   "quote": "For religion must be defended not by killing but by dying, not by cruelty but by endurance, not by crime but by faithfulness.",
+   "original": {
+    "file": "cic/texts/lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+    "lines": "26240-26242",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "pamphilus-of-caesarea",
+   "quote": "He handed out the holy Scriptures as well, and most readily, to keep and not only to read. He gave them to men, and to women too, when he saw they were devoted to reading. So he kept many books prepared, to give freely to anyone who wished whenever need called for it.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "51433-51437",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pamphilus-of-caesarea",
+   "quote": "They think the command to become approved money-changers is wholly shut out for those who read Origen's books. Such money-changers know how to keep what is good and hold back from every kind of evil. If anyone is only seen reading his books, at once they drench him in the shame of the heretics.",
+   "original": {
+    "file": "cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+    "lines": "14153-14158",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "pamphilus-of-caesarea",
+   "quote": "If it is a joy to own one letter from a martyr, how much greater to own so many thousand lines! It seems to me he marked them with the traces of his own blood.",
+   "original": {
+    "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml",
+    "lines": "40966-40968",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "tacitus",
+   "quote": "Christus, from whom that name comes, had been put to death in the reign of Tiberius by the governor Pontius Pilate.",
+   "original": {
+    "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt",
+    "lines": "2541-2543",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "tacitus",
+   "quote": "So he turned the blame onto the Christians. And the cruellest tortures were used on the innocent.",
+   "original": {
+    "file": "cic/texts/npnf211_sulpitius-severus-vincent-lerins-cassian.xml",
+    "lines": "10659-10661",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "tacitus",
+   "quote": "So pity began to rise, even toward the guilty, who had earned the harshest punishment as a warning. It was as if they were being destroyed not for the public good, but for one man's cruelty.",
+   "original": {
+    "file": "cic/texts/tacitus_annals-15-44_church-brodribb1876.txt",
+    "lines": "68",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "From Syria all the way to Rome I fight with beasts, by land and sea, by night and day. I am chained to ten leopards, that is, a squad of soldiers. When they are treated well, they only grow worse.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7083-7090",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "I am God's wheat,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7036-7042",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "and I am ground by the teeth of wild beasts, so that I may be found Christ's pure bread.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7036-7042",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "My love has been crucified,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7195-7203",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "and there is no fire in me that loves matter,",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "7195-7203",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "Your council of elders, worthy of God, is fitted to the bishop as strings to a harp. So in your harmony and love, Jesus Christ is sung.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4830-4836",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "There is one physician, of the flesh and of the spirit, made and not made, God in man, true life in death, both from Mary and from God.",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "4973-4977",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "ignatius-of-antioch",
+   "quote": "Some who are without God, that is, unbelievers, say that he only seemed to suffer. They themselves only seem to exist. If that is so, why am I in chains? Why do I long to fight the wild beasts? Do I die for nothing, then?",
+   "original": {
+    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+    "lines": "6671-6676",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "valentinus",
+   "quote": "So it is with the heart, while no one gives it any thought. It is unclean, a home for many demons. But when the Father, who alone is good, visits it, it is made holy, and it shines with light.",
+   "original": {
+    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+    "lines": "34298-34302",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "valentinus",
+   "quote": "Valentinus had hoped to be made a bishop, because he had the talent and the gift of speech for it. But another man won the place, by the claim his suffering for the faith gave him. Angry at this, he broke away from the church of the true rule.",
+   "original": {
+    "file": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt",
+    "lines": "9633-9653",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "valentinus",
+   "quote": "You are immortal from the beginning, and children of eternal life. You wanted death shared out to you, to spend it and squander it, so that death might die in you and through you.",
+   "original": {
+    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+    "lines": "39090-39093",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "clement-of-alexandria",
+   "quote": "I came upon the last, who was the first in power. I tracked him down where he was hidden in Egypt, and I found rest.",
+   "original": {
+    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+    "lines": "27489-27492",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "clement-of-alexandria",
+   "quote": "Perhaps philosophy too was given to the Greeks directly and in the first place, until the Lord should call the Greeks. For it was a guide to bring the Greek mind to Christ, as the Law brought the Hebrews.",
+   "original": {
+    "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+    "lines": "27890-27893",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "clement-of-alexandria",
+   "quote": "What in them is unlearned? Or rather, what in them does not come from the heart of philosophy?",
+   "original": {
+    "file": "cic/texts/jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt",
+    "lines": "35367-35368",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "hippolytus-of-rome",
+   "quote": "When I say 'another,' I do not mean two Gods. I mean it as light from light, or water from a spring, or a ray from the sun. For there is one power, which comes from the whole. The whole is the Father, and from him comes the power, the Word.",
+   "original": {
+    "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+    "lines": "23614-23626",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "hippolytus-of-rome",
+   "quote": "We are their successors. We share in the same grace, in the high priesthood and in the teaching, and we are counted guardians of the church. We do not let our eyes droop, and we do not keep the right word silent.",
+   "original": {
+    "file": "cic/texts/hippolytus_refutatio-omnium-haeresium-grc_wendland-gcs26-1916.txt",
+    "lines": "1348-1351",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "pontius-the-deacon",
+   "quote": "a willing exile.",
+   "original": {
+    "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+    "lines": "41015",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pontius-the-deacon",
+   "quote": "For he held his hand open and flat, like a sword blade, and copied the stroke of the usual execution. What he wanted understood, he showed as clearly as plain speech. I understood the sentence of martyrdom that was to come.",
+   "original": {
+    "file": "cic/texts/harnack_vita-cypriani-commentary-lat-deu_1913.txt",
+    "lines": "1309-1313",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pontius-the-deacon",
+   "quote": "I have decided to write down a few things, briefly. It is not that the life of so great a man is hidden from anyone, even among the pagans. It is so that this great and matchless example may be passed on to those after us too, into undying memory.",
+   "original": {
+    "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+    "lines": "40267-40270",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "pontius-the-deacon",
+   "quote": "Shall I grieve that I was not his companion? But his victory must be celebrated. Shall I celebrate the victory? But I grieve that I am not his companion. Yet I must confess it to you plainly, and you know it too: this was how I felt. I rejoice much, far too much, in his glory. Yet I grieve more that I remained behind.",
+   "original": {
+    "file": "cic/texts/cyprian_opera-spuria-vita-pontius-lat_hartel-csel3-pars3.txt",
+    "lines": "41405-41410",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings_SR1.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "anatolius-of-alexandria-and-laodicea",
+   "quote": "I advise sending out of the gates those we have too many of, who are of no use to us at all: old women, infants and old men.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "42736-42738",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "anatolius-of-alexandria-and-laodicea",
+   "quote": "like a father and a doctor",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "42760",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "anatolius-of-alexandria-and-laodicea",
+   "quote": "make no small mistake, and no careless one.",
+   "original": {
+    "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+    "lines": "42816-42817",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "minor"
+   }
+  },
+  {
+   "id": "anatolius-of-alexandria-and-laodicea",
+   "quote": "It is agreed that Anatolius was a most holy man, most learned and most worthy of praise.",
+   "original": {
+    "file": "cic/texts/bede_opera-historica-v1-historia-abbatum-lat_plummer1896.txt",
+    "lines": "21582",
+    "language": "Latin"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-26_batch-12/Second_Readings.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "methodius-of-olympus",
+   "quote": "I keep myself pure for you, Bridegroom. Holding a lit torch, I go to meet you.",
+   "original": {
+    "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml",
+    "lines": "34179-34180",
+    "language": "English"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/methodius-of-olympus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "methodius-of-olympus",
+   "quote": "the flesh, like a temple made new, may rise again from the same parts, once sin has withered and died. It will be immortal and unharmed, and sin will be wholly destroyed, from its foundations.",
+   "original": {
+    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+    "lines": "35490-35495",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/methodius-of-olympus/Final_Check.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "methodius-of-olympus",
+   "quote": "a learned man, who fought hard for the truth.",
+   "original": {
+    "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt",
+    "lines": "39240-39241",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/methodius-of-olympus/Final_Check.md",
+    "verdict": "same"
+   }
+  }
+ ]
+}

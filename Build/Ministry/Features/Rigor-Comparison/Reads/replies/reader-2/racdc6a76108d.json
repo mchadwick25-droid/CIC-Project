@@ -1,0 +1,85 @@
+{
+ "item_id": "racdc6a76108d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Leonides beheaded about 202 by Eusebius's report, Origen answering Celsus by name, and Dionysius's plague letter on brethren nursing the sick and dying of it all match the sources; the plague material is paraphrased, not quoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The plague letter is used with its rhetorical setting flagged ('a bishop praising his own people'), and Contra Celsum is used as the public answer it was."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The plural 'teachers' fathers were beheaded' generalizes from the single attested case of Leonides, and 'three centuries' of persecution stretches past what this world's record covers."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers no, and the rest gives the evidence for and against."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the stratum limit plainly: what the literate few wrote is not what ordinary believers did to stay safe."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member correcting a popular picture, with concrete scenes such as the plague nursing."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states what the record cannot answer (where they gathered, how ordinary believers stayed safe) without hedging the clear answer."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within ('our bishop Dionysius', 'our books')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for a myth-checking question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; Celsus is briefly identified as a critic."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'rebuilt age after age with much of the old shore now under the sea' describes the city's later archaeological fate, knowledge from after the world's years (the current record dropped this line from its earlier wording)."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives real, specific evidence from the world's own texts (Contra Celsum, Leonides, the plague letter) and reasons from it to the answer."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 16,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "the city itself has kept little, rebuilt age after age with much of the old shore now under the sea",
+   "source_words": "Little that we built, buried or carved has come down to show you. Our own writings describe souls and books far more than rooms and walls.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.limit.material-remains: the current statement omits the rebuilt-city and sunken-shore line, which survives only in the earlier wording and rests on modern archaeology ('continuous rebuilding; coastal subsidence'), knowledge after the Representative's years."
+  },
+  {
+   "answer_words": "teachers' fathers were beheaded",
+   "source_words": "He was beheaded, the family's property was seized",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.story.leonides-martyrdom (Eusebius HE VI.1-2) attests one such case, Leonides; the plural is taken from the project record alx.dw.empire and no pack passage supports it."
+  },
+  {
+   "answer_words": "Before Nicaea we lived through three centuries of on-and-off persecution",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "From project record alx.dw.empire only; the world's own horizon starts c. 150, and the known Alexandrian persecutions (Severus, Decius, Valerian, Diocletian) fall within about a century and a half of that."
+  }
+ ]
+}

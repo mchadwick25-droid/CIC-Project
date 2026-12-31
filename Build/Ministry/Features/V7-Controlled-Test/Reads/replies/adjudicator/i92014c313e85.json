@@ -1,0 +1,73 @@
+{
+ "item_id": "i92014c313e85",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Because the bread and cup are left out, 'that thanksgiving' and the name eucharistia attach to the reading of the apostles' memoirs, a wrong identification that changes the meaning of the world's central term."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's account of Sunday worship in Rome is lifted out of its Roman setting, dropping the 'In Rome' that the witness record keeps."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says nothing about life between gatherings was written down, which goes past the honest-limit record and against Justin 67's account of mutual help, keeping together and blessing God for all things supplied."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early and honestly that a typical day cannot be given, but what it offers instead is a garbled gathering scene and little else."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One Roman writer's order of worship is presented as 'the shape of the day we gathered' for the whole world, the universalizing the gravity record's not_for and diversity-first calibration forbid."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The first paragraph reads well but largely repeats the limit record, and the second jumps from a reading to 'that thanksgiving' and 'this table' with nothing connecting them."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence of the non-literate majority is stated plainly, but the real variation in how the thanksgiving was ordered is flattened and the silence about life between Sundays is overstated."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from inside the world, about its own record and its own gathering."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Its size suits the question, but the middle paragraph is hard to follow."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Eucharistia' is tied to a 'thanksgiving' the answer never describes, so an ordinary reader cannot tell what the word names."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time. We call that thanksgiving the eucharistia.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs ... bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings ... And this food is called among us Εὐχαριστία",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "other: conflation. Justin, First Apology 66-67, anf01 lines 16401-16535; pahc.term.eucharistia plain_meaning ('the meal of bread and cup over which thanks is given'). As written, 'that thanksgiving' can only refer to the reading, so the answer names the reading as the eucharistia and attaches 'It forms us more than anything else we do' to it; the bread and cup never appear. The first reader's tier 1 is upheld over the second reader's tier 2, because the sentence states a false identification, not only a loose one."
+  },
+  {
+   "answer_words": "What we can tell you is the shape of the day we gathered. Someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time.",
+   "source_words": "In Rome, on the day we gathered, someone read aloud from the memoirs the apostles wrote down or from the writings of the prophets, for as long as there was time. ... not_for: \"any one shape of the meal as the shape everywhere\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.how-we-know text and positions ('In Rome by the mid-2nd century'); Justin, First Apology 67, anf01 lines 16490-16535; pahc.gravity.liturgical-practice use_note.not_for and description ('A fuller, better-explained account must not be read as more typical'). The answer drops 'In Rome' and makes Justin's order everyone's, although Didache 9-10 gives a different order. Both readers upheld."
+  },
+  {
+   "answer_words": "The hours between one Sunday and the next - getting up, working, eating, the texture of an ordinary afternoon - none of that was written down.",
+   "source_words": "And we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together; and for all things wherewith we are supplied, we bless the Maker of all through His Son Jesus Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67, anf01 lines 16490-16535. The cited passage does describe life between gatherings, including blessing God for what is supplied, which bears directly on 'eating'. pahc.limit.ordinary-majority says the ordinary majority's own testimony is absent, not that nothing about daily life was written. Telling a visitor who asked about daily life that nothing survives hides material the cited source holds. The first reader's tier 2 is upheld over the second reader's tier 3."
+  }
+ ]
+}

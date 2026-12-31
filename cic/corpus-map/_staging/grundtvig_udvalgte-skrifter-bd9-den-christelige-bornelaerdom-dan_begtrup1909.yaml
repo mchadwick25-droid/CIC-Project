@@ -1,0 +1,17 @@
+source_file: grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909.txt
+assignments:
+- row_id: grundtvig_udvalgte-skrifter-bd9-den-christelige-bornelaerdom-dan_begtrup1909--grundtvig-udvalgte-skrifter-vol-ix-begtrup-1909-writings-of
+  work: 'Grundtvig, Udvalgte Skrifter vol. IX (Begtrup 1909): writings of 1844-1861'
+  author: grundtvig
+  locus: from file line 157 (Albert Thorvaldsen, 1844) to the end, Den christelige Børnelærdom (1855-61)
+    included; the contents with dates at file line 23144
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Grundtvig''s writings of 1844-61 with Begtrup''s introductions of 1909. Povel Dons (1843, file
+    lines 33-156) falls before the window and is outside this row. Placed under the Nordic shelf ruling
+    of the batch 7 follow-up: the only Nordic entry whose window (1844-1906) covers the date these words
+    were written; whether Kierkegaard and Grundtvig belong on it or on an entry of their own is the tree''s
+    question. Held ahead of S-123.'
+  language: dan

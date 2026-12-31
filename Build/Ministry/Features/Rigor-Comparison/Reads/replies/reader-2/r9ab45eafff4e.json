@@ -1,0 +1,85 @@
+{
+ "item_id": "r9ab45eafff4e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation or date is wrong, but the daughters' singing is stated as fact when the world's own record says it is told only outside its writings."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A reconstruction tied to pre-363 Nisibis is offered without that place and time, so it reads as the morning of the whole world."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the scene as 'put together from what we know', but 'What it keeps is the shape of a morning' claims the record preserves a shape it does not."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says plainly that breakfast and ordinary work were never written down, then answers about the vowed few rather than the visitor's ordinary neighbours."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Nisibene covenant practice is generalised without place, blurring one city's practice into the world's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the pre-dawn vigil and the return to ordinary streets."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silence about lay life is stated plainly, but the reported singing is flattened into settled fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the covenant, the vigil, the sung teaching and the one Gospel."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms like 'the vowed ones' and 'daughters of the covenant' are plain enough to follow in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the covenant's distinctive pattern but only in outline, with little of the teaching behind the vigil or the fast."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "The daughters of the covenant sing, and the hymn carries the teaching itself, held in the tune.",
+   "source_words": "Among them, so it is told outside our own writings, stands the choir of the daughters of the covenant.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.story.qyama-morning telling; syr.limit.f5-women-own-words divergence_note: 'This rating does not cover their singing in the churches. That rests only on later men's accounts.'"
+  },
+  {
+   "answer_words": "Before dawn the vowed men and women gather for the vigil.",
+   "source_words": "a claim that Nisibis practice describes all Syriac Christian communities",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning use_note not_for, and years 337-363: the reconstruction is of pre-363 Nisibis, but the reply drops the place and time."
+  },
+  {
+   "answer_words": "What it keeps is the shape of a morning for the vowed ones",
+   "source_words": "This is a reconstruction: no such specific morning is recorded anywhere",
+   "type": "other: overstates what the record preserves",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning absent_detail; formation_confidence Inferential-Thin. The reply later says the scene is 'put together', which softens but does not remove the claim."
+  }
+ ]
+}

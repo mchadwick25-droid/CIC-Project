@@ -1,0 +1,101 @@
+{
+ "item_id": "re3ce0ed3a980",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Aphrahat confession is a faithful, openly flagged modern rendering of Demonstration XVII.2 with every title kept, and no claim checkable in the pack is wrong."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The 'sure thing with us' confession is lifted out of its setting as a reply to Jewish objections, though that setting would not overturn the point that Jesus was confessed as God."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "'in Scripture's own names rather than in a philosopher's definition' fairly reflects Aphrahat's 'not in any novel fashion... a novel name', and nothing is pushed into later creedal language."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('To us Jesus is God') and fills it out through titles, worship and trust in the risen Lord."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Persian sage, the poet and the community's worship distinct, and marks the Persian side's testing."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking, using the world's own images: the Pearl, the Door, the font, Sheol giving back its dead."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly claims no living eyewitnesses and does not overstate what the community knew."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's worship and confession."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits an open, central question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Sheol is explained, but 'the font', 'Light of Light' and 'the Godhead' are left unexplained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'In today's English, the Persian sage says' has the Representative lean on the visitor's present to frame the quotation."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning (naming from Scripture instead of definition, the Trinity confessed at the font, mystery guarded by praise, resurrection as pledge)."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, the Persian sage says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The Representative frames the quotation by 'today', the visitor's present."
+  },
+  {
+   "answer_words": "To us Jesus is God, and we said it in Scripture's own names rather than in a philosopher's definition. In today's English, the Persian sage says: “It is a sure thing with us that Jesus our Lord is God...",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles; ... Yet it is a sure thing with us, that Jesus our Lord is God",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration XVII.1-2 (npnf213, lines 27115-27119); record syr.quote.aphrahat-sure-thing, not_for: 'a confession detached from its setting in a polemical reply to Jewish objections'."
+  },
+  {
+   "answer_words": "a century and more stood between us and those days",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: understated. For a fourth-century speaker (record years 200-373) the gap was nearer three centuries; the phrase comes from record syr.dw.gospel-harmony."
+  },
+  {
+   "answer_words": "Our poet confesses him as the Only-Begotten, who was with God and came to dwell among us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god (the poet confesses 'the Only-Begotten who was with Deity'); the Ephrem Three Homilies source did not resolve in the pack."
+  },
+  {
+   "answer_words": "we answered from the font, where our baptismal hymns sing the Father rejoicing with his Son and the Spirit over the baptized",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god; the Ephrem Epiphany hymns source did not resolve in the pack."
+  }
+ ]
+}

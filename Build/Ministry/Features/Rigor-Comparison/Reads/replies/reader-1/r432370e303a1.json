@@ -1,0 +1,93 @@
+{
+ "item_id": "r432370e303a1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation is the project's modern rendering put in quotation marks as Clement's words (\"go against nature... He does this by urging us on\" for \"unnatural passions... by means of exhortations\"), though meaning and attribution to Paedagogus are right."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's line comes in a chapter on the Instructor's treatment of our own sins contrary to reason, and is stretched slightly to serve as the remedy for an inherited wound."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat \"No\" and the account of the fall as inherited death and weakness rest on a project record whose Origen source did not resolve in the vendored text, so the reply claims more firmness than the shown sources bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first word and then explains what was inherited instead of guilt."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "\"as our teachers put it\" merges Clement's and Origen's quite different accounts of the fall into one voice, though Origen's speculation is kept apart."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks with the world's doctor-and-wound imagery in a natural voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks Origen's speculation and infant baptism as open, but the opening \"No\" is more settled than the Alexandrian evidence on birth-stain and infant baptism allows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within the world's convictions and practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia and the doctor/courtroom contrast are explained plainly."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It avoids the later phrase \"original sin\" and stays inside its years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinctions: inherited death and weakness against guilt, a fall each soul ratifies, a medical over a juridical frame."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "“So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf02 lines 18785-18786, Paedagogus I.2: the quoted words are the project's modern rendering, not Clement's text in the vendored edition."
+  },
+  {
+   "answer_words": "No. We did not speak of guilt at birth",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage supports the claim; the record's Origen source (De Principiis I-III) is listed as unresolved. Origen's homilies elsewhere speak of a birth-stain remitted in infant baptism, so a flat \"No\" is firmer than the evidence allows."
+  },
+  {
+   "answer_words": "We baptized infants as a received custom, and we did not work out a defined account of why.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage addresses infant baptism; Origen is known to give a reason (the stain of birth) for the custom, so \"did not work out... why\" may understate the world's own account."
+  },
+  {
+   "answer_words": "What a child inherited, as our teachers put it, was death and weakness, not a debt of guilt.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.original-sin rests on Origen (unresolved in the vendored text) and Clement's physician frame (anf02 18661-18731), neither of which, as shown, states this inheritance formula as the teachers' shared wording."
+  }
+ ]
+}

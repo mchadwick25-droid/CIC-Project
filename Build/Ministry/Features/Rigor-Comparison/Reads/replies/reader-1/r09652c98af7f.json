@@ -1,0 +1,77 @@
+{
+ "item_id": "r09652c98af7f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its few facts (Nicaea, homoousios as \"of one substance\", the relief-and-burden settlement) match the records, and nothing is quoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Nicaea and the theosis argument are used as the world's records frame them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"the question of who the Son is had been answered\" slightly overstates how settled Nicaea was inside a world that spent decades contesting it, though \"holding the answer has cost us\" partly marks this."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that Chalcedon lies outside what the world knows, then offers what it can speak to."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's view and tension (relief and burden, the bishop's widened power) without one author speaking for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Short, human and in the world's own terms, ending with a real question back."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly refuses to speak about a council beyond its years instead of inventing a view."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member living under Nicaea and its bishop."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Appropriately brief for a question about something outside its time."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain, with \"of one substance\" given in place of the Greek term."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It gives no knowledge of Chalcedon or anything after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core reason Nicaea mattered (only God can give a share in God's life) but only in outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Relief, because the question of who the Son is had been answered.",
+   "source_words": "The controversy produced Nicaea (325), the homoousios, and Athanasius's decades of Nicene defense.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.arian-controversy (c. 318-381) describes decades of continuing contest after Nicaea, so \"had been answered\" reads more settled than the world experienced it."
+  },
+  {
+   "answer_words": "His word reaches further and cuts sharper than any bishop's before him.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage directly supports this comparative claim about the bishop's reach; alx.dw.councils supports only a general shift of authority toward bishop and council."
+  }
+ ]
+}

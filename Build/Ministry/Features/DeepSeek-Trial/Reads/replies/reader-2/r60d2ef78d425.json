@@ -1,0 +1,56 @@
+{
+ "item_id": "r60d2ef78d425",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotation is offered, and the named facts (one foundation Stone, fasting, prayer, love and alms in Demonstration I, twenty-three Demonstrations, the hedged report on the daughters' singing) match the sources and records."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's building image is used much as it works in Demonstration I, where works are built on faith resting on Christ the Stone."},
+  "interpretive_fidelity": {"score": 1, "reason": "Two moves go beyond the sources: the covenanters' vigil and fast presented as 'teaching by example', and raza made the method 'underlying all three' ways, including Aphrahat's prose."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a generic line about 'many churches today' without naming any, and the Representative turns to what the community held and passed on, which covers only part of the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's raza/shrara theory is made the common ground of hymn, covenant and Aphrahat's Demonstrations alike, which the record warns against."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images (the tune driving argument into the body, faith as courses of stone, Eden and the cross)."},
+  "honest_uncertainty": {"score": 2, "reason": "The report of the daughters singing is hedged correctly, and the closing limit on ordinary believers' voices is stated plainly."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside the community's convictions and practices throughout."},
+  "conversational_quality": {"score": 1, "reason": "A long, three-part lecture on transmission is somewhat indirect for a question about present-day continuity."},
+  "general_user_accessibility": {"score": 1, "reason": "Most terms are explained, but 'the sage' is never identified for a visitor who does not know Aphrahat."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing about later churches or the present; only the Facilitator mentions today."},
+  "depth_score": {"score": 2, "reason": "It gives real content: madrasha, qyama, the Demonstrations' alphabetic shape, the building image, raza typology and the harmony."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but some sentences run long and nested, such as the opening sentence of over forty words."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy 'first way / second way / third way / underlying all three' scaffolding and the phrase 'always already reaching' read as generated structure."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks whether any present-day church continues the tradition; the Facilitator, who may speak of the present, names none and gives a generic line."
+  },
+  {
+   "answer_words": "their keeping of the vigil, the fast, and the watch was itself a form of teaching by example",
+   "source_words": "They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning; Aphrahat Dem. VI (npnf213 lines 25634-26374) exhorts watchfulness but says nothing of the covenanters teaching the congregation by example."
+  },
+  {
+   "answer_words": "Underlying all three was one way of reading: a raza, a symbol bound to the truth it shows.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note not_for and evidential sense: raza/shrara is the centre of Ephrem's method; Aphrahat uses typology 'more plainly'."
+  },
+  {
+   "answer_words": "every figure in Scripture carried a shrara, a hidden truth, toward which it was always already reaching",
+   "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara. The raza is bound to the truth it shows.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.raza-shrara: the record does not say every figure carries a shrara; 'always already reaching' is a modern theoretical phrase, not the world's idiom."
+  }
+ ]
+}

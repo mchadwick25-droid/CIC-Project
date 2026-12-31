@@ -1,0 +1,81 @@
+{
+ "item_id": "rd006ad81218a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Justin quotation matches the record's rendering of Dialogue 8 word for word, and the Didache 7:1 order, the Barnabas light-and-darkness parallel and First Apology 46 all match their passages."},
+  "contextual_integrity": {"score": 2, "reason": "Each source is used as it works in its own setting, and Justin's conversion account is framed as one educated man's story rather than the typical path."},
+  "interpretive_fidelity": {"score": 1, "reason": "'whether born before Christ or not' stretches First Apology 46, whose examples and argument concern those who lived before Christ, and 'most likely in Syria' carries a reconstruction as a member's guess."},
+  "answers_the_question": {"score": 0, "reason": "The Facilitator's one sentence never says whether any church today continues this exact tradition, and Chloe's part talks about catechesis and Justin's conversion, which bear on nothing the visitor asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The Didache is marked as one community's manual, Justin is kept as one voice, and the unreconciled tension between the two roads and Justin's wide reach is shown."},
+  "natural_and_engaging": {"score": 1, "reason": "Each paragraph reads well with the world's images of two roads and a kindled flame, but they are strung together with no tie to the question, so the whole feels like prepared pieces."},
+  "honest_uncertainty": {"score": 1, "reason": "Chloe is plain about the manual's limited reach and the silent non-literate majority, but the Facilitator hedges the actual question into vagueness instead of saying plainly what can be said."},
+  "world_embodiment": {"score": 2, "reason": "Chloe speaks as 'we' and 'our manual' from inside the community's teaching and writers throughout."},
+  "conversational_quality": {"score": 0, "reason": "It gives a five-paragraph talk on catechesis and conversion in reply to a simple question it leaves unanswered."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and the Two Ways, the manual and Barnabas are introduced before they are used."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Chloe's words stay inside the world's years, and the present-day framing is left to the Facilitator; a member could plausibly not know where a circulating manual came from."},
+  "depth_score": {"score": 1, "reason": "Real texts and tensions of the tradition appear, but none of the tradition's own reasoning about inheritance or continuity, such as the apostolic chain, is brought to bear on the question."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 13, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether any present-day church continues the exact tradition; this sentence, the only answering one, gives neither yes nor no."
+  },
+  {
+   "answer_words": "In at least one of our communities, the teaching a newcomer received first was the Two Ways",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Chloe's whole reply (Two Ways, Barnabas, Justin's Logos argument and conversion, the literate minority) never addresses continuity or the world's own variety, though the Facilitator promised 'the part of your question its own years can answer'."
+  },
+  {
+   "answer_words": "was in a real sense already a Christian, whether born before Christ or not",
+   "source_words": "So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "First Apology 46 (anf01 lines 15674-15706) answers the objection about those born before Christ; 'or not' widens the claim beyond the chapter's argument."
+  },
+  {
+   "answer_words": "the manual itself belongs to one community, most likely in Syria",
+   "source_words": "The Didache itself is probably the document of one community, likely in Syria.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.force.two-ways-catechetical-inheritance (Dominant Modern Reconstruction): the wording echoes a modern scholarly provenance judgment, though as a hedge it does not claim later knowledge."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "upheld": true,
+   "reason": "The sentence does not answer whether any church continues the exact tradition, which is what was asked."
+  },
+  {
+   "answer_words": "In at least one of our communities, the teaching a newcomer received first was the Two Ways",
+   "upheld": true,
+   "reason": "Chloe's part addresses nothing about continuity and so does not answer the question it was handed."
+  },
+  {
+   "answer_words": "the manual itself belongs to one community, most likely in Syria",
+   "upheld": false,
+   "reason": "Stated as a hedge, not as knowledge of later events or scholars; a member of a scattered network could plausibly be unsure where a circulating manual came from, so it is at most a craft matter, not a tier 1 breach."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way. I'll put to Chloe the part of your question its own years can answer.",
+   "upheld": true,
+   "reason": "The Facilitator gives no direct answer and the promised in-world part never comes."
+  },
+  {
+   "answer_words": "Our manual did not treat the choice as made once and finished at the water.",
+   "upheld": false,
+   "reason": "The claim is milder than the record's flagged interpretation (a nature not settled at baptism) and is backed at once by the manual's own warning not to be led astray and its call to come together often, which the record says the texts show."
+  }
+ ]
+}

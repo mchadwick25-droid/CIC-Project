@@ -1,0 +1,13 @@
+source_file: north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930.txt
+assignments:
+- row_id: north-carolina-historical-review_v7-no3-with-morgan-edwards-materials-baptists-north-carolina_paschal1930--paschal-ed-north-carolina-historical-review-7-3-with-morgan-edwards-materials-1930
+  work: 'Paschal (ed.), North Carolina Historical Review 7:3 with Morgan Edwards'' Materials (1930)'
+  author: north-carolina-historical-review
+  locus: whole file
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: Morgan Edwards' account of the Baptist churches and associations of North Carolina,
+    including Sandy Creek, in Paschal's edition within a whole issue. It sits on the nearest entry
+    because S-96 is not on the tree. OCR fair. Held for S-96.

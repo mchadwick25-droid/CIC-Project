@@ -1,0 +1,101 @@
+{
+ "item_id": "r2f4e5c0efebd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Origen passage is real and correctly attributed to the answer to Celsus (Contra Celsum II.56), but the words inside the quotation marks are a reworded rendering, not the text of the source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's argument from the disciples' courage is used as it works in Contra Celsum, as a reply to a hostile critic on the resurrection."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-part proof of the rule of faith (unbroken practice, agreement with other churches, match with apostolic writings) is presented as what 'we could show' without any source in the pack."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Theon names what rests on firmest ground and where the gaps are, but the Facilitator, who could speak to modern scholarship, declines, and no plain answer is given about what would or would not survive scrutiny."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates Origen's argument from Athanasius's, and the literate few from the rest of Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own image of the martyrs' contempt for death as the risen Christ's signature."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the gap between the apostles and the first witnesses, that this was trust in witnesses and not a court's proof, and that the wider Egyptian picture is open."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but phrases such as 'a gap our sources do not fill' and 'the question stays open' take the stance of a later evidence-weigher."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, with a full block quotation where a shorter answer to the scrutiny question would serve."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms like martys and the rule of faith are explained in plain words, and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'We can show that for those who could read. For the rest of Egypt, the question stays open' carries the project's own caution wording and a later historian's view of surviving evidence."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own arguments in its own texts: Origen's argument from the disciples' courage, Athanasius's argument from the martyrs, and the meaning of martys."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger. They would not have taught it with such courage if they had invented the resurrection of Jesus from the dead. And at the same time, they did not only prepare others to despise death. They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life,—a doctrine which they would not have taught with such courage had they invented the resurrection of Jesus from the dead; and who also, at the same time, not only prepared others to despise death, but were themselves the first to manifest their disregard for its terrors.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41600 (Contra Celsum II.56): the meaning is kept but the sentence is broken up and reworded ('gave themselves to', 'put human life in danger', 'show') while presented in quotation marks as Origen's words."
+  },
+  {
+   "answer_words": "We could show three things for it. Our practice ran unbroken as far back as our own memory reached, we agreed with the other churches we shared communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack gives this three-part argument as Alexandria's own; it is presented as the world's established defence without support."
+  },
+  {
+   "answer_words": "We can show that for those who could read. For the rest of Egypt, the question stays open.",
+   "source_words": "Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, cautions 1: Theon repeats the project's own evidential caution in nearly its own words, speaking as a later assessor of surviving sources."
+  },
+  {
+   "answer_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No record in the pack makes this claim; it frames the tradition by the gaps in surviving sources, a later historian's stance rather than the world's own."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Alexandrian Christianity, so Theon cannot report their views or weigh in on them.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator may speak of the present day but gives no account of how modern scholarship assesses these claims, leaving the question only partly answered."
+  }
+ ]
+}

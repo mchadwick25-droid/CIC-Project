@@ -1,0 +1,33 @@
+{
+ "item_id": "G115",
+ "reader": "R4",
+ "work": {
+  "title": "The Enchiridion (On Faith, Hope, and Love)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "The Benefit to the Souls of the Dead from the Sacraments and Alms of Their Living Friends.",
+ "text_before": "Chapter 109.—The State of the Soul During the Interval Between Death and the Resurrection. During the time, moreover, which intervenes between a man’s death and the final resurrection, the soul dwells in a hidden retreat, where it enjoys rest or suffers affliction just in proportion to the merit it has earned by the life which it led on earth.",
+ "passage": "Chapter 110.—The Benefit to the Souls of the Dead from the Sacraments and Alms of Their Living Friends. Nor can it be denied that the souls of the dead are benefited by the piety of their living friends, who offer the sacrifice of the Mediator, or give alms in the church on their behalf. But these services are of advantage only to those who during their lives have earned such merit, that services of this kind can help them. For there is a manner of life which is neither so good as not to require these services after death, nor so bad that such services are of no avail after death; there is, on the other hand, a kind of life so good as not to require them; and again, one so bad that when life is over they render no help. Therefore, it is in this life that all the merit or demerit is acquired, which can either relieve or aggravate a man’s sufferings after this life. No one, then, need hope that after he is dead he shall obtain merit with God which he has neglected to secure here. And accordingly it is plain that the services which the church celebrates for the dead are in no way opposed to the apostle’s words: “For we must all appear before the judgment-seat of Christ; that every one may receive the things done in his body, according to that he hath done, whether it be good or bad;” for the merit which renders such services as I speak of profitable to a man, is earned while he lives in the body. It is not to every one that these services are profitable. And why are they not profitable to all, except because of the different kinds of lives that men lead in the body? When, then, sacri fices either of the altar or of alms are offered on behalf of all the baptized dead, they are thank-offerings for the very good, they are propitiatory offerings for the not very bad, and in the case of the very bad, even though they do not assist the dead, they are a species of consolation to the living. And where they are profitable, their benefit consists either in obtaining a full remission of sins, or at least in making the condemnation more tolerable.",
+ "text_after": "Chapter 111.—After the Resurrection There Shall Be Two Distinct Kingdoms, One of Eternal Happiness, the Other of Eternal Misery. After the resurrection, however, when the final, universal judgment has been completed, there shall be two kingdoms, each with its own distinct boundaries, the one Christ’s, the other the devil’s; the one consisting of the good, the other of the bad,—both, however, consisting of angels and men. The former shall have no will, the latter no power, to sin, and neither shall have any power to choose death; but the former shall live truly and happily in eternal life, the latter shall drag a miserable existence in eternal death without the power of dying; for the life and the death shall both be without end. But among the former there shall be degrees of happiness, one being more pre-eminently happy than another; and among the latter there shall be degrees of",
+ "proposal": {
+  "speaker": "Pontius",
+  "setting": {
+   "said_by": "Pontius",
+   "occasion": "a handbook chapter on the soul between death and resurrection and on offerings for the dead",
+   "answers": "whether the dead benefit from the sacrifices and alms of living friends"
+  },
+  "claim": "The passage shows that Augustine says the living can help the dead only if the dead earned it, since all merit is gained in this life."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

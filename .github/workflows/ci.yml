@@ -1,0 +1,1375 @@
+name: CI
+
+# First automated check this project has ever had (2026-08-05 full-system
+# review, Engineering P1-3 step 1). Deliberately minimal: two checks that
+# are fast, hermetic, and need no secrets or models. A two-click regression
+# on atlas-v3.html (P0-3, fixed the same night this workflow was added)
+# would have been caught by neither check on its own - that gap is real and
+# is Wave 3's Playwright-in-CI item (P1-8), not this workflow's job.
+
+# Minutes cut, 2026-10-05. Origin: about 17,700 billed minutes in the first
+# five days of October (runs API, 510 runs; mean full run 17 minutes, up
+# from 6.5 in September as the suite grew). Three changes, nothing dropped
+# from pull requests: (1) no run on push to main - every merge re-ran the
+# thirteen jobs the pull request had already passed, 32% of October's
+# minutes; the push to live (the promotion) still runs everything; (2) a
+# timeout on every job, since none had one and a hung job bills six hours;
+# (3) the engine suite's long pytest steps run on every runner core with
+# pytest-xdist. Same day, second cut: the compiled packages are cached
+# across runs; M9's tests run in parallel; the M9 command-line check is
+# its own job so it no longer waits behind the tests.
+#
+# Job-count/draft-PR consolidation, 2026-09-23. Origin: real GitHub Actions
+# billing overage ($75 over the plan this cycle by 14:00Z), diagnosed via
+# the runs API against a real full run (main 9da9bec5): actual runner time
+# per full run is ~14 minutes, but ~20 minutes are BILLED, because GitHub
+# rounds every individual job up to a whole minute and this file split the
+# engine suite into 11 separate ~20-70-second jobs - each one pays a full
+# minute's overhead (checkout, python setup, pip install) it didn't need.
+# The 2026-09-10 concurrency group and per-job path filters (both still
+# above) already cut wasted RUNS; this cut is about jobs-per-run instead.
+#
+# Two changes, both preserving every existing check on every trigger it
+# already had - nothing dropped, nothing silently narrowed:
+#
+# 1. Eleven jobs that all shared the identical `engine == 'true'` gate
+#    (M1 selftest, prose primitives, canon v1, M3, M4, M5, provider seam,
+#    M8, M2 compiler checks, M6 census sync, engine/api tests) are folded
+#    into one `engine-tests` job, one checkout/setup instead of eleven.
+#    Verified job-by-job before merging: all eleven used that exact same
+#    single condition, not a superset, so nothing now runs on a trigger it
+#    didn't before. `engine.m2.cli restore` (needed by M3/M4/api-tests/M2
+#    compiler checks) now runs once instead of four times - safe because
+#    the compiler is deterministic (M2's own gate: "byte-identical" twice).
+#    M2 staleness and M9 confinement were deliberately NOT folded in here:
+#    both share a DIFFERENT, wider condition (`engine == 'true' || library
+#    == 'true'`) from the other eleven's `engine`-only gate. Merging them
+#    into `engine-tests` would have force-widened M1/prose/canon/etc. onto
+#    library-only commits they don't currently run on - a real coverage
+#    change, not just a cost one. They get their own merged job instead
+#    (`staleness-and-confinement`), so both keep their own original,
+#    narrower-than-`engine-tests` trigger exactly as it was.
+#
+# 2. Draft PRs (this project's own working pattern - see e.g. #435-#438,
+#    opened draft specifically to iterate without paying for full CI) now
+#    run only the cheap checks (Detect changed paths, Cited paths resolve,
+#    Validate census) while still draft. `engine-tests`, `docker-build`,
+#    and `frontend-tests` - the three genuinely expensive jobs - gain
+#    `&& (github.event_name != 'pull_request' || github.event.pull_request.
+#    draft == false)`: still unconditional on every push to live (a push has
+#    no `draft` field to check), gated to non-draft only on pull_request
+#    events. `ready_for_review` is added to this workflow's own
+#    `pull_request:` types so marking a PR ready actually fires the full
+#    run rather than silently waiting for the next push. `staleness-and-
+#    confinement`, `site-staleness-check`, and `no-embedded-world-data`
+#    are deliberately left un-gated by draft status - not asked for, and
+#    changing their trigger wasn't this change's brief.
+#
+# Renamed checks change what branch protection's required-checks list
+# needs to reference - the PR that carries this documents the exact
+# before/after names. This change does not touch branch-protection
+# settings itself, or repin-on-library-change.yml.
+
+on:
+  push:
+    branches: [live]
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+# Added 2026-09-10 alongside the path-filter and caching changes below, same
+# minutes-exhaustion root cause: without this, a PR pushed to twice in quick
+# succession runs both CI attempts to completion and pays for both, even
+# though only the second push's result ever matters for merge. Scoped to
+# workflow+ref so pushes to live (which do not share a PR) still each get
+# their own group and never cancel a sibling branch's run.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Per-job path filtering added 2026-09-10, replacing an earlier
+  # workflow-level paths-ignore from the same day. Origin: Mark's GitHub
+  # Actions minutes were fully exhausted 10 days into a 30-day billing
+  # cycle (3,000/3,000 used, real overage already billed). The first pass
+  # (paths-ignore on Ministry/**, **/reports/**, **.md) helped but had two
+  # real gaps: (1) it blanket-skipped ALL of Ministry/**, including
+  # validate-census's own dependency
+  # (tools/validate-census.mjs) -
+  # a change to the validator itself would have silently never run the
+  # job that exists to catch it; (2) it did nothing for cic-website/-only
+  # commits (e.g. support.html copy edits, same day) - none of the 13 jobs
+  # below read anything under cic-website/ except validate-census (one
+  # file: cic-website/data/world-census.json) and docker-build (which
+  # bundles cic-poc/frontend, a different tree entirely), so those commits
+  # still paid for the full suite for zero coverage.
+  #
+  # This replaces the blanket ignore with per-job filters scoped to what
+  # each job's own steps actually read (pip installs, pytest paths, the M2
+  # restore/staleness targets, the Docker COPY sources) - verified against
+  # every job's own steps and its explanatory comment below, not guessed.
+  # A commit touching real code still runs everything it should; only
+  # commits outside every filtered path (docs, decision logs, worksheet
+  # updates, cic-website copy that isn't the census file) skip the suite
+  # entirely now.
+  #
+  # Every filter below also matches .github/workflows/** - deliberately: a
+  # change to this file that touched only the workflow itself would
+  # otherwise satisfy none of the path categories below and skip every
+  # downstream job, which is wrong twice over. First, a workflow-file
+  # change is exactly the kind of change that most needs the suite it
+  # edits to actually run, to prove the edit didn't break anything.
+  # Second, main is branch-protected (discovered 2026-09-10, not set by
+  # this change) requiring "11 of 11" status checks before merge - a PR
+  # that could only ever produce skipped checks for its own file would be
+  # permanently unmergeable, which is worse than merely wasteful.
+  changes:
+    name: Detect changed paths
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # dorny/paths-filter@v3 calls the GitHub API's listFiles on pull_request
+    # events (not a local git diff), which needs pull-requests: read. An
+    # explicit permissions: block REPLACES the default token grant entirely,
+    # so contents: read (needed by actions/checkout below) must be restated
+    # here too, not just the new scope. Diagnosed 2026-09-10 against the
+    # identical failure this workflow's own earlier paths-filter attempt hit
+    # on PR #144 (commit d683c9ae): "Resource not accessible by integration"
+    # from this same API call, same missing scope.
+    permissions:
+      contents: read
+      pull-requests: read
+    outputs:
+      engine: ${{ steps.filter.outputs.engine }}
+      frontend: ${{ steps.filter.outputs.frontend }}
+      census: ${{ steps.filter.outputs.census }}
+      library: ${{ steps.filter.outputs.library }}
+      worldgates: ${{ steps.filter.outputs.worldgates }}
+      site: ${{ steps.filter.outputs.site }}
+      crossworld: ${{ steps.filter.outputs.crossworld }}
+      checkertests: ${{ steps.filter.outputs.checkertests }}
+      docker: ${{ steps.filter.outputs.docker }}
+      tree: ${{ steps.filter.outputs.tree }}
+      standard: ${{ steps.filter.outputs.standard }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - uses: dorny/paths-filter@v3
+        id: filter
+        with:
+          filters: |
+            engine:
+              - 'engine/**'
+              - 'records/**'
+              - 'packages/**'
+              - 'fixtures/**'
+              # engine/m1/cross_world.py reads the census (check_census_link); a
+              # census-only change reverted Donatism's card on 2026-09-12 and
+              # turned main's M1 selftest red without this job ever running.
+              - 'cic-website/data/world-census.json'
+              # engine/m6's check rebuilds the chooser's small data file from the
+              # census and the thumbnails, and fails when either has drifted.
+              - 'cic-website/data/chooser.json'
+              - 'cic-website/assets/portraits/thumb/**'
+              - '.github/workflows/**'
+            frontend:
+              - 'cic-poc/frontend/**'
+              - '.github/workflows/**'
+            census:
+              - 'cic-website/data/world-census.json'
+              - 'tools/validate-census.mjs'
+              - 'tools/tests/validate_census_outcome.test.mjs'
+              - 'tools/tests/validate_census_release.test.mjs'
+              - 'tools/tests/validate_census_secondary.test.mjs'
+              - 'tools/tests/validate_census_kind.test.mjs'
+              - 'tools/tests/validate_census_retired.test.mjs'
+              - 'tools/tests/validate_census_people.test.mjs'
+              - 'tools/tests/validate_census_online.test.mjs'
+              - 'tools/tests/validate_census_river_origins.test.mjs'
+              - 'tools/tests/validate_census_council.test.mjs'
+              - 'tools/tests/validate_census_story_text.test.mjs'
+              - 'tools/tests/validate_census_renderings.test.mjs'
+              - 'tools/tests/validate_census_quotation_originals.test.mjs'
+              - 'tools/tests/validate_census_card_layout.test.mjs'
+              - 'tools/tests/validate_census_brief_parts.test.mjs'
+              - 'tools/tests/validate_census_river_cards.test.mjs'
+              - 'tools/tests/validate_census_named_no_source.test.mjs'
+              - 'tools/quote_renderings.json'
+              - 'cic/texts/**'
+              - 'cft-website/index.html'
+              - 'engine/m6/**'
+              - '.github/workflows/**'
+            # Library Access Gate D3 SS6.3 (increment 5): a corpus-map or
+            # vendored-text-only change is neither `engine/**` nor
+            # `records/**` and would otherwise run no CI at all. Deliberately
+            # narrow (just the staleness-and-confinement job below, not the
+            # full engine-tests battery) - the 2026-09-10 minutes exhaustion
+            # is why this budget discipline exists.
+            library:
+              - 'cic/**'
+              - 'cic-website/data/world-census.json'
+              - 'cic-website/data/corpus-coverage.json'
+              - '.github/workflows/**'
+            # Everything a world's build gates read: its records, compiled
+            # packages, the engine that gates them, and its build documents.
+            # A draft PR that touches any of these still runs the world
+            # gates; a draft that touches none of them skips the heavy jobs.
+            worldgates:
+              - 'records/**'
+              - 'packages/**'
+              - 'engine/**'
+              - 'Build/worlds/**'
+              - '.github/workflows/**'
+            # Website V2 world_front design (approved to proceed
+            # 2026-09-19): the website compiler stage's own two jobs
+            # below (site-staleness-check, no-embedded-world-data) read
+            # cic-website/** directly, plus records/** and engine/**
+            # (the world_front record type and its compiler live there).
+            # Deliberately its own filter rather than folded into
+            # `engine` above: a cic-website/**-only change (e.g. a
+            # tradition-page copy edit) has no reason to run the
+            # engine-tests battery, the same budget discipline `library`
+            # above already exists for.
+            # The Church Family Tree writing standard is locked: a change needs a
+            # new Decision-Log entry with Mark's words (Mark, 2026-11-16).
+            standard:
+              - 'Build/Ministry/Features/Church-Family-Tree/Brief-Kit/**'
+              - 'Build/Ministry/Features/Church-Family-Tree/Engine/**'
+              - 'Build/Ministry/Features/Church-Family-Tree/Who-Profiles/bar/**'
+              - 'tools/check_standard_lock.py'
+              - 'tools/tests/test_check_standard_lock.py'
+              - 'tools/check_brief_variety.py'
+              - 'tools/tests/test_check_brief_variety.py'
+              - 'tools/list_second_readings.py'
+              - 'tools/tests/test_list_second_readings.py'
+              - 'tools/check_tree_overlap.py'
+              - 'tools/tests/test_check_tree_overlap.py'
+              - 'tools/list_story_status.py'
+              - 'tools/tests/test_list_story_status.py'
+              - '.github/workflows/**'
+            tree:
+              - 'cic-website/**'
+              - 'cft-website/**'
+              - 'cic-worker/**'
+              - 'tools/build_tree_site.mjs'
+              - 'tools/slim_map_data.mjs'
+              - 'tools/slim_map_fields.json'
+              - 'tools/tests/slim_map_data.test.mjs'
+              - 'Build/Ministry/Operations/Audits/2026-11-22_cft-phone-loading-audit/startup_fields.json'
+              - 'Build/tools/generate_tree_pages*'
+              - 'Build/tools/brief_player.js'
+              - 'Build/tools/tree_chrome/**'
+              - 'Build/Ministry/Features/Church-Family-Tree/Engine/checks/build_notes.py'
+              - 'Build/tools/tree_site_pages.json'
+              - 'wrangler.jsonc'
+              - 'wrangler.cft.jsonc'
+              - '.github/workflows/**'
+            site:
+              - 'cic-website/**'
+              - 'cft-website/**'
+              - 'records/**'
+              - 'engine/**'
+              - '.github/workflows/**'
+            # gen_needs_ruling.py's own test suite (Build/worlds/_cross-world/
+            # tests_gen_needs_ruling.py) previously ran nowhere in CI - a
+            # change to the generator or to its hand-maintained-tail
+            # preservation could regress without any check catching it.
+            # Also fires on a corpus-map change, since the generator's
+            # end-to-end test runs against the real cic/corpus-map/ data.
+            crossworld:
+              - 'Build/worlds/_cross-world/**'
+              - 'cic/corpus-map/**'
+              - '.github/workflows/**'
+            # tools/check_live_commentary.py's own test suite
+            # (tools/tests/test_check_live_commentary.py) previously ran
+            # nowhere in CI - the same gap crossworld above closed for
+            # gen_needs_ruling.py.
+            checkertests:
+              - 'tools/**'
+              - '.github/workflows/**'
+            # docker-build on pull_request runs only for changes that can
+            # break image assembly (the Dockerfile itself, the pinned
+            # requirement files it installs, the frontend it builds, the M2
+            # restore it runs). Every push to live still builds.
+            docker:
+              - 'engine/Dockerfile'
+              - '.dockerignore'
+              - 'engine/api/requirements.txt'
+              - 'engine/m1/requirements.txt'
+              - 'engine/m2/**'
+              - 'cic-poc/frontend/**'
+              - '.github/workflows/**'
+
+  # Two jobs were removed 2026-08-24: "Repository views current (all six
+  # worlds)" (cic-poc/backend) and "Frontend build (tsc + vite build)"
+  # (cic-poc/frontend). Not dead weight that crept in - they guarded the
+  # deployed prototype, and they were right to exist while it was the
+  # product. Mark's ruling that day: cic-poc is being retired along with the
+  # Anthropic Console API it calls, and the site is not in use, so no cutover
+  # window needs engineering.
+  #
+  # Nothing current lost coverage. The views job read cic-poc's OWN copy of
+  # the records (wrs/views/repository.py resolves records_root under
+  # cic-poc/backend/wrs/records/), not the records/ tree the engine compiles
+  # from - it checked the old system's data against itself. The frontend job
+  # built cic-poc's frontend.
+  #
+  # cic-poc itself is deliberately NOT deleted here. Its frontend is 48 files
+  # and the only participant-facing surface anywhere in this repository; the
+  # engine has none. That is worth salvaging on purpose rather than deleting
+  # and rediscovering the need. Retiring the directory belongs with the
+  # render.yaml repoint and the surface build, in one move, made by whoever
+  # builds the replacement.
+  validate-census:
+    needs: changes
+    if: needs.changes.outputs.census == 'true'
+    name: Validate world-census.json
+    runs-on: ubuntu-latest
+    # The census tests rerun the full quotation check against the held texts
+    # several times; with release 51 that alone runs past ten minutes.
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Stand in empty files for the excluded paths
+        run: |
+          git ls-files -z -- cic/texts cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Fetch the vendored texts the census and the search names quote
+        run: |
+          node -e 'const d=require("./cic-website/data/world-census.json");const s=new Set();const add=o=>{for(const q of o.quotationOriginals??[]){if(q.file)s.add(q.file);if(q.englishFile)s.add(q.englishFile);if(q.originalFile)s.add(q.originalFile)}for(const b of o.briefSources??[])if(b.file)s.add(b.file)};for(const e of d.edges??[])for(const x of e.sources??[])if(x.file)s.add(x.file);for(const m of d.movements??[]){for(const p of m.people??[])if(p.source?.file)s.add(p.source.file);for(const g of Object.values((m.card??m.council)?.sources??{}))for(const x of g)if(x.file)s.add(x.file);for(const o of [m,m.card,m.council,...(m.documentedStories??[])])if(o)add(o)}for(const e of d.eras??[])add(e);const fs=require("fs");const np="./cic-website/data/search-names.json";if(fs.existsSync(np)){const n=JSON.parse(fs.readFileSync(np,"utf8"));for(const r of (Array.isArray(n)?n:n.rows)??[])if(r.basis?.source==="library"&&r.basis.file)s.add(r.basis.file)}console.log([...s].join("\n"))' > "$RUNNER_TEMP/census-texts.txt"
+          # The clone is blob:none, so each `git show` of a missing blob would be its own round trip
+          # to GitHub (over 600 files, most of the job's time limit). Fetch all the blobs in one request first.
+          xargs -a "$RUNNER_TEMP/census-texts.txt" -d '\n' git ls-tree HEAD -- | awk '{print $3}' |
+            git -c fetch.negotiationAlgorithm=noop fetch --quiet origin --no-tags --no-write-fetch-head --recurse-submodules=no --filter=blob:none --stdin
+          while IFS= read -r f; do
+            [ -n "$f" ] && git show "HEAD:$f" > "$f"
+          done < "$RUNNER_TEMP/census-texts.txt"
+      - name: Published version to check permanence against
+        run: |
+          git fetch --quiet --depth=1 --filter=blob:none origin "${{ github.base_ref || 'main' }}"
+          git show "FETCH_HEAD:cic-website/data/world-census.json" > "$RUNNER_TEMP/census-base.json"
+      - run: node tools/validate-census.mjs --base "$RUNNER_TEMP/census-base.json" --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
+      - run: node --test tools/tests/validate_census_outcome.test.mjs tools/tests/validate_census_secondary.test.mjs tools/tests/validate_census_kind.test.mjs tools/tests/validate_census_retired.test.mjs tools/tests/validate_census_people.test.mjs tools/tests/validate_census_online.test.mjs tools/tests/validate_census_river_origins.test.mjs tools/tests/validate_census_council.test.mjs tools/tests/validate_census_story_text.test.mjs tools/tests/validate_census_renderings.test.mjs tools/tests/validate_census_quotation_originals.test.mjs tools/tests/validate_census_card_layout.test.mjs tools/tests/validate_census_brief_parts.test.mjs tools/tests/validate_census_river_cards.test.mjs tools/tests/validate_census_release.test.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml
+      - run: python -m engine.m6.cli atlas-check
+
+  # Added by the Repo Structure Cleanup thread (Build/Ministry/Operations/Standing/
+  # CiC_Repo_Structure_Tracking.md, 2026-09-14). Fails when a repo-relative path
+  # cited in a current Markdown document no longer resolves, or when a
+  # directory retired by the reorganization reappears (tools/retired_paths.txt)
+  # - a branch that merely adds a file under an old path merges without
+  # conflict and silently resurrects it. Pre-existing breaks are accepted in
+  # tools/check_paths_baseline.txt and burned down by their owning threads; a
+  # baseline entry that starts resolving is reported so it can be removed.
+  # Not gated on the `changes` filter on purpose: it reads only .md files,
+  # needs no dependencies, and costs seconds - and a docs-only commit is
+  # exactly the kind that breaks a path.
+  # The Church Family Tree site is assembled from cic-website/ and cft-website/
+  # by tools/build_tree_site.mjs; it fails when a copy differs from its source.
+  tree-site:
+    needs: changes
+    if: needs.changes.outputs.tree == 'true'
+    name: Tree site build (copies match their sources)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Stand in empty files for the excluded paths
+        run: |
+          git ls-files -z -- cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Restore the narration manifests the page generator reads
+        run: |
+          git show HEAD:cft-website/audio/tree/manifest.json > cft-website/audio/tree/manifest.json
+          git show HEAD:cft-website/audio/docstories/manifest.json > cft-website/audio/docstories/manifest.json
+          git show HEAD:cft-website/audio/worlds-tree/manifest.json > cft-website/audio/worlds-tree/manifest.json
+      - name: Tree pages match what the page generator writes
+        run: |
+          node Build/tools/generate_tree_pages.mjs > /dev/null
+          git diff --exit-code --stat -- cft-website/tree cft-website/sitemap.xml cft-website/robots.txt cic-website/sitemap.xml
+      - run: node tools/build_tree_site.mjs
+      - run: node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs tools/tests/slim_map_data.test.mjs
+
+  card-containment:
+    name: Curation cards, signpost notes and scholar text stay out of packages, voice and reading context
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Curation cards and signpost notes are build-time search aids for record
+      # builders, and signposting scholarship may point but never speak. This
+      # gate fails if any card is named by served code, or card, note or
+      # scholar text appears in a record, world document or package. Of the
+      # vendored texts it reads only the scholar files, added below.
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Add the signposting scholar files
+        run: git sparse-checkout add $(python tools/check_card_containment.py --scholar-files)
+      - run: python tools/check_card_containment.py
+
+  check-paths:
+    name: Cited paths resolve; retired paths absent
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      # The check reads Markdown and tests whether cited paths exist; it never
+      # reads the vendored texts or the audio (about 2.5 of the repository's
+      # 2.9 GB). Those two trees are left out of the working tree and stood in
+      # for by empty files, so every existence test answers as it does on a
+      # full checkout, and the runner downloads a seventh of the data.
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Stand in empty files for the excluded paths
+        run: |
+          git ls-files -z -- cic/texts cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python tools/check_paths.py --baseline tools/check_paths_baseline.txt
+
+  # The Church Family Tree logs merge with merge=union (.gitattributes), so
+  # two branches that append at once never conflict. This catches the one case
+  # the merge cannot: both took the same next entry number.
+  log-numbers:
+    name: Open-Gaps entry numbers are unique
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /tools/check_open_gaps_numbers.py
+            /Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python tools/check_open_gaps_numbers.py
+
+  # Commentary in a live or canonical surface (CLAUDE.md, "Keep the
+  # live/canonical surfaces clean"). On a pull request the check is blocking
+  # and scoped to the files the PR adds or edits: a PR that edits a live file
+  # also removes the commentary already in it (REWRITE and ROUTE lines fail;
+  # KEEP and PROTECTED never do). Files the PR does not touch are not
+  # scanned. On a push the whole tree is scanned and reported only.
+  live-commentary:
+    name: Live-surface commentary (files this PR edits)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    continue-on-error: true
+    steps:
+      # On a pull request the check reads the checker itself, the one engine
+      # module it imports, and the files the PR edits. The history is fetched
+      # in full (the merge-base needs it) without file contents, and only
+      # those files are written out, so the runner downloads megabytes
+      # instead of the 2.9 GB tree. A push scans the whole tree, so it checks
+      # out everything.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: ${{ github.event_name == 'pull_request' && 'blob:none' || '' }}
+          sparse-checkout: ${{ github.event_name == 'pull_request' && '/tools/' || '' }}
+          sparse-checkout-cone-mode: false
+      - name: Write out the files this PR edits
+        if: github.event_name == 'pull_request'
+        run: |
+          base="$(git merge-base "origin/${{ github.base_ref }}" HEAD)"
+          { printf '/engine/__init__.py\n/engine/m1/\n'
+            git diff --name-only --diff-filter=AM "$base" HEAD | sed 's/[][*?\\]/\\&/g; s|^|/|'
+          } | git sparse-checkout add --stdin
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Add the files the scan reads beyond the edited ones
+        if: github.event_name == 'pull_request'
+        run: python tools/check_live_commentary.py --sparse-paths | git sparse-checkout add --stdin
+      - if: github.event_name == 'pull_request'
+        run: python tools/check_live_commentary.py --base "origin/${{ github.base_ref }}" --enforce
+      - if: github.event_name != 'pull_request'
+        run: python tools/check_live_commentary.py
+
+  # Everything the project writes in modern English uses American spelling
+  # (Answering-From-Sources Decision-Log 77); quotations from editions, quoted
+  # titles and proper names keep their own. The check reads only the files the
+  # PR edits, in the trees tools/check_spelling.py has moved into ENFORCED once
+  # their fleet pass landed; elsewhere it reports and never fails.
+  spelling:
+    name: American spelling (files this PR edits)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: /tools/
+          sparse-checkout-cone-mode: false
+      - name: Write out the files this PR edits
+        run: |
+          base="$(git merge-base "origin/${{ github.base_ref }}" HEAD)"
+          { printf '/engine/__init__.py\n/engine/m1/__init__.py\n/engine/m1/spelling_table.py\n'
+            git diff --name-only --diff-filter=AM "$base" HEAD | sed 's/[][*?\\]/\\&/g; s|^|/|'
+          } | git sparse-checkout add --stdin
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml
+      - run: python tools/check_spelling.py --base "origin/${{ github.base_ref }}" --enforce
+
+  # Who and council profile briefs a PR adds or edits are graded: grade 10.0
+  # at most on the full text, reading ease 60 or above with proper names left
+  # out (Brief-Kit/Kit.md, Part 1). A brief the PR does
+  # not touch, or only moves, is not read, so the briefs written before the
+  # check do not fail a PR that leaves their words alone.
+  # A PR that changes the Church Family Tree writing standard (Brief-Kit/,
+  # Who-Profiles/bar/) fails
+  # unless it adds a Decision-Log entry that names Mark and quotes him.
+  standard-lock:
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.standard == 'true'
+    name: Writing standard lock (Mark's words in the Decision-Log)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /tools/
+            /Build/Ministry/Operations/Audits/2026-11-17_varied-batch*/*/*.r50.brief.txt
+            /Build/Ministry/Operations/Audits/2026-11-17_batch-3/*/*.brief.txt
+            /Build/Ministry/Operations/Audits/2026-11-17_batch-3/*/*.card.json
+            /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/
+            /Build/Ministry/Features/Church-Family-Tree/Brief-Kit/kinds/
+            /Build/Ministry/Features/Church-Family-Tree/Engine/
+            /Build/tools/tree_chrome/
+            /engine/__init__.py
+            /engine/m1/__init__.py
+            /engine/m1/fk.py
+            /engine/m1/profile_readability.py
+            /Build/Ministry/Operations/Audits/2026-11-28_one-rulebook/calibration/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pytest
+      - run: python -m pytest tools/tests/test_check_standard_lock.py tools/tests/test_check_brief_variety.py tools/tests/test_list_second_readings.py tools/tests/test_check_tree_overlap.py tools/tests/test_list_story_status.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_grade_whole.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_merge.py Build/Ministry/Features/Church-Family-Tree/Brief-Kit/checks/test_build_set.py Build/Ministry/Features/Church-Family-Tree/Engine/checks/test_checks.py -q
+      - run: python Build/Ministry/Features/Church-Family-Tree/Engine/checks/check_rulings.py
+      - run: python tools/check_standard_lock.py --base "origin/${{ github.base_ref }}"
+
+  # The tradition engine is locked (Engine/Lock.md, Mark 2026-12-07). Every
+  # locked page and script must match its fingerprint, a changed one must name
+  # a ruling new in Rulings.md, and the scripts must judge the two standard
+  # briefs exactly as when locked. Only the Library files those briefs cite are
+  # fetched (Engine/checks/replay/sources.txt).
+  engine-lock:
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.standard == 'true'
+    name: Tradition engine lock (Lock.md and the replay)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /Build/Ministry/Features/Church-Family-Tree/Engine/
+            /engine/__init__.py
+            /engine/m1/__init__.py
+            /engine/m1/fk.py
+            /engine/m1/profile_readability.py
+          sparse-checkout-cone-mode: false
+      - run: git sparse-checkout add $(sed 's|^|/|' Build/Ministry/Features/Church-Family-Tree/Engine/checks/replay/sources.txt)
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - working-directory: Build/Ministry/Features/Church-Family-Tree/Engine
+        run: python checks/check_lock.py --base "origin/${{ github.base_ref }}"
+      - working-directory: Build/Ministry/Features/Church-Family-Tree/Engine
+        run: python checks/replay.py
+
+  profile-readability:
+    name: Profile readability (briefs this PR edits)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /engine/__init__.py
+            /engine/m1/__init__.py
+            /engine/m1/fk.py
+            /engine/m1/profile_readability.py
+            /cic-website/data/world-census.json
+            /tools/narrated_readability_baseline.txt
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m engine.m1.profile_readability --census
+      - name: Write out the profile briefs this PR edits
+        run: |
+          briefs="$(python -m engine.m1.profile_readability --base "origin/${{ github.base_ref }}" --list)"
+          if [ -n "$briefs" ]; then
+            printf '%s\n' "$briefs" | sed 's/[][*?\\]/\\&/g; s|^|/|' | git sparse-checkout add --stdin
+          fi
+      - run: python -m engine.m1.profile_readability --base "origin/${{ github.base_ref }}"
+
+  # A PR that touches a world's records or its build documents runs that
+  # world's after-edit gates: required record types and the site JSON with no
+  # waiver for them on a new world, readability and the voice-craft budget on
+  # every new or edited public-facing field. Runs on draft PRs too.
+  world-gates:
+    needs: changes
+    if: github.event_name == 'pull_request' && needs.changes.outputs.worldgates == 'true'
+    name: World gates (records, regate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Tree hash of cic/texts
+        id: texts
+        run: echo "tree=$(git rev-parse HEAD:cic/texts)" >> "$GITHUB_OUTPUT"
+      - name: Restore cic/texts from the cache
+        id: textscache
+        uses: actions/cache/restore@v4
+        with:
+          path: cic/texts
+          key: texts-${{ steps.texts.outputs.tree }}
+      - name: Write out cic/texts when the cache has no copy
+        if: steps.textscache.outputs.cache-hit != 'true'
+        run: git sparse-checkout add /cic/texts/
+      - name: Stand in empty files for the excluded audio
+        run: |
+          git ls-files -z -- cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: engine/m1/requirements.txt
+      - run: pip install -r engine/m1/requirements.txt
+      - name: Gate every world this PR changes
+        run: |
+          base="origin/${{ github.base_ref }}"
+          merge_base="$(git merge-base "$base" HEAD)"
+          codes="$(git diff --name-only "$merge_base" HEAD -- records \
+            | awk -F/ 'NF > 2 && $2 != "worlds" {print $2}' | sort -u)"
+          status=0
+          for code in $codes; do
+            [ -d "records/$code" ] || continue
+            echo "== $code"
+            python -m engine.m10.cli records "$code" || status=1
+            python -m engine.m10.cli regate "$code" --base "$base" || status=1
+          done
+          exit $status
+
+  # The Library's own validators: the corpus map merge, the passage index,
+  # the works and author registries, the vendored-text registry, and the
+  # corpus test scripts. The tests_corpus_*.py scripts run their checks at
+  # import and exit non-zero on failure, so they are invoked directly.
+  library-validators:
+    needs: changes
+    if: needs.changes.outputs.library == 'true' || needs.changes.outputs.engine == 'true'
+    name: Library validators
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Tree hash of cic/texts
+        id: texts
+        run: echo "tree=$(git rev-parse HEAD:cic/texts)" >> "$GITHUB_OUTPUT"
+      - name: Restore cic/texts from the cache
+        id: textscache
+        uses: actions/cache/restore@v4
+        with:
+          path: cic/texts
+          key: texts-${{ steps.texts.outputs.tree }}
+      - name: Write out cic/texts when the cache has no copy
+        if: steps.textscache.outputs.cache-hit != 'true'
+        run: git sparse-checkout add /cic/texts/
+      - name: Stand in empty files for the excluded audio
+        run: |
+          git ls-files -z -- cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: engine/m1/requirements.txt
+      - run: pip install -r engine/m1/requirements.txt
+      - run: python cic/engine/corpus_map_merge.py --check
+      - run: python cic/engine/corpus_index.py --build
+      - run: python cic/engine/works_registry.py --check
+      - run: python cic/engine/author_ids.py --check
+      - run: python cic/engine/texts_registry.py --check
+      - run: python cic/engine/renderings.py --check
+      # cic-website/data/corpus-coverage.json is generated from the census, the
+      # corpus map and the vendored texts; it fails when the committed copy
+      # differs from what the generator writes now.
+      - name: Atlas coverage feed matches its generator
+        run: |
+          python cic/engine/corpus_coverage.py
+          git diff --exit-code -- cic-website/data/corpus-coverage.json
+      - run: python cic/engine/tests_corpus_index.py --reuse-index
+      - run: python cic/engine/tests_corpus_structure.py
+      - run: python cic/engine/tests_passage_index.py
+      - run: python cic/engine/tests_corpus_map.py
+      - run: python cic/engine/tests_shelf_leads.py
+      - run: python cic/engine/tests_source_usage.py
+      - run: python cic/engine/tests_texts_registry.py
+      - run: pip install numpy
+      - run: python -m pytest cic/engine/passage_finding/tests -q
+
+  # Merged 2026-09-23 (see the top-of-file comment): eleven jobs that all
+  # shared the identical `engine == 'true'` gate, folded into one
+  # checkout/setup instead of eleven. Each sub-suite's own steps are
+  # unchanged and kept in their original relative order; `engine.m2.cli
+  # restore` runs once at the top instead of once per sub-job that needed
+  # it (M3, M4, M2 compiler checks, engine/api tests) - safe since the
+  # compiler is deterministic (M2's own gate: byte-identical twice). Draft
+  # PRs run it only when they touch records, packages, engine or world build
+  # documents (`worldgates`); unconditional on push.
+  engine-tests:
+    needs: changes
+    if: needs.changes.outputs.engine == 'true' && (github.event_name != 'pull_request' || github.event.pull_request.draft == false || needs.changes.outputs.worldgates == 'true')
+    name: Engine test suite (M1-M6, M8, provider, canon, prose, api)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+            /cic-website/audio/cards/
+          sparse-checkout-cone-mode: false
+      - name: Tree hash of cic/texts
+        id: texts
+        run: echo "tree=$(git rev-parse HEAD:cic/texts)" >> "$GITHUB_OUTPUT"
+      - name: Restore cic/texts from the cache
+        id: textscache
+        uses: actions/cache/restore@v4
+        with:
+          path: cic/texts
+          key: texts-${{ steps.texts.outputs.tree }}
+      - name: Write out cic/texts when the cache has no copy
+        if: steps.textscache.outputs.cache-hit != 'true'
+        run: git sparse-checkout add /cic/texts/
+      - name: Stand in empty files for the excluded audio
+        run: |
+          git ls-files -z -- cic-website/audio cft-website/audio ':!cic-website/audio/cards' | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            engine/m1/requirements.txt
+            engine/m4/requirements.txt
+            engine/provider/requirements.txt
+            engine/m8/requirements.txt
+            engine/api/requirements.txt
+      # Every sub-suite's own requirements, installed once each (all use
+      # >= minimum pins with no conflicting upper bounds - checked before
+      # merging). m1's first: the compiler restore below needs its
+      # jsonschema dependency.
+      - run: pip install -r engine/m1/requirements.txt
+      - run: pip install -r engine/m4/requirements.txt
+      - run: pip install -r engine/provider/requirements.txt
+      - run: pip install -r engine/m8/requirements.txt
+      - run: pip install -r engine/api/requirements.txt
+      - run: pip install pytest-xdist
+      # The compiled packages are a deterministic function of the records,
+      # the pins and the compiler (M2's own gate: byte-identical twice), so
+      # a run whose inputs match a cached set skips the restore (about
+      # three minutes a run; 2026-10-05).
+      - uses: actions/cache@v4
+        id: packages-cache
+        with:
+          path: |
+            packages/*/*/compiled
+            packages/*/*/records
+            packages/*/*/validation
+          key: compiled-packages-v2-${{ hashFiles('records/**', 'packages/**/manifest.json', 'engine/m2/**', 'engine/m1/**', 'fixtures/**') }}
+      # Compiled packages are derived and not in git (see .gitignore);
+      # rebuild the pinned ones from records once, up front - M3, M4, M2
+      # compiler checks, and engine/api tests below all read package bytes
+      # and previously each ran this same deterministic step separately.
+      - if: steps.packages-cache.outputs.cache-hit != 'true'
+        run: python -m engine.m2.cli restore
+
+      # M1 gate battery selftest (fixture world). Added stage 1 of the
+      # redesign build (Build-Blueprint.md, branch build/phase-1). The
+      # stage-1 gate is exactly this: the gate battery passes the clean
+      # fixture world and fails every seeded-defect fixture in
+      # fixtures/seeded_defects.yaml, with an inertness check that a gate
+      # which never fires anywhere is itself a reported failure. Hermetic
+      # on purpose (no textstat/nltk network fetch - see engine/m1/fk.py).
+      - run: python -m pytest engine/m1/tests -q -n auto
+
+      # Prose primitives (shared measurement). engine/prose.py sits under
+      # five production modules - the cell keyword corpus, compile-time
+      # demonstration tagging, Stage A/B retrieval scoring, and every
+      # per-sentence grounding verdict - and until now had no test of its
+      # own; it was exercised only sideways through M4's net tests, which
+      # check policy rather than the measurement underneath it. One test
+      # loads all six worlds to hold the no-abbreviation-in-prose-fields
+      # invariant.
+      - run: python -m pytest engine/tests -q
+
+      # Canon v1 + sealed probe isolation. Added stage 3 (Canon v1 as
+      # records + sealed held-out admission paraphrases). The stage-3
+      # gate: every cell has sealed probes before any world answers it
+      # (28/28) - and the sealed plaintext stays isolated from every
+      # world-build code path, enforced here rather than trusted.
+      - run: python -m pytest engine/canon/tests -q
+      - run: python -m engine.canon.check_seal_isolation
+
+      # M3 admission harness (mock, fixture world). Added stage 4 (M3
+      # admission harness, Artifact-2 SS1's validation/admission/). The
+      # stage-4 gate: catches a seeded register defect and a seeded
+      # fabrication on the fixture world - the two M3-layer entries in
+      # fixtures/seeded_defects.yaml that engine/m1/selftest.py
+      # deliberately left "deferred-to-stage-4". Runs on
+      # FixtureRecordAnswerer (a deterministic, no-model stand-in) - no
+      # live model call, no cost.
+      - run: python -m pytest engine/m3/tests -q -n auto
+      # Reports which admitted worlds lack a live admission report on the
+      # pinned package under the current voice shape. It never fails the
+      # suite and is not a requirement for a promotion to live.
+      - run: python -m engine.m3.admission_conform
+      # Gold-set tools for "Answering from the Sources" stage 1: the
+      # labeller's verbatim-evidence check, the seeded-defect rules, the
+      # catch-rate count, the split and seal, and the rule that only the
+      # trial reads the held-out half. No model call.
+      - run: python -m pytest Sandbox/Answering-From-Sources/goldset/tests -q
+
+      # M4 event log, projection, entrance seal, resume, turn loop.
+      # Started stage 5 non-model half (Artifact-3's event log/store,
+      # session projection, session codes, entrance seal). Grew to cover
+      # the turn loop (world_loader, generation, grounding,
+      # crisis_resources, turn) once the live-model half of stage 5
+      # started - hermetic (a fake client, or no client at all) even
+      # though the modules under test make real Bedrock calls when
+      # actually run; the real calls themselves are by-hand evidence
+      # runs, never CI.
+      - run: python -m pytest engine/m4/tests -q -n auto
+      # The engine shape segment: one segment for every world, pinned by
+      # SHAPE_HASH; it refuses to load when the hash and the segment disagree.
+      - run: python -m pytest engine/shape/tests -q -n auto
+
+      # M5 Facilitator gate routing + failure semantics. Added stage 5
+      # (partial). The Facilitator gate's deterministic routing merge and
+      # failure/fail-open semantics (Artifact-4 SS3-4) are pure code over
+      # already-classified safety/reader outputs - testable without a
+      # live model call.
+      - run: python -m pytest engine/m5/tests -q
+
+      # Provider seam unit tests (mocked, no live AWS call). Added stage 5
+      # (the model-provider seam, spec principle 16c). CI runs ONLY the
+      # mocked unit tests (model-id resolution, usage normalization) -
+      # never engine/provider/preflight.py, which makes a real, billed
+      # Bedrock call and needs real credentials CI doesn't have.
+      - run: python -m pytest engine/provider/tests -q
+
+      # M8 cost & observability unit tests (mocked, no live AWS call).
+      # Added stage 6 (M8: usage attribution, parity, cost unit). CI runs
+      # only the hermetic unit tests - never a live Bedrock call.
+      - run: python -m pytest engine/m8/tests -q
+
+      # Go Deeper meter and claim stores (standard library only; imports
+      # nothing from the conversation engine).
+      - run: python -m pytest engine/deeper/tests -q
+      - run: python -m pytest engine/accounts/tests -q
+      # The guard that keeps the Go Deeper proofs from being dropped must itself exist.
+      - run: python -m pytest "engine/api/tests/test_deeper_proofs.py::test_every_named_proof_exists_and_none_is_skipped_or_expected_to_fail" -q
+
+      # M7 audit and per-turn readability; M10 build gates.
+      - run: python -m pytest engine/m7 -q -n auto
+      - run: python -m pytest engine/m10 -q -n auto
+
+      # M2 compiler checks (determinism, stub loader). Added stage 2 (M2
+      # compiler, Artifact-2). Covers two of the stage-2 gate's three legs
+      # directly: "determinism twice (byte-identical)" and "manifest hash
+      # verified by a stub loader". The third leg - staleness - needs a
+      # real committed package to recompile against; see
+      # staleness-and-confinement below.
+      - run: python -m pytest engine/m2/tests -q -n auto
+
+      # M6 census sync check (Atlas connection). The Atlas connection
+      # (Build-Blueprint.md row 8): world-census.json's registry-derivable
+      # fields must be generated from records/worlds.yaml, never
+      # hand-synced. Fails if the committed census has drifted from what
+      # engine.m6.census_sync would produce - run `python -m engine.m6.cli
+      # sync` locally and commit the result to fix.
+      - run: python -m pytest engine/m6/tests -q
+      - run: python -m engine.m6.cli check
+
+      # engine/api tests (mocked Bedrock, fixture world). A fake Bedrock
+      # client + the real committed fixture-world package, never a live
+      # AWS call.
+      - run: python -m pytest engine/api/tests -q -n auto
+      # The same suite again with Go Deeper mounted on every test app.
+      - run: CIC_TEST_DEEPER=1 python -m pytest engine/api/tests -q -n auto
+
+  # M2 staleness and M9 confinement, merged 2026-09-23 (see top-of-file
+  # comment). Deliberately kept separate from engine-tests above: both
+  # share the WIDER `engine == 'true' || library == 'true'` condition (not
+  # `engine`-only), so folding them into engine-tests would have
+  # force-widened M1/prose/canon/etc. onto library-only commits they don't
+  # currently run on. Draft PRs run it under the same `worldgates` rule as
+  # engine-tests; unconditional on push.
+  staleness-and-confinement:
+    needs: changes
+    if: (needs.changes.outputs.engine == 'true' || needs.changes.outputs.library == 'true' || needs.changes.outputs.worldgates == 'true') && (github.event_name != 'pull_request' || github.event.pull_request.draft == false || needs.changes.outputs.worldgates == 'true')
+    name: M2 staleness + M9 confinement
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Tree hash of cic/texts
+        id: texts
+        run: echo "tree=$(git rev-parse HEAD:cic/texts)" >> "$GITHUB_OUTPUT"
+      - name: Restore cic/texts from the cache
+        id: textscache
+        uses: actions/cache/restore@v4
+        with:
+          path: cic/texts
+          key: texts-${{ steps.texts.outputs.tree }}
+      - name: Write out cic/texts when the cache has no copy
+        if: steps.textscache.outputs.cache-hit != 'true'
+        run: git sparse-checkout add /cic/texts/
+      - name: Stand in empty files for the excluded audio
+        run: |
+          git ls-files -z -- cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: engine/m1/requirements.txt
+      - run: pip install -r engine/m1/requirements.txt
+
+      # M2 staleness sweep (built/admitted/open worlds). The third
+      # stage-2 gate leg: recompile every built/admitted/open world from
+      # its stored records_commit and check it still produces the package
+      # worlds.yaml is pinned to. Needs NO restore step: it compares
+      # against each package's committed manifest.json, not against
+      # stored bytes. Only fires real work once a world is actually built
+      # (packages/fix/** committed, records/worlds.yaml fix.state=built) -
+      # until then this job passes trivially by finding zero checkable
+      # worlds, which is exactly the "0% fire rate read as health"
+      # landmine (Build-Blueprint.md SS6) if nobody ever notices.
+      # engine/m2/reports/staleness-report.json is the committed evidence
+      # that it found a real world to check, not zero.
+      - run: python -m engine.m2.cli staleness-check
+
+      # M9 confinement (compiled shelf; M1+M9 findings vs waivers).
+      # Library Access Gate D3 (Build/Ministry/Features/Library-Access-Gate/
+      # D3-Converged-Design.md) increment 4 (Q3), blocking: pytest covers
+      # the confinement battery's own tests, the M9 selftest (mirrors
+      # engine/m1/selftest.py's own contract) and enforce.py's
+      # waiver-hygiene tests; `engine.m9.cli check` then runs both gate
+      # batteries against every built/admitted/open world on disk and
+      # fails the run on any un-waived finding, stale or expired waiver,
+      # or waiver naming a world grandfathering has closed to (SS4.2).
+      # ACCEPTED_OPEN in engine/m9/enforce.py is the waiver list Mark
+      # reads before merge. The `library` path-filter group (increment 5,
+      # SS6.3) runs this whole job via the wider condition above - a
+      # corpus-map or vendored-text-only change is neither `engine/**` nor
+      # `records/**` and would otherwise run no CI at all.
+      # Two of M9's tests each run the whole fleet gate (about four minutes
+      # apiece, 2026-10-05); on two cores they run side by side. The
+      # command-line check moved to its own job below, same trigger.
+      - run: pip install pytest-xdist
+      - run: python -m pytest engine/m9/tests -q -n auto
+
+  # The M9 command-line check is the same fleet pass a third time (about
+  # four minutes). It ran at the end of the job above, after the tests;
+  # as its own job it runs on its own runner at the same time. Same
+  # trigger as the job above. Branch protection must list this check by
+  # name for it to block a merge; adding it there is a dashboard step.
+  m9-check:
+    needs: changes
+    if: (needs.changes.outputs.engine == 'true' || needs.changes.outputs.library == 'true' || needs.changes.outputs.worldgates == 'true') && (github.event_name != 'pull_request' || github.event.pull_request.draft == false || needs.changes.outputs.worldgates == 'true')
+    name: M9 confinement check (fleet gate)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Tree hash of cic/texts
+        id: texts
+        run: echo "tree=$(git rev-parse HEAD:cic/texts)" >> "$GITHUB_OUTPUT"
+      - name: Restore cic/texts from the cache
+        id: textscache
+        uses: actions/cache/restore@v4
+        with:
+          path: cic/texts
+          key: texts-${{ steps.texts.outputs.tree }}
+      - name: Write out cic/texts when the cache has no copy
+        if: steps.textscache.outputs.cache-hit != 'true'
+        run: git sparse-checkout add /cic/texts/
+      - name: Stand in empty files for the excluded audio
+        run: |
+          git ls-files -z -- cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: engine/m1/requirements.txt
+      - run: pip install -r engine/m1/requirements.txt
+      - run: python -m engine.m9.cli check
+
+  # gen_needs_ruling.py generates Build/worlds/_cross-world/NEEDS-RULING.md from
+  # cic/corpus-map/; its hand-maintained-tail preservation (everything below
+  # HAND_MAINTAINED_MARKER survives a regeneration verbatim, and a run
+  # refuses to write if an existing file has lost the marker) is proven by
+  # Build/worlds/_cross-world/tests_gen_needs_ruling.py, which had nowhere in this
+  # workflow that collected it. NOT folded into engine-tests: that job's
+  # requirements install anthropic/boto3/jsonschema this suite doesn't need,
+  # and its `engine`-only path filter wouldn't fire on a Build/worlds/_cross-world/
+  # or cic/corpus-map/-only change anyway.
+  cross-world-tests:
+    needs: changes
+    if: needs.changes.outputs.crossworld == 'true'
+    name: Cross-world needs-ruling generator tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Stand in empty files for the excluded paths
+        run: |
+          git ls-files -z -- cic/texts cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install pyyaml pytest
+      - run: python -m pytest Build/worlds/_cross-world/tests_gen_needs_ruling.py Build/worlds/_cross-world/tests_gen_wants_register.py -q
+
+  # tools/check_live_commentary.py's own test suite (tools/tests/
+  # test_check_live_commentary.py: the 60+ hand-labelled sample, its
+  # precision/recall measurement, and one test per classifier refinement)
+  # had nowhere in this workflow that collected it - the same gap
+  # cross-world-tests above closed for gen_needs_ruling.py. The module's
+  # own import of engine.m1.spoken_fields needs no extra install (stdlib
+  # dataclasses only).
+  checker-tests:
+    needs: changes
+    if: needs.changes.outputs.checkertests == 'true'
+    name: Live-surface commentary checker tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Stand in empty files for the excluded paths
+        run: |
+          git ls-files -z -- cic/texts cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install pytest pyyaml
+      - run: python -m pytest tools/tests/test_check_live_commentary.py tools/tests/test_check_live_commentary_scope.py tools/tests/test_check_paths.py tools/tests/test_live_watch.py tools/tests/test_check_spelling.py tools/tests/test_check_card_containment.py tools/tests/test_check_brief_craft.py tools/tests/test_check_live_commentary_gates.py tools/tests/test_check_live_commentary_library_sites.py tools/tests/test_check_open_gaps_numbers.py tools/tests/test_orientation_question_links.py tools/tests/test_repin_stale_worlds.py tools/tests/test_talk_page_conversation_bars.py tools/tests/test_talk_page_ours_param.py -q
+
+  docker-build:
+    needs: changes
+    if: github.event_name == 'push' || github.base_ref == 'live' || (needs.changes.outputs.docker == 'true' && github.event.pull_request.draft == false)
+    # Added: engine/Dockerfile (PHASE-1-LAUNCH.md Stage 3 - "the container
+    # builds"). GitHub Actions runners carry a real Docker daemon; the
+    # sandbox this Dockerfile was originally written and verified in does
+    # not (no permission to start dockerd), so every individual step it
+    # performs was proven working in isolation - pip install, the M2
+    # restore + hash verification, the full test suite - but never
+    # `docker build` itself. This job is that missing check, gated on every
+    # push/PR from here on rather than left a one-time manual step.
+    #
+    # Deliberately build-only, not run-then-curl-/health: the running
+    # container only builds a real app when CIC_API_REGION is set
+    # (engine/api/app.py), which resolves model IDs via a live, credentialed
+    # Bedrock call at startup - exactly the "never a live AWS call in CI"
+    # line every other job here already holds. /health itself is already
+    # covered without Docker or AWS by engine/api/tests/test_app.py::
+    # test_health (TestClient + fake deps) - that is the right layer for
+    # HTTP behavior; this job's job is only "does the image assemble."
+    #
+    # On pull_request: runs only for non-draft PRs whose changes match the
+    # `docker` filter above, and for every pull request whose base is `live`
+    # (draft or not, whatever it changes), so a promotion cannot reach Render with
+    # an image that does not build. On push to live: always.
+    name: Docker build (engine/Dockerfile)
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      # Was a plain `docker build`, rebuilding every layer from scratch on
+      # every run. Switched to buildx with the GitHub Actions cache backend
+      # (2026-09-10, same minutes-exhaustion cleanup as the path filters and
+      # pip caching above) so a run where the Dockerfile and its COPY
+      # sources haven't changed reuses cached layers instead of reinstalling
+      # everything. Still build-only (push: false) - same "does the image
+      # assemble" scope as before, no behavior change.
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: engine/Dockerfile
+          tags: cic-engine:latest
+          push: false
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+  frontend-tests:
+    needs: changes
+    if: needs.changes.outputs.frontend == 'true' && (github.event_name != 'pull_request' || github.event.pull_request.draft == false)
+    # Build-Plan.md Stage 3c: "Add vitest + @testing-library/react, a test
+    # script, and a frontend-tests CI job in .github/workflows/ci.yml gated
+    # on the existing frontend path filter." tsc --noEmit is the same type
+    # check `npm run build` runs first; `npm test` (vitest run) is
+    # everything under src/**/*.test.tsx, hermetic (jsdom, no live API, no
+    # model call) - same "never a live call in CI" discipline every other
+    # job here already holds.
+    #
+    # Draft-gated 2026-09-23 (see top-of-file comment #2) on pull_request
+    # events only - still unconditional on push, since push events have no
+    # `draft` field to check.
+    name: Frontend tests (vitest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: cic-poc/frontend
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Stand in empty files for the excluded paths
+        run: |
+          git ls-files -z -- cic/texts cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: cic-poc/frontend/package-lock.json
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm test
+
+  site-staleness-check:
+    needs: changes
+    if: needs.changes.outputs.site == 'true'
+    # Website V2 world_front design (approved to proceed 2026-09-19): the
+    # site compiler stage's own staleness gate, same shape as M2 staleness
+    # above - recompile every migrated world's site JSON from its own
+    # committed file's pinned records_commit/compiler_version
+    # (engine.m2.site_cli.site_staleness_sweep), and fail if it no longer
+    # matches what's actually committed at cic-website/data/worlds/
+    # <census_id>.json. No world has a world_front record yet (content
+    # migration is a separate, later stage from this infrastructure), so
+    # this currently finds zero checkable worlds and passes trivially -
+    # the same "0% fire rate is not automatically health" landmine M2
+    # staleness's own comment already names, and the reason the comparison
+    # logic itself is real, not stubbed, so it starts doing real work the
+    # moment the first world_front record and its compiled JSON both exist.
+    name: Site staleness sweep (world_front-compiled JSON)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - name: Stand in empty files for the excluded paths
+        run: |
+          git ls-files -z -- cic/texts cic-website/audio cft-website/audio | while IFS= read -r -d '' f; do
+            mkdir -p "$(dirname "$f")"
+            : > "$f"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: engine/m1/requirements.txt
+      - run: pip install -r engine/m1/requirements.txt
+      - run: python -m pytest engine/m2/tests/test_site_compiler.py engine/m2/tests/test_site_staleness.py -q
+      # Go Deeper pages: their words, their purchase click and their claim call.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: pip install -r engine/api/requirements.txt
+      - run: python -m pytest engine/m2/tests/test_go_deeper_pages.py -q
+      - run: python -m engine.m2.site_cli staleness-check
+
+  no-embedded-world-data:
+    needs: changes
+    if: needs.changes.outputs.site == 'true'
+    # Website V2 world_front design (approved to proceed 2026-09-19): the
+    # anti-pattern this whole design exists to retire (CLAUDE.md; the two
+    # live fabrication fixes, commits fbb6557/763c48d) is participant-
+    # facing data embedded directly in a page's own <script> block instead
+    # of generated from records/<code>/ at compile time. cic-website/
+    # atlas-v3.html already has exactly this pattern (`const DATA = {...}`)
+    # and has not been migrated yet - that migration is a separate, later
+    # stage - so this job fails only on a NEW instance of the pattern
+    # appearing somewhere else, via tools/embedded-world-data-baseline.txt
+    # (the same baseline/allowlist shape tools/check_paths.py already
+    # uses), never on the one pre-existing, already-known instance.
+    name: No new embedded-world-data anti-pattern (cic-website)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Reads the website's pages only; the vendored texts and the audio are
+      # left out of the working tree (see the cited-paths job).
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /*
+            !/cic/texts/
+            !/cic-website/audio/
+            !/cft-website/audio/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python tools/check_no_embedded_world_data.py --baseline tools/embedded-world-data-baseline.txt

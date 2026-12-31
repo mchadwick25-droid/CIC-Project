@@ -1,0 +1,89 @@
+{
+ "item_id": "i3145aa48cfa5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The bee quotation matches the record's modern rendering, but 'the teachers named their line plainly' is false against Stromateis I.1, and 'Origen learned from Clement' has no cited source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's personal tribute to an unnamed teacher is stretched into a named teacher-to-student succession for the whole world."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Pantaenus identification and the Clement-to-Origen link are stated as fact, though the sources only suggest the first and do not contain the second."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both parts directly: through teachers and through the scriptures read aloud."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Pantaenus-Clement-Origen line is presented as the world's path, close to the disputed school succession that the reading note flags."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm, uses the world's own image of the Sicilian bee, and explains that image."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the gap after the apostles, but it flattens Eusebius's 'It seems to me' into a plain naming and states the contested Origen-Clement relationship as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's own line of teachers."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The final paragraph, copied in about rites, is a little long and off the question of sources."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The Sicilian bee and the rule of faith are both explained in plain words."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What we received came through the teachers, and the teachers named their line plainly.",
+   "source_words": "Of these the one, in Greece, an Ionic; the other in Magna Græcia: the first of these from Cœle-Syria, the second from Egypt, and others in the East.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis I.1 (anf02 lines 27492-27495). Clement describes his teachers by region and names none of them. The reading note's historians_conclude says 'Clement names no one'. The answer's next paragraph contradicts this sentence ('That teacher is not named in Clement's own words')."
+  },
+  {
+   "answer_words": "A later historian names him as Pantaenus.",
+   "source_words": "alx.source.eusebius-historia-ecclesiastica, HE V.11.2, npnf201 line 28702 ('It seems to me that he alludes to')",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The sources for historians_conclude in the reading note on alx.quote.clement-bee. The anf02 editor's note at line 27489 also says only 'Most likely Pantænus'. Eusebius offers his identification as an opinion, not a naming."
+  },
+  {
+   "answer_words": "Origen learned from Clement.",
+   "source_words": "Clement never describes a formal school headed by this teacher or himself.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage states that Origen studied under Clement. The reading note's 'open' field, and its complicated_by link to alx.contested.didaskaleion-institution, flag the teacher-succession picture as disputed."
+  },
+  {
+   "answer_words": "These were read aloud in the assembly, open to all who came.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic, text field. The record supports public reading but says nothing about the assembly being 'open to all who came'. No cited passage supports that."
+  },
+  {
+   "answer_words": "He names teachers from Greece to the East.",
+   "source_words": "Clement names no one; the editor and Eusebius take him to be Pantaenus.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Reading-note error: source_says in the project-authored reading card on alx.quote.clement-bee contradicts both Stromateis I.1 (anf02 lines 27492-27495), where the teachers are placed by region and not named, and the card's own historians_conclude field. It should say 'recalls' or 'describes', not 'names'."
+  }
+ ]
+}

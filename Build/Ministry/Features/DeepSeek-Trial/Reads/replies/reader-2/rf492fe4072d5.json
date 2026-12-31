@@ -1,0 +1,40 @@
+{
+ "item_id": "rf492fe4072d5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every named fact matches the records and passages: the covenanters' lifelong celibacy and service in town, first-day assembly and fasting, and Edessa's Roman rule and mixed religious life."},
+  "contextual_integrity": {"score": 1, "reason": "It places the covenant's rhythm, whose first firm witness is Aphrahat on the Persian side in 337, inside the Edessa of Roman annexation, which loosely joins two different settings."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the records bear, and it says outright that it will not turn the covenant's rhythm into a timetable for everyone."},
+  "answers_the_question": {"score": 1, "reason": "It answers only in part: it declines to describe a day and gives obligations and a setting instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It treats Edessa as the town of the covenant's life, which blurs Edessa with the Persian-side and Nisibis communities where the covenant is attested."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat, framed by what it cannot do, and has little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence of ordinary householders is named plainly and not overstated."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as one who knows his own teachers and writings."},
+  "conversational_quality": {"score": 2, "reason": "It is brief and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'The one Gospel' is used without saying it means a single woven harmony."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline (vow, vigil, fast, first-day assembly, a mixed town) and none of the hymns, the harmony's meaning or the teaching that filled such a day."},
+  "readability_northstar": {"score": 2, "reason": "Short, clear sentences, one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The 'I can give you ... I cannot ...' disclaimer frame at the start and end reads as assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "That life was set in a mixed town, not a sealed Christian world. Edessa lived under Roman rule while speaking and arguing in Aramaic",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama senses.evidential (Persian-side witness, 337) against syr.force.frontier-plural-milieu (Edessa c. 200-214); the covenant's attested life is not specifically Edessan."
+  },
+  {
+   "answer_words": "the one Gospel was already the received standard",
+   "source_words": "",
+   "type": "other: term not explained",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply never explains that 'the one Gospel' is the woven harmony (syr.term.ewangeliyon-da-mhallete)."
+  }
+ ]
+}

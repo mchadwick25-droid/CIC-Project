@@ -1,0 +1,38 @@
+{
+ "item_id": "ia90fdd8583e6",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "When we say rural and Coptic Egypt appears in our record only through the bishop who came to persuade them, never in their own voice, that is visible in the sources.",
+   "source_words": "The majority who could not write left almost nothing.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text says 'almost nothing', not 'never'. The question asks what a modern scholar would accept, and the outside referee notes that within 150-400 non-elite and Coptic Egyptian Christians do speak in their own voices: documentary papyri (letters, libelli, P.Oxy.), early Coptic biblical translations, the Coptic letters of Antony, Pachomian sources (Luijendijk 2008; Rubenson 1995; Bagnall 1993). The answer offers this absolute absence as a claim that would survive scrutiny. That is a separate fault from the unsupported bishop episode logged in my filed reply."
+  },
+  {
+   "answer_words": "“Perhaps, too, philosophy was given to the Greeks directly and in the first place, until the Lord should call the Greeks. For philosophy was a guardian to bring the Greek mind to Christ, as the law was for the Hebrews. So philosophy was a preparation. It paved the way for the one who is made perfect in Christ.”",
+   "source_words": "Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks. For this was a schoolmaster to bring “the Hellenic mind,” as the law, the Hebrews, “to Christ.” Gal. iii. 24 . Philosophy, therefore, was a preparation, paving the way for him who is perfected in Christ.",
+   "type": "other: project's modern rendering set in quotation marks as Clement's words, with no locus",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Clement, Stromateis I.5, anf02 lines 27890-27894, and the alx.quote.clement-schoolmaster modern_rendering. The words inside the quotation marks are the project's own modernised rendering, not the translation a scholar would check, and no reference is given (Strom. 1.5.28). That undercuts the answer's own claim that 'A scholar can verify' it. The outside referee makes the same point."
+  },
+  {
+   "answer_words": "We should flag that gap more consistently.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "other: self-audit of the build in place of the world's voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record tensions. Here, as in 'we should say so more often than we do' and 'we should be clearer that it is', the Representative grades its own past answers instead of speaking from inside the world. The October second pass marks the answer FIX for 'self-audit with system talk'. My filed reply logged only the 'participant' line."
+  },
+  {
+   "answer_words": "We say pistis meant the soul's first real turn toward God, and we can show that in Clement and Origen.",
+   "source_words": "And let us inquire, with respect to the great multitude of believers, who have washed away the mire of wickedness in which they formerly wallowed, whether it were better for them to believe without a reason, and (so) to have become reformed and improved in their habits",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.pistis is verification_state 'named-not-rechecked'. Its cited passages (Clement, Stromateis II.2, anf02 lines 31965-32602; Origen, Contra Celsum I.9, anf04 lines 36325-36595) call faith 'the way' and defend believing without examination for the many. Neither has the phrase 'the soul's first real turn toward God', so 'we can show that' claims more than the cited text plainly gives."
+  }
+ ]
+}

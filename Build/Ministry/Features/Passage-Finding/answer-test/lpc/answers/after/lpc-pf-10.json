@@ -1,0 +1,853 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+   ],
+   "sentence": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+   ],
+   "sentence": "Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: “But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.”"
+  },
+  {
+   "record_ids": [
+    "lpc.term.grace"
+   ],
+   "sentence": "No effort of ours is enough on its own, and any good a person does was given to them before they did it."
+  },
+  {
+   "record_ids": [
+    "lpc.gravity.grace-and-human-incapacity"
+   ],
+   "sentence": "Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's."
+  }
+ ],
+ "citations": [
+  "lpc.gravity.grace-and-human-incapacity",
+  "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+  "lpc.term.grace"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Could you lose your salvation?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Could you lose your salvation?"
+    }
+   ],
+   "kind": "what_is",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "translational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-10",
+ "net_sentences": [
+  {
+   "draft": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all [[lpc.quote.but-since-no-one-has-perseverance-to-the-end]].",
+   "sentence": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all.",
+   "tags": [
+    "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: [[quote:lpc.quote.but-since-no-one-has-perseverance-to-the-end]]",
+   "placed_quote": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+   "sentence": "Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: “But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.”",
+   "tags": [
+    "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "Behind that sits what we mean by grace.",
+   "sentence": "Behind that sits what we mean by grace.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "No effort of ours is enough on its own, and any good a person does was given to them before they did it [[lpc.term.grace]].",
+   "sentence": "No effort of ours is enough on its own, and any good a person does was given to them before they did it.",
+   "tags": [
+    "lpc.term.grace"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "So the question was never only whether a person could hold on by their own strength.",
+   "sentence": "So the question was never only whether a person could hold on by their own strength.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's [[lpc.gravity.grace-and-human-incapacity]].",
+   "ratio": 0.67,
+   "sentence": "Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's.",
+   "tags": [
+    "lpc.gravity.grace-and-human-incapacity"
+   ],
+   "verdict": "ok",
+   "why": "grounded 67% in own tagged records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.infants-and-the-sin-of-another",
+  "lpc.term.grace",
+  "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.gravity.grace-and-human-incapacity"
+ ],
+ "raw_text": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all [[lpc.quote.but-since-no-one-has-perseverance-to-the-end]]. Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: [[quote:lpc.quote.but-since-no-one-has-perseverance-to-the-end]]\n\nBehind that sits what we mean by grace. No effort of ours is enough on its own, and any good a person does was given to them before they did it [[lpc.term.grace]]. So the question was never only whether a person could hold on by their own strength. Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's [[lpc.gravity.grace-and-human-incapacity]].\n",
+ "reply_shape": {
+  "placed": [
+   "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all. Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: “But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.”\n\nBehind that sits what we mean by grace. No effort of ours is enough on its own, and any good a person does was given to them before they did it. So the question was never only whether a person could hold on by their own strength. Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+    ],
+    "sentence": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all.",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "But since no one has perseverance to the end except he who does persevere to the end, many people may have it, but none can lose it. For it is not to be feared that perchance when a man has persevered unto the end, some evil will may arise in him, so that he does not persevere unto the end. This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+      "label": "On the Gift of Perseverance, On the Gift of Perseverance, chapter 10 [VI.] — Augustine, our bishop at Hippo",
+      "means": "Augustine writes that perseverance to the end can be won by prayer, and that it cannot be lost, since a person has it only when he has in fact persevered to the end.",
+      "original": [],
+      "record_id": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On the Gift of Perseverance (De dono perseverantiae), Nicene and Post-Nicene Fathers, Series I, vol. V",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf105_augustine-anti-pelagian-writings.xml line 702: New York, September, 1887.",
+         "year": 1887
+        },
+        "locus": "On the Gift of Perseverance, chapter 10 [VI.]; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 21806-21813",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-the-gift-of-perseverance",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Robert Ernest Wallis, Ph.D. (translation revised by Benjamin B. Warfield, D.D.)",
+         "source": "npnf105_augustine-anti-pelagian-writings.xml line 670: Note.—The treatises marked wth an asterisk above were translated by Dr. Wallis; the others by Dr. Holmes."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+          "label": "English",
+          "lines": "21806-21813"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+    ],
+    "sentence": "Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: “But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "But since no one has perseverance to the end except he who does persevere to the end, many people may have it, but none can lose it. For it is not to be feared that perchance when a man has persevered unto the end, some evil will may arise in him, so that he does not persevere unto the end. This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+      "label": "On the Gift of Perseverance, On the Gift of Perseverance, chapter 10 [VI.] — Augustine, our bishop at Hippo",
+      "means": "Augustine writes that perseverance to the end can be won by prayer, and that it cannot be lost, since a person has it only when he has in fact persevered to the end.",
+      "original": [],
+      "record_id": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On the Gift of Perseverance (De dono perseverantiae), Nicene and Post-Nicene Fathers, Series I, vol. V",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf105_augustine-anti-pelagian-writings.xml line 702: New York, September, 1887.",
+         "year": 1887
+        },
+        "locus": "On the Gift of Perseverance, chapter 10 [VI.]; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 21806-21813",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-the-gift-of-perseverance",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Robert Ernest Wallis, Ph.D. (translation revised by Benjamin B. Warfield, D.D.)",
+         "source": "npnf105_augustine-anti-pelagian-writings.xml line 670: Note.—The treatises marked wth an asterisk above were translated by Dr. Wallis; the others by Dr. Holmes."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+          "label": "English",
+          "lines": "21806-21813"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.term.grace"
+    ],
+    "sentence": "No effort of ours is enough on its own, and any good a person does was given to them before they did it.",
+    "sources": [
+     {
+      "label": "grace",
+      "record_id": "lpc.term.grace",
+      "record_type": "term",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "edition_date": null,
+        "locus": "the anti-Pelagian corpus, licensed directly for the grace/sufficiency-test gravity candidate; a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10082-10082",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+          "label": null,
+          "lines": "10082-10082"
+         }
+        ],
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.gravity.grace-and-human-incapacity"
+    ],
+    "sentence": "Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's.",
+    "sources": [
+     {
+      "label": "Grace and Human Incapacity",
+      "record_id": "lpc.gravity.grace-and-human-incapacity",
+      "record_type": "gravity",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "edition_date": null,
+        "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+        "translator": null,
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, On the Gift of Perseverance (De dono perseverantiae), Nicene and Post-Nicene Fathers, Series I, vol. V",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf105_augustine-anti-pelagian-writings.xml line 702: New York, September, 1887.",
+       "year": 1887
+      },
+      "locus": "On the Gift of Perseverance, chapter 10 [VI.]; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 21806-21813",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-on-the-gift-of-perseverance",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Robert Ernest Wallis, Ph.D. (translation revised by Benjamin B. Warfield, D.D.)",
+       "source": "npnf105_augustine-anti-pelagian-writings.xml line 670: Note.—The treatises marked wth an asterisk above were translated by Dr. Wallis; the others by Dr. Holmes."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "label": "English",
+        "lines": "21806-21813"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 96
+   },
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+      "edition_date": null,
+      "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+      "translator": null,
+      "work": null
+     }
+    ],
+    "text_start": 955
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "B",
+     "divergence_note": "The entire evidentiary base for this term is one voice (Augustine) within one evidence stream (the anti-Pelagian corpus), flagged at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). No Pelagian first-person answer survives in our own record. This term also carries a live scholarly contest, kept on its own axis, independent of this historical-fact rating. The contest type is Relationship to present-day traditions, secondarily Meaning. It runs over how the historical position stands to the way living traditions use the word now, including later appropriations and the Catholic-Protestant disagreements that ran through them, and over the modern reassessment of whether the position Augustine argued against is the one Pelagius held. The entry does not present the anti-Pelagian position as the settled meaning of the word across Christian history, and it does not characterize Pelagius.",
+     "evidentiary_weight": "load-bearing",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-via-authority"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a warm general benevolence, or 'grace under pressure,' with no specific claim about the priority of divine action over human capacity",
+     "a denominational shibboleth in a Protestant-Catholic argument the participant may already hold an opinion about"
+    ],
+    "heard_today": "A modern listener is likely to hear grace as a warm general benevolence, or as 'grace under pressure,' or as a denominational shibboleth they may already have an opinion about, and to hear our anti-Pelagian position as harsh determinism.",
+    "id": "lpc.term.grace",
+    "matched_name": "grace",
+    "meant_here": "We mean a specific and contested claim about the priority of divine action over human capacity, argued against a named opponent over roughly a decade, with direct consequences for how a congregation is taught, how failure is handled, and what a pastor can reasonably ask of anyone.",
+    "plain_meaning": "For us, grace is the insistence that no effort of ours is enough on its own. Any good a person does was given to them before they did it.",
+    "quick_meaning": "For us, grace means this: no one's own effort is ever enough. Whatever good a person does was given to them first.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+      "edition_date": null,
+      "locus": "the anti-Pelagian corpus, licensed directly for the grace/sufficiency-test gravity candidate; a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10082-10082",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+        "label": null,
+        "lines": "10082-10082"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [],
+    "text_start": 650,
+    "translational_sense": "A modern listener is likely to hear grace as a warm general benevolence, or as 'grace under pressure,' or as a denominational shibboleth they may already have an opinion about, and to hear our anti-Pelagian position as harsh determinism. We mean a specific and contested claim about the priority of divine action over human capacity, argued against a named opponent over roughly a decade, with direct consequences for how a congregation is taught, how failure is handled, and what a pastor can reasonably ask of anyone.",
+    "world_word": "grace"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.gravity.grace-and-human-incapacity",
+      "lpc.term.grace"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Behind that sits what we mean by grace.",
+       "tags": [
+        "lpc.gravity.grace-and-human-incapacity",
+        "lpc.term.grace"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "sentence": "So the question was never only whether a person could hold on by their own strength.",
+       "tags": [
+        "lpc.gravity.grace-and-human-incapacity",
+        "lpc.term.grace"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [
+     "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all [[lpc.quote.but-since-no-one-has-perseverance-to-the-end]].",
+     "sentence": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all.",
+     "tags": [
+      "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: [[quote:lpc.quote.but-since-no-one-has-perseverance-to-the-end]]",
+     "placed_quote": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "sentence": "Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: “But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.”",
+     "tags": [
+      "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "Behind that sits what we mean by grace.",
+     "sentence": "Behind that sits what we mean by grace.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "No effort of ours is enough on its own, and any good a person does was given to them before they did it [[lpc.term.grace]].",
+     "sentence": "No effort of ours is enough on its own, and any good a person does was given to them before they did it.",
+     "tags": [
+      "lpc.term.grace"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "So the question was never only whether a person could hold on by their own strength.",
+     "sentence": "So the question was never only whether a person could hold on by their own strength.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's [[lpc.gravity.grace-and-human-incapacity]].",
+     "ratio": 0.67,
+     "sentence": "Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's.",
+     "tags": [
+      "lpc.gravity.grace-and-human-incapacity"
+     ],
+     "verdict": "ok",
+     "why": "grounded 67% in own tagged records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_is",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.infants-and-the-sin-of-another"
+   ],
+   "gravity": [
+    "lpc.gravity.grace-and-human-incapacity"
+   ],
+   "quote": [
+    "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another"
+   ],
+   "term": [
+    "lpc.term.grace"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [
+    "lpc.quote.but-since-no-one-has-perseverance-to-the-end"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all. Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy, set it out like this: “But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.”\n\nBehind that sits what we mean by grace. No effort of ours is enough on its own, and any good a person does was given to them before they did it. So the question was never only whether a person could hold on by their own strength. Augustine pressed it hardest in his long writings against the Pelagians, and those come from his years, not Cyprian's.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 95,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 0,
+     "surface": "Our answer turned on one gift, perseverance to the end, and on what it means to hold it at all.",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 519,
+     "char_start": 122,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "record_type": "quote",
+     "repeat": true,
+     "sentence_index": 1,
+     "surface": "“But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.”",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 38,
+     "char_start": 33,
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "The entire evidentiary base for this term is one voice (Augustine) within one evidence stream (the anti-Pelagian corpus), flagged at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). No Pelagian first-person answer survives in our own record. This term also carries a live scholarly contest, kept on its own axis, independent of this historical-fact rating. The contest type is Relationship to present-day traditions, secondarily Meaning. It runs over how the historical position stands to the way living traditions use the word now, including later appropriations and the Catholic-Protestant disagreements that ran through them, and over the modern reassessment of whether the position Augustine argued against is the one Pelagius held. The entry does not present the anti-Pelagian position as the settled meaning of the word across Christian history, and it does not characterize Pelagius.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.grace",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "grace",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "Doc_04 §3 Candidate 7: no divergence for the Augustine-phase gravity itself. Documented for the corpus's own existence and scale, directly vendored and independently swept by Doc_03; per Doc_02 §8's own bracket, the specific loci relied on sit at Registry Confidence B. Persistence fails at the world level -- Cyprian states the theme in passing (Testimonia III.4), but no Cyprian-phase evidence of it organizing formation is identified -- a real temporal boundary named directly rather than a confidence gap.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "Grace and Human Incapacity",
+     "record_id": "lpc.gravity.grace-and-human-incapacity",
+     "record_type": "gravity",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+       "edition_date": null,
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+       "translator": null,
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "But since no one has perseverance to the end except he who does persevere to the end, many people may have it, but none can lose it. For it is not to be feared that perchance when a man has persevered unto the end, some evil will may arise in him, so that he does not persevere unto the end. This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy.",
+     "label": "On the Gift of Perseverance, On the Gift of Perseverance, chapter 10 [VI.] — Augustine, our bishop at Hippo",
+     "means": "Augustine writes that perseverance to the end can be won by prayer, and that it cannot be lost, since a person has it only when he has in fact persevered to the end.",
+     "original": [],
+     "record_id": "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On the Gift of Perseverance (De dono perseverantiae), Nicene and Post-Nicene Fathers, Series I, vol. V",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf105_augustine-anti-pelagian-writings.xml line 702: New York, September, 1887.",
+        "year": 1887
+       },
+       "locus": "On the Gift of Perseverance, chapter 10 [VI.]; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 21806-21813",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-the-gift-of-perseverance",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Robert Ernest Wallis, Ph.D. (translation revised by Benjamin B. Warfield, D.D.)",
+        "source": "npnf105_augustine-anti-pelagian-writings.xml line 670: Note.—The treatises marked wth an asterisk above were translated by Dr. Wallis; the others by Dr. Holmes."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+         "label": "English",
+         "lines": "21806-21813"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "But no one has perseverance to the end except the one who does persevere to the end. So many people may have it, but none can lose it. For once a man has persevered to the end, we need not fear that some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "The entire evidentiary base for this term is one voice (Augustine) within one evidence stream (the anti-Pelagian corpus), flagged at generation rather than discovered afterwards (Author-Gravity-Risk: Yes). No Pelagian first-person answer survives in our own record. This term also carries a live scholarly contest, kept on its own axis, independent of this historical-fact rating. The contest type is Relationship to present-day traditions, secondarily Meaning. It runs over how the historical position stands to the way living traditions use the word now, including later appropriations and the Catholic-Protestant disagreements that ran through them, and over the modern reassessment of whether the position Augustine argued against is the one Pelagius held. The entry does not present the anti-Pelagian position as the settled meaning of the word across Christian history, and it does not characterize Pelagius.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "grace",
+     "record_id": "lpc.term.grace",
+     "record_type": "term",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+       "edition_date": null,
+       "locus": "the anti-Pelagian corpus, licensed directly for the grace/sufficiency-test gravity candidate; a full sweep, scoped to its own thirteen works, returns 1,798 raw / 1,665 markup-stripped occurrences of 'grace' -- by a wide margin the highest raw-frequency count of any term in this lexicon; On the Proceedings of Pelagius 34 -- 'we certainly do not deserve by any faith that we should have faith itself'; verified directly against cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 10082-10082",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+         "label": null,
+         "lines": "10082-10082"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "Doc_04 §3 Candidate 7: no divergence for the Augustine-phase gravity itself. Documented for the corpus's own existence and scale, directly vendored and independently swept by Doc_03; per Doc_02 §8's own bracket, the specific loci relied on sit at Registry Confidence B. Persistence fails at the world level -- Cyprian states the theme in passing (Testimonia III.4), but no Cyprian-phase evidence of it organizing formation is identified -- a real temporal boundary named directly rather than a confidence gap.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "Grace and Human Incapacity",
+     "record_id": "lpc.gravity.grace-and-human-incapacity",
+     "record_type": "gravity",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, the anti-Pelagian writings (c. 412-429), including On the Spirit and the Letter and On Rebuke and Grace, Nicene and Post-Nicene Fathers, Series I, vol. V",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. V, vendored as cic/texts/npnf105_augustine-anti-pelagian-writings.xml",
+       "edition_date": null,
+       "locus": "see this record's own body text for the specific locus Doc_04/Doc_08 cite",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-anti-pelagian-corpus",
+       "translator": null,
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 95,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 615,
+     "text_start": 96
+    },
+    {
+     "index": 2,
+     "text_end": 656,
+     "text_start": 617
+    },
+    {
+     "index": 3,
+     "text_end": 761,
+     "text_start": 657
+    },
+    {
+     "index": 4,
+     "text_end": 846,
+     "text_start": 762
+    },
+    {
+     "index": 5,
+     "text_end": 965,
+     "text_start": 847
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "Behind that sits what we mean by grace."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "So the question was never only whether a person could hold on by their own strength."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

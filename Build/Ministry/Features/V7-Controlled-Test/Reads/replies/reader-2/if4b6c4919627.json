@@ -1,0 +1,89 @@
+{
+ "item_id": "if4b6c4919627",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The details match the records and passages (baptism after teaching and fasting, Justin's Sunday order, Pliny's oath), apart from one slip: 'He never saw us himself' overstates the record, which says only that he did not see the worship."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin's account is placed as an address to the emperor, Pliny's as informants' testimony, and the Didache-like ethic in its pre-baptismal role."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The closing claim that the silent members were 'the ones who gave up the most' is a supposition no record supports."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It touches what belonging asked (the ethic, sharing, fasting, the oath, the risk), but indirectly, and much of it describes worship rather than what was given up."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The ethic of 'the way of life' is given unnamed as what everyone faced, and Justin's Roman order stands alone for the table, with no word on the variation the records stress."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Parts read as stitched record text, with a choppy opening and an abrupt turn to women's voices that only the last sentence ties back."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silence of women, the poor and the enslaved is stated plainly and without hedging into vagueness."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as 'we' from inside the communities."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Somewhat long and indirect for the question, and the liturgy summary is largely tangential to what was given up."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'ministrae' is left unexplained, and 'the way of life' is used as a term without saying it names a body of teaching."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Justin, in Rome, described it to the emperor: on the day of the sun we gathered, read from the apostles' memoirs or the prophets' writings, heard a sermon, prayed together, gave thanks over bread and wine mixed with water, and took up a collection for those in need.",
+   "source_words": "The fullest account (Justin's) must not be read as the most representative simply for being the most explained",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.term.eucharistia, evidential sense; pahc.gravity.liturgical-practice ('its order genuinely varies from house to house', not_for 'any one shape of the meal as the shape everywhere'); pahc.story.justin-sunday-gathering not_for ('the same order in Antioch or Asia Minor'). The answer names Justin and Rome, but after 'The table itself was what bound us' it gives his order as the only description of 'it', in the world's 'we', with no word on the Didache's cup-first thanksgiving or Ignatius's bishop-bound table."
+  },
+  {
+   "answer_words": "He never saw us himself; he wrote what others said.",
+   "source_words": "He did not see any of this himself; he wrote down what people told him. He also had two enslaved women tortured to find out more.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the answer misstates the record. pahc.witness.outsider-view text and tensions ('part of what he learned came from two enslaved women he tortured') say Pliny did not witness the worship, not that he never saw Christians. He questioned them and had two tortured, as the answer's next paragraph itself says. The Pliny passage was not located in the vendored text."
+  },
+  {
+   "answer_words": "The way of life asked something. It said: whatever you would not want done to you, do not do to anyone else. It went further. Share what you have instead of calling it your own.",
+   "source_words": "The procedural detail is the Didache's alone (one community, one manuscript chain)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No cited record or supplied passage contains this ethic. It matches the Didache's Two Ways (1.2 and 4.8), which were not supplied. pahc.term.baptisma (evidential) and pahc.gravity.liturgical-practice ('The Didache adds a separate witness from a single community') treat the Didache as one community's witness. The answer gives the teaching unnamed, as what belonging to the whole world asked. Similar demands appear elsewhere (Justin's converts 'undertake to be able to live accordingly', 1 Apology 61, anf01 lines 16225-16271), so the stretch may be small, but whose teaching it is goes unsaid."
+  },
+  {
+   "answer_words": "Two enslaved women among us were called ministrae",
+   "source_words": "He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.outsider-view, text; pahc.term.ministrae lexicon flag ('Pliny's word, not the community's own'). 'Among us were called' leaves the title's source open and can suggest the community used it, which the records say cannot be known. The term is also never explained. The wording does echo Pliny's own phrase, hence unsure. Note that pahc.limit.womens-own-words' statement ('a title of service, of office') conflicts with these two records; the answer rightly did not repeat it."
+  },
+  {
+   "answer_words": "So when we tell you what belonging asked, know that you are hearing the voice of the ones who wrote, not the ones who gave up the most to answer.",
+   "source_words": "almost none of the people who actually filled our rooms left any words of their own",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.what-we-never-settled, text; pahc.limit.womens-own-words. The records establish only that these members left no words of their own. That they 'gave up the most' is a rhetorical supposition stated as fact."
+  }
+ ]
+}

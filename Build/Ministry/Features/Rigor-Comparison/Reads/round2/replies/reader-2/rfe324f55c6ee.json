@@ -1,0 +1,77 @@
+{
+ "item_id": "rfe324f55c6ee",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It quotes nothing and names no false fact; the one historical claim, the old teacher's torture, agrees with Eusebius's account though it lies outside the pack's passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "It declines to weigh an outside account its world does not hold, and uses no source out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that the bread is 'a real share in the life of the Word who gives himself' is stated as the world's teaching without support in the pack."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says plainly it cannot weigh that account's words, then gives two clear limits on any account taken under torture."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of 'our worship' and what the bread is as one settled view, without marking that the sources are the literate teachers' and not the whole community's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person reasoning aloud, with a striking image of what 'no magistrate can take down in his notes'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is plain that the account is not its own to weigh, and it does not invent doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It answers from inside, through its own teacher's suffering and its sense of worship as mysterion."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The Greek 'mysterion' is glossed only obliquely, and 'our most loved teacher' is left unnamed."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays inside its world and does not claim knowledge of the outside record."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives sound reasoning but little of the tradition's own texts or its teachers' habits of weighing testimony."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What that bread is, a real share in the life of the Word who gives himself",
+   "source_words": "The thanksgiving: the shared meal of bread and cup at the heart of the community's worship.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.eucharistia plain_meaning in the lexicon flags; no source passage in the pack sets out this eucharistic teaching."
+  },
+  {
+   "answer_words": "Our most loved teacher was bound and tortured in his old age for exactly that, and he would not give his tormentors what they wanted.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the pack's passages; Eusebius HE VI.39 (npnf201) reports Origen's sufferings under Decius, but the teacher is unnamed here and the claim is unverified within the pack."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+source_file: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567.txt
+assignments:
+- row_id: gonsalvius-montanus_sanctae-inquisitionis-hispanicae-artes-lat_1567--gonsalvius-montanus-sanctae-inquisitionis-hispanicae-artes
+  work: Gonsalvius Montanus, Sanctae Inquisitionis Hispanicae artes (1567)
+  author: gonsalvius-montanus
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Latin first printing (Heidelberg, 1567) of the Spanish exiles' exposure of the Inquisition,
+    with accounts of the Seville martyrs. Primary voice, OCR fair. Held for S-90.
+  language: lat

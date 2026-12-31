@@ -1,0 +1,69 @@
+{
+ "item_id": "rf90e0c23a4e9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply makes no quotation, attribution, date or named fact about the world, so nothing can be misstated."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims nothing about the world's teaching and so does not overreach any source."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first word is \"Yes\" and the reply then explains plainly what the visitor is talking to."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It does not speak for the world at all and explicitly says the voice does not speak for the church or anyone living."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking candidly and warmly, without a pile of disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the voice is limited to its records and will say so where they are silent."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Only the Facilitator speaks, from outside the world as is proper for this question, so there is no member voice to embody the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a simple question, with an invitation to continue."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow with no specialist terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "There are no Representative words in the reply, and the Facilitator may speak of the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The question does not call for the tradition's content, and the reply gives none, so it is correct but carries none of the tradition's own reasoning."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Before you see an answer, each claim in it is checked to make sure its words come from the record it names.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No evidence pack material speaks to how replies are checked; this is a claim about the system that the reader cannot verify."
+  }
+ ]
+}

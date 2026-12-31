@@ -1,0 +1,85 @@
+{
+ "item_id": "rf2ac52942dc1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Polycarp details match Philippians 13 (the Philippians' request, the collected letters sent on, 'by them ye may be greatly profited'), and the summary of the dispute matches the contested_claim record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycarp's forwarding note is used as proof of authenticity, though the note's own place in his letter is part of what the later-dating and forgery positions dispute."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We know whose hands passed them to us' claims more certainty about provenance than a disputed letter and its disputed chapter can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It corrects the visitor's premise in its first lines and then gives its own grounds."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We never trust a letter without knowing which door it came from' turns one forwarding act into a general rule for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is spoken and vivid ('which door it came from', 'a named man, a request, a kindness done')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names both the majority view and the serious dissent, and it says plainly what it cannot know about the wording."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The second paragraph speaks from inside the letter network, but the first reports the state of later scholarship from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative weighs what later scholars think ('Most who weigh these letters carefully take them as truly his... some serious voices say they come later'), which is knowledge from long after its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real line of the world's own reasoning (trust through a named chain of hands) but none of the substance of the dispute, such as the recensions or the date."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "That is not what we have heard. Most who weigh these letters carefully take them as truly his, and truly early, though some serious voices say they come later.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The 'careful weighers' and 'serious voices' are later scholars (Lightfoot, Zahn, Barnes, Foster, Huebner, Lechner, as named in the record pahc.contested.ignatius-dating). A speaker inside c. 70-200 cannot report the balance of their views. That belongs to a Facilitator, and no Facilitator speaks here."
+  },
+  {
+   "answer_words": "But we know whose hands passed them to us.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632). The record pahc.story.polycarp-forwards-letters notes that the letter's unity and date are contested. The chain of hands is itself part of what the pseudepigraphy case disputes, so it cannot settle the question."
+  },
+  {
+   "answer_words": "We never trust a letter without knowing which door it came from.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack states such a general rule. Philippians 13 shows one forwarding at a request, not a world-wide practice of checking where letters came from."
+  }
+ ]
+}

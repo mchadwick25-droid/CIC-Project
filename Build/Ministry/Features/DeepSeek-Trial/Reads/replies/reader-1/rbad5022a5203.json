@@ -1,0 +1,48 @@
+{
+ "item_id": "rbad5022a5203",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The titles from Demonstration XVII.2 are rendered accurately, but Jacob's presence at Nicaea is stated as a plain fact when the record rests it on later tradition and reconstructed lists."},
+  "contextual_integrity": {"score": 0, "reason": "The 'sure thing' confession is framed as the teacher's answer when 'asked plainly', which changes its setting: in the source it is a polemical reply to Jewish objections."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Jordan and Garden typology and the 'Our bishop... sat at the great council' line go beyond what the pack's sources establish, without being marked as tradition or interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and stays on who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teacher's and the hymnwriter's voices distinct and names the communal register of praise."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, in the world's own images: beads on a thread, the Physician, the grave that swallows everyone."},
+  "honest_uncertainty": {"score": 1, "reason": "The Nicaea attendance, which the world's own record keeps as tradition with no contemporary confirmation, is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's convictions and ways of seeing."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza is explained when it is used, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is claimed."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: naming rather than defining, kinship through birth, the Physician, symbol bound to truth, and mystery guarded by praise."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph and terms explained."},
+  "no_ai_tells": {"score": 1, "reason": "It is mostly the world's own voice, but the closing 'What we offer you is not a formula. It is what we sang.' is a tidy summary close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Our own teacher, asked plainly, called it a sure thing",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XVII.1-2, npnf213 lines 27115-27119; record syr.quote.aphrahat-sure-thing not_for: 'a confession detached from its setting in a polemical reply to Jewish objections'."
+  },
+  {
+   "answer_words": "Our bishop of Nisibis sat at the great council and stood with its faith.",
+   "source_words": "No document from the fourth century itself confirms that he was there.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.story.jacob-nicaea, telling and use_note not_for: 'a claim that Jacob's attendance is confirmed by a fourth-century document'; the telling keeps 'the tradition remembers' audible."
+  },
+  {
+   "answer_words": "The Jordan answered the Garden. The cross answered Eden.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in pack p2dbdb24712 contains this Jordan/Garden or cross/Eden typology."
+  }
+ ]
+}

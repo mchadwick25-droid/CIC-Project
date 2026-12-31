@@ -1,0 +1,85 @@
+{
+ "item_id": "rc7f1536943ff",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Leonides story (father taken and killed, the boy wanting to follow, the mother hiding his clothes) matches Eusebius VI.1-2 as the record reports it, and Origen's later bonds and torture agree with Eusebius's account of the Decian persecution."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Leonides story is used fairly, but the reply leaves out that the same sources show Christians driven out and fleeing during persecution ('first they drove us away'), which softens its picture of waves meeting people 'where they lived'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'A community in hiding could not have received them' and 'That story has no tunnels' are reasonable inference but are presented as settled proof, not marked as reasoning."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and then explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for the whole community's way of life from one family's story and the teaching circle, with no word that the record is thin beyond the literate city."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the clear image of waves that rose, struck and passed, and of a household and a man in chains."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'We are told' marks the Leonides story as reported, but the flat 'No' does not admit that the record also shows flight and gatherings in desert places during persecution."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('our most gifted teacher', 'the question among us')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question, though the closing question back to the visitor is a little forced."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge; the voice speaks only of its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one concrete story and the waves image, but little of the tradition's own reasoning about persecution, such as its check on rushing toward death."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "When a wave came, it found people where they lived.",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time. And every place that had been the scene of some of the successive sufferings which befell any of us, became a seat for our solemn assemblies",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "ANF06 Dionysius Epistle XII, lines 11396-11545; npnf201 HE VII.22.4 ('field, desert, ship, inn, prison'); record alx.dw.empire ('Bishops fled')"
+  },
+  {
+   "answer_words": "A community in hiding could not have received them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "An inference not drawn from any passage in the pack; it is presented as proof"
+  },
+  {
+   "answer_words": "As an old man he was bound, tortured and long imprisoned, and did not yield.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in the pack's passages (Eusebius HE VI.39 tells it); broadly consistent with that account, but uncovered here"
+  }
+ ]
+}

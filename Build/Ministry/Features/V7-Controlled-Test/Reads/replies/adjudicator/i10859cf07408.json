@@ -1,0 +1,81 @@
+{
+ "item_id": "i10859cf07408",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every named fact in the answer (no council on God's nature, Rome's long letter to Corinth, the removed presbyters said to have served blamelessly, Corinth's reply lost) matches the cited records and the 1 Clement passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "1 Clement is used as one church's letter to another about removed leaders, and the answer is careful not to call it a doctrinal ruling or read jurisdiction into it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks where the Corinth evidence stops, but its flat claim that the world's real fights were only leadership and Christ's suffering goes past what the world's own texts show, since Justin's First Apology reports a live dispute over whether the Creator is the true God (Marcion)."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the evidence half well and says early that no council settled doctrine, but on 'who settled it' it never says what the Asian gatherings decided or how the dispute over Christ's flesh was handled, and its one worked example is a leadership dispute, not a doctrinal one."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Rome's account apart from Corinth's lost side and does not invent councils or make one writer the world's ruling."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person explaining plainly, without filler or disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that Corinth's reply and the fate of dissenters are lost, without inventing doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within ('our own years', 'what we have is letters')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Readers split (1 / 2); ruled 1: 'presbyters' appears without a gloss, and the reader is never told they are the 'elders' named earlier."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Rome wrote a long one to Corinth when Corinth removed some of its own presbyters.",
+   "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren, the personal friends of their apostle St. Paul. Clement’s own name does not appear in this Epistle.]",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). Reading-note error, not an answer error: the answer's sentence is accurate. 1 Clement ch. I (anf01 lines 514-553), in the vendored translation, says Corinth consulted Rome, yet pahc.story.first-clement-corinthian-dispute modern_contrast calls it 'an unrequested letter correcting another church's leadership choices', and pahc.witness.our-own-failures positions says it was 'sent to correct another church's decision from outside'. The Greek phrase is read by some modern translators as 'the matters disputed among you', so the record may hold the occasion open, but it should not state 'unrequested' as fact against its own vendored text without marking the dispute."
+  },
+  {
+   "answer_words": "What we actually argued about, letter after letter, was who should lead: one bishop, or a council of elders. The other real fight was whether Christ truly suffered in the flesh.",
+   "source_words": "This record does not manufacture a doctrinal dispute this world's own texts do not actually contain (pahc.witness.god-and-argument tensions); against: Justin, First Apology 26, 'Marcion, a man of Pontus, who is even at this day alive, and teaching his disciples to believe in some other god greater than the Creator.'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Added by the adjudicator; a reading-note error the answer repeats. pahc.witness.god-and-argument cites Justin's First Apology, and the same work (ch. 26 and 58, anf01, same vendored file; not among the supplied passages) reports Marcion teaching another god than the Creator: a dispute about God within this world's window (80-193). Saying the world's real fights were only leadership and Christ's flesh leaves this out and narrows the picture the visitor asked about."
+  },
+  {
+   "answer_words": "But that gathering was about whether to receive a movement. It was not about settling what God is.",
+   "source_words": "churches in Asia did meet, often and in many places, over a new movement of prophecy among them - but that was a decision about whether to receive a movement (pahc.witness.god-and-argument positions)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (second reader). The visitor asked who settled disagreements; the record itself calls the Asian gatherings 'a decision', the nearest this world comes to settling a dispute by assembly, but the answer does not say what was decided or how the dispute over Christ's flesh was handled. The anti-Montanist and Ignatius passages were not resolved."
+  },
+  {
+   "answer_words": "Rome argued those men had served blamelessly and should not have been removed.",
+   "source_words": "The church at Corinth had removed some of its presbyters, its elders, from office. (pahc.story.first-clement-corinthian-dispute telling)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader). Craft: unexplained term. 'Presbyters' is used here and in the preceding sentence with no gloss, after the answer had said 'elders'; the record's telling glosses it, the answer does not."
+  }
+ ]
+}

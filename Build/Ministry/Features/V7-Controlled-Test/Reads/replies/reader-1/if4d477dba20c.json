@@ -1,0 +1,81 @@
+{
+ "item_id": "if4d477dba20c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The answer attributes the worship details (pre-dawn hymn, oath, meal) to what the two tortured women said, which the outsider-view record explicitly forbids: the details came from Pliny's informants."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "By folding the informants' testimony into the torture, it changes the very point the visitor asked about: how far torture compromises the source."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Its closing doubts (\"Whether what those two women said under torture is what they would have said freely\") are reasonable in themselves, but they rest on the misattribution, so the reliability judgment goes beyond what the records establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It addresses reliability directly, but it never gives the key distinction the records supply (informants' report versus tortured witnesses), so the answer is partial and misleading."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the outsider's words apart from the community's own and does not speak for the enslaved women."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with plain concrete sentences and the voice's own care for the enslaved sisters."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states plainly the silence of the enslaved, but its uncertainty about the account is overstated, because the answer itself wrongly ties the whole account to the torture."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community (\"among us\", \"an enslaved sister or brother\")."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two paragraphs, sized well to a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain throughout; ministrae is explained as the governor's own Latin word."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "A Roman governor, Pliny, wrote to the emperor that he had two enslaved women among us tortured to learn the truth about what Christians did. He called them ministrae - his own Latin word for them, not necessarily ours. What he learned, or said he learned, is this: we met before dawn on a set day, sang a song to Christ as God, and bound ourselves by oath not to steal, not to break faith, not to commit adultery.",
+   "source_words": "a claim that the worship details came from the tortured ministrae",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view use_note not_for. Its text says \"A Roman governor wrote down what he was told\" and that he \"also had two enslaved women tortured to find out more\". Its means says the account is \"Pliny's report of what informants told him\". The answer presents the worship details as the fruit of the torture."
+  },
+  {
+   "answer_words": "The torture is real, and it gives us the closest thing we have to an outside description of what we actually did.",
+   "source_words": "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view use_note means. The outside description comes from the informants' report, not from the torture, so the opening sentence sets up the wrong link for the whole reliability answer."
+  },
+  {
+   "answer_words": "Whether what those two women said under torture is what they would have said freely, we have no way of knowing. The words are his, not theirs.",
+   "source_words": "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what his own informants told him, not what he personally witnessed - and part of what he learned came from two enslaved women he tortured, not a neutral survey.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view tensions. The record says only \"part\" of what Pliny learned came from the women. The answer's reliability verdict treats the whole account as coerced testimony and never names the informants, which the visitor most needs to judge reliability."
+  },
+  {
+   "answer_words": "His final judgment was that he found nothing but a depraved and immoderate superstition.",
+   "source_words": "He also had two enslaved women tortured to find out more. He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say. He wrote that he found nothing but a depraved and immoderate superstition.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Type other: lost link between the torture and its result. In pahc.witness.outsider-view text, the \"nothing but ... superstition\" finding follows the torture of the women. The answer moves it to a general \"final judgment\" and so loses that what the torture actually yielded was this verdict, not the worship details."
+  }
+ ]
+}

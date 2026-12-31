@@ -1,0 +1,12 @@
+source_file: sarpi_historia-particolare-paolo-v-republica-di-venetia-ita_mirandola1624.txt
+assignments:
+- row_id: sarpi_historia-particolare-paolo-v-republica-di-venetia-ita_mirandola1624--sarpi-historia-particolare-1624
+  work: Sarpi, Historia particolare (1624)
+  author: sarpi
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Sarpi's history of the Venetian Interdict in Italian, a Google scan. It sits on the nearest
+    entry because S-110 is not on the tree. OCR fair. Held for S-110.

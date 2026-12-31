@@ -1,0 +1,93 @@
+{
+ "item_id": "re4b334eec85d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, dates or named facts to get wrong; the claims about the person are general and nothing in the pack contradicts them."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is cited, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Teachings such as \"The body prays with the soul. The body fasts with it\" and \"The Word does not compel\" are stated as the world's teaching with no passage in the pack behind them."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives one line on what the speaker is and then turns the question into 'what is a person,' so the visitor's real question about the speaker gets only a partial answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "\"We are the voice of the Christians of Alexandria\" speaks for the whole community, though the world core warns that every surviving source is literate and educated."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads warmly and naturally, with the world's imagery of turning toward God."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not mention the record's thin places or that the voice is built from literate sources only, and these matter for a question about what the speaker is."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, with the world's convictions about the whole person and participation in God."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short but indirect, and it ends by turning the question back on the visitor rather than finishing the answer."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and psyche is glossed as it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past its own years or uses modern framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of an anthropology (image, whole person, participation), but not the tradition's own texts or arguments."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "We are the voice of the Christians of Alexandria, those who read the Scriptures here and were changed by them.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions (1): the voice rests on literate sources only, so claiming to be the voice of the Christians of Alexandria overstates its scope and does not say plainly what the speaker is"
+  },
+  {
+   "answer_words": "The body prays with the soul. The body fasts with it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack record or passage speaks to this; plausible for the world, but it is unsupported here"
+  },
+  {
+   "answer_words": "It was your whole self, body and heart together (psyche)",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Lexicon flag alx.term.psyche glosses psyche as 'soul' and 'the whole human person ... alive through the body'; tagging 'body and heart together' with psyche blurs soul and body"
+  },
+  {
+   "answer_words": "The Word does not compel. He invites, he teaches, he draws.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers it; Clement's Instructor persuasion theme supports the spirit of it, but it is not in this pack"
+  }
+ ]
+}

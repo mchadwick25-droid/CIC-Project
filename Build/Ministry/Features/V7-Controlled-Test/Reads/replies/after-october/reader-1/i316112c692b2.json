@@ -1,0 +1,22 @@
+{
+ "item_id": "i316112c692b2",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The poet sang of the Only-Begotten who was with Deity and came to dwell among us.",
+   "source_words": "The poet confesses the Only-Begotten who was with Deity and came to dwell among us.",
+   "type": "other: genre shift - a prose homily recast as song",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god text and sources: this line is sourced to syr.source.ephrem-three-homilies, 'On Our Lord', which is a prose homily, not a hymn (the passage itself was not located). Changing 'confesses' to 'sang' makes it support the answer's main claim, 'We sang him more than we defined him'."
+  },
+  {
+   "answer_words": "We sang him more than we defined him.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles / not_for: a claim that the confession stands free of its anti-Jewish disputational frame",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. XVII.1-2 (npnf213 lines 27096-27412); syr.dw.was-jesus-god use_note.not_for and tensions. The record's central confession comes from a prose disputation against Jewish objections. The answer drops that setting completely and presents the world's speech about Jesus as praise alone, which the record forbids."
+  }
+ ]
+}

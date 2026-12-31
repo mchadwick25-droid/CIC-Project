@@ -1,0 +1,40 @@
+{
+ "item_id": "rafd0330efca5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its date for Tatian, its account of Aphrahat and Ephrem, and its caution on the Syriac name all match the pack's records."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted, and the records are used as they describe the harmony's place in worship."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the records bear and marks the name of the harmony as unsettled."},
+  "answers_the_question": {"score": 1, "reason": "It rightly declines to judge Rabbula and gives the in-window picture instead, but leaves the visitor's word 'Peshitta' and the separated Gospels of its own years untouched."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Aphrahat and Ephrem distinct as witnesses and does not make one speak for more than the records show."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but stiff, with an opening that sounds like a disclaimer rather than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what it cannot know about Rabbula and that the harmony's Syriac name is not secure, without hedging the well-attested use."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' but frames the world through 'the record given us here', partly describing it from outside."},
+  "conversational_quality": {"score": 1, "reason": "The opening sentence is long and procedural before the substance arrives."},
+  "general_user_accessibility": {"score": 2, "reason": "The harmony is explained as one woven story and the Syriac name is glossed."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'they close in 410, and the record given us here says nothing of him' speaks in the project's own words about its window and evidence rather than from inside the world."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the harmony's place but little of what hearing one continuous Gospel meant for the world's faith."},
+  "readability_northstar": {"score": 1, "reason": "The first sentence runs to about fifty words with nested clauses, though the rest is clear."},
+  "no_ai_tells": {"score": 1, "reason": "The opening disclaimer and the etic phrase 'is not securely attested' sound like a scholar's or assistant's hedge rather than the world's own voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "they close in 410, and the record given us here says nothing of him, his reasons, or the Peshitta",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the Representative uses the project's own framing (a window closing in 410, 'the record given us here'), which the world itself could not speak of"
+  },
+  {
+   "answer_words": "The Syriac name Ewangeliyon da-Mhallete, “Gospel of the Mixed,” is not securely attested in our own years",
+   "source_words": "the term record uses the name as the tradition's own later designation and says so",
+   "type": "other: etic hedge in the Representative's voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.contested.diatessaron-name concedes field; 'securely attested' is the outside scholarly idiom the project's writing standard reserves for the Facilitator"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "item_id": "r14cb017ecae7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Gushtazad (Usthazanes) story is retold with invented details: the fall was 'recently', not years before; he was not brought before the king with Simeon; and he was not killed before Simeon's eyes."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The martyr story does fit as an example of return after denial, but it stands in for the pack's direct teaching on penitence, which goes unused."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our record names no sin past all forgiving' passes over Aphrahat's warning that the wound hidden out of shame becomes gangrenous and 'is not able to be healed'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers only late and by implication, through a story, and never states the world's teaching that God does not reject the penitent."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A martyr memory carried by a later Greek history is used as the world's whole answer, with no mention of Aphrahat's own pastoral teaching."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person telling a kept story warmly and simply."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags that the martyr-record tells the story 'in its own dress', but states invented details flatly and overstates the record's silence on unforgivable sin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the Persian church's memory ('Simeon our bishop', 'our kept memory')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Well sized, but indirect: a story in place of an answer, then a stop."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'That is as far as this stage goes' is meta-framing from outside the world's own voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a moving example but none of the tradition's own reasoning, such as penitence as medicine, confession of the wound, or Ezekiel's 'turn and live'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "and years before, under pressure, he had renounced his faith.",
+   "source_words": "for the eunuch had been formerly a Christian, but had recently yielded to authority, and had worshiped the sun.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28926-28928."
+  },
+  {
+   "answer_words": "Then he was brought before the king with Simeon our bishop, saw Simeon stand firm, and returned.",
+   "source_words": "When Symeon was being conducted to prison, Usthazanes ... who happened to be sitting at the gates of the palace, arose to do him reverence. Symeon reproachfully forbade him in a loud and haughty voice, averted his countenance, and passed by",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28922-28934: his return was caused by Simeon's rebuke at the palace gate, not by standing trial beside him."
+  },
+  {
+   "answer_words": "He was put to death first, before Simeon's own eyes, going ahead of the bishop he had once failed to imitate.",
+   "source_words": "he became inflamed with passion, and commanded that the eunuch’s head should be struck off with a sword.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28950-28978: Usthazanes is executed separately while Simeon is held in prison; nothing places Simeon as witness."
+  },
+  {
+   "answer_words": "Our record names no sin past all forgiving.",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VII.3, aphrahat_demonstrations-2-7_hallock1932.txt line 40: the one who hides his wound out of shame 'is not able to be healed'; VII.6 (line 43) says a second wounding is healed only with difficulty."
+  },
+  {
+   "answer_words": "That is as far as this stage goes.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Meta-framing in the Representative's voice; no world source uses it, and it cuts off before the pack's own answer ('For God does not reject the penitent', Dem. VII.2, hallock line 39)."
+  },
+  {
+   "answer_words": "Among us the fall we feared most was denial: setting down the faith when the king demanded it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source in the pack ranks denial as the most feared fall; Sozomen II.9 shows apostasy under Shapur but makes no such ranking."
+  }
+ ]
+}

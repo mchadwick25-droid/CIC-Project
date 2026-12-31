@@ -1,0 +1,28 @@
+source_file: semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642.txt
+assignments:
+- row_id: semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642--imperio-de-la-china-stele
+  work: Imperio de la China i cultura evangélica en él (Madrid, 1642)
+  author: semedo-alvaro
+  locus: Tercera parte, chapter I, on the ancient stone found near Siganfu and its inscription (file line
+    8818 to 9674, host lines 8806-9662)
+  atlas_ids:
+  - china-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: Semedo's Jesuit account of the finding of the Xi'an stone and what the Society made of it, in
+    Spanish, printed some seventeen years after the finding; primary for the Jesuit
+    reading, ready to quote once checked against the scan.
+  language: spa
+- row_id: semedo-alvaro_imperio-de-la-china-y-cultura-evangelica-spa_madrid1642--imperio-de-la-china-church-of-the-east
+  work: Imperio de la China i cultura evangélica en él (Madrid, 1642)
+  author: semedo-alvaro
+  locus: 'Tercera parte, chapter I: the stone''s inscription and its Syriac letters (file line 8857 to
+    9674, host lines 8845-9662)'
+  atlas_ids:
+  - the-church-of-the-east-on-the-silk-road
+  role: context
+  confidence: needs-ruling
+  note: A seventeenth-century Jesuit reading of the Church of the East's Tang-dynasty stone; context for
+    how the monument was first understood, not a source of the Church of the East itself. The OCR is fair
+    and quotes need the page image.
+  language: spa

@@ -1,0 +1,14 @@
+source_file: bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882.txt
+assignments:
+- row_id: bermejo-y-carballo_glorias-religiosas-de-sevilla-spa_1882--bermejo-glorias-religiosas-de-sevilla-the-cofradia-de
+  work: 'Bermejo, Glorias religiosas de Sevilla: the Cofradía de Nuestra Señora de los Ángeles (los Negritos)'
+  author: bermejo-y-carballo
+  locus: file lines 20108-21163
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century history of the Seville confraternities, with a chapter on the black brotherhood
+    of Our Lady of the Angels and a summary of its rule of 1554. The rule itself was not found in print.
+    Context. Held for S-91.
+  language: spa

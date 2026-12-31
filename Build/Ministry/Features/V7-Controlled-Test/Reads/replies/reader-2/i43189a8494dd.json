@@ -1,0 +1,73 @@
+{
+ "item_id": "i43189a8494dd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The persecution details match alx.dw.empire, but 'The church met openly' and 'Our meeting places were known' appear in no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "alx.dw.record's point that the world's books are public and checkable is repurposed as evidence that the church assembled openly."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling the persecution experience 'courage in the open, not concealment' goes past a record that lists 'Bishops fled'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers no in the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the community at a fitting level of generality, and it admits that some fled and others were killed."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is crisp and direct, like a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It asserts open assembly and known meeting places as settled facts, though the cited records say nothing about where or how the church met."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's memory of intermittent danger."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a simple factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and needs no specialist knowledge."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The church met openly. ... Our meeting places were known.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Neither alx.dw.empire nor alx.dw.record, nor the cited Contra Celsum and Eusebius VII.25 passages, says anything about where or how openly the community assembled. The claims are unsupported by the cited material."
+  },
+  {
+   "answer_words": "Our teachers taught in the open - Origen answered the pagan critic Celsus by name, point by point, in published books.",
+   "source_words": "Our account stands on our own books. They survive, they are public, and they were public from the start. Origen answered Celsus by name, point by point, in the open.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "In alx.dw.record (use_note: 'its claims rest on public, checkable books'), 'in the open' is about the world's evidence being public and checkable. The Contra Celsum preface (anf04 lines 35870-39086) shows a written reply made at Ambrosius's request. Neither speaks to whether believers assembled openly or hid."
+  },
+  {
+   "answer_words": "Teachers' fathers were beheaded. Bishops fled. Property was seized. That was courage in the open, not concealment.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.empire lists flight among the persecution experiences. Calling the whole list 'courage in the open, not concealment' mischaracterizes flight and seizure, and it contradicts the answer's own later 'some did flee - bishops among them'."
+  }
+ ]
+}

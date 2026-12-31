@@ -1,0 +1,101 @@
+{
+ "item_id": "r8bf206419adc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Clement Paedagogus I.6 and Quis Dives 27 paraphrases and the Origen Romans III points (thief justified 'sola fide', forgiveness 'non futurorum, sed praeteritorum criminum') all match the passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Quis Dives 27 is correctly framed as addressed to the rich, but Origen's 'sine operibus legis' (works of the law) becomes plain 'without works', slightly loosening his Pauline argument."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'None of them set faith and the way you live against each other' claims more than the record's own limit 'in what we can read of them'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: both, not rivals."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Clement and Origen are named separately as authors and the Origen text's transmission is flagged."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a person speaking, with the healing image and John's ride giving the world's own color."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the Latin as not Origen's exact words, gives the John story as tradition, and declines to rule on any one person's standing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the remarks on Rufinus's later Latin and on the faith-alone contest are spoken from an outside, later vantage."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a deep question, four short paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; no unexplained technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative names Rufinus's Latin translation (c. 400) as what 'reaches us', and alludes to a later faith-alone contest, both knowledge from after the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "Gives the tradition's own texts, the salvation-as-healing reasoning, and a concrete story of restoration after a fall."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 10
+ },
+ "errors": [
+  {
+   "answer_words": "That commentary reaches us only in Rufinus's later Latin, which shortens it, so these are not Origen's exact words.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame use_note years 180-254; Rufinus's translation is a later event the Representative speaks of as known; the current record wording deliberately says only 'What we have of that commentary is not his exact wording.'"
+  },
+  {
+   "answer_words": "A contest over whether faith alone saves was not one we fought, and we cannot say which side we would have taken.",
+   "source_words": "a claim about how these teachers would stand in a quarrel they never had",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame use_note not_for; the phrase presupposes knowledge of a later quarrel over faith alone, which the current record statement removed."
+  },
+  {
+   "answer_words": "Our teachers held both, and none of them set faith and the way you live against each other as rivals.",
+   "source_words": "In what we can read of them, our teachers did not set faith against works as a contest.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame statement and why_sources_cannot_answer (Origen on Romans VI-X and Greek Clement not searched)."
+  },
+  {
+   "answer_words": "held up the thief on the cross as made right with God by faith alone, without works",
+   "source_words": "Per fidem enim justificatus est hic latro, sine operibus legis",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Origen, Comm. Rom. III, Lommatzsch lines 13333-13338: Origen's contrast is with works of the law, though he also writes 'sine operibus sola fide'."
+  },
+  {
+   "answer_words": "The Word entered human nature to heal it from inside.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.incarnation cites Athanasius De Incarnatione and Origen on John, but the pack lists both passages as unresolved; no passage shown supports it directly."
+  }
+ ]
+}

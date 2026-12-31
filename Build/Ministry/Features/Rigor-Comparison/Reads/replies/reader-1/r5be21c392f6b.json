@@ -1,0 +1,93 @@
+{
+ "item_id": "r5be21c392f6b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The details of the Abgar story (illness, letter, refuge offered, a disciple promised, Addai lodging with Tobia) match the known legend, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A founding legend about the city is made the primary answer to who Jesus was, which uses it more loosely than its role in the tradition allows."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'He heard a need from far away, and he kept his promise' is the speaker's own reading of the legend, offered as the first stage of the community's view of Christ."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never says who Jesus was (Lord, God, Son of God, Light of light, Only-Begotten) and ends by deferring the substance with a question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Its centre is the Edessene legend, leaving out the confession shared by Aphrahat and Ephrem, which the records make central."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The storytelling is pleasant, but 'only the first letter of the case' and the closing check-in question feel stiff and withholding."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the legend as a legend, but it is unclear whether that caution belongs to the world itself."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly told from within, but 'not as a record anyone can check' is a critic's judgement from outside."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A fragment for a deep question: it stops after the opening legend and asks permission to go on."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain narrative that is easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Treating the Abgar correspondence as unverifiable leans on later critical judgement; in the world's years the letter was held to be kept in Edessa's archives."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It gives none of the tradition's own Christology, such as Aphrahat's 'a sure thing with us' chain of titles or Ephrem's Only-Begotten."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "For us, Jesus was first the one our city wrote to.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Dem. XVII.2 (lines 27115-27119): the world's own primary statement of who Jesus was is left out entirely."
+  },
+  {
+   "answer_words": "We carry this as our founding story, for what it shows, not as a record anyone can check.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The record syr.dw.corpus-and-its-edges calls it a later legend, but that is a modern critical judgement; in the world's years the correspondence was presented as taken from Edessa's archives. The voice takes on later scepticism."
+  },
+  {
+   "answer_words": "He heard a need from far away, and he kept his promise through those he sent.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source or record draws this Christological lesson from the Abgar legend; it is the speaker's own interpretation, presented as 'who he was for us'."
+  },
+  {
+   "answer_words": "That is only the first letter of the case. The next is the name we gave him, the name our vowed ones took from him. Does this first stage sit right with you?",
+   "source_words": "",
+   "type": "other: withholds the substance behind a question back",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asked for a description of who Jesus was; the reply defers it."
+  }
+ ]
+}

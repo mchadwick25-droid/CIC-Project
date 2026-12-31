@@ -1,0 +1,12 @@
+source_file: gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631.txt
+assignments:
+- row_id: gustavus-adolphus_causes-for-which-he-is-constrained-to-move-into-germany_butter-bourne1631--gustavus-adolphus-the-causes-to-move-with-an-armie-into
+  work: Gustavus Adolphus, The causes ... to move with an armie into Germany (English, 1631)
+  author: gustavus-adolphus
+  locus: whole file
+  atlas_ids:
+  - scandinavian-reformation-kingdoms
+  role: tradition
+  confidence: needs-ruling
+  note: The Swedish crown's declaration of 1630 for entering the German war, in English. Second witness,
+    OCR poor. Held for S-03.

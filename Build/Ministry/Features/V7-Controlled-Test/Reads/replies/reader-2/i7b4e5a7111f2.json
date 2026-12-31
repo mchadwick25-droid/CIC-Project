@@ -1,0 +1,81 @@
+{
+ "item_id": "i7b4e5a7111f2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows its records, but it gives the flood date as a firm 201 against the record's caution and drops 'securely' from the baptistery claim, and no source passage resolved to check against."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The chronicle entry and the baptistery are used for what they are, as civic and archaeological traces."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says the king's scribes' account 'names the building' and calls the line 'our earliest hard trace' before it admits the line may be a later insertion."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once, site by site."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Nisibis and Edessa evidence distinct and separates legend from record."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is mostly clear, but the last paragraph is a clipped list and 'Scholars name that dispute plainly' slips into an outside voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the interpolation dispute, but only after stating the church line as fact, and it gives 201 without the 202 alternative."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member about 'our bishop' and 'our letters'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our bishop', 'the siege', 'our letters' and 'legend' refer to things the reader has not been told about."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That is our earliest hard trace.\n\nThe account was written by the king's own scribes, not by anyone among us. It names the building.",
+   "source_words": "Whether the line is original, or was added later by another hand, is not settled. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 telling and use_note.not_for ('a claim that the church-destruction line is certainly original, since Bauer disputes it'). The answer credits the royal scribes with naming the church, which is exactly the point in dispute, before it raises the dispute. Source passage unresolved in the vendored text."
+  },
+  {
+   "answer_words": "The church the great flood destroyed in 201",
+   "source_words": "not_for: a claim that the date is certainly 201, as the edition's footnote computes 202",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.story.edessa-flood-201 use_note.not_for; the record's own telling says 'around the year 201'."
+  },
+  {
+   "answer_words": "It is the only building of ours from those years that can be dated.",
+   "source_words": "It is the only building of ours from those years that can be dated securely.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: qualifier dropped. syr.dw.remains text; the record's tension notes other Nisibis cathedral remains that are reconstructed but not securely dated. Dropping 'securely' overstates the claim. The Kayaalp source is not vendored."
+  },
+  {
+   "answer_words": "Our letters date themselves. Our hymns were copied by later hands into books that still exist. The city chronicle was drawn from real archives. And legend has to be sorted carefully from record.",
+   "source_words": "the sage's letters date themselves to the year ... The beloved story of the king who wrote to Jesus is a legend.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained references. syr.dw.corpus-and-its-edges text names the sage's letters and the Abgar legend, but the answer refers to 'our letters' and 'legend' without saying whose or which, so a general reader cannot follow."
+  }
+ ]
+}

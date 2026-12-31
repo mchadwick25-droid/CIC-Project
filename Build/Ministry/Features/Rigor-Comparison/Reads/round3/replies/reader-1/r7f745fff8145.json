@@ -1,0 +1,93 @@
+{
+ "item_id": "r7f745fff8145",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations, and the facts about Tatian, c. 172, Aphrahat and Ephrem match the records, but the reply adds a present-day fact and a claim about the harmony's survival that no source passage supports."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records it draws on are used as they describe themselves, with no source pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says Rabbula is a name 'our record does not reach', but the contested_claim record places the displacement at the world's edge and holds Rabbula's role as contested, so the reply under-claims and misstates what the records hold."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines the question directly and then gives useful context about the harmony, so it answers only part of what was asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Aphrahat and Ephrem are shown as two voices that both assume the harmony, and no single author speaks for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking and uses the world's image of the Gospel as one unfolding story."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flattens a contested attribution into 'we can make nothing of it' instead of saying plainly that the displacement is real and only Rabbula's personal role is disputed."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly spoken from inside the world, but it steps outside to speak of 'Today' and of what survives afterward."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to the question and speaks directly."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and the harmony and its Syriac name are explained in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative says 'Today the Syriac churches still read the Peshitta' and speaks of the harmony's later non-survival, which is knowledge from after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the harmony's place in worship and its two witnesses, but only in outline, with little of the tradition's own reasoning about the Gospel as one story."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Today the Syriac churches still read the Peshitta in their worship.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Reply paragraph 1; the Representative frames things by 'Today' and states later church practice as known. Record syr.contested.rabbula-peshitta not_for: 'a claim that this transition occurred inside the world's own window'."
+  },
+  {
+   "answer_words": "Even that harmony does not survive as a whole book among us.",
+   "source_words": "the text itself survives only indirectly (commentary, translations, disputed fragments)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete senses.evidential describes the modern state of the evidence; within the world's own years the harmony was the text read aloud in worship (syr.gravity.diatessaron-normative), so speaking of its non-survival 'among us' leans on later knowledge."
+  },
+  {
+   "answer_words": "Bishop Rabbula and the Peshitta, as you are calling it, are names our record does not reach, so we will not guess at his reasons or at what the change cost.",
+   "source_words": "The displacement itself is real and well-dated at the level that matters here: the harmony's two-century normative run ends in the early fifth century, at or just past this world's own boundary, and Rabbula's episcopate is when the shift becomes visible. Only the personal causal claim is contested.",
+   "type": "other (retreats into 'we cannot say' where the records speak, and hides a contested claim instead of naming the contest)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta, fields claim, held_against and concedes."
+  },
+  {
+   "answer_words": "We can make nothing of it, because no writing of ours holds that decision.",
+   "source_words": "Bishop Rabbula of Edessa, at the close of our years or just after, was the one who set the harmony aside.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.contested.rabbula-peshitta treats the matter as contested at the window's edge rather than wholly outside the record; the reply hedges it into nothing instead of stating the disagreement."
+  }
+ ]
+}

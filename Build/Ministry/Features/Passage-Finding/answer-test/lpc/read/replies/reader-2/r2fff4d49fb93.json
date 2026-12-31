@@ -1,0 +1,46 @@
+{
+ "item_id": "r2fff4d49fb93",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Every fact matches the sources, but the Augustine quotation is a modern rendering presented in quotation marks as his words, not the vendored text verbatim ('That man, therefore, obtains heaven who walks in the way which not only aspires thitherward...')."},
+  "contextual_integrity": {"score": 1, "reason": "Augustine's letter answers a pagan's claim that all religions aspire to heaven, while Cyprian's maxim is about heretics who confess Christ, and calling them 'the same line' blurs those two settings slightly, though the reply then names the audiences correctly."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We held to one way' and 'the same line' extend single passages into a shared stance a little beyond what the passages establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers the 'one way out of many' charge in the first sentence, with the world's reason."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It distinguishes Augustine from Cyprian and names their audiences, but opens with 'We held to one way' as though Augustine's letter spoke for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the ark and the way-that-arrives images, and the 'narrow word and the open door' line."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly says the bishops do not speak here about those who never heard of Christ, which matches the records."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as one of 'us' who were persecuted, using the bishops' own reasoning."},
+  "conversational_quality": {"score": 2, "reason": "Three short paragraphs suit a large question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Augustine wrote back to him' has no named antecedent (Nectarius is never mentioned), and 'heretics' is used without a plain gloss."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years or tradition."},
+  "depth_score": {"score": 2, "reason": "It gives Augustine's aspire-versus-arrive distinction, Cyprian's ark image and his call to repent while living, which is the tradition's own reasoning."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Augustine wrote back to him: “So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”",
+   "source_words": "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven.",
+   "type": "other (modern rendering presented as a verbatim quotation; addressee 'him' left unnamed)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Augustine, Letter CIV to Nectarius 12, cic/texts/npnf101_augustine-confessions-letters.xml lines 42243-42246; the meaning is kept, but the wording is the record's modern_rendering and Nectarius is never named."
+  },
+  {
+   "answer_words": "Cyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church.",
+   "source_words": "you have indicated, not the fruition, but the desire of heaven as common to all religions.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Augustine's Letter CIV 12 answers a pagan about all religions; Cyprian Ep. LXXII.21 (anf05 lines 38899-38919) is about heretics' baptism; the witness record's use_note bars 'a claim that Augustine held the same view, since these passages do not say so'."
+  },
+  {
+   "answer_words": "We held to one way",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The quote record lpc.quote.that-man-therefore-obtains-heaven, use_note not_for: 'a claim that Augustine speaks here for every Christian in his world'; the reply grounds the collective 'we' in that one letter."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r10dec80ed925",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is made, but the archery picture is given as 'our' image when it comes from a project record, not from the passages, which use the physician."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's frame of the Word as physician, which also includes 'righteous judgment' and 'Thy sins be forgiven thee', is narrowed into a claim that sin carries no guilt at all."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'An arrow that misses is guilty of nothing' goes beyond the record, which says only that the teachers did not speak of guilt at birth, and it is not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It implies 'no' at once, but leaves out what the teachers actually held about birth: a real, universal fall from Adam, inherited as death and weakness."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement's physician frame is not named and is replaced with an archery image the sources do not show, voiced for the whole community."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and personal, with a clear central image carried through."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It presents the answer as settled and does not mention that Origen allowed infant baptism 'for remission of sins' or that his ideas on the soul's origin were open questions."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's convictions about the image, the wound and turning."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Right length for the question, direct and unhurried."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and followable; hamartia is explained when it is used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No later knowledge or outside framing appears."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real reasoning about sin as misdirection and healing, but leaves out the Adamic fall, inherited mortality and the soul's own consent, which are central in the world's witness."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Our word for sin is missing the mark (hamartia), and the picture is archery. An arrow that misses is guilty of nothing; it has not landed where it was sent.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression \"therefore,\" according to which the righteous judgment follows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786); the archery image appears only in project record alx.term.hamartia (named-not-rechecked), and no passage says sin carries no guilt"
+  },
+  {
+   "answer_words": "Guilt is not our word. We do not picture a newborn in a courtroom, owing a debt.",
+   "source_words": "Adam's fall cast its shadow over every soul. Death and disorder came down to all of us, and no one reached God unwounded.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.original-sin text and positions ('a real, universal fall: inherited mortality and disorder'); the reply never names Adam's fall or what is inherited from birth"
+  },
+  {
+   "answer_words": "Sin is that aim bent toward lesser goods that cannot fill it, a real condition we all share.",
+   "source_words": "a defined theology of infant baptism, which they received as custom",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.original-sin not_for; Origen elsewhere (homilies, not in pack) links infant baptism to remission of sins, a tension the reply leaves out while answering the birth question as settled"
+  },
+  {
+   "answer_words": "So a soul declared innocent but still aimed wrong has not been helped; it needs turning.",
+   "source_words": "He heals the soul itself by precepts and gifts—by precepts indeed, in course of time, but being liberal in His gifts, He says to us sinners, \"Thy sins be forgiven thee.\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2 (anf02 lines 18785-18786): forgiveness is itself one of the Word's healing gifts; the record says 'not only forgiven', not that forgiveness does not help"
+  }
+ ]
+}

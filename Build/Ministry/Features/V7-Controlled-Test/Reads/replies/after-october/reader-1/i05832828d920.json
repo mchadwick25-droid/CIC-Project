@@ -1,0 +1,14 @@
+{
+ "item_id": "i05832828d920",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The apostles preached what they had received from the Lord, and in turn appointed others to carry it forward when they themselves were gone.",
+   "source_words": "to be bishops and deacons of those who should afterwards believe",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870), cited by pahc.witness.how-we-know. Clement's chapter is about the 'order of ministers': the apostles appointed bishops and deacons, and he uses this to argue against deposing Corinth's presbyters. The answer turns it into a chain for passing on the message about Jesus ('to carry it forward'). That shifts the passage from church office to transmission of knowledge. The record makes the same move. My filed contextual-integrity score treated this use as faithful."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+  "item_id": "r29d0c8004d4b",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Timothy rendering matches the source's Questions I, VIII, X and XI in sense, and the Didymus details (four visits over ten years, blind from four, never learned to read, interpreted Scripture word by word) match Palladius IV."},
+    "contextual_integrity": {"score": 1, "reason": "Timothy's canonical answers on clerical practice are offered as proof that teaching authority 'shifted' from the school to the bishop, which is not what those rulings are about."},
+    "interpretive_fidelity": {"score": 1, "reason": "The school-to-bishop shift and the claim that the tradition 'reached the table, the fast and the home through rulings like these' are interpretations presented as plain fact."},
+    "answers_the_question": {"score": 1, "reason": "The Facilitator gives a short general answer, but Theon talks about how the tradition was handed on inside his own years and never ties that back to the visitor's question about 'exact' continuity."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It separates the school channel from the whole-community channel and marks how thin the record is for villages, Coptic speakers and women."},
+    "natural_and_engaging": {"score": 1, "reason": "Parts read well ('Baptism and the bread asked nothing of a person's letters'), but the long block quotation and the scattered Didymus aside make it feel assembled."},
+    "honest_uncertainty": {"score": 1, "reason": "It is candid about gaps in the record, but it states the reconstructed school-to-bishop shift as settled."},
+    "world_embodiment": {"score": 2, "reason": "Theon speaks as a member ('We held what the apostles had handed down') in the world's own terms."},
+    "conversational_quality": {"score": 1, "reason": "It is long and indirect for the question and runs through several loosely joined topics."},
+    "general_user_accessibility": {"score": 1, "reason": "'Catechumen', 'illuminated' and 'Paschal fast' sit inside the quotation unexplained, and 'catechumen' is never glossed."},
+    "inside_time_and_tradition": {"score": 1, "reason": "Theon draws on Palladius's account, which the reading card dates to about 419-420, after his own years end in 400."},
+    "depth_score": {"score": 1, "reason": "It gives the world's two channels of transmission and its stages of formation, but only in outline, and it gives no reasoning on what keeping a tradition 'whole' meant."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 16, "supported": 11},
+  "errors": [
+    {
+      "answer_words": "You can see that shift in the plain questions people brought to the bishop near the end of our years.",
+      "source_words": "The Canonical Answers of Timothy ... to the Questions Proposed to Him concerning Bishops and Clerics.",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "npnf214 lines 44111-44129: the answers settle clerical and sacramental discipline and say nothing about teaching moving from a school to the bishop."
+    },
+    {
+      "answer_words": "The tradition reached the table, the fast and the home through rulings like these.",
+      "source_words": "A bishop's rulings from the 380s, not lay voices.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Reading card for alx.quote.timothy-ordinary-questions (whose_view); the rulings show clerical guidance, not how the tradition actually reached homes."
+    },
+    {
+      "answer_words": "Later, after the break between Origen and Demetrius and as the bishop's authority grew after Nicaea, the weight of teaching moved to the bishop.",
+      "source_words": "formation_confidence: Dominant Modern Reconstruction",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.gravity.learning-formation is rated Dominant Modern Reconstruction, but the reply states it as plain fact."
+    },
+    {
+      "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+      "source_words": "Palladius, a Galatian visitor writing about 419-420, recalls the blind teacher Didymus.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "Reading card for alx.story.didymus-meeting; Lausiac History IV (palladius file line 211) was written after the Representative's window ends in 400, although the visits fall inside it."
+    }
+  ]
+}

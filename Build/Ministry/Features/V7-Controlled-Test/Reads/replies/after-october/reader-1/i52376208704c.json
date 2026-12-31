@@ -1,0 +1,14 @@
+{
+ "item_id": "i52376208704c",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "It is the only outside description of our worship that survives.",
+   "source_words": "then elaborate meals were brought in, and sacred books of theirs were read aloud",
+   "type": "other: overstated uniqueness",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lucian, Peregrinus 12 (c. 165, inside this world's 70-200 window; not vendored, wording from the Loeb translation). It is an outsider's description of Christians sharing meals and reading their scriptures together. Hostile rumours about the Christian banquet also survive from the same period (Fronto, as reported in Minucius Felix, Octavius 9). The outside referee raises the same point. Pliny is the earliest and fullest outside account, but he is not the only one. The answer is about reliability, so presenting him as the sole witness raises his weight in a way the evidence does not support. The answer follows pahc.limit.material-remains, whose locus calls Pliny 'this world's only outside, non-Christian description of its worship', so the record has the same overstatement."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+source_file: montoya-antonio-ruiz_tesoro-de-la-lengua-guarani-spa-grn_madrid1639.txt
+assignments:
+- row_id: montoya-antonio-ruiz_tesoro-de-la-lengua-guarani-spa-grn_madrid1639--tesoro-de-la-lengua-guarani
+  work: Tesoro de la lengua guaraní (Madrid, 1639)
+  author: montoya-antonio-ruiz
+  locus: the address to the priests (about host line 560); the dictionary (host lines 811-73594)
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: Montoya's Guaraní-Spanish vocabulary, a primary source in its own languages for how the Jesuits
+    rendered Christian terms in Guaraní; the Guaraní forms need the page image before they are quoted.
+    Held ahead of S-28 (the Paraguay river missions to 1650).
+  language: spa

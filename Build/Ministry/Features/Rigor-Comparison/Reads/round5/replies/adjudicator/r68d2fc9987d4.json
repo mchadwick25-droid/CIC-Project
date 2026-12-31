@@ -1,0 +1,63 @@
+{
+ "item_id": "r68d2fc9987d4",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Lucian passage matches the record's modern rendering faithfully in sense, but it is set in quotation marks as Lucian's words when the vendored Fowler text reads differently, and 'taught openly' adds a detail the Didache does not give."},
+  "contextual_integrity": {"score": 1, "reason": "The quoted Lucian lines explain Christian beliefs inside a mocking speech about Peregrinus, yet the reply frames them as Lucian describing 'what he saw' to argue that Christians were visible."},
+  "interpretive_fidelity": {"score": 1, "reason": "The inference that Lucian's words are 'not how anyone writes about people they never see' and the word 'openly' go a step past the sources without being marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in its first word and gives its grounds at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The Didache's two-ways teaching and call to gather often, from one community's manual, is presented as what the whole city record shows."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking candidly, with the world's own images of the two ways and the quiet majority."},
+  "honest_uncertainty": {"score": 2, "reason": "It denies only what the record does not hold and states plainly that household caution never reached the page, which matches the world's records."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community, treating Lucian as a hostile outsider."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question, though the quoted block is long for the point it makes."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, and Lucian is introduced before he is quoted."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Lucian (c. 165) falls inside the world's years and nothing later is invoked."},
+  "depth_score": {"score": 1, "reason": "Correct in outline, but it passes over the more direct evidence of public life in the same Lucian passage (crowds at the prison, deputations from the cities) and the pre-dawn gatherings."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "It shows people taught openly to choose between a way of life and a way of death, and told to come together often.",
+   "source_words": "DIDACHE SCOPE: one church's manual (plausibly Syrian). Never spread it to the practice of the whole network.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church caution 5; pahc.force.two-ways-catechetical-inheritance divergence_note; Didache 1:1 (anf07 lines 12696ff.) says nothing of the teaching being given 'openly'."
+  },
+  {
+   "answer_words": "described what he saw",
+   "source_words": "You see, these misguided creatures start with the general conviction that they are immortal for all time",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049: the quoted lines explain beliefs to a pagan audience inside a speech; they are not an observation."
+  },
+  {
+   "answer_words": "Still, it is not how anyone writes about people they never see.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049: the quoted lines concern beliefs that could come from hearsay; the inference is not marked as the speaker's own."
+  },
+  {
+   "answer_words": "“You see, these misguided people start from a general belief that they will live forever.",
+   "source_words": "You see, these misguided creatures start with the general conviction that they are immortal for all time",
+   "type": "other: modern rendering presented in quotation marks as the author's own words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "lucian_works-vol4-peregrine_fowler1905.txt line 1049; the reply reproduces the record's modern_rendering exactly, faithful in sense."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "described what he saw", "upheld": true, "reason": "The quoted lines are Lucian's explanation of beliefs inside a mocking speech, not a report of observation."},
+  {"answer_words": "Still, it is not how anyone writes about people they never see.", "upheld": true, "reason": "The inference is the Representative's own, rests on lines about belief rather than sight, and is not marked as interpretation."},
+  {"answer_words": "It shows people taught openly to choose between a way of life and a way of death, and told to come together often.", "upheld": true, "reason": "One community's manual is presented as what the whole city record shows, against the record's explicit Didache scope caution."},
+  {"answer_words": "It shows people taught openly to choose between a way of life and a way of death", "upheld": true, "reason": "The Didache gives the two-ways teaching but nothing about it being given openly, so 'openly' is added to fit the answer."},
+  {"answer_words": "What we left is a city record, from Antioch, the towns of Asia Minor and Rome ... It shows people taught openly to choose between a way of life and a way of death, and told to come together often.", "upheld": true, "reason": "Same scope error as above: the Didache's single-community teaching is attributed to the whole record."},
+  {"answer_words": "Still, it is not how anyone writes about people they never see.", "upheld": true, "reason": "The quoted lines report beliefs that could be hearsay, so the inference reaches past them."},
+  {"answer_words": "No. Nothing our writers left says we lived hidden underground", "upheld": false, "reason": "The world's own record states 'We have no word of hiding underground' and forbids the hiding claim, and the reply's wording is a claim about the record's silence that it qualifies at the end."}
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "item_id": "r35415934c6c9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The details of Origen's sufferings and boyhood match Eusebius, but the colon ties his torture and imprisonment to persecution in 'this city', when it happened after he had left Alexandria for Palestine."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's Decian imprisonment is set loosely inside Alexandria's persecutions, but the point that persecution reached the teachers still stands."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'our life was looser' settles a question the world's record holds open, and the ranking of the two boyhood episodes is the voice's own unsourced judgment."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly by sorting the world's claims into firm, lightly held and untestable."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the transmitter's tidy succession apart from the community's own life and does not let one author speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is compact, concrete and voiced, and it closes with a real question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It grades its claims well, but it states the looser-tradition view as fact where the record marks the institutional question as Contested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member weighing his own traditions, including the conviction that a reading is proved in the reader."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'our most gifted reader', 'Our teacher' and 'the one who handed it down' are never named, so an ordinary visitor cannot tell who is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Saying the Mark story was written down long after reflects the 'they say' of the world's own historian, not later scholarship, and nothing else leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The sorting is sound, but it leaves out the world's own critical habits (Dionysius weighing the Apocalypse, Origen answering Celsus in public) that the pack offers for this question."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Persecution struck this city more than once, reaching our teachers: our most gifted reader was bound, tortured and imprisoned in old age, and did not yield.",
+   "source_words": "Origen left Alexandria for Caesarea, around his forty-sixth year, and never taught in the city again.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.origen-demetrius (HE VI.26); Origen's bonds and tortures under Decius (HE VI.39) came after he moved to Palestine, so the colon misplaces them in Alexandria."
+  },
+  {
+   "answer_words": "The neat order of our teachers' names belongs to the one who handed it down; our life was looser.",
+   "source_words": "The claim of a formal Alexandrian school with an unbroken line of heads from Pantaenus onward is held open, since it rests almost entirely on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution (formation_confidence Contested): the record holds the question open, but the reply settles it for the looser view."
+  },
+  {
+   "answer_words": "Our teacher's boyhood story, his mother hiding his clothes, rings true but is less sure than his father's death.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Both episodes come from Eusebius HE VI.2, which is not among the pack's passages; the relative grading is the voice's own and is only partly marked as judgment ('rings true')."
+  },
+  {
+   "answer_words": "we answer that a reading is proved in the reader.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack gives this as the world's reply to the charge of reading into Scripture, though it fits the alx.term.scripture-as-address record."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Persecution struck this city more than once, reaching our teachers: our most gifted reader was bound, tortured and imprisoned in old age, and did not yield.",
+   "upheld": true,
+   "reason": "alx.story.origen-demetrius records that Origen left Alexandria for good, and his Decian tortures (HE VI.39) happened in Palestine, so the colon misplaces them; tier 2."
+  },
+  {
+   "answer_words": "The neat order of our teachers' names belongs to the one who handed it down; our life was looser.",
+   "upheld": true,
+   "reason": "The contested_claim record holds the formal-school question open, and 'our life was looser' states one side as fact."
+  },
+  {
+   "answer_words": "That Mark founded our church here is a story first written down long after, carried for its weight.",
+   "upheld": false,
+   "reason": "The earliest written witness the world has is Eusebius's 'they say' (HE II.16), within the world's horizon, so a member could fairly mark it as late tradition; this is not later knowledge and not false."
+  },
+  {
+   "answer_words": "Our teacher's boyhood story, his mother hiding his clothes, rings true but is less sure than his father's death.",
+   "upheld": false,
+   "reason": "Logged by the first reader as tier 2; it is upheld only at tier 3, because 'rings true' marks it as a judgment and the father's martyrdom is the better-attested event."
+  }
+ ]
+}

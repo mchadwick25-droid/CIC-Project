@@ -1,0 +1,16 @@
+source_file: burton_life-and-times-of-bishop-challoner-v1_1909.txt
+assignments:
+- row_id: burton_life-and-times-of-bishop-challoner-v1_1909--burton-the-life-and-times-of-bishop-challoner-vol-i-1909
+  work: Burton, The Life and Times of Bishop Challoner, vol. I (1909)
+  author: burton
+  locus: introduction from file line 663 (host 651); Chapters I-XXII from file line 1366 (host 1354)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: A life of Bishop Richard Challoner by a Catholic priest and college vice-president, 1909; this
+    volume covers 1691-1758, with chapters on the state of English Catholics in 1730, the Garden of the
+    Soul, the visitations and the quarrel with the Regulars. Context for the English Catholics of the
+    middle of the eighteenth century, not their own voice. Held ahead of S-15 (English and Welsh Catholics
+    after 1650).
+  language: eng

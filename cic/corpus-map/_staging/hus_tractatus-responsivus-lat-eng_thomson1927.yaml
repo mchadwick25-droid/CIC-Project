@@ -1,0 +1,19 @@
+source_file: hus_tractatus-responsivus-lat-eng_thomson1927.txt
+assignments:
+- row_id: hus_tractatus-responsivus-lat-eng_thomson1927--tractatus-responsivus-latin-first-edition-by-s-h-thomson
+  work: Tractatus responsivus (Latin, first edition by S. H. Thomson)
+  author: hus
+  locus: the Latin text follows the editor's English introduction
+  atlas_ids:
+  - the-hussite-and-bohemian-brethren-movement
+  role: tradition
+  confidence: provisional
+  language: lat-eng
+  date: {start: 1412, end: 1412, source: "Thomson's introduction (file lines 905-920): earliest date early September 1412, after Jacobellus's posicio; latest date Hus's departure from Prague in early October 1412; Sedlák, cited at line 1617, dates it late 1412. The attribution to Hus rests on the editor's argument", formation_confidence: Dominant Modern Reconstruction}
+  note: A Latin tract on the sixteen articles condemned as Wyclif's, printed here for the first time.
+    The attribution to Hus rests on the editor's argument from tone, content and use of Wyclif, and the
+    editor states that no manuscript names Hus; the vendored file must not be quoted as Hus's own words
+    without saying so. The English introduction also treats Hus's borrowing from Wyclif. Latin text clean
+    (word-form coverage against a clean Latin vocabulary 0.83) and quotable once checked against the page
+    image, but the authorship is the editor's inference and not established by a manuscript ascription;
+    treat any quotation as 'the tract attributed to Hus by Thomson'. The front matter reads as noise.

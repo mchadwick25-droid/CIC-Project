@@ -1,0 +1,12 @@
+source_file: semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810.txt
+assignments:
+- row_id: semple_history-of-the-rise-and-progress-of-the-baptists-in-virginia_1810--semple-history-of-the-rise-and-progress-of-the-baptists-in-virginia-1810
+  work: Semple, History of the Rise and Progress of the Baptists in Virginia (1810)
+  author: semple
+  locus: whole file
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia Baptists' own history of 1810, with the Separate Baptists and Sandy Creek. It
+    sits on the nearest entry because S-96 is not on the tree. OCR poor to fair. Held for S-96.

@@ -1,0 +1,64 @@
+{
+ "item_id": "r2c3fe9212839",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The closing claim that the Persian sage taught 'only the vowed life could truly overcome the death that Adam brought' is invented and goes against Aphrahat's teaching of faith and its works for every believer."},
+  "contextual_integrity": {"score": 0, "reason": "Aphrahat's teaching on the covenant is turned into a claim about overcoming Adam's death, which changes his point."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented supposition as the sage's teaching and as everyone's view."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that the inheritance was not called guilt."},
+  "fidelity_to_the_world": {"score": 0, "reason": "'so all of us held without exception' makes one author speak for the whole world and presents a practice as universal."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but stiff, with hedging about 'surviving words'."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges on newborns but then states an invented teaching as held 'without exception', presenting it as settled."},
+  "world_embodiment": {"score": 1, "reason": "It speaks partly from inside and partly about 'the teaching that has come down to us' from outside."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'the vowed life' and 'the Persian sage' are given without explanation, and the second sentence is long and nested."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'in the teaching that has come down to us' and 'Our surviving words' speak from after the Representative's own time about what survived."},
+  "depth_score": {"score": 1, "reason": "It gives the core of the death-from-Adam teaching, little else, and an invented close."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence runs long with a semicolon join, and the phrasing is somewhat abstract."},
+  "no_ai_tells": {"score": 1, "reason": "'so we cannot honestly claim one' is a disclaimer-style hedge."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "As the Persian sage taught, and so all of us held without exception, only the vowed life could truly overcome the death that Adam brought.",
+   "source_words": "For when any one is brought nigh unto faith, it is laid for him upon the Stone, that is our Lord Jesus Christ. ... But when Moses came, he proclaimed the resurrection, and Death knew that his kingdom is to be made void.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Demonstration I.2-4 (lines 24584ff.) and XXII.2 (lines 27994ff.): faith and the house of works are for anyone brought near to faith, and death's kingdom is made void through the resurrection. No source says only the vowed life overcomes death."
+  },
+  {
+   "answer_words": "and so all of us held without exception",
+   "source_words": "a claim that Aphrahat's order was the whole network's teaching",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.what-must-one-do, use_note.not_for."
+  },
+  {
+   "answer_words": "Not in those terms, in the teaching that has come down to us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'come down to us' is the view of a later reader looking back at surviving texts."
+  },
+  {
+   "answer_words": "Our surviving words do not work out a fuller account of a newborn's standing before God in the terms you are using",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'surviving words' speaks from after the world's own time."
+  },
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "other: paraphrase narrows the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1."
+  }
+ ]
+}

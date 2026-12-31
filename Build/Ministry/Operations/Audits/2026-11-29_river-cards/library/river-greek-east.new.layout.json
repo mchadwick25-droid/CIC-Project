@@ -1,0 +1,745 @@
+{
+  "id": "river-greek-east",
+  "lane": 3,
+  "title": "Greek East",
+  "dates": "From James, first bishop of Jerusalem in Eusebius's list, to today",
+  "datesNote": "The map places the river's first tradition at 185 only to place it there. No old source gives that year. The card's first line is Eusebius's list of the bishops of Jerusalem, from James to the siege under Hadrian that ended the Jewish revolt. He gives no years for them. Later dates are the old sources' own reckoning, or the years that translators and modern writers print, and each line says which. The tree carries the river to today through the living churches it names.",
+  "shortDescription": "The river of the Greek-speaking churches of Palestine, Syria, Asia Minor and Constantinople, and later of Russia and the Balkans, known today as Orthodoxy. Its living churches include the Greek Church, the Russian Orthodox Church and the Orthodox churches of the Balkans.",
+  "timeline": [
+    {
+      "when": "From James, first in Eusebius's list of Jerusalem's bishops, to the reign of Aurelian",
+      "headline": "Jerusalem's bishops, a Palestinian council on Easter, and the council at Antioch",
+      "witness": "Eusebius of Caesarea, Church History",
+      "lines": [
+        {
+          "when": "from James to the siege under Hadrian",
+          "text": "Eusebius lists fifteen bishops of Jerusalem, from James, called the brother of the Lord, to Judas. He says all of them belonged to the circumcision.",
+          "reference": "Eusebius, Church History IV.5.3-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 21180-21183, 21222-21263",
+          "note": "Eusebius gives the list where he says the bishops of the circumcision ceased. He gives no years for them.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that Narcissus was the fifteenth bishop of Jerusalem since the siege under Hadrian that ended the Jewish revolt. From then on, he says, the church there was made up of Gentiles, and Marcus was the first Gentile bishop. He counts Narcissus the thirtieth in regular succession from the apostles.",
+          "reference": "Eusebius, Church History IV.5.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 21222-21225; Eusebius, Church History V.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28795-28836, 28877-28888",
+          "confidence": "Documented"
+        },
+        {
+          "when": "in the tenth year of Commodus, about 189",
+          "text": "Eusebius names the bishops of three churches in that year. Serapion is bishop of Antioch, Theophilus presides at Caesarea in Palestine, and Narcissus has charge of Jerusalem.",
+          "reference": "Eusebius, Church History V.22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31002-31076",
+          "note": "Commodus's first year is about 180, so his tenth is about 189. The translator's note on this line gives 189.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius says a writing is still extant from the bishops who met in Palestine, led by Theophilus of Caesarea and Narcissus of Jerusalem. They agreed that the resurrection of the Lord should be kept on the Lord's day only.",
+          "reference": "Eusebius, Church History V.23, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31262-31271",
+          "note": "Eusebius names writings on the same question from Rome under Bishop Victor's name, from Pontus, Gaul and Corinth.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "date unknown",
+          "text": "Eusebius writes that many pupils came to Origen at Caesarea. He names Theodorus, later known as Gregory, and his brother Athenodorus as especially celebrated.",
+          "reference": "Eusebius, Church History VI.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36568-36571, 36676-36678",
+          "confidence": "Documented"
+        },
+        {
+          "when": "in the time of Gallienus",
+          "text": "At Antioch, Eusebius writes, Paul of Samosata held that Christ was by nature a common man. Pastors from every direction hurried to a synod, a meeting of bishops, there. Among them were Firmilian of Caesarea in Cappadocia and the brothers Gregory and Athenodorus.",
+          "reference": "Eusebius, Church History VII.27-28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41838-41861, 41870-41892, 41901-41906",
+          "note": "Eusebius ties the meetings to the reign of Gallienus by the death of Dionysius of Alexandria during them.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "in the reign of Aurelian",
+          "text": "Eusebius writes that a final synod of many bishops excommunicated Paul. He says Malchion, a presbyter, or elder, and head of the sophist school at Antioch, exposed him in a debate that stenographers took down.",
+          "reference": "Eusebius, Church History VII.29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41915-41930, 41936-41984",
+          "note": "Eusebius says the record of the debate was still extant in his day.",
+          "confidence": "Documented"
+        }
+      ]
+    },
+    {
+      "when": "From Nicaea in 325 to Constantinople in 381",
+      "headline": "Nicaea's creed, a place of honor for Jerusalem, Macrina and Basil, and New Rome",
+      "lines": [
+        {
+          "when": "325",
+          "text": "The Council of Nicaea sets out its creed. The Son is \"of the substance of the Father\", \"being of one substance\" with him. The council anathematizes, or curses and cuts off, those who say \"there was a time when the Son of God was not\".",
+          "reference": "Council of Nicaea, creed, cic/texts/npnf214_seven-ecumenical-councils.xml lines 2285, 2408-2429",
+          "note": "The year 325 is the translator's heading.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "325",
+          "text": "Canon 7, one of the council's rulings, says that custom and ancient tradition have prevailed that the bishop of Aelia, that is Jerusalem, be honored. He has the next place of honor, and the metropolis, the chief church of the province, keeps its due dignity.",
+          "reference": "Council of Nicaea, canon 7, cic/texts/npnf214_seven-ecumenical-councils.xml lines 3600-3604",
+          "note": "The year 325 is the translator's heading.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "date unknown",
+          "text": "Gregory of Nyssa writes that his sister Macrina took their brother Basil in hand. She drew him from the pride of oratory toward what Gregory calls philosophy. Basil gave up the fame of speaking for a life of work with his own hands, and his renunciation of property was complete.",
+          "reference": "Gregory of Nyssa, Life of Macrina, cic/texts/gregory-nyssa_life-of-macrina_clarke1916.txt line 136",
+          "note": "The file is W. K. Lowther Clarke's English of 1916.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "381",
+          "text": "At Constantinople, canon 3 gives the bishop of Constantinople the prerogative of honor after the bishop of Rome, \"because Constantinople is New Rome.\"",
+          "reference": "First Council of Constantinople, canon 3, cic/texts/npnf214_seven-ecumenical-councils.xml lines 13208, 14396-14400",
+          "note": "The year 381 is the translator's heading.",
+          "confidence": "Widely Accepted"
+        }
+      ]
+    },
+    {
+      "when": "From John's ordination, about 398, to Chalcedon in 451",
+      "headline": "John deposed, a quarrel over Mary's title, two natures defined, and New Rome's rank",
+      "lines": [
+        {
+          "when": "26 February, about 398",
+          "text": "Socrates writes that after Nectarius died, the church of Constantinople sent for John, a presbyter of Antioch. John was ordained bishop on the 26th of February.",
+          "reference": "Socrates, Church History VI.2, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 17038-17115",
+          "note": "Socrates dates by consuls: Nectarius died in the consulate of Caesarius and Atticus, and John was ordained in the next, of Honorius and Eutychian. The translator's notes give these as 397 and 398.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "date unknown",
+          "text": "Socrates writes that the bishops met at the Oak, near Chalcedon, and cited John four times. He refused to come, saying they were his enemies, and asked for a general council. They deposed him, Socrates says, without giving any other cause than his refusal to obey the summons. An imperial decree then sent him into exile.",
+          "reference": "Socrates, Church History VI.15, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 18260-18307",
+          "note": "Socrates says Theophilus of Alexandria had shown open hostility to John.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "date unknown",
+          "text": "Socrates writes that Nestorius, the new bishop of Constantinople, had brought a presbyter named Anastasius from Antioch. Anastasius preached, \"Let no one call Mary Theotocos: for Mary was but a woman; and it is impossible that God should be born of a woman.\" Nestorius defended him in several sermons, and the dispute divided the church.",
+          "reference": "Socrates, Church History VII.32, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 20526, 20551, 20697-20747",
+          "note": "Theotocos is the title Mother of God (council text, lines 16299-16301).",
+          "confidence": "Documented"
+        },
+        {
+          "when": "date unknown",
+          "text": "Socrates gives his own judgment. Having read Nestorius's writings, he finds him an unlearned man. He cannot agree that Nestorius followed Paul of Samosata or Photinus, or denied Christ's divinity, but says Nestorius seemed scared at the word Theotocos, Mother of God.",
+          "reference": "Socrates, Church History VII.32, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 20748-20756",
+          "note": "This is Socrates's judgment, kept in his voice.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "date unknown",
+          "text": "Cyril of Alexandria's first anathematism curses anyone who will not confess that the Emmanuel is very God, and the Holy Virgin therefore Mother of God. Nestorius's answer curses anyone who says the Emmanuel is \"true God, and not rather God with us\", or who calls Mary \"the mother of God the Word\".",
+          "reference": "Cyril, twelve anathematisms, and Nestorius's counter-anathematisms, cic/texts/npnf214_seven-ecumenical-councils.xml lines 16294-16318",
+          "note": "The translator prints Nestorius's answers from Migne's edition of Marius Mercator. An anathematism is a ruling that curses, and cuts off from the church, whoever holds a teaching.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "451",
+          "text": "At Chalcedon the council teaches one Christ, \"perfect in Godhead and perfect in manhood\". He is \"consubstantial\", of one being, \"with the Father\" as to his Godhead and \"consubstantial with us\" as to his manhood. He is to be confessed \"in two natures\", \"unconfusedly, immutably, indivisibly, inseparably\".",
+          "reference": "Council of Chalcedon, definition, cic/texts/npnf214_seven-ecumenical-councils.xml lines 18942, 20278-20298",
+          "note": "The year 451 is the translator's heading.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "451",
+          "text": "Canon 28 says the Fathers gave privileges to the throne of old Rome \"because it was the royal city\". It says the hundred and fifty bishops at Constantinople gave \"equal privileges\" to the throne of New Rome, ranked next after Rome, and it decrees the same. The archbishop of Constantinople is to ordain the metropolitans of the Pontic, Asian and Thracian dioceses.",
+          "reference": "Council of Chalcedon, canon 28, cic/texts/npnf214_seven-ecumenical-councils.xml lines 22216-22242",
+          "note": "The year 451 is the translator's heading for the council. Here a diocese is a large region of the empire, and a metropolitan is the bishop of a province's chief city.",
+          "confidence": "Widely Accepted"
+        }
+      ]
+    },
+    {
+      "when": "From Zeno's Henoticon, 482, to the council of 553",
+      "headline": "A formula for unity, Hagia Sophia restored, and a council against defenders of Theodore and Ibas",
+      "lines": [
+        {
+          "when": "482",
+          "text": "Evagrius copies the Henoticon, or Instrument of Union, of the emperor Zeno, written to Alexandria, Egypt, Libya and Pentapolis. Zeno writes that archimandrites and hermits begged him with tears to procure unity for the churches. He holds to the creed of Nicaea and Constantinople, anathematizes Nestorius and Eutyches, and anathematizes anyone with other teaching \"at Chalcedon or in any synod whatever\".",
+          "reference": "Evagrius, Church History III.13-14, cic/texts/evagrius-scholasticus_ecclesiastical-history_walford1846.txt lines 589-590, 5875, 5922-5934, 5953-5958, 5990-5996, 6026-6030",
+          "note": "The year 482 is the translator's running head. The edition's table of contents puts these chapters in Book III.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "date unknown",
+          "text": "Procopius writes that in the rebellion called Nika \"the lowest dregs of the people\" burned the church that the people of Byzantium call Sophia, Wisdom. Justinian restored it, with Anthemius of Tralles and Isidorus of Miletus as architects.",
+          "reference": "Procopius, Buildings I.1, cic/texts/procopius_buildings_stewart1888.txt lines 398-424",
+          "note": "Procopius wrote the Buildings in praise of Justinian's works.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "553",
+          "text": "The council's twelfth capitulum, or chapter, anathematizes anyone who defends Theodore of Mopsuestia. The council says Theodore taught that the Word of God is one person and Christ another. Its fourteenth does the same for anyone who defends the letter of Ibas to Maris the Persian, which, the council says, calls Cyril a heretic.",
+          "reference": "Second Council of Constantinople, capitula XII and XIV, cic/texts/npnf214_seven-ecumenical-councils.xml lines 22849, 23902-23979",
+          "note": "The year 553 is the translator's heading.",
+          "confidence": "Widely Accepted"
+        }
+      ]
+    },
+    {
+      "when": "From the Sixth Council, 680 to 681, to 787",
+      "headline": "Two wills defined, and images attacked and defended",
+      "lines": [
+        {
+          "when": "680 to 681",
+          "text": "The Sixth Council meets in Constantinople, in the hall of the imperial palace called Trullus. It declares that in Christ \"are two natural wills and two natural operations\". His human will, it says, follows, \"as subject to his divine and omnipotent will\".",
+          "reference": "Third Council of Constantinople, definition, cic/texts/npnf214_seven-ecumenical-councils.xml lines 24540, 25764-25768, 25862-25868",
+          "note": "The years are the translator's heading.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "date unknown",
+          "text": "John of Damascus writes that some find fault with Christians \"for worshipping and honouring the image of our Saviour\", of Mary and of the saints. He answers that God made man in his own image, which is why people show reverence to one another. As Basil says, he writes, \"the honour given to the image passes over to the prototype\", the one the image shows.",
+          "reference": "John of Damascus, Exposition of the Orthodox Faith IV.16, cic/texts/npnf209_hilary-poitiers-john-damascus.xml lines 36226-36242",
+          "note": "The file is the English of the Nicene and Post-Nicene Fathers.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "754",
+          "text": "The acts of 787 preserve the definition of an iconoclast council of 754. In the translator's shortened English, it says that the unlawful art of painting living creatures blasphemed the Incarnation. It says that a painter who makes an image and calls it Christ depicts the Godhead, which cannot be depicted.",
+          "reference": "Definition of the iconoclast council, read at Nicaea II, cic/texts/npnf214_seven-ecumenical-councils.xml lines 39196-39211, 39250-39253, 39268-39272",
+          "note": "The year 754 is the translator's heading. He says his shortened text follows Hefele for the most part. We have this text because the acts of 787 read it aloud, and then read the answer to it.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "787",
+          "text": "The Second Council of Nicaea defines that \"the venerable and holy images\" are to be set forth in churches. It says they are to be given \"due salutation and honourable reverence\", \"not indeed that true worship of faith\" which belongs to God alone. It says, too, that \"the honour which is paid to the image passes on to that which the image represents\".",
+          "reference": "Second Council of Nicaea, definition, cic/texts/npnf214_seven-ecumenical-councils.xml lines 37859, 39729-39753",
+          "note": "The year 787 is the translator's heading.",
+          "confidence": "Widely Accepted"
+        }
+      ]
+    },
+    {
+      "when": "From the middle of the ninth century to 1054",
+      "headline": "Slavonic translators, Vladimir's baptism, and the legates' bull",
+      "lines": [
+        {
+          "when": "about the middle of the ninth century, in Mouravieff's phrase",
+          "text": "Mouravieff tells of the ninth century in History of the Church of Russia. He writes that the Bulgarians, the Moravians and the Slavonians of Illyria had received baptism about its middle. He sets this in the reign of the emperor Michael and the patriarchate of Photius. Cyril and Methodius, two learned Greek brothers, translated the New Testament and the service books into Slavonic, he says.",
+          "reference": "Mouravieff, History of the Church of Russia, introduction, pp. 7-8, cic/texts/mouravieff_history-of-the-church-of-russia_blackmore1842.txt lines 890-904",
+          "note": "Mouravieff was an official of the Russian Holy Synod writing in 1838. This is an Orthodox account, centered on Russia.",
+          "confidence": "Dominant Modern Reconstruction"
+        },
+        {
+          "when": "6496 (988)",
+          "text": "The Russian Primary Chronicle says that in 6496 (988) Vladimir marched against Kherson, a Greek city. It says he vowed to be baptized if the city's water was cut off. The emperors Basil and Constantine told him he would have their sister only if he was baptized.",
+          "reference": "Russian Primary Chronicle, cic/texts/russian-primary-chronicle_cross1930.txt lines 10353-10389",
+          "note": "The 988 in brackets is the translator Cross's. The Chronicle's own year, 6496, counts years from the creation.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "6496 (988)",
+          "text": "The Chronicle says the bishop of Kherson baptized Vladimir, who at once received his sight. It says the priests then told him to believe in the seven councils. The seventh, at Nicaea, \"cursed those who do not worship images\".",
+          "reference": "Russian Primary Chronicle, cic/texts/russian-primary-chronicle_cross1930.txt lines 10412-10431, 10496-10514",
+          "note": "The cure of his eyes stays in the Chronicle's voice.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "1054",
+          "text": "The legates of the pope, Cardinal Humbert, Archbishop Peter of Amalfi and the chancellor Frederick, sign a bull against Michael, patriarch of Constantinople. It calls him \"abusive dictum patriarcham\", wrongly called patriarch. Among many errors, it charges that he and his supporters cut out of the creed that the Spirit proceeds from the Son. It says of him and his followers \"sint anathema Maranatha\", let them be accursed, unless they repent.",
+          "reference": "Bull of excommunication against Michael Caerularius, in Mirbt, Quellen zur Geschichte des Papsttums, no. 228, cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt lines 9938-9990",
+          "note": "This is the legates' own charge, in Latin. The card holds no Greek text of the answer. The year 1054 is in Mirbt's heading.",
+          "confidence": "Documented"
+        }
+      ]
+    },
+    {
+      "when": "From 1347 to 1453",
+      "headline": "Palamas's teaching affirmed, and Constantinople under the sultan",
+      "lines": [
+        {
+          "when": "1347, by the Bonn edition's margin",
+          "text": "The emperor John Cantacuzenus writes in his History that the bishops drew up a tome, a written ruling, on the faith. In it they confessed that Akindynos and his party thought wrongly and impiously. They said Palamas and his like taught in agreement with the divine theologians. The patriarch John, who shared Akindynos's view, lost his throne.",
+          "reference": "John Cantacuzenus, History IV, Bonn edition vol. 3, Latin version, cic/texts/cantacuzenus_historiarum-libri-iv-v3-grc-lat_schopen1832.txt lines 1413-1419; the Greek is at lines 1383-1391",
+          "note": "Cantacuzenus writes of his own reign. The year is the margin of the Bonn edition, which reads 1347 on the pages either side of this passage. The Latin is the edition's parallel version.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "29 May 1453",
+          "text": "Fortescue, in The Orthodox Eastern Church, writes that the Turks took Constantinople on 29 May 1453. Mehmed II then had the metropolitans choose George Scholarios as patriarch, Gennadios II. He was chosen, Fortescue says, because he was \"a bitter enemy of the union\" with Rome made at the Council of Florence. The sultan gave him a berat, a charter defining his rights, and each later patriarch received one.",
+          "reference": "Fortescue, The Orthodox Eastern Church (1908), ch. 6, p. 217, and ch. 8, p. 241, archive.org item orthodoxeasternc00fortuoft, scan text lines 10632-10642, 11681-11716",
+          "note": "Fortescue was a Catholic priest, and he writes sharply of this arrangement. This is a Catholic outsider's account.",
+          "confidence": "Dominant Modern Reconstruction"
+        }
+      ]
+    },
+    {
+      "when": "From 1589 to 1672",
+      "headline": "A patriarch for Moscow, Nikon's corrected books, Avvakum's account, and a synod at Jerusalem",
+      "lines": [
+        {
+          "when": "19 January 1589, in Mouravieff's account",
+          "text": "Mouravieff writes that Jeremiah II, patriarch of Constantinople, came to Moscow to ask the tsar for help, deprived by the Turks of his ancient patriarchal church. He says a great synod met at Moscow on 19 January 1589. The tsar told it of Jeremiah's consent to appoint a patriarch for Moscow.",
+          "reference": "Mouravieff, History of the Church of Russia, p. 128 and appendix p. 303, cic/texts/mouravieff_history-of-the-church-of-russia_blackmore1842.txt lines 6001-6006, 13501-13524",
+          "note": "Mouravieff was an official of the Russian Holy Synod. This is an Orthodox account, centered on Russia.",
+          "confidence": "Dominant Modern Reconstruction"
+        },
+        {
+          "when": "1655, by the margin of Mouravieff's page",
+          "text": "Mouravieff writes that Nikon, soon after becoming patriarch, found that the printed Moscow books differed from the earliest copies. He asked the tsar to call a council. It answered, \"It is meet and right to correct the new books by the old Slavonic and Greek manuscripts\".",
+          "reference": "Mouravieff, History of the Church of Russia, pp. 204-205, cic/texts/mouravieff_history-of-the-church-of-russia_blackmore1842.txt lines 9248-9310",
+          "note": "The year is the figure printed in the margin of Mouravieff's page.",
+          "confidence": "Dominant Modern Reconstruction"
+        },
+        {
+          "when": "date unknown",
+          "text": "Mouravieff writes that Nikon asked the visiting patriarchs Macarius of Antioch and Gabriel of Serbia how the sign of the cross was made in the East. He says each answered that the Orthodox Greek Church had always joined \"the three first large fingers\".",
+          "reference": "Mouravieff, History of the Church of Russia, pp. 206-207, cic/texts/mouravieff_history-of-the-church-of-russia_blackmore1842.txt lines 9360-9381",
+          "note": "Mouravieff was an official of the Russian Holy Synod. This is an Orthodox account, centered on Russia.",
+          "confidence": "Dominant Modern Reconstruction"
+        },
+        {
+          "when": "date unknown, in Lent after Nikon became patriarch",
+          "text": "Avvakum writes in his own Life that Nikon sent a letter in Lent. It said, \"According to the tradition of the holy Apostles and the Fathers, it is not seemly to make obeisance in church to the knee, it should be no lower than the girdle, and moreover it behoves you to sign yourselves with three fingers\". He writes, \"It was as if Winter was of a mind to come; our hearts froze.\"",
+          "reference": "Avvakum, Life of the Archpriest Avvakum by Himself, cic/texts/avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt lines 2102-2132",
+          "note": "Avvakum opposed Nikon's changes. This is his own account, in the English of Harrison and Mirrlees (1924).",
+          "confidence": "Documented"
+        },
+        {
+          "when": "1672, the year on the edition's title",
+          "text": "The Synod of Jerusalem under Dositheus, patriarch of Jerusalem, meets in 1672. In its third decree it says God predestined to glory those he had chosen and condemned those he rejected. He did so, it says, because he foreknew who would use free will rightly and who wrongly.",
+          "reference": "Synod of Jerusalem, Decree III, cic/texts/dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt lines 140-150, 4404-4419",
+          "note": "The year is on the title of Robertson's 1899 English edition. The title page says the synod condemned a confession published under the name of Cyril Lucar.",
+          "confidence": "Widely Accepted"
+        }
+      ]
+    },
+    {
+      "when": "From 1721 to 1850",
+      "headline": "The Holy Synod, Platon's teaching on the Spirit, a Greek national church, and a Synod-approved catechism",
+      "lines": [
+        {
+          "when": "1721, in Mouravieff's account",
+          "text": "Mouravieff writes that a council at the start of 1721 read and signed a Spiritual Regulation for governing the Russian church. The Most Holy Governing Synod was then opened before Peter the Great, he says, and its title took the patriarchs' place in the prayers. Stephen, guardian of the patriarchal throne, became its president.",
+          "reference": "Mouravieff, History of the Church of Russia, pp. 283-284, cic/texts/mouravieff_history-of-the-church-of-russia_blackmore1842.txt lines 12646-12706",
+          "note": "Mouravieff was an official of the Russian Holy Synod, so this is an account from inside it.",
+          "confidence": "Dominant Modern Reconstruction"
+        },
+        {
+          "when": "in Peter the Great's reign",
+          "text": "In lecture 12 of his Lectures on the History of the Eastern Church, Stanley writes of Peter's reform. Its main constitutional change, he says, was the abolition of the office of patriarch. In its place came \"a Synod consisting of prelates, presided over by the Emperor or his secretary\". He adds that the Czar's power \"was hardly altered by the change\".",
+          "reference": "Stanley, Lectures on the History of the Eastern Church, lecture 12, p. 380, archive.org item lectureseasternc00stanuoft, scan text lines 22663-22676",
+          "note": "Stanley was an Anglican dean. This is his reading, and he sets it against Western ideas of church and state.",
+          "confidence": "Dominant Modern Reconstruction"
+        },
+        {
+          "when": "first published in 1765, as his translator Pinkerton gives it",
+          "text": "Platon, whom his translator Pinkerton calls the late metropolitan of Moscow, wrote a Summary of Christian Divinity. He says the Holy Spirit proceeds \"from the Father alone\", and that the Roman church \"daringly added\" the words \"and from the Son\". He also calls the question an unsearchable mystery, not to be much disputed.",
+          "reference": "Platon, Present State of the Greek Church in Russia (Pinkerton, 1814), pp. 156-157, cic/texts/platon_present-state-of-the-greek-church-in-russia_pinkerton1814.txt lines 146-149, 5758-5782",
+          "note": "The year 1765 is the translator Pinkerton's, in his memoir. The teaching is Platon's own, written against the Roman addition.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "1833, and 1850 for the Tomos",
+          "text": "Fortescue writes that the Greeks fighting the sultan would not depend on the patriarch, because his see had long tied its policy to the sultan's government. In July 1833, he says, the Greek Parliament at Nauplion declared the national church autocephalous, with a Holy Directing Synod. In 1850 the patriarch Anthimos held a synod whose Tomos, or decree, recognized the Greek church as autocephalous but laid down how it must be governed.",
+          "reference": "Fortescue, The Orthodox Eastern Church (1908), ch. 10, pp. 312-313, archive.org item orthodoxeasternc00fortuoft, scan text lines 14796-14861",
+          "note": "Fortescue was a Catholic priest, and he writes sharply of the quarrel between Athens and the patriarchate. This is a Catholic outsider's account. Autocephalous means governing itself, with its own head.",
+          "confidence": "Dominant Modern Reconstruction"
+        },
+        {
+          "when": "1839, the year on the catechism's title page",
+          "text": "The Longer Catechism of the Orthodox, Catholic, Eastern Church was approved by the Most Holy Governing Synod and printed at Moscow in 1839. It answers that there have been seven ecumenical councils. It teaches that the Holy Ghost \"from all eternity proceeds from the Father\".",
+          "reference": "Longer Catechism of the Russian Church, in Schaff, Creeds of Christendom, vol. 2, cic/texts/schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt lines 38371-38379, 39043-39047, 39308-39310",
+          "note": "The English is the translation of R. W. Blackmore, printed by Schaff, who calls it Philaret's catechism.",
+          "confidence": "Documented"
+        }
+      ]
+    },
+    {
+      "when": "From January 1918 to 1925",
+      "headline": "Church and state separated in Russia, and the Orthodox at Stockholm",
+      "lines": [
+        {
+          "when": "January 1918",
+          "text": "A decree of the Soviet government opens, \"The Church is separated from the State.\" Its article 12 says no church or religious association has the right to own property.",
+          "reference": "Decree on the separation of church and state, articles 1 and 12, in the English printed in Emhardt, Religion in Soviet Russia: Anarchy (1929), cic/texts/emhardt_religion-in-soviet-russia-anarchy_1929.txt lines 1530-1557, 1609-1610; date and article 12 also in Fedotoff, The Russian Church since the Revolution (1928), cic/texts/fedotoff_russian-church-since-the-revolution_1928.txt lines 611-613, 631-636, 643",
+          "note": "Both books that print the decree give its date as 23 January 1918.",
+          "confidence": "Widely Accepted"
+        },
+        {
+          "when": "date unknown; the two printings differ",
+          "text": "Tikhon, patriarch of Moscow, sends a message to the bishops, clergy and faithful of the Russian Orthodox Church. He tells those who kill innocent people that what they do is \"a satanic act\". He writes, \"we forbid you to present yourselves for the sacraments of Christ, and anathematize you\".",
+          "reference": "Tikhon's message, in the English printed in Emhardt, Religion in Soviet Russia: Anarchy (1929), cic/texts/emhardt_religion-in-soviet-russia-anarchy_1929.txt lines 1624-1665; Fedotoff, The Russian Church since the Revolution (1928), cic/texts/fedotoff_russian-church-since-the-revolution_1928.txt lines 553-577",
+          "note": "Emhardt sets the message in the church council's Christmas recess and calls it a response to the decree. Fedotoff prints its date as January 19, 1919, and says it was in the spirit of the council's own proclamation.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "19 to 30 August 1925",
+          "text": "The official report of the Stockholm conference on Life and Work lists an Orthodox section. It names Photios, patriarch of Alexandria, and Germanos, metropolitan of Thyateira, who represented Constantinople and Cyprus. It also lists delegates of the churches of Bulgaria and Greece, among others.",
+          "reference": "The Stockholm Conference 1925: Official Report (Bell, 1926), cic/texts/life-and-work_stockholm-conference-1925-official-report_bell1926.txt lines 131, 2838-2852",
+          "note": "The dates are on the report's title page.",
+          "confidence": "Documented"
+        },
+        {
+          "when": "January 1920",
+          "text": "In the report, Germanos says the Ecumenical Patriarchate issued an Encyclical to all the Churches of Christ in January 1920. He says it called for understanding and co-operation among the churches on questions of practical importance.",
+          "reference": "The Stockholm Conference 1925: Official Report (Bell, 1926), Germanos's address, cic/texts/life-and-work_stockholm-conference-1925-official-report_bell1926.txt lines 28617-28636; the encyclical itself, in Bell, Documents on Christian Unity 1920-4, cic/texts/bell_documents-on-christian-unity-1920-24_1924.txt lines 3112-3121, 3315-3335",
+          "note": "The letter itself is dated January 1920 and signed by Dorotheus of Brussa, who held the patriarch's place, with eleven metropolitans.",
+          "confidence": "Documented"
+        }
+      ]
+    }
+  ],
+  "influential": {
+    "traditions": [
+      {
+        "id": "palestinian-church-pre-constantinian",
+        "years": "from James to the siege under Hadrian, as Eusebius lists its bishops; its first dated point is the tenth year of Commodus, about 189",
+        "why": "Eusebius lists the bishops of Jerusalem and names Theophilus of Caesarea and Narcissus of Jerusalem as leaders of a Palestinian council on Easter. The tree records that this church influenced the church of the Christian empire, Jerome's circle and the church of Aquileia.",
+        "reference": "See the timeline, period 1. Census edges from palestinian-church-pre-constantinian: imperial-juridical-christianity, influenced (Documented); hieronymian-ascetic-literary, influenced (Documented); aquileian-christianity, influenced (Documented)."
+      },
+      {
+        "id": "antiochene-church-third-century",
+        "years": "in the time of Gallienus and Aurelian, as Eusebius places the synods",
+        "why": "Eusebius tells how pastors gathered at Antioch against Paul of Samosata and excommunicated him. The tree records that this church gave rise to Homoian ('Arian') Christianity and influenced Anomoean (Eunomian) Christianity.",
+        "reference": "See the timeline, period 1. Census edges from antiochene-church-third-century: homoian-arian-christianity, gave rise to (Documented); anomoean-eunomian-christianity, influenced (Documented)."
+      },
+      {
+        "id": "cappadocian-nicene-pastoral-monastic-tradition",
+        "years": "date unknown; told in Gregory of Nyssa's Life of Macrina",
+        "why": "Gregory of Nyssa writes that Macrina drew her brother Basil from oratory to a life of work with his own hands, and to giving up his property. The tree records that Cappadocian Christianity influenced Jerome's circle, the church of Aquileia and Armenian Christianity, and argued against the Eunomians, the Pneumatomachians and the Apollinarians.",
+        "reference": "See the timeline, period 2. Census edges from cappadocian-nicene-pastoral-monastic-tradition: hieronymian-ascetic-literary, influenced (Documented); aquileian-christianity, influenced (Documented); armenian-christianity-conversion-era, influenced (Widely Accepted); anomoean-eunomian-christianity, argued against (Documented); pneumatomachian-current, argued against (Documented); apollinarian-christianity, argued against (Documented)."
+      },
+      {
+        "id": "antiochene-exegetical-christianity-chrysostom-ce",
+        "years": "from John's ordination at Constantinople, about 398",
+        "why": "The tree records that this tradition influenced the Reformed cities of Zurich and Geneva and Lutheran Wittenberg. It records that it argued against the Alexandrian catechetical tradition and the Eunomians. Socrates tells of John's ordination and deposition.",
+        "reference": "See the timeline, period 3. Census edges from antiochene-exegetical-christianity-chrysostom-ce: the-reformed-cities-zurich-and-geneva, influenced (Documented); lutheran-wittenberg-and-its-congregations, influenced (Documented); alexandria-catechetical, argued against (Documented); anomoean-eunomian-christianity, argued against (Documented)."
+      },
+      {
+        "id": "byzantine-imperial-church-justinianic",
+        "years": "from Chalcedon in 451 to the council of 553",
+        "why": "The timeline shows it through Zeno's Henoticon, Procopius's account of Hagia Sophia and the council of 553. The tree records that it broke with the church of Alexandria that rejected Chalcedon and with West Syriac Christianity, and argued against Montanism, Donatism and Antiochene teaching.",
+        "reference": "See the timeline, periods 3 and 4. Census edges from byzantine-imperial-church-justinianic: cyrilline-miaphysite-egyptian-christianity, broke with (Documented); syriac-orthodox-west-syriac-christianity, broke with (Documented); montanism-the-new-prophecy, argued against (Documented); donatism, argued against (Documented); antiochene-exegetical-christianity-chrysostom-ce, argued against (Documented)."
+      },
+      {
+        "id": "byzantine-imperial-church-heraclian-iconoclast",
+        "years": "from the Sixth Council of 680 to 681 to the council of 787",
+        "why": "The Sixth Council defines two wills in Christ, and the acts of 787 preserve the iconoclast definition of 754. The tree records that this church argued against the monks who defended images and against Melkite Arabic Christianity. It records that it continued as the church of the Macedonian era.",
+        "reference": "See the timeline, period 5. Census edges from byzantine-imperial-church-heraclian-iconoclast: iconophile-byzantine-monasticism, argued against (Documented); melkite-arabic-christianity, argued against (Documented); byzantine-imperial-church-macedonian, continued as (Documented)."
+      },
+      {
+        "id": "iconophile-byzantine-monasticism",
+        "years": "date unknown for John of Damascus; the council of 787 defines the same teaching",
+        "why": "John of Damascus writes that the honor given to an image passes to its prototype, and the council of 787 says the same. The tree records that these monks influenced the church of the Macedonian era and, on a modern account, Kievan Rus' after 1054. It records Athonite monasticism as their heir, on thin evidence.",
+        "reference": "See the timeline, period 5. Census edges from iconophile-byzantine-monasticism: byzantine-imperial-church-macedonian, influenced (Documented); kievan-rus-christianity-1054-1240, influenced (Dominant Modern Reconstruction); athonite-and-comnenian-byzantine-monasticism, continued as (Inferential-Thin)."
+      },
+      {
+        "id": "byzantine-imperial-church-macedonian",
+        "years": "ending with the legates' bull of 1054",
+        "why": "The legates' bull of 1054 is written against its patriarch, Michael. The tree records that this church continued as the Byzantine church after 1054. On modern accounts it gave rise to Cyrillo-Methodian Slavic Christianity and influenced Athonite monasticism.",
+        "reference": "See the timeline, period 6. Census edges from byzantine-imperial-church-macedonian: byzantine-church-after-1054, continued as (Documented); cyrillo-methodian-slavic-christianity, gave rise to (Dominant Modern Reconstruction); athonite-and-comnenian-byzantine-monasticism, influenced (Dominant Modern Reconstruction)."
+      },
+      {
+        "id": "cyrillo-methodian-slavic-christianity",
+        "years": "about the middle of the ninth century, in Mouravieff's phrase",
+        "why": "Mouravieff writes that Cyril and Methodius translated the New Testament and the service books into Slavonic. The tree records that this mission influenced Kievan Rus', on thin evidence.",
+        "reference": "See the timeline, period 6. Census edges from cyrillo-methodian-slavic-christianity: kievan-rus-christianity, influenced (Inferential-Thin)."
+      },
+      {
+        "id": "kievan-rus-christianity",
+        "years": "988, in the year the Chronicle gives as 6496",
+        "why": "The Russian Primary Chronicle tells of Vladimir's baptism and of the seven councils his priests taught him. The tree records that this church continued as Kievan Rus' Christianity from 1054 to 1240, on thin evidence.",
+        "reference": "See the timeline, period 6. Census edges from kievan-rus-christianity: kievan-rus-christianity-1054-1240, continued as (Inferential-Thin)."
+      },
+      {
+        "id": "byzantine-church-after-1054",
+        "years": "from 1054",
+        "why": "The legates' bull of 1054 anathematizes the patriarch Michael and his followers. The tree records that this church broke with the Latin papal church and that the Latin papal church argued against it. It records that it continued as the church of the Palaiologan era.",
+        "reference": "See the timeline, period 6. Census edges from byzantine-church-after-1054: latin-papal-church-gregorian, broke with (Documented); byzantine-church-palaiologan, continued as (Documented). Census edges into it: latin-papal-church-gregorian to byzantine-church-after-1054, argued against (Documented)."
+      },
+      {
+        "id": "hesychasm-and-the-palamite-synthesis",
+        "years": "1347, by the Bonn edition's margin",
+        "why": "Cantacuzenus writes that the bishops' tome said Palamas and his followers taught in agreement with the divine theologians. The tree records that hesychasm influenced the Palaiologan church, Muscovite monasticism and the Optina elders.",
+        "reference": "See the timeline, period 7. Census edges from hesychasm-and-the-palamite-synthesis: byzantine-church-palaiologan, influenced (Documented); muscovite-monastic-christianity, influenced (Documented); the-optina-elders-and-russian-ascetic-renewal, influenced (Documented). Census edges into it: athonite-and-comnenian-byzantine-monasticism to hesychasm-and-the-palamite-synthesis, influenced (Documented)."
+      },
+      {
+        "id": "russian-church-stoglav-to-nikon",
+        "years": "1589, in Mouravieff's account",
+        "why": "Mouravieff writes of the council at Moscow in 1589 and Jeremiah's consent to a patriarch for Moscow. The tree records that this church gave rise to the Old Believers and continued as the church of Nikon's time and the Holy Synod.",
+        "reference": "See the timeline, period 8. Census edges from russian-church-stoglav-to-nikon: the-old-believers, gave rise to (Documented); russian-church-nikon-to-holy-synod, continued as (Documented)."
+      },
+      {
+        "id": "russian-church-nikon-to-holy-synod",
+        "years": "from 1655, in Mouravieff's account, to 1721",
+        "why": "Mouravieff writes of Nikon's corrected books, and of the Holy Synod opened before Peter the Great. The tree records that this church broke with the Old Believers and argued against them. It records that it gave rise to the Optina elders and continued as the Russian church of the synodal century.",
+        "reference": "See the timeline, periods 8 and 9. Census edges from russian-church-nikon-to-holy-synod: the-old-believers, broke with (Documented); the-old-believers, argued against (Documented); the-optina-elders-and-russian-ascetic-renewal, gave rise to (Documented); russian-church-synodal-century, continued as (Documented)."
+      },
+      {
+        "id": "the-old-believers",
+        "years": "date unknown; told in Avvakum's account of Nikon's letter in Lent",
+        "why": "Avvakum writes that Nikon's letter on bowing and the sign of the cross chilled him and his friends. The tree records that the Old Believers argued against the Russian church of Nikon's time and continued as the Old Believers after 1815.",
+        "reference": "See the timeline, period 8. Census edges from the-old-believers: russian-church-nikon-to-holy-synod, argued against (Documented); old-believers-after-1815, continued as (Documented)."
+      },
+      {
+        "id": "russian-church-synodal-century",
+        "years": "1839, the year on the catechism's title page",
+        "why": "The Longer Catechism, approved by the Synod and printed in 1839, names seven ecumenical councils. The tree records that this church gave rise to the Optina elders and the Alaskan mission, and continued as the Russian church of the twentieth century.",
+        "reference": "See the timeline, period 9. Census edges from russian-church-synodal-century: the-optina-elders-and-russian-ascetic-renewal, gave rise to (Documented); alaskan-mission-herman-veniaminov, gave rise to (Documented); the-russian-orthodox-church-council-patriarchate-and-reunion, continued as (Widely Accepted)."
+      },
+      {
+        "id": "orthodoxy-after-1821-balkan-autocephalies",
+        "years": "1833 and 1850, in Fortescue's account",
+        "why": "Fortescue writes that the Greek Parliament declared its church autocephalous in 1833 and the patriarch's synod recognized it in 1850. The tree records that this entry continued as the Greek Church and the Ecumenical Patriarchate, and as Orthodoxy in the Communist Balkans.",
+        "reference": "See the timeline, period 9. Census edges from orthodoxy-after-1821-balkan-autocephalies: the-greek-church-and-the-ecumenical-patriarchate, continued as (Widely Accepted); orthodoxy-in-the-communist-balkans, continued as (Widely Accepted)."
+      },
+      {
+        "id": "the-greek-church-and-the-ecumenical-patriarchate",
+        "years": "1920 to 1925, in the Stockholm report",
+        "why": "The Stockholm report records Germanos speaking for the Ecumenical Patriarchate and its Encyclical of 1920. The tree records that the Patriarchate is a member of the ecumenical movement and influenced it.",
+        "reference": "See the timeline, period 10. Census edges from the-greek-church-and-the-ecumenical-patriarchate: the-ecumenical-movement-and-the-wcc, influenced (Widely Accepted); the-ecumenical-movement-and-the-wcc, member of (Widely Accepted)."
+      }
+    ],
+    "people": [
+      {
+        "id": "macrina-the-younger",
+        "years": "date unknown",
+        "why": "Gregory of Nyssa writes that she took her brother Basil in hand. She drew him from the pride of oratory to a life of work with his own hands. His renunciation of property, he says, was complete.",
+        "reference": "Gregory of Nyssa, Life of Macrina, cic/texts/gregory-nyssa_life-of-macrina_clarke1916.txt line 136 (see the timeline, period 2)."
+      },
+      {
+        "id": "john-chrysostom",
+        "years": "from his ordination, about 398",
+        "why": "Socrates writes that the church sent for him from Antioch to be bishop of Constantinople. He says bishops at the Oak deposed him, and an imperial decree sent him into exile.",
+        "reference": "Socrates, Church History VI.2 and VI.15, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 17052-17053, 17109-17110, 18293-18304 (see the timeline, period 3)."
+      },
+      {
+        "id": "nestorius",
+        "years": "date unknown",
+        "why": "Socrates writes that Nestorius rejected the word Theotocos, Mother of God, in his sermons, and that the church was divided. Socrates judges him unlearned, and not a follower of Paul of Samosata or Photinus.",
+        "reference": "Socrates, Church History VII.32, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 20733-20756 (see the timeline, period 3)."
+      },
+      {
+        "id": "justinian-i",
+        "years": "date unknown, after the Nika rebellion",
+        "why": "Procopius writes that Justinian restored the church of Sophia after the Nika rebels burned it, with Anthemius of Tralles and Isidorus of Miletus as architects.",
+        "reference": "Procopius, Buildings I.1, cic/texts/procopius_buildings_stewart1888.txt lines 398-424 (see the timeline, period 4)."
+      },
+      {
+        "id": "cyril-and-methodius",
+        "years": "about the middle of the ninth century, in Mouravieff's phrase",
+        "why": "Mouravieff writes that these two learned Greek brothers translated the New Testament and the books used in worship into Slavonic.",
+        "reference": "Mouravieff, History of the Church of Russia, p. 8, cic/texts/mouravieff_history-of-the-church-of-russia_blackmore1842.txt lines 901-904 (see the timeline, period 6)."
+      },
+      {
+        "id": "gregory-palamas",
+        "years": "1347, by the Bonn edition's margin",
+        "why": "Cantacuzenus writes that the bishops' tome said Palamas and his like taught in agreement with the divine theologians.",
+        "reference": "John Cantacuzenus, History IV, cic/texts/cantacuzenus_historiarum-libri-iv-v3-grc-lat_schopen1832.txt lines 1413-1419 (see the timeline, period 7)."
+      }
+    ]
+  },
+  "legacy": [
+    "The tree carries the Greek Church and the Ecumenical Patriarchate to today. Its entry for them is marked living, on dated records of the Ecumenical Patriarchate.",
+    "The tree carries the Russian Church to today through its entry on the Russian Orthodox Church. That entry is marked living, on dated records of the Russian Orthodox Church.",
+    "The tree carries the churches of the Balkans, Serbian, Romanian, Bulgarian and Albanian, through its entry on Orthodoxy in the Communist Balkans. That entry is marked living.",
+    "The tree marks Melkite Arabic Christianity as living in three churches: the Greek Orthodox churches of Antioch and Jerusalem and the Melkite Greek Catholic Church. It grades that line of descent Contested.",
+    "The tree marks Mount Athos as living, on a news report of 31 December 2024. It has no entry for the Athonite houses after 1300.",
+    "The tree marks Old Belief as still practiced. Its latest entry for them is the one on the Old Believers after 1815.",
+    "The tree records the Bosnian Church as ended. Its entry says nothing continued and no later church claims descent."
+  ],
+  "uncertain": [
+    "How the river begins. No old source on this card fixes the start of the Greek-speaking churches. The map places the first tradition at 185 only to place it. The card's first line is Eusebius's list of the bishops of Jerusalem, from James to the siege under Hadrian, with no years given.",
+    "Whose voices carry the sweep. Mouravieff, an official of the Russian Holy Synod, is an Orthodox voice, and writes mainly of Russia. Platon, a metropolitan of Moscow, is an Orthodox voice on one point of teaching. Stanley was an Anglican dean. Fortescue was a Catholic priest and writes sharply of the Orthodox churches. Each line says whose account it is.",
+    "The main Orthodox histories of the whole river are in copyright. They include Meyendorff, Ware, Schmemann, McGuckin and Louth. They are listed below as further reading.",
+    "Years that rest on a translator, an editor or a modern writer. The council years 325, 381, 451, 553, 680 to 681, 754 and 787 are the Nicene and Post-Nicene translator's headings. The year 482 is Walford's running head. The years 397 and 398 are the translator's notes in Socrates. The year 1054 is in Mirbt's heading. The year 1347 is the Bonn editor's margin. The years 1589, 1655 and 1721 are in Mouravieff. The years 1453, 1833 and 1850 are in Fortescue. The year 1765 is Pinkerton's. The day 23 January 1918 is in Emhardt and Fedotoff. The year 988 in brackets is Cross's.",
+    "The end of the image quarrel. The card has no line for the final restoring of the images after 787, because it holds no old source that tells it.",
+    "The Greek side of 1054. The card has the legates' bull, in Latin, and no Greek answer from Michael Cerularius.",
+    "The council of 553 and the council of 680 to 681 are read in the translator's English from the acts. The other side of the Chalcedon quarrel, the churches that rejected the council, is on the Africa card.",
+    "The decree of 1918 and Tikhon's message are read in two English books, Emhardt's of 1929 and Fedotoff's of 1928. Emhardt calls the message a response to the decree. Fedotoff dates it January 19, 1919, a year after the decree, and ties it to the church council's own proclamation.",
+    "The Henoticon is read in the English of Walford, who places its chapters in Book III.",
+    "What the card leaves out. It has no dated line for Photius, the Judean desert monks, the Fourth Crusade, or Mount Athos before the Palaiologan period. It has none for the Kievan church after 1054, the Philokalia, the Optina elders or the Alaskan mission. It has none, either, for the persecuted Russian church after 1918, the Russian church abroad, or American Orthodoxy."
+  ],
+  "briefSources": [
+    {
+      "title": "Church History, in English (Nicene and Post-Nicene Fathers)",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Church History, in English (Nicene and Post-Nicene Fathers)",
+      "author": "Socrates Scholasticus",
+      "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+    },
+    {
+      "title": "Acts and canons of the Councils of Nicaea, Constantinople, Ephesus, Chalcedon and later, in English (Nicene and Post-Nicene Fathers)",
+      "author": "the councils",
+      "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+    },
+    {
+      "title": "Life of Macrina, in English",
+      "author": "Gregory of Nyssa",
+      "file": "cic/texts/gregory-nyssa_life-of-macrina_clarke1916.txt"
+    },
+    {
+      "title": "An Exact Exposition of the Orthodox Faith, in English (Nicene and Post-Nicene Fathers)",
+      "author": "John of Damascus",
+      "file": "cic/texts/npnf209_hilary-poitiers-john-damascus.xml"
+    },
+    {
+      "title": "Ecclesiastical History, in English",
+      "author": "Evagrius Scholasticus",
+      "file": "cic/texts/evagrius-scholasticus_ecclesiastical-history_walford1846.txt"
+    },
+    {
+      "title": "Buildings, in English",
+      "author": "Procopius of Caesarea",
+      "file": "cic/texts/procopius_buildings_stewart1888.txt"
+    },
+    {
+      "title": "The Russian Primary Chronicle, in English",
+      "author": "the Primary Chronicle, translated by Samuel H. Cross",
+      "file": "cic/texts/russian-primary-chronicle_cross1930.txt"
+    },
+    {
+      "title": "Sources of the history of the papacy, including the bull against Michael Caerularius, in Latin",
+      "author": "Carl Mirbt, editor",
+      "file": "cic/texts/mirbt_quellen-zur-geschichte-des-papsttums-3e-aufl-deu-lat_1911.txt"
+    },
+    {
+      "title": "History, Book IV, in Greek with a Latin version",
+      "author": "John Cantacuzenus",
+      "file": "cic/texts/cantacuzenus_historiarum-libri-iv-v3-grc-lat_schopen1832.txt"
+    },
+    {
+      "title": "A History of the Church of Russia, in English",
+      "author": "Andrei N. Mouravieff",
+      "file": "cic/texts/mouravieff_history-of-the-church-of-russia_blackmore1842.txt"
+    },
+    {
+      "title": "The Life of the Archpriest Avvakum by Himself, in English",
+      "author": "Avvakum",
+      "file": "cic/texts/avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924.txt"
+    },
+    {
+      "title": "The Acts and Decrees of the Synod of Jerusalem, in English",
+      "author": "the Synod of Jerusalem under Dositheus",
+      "file": "cic/texts/dositheus_acts-and-decrees-synod-jerusalem_robertson1899.txt"
+    },
+    {
+      "title": "The Present State of the Greek Church in Russia, in English",
+      "author": "Platon, metropolitan of Moscow",
+      "file": "cic/texts/platon_present-state-of-the-greek-church-in-russia_pinkerton1814.txt"
+    },
+    {
+      "title": "Creeds of Christendom, volume 2, including the Longer Catechism of the Russian Church, in English",
+      "author": "Philip Schaff, editor",
+      "file": "cic/texts/schaff_creeds-of-christendom-v2-greek-latin-creeds_1878.txt"
+    },
+    {
+      "title": "Religion in Soviet Russia: Anarchy, in English, with the decree of 1918 and Tikhon's message",
+      "author": "William C. Emhardt",
+      "file": "cic/texts/emhardt_religion-in-soviet-russia-anarchy_1929.txt"
+    },
+    {
+      "title": "The Russian Church since the Revolution, in English",
+      "author": "G. P. Fedotoff",
+      "file": "cic/texts/fedotoff_russian-church-since-the-revolution_1928.txt"
+    },
+    {
+      "title": "The Stockholm Conference 1925: the official report",
+      "author": "G. K. A. Bell, editor",
+      "file": "cic/texts/life-and-work_stockholm-conference-1925-official-report_bell1926.txt"
+    },
+    {
+      "title": "Documents on Christian Unity 1920-4, in English",
+      "author": "G. K. A. Bell, editor",
+      "file": "cic/texts/bell_documents-on-christian-unity-1920-24_1924.txt"
+    }
+  ],
+  "modernWorks": [
+    {
+      "title": "Lectures on the History of the Eastern Church",
+      "author": "Arthur Penrhyn Stanley",
+      "year": "1861",
+      "note": "An Anglican dean's lectures on the Eastern churches, from Nicaea to the Russian church of Peter the Great."
+    },
+    {
+      "title": "The Orthodox Eastern Church",
+      "author": "Adrian Fortescue",
+      "year": "1908",
+      "note": "A Catholic priest's account of the Orthodox churches, before and after the schism, under the Turks and in his own day."
+    },
+    {
+      "title": "A History of the Councils of the Church, volumes 4 and 5",
+      "author": "Karl Joseph von Hefele",
+      "year": "1895 and 1896",
+      "note": "The councils from 451 to 787, from the original documents, in the Clark translation."
+    },
+    {
+      "title": "Imperial Unity and Christian Divisions",
+      "author": "John Meyendorff",
+      "year": "1989",
+      "note": "The church from 450 to 680, by an Orthodox priest and historian. In copyright."
+    },
+    {
+      "title": "The Orthodox Church",
+      "author": "Timothy (Kallistos) Ware",
+      "publisher": "Penguin",
+      "note": "A history and an account of the beliefs of the Orthodox churches, by an Orthodox bishop and scholar. In copyright."
+    },
+    {
+      "title": "The Historical Road of Eastern Orthodoxy",
+      "author": "Alexander Schmemann",
+      "year": "1963",
+      "note": "The Orthodox churches from Byzantium to modern times, by an Orthodox priest and theologian. In copyright."
+    },
+    {
+      "title": "The Orthodox Church: An Introduction to its History, Doctrine, and Spiritual Culture",
+      "author": "John A. McGuckin",
+      "year": "2008",
+      "note": "A survey of Orthodox history, belief and practice. In copyright."
+    },
+    {
+      "title": "Greek East and Latin West: The Church AD 681-1071",
+      "author": "Andrew Louth",
+      "year": "2007",
+      "note": "The Greek and Latin churches from the Sixth Council to the eve of the schism. In copyright."
+    },
+    {
+      "title": "The Christian East and the Rise of the Papacy",
+      "author": "Aristeides Papadakis, with John Meyendorff",
+      "year": "1994",
+      "note": "The Orthodox church from 1071 to 1453 and its dealings with Rome. In copyright."
+    },
+    {
+      "title": "The Byzantine Commonwealth: Eastern Europe, 500-1453",
+      "author": "Dimitri Obolensky",
+      "year": "1971",
+      "note": "The Slavic peoples and their ties to Byzantium. In copyright."
+    },
+    {
+      "title": "The Photian Schism: History and Legend",
+      "author": "Francis Dvornik",
+      "year": "1948",
+      "note": "The quarrel over Photius and the churches of Rome and Constantinople. In copyright."
+    },
+    {
+      "title": "The Orthodox Church in the Byzantine Empire",
+      "author": "Joan M. Hussey",
+      "year": "1986",
+      "note": "The Byzantine church from 867 to 1185. In copyright."
+    },
+    {
+      "title": "The Eastern Schism",
+      "author": "Steven Runciman",
+      "year": "1955",
+      "note": "The break between the Greek and Latin churches in the eleventh and twelfth centuries. In copyright."
+    },
+    {
+      "title": "The Christian Tradition: A History of the Development of Doctrine, volume 2, The Spirit of Eastern Christendom (600-1700)",
+      "author": "Jaroslav Pelikan",
+      "year": "1971 to 1989",
+      "publisher": "University of Chicago Press",
+      "note": "The development of Eastern Christian teaching from 600 to 1700. In copyright."
+    },
+    {
+      "title": "The Cambridge History of Christianity, volume 5, Eastern Christianity",
+      "author": "Michael Angold, editor",
+      "year": "2006",
+      "note": "Essays on the Eastern churches from the seventh century to the modern age. In copyright."
+    }
+  ]
+}

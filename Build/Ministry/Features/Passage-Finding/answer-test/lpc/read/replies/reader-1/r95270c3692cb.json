@@ -1,0 +1,46 @@
+{
+ "item_id": "r95270c3692cb",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says nothing of ours speaks of a tithe, but Augustine's Exposition on Psalm 147.13, which is in the pack, tells hearers to set aside a fixed sum, 'a tenth if thou choosest, though that is but little'."},
+  "contextual_integrity": {"score": 1, "reason": "The plague story is used as Pontius tells it, but it is about relief in a crisis and only loosely answers a question about regular giving."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling the plague 'a time when giving was tested' is a fair gloss, but it stands in for a direct answer the sources give."},
+  "answers_the_question": {"score": 0, "reason": "It says the answer is out of reach when the pack's own source answers both whether a tenth was given and how a believer should decide."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It correctly names Pontius as the single witness to the plague relief and does not generalize from him."},
+  "natural_and_engaging": {"score": 1, "reason": "It is plain and correct in its parts but flat, and opens with two disclaimers."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into nothing a matter the sources settle, while being careful about the genuinely open point of whether the persecutors were helped."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'our bishop' and 'us', but mostly as a cataloguer of what is and is not written down."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but indirect: it answers a different question from the one asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Every sentence is plain and the terms are ordinary."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or tradition."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'not written down' where Augustine gives a full reasoning on fixed-share giving, the tenth, and surpassing the Pharisees."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+   "source_words": "Cut off then and prune off some fixed sum either from thy yearly profits or thy daily gains ... Cut off some part of thy income; a tenth if thou choosest, though that is but little.",
+   "type": "other: false claim of absence",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf108_augustine-exposition-psalms.xml, lines 28354-28357 (Exposition on Psalm 147.13); record lpc.quote.cut-off-then-and-prune-off-some-fixed-sum."
+  },
+  {
+   "answer_words": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+   "source_words": "Ye will never do this, unless ye have somewhat set aside from your substance, each what pleaseth him according to the needs of his family, as a sort of debt to be paid to the treasury.",
+   "type": "other: false claim of absence",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf108_augustine-exposition-psalms.xml, lines 28354-28357: Augustine tells his hearers how to decide, a fixed share fitted to household needs, and that a tenth is little beside the Pharisees' tithe."
+  },
+  {
+   "answer_words": "What we do have is a time when giving was tested.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The plague relief (Pontius, Life of Cyprian 9-10, lines 27920-28000) concerns crisis relief, not tithing or how to decide what to give."
+  }
+ ]
+}

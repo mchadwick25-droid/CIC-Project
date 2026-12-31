@@ -1,0 +1,101 @@
+{
+ "item_id": "rce377aea8043",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood entry is broadly right, but calling the Chronicle itself 'kept by the king's own archivists' and saying the flood 'took the palace' overstate it, and nothing in the pack can confirm either."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A single flood notice is made to carry a general claim about visibility ('a house that stood where the court could see it'), which is more than its setting can bear."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Inferring public openness from the flood line, and saying of the Persian martyrs that 'they were not hiding', are interpretations stated as fact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the question in its first sentence and gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Edessa, the vowed, and the Persian side distinct and names which side suffered the king's hand."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with concrete images: the broken wall, the vowed in plain sight."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the flood line may not have stood in the first record."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks mostly from within, but steps outside to cite a named later chronicle and the views of 'some who study that line'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct, and ends with an apt offer to go on."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Abgar the Great' and 'our vowed ones' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It names the Chronicle of Edessa, a work compiled after the world's years, as a known document, and reports the doubts of later students of the text."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real evidence (the flood notice, the town-dwelling covenant, the Persian martyrs) but only in brief outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "The Chronicle of Edessa, kept by the king's own archivists, records a great flood under Abgar the Great.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack; the Chronicle of Edessa as a named compilation postdates the world's window (200-410), though its flood notice draws on archival material."
+  },
+  {
+   "answer_words": "Some who study that line question whether it was there from the start.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This reports a later scholarly debate about the text's transmission, which is knowledge from after the world's years; the pack has no source passage."
+  },
+  {
+   "answer_words": "The water broke the city wall and took the palace.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack; the flood notice as usually rendered speaks of the palace being damaged, not taken."
+  },
+  {
+   "answer_words": "Still, it describes a house that stood where the court could see it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The flood notice names the church among the damaged buildings; it says nothing about the church's visibility to the court."
+  },
+  {
+   "answer_words": "When the king's hand did fall on us in Persia, our bishops were killed by name. They stood and confessed, and they were not hiding.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack; it generalizes from named martyrs to the whole Persian church's conduct under persecution."
+  }
+ ]
+}

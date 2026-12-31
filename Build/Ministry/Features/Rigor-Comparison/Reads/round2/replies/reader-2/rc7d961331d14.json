@@ -1,0 +1,101 @@
+{
+ "item_id": "rc7d961331d14",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotations, but 'condemned by his own bishop' loosens what the pack records (Demetrius condemned Origen's irregular ordination), and 'back to Mark' is not in any passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Origen-Demetrius episode is used broadly as the teacher-bishop clash, but the source frames it as a dispute over an ordination, not a judgment on the teacher as such."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Lines such as 'His office holds because it carries more than any one man's gifts' and 'rightly holds first place' are interpretive judgments voiced as settled, and the first sits in tension with Clement's 'enrolled in the presbyterate because righteous'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with the two sources of authority and explains each."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the bishop's and the teacher's authority distinct and shows the tension between them, which is the world's own recorded tension."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a thoughtful member speaking, with the world's image of the teacher who 'sees what the student cannot yet see'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It honestly says 'How fair it was, we cannot say', but 'How it was filled and run, our life did not dwell on' hedges where Eusebius does record successions, and 'rightly holds first place' settles a tension the records leave open."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, in first person plural, with the community's own convictions about office and wisdom."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Compact and well sized to a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'Pascha' is the only term not explained, and its meaning is guessable."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge; 'in our season' stays within the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core distinction of office versus seen wisdom, but little of the tradition's own reasoning, texts or cases such as Dionysius at Arsinoe or Clement on the presbyter."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Our most loved teacher was condemned by his own bishop and left the city.",
+   "source_words": "Demetrius condemned the irregular ordination.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.origen-demetrius-conflict description; alx.dw.councils use_note not_for: 'a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination'; Eusebius HE VI.8 (npnf201 lines 33134-33321)."
+  },
+  {
+   "answer_words": "The bishop's comes through the office handed down from the apostles, back to Mark.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack names Mark as founder of the Alexandrian succession; the records speak only of 'the office handed down'."
+  },
+  {
+   "answer_words": "His office holds because it carries more than any one man's gifts.",
+   "source_words": "nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VI.13 (anf02 lines 47836-47903) ties office to a prior good life; alx.term.episkopos 'personal' sense: 'The office came after a good life. It did not make one.'"
+  },
+  {
+   "answer_words": "In our season the bishop's governance rightly holds first place",
+   "source_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils tensions; alx.term.episkopos not_for: 'presenting the bishop as the teacher's organizational superior'."
+  },
+  {
+   "answer_words": "How it was filled and run, our life did not dwell on.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source says this; Eusebius records Alexandrian episcopal successions, so the claim of indifference is unsupported."
+  }
+ ]
+}

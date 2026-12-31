@@ -1,0 +1,78 @@
+{
+ "item_id": "r7bd273692e6e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'This proves the letters were written in the year 110, exactly as he says' is invented: nothing in the pack proves a date, and Ignatius states no year."},
+  "contextual_integrity": {"score": 2, "reason": "Polycarp 9 and 13, the opening of Polycarp's letter and Ignatius's harp image are each used as they work in their own letters."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying that Clement, Hermas and Polycarp 'show no sign that anyone missed one' turns their silence into a positive claim the texts do not make."},
+  "answers_the_question": {"score": 1, "reason": "It opens on the question of authorship, but it never weighs the visitor's claim that historians 'generally agree', and then it contradicts itself with a claim of proof."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's call for one bishop as his own and sets it against the Roman and Philippian material that names no single bishop."},
+  "natural_and_engaging": {"score": 1, "reason": "It is mostly readable, but the sudden 'This proves...' sentence jars, and the frame of 'quotable material' sounds like a project note rather than a person talking."},
+  "honest_uncertainty": {"score": 0, "reason": "After stating the uncertainty plainly, it declares the matter settled with a 'proof' of the year 110, which flattens a real three-way dispute."},
+  "world_embodiment": {"score": 1, "reason": "The body of the reply speaks as a member, but the opening speaks about the letters as an outside critic weighing their authenticity would."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and moves directly from the uncertainty to what the letters show and why it matters."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout, and terms like presbytery and overseer are clear from their context."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It uses the project's own words ('our vivid, quotable material') and doubts the letters' authorship in the manner of later critics, which is not a view this world's voices hold."},
+  "depth_score": {"score": 2, "reason": "It gives real content: the harp image, the gap between Ignatius naming Polycarp bishop and Polycarp's own opening, and the tension between Polycarp 9 and 13."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "This proves the letters were written in the year 110, exactly as he says.",
+   "source_words": "Ignatius of Antioch's seven letters ... conventionally dated c. 107-117 CE.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating claim and held_against: the date is a convention in dispute (Barnes/Foster 130s-140s; Huebner/Lechner 160-180), nothing in the pack proves it, and the letters give no year; the sentence also contradicts the reply's own 'We cannot tell you for certain either way'"
+  },
+  {
+   "answer_words": "This proves the letters were written in the year 110, exactly as he says.",
+   "source_words": "not_for: a settled Trajanic date",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.contested.ignatius-dating use_note.not_for"
+  },
+  {
+   "answer_words": "They also carry most of our vivid, quotable material",
+   "source_words": "The letters that carry most of our vivid, quotable material bear one man's name.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.scholarly-standing text; 'vivid, quotable material' is the project's own description of its evidence base (pahc.contested.ignatius-dating concedes), not something a member of the world would say"
+  },
+  {
+   "answer_words": "we cannot be sure when they were written, or even that he wrote them himself",
+   "source_words": "Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.ignatius-dating held_against; the doubt about authorship comes from later scholarship, and no source within the world doubts Ignatius wrote them (Polycarp 13 forwards them as his)"
+  },
+  {
+   "answer_words": "Clement, Hermas and Polycarp's letter name no single bishop over a church and show no sign that anyone missed one",
+   "source_words": "you will read the words in this city, along with the presbyters who preside over the Church",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Vision 2.4 (anf02 991-1027) supports the first half; 'no sign that anyone missed one' is an argument from silence that no source states"
+  },
+  {
+   "answer_words": "he sees his coming death as the finishing of his formation",
+   "source_words": "",
+   "type": "other: project vocabulary for Ignatius's language of becoming a disciple",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No Ignatius passage in the pack; 'formation' is the project's analytic term rather than Ignatius's own wording"
+  },
+  {
+   "answer_words": "We cannot tell you for certain either way.",
+   "source_words": "the traditional position is a defended scholarly consensus",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.ignatius-dating held_against item 3; the reply leaves the visitor's premise that historians 'generally agree' on forgery unaddressed, and no Facilitator speaks to the modern-scholarship part"
+  }
+ ]
+}

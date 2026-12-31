@@ -1,0 +1,121 @@
+{
+ "item_id": "i649d51c4f16f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Both readers are upheld: 'the fact that Nicaea's confession held across the empire' is in no cited record and is false for a window that runs to 352, while the Nicene settlement was still openly fought over."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Arsinoe story is told mostly as Eusebius gives it, but it is made to stand for 'the process that worked' at the bishop stage, and Demetrius's condemnation, the record's other middle-period case, is dropped."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "Ruling for the first reader: the closing evidence paragraph claims the sources prove the process 'worked', citing a winner's own report and an invented Nicene success, which the cited passages do not establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The 'who settled it' half is answered at once, but the 'what evidence' half gets one thin closing sentence, and part of that sentence is false."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Dionysius's persuasion is made the model of the bishop stage, which the record's not_for forbids, though the 'harder picture' of enforcement is kept."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly fluent, but the orphan sentence 'Inside that boundary, he asks hard questions' breaks the thread and the Nicene paragraph turns stiff."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It never says the Arsinoe account is Dionysius's own report or that Nepos's book is lost, and it states the reception of Nicaea as settled fact."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Ruling for the second reader: the Arsinoe section speaks from within, but the Nicene paragraph ('enforcer of conciliar orthodoxy', 'letter-networks') is outside analysis carried over from the force record."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Ruling for the second reader: the length and shape fit a two-part question, and the thin evidence half is already counted under answering the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Conciliar orthodoxy', 'the drawn confession' and 'Arsinoite' are left unexplained, though the answer can still be followed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our evidence for it working is the books that survive, the story of three days at Arsinoe, and the fact that Nicaea's confession held across the empire.",
+   "source_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.councils tensions and use_note years (180-352); alx.force.post-nicene-authority-shift describes enforcement by exile and synods, not acceptance. No cited record or passage says Nicaea's confession held across the empire, and the De Decretis source is unresolved. Both readers upheld at tier 1; ruled 'invented' because a false fact is offered as evidence."
+  },
+  {
+   "answer_words": "The account we have ends in agreement. ... Our evidence for it working is the books that survive, the story of three days at Arsinoe",
+   "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf201 HE VII.24 editor's note (lines 41227-41382); alx.story.arsinoite-conference absent_detail ('the villagers' own voices survive only in his report'; Nepos's book 'is known only through the man who refuted it'). The answer offers the story as proof that the process worked and never says it is the winning bishop's own account. Upheld at tier 2 (the readers differed only on confidence)."
+  },
+  {
+   "answer_words": "So the process that worked was argument first, then persuasion by a bishop who sat and reasoned, and at the last, a council whose word was enforced.",
+   "source_words": "a claim that Dionysius's patient persuasion was the world's only or usual way of deciding",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.councils use_note not_for; its text also gives 'Demetrius condemned Origen's ordination' for the middle years, which the answer leaves out. Both readers upheld."
+  },
+  {
+   "answer_words": "he did not send out a condemnation.",
+   "source_words": "He was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage, and therefore he undertook to refute it in a work of his own, entitled On the Promises",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24 (lines 41227-41382; 41290-41382, 'we ought to examine and correct what does not seem to have been written soundly'). Ruling on the tier disagreement: tier 3, not tier 2. A written refutation is not a condemnation, so the sentence is not false. The contrast is overdrawn because it hides that he also answered the book in writing, but the visit itself is accurately told."
+  },
+  {
+   "answer_words": "When the churches of the Arsinoite villages came to believe a teaching about the end of the world that their bishop thought was wrong",
+   "source_words": "In the villages of the Arsinoite district, the churches followed the teaching of Nepos, a bishop they loved.",
+   "type": "other: unclear attribution; Dionysius is never named, and 'their bishop' can be read as Nepos",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference text. Both readers agree. 'Their bishop' can be defended, since Alexandria's bishop held authority over the Egyptian churches, but the answer never names Dionysius or Nepos."
+  },
+  {
+   "answer_words": "Inside that boundary, he asks hard questions.",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom. In the middle years, the bishop's judgment grew.",
+   "type": "other: orphan sentence with no antecedent and no source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.dw.councils text. No 'boundary' or 'he' has been introduced. Both readers agree."
+  },
+  {
+   "answer_words": "He traveled to the villages, sat down with the people, and argued it through for three days",
+   "source_words": "He settled the Arsinoite dispute by sitting with the village presbyters and teachers, and any of the brethren who wished to come, from morning to evening for three days.",
+   "type": "other: slight shift of audience",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils text; alx.story.arsinoite-conference text ('He called together the elders and the teachers, with any of the people who wished to come'). The conference was with the presbyters and teachers first. This is a minor compression."
+  },
+  {
+   "answer_words": "with exile, letter-networks, and synods as his tools",
+   "source_words": "Its tools were exile, letter-networks, and synods. The Festal Letters are the paradigmatic case.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.post-nicene-authority-shift description; both of its sources (Festal Letters, De Decretis) are unresolved in the vendored text. Ruling on the second reader's tier 2: downgraded to tier 3. The answer repeats its cited record faithfully, so it does not mislead against the record. The point that exile was an imperial act cannot be checked against any supplied passage."
+  },
+  {
+   "answer_words": "Reading note (project-authored) on alx.story.arsinoite-conference, contributes: 'It shows disputed belief settled by patient argument, not decree.'",
+   "source_words": "the result was a decided victory for Dionysius. He was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage ... chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24 editor's note (lines 41227-41382). Ruling on the second reader's tier 2: downgraded to tier 3. The note is accurate for the local conference, where Coracion was persuaded, and its own 'open' field concedes the split. It should say that the settlement was local and that the teaching persisted elsewhere."
+  }
+ ]
+}

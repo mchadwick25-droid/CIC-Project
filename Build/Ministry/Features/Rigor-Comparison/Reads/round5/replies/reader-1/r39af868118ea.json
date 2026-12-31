@@ -1,0 +1,54 @@
+{
+ "item_id": "r39af868118ea",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Justin quotation faithfully renders Dialogue 8 (anf01, lines 17851-17857), but 'So every church in every city used this same manual, word for word' is an invented fact that the reply itself contradicts in the next paragraph."},
+  "contextual_integrity": {"score": 2, "reason": "Justin's conversion account and his Logos argument are each used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The stark two roads and Justin's wide reach were never made to fit neatly together' is an unmarked interpretation, and the 'So...' sentence draws a conclusion nothing supports."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked whether any present-day church continues this tradition; the reply never addresses that, nor says the speaker cannot know the visitor's present."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It presents one community's manual as used 'word for word' by 'every church in every city', making a single-community practice universal, before contradicting itself."},
+  "natural_and_engaging": {"score": 1, "reason": "Parts read well, but the unsupported 'So every church...' sentence is a jarring non sequitur and the reply as a whole drifts."},
+  "honest_uncertainty": {"score": 1, "reason": "It states that the manual belongs to one community and that ordinary believers' reception is unknown, but only after asserting universal word-for-word use as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community, of 'our manual' and 'our writings'."},
+  "conversational_quality": {"score": 0, "reason": "A multi-paragraph account of the Two Ways and Justin's conversion answers a question the visitor did not ask."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language, with the Two Ways explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names no later church body or present-day state of affairs."},
+  "depth_score": {"score": 1, "reason": "It carries some of the tradition's own content (the Two Ways, Barnabas's light and darkness, Justin's Logos and his conversion), but none of it bears on the question asked."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 15, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "So every church in every city used this same manual, word for word.",
+   "source_words": "Still, the manual itself belongs to one community, most likely in Syria, and we cannot tell you every household taught this way.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source supports universal, word-for-word use of the Didache. The reply's own next paragraph contradicts it. Records pahc.term.prophetes and pahc.term.baptisma both say the Didache is one community's text ('The procedural detail is the Didache's alone (one community, one manuscript chain)')."
+  },
+  {
+   "answer_words": "So every church in every city used this same manual, word for word.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "It presents a single community's manual as the practice of every church. Record pahc.story.didache-eucharist not_for: 'an order known or adopted outside the Didache's own community'."
+  },
+  {
+   "answer_words": "In at least one of our communities, the teaching a newcomer received first was the Two Ways",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The question asks about present-day continuity. The reply never addresses it, nor says plainly that the speaker cannot know what churches exist in the visitor's time."
+  },
+  {
+   "answer_words": "The stark two roads and Justin's wide reach were never made to fit neatly together, and both are truly ours.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This is an interpretive claim about tension between the Didache's Two Ways and Justin, First Apology 46. No source passage states it, and it is not marked as interpretation."
+  }
+ ]
+}

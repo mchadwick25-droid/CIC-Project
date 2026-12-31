@@ -1,0 +1,105 @@
+{
+ "item_id": "i6225e8b1c245",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Moses quotation matches its approved rendering, but it is set in 'a letter to a doubting fellow believer' when the source is the First Apology, written for a pagan audience."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Moving the argument from an apology to pagan rulers into a letter to a doubting believer changes its occasion and purpose, and 1 Clement 42, on the apostles appointing bishops and deacons, is made to rank writings against testimony."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Justin's arguments are marked as his, but 'Neither one stood below the other' claims more than the cited passage shows."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "What the modern reader lacks (hearing scripture read aloud together and then urged on it, and reading the prophets toward Christ) is left implicit between two refusals."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Justin's account of Rome becomes simply 'the day we gathered' for the whole world, one blurring of whose practice is whose."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle is vivid, but the answer opens and closes on disclaimers ('We cannot tell you...', 'we cannot answer that for you')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges what the records can answer (why they returned to scripture) into 'we cannot answer that for you', while stating the parity of writings and testimony as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the gathering ('Justin, one of us', 'On the day we gathered')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and indirect, with a Genesis-and-science aside and a 'closed book' paragraph the question did not call for."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly plain, but 'the memoirs the apostles left' is never tied to what a modern reader calls the Gospels, while the prophets are glossed as the Old Testament, so the first reader's 1 is upheld over the second reader's 2."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "In a letter to a doubting fellow believer, Justin wrote:",
+   "source_words": "It is an apologetic claim about chronology made to a pagan audience, not a neutral historical finding",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.quote.moses-is-more-ancient divergence_note (quoted) and speaker_or_author ('Justin Martyr, First Apology'); the passage's division is 'The First Apology / Chapter XLIV' (anf01 lines 15608-15613). The letter, the doubting believer and the pastoral setting are invented, and they change what the argument was for. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received directly from apostolic testimony. Neither one stood below the other.",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870), the located passage for pahc.witness.scripture-and-testimony, is about the chain of sending and the appointment of bishops and deacons, backed by a citation of Isaiah. It says nothing of apostolic writings beside oral testimony, or of how they ranked. The record's own text and positions make the same claim on the same locus, so the overreach starts in the record. Both readers rate tier 2; 'fairly sure' because ch. 44 of the locus was not supplied."
+  },
+  {
+   "answer_words": "Then the one who led us explained what had been read.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: loose paraphrase. First Apology 67 (anf01 lines 16490-16535). 'Verbally instructs' can bear 'explained', but the answer drops the exhortation to imitate what was read, which bears on the visitor's question; the pahc.witness.reading-scripture use_note ('then explained by the presider') makes the same narrowing. The answer's point, that scripture was heard together and then spoken on, still stands, so the first reader's tier 3 is upheld over the second reader's tier 2."
+  },
+  {
+   "answer_words": "When he argued from Genesis, it was not against a later question about nature and science - that fight had not been invented yet.",
+   "source_words": "As for Genesis and science - that fight had not been invented yet. We cannot answer it the way you're asking it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: off-question aside. The line comes from pahc.witness.scripture-and-testimony, written for a Genesis-and-science question; the visitor asked why scripture seems confusing or dull. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "We cannot tell you what your own scriptures mean to you, or where to look in them. ... If you are asking what makes the scriptures worth returning to - we cannot answer that for you.",
+   "source_words": "the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First Apology 67 (anf01 lines 16490-16535) and pahc.witness.reading-scripture support a direct answer: scripture heard together, then taught and urged toward imitation, and the prophets read as pointing to Christ. The answer declines twice instead of saying so. Each reader flags one of the two refusals at tier 3; they are combined here."
+  },
+  {
+   "answer_words": "Reading, for us, was not a private thing done alone with a scroll. On the day we gathered, someone read aloud",
+   "source_words": "Reading was a public, gathered, spoken event, not a private one - in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.reading-scripture positions[0] place the practice in Justin's Rome, and First Apology 67 (anf01 lines 16490-16535) shows public reading at the Sunday gathering without showing that no one read privately. The answer gives it to the whole world with a flat negative. Both readers rate tier 3; their two findings are combined here."
+  },
+  {
+   "answer_words": "the memoirs the apostles left",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unexplained term. First Apology 67 (anf01 lines 16490-16535). Justin's name for the apostolic writings is passed on without saying what it names, while the prophets are glossed as 'what you would later call the Old Testament'."
+  }
+ ]
+}

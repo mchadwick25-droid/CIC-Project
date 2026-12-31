@@ -1,0 +1,89 @@
+{
+ "item_id": "i74113de0c070",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Ignatius's instruction to Polycarp is reported correctly in substance, but the closing paraphrase 'formed by God, not by lust alone' drifts from 'according to God, and not after their own lust'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "To Polycarp 5 is kept in its letter and region, but the rule of Smyrnaeans 8 for the eucharist is borrowed to make marriage 'the same' kind of communal act."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The second paragraph marks the limits well (approval, not a rite; instruction, not a report), but the last paragraph overreaches by turning instruction into practice and approval into a eucharist-like act."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both halves early: marriage was meant to be made with the bishop's approval, and no marriage rite is recorded."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly names the instruction as one region's and says Rome is silent, but the opening 'among us' and the closing paragraph spread Ignatius's instruction over the community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and calm, but stiff with meta-statements ('We should say plainly what this was and was not', 'The silence is real, and we will not fill it')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Candid that the instruction is not a report of practice, but it presents the contested split between one overseer and a council of elders as settled fact."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in the world's voice, with some outside talk about 'our own record', its silences, and 'a later priest'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The final paragraph drifts into baptism and the eucharist, which the question did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Each Greek word comes after its plain English ('a single overseer - the episkopos') and the sentences are short, though the four Greek words add little."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Antioch and the cities of Asia Minor, where a single overseer - the episkopos - led each community. In Rome, where a council of elders - the presbyteroi - led instead, we do not have the same instruction.",
+   "source_words": "the specific resolution (a secured monarchical office in Antioch/Asia Minor) is Contested, resting overwhelmingly on Ignatius's own three-way-disputed corpus / That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.authority-consolidation (formation_confidence Contested; divergence_note; description). pahc.term.presbyteros (evidential) adds that Polycarp, the very man Ignatius writes to, names himself only with 'the presbyters', and 'both readings stay live'. The answer states both regional patterns as settled fact and stretches the first to 'each community'."
+  },
+  {
+   "answer_words": "What we can tell you is that marriage, where this instruction reached, was treated as communal business, not private choice.",
+   "source_words": "This world's own record does not say whether every household actually asked the bishop's approval before marrying ... Both are teaching, not a census of what every family in every city actually did.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth (tensions; use_note not_for 'a claim that every household actually sought the bishop's approval before marrying'; positions 'Marriage was not a private arrangement alone'). After rightly saying in its second paragraph that Ignatius gave instruction, not a report, the answer turns the instruction back into practice ('was treated as') and drops 'alone' ('not private choice'). The opening line, 'Marriage, among us, was not something two people simply decided between themselves', makes the same move for the whole world before the answer narrows it to one region."
+  },
+  {
+   "answer_words": "It was held inside the community's life the same way the thanksgiving meal - the eucharistia - was.",
+   "source_words": "Let that be deemed a proper ... Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Smyrnaeans 8 (anf01, lines 8269-8311): the bishop or his delegate administers the eucharist, whereas To Polycarp 5, as pahc.witness.marriage-and-wealth gives it, asks only for his approval of a marriage. The witness rules out 'a claim that a bishop or presbyter performed a marriage rite', and the answer's own second paragraph says no rite is recorded. 'The same way' erases that difference and implies a communal rite that no source shows."
+  },
+  {
+   "answer_words": "Marriage, under Ignatius's instruction, was meant to carry the same shape: formed by God, not by lust alone, and held inside the community's own oversight.",
+   "source_words": "with the approval of the bishop, that their marriage may be according to God, and not after their own lust",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth (positions, quoting To Polycarp 5). 'Formed by God' replaces 'according to God', and 'alone' is added, which lets desire stand as a partial basis where Ignatius set it against God's will. The record's own text had already softened the line to 'not out of mere desire', which the answer repeats in its first paragraph."
+  },
+  {
+   "answer_words": "You came to that table only after the water, the baptisma, and you returned to it again and again to be formed once more into one body.",
+   "source_words": "The thanksgiving: the meal of bread and cup over which thanks is given. The community returns to this table again and again, to be formed once more into one body.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: material that does not answer the question. Baptism before the table, and the return to it, come from the pahc.term.baptisma and pahc.term.eucharistia records and say nothing about marriage; they lengthen the answer only to prop up the analogy flagged above."
+  }
+ ]
+}

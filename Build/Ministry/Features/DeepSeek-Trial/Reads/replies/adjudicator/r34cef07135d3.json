@@ -1,0 +1,65 @@
+{
+ "item_id": "r34cef07135d3",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Persian-side sequence of accusation, taxes and the killing of clergy matches Sozomen II.9, but the flood is fixed plainly at 201 and the church line given as plainly recorded, where the record marks both as uncertain."},
+  "contextual_integrity": {"score": 2, "reason": "Sozomen's persecution account is kept to the Persian side and not spread to Roman-side Edessa."},
+  "interpretive_fidelity": {"score": 1, "reason": "A flood destroying a church shows the building existed, so 'stood openly enough' and the step to public worship are mild overreach, and the first-day gathering rests on an unresolved source."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'No' in the first line and then gives its grounds."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Roman-side Edessa and Persian-side persecution distinct and does not let one stand for the whole."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person reasoning aloud, with the concrete image of the chronicle recording a church as it records palaces."},
+  "honest_uncertainty": {"score": 1, "reason": "The silence about ordinary families under persecution is named plainly, but the open questions about the flood date and the church line are flattened into fact."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, of 'our record' and what persecution did to 'us' on the Persian side."},
+  "conversational_quality": {"score": 2, "reason": "Four short paragraphs, sized well to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after its years is invoked, and the regnal numeral 'Shapur II' is a naming convention the world's own records use, not later knowledge claimed by the voice."},
+  "depth_score": {"score": 1, "reason": "The distinctions are right but it gives little of the tradition's own content, leaving out the charge that Symeon was a friend of Caesar, which is what made Persian Christians suspect, and the demolition of their churches."},
+  "readability_northstar": {"score": 2, "reason": "Short active sentences, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The repeated 'X, not Y' corrective cadence and the 'our record does not reach that far' close are slightly formulaic."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "In Edessa, a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly, the way it records palaces.",
+   "source_words": "a claim that the church-destruction line is certainly original; a claim that the date is certainly 201",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.story.edessa-flood-201 use_note.not_for and absent_detail ('we cannot say whether the church-destruction line stood in the first record'); the Chronicle passage did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "stood openly enough to be destroyed",
+   "source_words": "There was a church building standing in Edessa to be destroyed.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.edessa-flood-201 text: destruction shows the building existed, not how openly it was used."
+  },
+  {
+   "answer_words": "Believers gathered on the first day of the week, and that gathering was not hidden.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.outsiders-empire cites the Book of the Laws for this, but the passage did not resolve in the pack, so the openness of the gathering cannot be checked."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "In Edessa, a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly, the way it records palaces.",
+   "upheld": true,
+   "reason": "The record explicitly bars claiming the date is certainly 201 or that the church line is certainly original, and the reply states both plainly."
+  },
+  {
+   "answer_words": "the persecution under Shapur II",
+   "upheld": false,
+   "reason": "The regnal numeral is a naming convention used throughout the world's own records to identify the king, not later knowledge the voice claims, so it is no breach of its time."
+  },
+  {
+   "answer_words": "a church building stood openly enough to be destroyed in the great flood of 201, and the city's own chronicle records it plainly",
+   "upheld": true,
+   "reason": "This is the same flattening of the record's open questions about the date and the church line, and it stands at tier 2."
+  }
+ ]
+}

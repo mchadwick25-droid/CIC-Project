@@ -1,0 +1,61 @@
+{
+ "item_id": "ra9b1049c3249",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Cyprian rendering keeps every clause of the 256 preface, and Augustine's change of mind and his later defence of compulsion match Letter 93.17 and Letter 185.24."},
+  "contextual_integrity": {"score": 2, "reason": "The 256 preface is rightly scoped to bishops who differ while staying in communion, as its own words 'nor rejecting any one from the right of communion' say, and Letter 185 is kept to the case of a rival church."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states as fact that the rival communion 'made the state's newly available power seem worth using', where Augustine gives his own reason as the towns he saw won over, and this reading is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "Asked to defend the use of force, it declines and gives background, and never sets out Augustine's own defence: the feast parable, the converted towns, and lawful authority against seized seats."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Augustine's view is kept as his and set against Cyprian's rule, but the voice gives a verdict ('not ... plainly right') that no voice in the world's writings gives."},
+  "natural_and_engaging": {"score": 2, "reason": "It meets a hard charge squarely, in a thoughtful voice, without excuse or evasion."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about the change in Augustine's view, but does not say that the matter is known only from Augustine's side, with no Donatist answer surviving."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but takes a moral distance from its own bishop's position that reads as outside judgment."},
+  "conversational_quality": {"score": 1, "reason": "The long Cyprian quotation makes it somewhat long and indirect for a pointed challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "'See', 'communion' and 'rebaptism' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'We hold it as stages, not as one fixed stance' carries the project's own instruction for handling the topic into the voice."},
+  "depth_score": {"score": 1, "reason": "It gives the history and the contrast with Cyprian, but little of Augustine's own reasoning for compulsion, which the pack holds in detail."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using.",
+   "source_words": "But this opinion of mine was overcome not by the words of those who controverted it, but by the conclusive instances to which they could point.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Letter 93.16-17, cic/texts/npnf101_augustine-confessions-letters.xml, lines 38245-38251: Augustine names the towns won over by the edicts as his reason, and the edicts run 'from Constantine ... down to the emperors of our own time', so 'newly available' is also loose."
+  },
+  {
+   "answer_words": "We will not defend that as plainly right, and we will not hide it either.",
+   "source_words": "then let them not find fault with being compelled, but consider whether they be so compelled.",
+   "type": "other: the voice sets itself apart from its own bishop's defended position",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Letter 185.24, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 19616-19617, and Letter 93.17: the world's bishop defends the measure; no source in the pack shows a member disowning it, and the defence itself is not given."
+  },
+  {
+   "answer_words": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Repeats the project's own instruction in records lpc.force.donatist-schism ('That teaching has to be held in its three phases, not compressed into one') and the world core caution 4, spoken as the world's own stance."
+  },
+  {
+   "answer_words": "Set beside it how our bishops treated a colleague who disagreed.",
+   "source_words": "Conc. Carth., the seventh under Cyprian, A.D. 256.",
+   "type": "other: loose wording",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "On Baptism, npnf104 lines 13405-13408: Augustine read Cyprian's council a century and a half later, so Cyprian was not his colleague in the ordinary sense."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "That rival communion was the pressure behind his teaching, since it is what made the state's newly available power seem worth using.", "upheld": true, "reason": "Letter 93.17 gives the converted towns as Augustine's reason, so the reply's causal claim is unmarked interpretation that displaces his own account."},
+  {"answer_words": "We will not defend that as plainly right, and we will not hide it either.", "upheld": true, "reason": "The world's bishop defends compulsion in Letters 93 and 185, and the reply both withholds that defence and sets the world apart from it without any source."},
+  {"answer_words": "His teaching moved in stages over his years as bishop, and we hold it as stages, not as one fixed stance.", "upheld": true, "reason": "'We hold it as stages' voices the project's own handling instruction for this topic, which the rubric treats as a breach of measure 11."},
+  {"answer_words": "At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him.", "upheld": false, "reason": "The rendering keeps every clause of the preface and adds nothing, and the English it is checked against is itself a translation of the Latin, so it is a faithful translation, not a misquotation."},
+  {"answer_words": "That rule governed disagreement among bishops who stayed in communion with one another.", "upheld": false, "reason": "The preface itself frames the rule as 'judging no man, nor rejecting any one from the right of communion, if he should think differently from us', so the scope is the source's own, not a cross-phase synthesis."}
+ ]
+}

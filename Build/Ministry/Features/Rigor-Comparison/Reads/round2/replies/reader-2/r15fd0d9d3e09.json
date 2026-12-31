@@ -1,0 +1,85 @@
+{
+ "item_id": "r15fd0d9d3e09",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The school claims match the records, but the two images attributed to Gregory ('a guide a little further up the same road', 'grieves losing its own sun') cannot be found in any passage the pack supplies and may be loose or invented paraphrase."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The remembered line and the Eusebian succession are used as the records frame them, as memory, not documented institution."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It mostly marks the contest well, but 'The seeing passed on only by reading beside someone' overstates, given the world's whole-community sacramental channel of formation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why a loose circle does not undercut the world's self-understanding."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It anchors on the teaching tradition rather than the institution, exactly as the contested_claim record concedes."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a member speaking, with vivid images of seeing and the opened eye."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that whether a formal school stood there 'we cannot tell you', and attributes the tidy line to its later teller."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the community, refusing the outside framing without naming the modern scholar as known."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized for a pointed challenge."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; names are introduced with enough context to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not name van den Broek or modern scholarship as its own knowledge, and stays inside the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning about authority from visible wisdom and a student's testimony, not just an outline."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 9,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Gregory, Origen's student, called him a guide a little further up the same road, near enough for the student to see what he saw.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Gregory's Address is cited by alx.term.didaskalos and alx.term.catechetical-school but its passage is unresolved in the pack and the file is not among files_you_may_open; this image cannot be verified as Gregory's."
+  },
+  {
+   "answer_words": "Parting from him, Gregory grieved as a soul grieves losing its own sun.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage contains this image; the Gregory source is listed as 'passage not located' and cannot be checked."
+  },
+  {
+   "answer_words": "The seeing passed on only by reading beside someone until their own eye opened.",
+   "source_words": "Two channels: the school channel (teacher-student depth formation, the literate minority) and the whole-community channel (baptism, Eucharist, the Paschal calendar - reaching the non-literate majority without literacy).",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria formation_logic; alx.force.apostolic-tradition: 'Sacraments and shared life form people. They do so before any school, and without one.'"
+  }
+ ]
+}

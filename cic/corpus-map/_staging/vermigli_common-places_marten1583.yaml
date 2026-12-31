@@ -1,0 +1,13 @@
+source_file: vermigli_common-places_marten1583.txt
+assignments:
+- row_id: vermigli_common-places_marten1583--vermigli-the-common-places-english-by-marten-1583
+  work: Vermigli, The Common Places, English by Marten (1583)
+  author: vermigli
+  locus: whole file
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Peter Martyr Vermigli, the Augustinian prior of Lucca who fled Italy in 1542, taught at Strasbourg,
+    Oxford and Zurich; his collected theology in English (1583). Second witness, OCR poor. Held for S-52.

@@ -1,0 +1,101 @@
+{
+ "item_id": "r16e91736dfa8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the catechumen was 'not tested but formed', which reverses Origen's own account that Christians first tested the souls of those who wished to become hearers and appointed people to inquire into their lives."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or taken out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several steps (prayer at set hours, worship without the table, the first share at the table after baptism) are given as fact, though the pack's passages do not establish them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives a step-by-step path from seeker to baptism and beyond, as the visitor asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives one composite path without noting that the evidence comes from a literate few (Origen chiefly), and it drops the examination and the sorting into classes that the world's own source describes."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with images such as the crossing and the long hearing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags that this was 'the shape many walked', but it states details the sources leave thin with full confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing his own community's path."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question, and it ends with a question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain, and catechumen and catechesis are explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the stages but leaves out the world's own distinctive content, such as Origen's private testing, the two classes, the inquiry into conduct, and Clement's illumination language at baptism."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "one who is hearing, not tested but formed",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868; the same chapter has 'certain persons appointed to make inquiries regarding the lives and behaviour of those who join them'."
+  },
+  {
+   "answer_words": "prayer at set points in the day",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack mentions fixed hours of prayer for catechumens."
+  },
+  {
+   "answer_words": "and worship with us, though not yet at the table",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The pack's passages do not describe catechumens attending worship but being excluded from the eucharist; Contra Celsum III.51 speaks only of classes and of keeping some from the 'public assembly'."
+  },
+  {
+   "answer_words": "The year carried them through the great fast and the feast that follows",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the alx.core.alexandria record mentions 'the Paschal calendar'; no source passage in the pack ties the catechumenate to a pre-Paschal fast."
+  },
+  {
+   "answer_words": "Then baptism: the decisive crossing into our full life and the first share at the table.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Paedagogus I.6 (anf02 lines 19262ff.) supports baptism as illumination, but no passage in the pack states that the first eucharist followed baptism."
+  }
+ ]
+}

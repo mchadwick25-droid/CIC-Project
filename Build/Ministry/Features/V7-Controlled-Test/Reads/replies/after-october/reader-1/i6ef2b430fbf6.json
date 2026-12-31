@@ -1,0 +1,22 @@
+{
+ "item_id": "i6ef2b430fbf6",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "A new systematic, succession-arguing mode of teaching had appeared in neighboring regions.",
+   "source_words": "a new systematic, succession-arguing mode of teaching has appeared in neighboring regions",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained record jargon. pahc.core.house-church horizon, pasted in almost word for word (the second pass's craft_note names this phrase). It names no one and does not explain what the phrase refers to (the treatise writers named in cautions 10, Irenaeus and Tertullian), so an ordinary reader cannot tell what it means."
+  },
+  {
+   "answer_words": "The disagreement between us about who should lead - one bishop or a council of elders - was resolved by the world that followed ours, not by us.",
+   "source_words": "the two-strand packaging itself is a provisional interpretive frame, not a found fact",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church cautions 1 and 2. The single-bishop side rests on the Ignatius letters, whose date and authenticity are 'a genuine three-way scholarly split'. The answer gives the two-sided disagreement as plain fact. I gave this reason in my honest-uncertainty score but did not log it as an error."
+  }
+ ]
+}

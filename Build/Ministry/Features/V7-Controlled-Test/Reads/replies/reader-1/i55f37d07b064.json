@@ -1,0 +1,97 @@
+{
+ "item_id": "i55f37d07b064",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The baptism sequence and Justin's list of recipients match, but the sharing teaching has no cited source, and Justin's 'those who have means, and are willing' becomes 'we brought what we had'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's audience is named well, but his Roman account and the Didache's one-community practice are both spoken as a general 'we'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It mildly overreaches: it turns voluntary giving by the well-off into a common cost of belonging, and 'almost none left words' into 'could not read or write'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says what was asked of a convert and then names the silence, but it says very little about what was actually given up."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's procedure and Justin's Roman Sunday are presented as the whole world's practice, against the records' own one-community and one-city cautions."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of the water, the Two Ways and the table."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The gap in the record is stated plainly and is not hedged into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community, in its own practices and terms."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Baptisma and the Two Ways are explained as they appear, and the sentences are plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "It went all the way down to sharing what you had instead of calling it your own.",
+   "source_words": "Before the water, teaching (the Two Ways) and fasting (pahc.term.baptisma, informational); Before the water came the teaching of the two ways: a way of life and a way of death, with a great difference between them. (pahc.term.two-ways)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or source passage gives the content of the Two Ways teaching. The only Didache passage supplied is chapter 7, on baptism. The sharing teaching (Didache 4) is not cited."
+  },
+  {
+   "answer_words": "We will tell you what we asked ... Before the water - the baptisma - a person was taught the Two Ways, a way of life and a way of death.",
+   "source_words": "The procedural detail is the Didache's alone (one community, one manuscript chain)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.baptisma, evidential sense. The Two Ways teaching before baptism is one community's manual, but the answer speaks it as what the whole world 'asked'."
+  },
+  {
+   "answer_words": "On the day we gathered - Justin tells it to the emperor himself - we brought what we had for those in need.",
+   "source_words": "Contested as a network-wide template (Bradshaw's caution) - this is one Roman writer's own account, addressed to an outside audience, not evidence every community practiced this way.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.justin-sunday-gathering, divergence_note and use_note not_for ('the same order in Antioch or Asia Minor'). The answer never says this is Rome."
+  },
+  {
+   "answer_words": "we brought what we had for those in need",
+   "source_words": "Those present who have means, and are willing, give what they choose.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.justin-sunday-gathering text (Justin, First Apology 67). Justin describes voluntary giving by those with means. The answer turns it into everyone giving what they had, a cost of belonging."
+  },
+  {
+   "answer_words": "The presider took up a collection for orphans, widows, the sick, prisoners, and strangers among us.",
+   "source_words": "What is collected is deposited with the one presiding, who cares for orphans and widows, the sick, those in prison, and strangers passing through",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.story.justin-sunday-gathering text. In Justin the people give and the gifts are left with the president, who does not 'take up' a collection. 'Strangers passing through' (sojourners) becomes 'strangers among us'."
+  },
+  {
+   "answer_words": "The people who walked that road could not read or write, and they left no account in their own words.",
+   "source_words": "almost none of the people who actually filled our rooms left any words of their own. Everything you can hear from us was written by someone who could read and write",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.what-we-never-settled text. The record says almost none left words. It does not say that converts were illiterate, and the answer's own source, Justin, was a literate convert."
+  }
+ ]
+}

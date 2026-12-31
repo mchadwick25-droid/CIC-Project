@@ -1,0 +1,293 @@
+{
+ "C11.S1": {
+  "proposal": {
+   "proposal_id": "C11.S1.n",
+   "world": "lpc",
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxix/line8559#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "line_start": 13577,
+   "line_end": 13584,
+   "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "work": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "quote": "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching in his own voice",
+    "to_whom": "His congregation",
+    "occasion": "A sermon on Matt. xv. 21, speaking of Jews who heard Peter preach and were baptized",
+    "answers": "Whether that guilt could be forgiven"
+   },
+   "claim": "The passage shows that Augustine held the Jews who crucified Christ to be guilty of his death, yet to be forgiven when they repented and were baptized.",
+   "years": {
+    "from": 246,
+    "to": 430
+   },
+   "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+   "question_id": "C11.S1"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ]
+ },
+ "C2.S7": {
+  "proposal": {
+   "proposal_id": "C2.S7.n",
+   "world": "lpc",
+   "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xlix#01",
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "line_start": 13929,
+   "line_end": 13933,
+   "row_id": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "work": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "quote": "If from an angel, what was the angel, but the good work of God? If from man, what was even he, but the good work of God? Nay, inasmuch as the corrupt will arose in the angel from an angel, and in man from man, what were both these, previous to the evil arising within them, but the good work of God, with a good and laudable nature? Behold, then, evil arises out of good; nor was there any other source, indeed, whence it could arise, but out of good.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice.",
+    "occasion": "A written reply in a dispute over original sin, asking where the corrupt will itself came from.",
+    "answers": "Where the corrupt will, and so evil, came from."
+   },
+   "claim": "The passage shows that evil arose out of what God made good, since angel and man were good works of God before any evil arose in them.",
+   "years": {
+    "from": 418,
+    "to": 420
+   },
+   "source_id": null,
+   "question_id": "C2.S7"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 418-420"
+   }
+  ]
+ },
+ "C4.S2": {
+  "proposal": {
+   "proposal_id": "C4.S2.n",
+   "world": "lpc",
+   "passage_id": "cic:npnf105_augustine-anti-pelagian-writings.xml:xvi.vi.xxvi#01",
+   "file": "npnf105_augustine-anti-pelagian-writings.xml",
+   "line_start": 13578,
+   "line_end": 13583,
+   "row_id": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "work": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+   "quote": "It was not I who devised the original sin, which the catholic faith holds from ancient times; but you, who deny it, are undoubtedly an innovating heretic. In the judgment of God, all are in the devil’s power, born in sin, unless they are regenerated in Christ.",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice",
+    "to_whom": "An opponent whose words he quotes and answers",
+    "occasion": "A written reply in On Marriage and Concupiscence to an opponent who said Augustine invented original sin.",
+    "answers": "Whether original sin is Augustine's invention and whether people are born in sin."
+   },
+   "claim": "The passage shows that Augustine held original sin to be the old catholic faith and said all are born in sin unless regenerated in Christ.",
+   "years": {
+    "from": 418,
+    "to": 420
+   },
+   "source_id": null,
+   "question_id": "C4.S2"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 418-420"
+   }
+  ]
+ },
+ "C5.S8": {
+  "proposal": {
+   "proposal_id": "C5.S8.n",
+   "world": "lpc",
+   "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.lxxi#01",
+   "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+   "line_start": 18435,
+   "line_end": 18462,
+   "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "work": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+   "quote": "“In the beginning was the Word, and the Word was with God, and the Word was God.” O glorious preaching!",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, preaching and quoting the opening of John's Gospel",
+    "to_whom": "His congregation",
+    "occasion": "A sermon on the Gospel lesson just read, John 1, the start of John."
+   },
+   "claim": "The passage shows that Augustine called the opening of John a glorious preaching.",
+   "years": {
+    "from": 246,
+    "to": 430
+   },
+   "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+   "question_id": "C5.S8"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "the row carries no dated window; the world's window holds"
+   }
+  ]
+ },
+ "C9.S4": {
+  "proposal": {
+   "proposal_id": "C9.S4.n",
+   "world": "lpc",
+   "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:iv.ix.xxiv/line7944#01",
+   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "line_start": 8142,
+   "line_end": 8147,
+   "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "work": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum",
+   "quote": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, writing in his own voice",
+    "occasion": "A reply to Faustus's objections to the morality of the Old Testament wars",
+    "answers": "Whether a righteous man may fight as a soldier"
+   },
+   "claim": "The passage shows that Augustine holds a righteous man may fight by his sovereign's order and be innocent, since obedience is his duty.",
+   "years": {
+    "from": 400,
+    "to": 400
+   },
+   "source_id": null,
+   "question_id": "C9.S4"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--reply-to-faustus-the-manichaean-contra-faustum"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-400"
+   }
+  ]
+ },
+ "C9.S5": {
+  "proposal": {
+   "proposal_id": "C9.S5.n",
+   "world": "lpc",
+   "passage_id": "cic:npnf104_augustine-anti-manichaean-anti-donatist.xml:v.v.iv.xix#02",
+   "file": "npnf104_augustine-anti-manichaean-anti-donatist.xml",
+   "line_start": 16167,
+   "line_end": 16179,
+   "row_id": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist",
+   "work": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist",
+   "quote": "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?",
+   "speaker": "Augustine",
+   "setting": {
+    "said_by": "Augustine, replying in his own voice",
+    "to_whom": "Petilian the Donatist and his party",
+    "occasion": "A written answer to Petilian's letters",
+    "answers": "Whether using lawful authority against the Donatists breaks Christ's command not to resist evil"
+   },
+   "claim": "The passage shows that Augustine defended removing impious men from usurped seats by lawful authority as compatible with Christ's command not to resist evil.",
+   "years": {
+    "from": 400,
+    "to": 401
+   },
+   "source_id": "lpc.source.augustine-answer-to-petilian",
+   "question_id": "C9.S5"
+  },
+  "checks": [
+   {
+    "name": "quote_verbatim",
+    "ok": true,
+    "detail": "whitespace"
+   },
+   {
+    "name": "quote_in_passage",
+    "ok": true,
+    "detail": ""
+   },
+   {
+    "name": "work",
+    "ok": true,
+    "detail": "npnf104_augustine-anti-manichaean-anti-donatist--answer-to-the-letters-of-petilian-the-donatist"
+   },
+   {
+    "name": "dates",
+    "ok": true,
+    "detail": "inside the row's window 400-401"
+   }
+  ]
+ }
+}

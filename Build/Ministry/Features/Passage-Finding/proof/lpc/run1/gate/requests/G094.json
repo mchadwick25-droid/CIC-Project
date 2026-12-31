@@ -1,0 +1,29 @@
+{
+ "item_id": "G094",
+ "reader": "R4",
+ "work": "Life of Cyprian",
+ "section_heading": "The Life and Passion of Cyprian, Bishop and Martyr. By Pontius the Deacon.",
+ "text_before": "be established. Nothing could be more complete, nothing more true, than this sentence. For all the things which were said, although said by a heathen, are divine. Nor is it indeed to be wondered at, since priests are accustomed to prophesy of the passion. He had been a standard-bearer, who was accustomed to teach concerning the bearing of Christ’s standard; he had been an enemy of the gods, who commanded the idols to be destroyed. Moreover, he gave example to his friends, since, when many were about to follow in a similar manner, he was the first in the province to consecrate the first-fruits of martyrdom. And by his blood discipline began to be established; but it was the discipline of martyrs, who, emulating their teacher, in the imitation of a glory like his own, themselves also gave a confirmation to discipline by the very blood of their own example.",
+ "passage": "18. And when he left the doors of the prætorium, a crowd of soldiery accompanied him; and that nothing might be wanting in his passion, centurions and tribunes guarded his side. Now the place itself where he was about to suffer is level, so that it affords a noble spectacle, with its trees thickly planted on all sides. But as, by the extent of the space beyond, the view was not attainable to the confused crowd, persons who favoured him had climbed up into the branches of the trees, that there might not even be wanting to him (what happened in the case of Zacchæus), that he was gazed upon from the trees. And now, having with his own hands bound his eyes, he tried to hasten the slowness of the executioner, whose office was to wield the sword, and who with difficulty clasped the blade in his failing right hand with trembling fingers, until the mature hour of glorification strengthened the hand of the centurion with power granted from above to accomplish the death of the excellent man, and at length supplied him with the permitted strength. O blessed people of the Church, who as well in sight as in feeling, and, what is more, in outspoken words, suffered with such a bishop as theirs; and, as they had ever heard him in his own discourses, were crowned by God the Judge! For although that which the general wish desired could not occur, viz., that the entire congregation should suffer at once in the fellowship of a like glory, yet whoever under the eyes of Christ beholding, and in the hearing of the priest, eagerly desired to suffer, by the sufficient testimony of that desire did in some sort send a missive to God, as his ambassador.",
+ "text_after": "19. His passion being thus accomplished, it resulted that Cyprian, who had been an example to all good men, was also the first who in Africa imbued his priestly crown with blood of martyrdom, because he was the first who began to be such after the apostles. For from the time at which the episcopal order is enumerated at Carthage, not one is ever recorded, even of good men and priests, to have come to suffering. Although devotion surrendered to God is always in consecrated men reckoned instead of martyrdom; yet Cyprian attained even to the perfect crown by the consummation of the Lord; so that in that very city in which he had in such wise lived, and in which he had been the first to do many noble deeds, he also was the first to decorate the insignia of his heavenly priesthood with glorious gore. What shall I",
+ "proposal": {
+  "speaker": "Lucian",
+  "setting": {
+   "said_by": "Lucian",
+   "occasion": "Pontius's account of Cyprian's execution, after he left the praetorium"
+  },
+  "claim": "The passage shows that Pontius sets Cyprian's death among thick trees, and says the hand that struck him was steadied from above."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

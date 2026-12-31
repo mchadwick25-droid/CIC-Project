@@ -1,0 +1,97 @@
+{
+ "item_id": "i71e6c1c490a2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Mostly faithful to the records, but it calls Dionysius's account a 'letter' when the source says it comes from his books On the Promises."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demetrius's action over Origen's ordination (and 'his deed') is a disciplinary case, yet the answer offers it as an example of deciding disputed belief."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'He settled the Arsinoite dispute' claims more than the source note bears: the editor says chiliasm still prevailed in outlying Egyptian districts for generations, and Dionysius still had to write a refutation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The 'who settled it' half is answered early, but the 'what evidence shows it worked that way' half only lists surviving texts and never says what they prove or how far."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the shift from teachers to bishop to council and shows the world's unresolved tension between persuasion and imperial enforcement."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct but choppy, with clipped sentences and a stray line about the rule of faith in the evidence paragraph."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "On an evidence question it never says that the Arsinoite account is Dionysius's own report, that Nepos's book is lost, or that much comes through Eusebius's selection."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the tradition ('our teachers', 'our best picture of deciding well')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is about the right size, but the evidence paragraph is a list of book claims with a non sequitur about 'fixed ground'."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Arsinoite, presbyters, Nicaea, Celsus and 'the disputed confession' are used without any explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Dionysius's own letter tells the Arsinoite story.",
+   "source_words": "Dionysius opposes this in his books on the Promises. In the first he gives his own opinion of the dogma; and in the second he treats of the Revelation of John, and mentioning Nepos at the beginning, writes of him in this manner",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "other: wrong genre. Eusebius HE VII.24.3, npnf201 lines 41290-41382; alx.story.arsinoite-conference telling: 'He told the story himself, in his book On the Promises, and Eusebius later quoted it.'"
+  },
+  {
+   "answer_words": "He settled the Arsinoite dispute by sitting with the village presbyters and teachers",
+   "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24, editor's note, npnf201 lines 41227-41382. The note also says Dionysius 'was evidently afraid, however, that the book of Nepos ... would still continue to do damage', which is why he wrote his refutation."
+  },
+  {
+   "answer_words": "In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination.",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils use_note not_for. HE VI.8 (npnf201 lines 33134-33321) concerns 'a deed was done by him which evidenced an immature and youthful mind', a matter of conduct and ordination. Placed in an answer about who decided disputed belief, it reads as a doctrinal ruling."
+  },
+  {
+   "answer_words": "The evidence sits in the books themselves. Origen answers Celsus point by point in the open, and he names his opponent. Dionysius's own letter tells the Arsinoite story.",
+   "source_words": "Only Dionysius's side survives; Nepos's book is lost.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Reading card whose_view; HE VII.24.2: 'This work of Nepos has entirely perished.' alx.dw.record: 'Much of what survives comes through one later historian's selection.' The question asks for evidence that the process really worked, and the answer leaves out that the only witness is the bishop's own self-report, preserved by Eusebius."
+  },
+  {
+   "answer_words": "At Nicaea, bishops from everywhere ruled on the disputed confession for all. The emperor called it. He backed it with force.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The alx.source.athanasius-de-decretis passage is unresolved, so no supplied passage supports these Nicaea claims. 'Bishops from everywhere' also overstates an assembly drawn mainly from the East."
+  },
+  {
+   "answer_words": "Our teachers also marked what they received as fixed ground. That rule set the bounds; inside them, inquiry ranged free.",
+   "source_words": "This witness says Alexandria's teachers treated doubt aimed at understanding as hunger, not sin, met within the rule of faith by teachers and open argument.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: non sequitur. alx.dw.doubt use_note. This material is about doubt and inquiry, not evidence for how disputes were decided, and here it sits in the evidence paragraph without being tied in. The De Principiis praef. passage is unresolved."
+  }
+ ]
+}

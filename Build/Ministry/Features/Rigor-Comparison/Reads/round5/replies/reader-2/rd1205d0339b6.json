@@ -1,0 +1,62 @@
+{
+ "item_id": "rd1205d0339b6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement quotation renders Paedagogus I.2 faithfully, but the flat 'We did not speak of guilt at birth' is not true of every teacher in the world, since Origen's homilies speak of a stain of sin from birth as the reason for baptizing infants."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's physician line comes from his chapter on the Word's treatment of sins and is used for the same point here."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Never as doctrine' for Origen's speculation on the soul's descent, and 'his death is the doctor entering the sickness', claim more than the pack's passages establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first word and then explains what the community did hold instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our teachers' blends Clement and Origen into one view, when the two differ on birth and sin."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's doctor-versus-courtroom imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "A question disputed even within the world's own teachers is answered with a settled 'No', and Origen's view is fixed as 'never as doctrine' where its status is contested."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'we' who pictured sin as sickness and Jesus as the Word come in flesh."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and well sized for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The soul's own descent' and 'passions of the soul' are left unexplained, and the modern sense of 'passions' (enthusiasm) points almost the opposite way."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays inside the world's own teachers and avoids later terms such as 'original sin'."},
+  "depth_score": {"score": 1, "reason": "It gives the main distinction (inherited wound, not inherited guilt) but little of the teachers' own arguments or texts on birth and the fall."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage speaks to birth; Origen (Homilies on Leviticus 8, on Luke 14, Commentary on Romans 5, in Latin translation, not in the pack) ties infant baptism to a stain of sin present from birth, while Clement (Stromateis III) denies the newborn is under Adam's curse. The world's teachers did not speak with one voice, and the record's own use_note concedes infant baptism without a defined theology."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent, but as open inquiry, never as doctrine.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag alx.term.fall-descent: 'Whether he taught it as his own view is disputed'; the De Principiis source for the record did not resolve in the pack. 'Never as doctrine' settles a contested question."
+  },
+  {
+   "answer_words": "Our teachers spoke of an inherited death and weakness. They also spoke of a fall that each soul signs onto in its own living.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.original-sin (project-authored); its Origen source is unresolved and the Clement Paedagogus I passages shown say nothing of inherited death or a ratified fall."
+  },
+  {
+   "answer_words": "his death is the doctor entering the sickness",
+   "source_words": "the all-sufficient Physician of humanity, the Saviour, heals both body and soul",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 18785-18786 (Paed. I.2): Clement's physician heals by exhortation, precept and gift; the image of his death as the doctor entering the sickness is the project's (alx.dw.jesus), not Clement's."
+  },
+  {
+   "answer_words": "So our Instructor, the Word, cures the passions of the soul that go against nature.",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "other: unglossed risk term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-instructor modern_lens_note: 'passions' means disordered appetites, nearly the opposite of the modern sense; the reply gives no gloss."
+  }
+ ]
+}

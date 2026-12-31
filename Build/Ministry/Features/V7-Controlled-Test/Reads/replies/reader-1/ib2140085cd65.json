@@ -1,0 +1,129 @@
+{
+ "item_id": "ib2140085cd65",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It asserts a hymn of 'the Father rejoicing with his Son and the Spirit over the one who came up from the water' that no cited record or passage supports, and it misdescribes Bardaisan."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ephrem's polemical boundary against Marcion, Bardaisan and Mani is used as if it were plain description, which the record itself forbids."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several claims (the anti-investigation stance, 'not a judge') go beyond the cited records without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly from the first sentence: one God, maker, good and just, known as healer."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Ephrem's polemic and his raza theory are voiced as 'we', though the records name the boundary as 'substantially one poet's rhetorical achievement' and the raza articulation as Ephrem-specific."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, rich in the world's imagery of the Physician and the open door."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "No uncertainty is voiced at all, and both tensions in syr.dw.god (the polemical flattening and the shared ground with Bardaisan) go unmentioned."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a church that argues, sings and heals."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three paragraphs suit a broad 'describe' question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan and Mani are named with no word on who they were, and 'Godhead' is left as is."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "We sang of the Father rejoicing with his Son and the Spirit over the one who came up from the water.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No cited record (syr.dw.god, syr.dw.physician, syr.term.raza-shrara) and no supplied passage contains this. It is presented as the world's own hymnody with no source behind it in this item."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "he apparently maintained always the supremacy of the one Christian God ... Ephraem accuses him of teaching Polytheism, in effect if not in words, but this charge seems to have arisen from a misunderstanding of his mythological forms",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 with the editor's note (npnf201 lines 26519-26666); syr.dw.god use_note not_for 'a neutral description of Marcion's, Bardaisan's, or Mani's own teachings'. In Bardaisan's own cosmology the mixed elements are set in order by God's Word, so 'drifted into order' misdescribes the view being rejected."
+  },
+  {
+   "answer_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 editor's note (npnf201 lines 26519-26666). The Book of Laws defends free will in moral action but gives fate, worked through the stars, a real domain over bodily circumstances. 'The stars do not rule us' overstates Bardaisan's side of the agreement, though the record's own wording ('neither nature nor fate compels the soul') invites it."
+  },
+  {
+   "answer_words": "And we believed this out loud, against neighbors who taught otherwise.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god tensions. The answer presents Ephrem's polemical boundary as the community's collective stance and never names its construction."
+  },
+  {
+   "answer_words": "We knew him as the one who made the symbol and the truth it shows - the raza and the shrara. ... The binding was his, and reading the world this way meant learning to see what he had already joined together.",
+   "source_words": "The 'hidden power' articulation is substantially a modern scholarly synthesis of Ephrem specifically, and is cited as such.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara senses.evidential; use_note not_for 'a claim that Aphrahat's plainer typology equals Ephrem's theory'. All three of its sources are unresolved or not vendored. The answer makes Ephrem's method, as modern scholars reconstruct it, the whole world's way of knowing God."
+  },
+  {
+   "answer_words": "We warned against taking the Godhead apart like a problem to be solved, because we held that what God is, is better sung than dissected.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or supplied passage supports this. It echoes Ephrem's polemic against 'investigators' in the Hymns on Faith, which is not cited here, and voices one poet's stance as the world's."
+  },
+  {
+   "answer_words": "Our teachers held that in baptism's second birth the believer received the Holy Spirit.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "None of this item's cited records mentions baptism or the second birth. The claim belongs to a different record (Aphrahat VI) and is uncited here, and Aphrahat alone is voiced as 'our teachers'."
+  },
+  {
+   "answer_words": "That was our experience of God: not a judge waiting to turn people away, but the one who made healing his own work.",
+   "source_words": "the world's welcome runs through repentance - it will not be flattened into an unconditioned modern acceptance, nor hardened into a test",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician tensions; syr.dw.god positions 'one God ... both good and just'. The closing contrast sets God against the role of judge, though the same answer opened with 'good and just in the same person', and the record warns against flattening the welcome into acceptance."
+  },
+  {
+   "answer_words": "He does not turn away the one who is sorry.",
+   "source_words": "And he does not reject the one who repents",
+   "type": "other: softened wording",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.physician text. 'Sorry' weakens 'repents', which the record makes the condition of the welcome."
+  },
+  {
+   "answer_words": "Against Marcion we held ... Against Bardaisan we held ... Against Mani we refused a world split between two powers.",
+   "source_words": "",
+   "type": "other: unexplained names",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Three rival teachers are named without saying who they were or when they lived; an ordinary reader cannot place them."
+  }
+ ]
+}

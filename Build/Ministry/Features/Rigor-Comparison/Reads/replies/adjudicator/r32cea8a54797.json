@@ -1,0 +1,107 @@
+{
+ "item_id": "r32cea8a54797",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The famine account matches Palladius ch. XL (porticoes, nursing, death a month after), but 'How that work was organized from day to day is not told' misstates a source that describes partitioned porticoes, some 300 beds, burials and daily provision."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The famine story is told as tradition about Ephrem's last year and the covenant morning is kept to pre-363 Nisibis, as their settings require."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The Nisibis morning is openly flagged as pieced together and not recorded, so the reconstruction is marked as reconstruction."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines the breakfast question at once and answers the work question only for the vowed order and one famine, not for ordinary neighbours."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the covenant's practice, the Nisibis-specific scene and Ephrem's personal famine work distinct and does not generalize any of them."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but it opens with a frame-breaking disclaimer and returns repeatedly to what is 'not recorded' or 'not told'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Gaps are named plainly, but one is overstated: Palladius does tell how the famine relief ran day by day."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The middle speaks from within the covenant's world, but the opening describes the speaker from outside as a representative of a tradition."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Well sized, but it never meets the homely question on its own terms."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences; the covenant is explained before use and 'the one woven Gospel' is understandable in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'I am a representative of Syriac Christianity, not a person with a morning of my own' uses the project's own framing and an outside label instead of a voice from inside the world."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real content on covenant life and the famine but little of the tradition's own reasoning or imagery about fasting, watching or work."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "I ate no breakfast, because I am a representative of Syriac Christianity, not a person with a morning of my own.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the voice uses the project's own framing ('representative') and an outside category label for itself."
+  },
+  {
+   "answer_words": "How that work was organized from day to day is not told.",
+   "source_words": "he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: understates the source. Palladius, Lausiac History ch. XL, cic/texts/palladius_lausiac-history_clarke1918.txt line 471."
+  },
+  {
+   "answer_words": "At Nisibis, before 363, the covenant kept its vigil with sung teaching hymns, the one woven Gospel was read, and the vow was then lived out at home.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.qyama-morning is Inferential-Thin and its Ephrem and Diatessaron sources did not resolve; the reply marks it as reconstruction but states it in plain past tense."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "I ate no breakfast, because I am a representative of Syriac Christianity, not a person with a morning of my own.",
+   "upheld": true,
+   "reason": "The Representative steps out of the world and names itself with the project's own term and an outside label, a measure 11 breach."
+  },
+  {
+   "answer_words": "How that work was organized from day to day is not told.",
+   "upheld": true,
+   "reason": "Palladius line 471 says he partitioned the porticoes, made up some 300 beds, buried the dead and 'provided day by day hospitality and assistance', so the source does tell this in outline."
+  },
+  {
+   "answer_words": "Our people's meals and working days are not in our record either, since no ordinary believer among us left words of their own.",
+   "upheld": false,
+   "reason": "This is the world's honest-limit voice naming its own silence; it names no later event, body or scholar and is consistent with the reviewed thinness record."
+  },
+  {
+   "answer_words": "And the women's own account of their days was never kept; we have only how men praised them.",
+   "upheld": false,
+   "reason": "Same honest-limit framing as syr.limit.f5-women-own-words; it claims no post-period knowledge beyond the world's awareness of whose words it kept."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+source_file: soto-domingo_de-iustitia-et-iure-lat_portonariis1553.txt
+assignments:
+- row_id: soto-domingo_de-iustitia-et-iure-lat_portonariis1553--soto-de-iustitia-et-iure-1553
+  work: Soto, De iustitia et iure (1553)
+  author: soto-domingo
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The Salamanca Dominican's treatise on justice and law (1553), in Latin. Primary voice; OCR fair.
+    Held for S-07.
+  language: lat

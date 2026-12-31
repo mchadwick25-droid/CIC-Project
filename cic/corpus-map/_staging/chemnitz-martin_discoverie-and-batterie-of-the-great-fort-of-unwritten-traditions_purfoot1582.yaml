@@ -1,0 +1,13 @@
+source_file: chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582.txt
+assignments:
+- row_id: chemnitz-martin_discoverie-and-batterie-of-the-great-fort-of-unwritten-traditions_purfoot1582--chemnitz-a-discouerie-and-batterie-of-vnwritten-traditions
+  work: Chemnitz, A discouerie and batterie ... of vnwritten traditions (English, 1582)
+  author: chemnitz-martin
+  locus: whole file
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Chemnitz's chapter on tradition in Elizabethan English (1582). Second witness, OCR poor. Held
+    for S-03.

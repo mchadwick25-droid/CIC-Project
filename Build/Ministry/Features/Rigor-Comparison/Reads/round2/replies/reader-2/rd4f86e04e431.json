@@ -1,0 +1,85 @@
+{
+ "item_id": "rd4f86e04e431",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotations, and the core claims (Logos made flesh, healing from within, Christ as the Anointed, sharing God's life) match the records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Nicene confession and Athanasius's argument against a creature-Son are spoken as the whole community's voice, without their post-325 setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We confess him of one substance with the Father' is presented as the community's settled confession, though the records warn that pre-Nicene writers did not speak with Nicene precision and some sound subordinationist."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first sentence and keeps to who Jesus was for the community."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The later Nicene and Athanasian position stands in for the whole world, and the tension with earlier subordinationist-sounding teachers is not shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The shift from 'who he was' to 'who he is' and the images of psalm, table and catechesis read naturally and from within."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The world's own century of clarification about the Logos is flattened into a single settled confession."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the practices of reading, Eucharist and catechesis."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos and Christ are glossed; 'of one substance' is left unexplained but followed by a plain gloss of why it matters."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'of one substance with the Father' is the post-325 Nicene formula, which the Logos record bars for earlier voices, and here it is voiced for the community without any time marker."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's reasoning (healing from within, why a creature-Son could not give a share in God's life) rather than an outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "We confess him of one substance with the Father, and that matters plainly.",
+   "source_words": "using the post-325 phrase of one substance for earlier voices",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.term.logos use_note not_for; alx.core.alexandria cautions: 'Do not read the anti-Arian writings back over the years before Nicaea.' The Representative's own years are not fixed by the pack, so this is a breach only if the voice speaks for the pre-Nicene community."
+  },
+  {
+   "answer_words": "If he were only the highest of creatures, we could come near him and no further. Because he is God, to share his life is to share in God's own life.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out - the world's own century of clarification, held honestly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus tensions and use_note not_for: 'a claim that pre-Nicene writers spoke with Nicene precision, when some sound subordinationist'."
+  },
+  {
+   "answer_words": "Christ is not his family name.",
+   "source_words": "",
+   "type": "other: craft, a correction of a misreading the visitor did not make",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question did not treat Christ as a surname; the line answers the record's false_friend instead of the visitor."
+  }
+ ]
+}

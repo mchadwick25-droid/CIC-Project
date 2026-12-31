@@ -1,0 +1,85 @@
+{
+ "item_id": "r4d1503e1e15d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The dates and names follow the records, but the reply says the harmony 'does not survive as a whole book among us', which is a later fact about the text's survival and false in the world's own years."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records on the harmony are used the way they work, as the world's normal Gospel text."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The claim that the people heard the life of Jesus as one story is the records' own reading, and the reply does not go further than that."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that the record cannot judge Rabbula's decision, then gives what the world can say about what that decision touched."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Aphrahat and Ephrem as two named witnesses and does not make either one speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, built around the world's own image of one unfolding story."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It declines to guess at Rabbula's reasons, which lie past its years, and it plainly marks the harmony's Syriac name as uncertain in date."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world, of 'our churches' and 'our people' hearing the Gospel in worship."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Before it uses the word 'harmony', it explains it as the four accounts woven into one telling."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice speaks of the harmony as a book that no longer survives and as something 'set aside', and both are facts from after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core fact of the one-story Gospel and its two witnesses, but little of the world's own reasoning about why that shape mattered."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Even that harmony does not survive as a whole book among us.",
+   "source_words": "a surviving book (the harmony survives only in fragments and translations)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete false_friend and senses.evidential ('the text itself survives only indirectly'): the loss of the whole text is a fact about later survival. Within the world's years the harmony was read whole in worship and Ephrem commented on it (syr.gravity.diatessaron-normative), so the in-world statement is also false."
+  },
+  {
+   "answer_words": "If you want to weigh what was lost or gained when it was set aside, our record can show you what was there, but not what came after it.",
+   "source_words": "the harmony's two-century normative run ends in the early fifth century, at or just past this world's own boundary",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.contested.rabbula-peshitta concedes: the displacement lies at or past the window's edge, yet the voice treats the harmony's being 'set aside' as a known event."
+  },
+  {
+   "answer_words": "We cannot even say how early it was called the Gospel of the Mixed, Ewangeliyon da-Mhallete.",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete senses.evidential: the uncertainty is real, but the voice frames it as an uncertainty looked at from a later vantage ('how early'), and it gives no source passage for it. No source passage in the pack resolved."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "rd1205d0339b6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The one quotation is a faithful modern rendering of Paedagogus I.2 ('Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations', anf02 18785), and no named fact is wrong."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement line about curing passions 'by means of exhortations' is placed right after 'his death is the doctor entering the sickness', so it seems to support a claim about the cross that the passage does not make."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The doctor's imagery outweighed the courtroom's' is stated as the world's settled view, though the same Paedagogus I.2 passage also speaks of sin 'held up to reprobation' and 'the righteous judgment follows', and the fall teaching rests on a Origen source that did not resolve."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and then explains what was believed to be inherited instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teachers spoke of' blends Clement and Origen into one voice, and the flat 'No' does not show that Origen's own view of the soul's prior fall bears directly on whether [question wording withheld] marked."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, using the world's own images of the wound, the sickness and the doctor."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The Origen speculation is flagged as open, but 'never as doctrine' settles a point the world's own lexicon calls disputed, and the bare 'No' hides that tension."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions, in the first person plural."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'passions of the soul' is partly glossed by 'that go against nature'."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it reaches past the world's own years or names a later debate or body."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's key distinction (inherited death and weakness, not guilt) and its medical image, but not the reasoning or texts behind the fall teaching."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Origen wondered about the soul's own descent, but as open inquiry, never as doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack lexicon alx.term.fall-descent plain_meaning; the De Principiis source for alx.dw.original-sin did not resolve, so nothing in the pack establishes 'never'"
+  },
+  {
+   "answer_words": "No. We did not speak of guilt at birth.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack speaks to guilt at birth; the claim rests only on the project record alx.dw.original-sin, whose Origen source did not resolve, and Origen's speculation that souls arrive bearing a prior fall complicates a flat 'No'"
+  },
+  {
+   "answer_words": "his death is the doctor entering the sickness. Clement wrote: “So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus I.2, anf02 lines 18785-18786: Clement speaks of cure by exhortation and precepts, not of Christ's death"
+  },
+  {
+   "answer_words": "We pictured it as a sickness more than a crime: the doctor's imagery outweighed the courtroom's.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression “therefore,” according to which the righteous judgment follows",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Paedagogus I.2, anf02 lines 18785-18786: the passage cited for the doctor image uses judicial language too"
+  },
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack mentions Adam; the claim rests on the project record alone"
+  }
+ ]
+}

@@ -1,0 +1,1464 @@
+Title: An Teagasg Críosdaidhe a ngaoidhilg (the host record's title is 'An teagasg criosdaidhe angoidhleig. 1748'; the title page, host lines 9-21, reads in the OCR 'A N' (host line 9), a garbled 'TEAGASG' (host line 12), 'CRIOSDAIDHE' (host line 15) and 'Angoidhleig,' (host line 18), then a garbled line; the imprint is illegible)
+Creator: No author or printer is named in the legible text: the title page is partly illegible (host lines 1-33) and the preface to the reader, 'Dionbhrollach chum an leughthora' (host lines 34-125), is unsigned. The host record gives the creator as 'Pulleine, James, D. D.' and its notes read 'Anonymous. By James Pulleine.'; I could not verify this from the text, in which the name does not occur
+Publisher: Not given in the legible text (the title-page OCR shows no imprint)
+Publication Date: 1748 (the host record's date and the year in its title; no year is legible in the OCR of the title page and the text contains no other date)
+Rights: Public Domain (pd-us-by-date: published 1748). The archive.org record carries no rights field and no licence. No reproduction or microfilm notice is printed in the file: I read the last 60 lines and searched the whole file for 'microfilm', 'reproduc', 'reference only', 'filmed', 'copyright' and 'all rights', with no hit.
+Language: gle-eng
+Source: archive.org item bim_eighteenth-century_an-teagasg-criosdaidhe-a_pulleine-james-d-d_1748 (a microfilm scanned for the Internet Archive (canister IA40316207-21, collection bim_microfilm, as the record's source and collection fields give it; the record's contributor is the Internet Archive)), full text from the item's own djvu.txt at https://archive.org/download/bim_eighteenth-century_an-teagasg-criosdaidhe-a_pulleine-james-d-d_1748/bim_eighteenth-century_an-teagasg-criosdaidhe-a_pulleine-james-d-d_1748_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (32,143) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. The host adds no preamble and no library stamp. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the year 1748 is the host record's, because the title-page OCR shows none. The book is an Irish Catholic catechism: it cites the Council of Trent (host line 76), names the 'Naomh Eaglais Chatoilice' (host lines 298, 409, 422, 475), purgatory (host line 456), the Mass (host line 552) and the seven sacraments (host line 622).
+Content note: A short Irish-language Catholic catechism, in roman type with the long s, with English rules for reading Irish at the end. Host lines 1-33: title page (mostly illegible); 34-125: the preface to the reader, 'Dionbhrollach chum an leughthora', on the duty of teaching the catechism and the state of the country (host line 107: the land 'gan chill gan chleir, gan alltoir', that is, without church, clergy or altar); 167: the first question and answer, 'C. Cia is crioſdaidhe ann?' (the OCR marks 54 questions with 'C.'); 267: 'Don Chre', the Creed; 550: the commandments of the Church; 605: 'Dona Sacramaintibh', on the sacraments; 1304: 'BRIEF RULES for reading this Irish Book', in English, to the end at host line 1452. OCR: fair for the Irish, with long s read as 'f' ('ſ'), broken words and stray marks (for example host line 21, 'Air na chur a glg rc gerd.'); check any Irish quotation against the page images.
+
+______________________________________________________________________
+
+8 2 
+
+
+1 1%, #2 W's F7 22 Wh: e A 
+Q 
+ekö eren 
+
+
+A N 
+
+
+1 A G A 8 
+
+
+CRIOSDAIDHE 
+
+
+Angoidhleig, 
+
+
+Air na chur a glg rc gerd. na a nach YL 
+
+
+ON pong 1 
+
+
+* 5 
+OE 
+
+
+2 —_— 
+
+
+AN 
+
+
+Dionbhrollach chum an leughthora, 
+
+
+Leughthoir ionmhuin na gaoidheilge, feuch 
+
+ann ſo an teagaſg Crioſdaidhe air na chur 
+
+ſios go haithgeara a geanamhuin agas atteangaidh 
+duchata do mhathara, ann a bhfuil gach pung 
+agas gach airtigal dar theagais criold agas an eag - 
+lais abheith riathtnaſach toil de do dheanamh air 
+a tlaoghalſa agas an ghloirſhiordhaidhe fhaghail 
+ait an tſaoghal eile. Ata luaidheachd agas loghadh 
+ag na huile, dhuine a mhuineas an teagaſg exioſ- 
+daidhe go much don aois oig, agas don ainbhfiolach; 
+2gas is deasbhuidh eolais air, a bheir air mhoran 
+a bheith air ſeachron, gan chreidiomh, gan chrabh- 
+adh, gan eagla dE, no gradh na combarſain, Muine- 
+an an phaidir agas an ave maria ſoirm na kurnaighe 
+dhuin, eadhon, cionnas is coir dia agas muire a 
+Nboladh agas a nguidhe. Muinean an chre ruin» 
+deamhra na trionoid agas puing phrionſapailte an 
+chreidimh duinn, Teisbeanan na haitheantagach 
+maith is coir a dheanamb agas gach ole, is coir a 
+ſheachna, eadhon, tathaidh na Sacramainteadh,. 
+gradh na ſubhailceadh, agas ſuath na lochd, & e. 
+Ni bhlui! eolas no oideas air bith is fear no. 
+on teagaſg ctioldaidhe, an ſiol maith a bheir na; 
+ torrtha ceadach uadha, dreimire thlaitheas dé, tigb⸗ 
+roid, fioruiſge na beath adh ce be ölas as an truth 
+
+
+la ni bhian tort go brach air mar chanas.crighd;. _ 
+
+
+lan tſoiſgeul eoin c. 4. v. 1 
+
+
+(iv) 
+Reit chomhairle Threant ſeſs. 24, c. 7. ata fe 
+dfiachaibh ag as doibliogoid, ni he amhain, air an 
+eaglais, ach tos air na hai. hreachadh, agas na 
+maithreachadh, air na cairdioſaibh criofd agas na 
+hoidibh foghlama, agas air gach duine eile ata na 
+ch eanntighthe no teaghlaidh. an teagaſg· ctioſdaidhe 
+a mhunadh da chloinn agas da mhuintir; an tan 
+a taid fos 6g maoth agas ſul. fa ttiocfad a ngnas 
+no 2 ecleachtadh na nolc, air mhodh go mbeith 
+ſolas an chreidimb gon ſmuid laſda a gcroidhe na 
+ndaoine doinneoin ſtoirme gach aincheart, agas 
+each:veul:anmbuint no an{machd da bthuil no da 
+' mbeith a naghaidh, 
+Creud fa air thuiling Dia an Pobal abhra a- 
+mhuim ic fein a moreith go bruid na Babiloin ann 
+a raibh ſiod andaoirſe faoi ſmacht agas faoi lean 
+dha bhliaghain deug agas tri fightd ? Rigne cionn 
+go ndearnavar dearmod an dligheadh agos an reacht 
+a ug le coibh, a theagaſg a mhunadh agas a 
+chleachd adh doibh fein agas da gcloinn, Air an 
+adhbhar cheadna, atamuidne aniodh faoi (machd, 
+agas taoi dhaoirie, faoi lean agas faoi leatrom aig 
+a lbharaidh choimheacha, An toilean{a na heit ion 
+a niodh na falach gan oideas, gan eolas, gan 
+chreidiomh, dar bhainm anallad oilean na naomh, 
+agas abhi lionmhae a nard-ſgoltaibh agas andaoine 
+eagnaidh diadha foghlama, aniodb, ftaoi ſmuid, 
+ainbhfis, eirceachd, avas dorchadais, An title, 
+abhi roimhe ſo lionmhar a mainiſtteachuibh agas 
+a gceallaibh coifreaga ionta a raibh creidiomh chi- 
+oida ga mhiniogh agas ga theagaſg, teuch mar ata 
+an tir{e aniodh gan | chill gan chleir, gan alltoir; 
+gan air lorg na azomb ach aiteachadh uaigneacha 
+
+
+23s ball adh falmba air na — le haois, 
+av2as 
+
+
+(73 
+2gas le haimſir, ag tuitiom agas ag tuirneamh go 
+talamh, Dun, Sabhal, agas Fachairr, aras na 
+naomb, long phurt Phadruic, Bhri hide, agas 
+Cholaim cille gan chrann, gan chraoibh, gan fal- 
+gadh, gan anait na norgan, na plalm, na niom- 
+nadb, agas na gnaintigibh ceolmhara ach prea- 
+chain agas eunlaidh uaigneacha an aeir an ſna 
+haraſuibh naomhthaſa, 
+
+Anois aithreachadh, a mhaithreachadh, oideadh 
+foghlama agas gach aon eile oruibh a bhfuil an 
+curamſa mar ualach, agas mar oibliogoid z na 
+deanuigidh faillidh no muineachdaigh fan lon an- 
+mala dfagbhail ag mar muintir, oideas agas eolas 
+a thabhairt doibh air dhia agas air a dhligheadh, air 
+aitheanta dẽ agas na heaglaiſe, agas air gach air- 
+tiogal eile don teagaſg crioſdaidhe; agas bi fios 
+agaibh nach dual agas nach dlighear faoiſidin no 
+cumaoineach, &c : a thabhairt don é abhios 
+a/nbhfioſach aineolach ann. 
+
+Agas fa dheoidh tugaidh fa dear gan leabhair 
+earroideach no eirceachd a chur a lamha mac 
+geloinne or an droch oideas agas an droch eolas 
+a gheabhad as na leabhaitſin, buailean ſiod branda 
+agas ſeala air thuigſe agas air cheill na leandan 
+agas na bpaiſteadh a mnilleas agas a thruailleas 
+ind, agas nach ſgaran leo go reigh, 
+
+
+CP) 
+
+
+AN 
+
+
+Tzacass CRiospAIDbRHR 
+angoidhleig. 
+
+
+Don C HRITOSDAIDHE, 
+A6 A8 
+
+
+Don CHOISRE AG ADH. 
+
+
+Ceift. * 
+N Crioſdaidhe thu? 
+Freagra. A ſeadh maille re graſa 
+mo thighearna loſa crioſd. | 
+C. Cia is crioſdaidhe ann ? 
+. Ata deiſgiobal chrioſd, eadhon, an te 
+do ghabh baildeadh, a chreidios, aidmheas 
+agas achoimhlionas dligheadh de go follas. 
+C. Creud is comhartha erioſdaĩdhe ann? 
+F. Ata comhartha na croiche ceaſda re 
+an deanmoid air gcoiſteagadh. 
+C. Cionos a nidh tu do choiſreagadh ? 
+E. Nidh ag togbhail barr na baiſe deiſe 
+air chlar meadain, ag radh an ainm an a- 
+
+
+(8) 
+
+thar, as fin ſios go hiochdar mo bhronn, 
+aig radh, agas an mhic, as fin gas an nghu- 
+alain chli agas deis, ag radh, agus an Sbio- 
+rad naom agas fa dheoigh air chlar moch- 
+da, aig radh amen. 
+
+C. Creud an tabhar a ndean tu do choiſ- 
+reagadh ? | | | 
+
+F. Nidhim da chur a gceil go bhfuil tri 
+
+phearſa ſan Trionoid, agas go bhfuair 
+criofda bas croiche air ar ſon; agas fos bion 
+an Colſreagadh na ſgiath dhidin agas narm 
+coſanta idir fin agas na hain-Sbioruid, 
+agas na chomhartha dealuighthe idir ſin 
+agas Turcaidh, Paganaidh, Gintcallaidh, 
+agas gach dream eile mhallaidh ata muigh 
+air dhia agas air an eagluis. 
+
+C. Ca huair is coir don chrioſdaidhe ẽ 
+fein a choiſreagadh? | 
+F. Is coir aig tionſgnugbadh agas aig 
+criochnughadh an uile dheaghobuir, aig 
+luighe agas aig eirigh, agas an gach con- 
+
+
+tabhairt. 8 
+Don Phaidir. 
+C. Abair an phaidir ? 
+F. Air Nathair ata air Neamh, Na- 
+omhthar Hainm, tigidh do Rioghachd, 
+Deantar do thoil, air an talamh, mar ni- 
+
+
+(9) 
+thear air Neamh, air Naran laetheamhuil 
+tabhairdhuinn a Niudh ; agas maith dhuin 
+air bhfiacha mar mhaithmidne dar bhei- 
+theamhnuibh fein; agas na leig fin a 
+gcathughadh ach ſaor ſin o olc. Amen. 
+
+C. Cia rigne an phaidir? 
+
+F. Rigne air ttighearna loſa Crioſd, 
+2gas is uime fin a ghoirthear urnaighe an 
+tighcarna don phaidir, Mat. caib. 6. luc. 
+caib. 11. 
+
+C. Ca mheid athchuinigh ſan phaidir ? 
+
+F. Ata ſeatchd Nathchuingeacha, 
+eadhon, na tri chead athchuingeachadh a 
+bhaineas le Naomhachd, le Mordhachd, 
+2gas le Toil DE; agas na ceithre Hath- 
+chuingeachadh eile a bhaineas leis an vile 
+nidh ata rinchdanaſach aguin fein a ttaoibh 
+anma agas cuirp. 
+
+Don Aue Maria. 
+
+C. Abair an aue Maria? 
+
+F. Din do bheatha a Mhuire ata Jan do- 
+na graſuibh: ata an tighear na maille riot; 
+beanaighe thu tar na mnaibh, agas is bea- 
+naighe T'oradh do Bhronn loſa a Naomh 
+Muire a Mhathair De, guidhe oruine 
+na peacuidh a nois agas anuair air mbals. 
+Amen, | 
+
+
+( 10 5 | 
+
+
+C. Cia rigne an tave Maria? 
+
+
+rann ag foillioghadh do Mhuire gur 
+ghabh © mac De ana broinn. Elizabeth 
+mathir coin Baiſte atigne andara cuid an 
+tan a thainig Muire air cuairt da hionſaigh 
+lucas. caib. 1. Agas an Naomh Eaglais 
+Chatoilice a rigne an treas cuid. 
+
+
+Don Chre. 
+C. Abair an chre? 
+
+
+F. Creidim andia athair uile chumhach | 
+dach cruthuightheoir nimhe agas Talm- 
+
+
+han; agas an loſa crioſd aon mhac {an air 
+
+
+ttigearna, do gabhadh on Sbiorad Naomb, 
+
+
+geineadh o Mhuire oigh, dfuiling pals 
+faoi Phoint Phioloid, do ceaſadh, do fuair 
+bas, do hadlacad do chuaidh ſios go 
+hifrion ; dcileirigh an treas lo o Mhar- 
+
+
+bhuibh do chuaidh ſuas air Neamh ata | 
+
+
+na ſhuidhe air dheis DE athair uile chum- 
+hachdaigh; as fin tiocfas do thabhairt 
+
+
+breithe air bheodhaibh agas air Mharb- | 
+
+
+huibh. Creidim fan Sbiorad Naomh fan 
+Naomh Eaglais Chatoilice; a gcuman 
+na Naomh; a maitheamh na bpeacadh 
+
+
+an eiſeirigh na gcorp; agas an bheatha 
+ſhuthain amen, OE 
+
+
+F. Rigne an Taingiol Gabrial an chead 
+
+
+Sa: Th 
+C, Cia rigne a chre ? | 
+F. Rigne an da Easbal deug ag dul a 
+
+
+I theagasg an Tſoiſgeil air feadh na cruine, 
+
+
+agas is uime fin a ghoirthear cre na Neal» 
+bal don chre. 
+C. Nach anſa chre a fhoillſighthear Ruin 
+deamhra De agas na Trionoid duinn ? 
+F. A ſeadh go firineach, 
+C. Ca he ſin fein Dia? 
+F. Ata an té do chruthaigh Neamh 
+
+
+. & 2gas Talamh agas ta na Thighearna agas 
+na Mhaiſtir air an uile nidh. 
+
+
+C. Ca mheid Dia ann ? 
+F. Ata aondia amhain a ttri bpear- 
+ſanaibh agas is diobh fin a ghoirthear 
+an Trionoid. 
+An Dia an tathair ? 
+A ſeadh. 
+An Dia an Mac? 
+A ſeadh. | 
+An Dia an Sbiorad Naomh ? 
+A ſeadh. 
+Nach tri Dee iad {in ? 
+Ni ſheadh ach aondia amhain a ttri 
+bpearſanaibh, gan eidirdhealaigh na ſub- 
+ſtainte no roin na diadhachd; agas is ionan 
+aois, gloir, agas cumhachda doibh. 
+
+
+28283928 
+
+
+Ca 
+
+
+air Neamh dha-fightd lo na dhiaigh fin, 
+
+
+v | "LY 
+C. Ca haca do phearſanaibh na Trio- 
+noid a chruthaigh Neamh agas Talamh ? N 
+F. Chrughaigh an tathair an chead 
+phearſa don Trionoid. 
+C. Ca haca a cheanaigh einne daona o 
+pheacadh na ſinſire? | 
+F. Cheanaigh an Mac Iofa Crioſd an} 
+dara pcarſa ag gabhail collan daona a 
+mbroinn na hoighe Muire le comhoibri- 
+oghadh an Shiorad Naomh, 
+C. Ca mheid Naduir ag Joſa criold? | 
+F. Ata dha Nadnir, eadhon, Naduir 
+dhiadha agas Naduir dhaona, mar fin ata 
+ſe na dhia agas na dhuine dfhuiling ſe bas 
+faoi Phoint Phioloid aoine- cheaſda, do 
+hadlacadh & agas chuaidh ſe ſios go hif- 
+rion dfuaſgladh na naichreach Naomha; 
+deirigh ſe an treas lo, eadhon, Domhnach 
+Calg o Mh irbhuibh, agas chuaidh ſe ſuas 
+
+
+eadhon dara-daoin deaſghabhala, - agis 
+tiocfa ſe ariſd lo an bhreitheamhnais do 
+thabhairt breithe air bhcodhaibh agas air 
+
+
+mharbhuibh, air gach aon do reir a ngni- 
+omharaibh. 
+
+
+C. Cia he an Spiorad Naomh ? 
+F. Ata an tyeas pearſa don Trionoid. 
+
+
+(13) 
+0. C. Creud fa ngoirthear an ſpiorad 
+h 2 Naomh dhe? 
+
+F. Goirthear do bhrigh gurab e fein 
+Tiobroid na ngras agas na Naomhachd; 
+agas go ranan le na graſa fin re gach aon 
+iarrthas re durachd no re deaghrun iad, 
+
+
+ead 
+
+
+* achd dhiadha a bheir don duine leas anma 
+»ri. do chomhoibrioghadh. 
+
+6 Don naomb eaglais cbatoilice. 
+
+ſuir C. Cia he an Naomh eaglais chatoilice? 
+
+
+F. Ata comhchruinioghadh na geręidm- 
+baz Mheach a chreideas agas aidmheas dligheadh 
+4g WD go follas, faoi riaghail agas Stuir an 
+bi. NPhãpa Biocoir Chrioſt agas fear ionad DE 
+ba; Nair a Tſoghal, Agas mar nach air ſabha- 
+adh duine air bidh an am na dileana, ach 
+an meid a bhadar ag Naoidh fan Airc is 
+mhlaidh ni ſhãbhaltar neoch air bith nach 
+
+
+ax. mbiaidh ſan Eaglais Chatoilice. 
+gas 
+do Do Chuman na Naomb. 
+
+
+air c. Cicud chiallaigheas cuman na Na- 
+
+
+zul: Fomh ? 
+
+
+F. Ciallaighean go bhfuil cuman agas 
+
+
+coimhcheangal eidir na Naoimh an uile 
+: alt 
+
+
+ſe is graſa ann Tiodlacadh agas cailidh- 
+
+
+— gr — — 
+- . 
+
+
+* 
+1 — ona At gg In, Br Ag ron 
+* * * 
+
+
+25 . 
+ait eadhon, a bhflaithios de, air a tſaoghal 
+
+
+agas a bpurgadoir. Mar ſin theid guidhe 
+
+
+agas urnaighe na Naomh ata a bhffaitheas tl 
+De a ttairbhe agas a ſochar don mhuintir | 
+
+ata air a ttlaoghal, agas fuaſglan an mhu- Ib 
+intir ata air a tſaoghal don mhuintir ata a Raj 
+
+
+bpurgadoir le troſgadh deirc agas ur- In 
+
+
+naighe. 
+| Do mbaitheamb na bpeacadh. | 
+C. Creud chiallaigheas maitheamh na 
+bpeacadh ? 
+
+F. Ciallaighean go ttug Crioſd cumha- 
+chda don Naomh Eaglais Chatoilice mai- 
+theamhnas agas, abſoloid a thabhairt don 
+aithrigheach an a pheacaidh, | 
+
+Do eiſeirigh na georp, 
+
+C. Creud chiallaigheas eiſeirigh na 
+gcorp ? 
+
+F. Ciallaighean go neireochaidh na mu- 
+irbh a riſd lo an bhreitheamhnais re Fuaim 
+agas re guth an ghalltrompa ſhinfeas an 
+tarcaingeal Michael; an fin tiocta na han- 
+manadh, chum coimhcheangal a dhean- 
+amh ris na cuirp cheana a riſd ann a rabha- 
+dar a roimhe agas bhearfear breith air 
+gach aon do rcir a ngniomharradh, 
+
+
+99 
+hal Don bheathaigh Shuthain, 
+he C. Creud chiallaigheas an bheatha ſhu- 
+eas thain ? - 1 
+nir F. Ciallaighean an ghloir agas an taoi- L 
+hy. bhneas fiordhaidhe a bhios ag na haingil 
+1 a agas ag na firein a bpardhas neamha ag | 
+moladh dE go ſaoghal na ſaoghal. 
+Dona Haitheantaibh. 
+
+
+C. Ca mheid aithne ann? 
+
+F. Ata deich naitheanta Dẽ agas cuig 
+aithne na heagluiſe. 3 
+ha. C. Abair aitheanta De. 
+na- F. Na hadhair Dee breige. 1 
+don Na tabhair ainm do thigheara de go 1 
+diomhain. 
+
+Coimheid faoire an Domhnaigh, 
+
+Tabhair dod athair agas dod mhathair 
+
+
+1 0A | 
+
+
+onoir. 1 
+Na deana marbhadh. 
+mur Na deana druis. F 
+am Na deana goid. - I 
+Na deana fiaghnaiſe bhreige anagh= - 
+nan - dh do chomharlain. N | 
+Cane Na ſantaighe beann do chomharſain. j 
+_ Na ſantaighe teach, no fearan, oglach 
+
+
+no banoglach, bo, no ala], no nidh air bith 
+
+
+LD, 
+
+
+eile do chuid do chomharſain. N 
+C. Abair na haitheanta a ndin ? O 
+F. Creidim andia go glann glann. O 
+Na tabhair ainm Dẽ gan adhbhar G 
+Coimheid an tſaoire mar is coir 
+Tabhair dod athair onoir, 
+Na deana marbhadh goid no druis, dc 
+No fiaghnaiſe bhreige air aon chuis; pl 
+Na ſantaighe nidh nach leachd fẽin, an 
+Bean clann duine eile no airnighis, al 
+C. Abair aitheanta na heaglaiſe? nc 
+F. Cuir a gcion a ndubhairt mc an 
+Aitheanta na heaglaiſe m 
+Coimheid gach ſaoire go beachd {a1 
+Sdean aifrion inte deiſteacht 
+Troiſg an carghas go glann, cl 
+Uigil agas troſgadh na hanman 
+Na fromhaigli feoil air do phroinn, af 
+Dia haoine no dia ſathoirn. cr 
+Gan feoil cheadaoine do bhlas gl 
+Sgan uighe aoine do chaitheamh 1M 
+
+
+Sean ghnas a chleachd innis fail 
+Sean ghnas is ceart a choingbheal 
+Tre bhioth Gor na bioth Gbh 
+Aon bhliaghain gan faoiſidin, 
+
+
+| | Corp chroiſd on Domhnach roimh chaiſg 
+jj Caith locigin go mion chaiſp. 
+
+
+ww 
+
+
+(907 31 
+Na deantar banais iar ndail, 
+
+O this carghais go mion chailg ; 
+
+O thus Aduent go grod, 
+
+Go dã lo dhèug ders nodhlog. 
+
+C. Ciurigne aitheanta De ? 
+
+F. Rigne dia fein, agas thairbhir ſe iad 
+do Mhoile an cean ſturtha abhi air an 
+phobul abhra, air ſliabh Sinai ſgriobhtha 
+anda chlar clioiche. Bhi na tri chead 
+aithne a bhaineas re gradh gloir agas o- 
+noir De ſgriobhtha ſan chead chlãr; agas 
+an chuid eile a labhras air ghrãdh agas air 
+maith na comharſain bhi ſiod igriobhtha 
+ſon dara clar. 
+
+C. Creud a theagaſgas na haitheanta 
+dhuinn? 
+
+F. Teagaſgan an maith do dheanamh 
+gas an tole do ſheachna, Agas a deir 
+crioſda lin go geoimhliontar ſuim an dli- 
+ghidh le gradh De agas na comharſain, 
+Mat, c. xxii. 
+
+
+Dona Sacramaintibh, 
+
+
+C. Creud is Sacramaint ann? 
+F. Ala comhartha ſoilleir ſothaicſiona 
+a dordaighe, agas a thionſgain air ttighear- 
+
+
+na loſa Criold chum graſa dofhaicſiona 
+i B e 
+
+
+1 
+do chiallughadh agas do chomhoibrik 
+ghadh (an anam. \ 
+C. Ca mheid Sacramaint ann? 
+
+F. Ata ſeachd Sacramainr. 
+
+. 
+
+F. Baiſteadh, dul fa laimh Easbuig 
+corp Chrioſda, Faoiſidin ghlann, O. 
+roimhe mbas Ord, agas Poladh. 
+
+
+C. Minigh Sacramaint an bhaiſtigh? \Þ 
+
+
+F. Deirim 6 thus go nightear agus gd 
+
+
+nglanthar an te bhaiſtear © pheacadh ni 
+ſinſire agas on uile chineal peacaidh gni-F 
+
+
+omha, agas ni he amhain go maithtezr 
+an choir ach ſos maithtear an chain, ai! 
+mhodh da bhfaghadh duine bas deis bail- 
+tidh gan tuitim a bpeacadh, ni bheithcadh 
+Cain no pian air bith le diol a bpurgadoir 
+
+
+aige, ach a dhul gan (tad go flaitheas De. 
+C. An feidir do neoch a dhul go flai- Ve 
+
+
+theas De gan baiſteadh? 
+
+F Ni tcidir mar dhearbhas Crioſda ſan 
+Ticiſgeul, coin, c. 3. v. 5. 
+
+C. Cia air a bhtuil dfiacaibh an baik 
+tcadh do dheanamh ? | 
+
+F. Ata air ſhagart cüraim na Poraiſde 
+go ſpecialta, gedheadh a gcas riachdanais 
+is ſeidir le duine air bith an baiſteadh do 
+
+
+| 4 
+— 
+
+
+F 
+. ahneanamh ag d6rtadh uiſge nadurdha air 
+chean an linibh, agas ag radh baiſtim thn 
+an ainm an athair 2gas an mhic agas an 
+sbiorad mhnaomh, A gas tuig gur be an 
+te is eolaidh agas is foghlama a bheas a la- 
+thair is coir fin a dheanamh agas is de fin 
+q ghoirthear baiſte:dh urlair. 
+
+C. Creud is feidhm dona cairdiofibh 
+I croild ? 
+F. Se is ſeidhim doibh freagra agas 
+Igealladh athabhairt do dhia air fon an li- 
+Vibh nach heol fin adheanamh air a ſhon 
+in. 
+C. Creud eile a deir tu leis an mbaiſ- 
+
+
+ail: >» > 
+
+dh Wa A deirim gur be an baiſteadh doras 
+v | Hegq glaiie,- agas ttobroid na veathadh, 
+E 
+
+
+Gi ni tei adhul a {teach ſan Eaglais no 
+os ſan mbeathaidh ſhiordhaidhe ach tre 
+hacrainaint an bhaiſtidh. An te abhi 
+anff warbh fan pheacadh aithbheodhaighcar E 
+eis an bhaiſteadh, agas air an adbbhar fin 
+ile goirthear Sacramaint na marbh don bha- 
+iſteadh. As cionn andubhrais buaiican an 
+de bailltadh ſeala $bioradalta air an anam 
+as nach feidir a ſgrios go ſiordhaiah. 
+5 — — an dull fa lain It 
+
+
+( 20 ) 
+
+F. Ciallaighean agas oibrighean an tſi- 
+cramaintſe neart agas calmachd sbioradalta 
+ſan chrioſdaidhe, comhdhaighnighthear 
+E le meadughadh gras an a chreidiomh 
+air mhodh nach bian eagla air o fin amach 
+an creidiomh catoilice daidmheal go ſollas aic 
+
+
+a bhfiaghnaiſe an tſaoghail go huile. zig 
+C. Creud chiallaigheas Sacramaint fat 
+naomh chorp chrioſda? | ha 
+
+
+F. Ciallaighean go bhfuil corp naomh- M il 
+tha air ſlanaightheoir Ioſa Crioſd alathair 
+an iodhbairt an aifrin faoi ghne arain agas I fic 
+fiona eidir f huil agas f hcoil, a dhiadhachd 
+agas a dhaonachd mar ata air dheis laimh Þ an 
+an athara, coin. caib. 6. pe 
+C. Creud is aifrion ann? | in 
+F. Ata iodhbairt naomhtha choifreaga ¶ ta 
+a thairbhrear do dhia air an altoir tie mhi-¶ fic 
+niſtrealachd na ſagart faoi dheilbh airain a- Þ ag 
+gas fiona air fon bheodhaibh agas mhar- 
+bhaidh, agas a gcuimhne na paiſe a dfui- 
+ling crioſda air ſon chine daona. 04 
+C. Creud is faoiſidin ann? * 
+F. Ata gearan tuirſeach do nidh an br 
+peacach air ſein 1c ſagart aig a bh fuil cum- 
+hachdaabloloid a thabhairt do, an, a phea- Id 
+
+
+caidh, maille le run dileas gan a ndeanamh 
+a tiſd. C. Ca 
+
+
+(to 
+Ita 
+ear 
+
+
+9 
+
+C. Ca mheid coinghiol riachdnaſach 
+chum faoiſidin ghlan do dheanamh? 
+
+F. Ata cuig coinghil, eadhon, ſgru- 
+dughadh an choinſis go dilios, croidhe- 
+bhrughadh no dolas croidhe fan pheacadh, 
+aidmheal na gcionta le briztharadh bell 
+gig cathair na faoiſidin; loirgniomh agas 
+ſaladh a dheanamh do dhia agas don chom- 
+harſain, maille re run dilios gan tuitim a 
+rid. 9 
+
+C. Creud cile a deir tu reis an fhaoi- 
+
+
+ſidin? 
+
+
+F. A deirim go naithbheodhaighean 
+an fhaoiſidin an te ata marbh an ſna 
+peacaidh, cuireanan f haoiſidin blath agas 
+ſnuath ür air an anam, uime fin is coir 
+tat haidh mhinic adheanamh air an f haoi- 
+ſidin; air a chean is lugh uair ſan mbli- 
+aghain reir aithne na heaglaile, 
+
+C. Creud is ſacramaint ola ann? 
+
+F. Ata Sacramaint naomhtha choiſrea- 
+ga dordaigh crioſda chum leighis anma 
+agas cuirp a thabhairt don duine thinn air 
+bruach bais. 
+
+C. Creud chiallaigheas an tſacramaint 
+da ngoirthear an tord coilreaga ? 
+
+F. Ciallaighean na cumhachda a thug 
+Crig 
+
+
+( 22 ) 
+erioſd dona heasbluibh, agas don eaglais 
+a thainig air a lorg, breatharadh De x 
+theagaſe, na ſacramainte naomhta do fhri- 
+ogholughadh, agas aifrin a radh air (on 
+bheodhaibh agas mharbhaibh. 
+
+C. Creud chiallaigheas ſacramaint an 
+phoſda ? 
+
+F. Ciallaighean an coimheheangal a 
+
+
+dordaigh crioſd eidir an lanambuin phoſda 
+go nuige an bas, agas ata q hachaibh ortha j 
+abeith carrthanach re cheile, agas a gclann | 
+
+
+a thogbhail ſuns go muinte craibhtheach 
+reir dlightheadh De agas na heagla ſe. 
+
+
+Dona ſubbailcibh, 
+
+
+C. Ca mheid ſubhailce ann? 
+
+F. Ata tri ſubhailce dhiadha agas cei- 
+thre ſubhailce chairdincalra, eadhon, crei- 
+diomb, dochus agas gradh, eagna, ceart, 
+neart, agas meaſarrdhachd. 
+
+C. Ca mheid cinneal deaghoibre ann? 
+
+F. Ataid tri ceinnei], eadhon, troſgadh, 
+de ire agas urnaighe. Agas is air andeire 
+airt hear oibreachadh na trocaire. 
+
+C. Ca mheid obuir throcaire ann? 
+
+F. Ataid ceithre hoibreaoha deug, e- 
+
+adhon, ſeachd noibreacha corparrdha, a- 
+
+
+es, tt!” 
+
+
+( 23 ) 
+
+gas ſeachd noibreacha sbioradalta na tro- 
+caire. 
+
+C. Abair na hoibreacha corparrdha? 
+
+F. Biadh a thabhairt don ocrach, de- 
+och don iotach, cadach don nochd, oidh- 
+cheachd don deoruigh no don tleachra- 
+nach, cuairt ag eaſlanaibh no ag daoine 
+tinne, fuaſgladh do bhraidibh no do phri- 
+
+
+oſunachuibh, agas an marbh adhlacadh. 
+
+
+C. Abair na hoibreacha Sbioradalta ? 
+
+F. Deirim an tainbhfioſach do thea- 
+galg, an peacach do ſpreagadh, comhair- 
+le a thabhairt don te ata na riachtanas, eu- 
+goir dfulang go foighideach, gach olc no 
+aindlighe do mhaitheamh, ſolas a chur air 
+luchd an dubhbroin, guidhe air bheodh- 
+
+
+aibh agas air mharbhuibh "gas air luchd 
+
+
+air ngcirleanmbuinr, | 
+
+C. Ca mheid drong a bheanaigheas 
+erioſd ſan tfoi{geul ? 
+
+F. Beanaighean ochd ndronga, eadhon, 
+is beanaighe na boichd a sbiorad oir is leo 
+rioghachd nimhe. Is beanaighe na daoine 
+ceanſaighthe oir biaidh ſeilbh na talmhan 
+aca, Is beanaighe an drong bhronach 
+oir cuir fear ſolas orthar. Is beanaighe an 
+drong air a bhfuil ocras agas tart air ſon 
+
+
+(724) 
+na coracha oir faileachfear 1d. Ts bea. 
+naighe luchd na trocaire oir do gheu- 
+bhaigh ſiod trocaire. Is beanaighe Juchd 
+an chroidhe ghloin, oir chihdh fo] 
+dia. Is beanaighe luchd deanta naſioth- 
+
+| chainte oir goirfear clann de, dhiobh, 
+| Is beanaighe an dream f huilingeas geirle- 
+anmhuint air ſon nacoracha olr, is leorio- 
+
+
+ghachda nimhe. 1 
+C. Abair tri chomhairle an tſoisgeil? {| | 
+
+F. Deirim moide bochdaineachd, moi- Þt * 
+| de umblachd agas moide geanmnaidhe- Þ | 
+A achd. 
+Ci. Abair ſeachd ttiodhlacaidh an sbio- ! 
+5 d naomh? 
+Y F. Deirim eagna, tuigſe, comhairle, 1 
+3 neart, fios 'neamha, crabhadh agas cagla | 
+3 an tighearna. 
+
+| C. Abair dha thoradh dheug an sbiorad | * 
+
+
+3 naomh ? 
+11 F. Deitim gradh, (6las sbioradalta, ſi- 
+bodthchainte, foighide, buanſtaid ann ſng 
+[| ſubhailcibh, maitheas, deaghthoil, cean- 
+fachd, creidiomh macantas, meaſarr- 
+dhachd, agas geanmnaigheachd. 
+Dona lochdaibb. MC 
+c. Ca mheid cineal peacaidh ann? 
+
+
+a ma mn, mrs 
+
+
+; 
+1 
+
+
+( 25 ) 
+F. Ata dha chineal, cadhon, peacadh 
+na ſinnſire agas peacadh gniomha. Roin- 
+tear an peacadh gniomha anda chineal 
+eile, eadhon, an peacadh marbha, agas an 
+peacadh ſologhtha. 
+
+C. Ca mheid peacadh marbhtha ann? 
+
+F. Ata ſeachd bpeacaidh mharbhtha, 
+eadhon ,diomas, ſaint, tnuth, druis, craos, 
+fearg, agas leisge; agas is uime a ghoir- 
+thear peacaidh mharbhtha dhiobh da chur 
+a gceill go marbhan ſiod an tanam a. 
+gbeibh bas ſan ſtaid fin., & 
+C. Creud mar chlavitcar na peacaidh 
+mharbhtha? 
+
+F. Claoitear le humhlachd, feile, gradh, 
+rle, | gcanmnaigheachd, mealarrdheachd, foig- 
+ga hide, agas dithchioll crabhaidh, 
+
+C. Abair na peacaidh abhios anaghaidh 
+rad an. Sbiorad naomh? 
+F. Andochas, eudochas, cur anag- 
+
+(j- baidh na firine as a-riochd, daighnio- 
+ſnag ghadh an ſna peacaidh, doilgheas fa ghra- 
+an- na comharliain, agas an neamh-aithrigh 
+irc» dbeigbeanach. 
+
+C. Abair na peacaidh abhios a gla - 
+
+oidh air dhia ag iarraidh dioghahais ? 
+F. Ata dunmharbhadh roilteanach, 
+| Q  peacadb 
+
+
+n 
+peacadh mionadurdha da ngoirt hear ſo- 
+domia, foirneart air fhannbhochdaibh a- 
+gas a dtuaraſdal a choingbheal o luchd 
+aothair. | 885 
+
+C. Ca mheid eascharuid ag an anam? 
+
+F. Ataid triur, eadhon, an diabhal an 
+ſaoghal, agas an cholan; agas claoĩtear iad 
+le troſgadh deirc, agas urnaighe, 
+
+C. Ca mheid cumhachda ag an anam? 
+
+F. Ataid tri chumhachda, eadhon, 
+meabhair tuigſe, toil. 
+
+C. Abair na cuig ceadta corparrdha ? 
+F. Deirim radharc, eiſteachd bolltanas, 
+blas, agas mothughadh no glacaireachd. 
+
+La Abair na ceithre criocha deigheana- 
+8 : 
+
+F. Deirim bas, breitheamhnas, pianta 
+
+ifrin agas gloir fhlaitheamhnais. 
+
+
+Liottain 
+
+
+( 27 ) 
+
+
+De | R 4 oY 
+* Liottain Mhuire. 
+d FEW, 
+ THIGHEARNA na cvimhnigh 
+E air air gcionta no air chionta air 
+
+
+n ſinnſire; agas na deana diogh · altas oruinn 
+d air ſon air bpeacaidh. 
+
+a thighearna dean trocaire oruinn. 
+o Þ a chrioſda dean trocaire oruinn, 
+D, a thighearna dean trocaire oruinn. 
+
+a chrioſd eiſd linn. 
+? a chrioſd tabbair toradh air ar nguidhe. 
+A athair neamhdha,dean trocaireoruinn, x | 
+. 
+- 
+
+
+a mhic de fhuasgailteoir an domhain. ? 
+a Shiorad naomhtha a Dhia. 
+a thrionoid naomhtha a Dhia. 
+
+
+*0u1n40 241220M1 ur 
+
+
+a naomh Muire 
+
+a naomh mhathair De 
+
+a naomh oigh na nogh 
+a mhathair Chrioſd 
+amhathair na ngras diadha 
+amhathair roghloin 
+
+a mhathair rogheanmnaidh 
+a mhathair gan truailleadh 
+
+
+3 
+
+
+num io aypms3 
+
+
+\ "WEI 3 
+a mhathair gan toibheim 
+a mhathair ſhoghradhaigh 
+a mhathair iongantach 
+a mhathair air gcruthuightheora 
+a mhathair air ſlanuightheora 
+a oigh roghlic 
+a oigh aribhinnidh 
+a oigh ſhomholta 
+2 oigh chumhachdaigh 
+a oigh cheanſa 
+a oigh dhileas 
+a Sgathan an chirt 
+a chathaoir na heagna 
+adhbhar ar luathghara 
+a ſhoithigh sbioradalta 
+a ſhoithigh onoruigh 
+a ſhoithigh na caoindur-achda 
+a trois ruindiamhair 
+a thuir dhaibhi 
+a thuir euburrdha 
+a ghrianan orrdha 
+airc an reachda 
+a dhorais nimhe 
+a reult na maidhne 
+a ſhlainte na neaſlan 
+a chomairce na bpeacach 
+a ſholais na rorchradhach 
+
+
+e — } 5 22 — 10 
+
+
+uu no supi 
+
+
+4 
+
+
+SS SET SY &.f 
+
+
+Fin, 
+— — — 
+
+
+— 
+
+
+| a rioghan na nabsdal 
+
+
+(x9) 
+2 chongnamh na cerioſdaidhean 
+a rioghan na naingeal 
+a rioghan na bpaitriarc 
+a rioghan na bhthadhach 
+
+
+arioghan na mairtireadh 
+
+a rioghan na ccoinfeisoireadh 
+a rioghan na 1:.6gh 
+
+a rioghan na nuile naomh, 
+
+
+uuinzo 2aping 
+
+
+a uain DE thogbhas peacaidh an domhain 
+coguil duinn a thighearna, 
+
+a uain DE thogbhas peacaidh an dom- 
+hain eisd linn a thighearna. 
+
+
+a vain Dẽ thogbhas peacaidh an dom- 
+
+
+hain dean trocaire oruinn 
+a chrioſd eiſd linn 
+a chrioſd tabhair toradh air ar nguidhe 
+a thighearna dean trocaire oruinn 
+a chrioſd dean trocaire oruinn 
+a thighearna dean trocaire oruinn 
+air nathair ata air neamh, &c. 
+Vers, eiſd murnaighe a thighearna 
+Reſ. agas rochaidh moſnadh dod lathair. 
+
+An Orriba. 
+
+A mhuire bhaintighearna naomhtha 
+
+tiomnam, agas tiodlacam dhuit anois a- 
+
+
+(39) 
+agas an aimſir mo bhais, me fein, ma- 
+nam agas mo chorp; taobham riot go 
+durachdach muile dhochus agas ſh6las; 
+muile ghuaſachd agas ghalhadh, ma 
+bheathaagas mo bhãs ionnas go meitheadh 
+mo {muainteadh, mo bhriatharadh agas 
+mo gniomharadh air na riaghaladh tre 
+do naomh-eadarghuidhe reir do thola 
+fein agas tola do mhic go ſaoghal na 
+ſaoghal. Amen | 
+
+
+Urn igbe | Aithgearra na maidbne. 
+
+
+Air maidin tabhair buigteichas do 
+
+Dhia go rtug ſe lan on oidhche thu, 
+ agas ſmaoinidh gurab iomdha duine a fu- 
+aur bas an oidhche fin go hoban gan am 
+trocaire diar raidh air dhia, Abair air an 
+cheann- is lugh an phaidir an ave maria, a- 
+gas on chrè go craibheach caondurach- 
+dach, aitheanta De agas na heaglaiſe; a- 
+gas feuch cionnas a pheacaidh tu na nag- 
+haidh z an fin buail huchd le doilgheas a- 
+gas le tuirſe, agas abair do confiteor, Aid- 
+mhigheam do Dhia uile chumhachdach, 
+d » naomh Muire ata riamh na hoigh, do 
+
+
+naomi Michael archaingeal, dy naomh ; 
+
+
+( 31) 
+
+
+ma · ¶ coin baiſte, dona naoimh abſtolaibh Pea» 
+
+
+g⁰ 
+las; 
+Ma 
+adh 
+gas 
+tre 
+10la 
+na 
+
+
+| thug dhuinn breith air thus an laele, 
+
+
+der agas Pol, dona huile naomhuibh a- 
+gas dhuitſe athair gur Pheacaighis go 
+trom le (muoineadh, le breithir, ag is le 
+gniomh tre mo choir fein, tre mo choir 
+tein, tre mo ro choir Fein uime fin 
+guidhim an naomh muire an tſior oigh, 
+an naomh Michael archaingeal, an na- 
+omh coin bailte, na naoimh abſtoi 
+Peadar agas Pol, na huile naomh agas tu- 
+{a athair fa ghuidhe air mo ſhon chum 
+air ttighearna DE. Amen. 
+
+Go ndeana Dia uile chumhachdach 
+trocaire oruinn, agas air ttabhairt muth- 
+eamhnas air bpeacaidh dhuinn, go ttre- 
+oraigh ſe inn chum na beathadh ſiord- 
+haidhe, Amen. | 
+
+Loghadh, abſoloid agas maitheamh- 
+nas ann air bpeacaidh go ttugaidli dhu- 
+inn an tighearna trocaireach uile-chum- 
+hachdach. Amen. 
+Vers. eisd murnaighe a thigherna. 
+
+Res. agas rioheadh moſna dod lathair. 
+
+
+A Ornha. © | 
+A Thigearna De uile chumhachdaigh 
+
+
+E) ogdair ttighearna. 
+
+
+( 32 ) 
+
+flanaigh ſinn aniodh tre fheartaibh, ion. 
+nas nach gclaonfamaois chum peacaidh, 
+ach air nuile urlabhra, ſmuaintigh, agas 
+
+
+dhlighidh do choimhlionadh, tre Chri- 
+Amen. 
+
+
+Abair mar an gceadna ſan oidhche. 
+
+
+ST An Orrtha.. 
+A Dhia uile chumhachdaigh guidhim 
+thu mo choimhead agas mo chosnamh 
+air an uile olc mo chodladh agas mo 
+dhusgadh, a nochd agas air feadh mo 
+bheathadh agas fa dheoidh treoraigh me 
+chum na beathadh ſiordhaidhe tre Chri- 
+old air ttighearna. Amen, 
+
+Aͤbair leattain mhuire agas pſailm na 
+marbh, &c. 
+
+Beanughadb an bhidh. 
+
+
+Cuig harain agas di iasg, 
+air chuig, mhile do rann diaz 
+rath on Righ do rigne an roinn, 
+air ar gcuid agas air ar gcomhroinn. 
+
+
+Alugbadb dtis bidh 
+Moladh do Righ na rann, 
+moladh gach am do dhiaz 
+
+
+oibygeacha do dhiorughadh chum do $i 
+
+
+33 
+moladh do loſa Crioſda, | 
+air ſon a bhfuaramar don bhiadh, 
+
+Is ſean gnas ata air buil le haimſir 
+imchian an chorain mhuire agas an cho- 
+rain Ioſa do chleachdadh, Agas ata 
+loghadh agas luaitheachd mhor ag luchd 
+aradh, agas foghnan anait leabhair dona 
+daoine ſimplidh gan fhoghlaim. - 
+
+Ag radh na hurnaighſe, coiſreig thu 
+ſein, agas abair tri paidreacha, tri ave, 
+agas Cre ag dul aſteach. Na dhiaidh fin, 
+abair paidir air gach cnaipe comharrtha, 
+apas ave, air gach cnaipe eile, agas mar 
+an gceadna ag teachd amach. | 
+
+Tri paidreacha-deug agas fichid a dei- 
+rear ſan chorain iofa agas ave mariale gach 
+z0n phaidir aca, an onorachas 'agas a 
+geuimhne na ttri mbliaghan deug air 
+thighid a bhi Joſa erioſd air atfaoghalla; 
+
+
+(34) 1 
+
+
+BRIEF RULES for reading this lin. 
+Book, which will alſo ſerve for an 
+
+
+Of Nel. 
+
+
+Note that, a, o, «; are broad and flat, 
+. and i are harp and ſmall. The letter h 
+along with any other conſonant ſoftens, 
+or totally ſilences its ſound. 
+
+4 Sounds flat, like aw. 
+
+Sounds as heb. ; 
+
+bb like v conſonant. Exam, Mo- 
+bhrigh, my b 
+
+by «s alone. Ex. air bpeacadh, as if 
+written air beacadh, our þ 7 | 
+
+c Sounds like &: cc, and ge ſounds as g 
+alone. Ex. Air ccuid, or thus, air gcuid, 
+as if written air guid, our ſbare. Ch as 
+
+eb in this word, Cbirurgery, or the 
+greek letter chi. 
+
+Sounds as deb, db as y in beginning ot 
+middle of words. Examp. A dhia, 
+God, as if written a yia z but in the end F* 
+ok words it has little or no ſound. dl as 
+A. Examp. Codladh, ſleep, as if written 
+
+
+Fer 
++ KK 
+SO 
+© 5 
+# 
+l . 
+_ - 
+* 32 
+1 
+4 f 2A ** 
+3 | 4 "4 
+= , 
+—_— 
+= 
+l | | 
+| : 
+; , : 
+N | : 
+1 0 ; 
+* 77 F 
+= 3 A 
+* 
+x ad 
+V4 
+<F "a 
+= 
+5 * 
+b » 
+A 4 * 
+Fe * 
+-F 
+£ 4% ! 
+- 
+© 
+| 4 
+* 
+f 
+7 
+
+
+(35) 
+adh, du as n alone. Examp, Ceadna 
+tier me as if ceana. 
+
+„Sounds ſmall. 
+
+
+Fs in engliſh, fb has no ſound, as fhir, 
+
+
+. 
+ounds geb, v or like db | 
+; 3 other conſonants. 
+
+
+— fn 
+flat. i Sma 
+
+wt I as in engliſh, i as I. Exam. na culna, 
+eng, fot the body, as coll. 
+
+m as in engliſh, mb as m alone. Exam. 
+ir mbeul, our mouth, as if written air 
+mf like m alone; Exam. mfuil, 
+ny blood, as if written muil; mbas v 
+onſonant. Exam. a mbathair, o mother, © 
+if s read a vatbair. 
+as in engliſh, nd as #, alone. Exam. 
+i ndia our God, as air nia, 
+
+0 as in engliſh. 
+p Sounds peb, ph like J. 
+as in engliſh, 
+
+Sounds like /, ſ along with þ or: I has 
+0 force. Exam. Do ſbuil, your eye, is 
+ead hui] don iſaogbal, to the world, is 
+ead don taogbal. 
+
+t Sounds, teh, tt or dt like d alone. 
+cam, Air ttigh, or air diigh, our 
+
+
+| 36 
+„ houſe, is read ajr High F like t alone, 
+as tſuil, thy blood, is read tuil. | 
+4 u as 00 in engliſh. 
+
+, Theſe, ſhort rules are eaſy and uk 
+ful for the young reader; what other 
+difficult ies occur in this language will 
+ſooner be attained by the ear and prace 
+tice than any method. And when thug 
+far improved, conſult Macurtin's, or 
+
+
+Mulloy's late 1riſh grammar. " 
+n "6 a my 
+
+
+* 
+
+
+% 
+. ov 
+
+
+188 . F «ay — 
+
+
+** * 
+
+

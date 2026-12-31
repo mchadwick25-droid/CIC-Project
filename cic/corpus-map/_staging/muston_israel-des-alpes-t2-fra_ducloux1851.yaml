@@ -1,0 +1,16 @@
+source_file: muston_israel-des-alpes-t2-fra_ducloux1851.txt
+assignments:
+- row_id: muston_israel-des-alpes-t2-fra_ducloux1851--alexis-muston-l-israel-des-alpes-tome-second-paris-1851
+  work: Alexis Muston, L'Israël des Alpes, tome second (Paris, 1851)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; the Easter of 1655 (Chapter
+    VIII) from file line 9128; the expulsion of 1686 (Chapter XVIII) from file line 18060
+  atlas_ids:
+  - the-waldensian-reformed-union
+  role: context
+  confidence: provisional
+  note: 'The French original (Paris, 1851) of Muston''s history. Tome 2 is the Second Part: the persecutions
+    to the total expulsion of 1686, including Chapter VIII, "Les Pâques piémontaises ou les massacres
+    de 1655", and Chapter X on the end of the struggle and the patents of grace. It quotes Waldensian
+    documents; Muston''s own prose is a nineteenth-century historian''s. Held ahead of S-18.'
+  language: fra

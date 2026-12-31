@@ -1,0 +1,1391 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.that-man-therefore-obtains-heaven"
+   ],
+   "sentence": "Augustine wrote back to him: “So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "sentence": "Cyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "sentence": "For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "sentence": "He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "sentence": "These words speak to heretics, to those who left the Church, and to a living pagan who would not believe."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "sentence": "What becomes of someone who never heard of Christ at all, our bishops do not say here."
+  }
+ ],
+ "citations": [
+  "lpc.quote.that-man-therefore-obtains-heaven",
+  "lpc.witness.no-salvation-outside-the-church"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Isn't Christianity too narrow — one way, out of all the world's ways?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Isn't Christianity too narrow — one way, out of all the world's ways?"
+    }
+   ],
+   "kind": "why",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-04",
+ "net_sentences": [
+  {
+   "draft": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at.",
+   "sentence": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine wrote back to him: [[quote:lpc.quote.that-man-therefore-obtains-heaven]]",
+   "placed_quote": "lpc.quote.that-man-therefore-obtains-heaven",
+   "sentence": "Augustine wrote back to him: “So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”",
+   "tags": [
+    "lpc.quote.that-man-therefore-obtains-heaven"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "Cyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church [[lpc.witness.no-salvation-outside-the-church]].",
+   "sentence": "Cyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church.",
+   "tags": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it [[lpc.witness.no-salvation-outside-the-church]].",
+   "ratio": 0.71,
+   "sentence": "For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it.",
+   "tags": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "verdict": "ok",
+   "why": "grounded 71% in own tagged records"
+  },
+  {
+   "draft": "He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived [[lpc.witness.no-salvation-outside-the-church]].",
+   "sentence": "He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived.",
+   "tags": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "The narrow word and the open door stood side by side.",
+   "sentence": "The narrow word and the open door stood side by side.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "These words speak to heretics, to those who left the Church, and to a living pagan who would not believe [[lpc.witness.no-salvation-outside-the-church]].",
+   "sentence": "These words speak to heretics, to those who left the Church, and to a living pagan who would not believe.",
+   "tags": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "What becomes of someone who never heard of Christ at all, our bishops do not say here [[lpc.witness.no-salvation-outside-the-church]].",
+   "sentence": "What becomes of someone who never heard of Christ at all, our bishops do not say here.",
+   "tags": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.no-one-may-take-his-own-life",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.term.schism",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.quote.that-man-therefore-obtains-heaven",
+  "lpc.quote.no-repentance-is-too-late",
+  "lpc.force.donatist-schism"
+ ],
+ "raw_text": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at. A man named Nectarius once told Augustine that all religions aspire to heaven by different ways [[lpc.quote.that-man-therefore-obtains-heaven]]. Augustine wrote back to him: [[quote:lpc.quote.that-man-therefore-obtains-heaven]]\n\nCyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church [[lpc.witness.no-salvation-outside-the-church]]. For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it [[lpc.witness.no-salvation-outside-the-church]]. He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived [[lpc.witness.no-salvation-outside-the-church]]. The narrow word and the open door stood side by side.\n\nThese words speak to heretics, to those who left the Church, and to a living pagan who would not believe [[lpc.witness.no-salvation-outside-the-church]]. What becomes of someone who never heard of Christ at all, our bishops do not say here [[lpc.witness.no-salvation-outside-the-church]].\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.that-man-therefore-obtains-heaven": [
+    {
+     "detail": "wrote",
+     "kind": "genre",
+     "snippet": "ions aspire to heaven by diverse ways. Augustine, writing a letter Nectarius Letter CIV, To Nectarius, section 12; English at",
+     "span": "record lpc.quote.that-man-therefore-obtains-heaven"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.that-man-therefore-obtains-heaven"
+  ],
+  "removed": [
+   {
+    "draft": "A man named Nectarius once told Augustine that all religions aspire to heaven by different ways [[lpc.quote.that-man-therefore-obtains-heaven]].",
+    "sentence": "A man named Nectarius once told Augustine that all religions aspire to heaven by different ways.",
+    "why": "quote record's speaker named without its placed quote"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at. Augustine wrote back to him: “So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”\n\nCyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church. For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it. He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived. The narrow word and the open door stood side by side.\n\nThese words speak to heretics, to those who left the Church, and to a living pagan who would not believe. What becomes of someone who never heard of Christ at all, our bishops do not say here.",
+ "voice_call_count": 2,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": true,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "sentence": "Augustine wrote back to him: “So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven.",
+      "label": "Letters -- the general correspondence, Letter CIV, To Nectarius, section 12 — Augustine, our bishop at Hippo",
+      "means": "Augustine tells Nectarius that only the way that actually arrives gets a person to heaven, not every way that aspires to it.",
+      "original": [],
+      "record_id": "lpc.quote.that-man-therefore-obtains-heaven",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Letter CIV, To Nectarius, section 12; English at cic/texts/npnf101_augustine-confessions-letters.xml, lines 42243-42264",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-general-correspondence",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. G. Cunningham, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+          "label": "English",
+          "lines": "42243-42264"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "sentence": "Cyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church.",
+    "sources": [
+     {
+      "label": "Cyprian wrote that there is no salvation outside the Church",
+      "record_id": "lpc.witness.no-salvation-outside-the-church",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "sentence": "For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it.",
+    "sources": [
+     {
+      "label": "Cyprian wrote that there is no salvation outside the Church",
+      "record_id": "lpc.witness.no-salvation-outside-the-church",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "sentence": "He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived.",
+    "sources": [
+     {
+      "label": "Cyprian wrote that there is no salvation outside the Church",
+      "record_id": "lpc.witness.no-salvation-outside-the-church",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "sentence": "These words speak to heretics, to those who left the Church, and to a living pagan who would not believe.",
+    "sources": [
+     {
+      "label": "Cyprian wrote that there is no salvation outside the Church",
+      "record_id": "lpc.witness.no-salvation-outside-the-church",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "sentence": "What becomes of someone who never heard of Christ at all, our bishops do not say here.",
+    "sources": [
+     {
+      "label": "Cyprian wrote that there is no salvation outside the Church",
+      "record_id": "lpc.witness.no-salvation-outside-the-church",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter CIV, To Nectarius, section 12; English at cic/texts/npnf101_augustine-confessions-letters.xml, lines 42243-42264",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": "English",
+        "lines": "42243-42264"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 107
+   },
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-de-unitate",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     }
+    ],
+    "text_start": 347
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.that-man-therefore-obtains-heaven"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at.",
+       "tags": [
+        "lpc.quote.that-man-therefore-obtains-heaven"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "3": {
+       "sentence": "The narrow word and the open door stood side by side.",
+       "tags": [
+        "lpc.witness.no-salvation-outside-the-church"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.that-man-therefore-obtains-heaven": [
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "ions aspire to heaven by diverse ways. Augustine, writing a letter Nectarius Letter CIV, To Nectarius, section 12; English at",
+       "span": "record lpc.quote.that-man-therefore-obtains-heaven"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.that-man-therefore-obtains-heaven"
+    ],
+    "removed": [
+     {
+      "draft": "A man named Nectarius once told Augustine that all religions aspire to heaven by different ways [[lpc.quote.that-man-therefore-obtains-heaven]].",
+      "sentence": "A man named Nectarius once told Augustine that all religions aspire to heaven by different ways.",
+      "why": "quote record's speaker named without its placed quote"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at.",
+     "sentence": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine wrote back to him: [[quote:lpc.quote.that-man-therefore-obtains-heaven]]",
+     "placed_quote": "lpc.quote.that-man-therefore-obtains-heaven",
+     "sentence": "Augustine wrote back to him: “So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”",
+     "tags": [
+      "lpc.quote.that-man-therefore-obtains-heaven"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "Cyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church [[lpc.witness.no-salvation-outside-the-church]].",
+     "sentence": "Cyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church.",
+     "tags": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it [[lpc.witness.no-salvation-outside-the-church]].",
+     "ratio": 0.71,
+     "sentence": "For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it.",
+     "tags": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "verdict": "ok",
+     "why": "grounded 71% in own tagged records"
+    },
+    {
+     "draft": "He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived [[lpc.witness.no-salvation-outside-the-church]].",
+     "sentence": "He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived.",
+     "tags": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "The narrow word and the open door stood side by side.",
+     "sentence": "The narrow word and the open door stood side by side.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "These words speak to heretics, to those who left the Church, and to a living pagan who would not believe [[lpc.witness.no-salvation-outside-the-church]].",
+     "sentence": "These words speak to heretics, to those who left the Church, and to a living pagan who would not believe.",
+     "tags": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "What becomes of someone who never heard of Christ at all, our bishops do not say here [[lpc.witness.no-salvation-outside-the-church]].",
+     "sentence": "What becomes of someone who never heard of Christ at all, our bishops do not say here.",
+     "tags": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "why",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.no-one-may-take-his-own-life",
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "force": [
+    "lpc.force.donatist-schism"
+   ],
+   "quote": [
+    "lpc.quote.that-man-therefore-obtains-heaven",
+    "lpc.quote.no-repentance-is-too-late"
+   ],
+   "story": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "term": [
+    "lpc.term.schism"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.that-man-therefore-obtains-heaven": [
+     {
+      "detail": "wrote",
+      "kind": "genre",
+      "snippet": "ions aspire to heaven by diverse ways. Augustine, writing a letter Nectarius Letter CIV, To Nectarius, section 12; English at",
+      "span": "record lpc.quote.that-man-therefore-obtains-heaven"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.that-man-therefore-obtains-heaven"
+   ],
+   "removed": [
+    {
+     "draft": "A man named Nectarius once told Augustine that all religions aspire to heaven by different ways [[lpc.quote.that-man-therefore-obtains-heaven]].",
+     "sentence": "A man named Nectarius once told Augustine that all religions aspire to heaven by different ways.",
+     "why": "quote record's speaker named without its placed quote"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "We held to one way, and our reason was that a way is measured by where it arrives, not by what it aims at. Augustine wrote back to him: “So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”\n\nCyprian held the same line more sharply, and he aimed it at people who confessed Christ yet stood outside the Church. For him there was no salvation outside it, and his picture was Noah's ark, with no escape for anyone outside it. He warned a pagan who persecuted us of judgment, yet in the same breath he pressed that man to turn while he still lived. The narrow word and the open door stood side by side.\n\nThese words speak to heretics, to those who left the Church, and to a living pagan who would not believe. What becomes of someone who never heard of Christ at all, our bishops do not say here.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 238,
+     "char_start": 29,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "ions aspire to heaven by diverse ways. Augustine, writing a letter Nectarius Letter CIV, To Nectarius, section 12; English at",
+       "span": "record lpc.quote.that-man-therefore-obtains-heaven"
+      }
+     ],
+     "record_id": "lpc.quote.that-man-therefore-obtains-heaven",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.”",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 7,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 2,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote that there is no salvation outside the Church",
+     "record_id": "lpc.witness.no-salvation-outside-the-church",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven.",
+     "label": "Letters -- the general correspondence, Letter CIV, To Nectarius, section 12 — Augustine, our bishop at Hippo",
+     "means": "Augustine tells Nectarius that only the way that actually arrives gets a person to heaven, not every way that aspires to it.",
+     "original": [],
+     "record_id": "lpc.quote.that-man-therefore-obtains-heaven",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Letter CIV, To Nectarius, section 12; English at cic/texts/npnf101_augustine-confessions-letters.xml, lines 42243-42264",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-general-correspondence",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. G. Cunningham, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+         "label": "English",
+         "lines": "42243-42264"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "So the man who reaches heaven is the one who walks the way that not only aims there but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never in the end reach it.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote that there is no salvation outside the Church",
+     "record_id": "lpc.witness.no-salvation-outside-the-church",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 106,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 345,
+     "text_start": 107
+    },
+    {
+     "index": 2,
+     "text_end": 464,
+     "text_start": 347
+    },
+    {
+     "index": 3,
+     "text_end": 577,
+     "text_start": 465
+    },
+    {
+     "index": 4,
+     "text_end": 699,
+     "text_start": 578
+    },
+    {
+     "index": 5,
+     "text_end": 753,
+     "text_start": 700
+    },
+    {
+     "index": 6,
+     "text_end": 860,
+     "text_start": 755
+    },
+    {
+     "index": 7,
+     "text_end": 947,
+     "text_start": 861
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "The narrow word and the open door stood side by side."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

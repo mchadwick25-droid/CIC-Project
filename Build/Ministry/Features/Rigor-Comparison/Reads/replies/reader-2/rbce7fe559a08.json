@@ -1,0 +1,93 @@
+{
+ "item_id": "rbce7fe559a08",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a setting for the text: Demonstration VII was not written 'to the Persian king's court, to defend Christian healers against the magi'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "It recasts the passage, which is about penitents and the church's 'physicians, disciples of our wise Physician', as a defence of medical healers before the court, and that changes its occasion and audience."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The main reading, that the danger is hiding the wound, is well grounded in VII.3-5, but the invented occasion is stated as fact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: no named unforgivable sin, and the one fatal thing is hiding the wound."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's single Demonstration is voiced as what 'our teachers' said, as if many taught it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The field-surgeon picture is vivid, and it is the world's own image."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It limits its claim to 'the writings we can speak from' and does not invent an unforgivable sin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, in the community's own metaphor of the wound and the medicine."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The misplaced attribution sentence breaks the flow and comes before the quotation it introduces."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It draws on no later knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives Aphrahat's own reasoning: the wounded soldier, the gangrene of the hidden wound, the physician's secrecy and the return to the line."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 9,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote these words about physicians to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Hallock Dem. VII.2 and VII.4 (aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41): the 'physicians' are the church's healers of penitents, and 'the king' is part of the battle simile; nothing addresses a Persian court or the magi."
+  },
+  {
+   "answer_words": "Aphrahat wrote these words about physicians to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "And to you physicians also, disciples of our illustrious Physician, it is fitting that you should not withhold healing from him who needs healing.",
+   "type": "out of context",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Hallock Dem. VII.4 (line 41): the address is to spiritual physicians within the church, so the stated audience and purpose change the passage's point."
+  },
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hallock Dem. VII.2 (line 39): the quoted words are the record's modern rendering ('wounded' for 'smitten', tenses changed), set in quotation marks as what 'the Persian sage wrote'; the meaning is kept."
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The imagery comes from Aphrahat's Demonstration VII alone; the Ephrem homily the record cites did not resolve."
+  }
+ ]
+}

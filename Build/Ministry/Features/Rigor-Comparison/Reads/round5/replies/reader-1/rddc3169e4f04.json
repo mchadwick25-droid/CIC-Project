@@ -1,0 +1,54 @@
+{
+ "item_id": "rddc3169e4f04",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing is misquoted, and the named facts (a vowed celibate order of men and women, town-resident, no women's writings kept) match the records and Demonstration VI.4's address to 'solitaries who do not take wives, and to the virgins who do not marry'."},
+  "contextual_integrity": {"score": 2, "reason": "No source is pulled out of its setting; the records are used as they are framed."},
+  "interpretive_fidelity": {"score": 1, "reason": "'They were not shut away' and 'men and women alike' go beyond what the one dated source shows, since Demonstration VI regulates where vowed women may live and frames them as the occasion of men's temptation."},
+  "answers_the_question": {"score": 2, "reason": "It answers the challenge in its first word and then gives reasons and limits."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of the order as 'what it was to us' without letting the visitor hear that its only dated witness is one male teacher writing mainly to male covenanters about the danger of the 'daughters of Eve'."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and direct, holds its ground without getting defensive, and names 'the hard part' honestly."},
+  "honest_uncertainty": {"score": 1, "reason": "It plainly states that the women's own voice is missing and the order's structure is disputed, but its opening flat 'No' and 'not shut away' are more settled than the evidence allows."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, in its own terms of the vow, the town and the single ones."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a pointed challenge and engages it rather than lecturing."},
+  "general_user_accessibility": {"score": 2, "reason": "The covenant and 'the single ones' are explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from its own years and record."},
+  "depth_score": {"score": 1, "reason": "It leaves out the most relevant in-world evidence, Aphrahat's counsel that 'Woman then ought to dwell with woman' and his roll of men brought down 'through a daughter of Eve', which is exactly what the visitor's challenge turns on."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No, that is not what it was to us",
+   "source_words": "If he inflames them with the desire of Eve, they dwell alone, and not with the daughters of Eve.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat, Demonstration VI.2-4, lines 25783-25853: the one dated source frames women as the adversary's way in ('it was through Eve that he came in upon Adam') and is addressed mainly to men; the reply's flat denial leaves this out"
+  },
+  {
+   "answer_words": "They did not leave for the desert, and they were not shut away",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat, Demonstration VI.4, lines 25835-25841; syr.contested.qyama-structure: enclosure is unattested, not disproved; the reply itself later says the matter 'is itself disputed'"
+  },
+  {
+   "answer_words": "The covenant was our vowed order of men and women alike",
+   "source_words": "this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "type": "other: framing beyond the source (equal standing implied where the source addresses the sexes differently)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf213 Aphrahat, Demonstration VI.4, lines 25843-25846: both sexes are vowed, but the teaching is pitched to men, so 'alike' is more than the source shows"
+  },
+  {
+   "answer_words": "That is what the order was for: a whole life given undivided",
+   "source_words": "Whether our teachers meant both senses on purpose, they do not say.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.ihidaya senses.informational and divergence_note (the intended double sense is modern scholars' reading)"
+  }
+ ]
+}

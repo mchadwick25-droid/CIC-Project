@@ -1,0 +1,1 @@
+{'tier': 'pro', 'character_count': 640632, 'character_limit': 903030}

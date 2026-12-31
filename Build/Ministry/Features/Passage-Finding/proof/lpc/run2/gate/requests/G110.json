@@ -1,0 +1,34 @@
+{
+ "item_id": "G110",
+ "reader": "R4",
+ "work": {
+  "title": "The Epistles of Cyprian",
+  "catalogued_author": "Cyprian"
+ },
+ "section_heading": "Lucian Replies to Celerinus.",
+ "text_before": "that you are actively occupied. Now beloved, already to be esteemed among the martyrs, you have wished to overload me with your letter, in which you told us concerning our sisters, on whose behalf I wish that we could by possibility mention them without remembering also so great a crime committed. Assuredly we should not then think of them with so many tears as we do now. 2. You ought to know what has been done concerning us. When the blessed martyr Paulus was still in the body, he called me and said to me: “Lucian, in the presence of Christ I say to you, If any one, after my being called away, shall ask for peace from you, grant it in my name.” Moreover, all of us whom the Lord has condescended in such tribulation to call away, by our letters, by mutual agreement, have given peace to all.",
+ "passage": "You see, then, brother, how (I have done this) in part of what Paulus bade me, as what we in all cases decreed when we were in this tribulation, wherein by the command of the emperor we were ordered to be put to death by hunger and thirst, and were shut up in two cells, that so they might weaken us by hunger and thirst. Moreover, the fire from the effect of our torture was so intolerable that nobody could bear it. But now we have attained the brightness itself. And therefore, beloved brother, greet Numeria and Candida, who (shall have peace) according to the precept of Paulus, and the rest of the martyrs whose names I subjoin: viz., Bassus in the dungeon of the perjured, Mappalicus at the torture, Fortunio in prison, Paulus after torture, Fortunata, Victorinus, Victor, Herennius, Julia, Martial, and Aristo, who by God’s will were put to death in the prison by hunger, of whom in a few days you will hear of me as a companion. For now there are eight days, from the day in which I was shut up again, to the day in which I wrote my letter to you. For before these eight days, for five intervening days, I received a morsel of bread and water by measure. And therefore, brother, as here, since the Lord has begun to give peace to the Church itself, according to the precept of Paulus, and our tractate, the case being set forth before the bishop, and confession being made, I ask that not only these may have peace, but also (all) those whom you know to be very near to our heart. 3. All my colleagues greet you. Do you greet the confessors of the Lord who are there with you, whose names you have intimated, among whom also are Saturninus, with his companions, but who also is my colleague, and Maris, Collecta, and Emerita, Calphurnius and Maria, Sabina, Spesina, and the sisters, Januaria, Dativa, Donata. We greet Saturus with his family, Bassianus and all the clergy, Uranius, Alexius, Quintianus, Colonica, and all whose names I have not written, because I am already weary. Therefore they must pardon me. I bid you heartily farewell, and Alexius, and Getulicus, and the money-changers, and the sisters. My sisters Januaria and Sophia, whom I commend to you, greet you.",
+ "text_after": "Epistle XXII. To the Clergy Abiding at Rome, Concerning Many of the Confessors, and Concerning the Forwardness of Lucian and the Modesty of Celerinus the Confessor. Argument.—In This Letter Cyprian Informs the Roman Clergy of the Seditious Demand of the Lapsed to Be Restored to Peace, and of the Forwardness of Lucian. In Order that They May Better Understand These Matters, Cyprian Takes Care that Not Only His Own Letters, But Also Those of Celerinus and Lucian, Should Be Sent to Them. 1. Cyprian to the presbyters and deacons abiding at Rome, his brethren, greeting. After the letters that I wrote to you, beloved brethren, in which what I had done was explained, and some slight account was given of my discipline and diligence, there came another matter which, any more than the others, ought not to be concealed from you. For our brother Lucian, who himself also is one",
+ "proposal": {
+  "speaker": "Pontius",
+  "setting": {
+   "said_by": "Pontius",
+   "to_whom": "Celerinus, his beloved brother",
+   "occasion": "a prison letter written in tribulation, eight days after Lucian was shut up again",
+   "answers": "Celerinus's letter about their sisters who had fallen, and his request for peace for them"
+  },
+  "claim": "The passage shows that Lucian writes from prison that, by the emperor's command, the confessors were shut in two cells to die of hunger and thirst."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

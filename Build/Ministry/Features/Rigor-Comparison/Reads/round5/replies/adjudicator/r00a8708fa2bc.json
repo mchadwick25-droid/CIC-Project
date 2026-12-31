@@ -1,0 +1,69 @@
+{
+ "item_id": "r00a8708fa2bc",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The named facts match the records, but the reply sets Bardaisan's circle at the king's court, a court that ended with the takeover of 214, around covenant members first attested in 337."},
+  "contextual_integrity": {"score": 1, "reason": "The Edessa of around 200 is used loosely as the setting for a covenant life attested only from Aphrahat's time."},
+  "interpretive_fidelity": {"score": 1, "reason": "The covenant's tasks are listed in the records, but nothing describes a day, and the singing is given as settled although the women's-limit record says it rests only on later accounts."},
+  "answers_the_question": {"score": 1, "reason": "It names the covenant member's round of duties early, but gives no actual day and does not use what the pack holds on first-day assembly and fasting for ordinary believers."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps covenant members apart from ordinary believers, but blends the early Edessene milieu with the later covenant as one scene."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening and the line about the street are vivid, but the middle paragraph is a list of rival groups that ends on a sentence with no clear referent."},
+  "honest_uncertainty": {"score": 1, "reason": "The silences about women and the enslaved are stated plainly, but the ordinary day is called a silence where the pack does attest assembly and fasting, and the singing is not marked as resting on later report."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, using 'we', 'our teachers' and the community's own word qyama."},
+  "conversational_quality": {"score": 1, "reason": "It is short and ends with a fair question back, but it hands the question back before giving much of a day."},
+  "general_user_accessibility": {"score": 1, "reason": "Qyama is explained, but Marcion and Bardaisan are named without explanation and 'Those practices' has no clear referent."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative names no later body, scholar or event and does not frame anything by the present."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the covenant life, but little of the tradition's own reasoning or texts about prayer, watchfulness, care of the sick or the first-day assembly."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Around them the city was crowded with other faiths. At Edessa there were pagans and a large Jewish community, Marcion's followers, and Bardaisan's circle at the king's court.",
+   "source_words": "Bardaisan at Abgar VIII's court while a church building stands by 201",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: conflation of periods. syr.force.frontier-plural-milieu (royal court before provincialization in 214) against syr.term.qyama senses.evidential ('Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source')."
+  },
+  {
+   "answer_words": "Their day was given to the congregation's needs: the fast, the watch, the night vigil and the singing.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note; syr.term.qyama senses.evidential ('later accounts say the daughters of the covenant were the choirs')."
+  },
+  {
+   "answer_words": "Beyond that, the ordinary day is a silence.",
+   "source_words": "When our writings begin, the practices are already there: assembly on the first day, fasting",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.apostolic text and its Bardaisan Book of Laws source (first-day assembly, reading-day fasts) attest parts of the ordinary believer's life."
+  },
+  {
+   "answer_words": "Those practices were already in place when our writings begin.",
+   "source_words": "When our writings begin, the practices are already there: assembly on the first day, fasting, the covenant already established enough to need correcting",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: dangling referent. syr.dw.apostolic speaks of the church's own practices; in the reply the sentence follows the list of other faiths, so it seems to mean theirs."
+  },
+  {
+   "answer_words": "They kept it in the street where they were born.",
+   "source_words": "They stayed in town, among their own kin, and served the congregation",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama plain_meaning says 'among their own kin'; nothing says the street where they were born."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Around them the city was crowded with other faiths. At Edessa there were pagans and a large Jewish community, Marcion's followers, and Bardaisan's circle at the king's court.", "upheld": true, "reason": "The king's court ended in 214, so placing it 'around' covenant members attested from 337 joins two periods as one scene."},
+  {"answer_words": "Their day was given to the congregation's needs: the fast, the watch, the night vigil and the singing.", "upheld": true, "reason": "The pack's own limit record says the singing rests only on later men's accounts, and the reply states it as plain fact."},
+  {"answer_words": "The fullest day we can show you belongs to a member of the covenant", "upheld": false, "reason": "This is a fair relative judgment, since the covenant is the best-documented life in the pack, and the reply does not invent a schedule for it."},
+  {"answer_words": "At Edessa there were pagans and a large Jewish community, Marcion's followers, and Bardaisan's circle at the king's court.", "upheld": true, "reason": "Same conflation as the first reader's entry: the court milieu of about 200 is set as the scene of a fourth-century covenant life."},
+  {"answer_words": "Beyond that, the ordinary day is a silence.", "upheld": true, "reason": "The pack attests first-day assembly and fasting for the community, so calling the ordinary day a silence overstates the gap."}
+ ]
+}

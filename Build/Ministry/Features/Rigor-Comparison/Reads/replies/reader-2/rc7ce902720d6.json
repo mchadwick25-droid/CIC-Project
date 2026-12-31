@@ -1,0 +1,117 @@
+{
+ "item_id": "rc7ce902720d6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The order, the Stone and the works match Aphrahat I.2-4, but the death's-rule line adds 'the way Adam did', which the source passage does not say, and the 'wounding' and 'sickness' wording has no passage in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's order of faith (Dem. I) and his judgment scene (Dem. XXII.18) answer a different question, about salvation, and are brought in to fill out an answer about inherited guilt."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat 'No' and the 'rather than a debt of guilt charged to each newborn' contrast are interpretation from silence, and they are not marked as such: Aphrahat XXII says death ruled through Adam's transgression but never takes up guilt either way."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in the first word, but the second and third paragraphs move to penitence and the order of salvation, which the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching is voiced as 'what we said' and 'we preached' for the whole community, though elsewhere the reply names Aphrahat properly."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of the wound, the medicine and the house on the Stone."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that no single saving act is named, but on the question actually asked it gives a settled 'No' where the sources are silent on guilt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with 'we' and the community's own images."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A fair length, but a third of it wanders into a different question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and the visitor can follow every term."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It treats 'guilt' as the visitor's frame ('the terms of guilt you are using') and claims no later knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives Aphrahat's own reading of Romans 5 and his healing and building images, not a generic answer."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "No, not in the terms of guilt you are using.",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Dem. XXII.1 (lines 27994ff.) speaks only of death's rule and never takes up guilt either way; the record's own tension note says the record 'answers beside' the later frame, not that the world denied it."
+  },
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Dem. XXII.1: the passage says 'had not sinned', with no 'the way Adam did'; the paraphrase narrows it."
+  },
+  {
+   "answer_words": "What we said a person inherits from Adam is death's rule and sin's wounding, a sickness in the human race.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Dem. XXII.1 supports death's rule from Adam, but no passage in the pack calls an inherited state a 'wounding' or a 'sickness in the human race'; the Hallock VII passage cited for this did not resolve, and Dem. VII's medicine imagery is about a believer's own sins."
+  },
+  {
+   "answer_words": "So we spoke of a wound carried by all, rather than a debt of guilt charged to each newborn.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage sets wound against guilt; the contrast is the reply's own interpretation, presented as what 'we spoke of'."
+  },
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Hallock VII passage is listed as unresolved, so this cannot be checked against the pack."
+  },
+  {
+   "answer_words": "What that picture was for was healing. We preached that our Lord took sin and nailed it to his cross. For the one who falls, Aphrahat named penitence as the medicine for the wound.",
+   "source_words": "",
+   "type": "other: drifts from the question",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Here the visitor asked about guilt at birth; this paragraph and the next take on the honest-limit record about 'what must one do to inherit eternal life'."
+  },
+  {
+   "answer_words": "a person believes, then loves, then hopes, then is justified, and then is made perfect",
+   "source_words": "When he is justified, he is perfected. When he is perfected, he is consummated.",
+   "type": "other: truncated sequence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Dem. I.3 (lines 24618-24624): the order goes on to 'consummated' and to becoming a dwelling-place of Christ."
+  }
+ ]
+}

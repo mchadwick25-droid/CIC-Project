@@ -1,0 +1,64 @@
+{
+ "item_id": "rd3292c7da94e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details are right, but 'drove him out' goes past what Eusebius says of Demetrius, and the Nepos quotation is the project's modern rendering presented as Dionysius's own words."},
+  "contextual_integrity": {"score": 1, "reason": "The Origenian rule-of-faith boundary is stretched over the Nicene period, against its own setting, and the rule of faith is added to an Arsinoe debate that Dionysius frames by Scripture alone."},
+  "interpretive_fidelity": {"score": 1, "reason": "Several inferences ('drove him out', the rule of faith at Arsinoe, one boundary through all three phases) are given as fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and stays on how authority was grounded and exercised."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The neat three-stage sequence blurs the fact that teacher and bishop coexisted in tension, and treats the Clement-Origen succession as plain fact."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and personal, with images such as 'depth called to depth'."},
+  "honest_uncertainty": {"score": 1, "reason": "The contested school succession and Demetrius's role in Origen's departure are presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, as 'us' and 'our clearest picture'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with a recap paragraph that repeats the structure already given."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms are plain and the reasoning is easy to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within the world's years and speaks of nothing later."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds, a worked example, a quotation and a boundary principle."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, and paragraphs are focused."},
+  "no_ai_tells": {"score": 1, "reason": "'So it was three ways, in order:' and the balanced closing antitheses are a tidy assistant-style summary."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Demetrius, bishop here, condemned Origen's ordination elsewhere and drove him out.",
+   "source_words": "Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly, and dared to include with him in these accusations those who had raised him to the presbyterate.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.8.5, npnf201 lines 33226-33233, says Demetrius accused Origen; it does not say Demetrius expelled him. The records say only that Demetrius 'condemned Origen's ordination'."
+  },
+  {
+   "answer_words": "'In many other respects I approve of Nepos and love him,' he wrote",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "HE VII.24.4, npnf201 lines 41312-41318. The quoted wording is the project's modern_rendering in alx.quote.dionysius-nepos, not the translation's text, and the translator notes that 'I confess that' was supplied."
+  },
+  {
+   "answer_words": "testing their teaching against Scripture and the rule of faith",
+   "source_words": "we accepted whatever was established by the proofs and teachings of the Holy Scriptures",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "HE VII.24.8, npnf201 lines 41361-41372: Dionysius names Scripture as the test and does not mention the rule of faith."
+  },
+  {
+   "answer_words": "The tradition held one careful boundary through all three phases: what the apostles delivered plainly stood fixed; everything else was open ground.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record alx.term.kanon-pisteos dates this Origenian principle to 203-254 and lists 'equating it with the Nicene boundary' under not_for; its De Principiis source did not resolve in the pack."
+  },
+  {
+   "answer_words": "Clement taught this way. Origen after him.",
+   "source_words": "the remembered teacher-student succession (Pantaenus, Clement, Origen) as formation's chief channel; the line rests on Eusebius and is contested",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation manifestations; alx.term.catechetical-school lexicon flag."
+  }
+ ]
+}

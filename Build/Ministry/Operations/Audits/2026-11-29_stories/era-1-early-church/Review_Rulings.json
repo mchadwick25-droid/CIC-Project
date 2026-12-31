@@ -1,0 +1,5 @@
+{"story": "era-1-early-church", "rulings": [
+ {"from": "listener", "kind": "opening", "quote": "missing when", "bar": 12, "ruling": "not upheld", "why": "Part 1 sets when by the end of the essence, and the essence's first words give it: \"From that fire in 70 to 312\"."},
+ {"from": "listener", "kind": "tell", "quote": "The churches came out of the persecution with their questions still open: whether the fallen could come back, what made a baptism true, and how the Father and the Son are one God.", "bar": 17, "ruling": "not upheld", "why": "The era kit's form ends on the age with the questions it left for the traditions; the line names three open questions held by E20-E22 and states no lesson or outcome."},
+ {"from": "listener", "kind": "thread", "quote": "In Trajan's reign a governor, Pliny, found in them, Tertullian says, only one fault: a refusal to sacrifice, to make the offering to Rome's gods that a governor could demand.", "bar": 20, "ruling": "upheld", "why": "Two inserts split \"found\" from its object, so on one hearing the finder and the fault come apart; moving the credit to the front settles it with the same source and gloss."}
+]}

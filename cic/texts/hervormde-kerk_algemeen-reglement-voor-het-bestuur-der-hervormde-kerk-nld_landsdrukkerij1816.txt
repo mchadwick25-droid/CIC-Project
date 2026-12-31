@@ -1,0 +1,410 @@
+Title: Algemeen Reglement voor het Bestuur der Hervormde Kerk, in het Koningrijk der Nederlanden (title page, host lines 19-29; second title leaf, host lines 38-45)
+Creator: No author is named on the title page. The text is a regulation, headed "Behoort bij het besluit van 7 Januari 1816, no. 1" (host line 37, OCR "Jjmurai"); its closing certifications name the secretary of state, A. R. Falck (OCR "F a l c k").
+Publisher: The Hague ('s Gravenhage): Ter Algemeene 's Lands Drukkery (title page, host lines 28-29, read on the page image)
+Publication Date: January 1816 (title page, host line 29, OCR "Januari iSié"; the title-page image, Delpher page 00005, reads "Januari 1816"; the Delpher record gives 1816)
+Rights: Public Domain (pd-us-by-date: published 1816, read on the title-page image at Delpher page 00005); Delpher's own record states UsageRights "OutOfCopyrightInEU" for this item's text (OCR), object and PDF.
+Language: nld
+Source: Delpher (Koninklijke Bibliotheek) record MMUBVU02:000006162, source Universiteitsbibliotheek Vrije Universiteit, 27 pages in the record's extent: record page https://www.delpher.nl/nl/boeken/view?identifier=MMUBVU02:000006162 (resolver https://resolver.kb.nl/resolve?urn=MMUBVU02:000006162). The text is the page OCR that Delpher serves for each of the item's 32 pages at https://resolver.kb.nl/resolve?urn=MMUBVU02:000006162:NNNNN:ocr (NNNNN = 00001 to 00032; each a small XML document of <p> lines). Assembled 2026-12-04 by the Library thread with the standalone script delpher_assemble.py: fetch pages 00001 to 00032 in order, remove the XML tags only (the text, its character entities such as &apos; and its CRLF line ends are kept as served), and join the pages with no separator. Two independent assemblies, run to two different paths, were identical byte for byte (31,916 bytes, 398 lines, SHA-256 87ab96f9430a96c76ae7809a3b96991bcfdd3223ecbd8abe63ddd70b331fe69f); the searcher's earlier assembly by the same route was identical to them as well.
+Provenance note: The assembled page OCR is reproduced after this header unaltered; nothing is stripped. Character entities (&apos; &amp; &gt; &lt;) stand as Delpher's OCR XML serves them. A host line number plus 12 gives this file's line number. Rights basis: public domain by date. The text carries no notice against reproduction.
+Content note: The general regulation of 1816 for the government of the Dutch Reformed Church. The first section, general provisions, opens at host line 45; Art. 3 (host line 55) says the church is governed by synod, province, classis and congregation ("synodaal, provinciaal, classikaal en gemeentelijk"); the second section, on the Synod, opens at host line 93 (Art. 16); the closing certifications are at the end. OCR fair: stray marks and misread letters throughout.
+
+______________________________________________________________________
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ALGEMEEN REGLEMENT
+voon HET
+BESTUUR
+DER
+HERVORMDE KERK,
+IN HET
+KONINGRIJK
+s en
+NEDERLANDEN.
+IN &apos;SGÏIAVENHAGÏ,
+Ter A LCEMEENE &apos;s LANDS DRUK KERT Januari iSié.
+
+
+
+
+
+
+
+Behoort bi) het besluit van 7 Jjmurai 1816. no. 1.
+ALGEMEEN REGLEMENT
+V p O R HÉT
+BESTUUR
+DER
+ÖERVORMDE K E R
+IN IIE T
+KONINGRIJK der NEDERLANDEN;
+EERS/TE AFDEEL ING/ - - &gt; Algtmcene bepalingen. Art. 1.
+. Tot het hervormd kerkgenootschap hehooren allers / «ie, op belijdenis des geloofs * tot ledematen zijn aangaf nomen, dezulken , die in de hervormde kerken gedoopt zijn ,&apos; en die gene, welke in andere landen , als tot het, hervormd kerkgenootschap behoorende % .erkend, zich hier&apos; te landé ter neder zetten, mits doorbehoorlijke bewijzen of attestatien van hunnen doop of lidmaatschap buitel» &apos;s lah&apos;ds hebbende doen blijken.
+Art. 2.&apos;.
+Deze alïëh blijven tot hét ,heryormd kerkgenootschap
+hehooren, zoo lang zij piet vrijwillig.én&apos;. duïdelijÉf ver* kjaard hebben^ zich daarvan; af te .scheiden of om wei* tfgë rédérièiï&apos;daar van&apos;afgescheiden z&apos;ijrii ■&apos;• A ,„ J
+A&apos; jf : AfÊt ff
+
+
+
+Art. 3.
+Het bestuur der hervormde kerk wordt synodaal, provinciaal, classikaal en gemeentelijk uitgeoefend.
+Art. 4.
+De leden der collegierï, waaraan dit onderscheiden bestuur, volgens na temeldefte feepalingen wordt opgedragen , stemmen aliijd hoofdelijk, zonder eenigzins gebenueu. te -zijn- aan lastbrieven ,van de v?rgaderingen of kerken,&apos; voor welke zij kunnen &apos;geacht- worden te verschijnen.
+Art. 5.
+De&apos;mindere kerkfeesturen hebben het regt voorstellen jn te zenden aan de hoogere, en om in voorkomende gevallen derzelver voorlichting te vragen; terwijl zij daarentegen verplïgt ziin aan de aanschrijvingen te voldoen der hoogere collegien, en in het bijzonder ten spoedigste de berigten en rapporten in te zenden, welke van hen gevorderd worden.
+Art. 6.
+Een minder&apos;kerkbestuur vermeenende, door de besluiten van een hooger&apos; bezwaard te zijn?, heeft het regt zich deswegens bij nog hooger bestuur te beklagen, onder gehoudenbeid nogtans, van aan de ontvangene bevelen inmiddels te gehoorzamen, ten zij de zaak, bij de eindelijke uitspraak niejt weder in zijn geheel zoude kunnen gebragt worden , in welk geval echter daarvan onmiddelijk- aan het ministerieel Departement voor de zaken der Hervormde enf andere Eerediensten, behalve dien der roomsch KathoHjken, zal worden kennis gegeven.
+Art. 7.
+Van alle zaken, feu uitspraak van een kerkelijk cohesie beslist, valt appèl aan het in rang volgend hooger
+col-
+
+
+
+•olrcgie, doch ter tweedér. instantie beslist zijnde „ word* geen nieuw appèl toegestaan.
+Art. 8.
+In een hooger kerkelijk collegie zal niets behandeld worden dan het gene in een (Hinder: college ni»t is tonnen afgehandeld worden, de gemeene kerken -onder hetzelve ressorterende nut is, en tot het- hooger collegie behoort.
+Art. o. *
+De zurg voor de belangen , zoo van het dHstendom 111 het algemeen, als van de hervormde kerk in het bijzonder, de handhaving harer leer, de vermeer■ dering yan godsdienstige . kennis, de bevorderingi van christelijke zeden, de bewaring van orde en etnchVr ; en de aankweeking van liefde-voor Koning en VaVJ.a.nd.? moeten steeds het hoofddoel&apos;. zijn&apos; van allen die in onderscheidene betrekkingen. met het kerkelijk&apos;be^&apos; •tuur belast zijn. J
+Art. 10.
+Alle kerkbestiireu gedragen zich wijders overeenkomstig de voorschnfren van dit reglement, en de afëemeene of bijzondere verordeningen, welke vervolgens zullen worden vastgesteld; alle daarmede niét overeen! kom.stlge, wetten en inrigtingen worden, bij hit successivehjk in werking brengen .dier verordeningen, gehouden voor vervallen.
+Art. 11.
+Aïle stemming tot het formeren van nominatien ter vervulling van posten van kerkelijk bestuur, of tot het Ltórenec\iyettïn f h«*d&gt;^^ ««d. bjj Art. 12.
+Geene kerkelijke vergadering vermag te corresponde-.
+A § ren
+
+
+
+ren niet buitenlandsche kerken, zonder voorafgaand* :$esteuimiiig van Zijne Majesteit den Koning.
+Art. 13»
+Alle de hervormde kerken in hef Koningriik, zoo wel Waalsche, presbyuriaansche Engelsche enSchotsche, als Nederduitschè, behooren tot hetzellde geheel en zijn ;ondcr hetfelfde gemeenschappelijk bestuur geplaatst.
+-Art. 14.
+Dezelve kerken zullen echter, naar hare biizondfcw behoeften en omstandigheden, hare afzonderlijke huishoudelijke inrigtingen kunnen hebben , mogende nogtans deze inrigtingen niets behelzen , strijdig met die eenheid in beginselen en gelijkvormigheid in hoofdzaken , welkede onderscheidene kerken, als deelen van hetzelfde geheel,;behooren te kenschetsen. Ten aanzien der kerken in de zuidelijke Provinciën , en in Nederlandsch-Oostén West-Indien, &apos;zullen nadere bepalingen gemaakt worden.
+Art. 15.
+Geene veranderingen kunnen in dit reglement gemaakt worden, dan door Zijne Majesteit, pp voorstel, of immers&apos; na voorafgaande overweging bij het Synode, het» welk echter , v&lt;$ór en aleer ten dezen besluit te nemen , daarop de coiisideratien. zal inwinnen van de proyinefcuj? kerkbesturen. „
+TWEE*
+
+
+
+TWEEDE A F D E E L1* G, Fan het Synode, Art. 16.
+Het hoogste kerkelijk bestuur is opgedragen aan heit Synode.
+Art. 17.
+Elk der natemeldene provinciale, kerkbesturen benoemt jaarlijks in deszelfs vergadering van Mei, een lid uit deszelis midden tot het bijwonen der synodale verga* dering, benevens een secundus of plaatsvervanger., die echter niet optreedt, dan in geval het benoemd lid door oflVdörziene verhindering belet wordt zich naar het Synode te begeven. De secretarissen der provinciale kerkbesturen zijn, even als de andere leden, verkiesbaar tot leden van het Synodet Op gelijk* wijze wordt door de commissie tot de zaken der waalsche kerken, een predikant naaf^het Synode gecommitteerd.
+Bovendien heeft in het Synode zitting, en is lid van hetzelve een onderling of oud-ouderling, volgens de orde der provinciën in art. 50 voorkomende, door de provinciale kerkbesturen bij beurtwisseling te benoemen. Eindelijk wordt door elk der hervormde godgeleerde faculteiten op de drie hooge scholen, te Leyden, Utrecht en Groningen een hoogleeraar benoemd, om het Synode bij te wonen ; deze hoogleeraren , zullen eene preïdNft» serende - doch geene concluderende stem hebben.
+Alle de leden der eerste synodale vergadering worden door den Koning benoemd.
+Uit de predikanten, leden van het Synode , wordt door den Koning een president en een vice-president ba* noemd, &quot;We^kiraleihts gedurende de zitting fungeren.
+Art.. 18.
+. Het hoofd van het ministerieel Departement voor de sakcq van den Hervormden en andere eerediensteu, be» A 4 hsU
+
+
+
+halve dien der roomsen Katholijken, zal, indien hij den hervormden Godsdienst belydt, en, geadsistee&apos;rd, zoo hij dit verkiest , door -zijnen secretaris , de synodale vergaderingen bijwonen, behoudens nogtans de, faculteit des Konings óm, bij ontstentenis van dien, dezelve vergaderingen door een of meer commissarissen politiek, van den hervormden Godsdienst, daartoe door Hoogstdenzelven te benoemen , te doen bijwonen.
+f% Art. 19.
+.-. t
+-Het Synode heeft eenen vasten secretaris en eenen secundus-voor denzelven , beide door den Koning benoemd uit de predikanten van ,s Gravcnhage. . Kij heeft rang en-stem- als lid. Bh&apos; vacature wordt de .benoeming gedaan uit een drietal, door het Synode geformeerd.. Het Synode :heeft eenen vasten questor, uit de ouderlingen of oud-ouderlingen -van Amsterdam, met gelljkeri rang en stem, en op, dezelfde wijze , als ue se-, creur-is benoemd.
+Art. £«.
+De gewone synodale vergadering wordt eenmaal &apos;sjaars iri &apos;j (jraver/hage..gehouden o.p den eersten woensdag in de maand Ju dj. Deze tijdsbepaling kan niet worden verr.nderd of eeué buitengewone vergadering van het Sy»ode hesch.rc.ven dan met.,goedvinden van Zijne Majesteit.
+Art. ai.
+Het Synode is belast met de zorg voor de algemeene
+belangen der hervormde kerker^, en in het bijzonder voor jdks wat den openbaren Godsdienst en de kér&apos;k|ï6ke instellingen be;rel&apos;f. Hetzelve staat in een onmiddellijk verb-Uj4Hiet lift bovengemeld ministerieel Departement.
+, Art. 82.
+&apos;Het Synode beslistl in laatste „ressort de .geschillen welke Mh Óf&apos; tusschen de provinciale kerkbesturen
+Bio*r
+
+
+
+fcögtën ontstaan, en doet uitspraak in cas van appél-ovet zaken, welke ter eerster ihsSjitie bij die collegien gfrf diend hebben.
+Art. 23.
+Het Synode Ontwerpt algemeene kerkelijke reglementen! én verordeningen, en draagt dezelve voor aan het meergemeld miniscêrieël Departement, ten einde daarop dè goedkeuring des Konings te erlangen.
+Art. 24.
+öHet. Synode maakt in het bijzonder bepalingen .omtrent de wijze van. admissie en de examina van hén die tot leere,n bestemd. zint, ten einde van derzelvèr kiinde&apos; en geschiktheid volkomen te doen blijken. Bii deze ver-? órdeningen zal acht moeten geslagen worden op het géne inde vijfde afdeelingten aanzien yan de Waals&apos;che, PresbyteriaanscheEngelsche en ScWatïhe kerken bepaald woïdtJ
+Art.&apos;jfcj,.
+Het Synode&apos; zorgt voor doelmatige schikkingen, én ttaakt regelen ter bevordering, regeling en verbetering van het godsdienstig onderwijs.
+&apos;té. ■
+...Het Synode ontwerpt een reglement op dé kefévisj.&quot; tatien.
+Art. 27. • wfctèi
+Het iaï een dér&apos; éersté werkzaamheden&apos; van&quot; hét Sy^ éode ziln, een ontwerp van reglement op de manièc&apos; van kerkelijke zaken te behahdélen vóoï en bij de kt rkënV taden , ckssikale moderatoren , provinciale kcrkbestüreny én fret Synode, en over het kerkelijk, öpzigt en tucht/&apos;&apos; te vervaardigen; daarbij in attit nethende, óiir door&apos; t aauwkéurige bepalingen en voorschriften1 alle&apos; aanleiding *2f. w^&apos;ekeuf eri onzekerheid.,-&apos; 20b&apos; vétl&apos;m.ogelijk, ié Vér.&quot;
+&apos; $ li Êfiv &lt;&amp;§;
+
+
+
+Art. aP. ,
+Er gullen bij bet Synode, zoodanige algemeene bè&gt; palingen ontworpen worden, omtrent de inrigting der predikants-beroepingeii, als kunnen dienen ten grondslag der bijzondere reglementen , welke in de onderscheidene provinciale ressorten , naar derzelyer om«ian&gt;* digheden , kunnen worden vastgestetöl.. s
+Art. 29. MêÊ/L
+Insgelijks zullen verordeningen worden gemaakt ten einde de plaatselijke kerkenraden , op de voor de zaak van den Gods üenst en de belangen van de gemeenten meest voordeelige wijze in te rigten.
+Art. 30.
+Voor de classikale uitgaven en onderhoud zal uit *s Rijks kas eene somma van veertien duizend guldens jaarlijks wórden toegestaan , om. door het mevgemeld jnin sterieel Departement onder de dassen verdeeld te Worden. , ...
+Er zullen doelmatige en aTgemeen Wérkende SCtffRking&apos; n gemaakt worden tot bepaling der uitgaven voor het classikaal bestuur; de meest eenvoudige en zekerst werkende middelen zullen worden bij de hand genomen, om» in het te kort te voorzien , op eene voor de gemeenten en andere belanghebbenden miudrukkende en zooveel mogelijk gelijkwerkende wijze.
+Ten einde de spoedige vaststelling der in de voor* gaande artikelen omschreven verordeningen te verzekeren, zullen van de reglementen op de exanjina, het godsdienstig ondewrijs, de manier van behandeling der kerkelijke zaken,;|§et ketkelijk opzigt en tocht, de predikantsbifoeptngen en de kosten daarop vallenoe het kerkelijk bestuur in de gemeenten , en de classikale • kosten voor de bijeenkomst der eerste synodale vergadering, ontwerpen vervaardigd, en aan1 de tot het sy»ode benoemde leden zoovtfjig mogelijk medegedeeld
+
+
+
+worden, ten einde daarop vóór het einde hunner zitting
+te kunnen besluiten JÈt .
+Alle de bovengenoemde reglementen, zullen, na dat dezelve door het Synode zijn bepaald, aan &apos;s Koning* goedkeuring onderworpen worden.
+DERDE AFDEELING.
+■jSJk Van het provinciaal kerkbestuur.
+Are. 31.
+De leden van het provinciaal kerkbestuur worden
+uit de onderscheidene clas&apos;sikale ■ ressorun benoemd, en wel voor elke classis één predikant, en voor eene der dassen bii jaarlijksche beurtwisseling één ouderling of oud-oudcrüng.
+Art. 31.
+Gemelde leden worden door den Koning henotmd . de eefate rcize onmiddellijk, en vervolgens uit een zestal geformeerd door de moderatoren van het classikaa ressort, hetwelk de vacature betreft en tot een drietal verminderd door het provinciaal kerkbestuur.
+Art. 33.
+Elk jaar treedt af een derde, of, zoo na mogelijk een derde der predikanten, leden der provinciale kerkbesturen , volgens een daartoe te tm.ken rooster.
+De aftredende blijven steeds verkiesbaar. De eerste aftreding zal plaats hebben met den 1 Januarij 1818.
+Art. 34.
+Voor elk lid wordt op dezelfde wijze een secundus of plaatsvervanger benoemd, die niet iungeert, dan bij afwezendheid van den primus; bij het aftreden van een lid, moet ook een ander secundus worden aangesteld. A, 6
+Art 35.
+
+
+
+Art. 35.
+- Wanneer door overlijden of vertrek van een lid uit fcet ressort der classis , waarvoor hij zitting heelt, tusIchen tij^s eene vacature omstaat, zal ueszeltssecundus, dadelijk optreden en fungeren tot den tijd dat hij, wiens plaats vervuld wordt, zoude zijn algetreden.
+B.j overlijden, vertrek&apos;of optreding vau eenen secundus, wmit op de wijze bij art. 32 omschreven, «en ander ih deszeils plaats benoemd.
+Art. 36.
+Tot goedmaking der kosten van het Synode en de ^bvlhcfale kerkbesturen , wordt van s lands wege eene $omme betaald, welke bij de jaarbjksche begrooting door Zijne Majesteit vastgesteld, en bij het voorgemeld iniuistdieel Departement verdeeld en geregeld wordt.
+Art. 37«
+Teder provinciaal kerkbestuur heeft eenen Pjesident Uit &gt;&apos;e predikanten , leden van hetzelve, door den Ko-
+^taS- een jaar j en blijft steeds weder verkiesbaar! De president wordt in geval van afvvezendheid door den oudsten der leden vervangen.
+Art. 38.
+Oo eeliike wijze, de eerstemaal onmiddelijk en vep. Tolgenf u t een drietal door hel provinciaal kerkbestuur le SmWrd, benoemt de Koning eenen secretaris voor fik provinciaal kerkbestuur, buiten de g^0?* » ET voorkeur ^ oe p.edikanten der stad of uflrdenjr buurschap derzelve, alwaar de vaste vergadenngen San het provinciaal terkbéstuur gehDuden worden^ IrWdrie jaren , en blijft steeds weder verkiesbar
+
+
+
+D*.secretaris beeft^ rang en;~stêm als .-de iedea ,. en. wordt bij afwezehdheid door het jóngste lid vei vangen.
+Art. -3pt
+, De gewone-vergaderihgenc wórden gehouden drie Maat sjaars,-,op:: de eerste.- woensdagen .der maanden Mei • Augustus en October. De president kim daar en hoven&apos; buitengewone bijeenkomsten besc.irijven.
+Art. 40.
+.De vergaderplaatsen der provinciale kerkbesturen zim ^rnhem voor Gelderland, &apos;s Gravenhage voor Zuid* Holland Amsterdam voor Noord-Holland, Middelburg voor Zeeland, Utrecht voor de provincie kW/i/ , reeu. warden voor Friesland , Zwolle voor Overijssel, Gro 2« ^ Provincie G™#« ,. &apos;5 Hertogenbosch vo»r Noord-Braband, en ^n&lt;s« voas Qrenthc.
+Art,. 41.
+De provinciale kerkbesturen zijn belast met de zof£ voer deflbelangën van den. Godsdienst ■ de bewaring der goede orde, en de i handhaving der kerkelijke Wetten* in-ïihun ressort ;. zij corresponderen des wegens- zoó met de bevoegde, magten, als met de classikale moderatoren • eh in zaken de ringen betreffende d met derzelver praetor.
+Art. 4s. .
+Zij kunnen reglementen ontwerpen op het kerkbestuur ™ hun r?ssoik miS2A. °P de algemeene verordeningen. Deze ontwerpen worden voor de eerste Teiie 7ngezdnlert a«I Hef 15iervofen gemelde ministerieel1 Departeniènt ■ tëri einde aan den Koning ter sanctie te worden aangeboden; Dezelve reglementen eenmaal gearresteerd zijnde, zullen: niet kunnen worden veranderd ,-dan door een bes/ui: vatt
+*i««y£fe&apos;teDie&quot; °P,-voorstel van het .provinciaal kerkbestuur, - het welk&apos; z-ulk&apos;s^étréfi-,- ëh zfrferi dit$«£
+A 7 mh
+
+
+
+iflflei^i^-i*&apos;«ge^««n de approbatie van Zijn* Majesteit onderworpen zijn.
+Art. 43.
+Zij beslissen alle verschillen welke in classikale besturen eb v orgsiwinsen » °f tuwchen dezelve mogten orit«taan.
+Art. 44.
+In ca» van appèl doen zij uitspraak in kerkelijke geschillen, welk* ter eerster instantie bij dc classikale moderatoren zijn behandeld.
+Art. 45.
+Zij verleenen de admissie tot den predikdienst over* eenkomstig de bepalingen Welke deswegens in het vee-» volg zullen worden gemaakt.
+Art. 4&lt;5.
+Zij z$n bevoegd de predikanten , candidaten en kerkenraadsleden om gegronde rédenen , en na voorafgaand wettehjk onderzoek, volgens de bepalingen vaa het reglement op de manier van kerkelijke zaken, te behandelen, en over het kerkelijk opxigt en tocht, afte&apos;zetten. De afgezette personen behouden regt van appel aan het Synode.
+Art. 47-
+Predikanten en candidaten, wegens zedelijk wangedrag, eenmaal afgezet zijnde, kunnen nooit weder als zoodanig aangenomen worden.
+Art. 48, &apos;,
+In pruviöcjc» waar thans synodale weduwen-beurzen
+
+
+
+•f andere fondsen, welke aan derzelver gezamenlijke
+predikanten behooren, bestaan, of vervolgens mogten worden opgerigt, is de administratie van die fondsen aan het provinciaal kerkbestuur opgedragen,
+VIERDE AF DEELING.
+Van het clas sikaal bestuur.
+Art. 49. , ... -^«jfv;
+De hervormde kerken, onder hetzelfde provïnefatl kerkbestuur behoorende, worden ter geraieïdo .uitoefening van het kerkdijk bestuur verdeeld&apos;fa classen; en wijders, ten einde de waarneming van den dienst in vacerende gemeenten , en de bijeenkomsten der predikanten gemakkelijk te maken, in ringen.
+Art. 50.
+In de provinciën of landschappen, Ïe4«rens uitgemaakt hebbende den staat der Vereenigde Nederlande», nullen zijn de navolgende drie en veertig classen.
+In Gelderland zes; .
+Arnhem, Nijmegen, Zutphen , Thiel, Bommel, Harderwijk,
+In Zuid-Hollaad zes &apos;s Gravenhage, Rotterdam, ^fffeLeyden, Dordrecht, Gouda , Mrielle.
+At ■ fa
+
+
+
+In Noord - Holland vijf;
+Amsterdam), Haarlem, Alkmaar ,
+Edam.
+In Zeeland vlerj&apos;
+Middelburg , é&amp;ïï&amp;. jZierikt ie, . ■J. - Goes,
+ïzendfykïri^ v
+Iri Ütredht drie ;
+Utrecht , Amersfoort, Wijk.
+In Vriesland vijf;
+&apos;ri K Leeuwarden , Sheek , •&quot; Harlingen , Dokkum , Heerenvee,
+In Overijssel drie;
+Zwolle , D&amp;ventcr , Kampen.
+Jn Groningen vier;
+Groningen , Winschoten, Appingadairi Middelstum,
+
+
+
+In Noord - Braband vier;
+&apos;s Hertogenboseh, Breda, Heusden , Eindhoven.
+jin in Drenthe drie j ;&gt;-j*j
+Assen, $*gm Mtppel,
+Koever den. ,
+Art. 51. jllfel|g§*£
+Ten aanzien der zuidelijke provinciën van het Koningrijk zullen in het vervolg de bepalingen gemaakl worden welke npodig mogten bevonden worden.
+Art. 52-
+De grensfcheidingen tusschen de onderscheidene clas-? sen&apos; en derzelver verdeeling in ringen, zullen nader be, paald Worden bij het ministerieel Departement voor de Zaken van den Hervormden en andere eerediensten, behalve dien der ruomsch Katholijken Bij de bepalingen te dien aanzien zal worden in het oog gehouden:
+a. Dat de bestaande afdeeling de grondslag dei nieuwe moet zijn \ en daar in alleen de noodzakelijke veranderingen gemaakt worden.
+i. Dat geene classe zich meer dep in «ene provincie
+zal kunnen uitstrekken.
+c. Dat zoo veel mogelijk eene meerdere gelijkheid worde daargesteld, tusschen de uitgestrektheid, getal van predikanten , en aantal gemeenten , behoorende tot de Classen yan dezelfde provincie.
+Dat
+
+
+
+d. Dat de ringen zoodanig naar plaatselijke omstandigheden zijn ingerigt, als meest geschikt is om de behoorlijke waarneming van den dienst, in vacerende gemeenten te verzekeren.
+Art, 53.
+Bij de invoering der nieuwe classikale verdeeling, zullen door de classikale moderatoren de noodige sehikkingen worden gepro oneerd, ten aanzien der bestaande weduwen-beurzen en andere fondsen.
+Art. 54.
+Op voorstel van het kerkbestuur der provincie welke zulks betreft, zullen in het vervolg in deze verdeeling der classen in ringen, en bepaling der classikale hoofdplaatsen door het Synode, veranderingen kunnen gemaakt worden , met toestemming van het hienroorgemelde ministerieel Departement,
+Ar*. 55»
+Het kerkelijk bestuur in elk classikaal ressort is opgedragen aan eene commissie van moderatoren, bestaande dit eenen prseses , eenen assessor , eenen scriba, en twee, drie of éter gecommitteerde predikanten, naar mate van de uitgebreidheid der clasfen of talrijkheid der leden , alsmede uit eenen ouderling of oud-ouderling, die na één jaar aftreedt.. ia «fc -
+Art. 56.
+Elk lid, van het provinciaal kerkbestuur fungeert als praeses bij de moderatoren van zijn classikaal ressort, en zijn secundus als assessor.
+rmji.f • . Art. 57. Wm
+De scriba wordt benoemd door Zijne Majestrit den Koning, uit de predikanten der classikale hoofdplaats,
+of
+
+
+
+«F derstelver nabuurschap voor den tijd van drie jaren j de eerste maal ónmiddelijk en vervolgens uit een zestal, door de classikale vergadering geformeerd, en door het provinciaal kerkbestuur tot een drietal verminderd. Hij blijft steeds weder verkiesbaar; bij zijne afwexendheid fungeert de jongste der gecommitteerden.
+Art. 3-3.
+De gecommitteerden Wórden almede door dén Koning benoemd uit de predikanten-, ouderlingen un .oud-ouderlingen van het classikaal ressort, de eerste avial ónmiddelijk en vervolgens uit gelijke nominatie als in het voorgaande artikel is vermeld. . ijtor »
+Van de gecommitteerden, indien derzelver getal vier is, treden twee. en andcrz:.ns een, jaarlijks, af, die echter steeds weder benoembaar blijven. De eëiSte aftreding zal plaats hebben den isten Janua&apos;rij 1818.
+Art. &apos;59.~&apos;
+De modefatoren houden hunne gewone vergaderingen in de classikale hoofdplaatsen , op den laatsten;-woensdag van de maanden- Januari], Maart, Mei, Juli}, September eti November. Zij kunnen echter hunne bijeenkomsten , bijzonder des winters, uitstellen, indien de werkzaamheden zulks toelaten. De prceses heeft het regt buitengewone vergaderingen te beschrijven. &apos;:
+Art. 60.
+De moderatoren Zorgen voor de Belangen der kerken in hun ressort, en houden toevoorzigt ovér de gemeenten , kerkenraden en predikanten daartoe behoorende. Zij corresponderen , zoo met dé provinciale kerkbesturen, als met de kerkenraden der onderscheidene gemeenten.
+Art. 6t.
+Zy houden bijzonder een wakend oog over de vacerende
+
+
+
+tende.gemeehren, en corresponderen deswegens met-&lt;f| pifgtois der ringen; zij zorgen dat de beroepingen der predikanten geregeld en ten spoedigste geschieden , dat de jberoepene ie er aren bevestigd, en de vertrekkende,. Van ..hunne b trekkingen b&apos;ebóorliik ontslagen worden..
+De verzoeken om handopeningen en approbatie moeten door ben wórden ingezonden aan Het ministerieel Departement voornoemd..
+Art. 62. . •
+De dassikaië moderatoren behartigen dé belangen van pjtem^a^&apos;-weduwen en Weezen ifi hun ressort.
+Art. 63.
+Jga beslissen de geschillen in &quot;óf tüssc^iWli&apos; de kerkenraden 3ér gemeente ontstaan , en doen&quot;uitspraak in casf Van appèl over alle zaken die ter eerster instantie &quot;bij dë&apos; plaatselijke kerkenraden zijn behandeld.
+Art. 64.
+Zij Zijn bevoegd tot het suspenderen van predikanten,candidaten en kerkenraads -leden.
+Art. 65.
+Op den ïaatsten woensdag rn.de.maandrjunij wordt in de hoofdplaats der classis, eene classikale vergadering gehouden, bestaande uit alle de predikanten van het tessort, en zoodanig getal ouderlingen, of oud-ouder-, lingèjf als thans gebruikelijk is, of in het vervolg bjj&apos; huishoudelijke reglementen megt worden bepaald1.
+Art. 66.
+De praeses, assessor en scriba van classikale modejatoren, .fungeren ook als Zóódanig in deze vergadering.
+HfH \ Art. 67.&apos;
+
+
+
+Art. 9fk
+De handelingen der classikale vergaderingen zullen zich bepalen : . &apos;
+1°. Tot het formeren der nominatien voor de keuze van een scriba voor de classikale moderatoren (*Tt&apos; 57) en van gecommitteerden tot het classikaal bestuur (art. 58).
+z°. Tot het afhooren en sluiten der rekeningen van de classikale weduwenbeurs en andere fondsen , alsmede tot het benoemen valn quaestors , en voortsdaaromtrent te besluiten , zoo als geoordeeld wordt te behooren. S
+VIJFDE AFDEELING.
+Over dt IVaalsche, Presbyteriaanse/ie Engel-, schet en Schotsche Kerken.
+Art. 68.
+De waalsche kerken behouden de vrijheid om zoodanige afzonderlijke verbindtenissen en betrekkingen met elkander te bewaren , als door derzelver financiële belangen, en het verschil van taal gevorderd worden, zonder&apos;echter daar door op te houden van onder het algemeen kerkbestuur begrepen te zijn.
+Art. 69.
+TerTJehartiging dezer afzonderlijke belangen, zal er eene commissie bestaan van zes leden, zijnde vijf predikanten en een ouderling der waalsche kerken, welke den titel zullen hebben van Gecommitteerden tot de&apos;huishoudelijke zaken der waalsche kerken in Nederland.
+Art 70*
+
+
+
+Art. 70.
+De ge committeerden worden door den Koning benoem du
+de eerste reize onmiddelijk, en vervolgens uit een drietal door de commissie geformeerd.
+Art. 71.
+Elk jaar, te beginnen raef den ï Januarij*8i8, zal een der gecommitteerde predikanten aftreden, blijvende de aftredende steeds weder verkiesbaar. De onderling zal na •en jaar zitting aftreden.
+Art. 7*.
+Aan deze gecommitteerden wordt aanbevolen ket op. pertoezigt over de financiële instellingen der gezamenlijke waalsche kerken, mitsgaders het afnemen van examina van hen, die zich aan derzelver dienst totwijden , ten gevolge der verordeningen lijer boven bij art. 14 vermeld.
+Art. 73.
+Dezelve commissie is wijders met betrekking tot de waalsche kerken belast met de functieugan de provinciale kerkbesturen en classikale moderatprefl, opgedragen „ en een. lid uit dezelve woont het Synode bij; zullende voortaan geen afzonderlijk Synode der waalsche kerken, jneer-gehouden worden.
+Art. 74.
+De waalsche kerken hebben het regt, om eénmaai &apos;siaars eene bijeenkomst te houden dver derzelver huif* houdeliike belangen, vervangende voor haar zoo veel zulks mort te pas komen , de classikale vergaderingen , de eerste &quot;bijeenkomst zal te &apos;s Gravenhage plaats hebben, en alsdan dc beurtwisseling ten deze nader worden bep^ld, • Artf ?5ï
+
+
+
+Art. 75.
+De waalsche predikanten, blijven leden der ringsvergaderingcn De commissie houdt hare zittingen steeds ju &apos;s Gravenhage.
+Art. 76&quot;.
+De presbyteriaansche Engelsche en Schotsche kerken worden in de classen, rot welke de nederduitsche hervormde gemeente, in die^ stad, in welke zij gevestigd is,&apos; behoort, ingelijfd, in zoo verre .dit nog geen plaats heeft.
+Art&apos;. 77.
+Zoo ten aanzien van het hooger als van het kerkenraadsbestuur wordt in het oog gehouden, dat de kerken, in het vorig artikel vermeld, de bijzondere huishoudelijke inrigtingen en regien behouden, welke aan dezelve afzonderlijk en privativelijk behooren.
+ZESDE AFDEELING.
+Van de ringen en derzelver bijeenkomsten.
+Art. 78.
+Elke classis wordt verdeeld in ringen.
+Art. 79.
+De ringen moeten zorgen voor de vervulling van den dienst in de vacante gemeenten volgens schikkingen daar- f ïpe door classikale moderatoren gemaakt.
+Art. 8q.
+De predikanten s tot denzelfdcn ring behoorende, worden
+\ ra»&apos; \
+
+
+
+den opgewekt om bepaalde zamenkomstcn te houden niet ter uitoefening van eenig kerkelijk bestuur, maar&apos; &apos; ter onderlinge opscherping en versterking van den bandder broederlijke liefde.
+Art. 8t.
+rfBjj: de zamenstelling jvan-zulke bijeenkomsten, Idezea z§ bij meerderheid eenen pretor en scriba , en vergaderen voor,ts zoo, dikwijls als zij goedvinden.
+Art. 82.
+Hunne werkzaamheden bestaan in de overweging en behandeling van onderwerpen den Godsdienst, en den biberdes christendomst de&apos; bevordering-van bijbelkennis \ en de waarneming van hunne bedieningen /betreffende.
+Art. 83.
+Zij houden aanteekening van. hunne 1 Werkzaamheden en geven van dezelve jaarlijks een verslag aan classikale moderatoren, zijnde-zij bevoegd om daarbij, tevens voorstellen int zenden , de classikale moderatoren brengen dit verslag, zooveel noodig, met bijgevoegde consideratien , ter kennis van het provinciaal kerkbestuur, hetwelk daarvan een algemeen verslag opmaakt, en &gt;aan her, ministerieel Departement voor de zaken van den Hervorm, den en andere eerediensten, behalve dien der rooms ch Katholijken inzendt.
+ZE-
+
+
+
+ZEVENDE AFDEELING. Óver het kerkelijk bestuur in de gemecrtteföv Art. 84.
+In alle gemeenten, waar de stof daartoe niet geheel ontbreekt, zal een afzonderlijke kerkenraad zijn. &quot;
+Art. 85.
+Dezflve bestaat uit den predikant of de predikanten der plaatsen, en uit ouderlingen&quot;, gekozen uit de achtingwaardigste , kundigste en voornaamste leden der gemeente. De pligten van de leeraren,. de ouderlingen , de diakenen en: de betrekking van diakenen tot dea kerkenraad , worden door het Synode bij het reglement ep de kerkenraden omschreven en bepaald.
+Art. 86.
+Gemeenten , waar, door gebrek aan stof, geene kerkenraden bestaan, zijn geplaatst onder het onmiddelijk opzigt van classikale moderatoren met den predikant.
+Art. 87. ;|£ ; &apos; &apos;, &apos;
+Aan den kerkenraad behoort de zorg voor het geen den openbaren Godsdienst, het christelijk onderwijs en het opzigt over de leden van de gemeente betreft.
+Art. SS.
+De censure ow de leden der gemeente om gegronde
+■redenen, en volgens de bepalingen van het reglementop de manier van kerkelijke zaken te behandelen, en over het kerkelijk opzigt en tucht, hoodig zijnde, geschiedt ter eerster instantie door den kerkenraad, zijnde dezelve censure, voor zoo veel predikanten, kerkenraad*
+
+
+
+raads-Ieden en candidaten betreft, onverminderd de bè« palin? in art. 46 , van dit reglement voorkomende, en achtervolïens de voorschriften van het voorsz reglement óp de manier van kerkelijke zaken te behandelen, ert over het kerkelijk opzigt en tucht, aan de classikale moderatoren opgedragen.
+/
+Art. 89.
+Aan diakenen blijft de zorg voor de armen der ge» meente, naar plaatselijk gebruik, aanbevolen..
+Art. 90..
+In de administratie der kerk , pastorie , custorie en andere gemeenten-fondsen,, en de betrekkingen tusfchen derzelver bestuurders en de kerkenradën, wordt door de bepalingen van dit reglement geene veranderingen gemaakt.
+Art. gï.
+De classikale moderatoren zijn verpligt om van alle . misbruiken, die in de administratie;der in het voorgaande artikel genoemde fondsen bestaan, of er door hen verder in ontdekt mogten worden, dadelijk kennis te. geven aan het provinciaal kerkbestuur^ dat daarvan met qeszelfs consideratien berigt moet geven aan het ministe. nieei Departement voor de zaken der Hervormde- en andere&apos;eerediensten, behalve dien der roomsch-Katholijken , teneinde redres te bekomen.
+Art. 91.
+Het hiervoren gemeld ministerieel Departement zal,&apos; lia&apos; ingenomen te hebben de gedachten van de provincialè kerkbesturen, en na voorafgaande raadpleging met de Staten der provincie welke zuiks betreft, over de onderwerpen in de voorgaande artikelen vermeld , denoödigé voordragten doen aan Zijne Majesteit den Koning.
+Atr. 9i;
+
+
+
+■ Art. 93.1 WS
+Dé huishoudelijke belangen der gemeenten , zullen voor het overige, overeenkomstig de algemeene verordeningen, door plaatselijke reglementen, onder &apos;s Koning»&apos; goedkeuring, kunnen worden geregeld.
+Aldus gearresteerd bij Koninklijk besluit van den 7 Janua» ri 1816, n&lt;&gt;. 1.
+Mij bekend,
+De Secretaris van Staat, (gtt eekend) A. R, F a l c k.
+Accordeert met deszelfs orgineel, De Griffier ter Staats - Secretarie, (geteekend) L. H. Elia s Schovel /l. c: Voor overeenkomftig affchrift,
+De Secretaris en adviseur bij het Departement voof de Zaken der Hervormde Kerk enz.
+J A N S SE N.
+
+
+
+
+

@@ -1,0 +1,81 @@
+{
+ "item_id": "i18172b62a0f4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The first paragraph reproduces pahc.witness.our-own-failures faithfully, but 'the one documented case' strengthens the record's 'clearest case', and 'intervened' sits awkwardly with the located chapter I, where Rome writes of 'the points respecting which you consulted us'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The enslaved ministrae, tortured by a Roman governor, are placed inside an answer about how the community failed people, which implies a failure the honest_limit record does not describe."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It mostly keeps within the records, but it ends by reducing the world's whole record to 'one letter... and silence from everyone else', which goes further than the records claim."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives one case and an account of what is missing, but says little about how the community actually responded, for example what Rome's letter asked Corinth to do."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Rome's view clearly marked as one side's account and does not speak for Corinth or the removed presbyters."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is sincere but leans on repeated disclaimers ('We will not claim', 'We have to say plainly', 'the honest answer is')."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states uncertainty plainly but slightly overstates the silence, collapsing everything into one letter and nothing else."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member owning the community's partial record."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second paragraph repeats the first paragraph's point about missing voices at some length."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Presbyters' is used without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "That is the one documented case where something broke badly enough that another church intervened.",
+   "source_words": "Here is the clearest case of real conflict we have.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.our-own-failures text calls it the 'clearest' case, not the only documented one. Also, the located 1 Clement ch. I (anf01 lines 514-553) reads 'we have been somewhat tardy in turning our attention to the points respecting which you consulted us', and the editor notes 'the Corinthians asked this of their brethren'. 'Intervened' from outside is therefore not what this edition of the cited source shows (the Greek rendering is debated)."
+  },
+  {
+   "answer_words": "The enslaved women tortured for what we believed left no words of their own.",
+   "source_words": "when a Roman governor wanted to know what we did, it was those two he had tortured for answers",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.enslaved-voices statement. The women were tortured by Pliny to get information about Christian practice. Listing them in an answer about 'when a community failed someone' suggests the community failed them, which no record says. 'For what we believed' also shifts Pliny's aim, which was to learn what Christians did."
+  },
+  {
+   "answer_words": "the honest answer is: we have one letter from the side that intervened, and silence from everyone else.",
+   "source_words": "So we can tell you this dispute happened, and that one side's account is what survived.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Overstated absence. pahc.witness.our-own-failures limits only the Corinthian dispute to one side's account. Turning that into the world's whole answer on failure ('silence from everyone else') goes further than the record claims."
+  },
+  {
+   "answer_words": "A church in Corinth removed some of its own presbyters from office.",
+   "source_words": "Presbyteros and diakonos were our own words for the elder and the deacon.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Accessibility: 'presbyters' is not glossed as elders. pahc.witness.what-we-never-settled supplies the gloss, but the answer does not."
+  }
+ ]
+}

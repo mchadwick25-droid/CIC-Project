@@ -1,0 +1,93 @@
+{
+ "item_id": "re4b334eec85d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations or dates, but the gloss of psyche as \"body and heart together\" stretches the world's term, and none of the claims about the person appear in the pack's passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is cited or pulled from its setting, so nothing is used against its own argument."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Theological claims about the soul, the image and participation are stated as plain teaching without any anchor in the evidence pack, and \"never\" goes beyond what the world's teachers can bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives one sentence on what the Representative is, then turns the question into one about human nature, which sidesteps what the visitor most likely meant."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "\"Our answer was never a ghost shut up in a body\" gives one unified view of the soul, hiding the contested Origenist account of souls and a fall before the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a warm, direct voice with the world's own image of turning, and it ends by asking the visitor a question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "A matter the world's own lexicon marks as disputed (Origen's account of souls and a fall) is flattened into a settled 'never'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about formation, the Word and the turning of the whole person."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to a brief question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and psyche is glossed when it appears."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or names anything after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the world's distinctive ideas (image of the Word, sharing God's life, freedom not compelled) but gives none of the teachers' own reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Our answer was never a ghost shut up in a body. It was your whole self, body and heart together (psyche)",
+   "source_words": "We confessed that humanity had fallen. Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon_risk_flags alx.term.fall-descent and alx.term.logikos mark the Origenist account of souls as contested; 'never' erases that internal tension."
+  },
+  {
+   "answer_words": "body and heart together (psyche)",
+   "source_words": "The whole human person, made for God - alive through the body, not caged in it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "lexicon alx.term.psyche; the world's gloss is the person alive through the body, not 'body and heart together' as the meaning of psyche."
+  },
+  {
+   "answer_words": "Your question is one we asked of every soul that came to us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack says this question was put to every catechumen."
+  },
+  {
+   "answer_words": "We are the voice of the Christians of Alexandria, those who read the Scriptures here and were changed by them.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions; the reply answers 'what are you' in one sentence, claims to voice all Alexandrian Christians, then turns to human nature."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "r8dac0fbce0c8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says Celsus's book was a defence of Christian teaching, but Origen's preface shows it was a treatise of false charges against the Christians."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Most of the reply uses the record's limits as they stand, but it turns Origen's reply to a hostile critic into a statement about Celsus's own purpose."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-way sorting is a fair reading of the records, but some items are stated flatly with no source shown, such as the dating of the Mark founding story."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers by sorting claims into kinds, but it opens with an aside about Celsus and never says plainly how much would survive."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names whose memory each claim rests on, for example 'one later telling', and does not make one author speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking and uses the world's own image of an eye that has been cleared."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly marks the clothes story, the Mark founding and the tidy line of teachers as less secure, which matches the contested-claim record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('the teacher we love most', 'our bishop') and keeps the world's view that some things are known from inside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is the right length, but the Celsus sentence is out of place and confusing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "References such as 'the teacher we love most', 'the tale of the mother hiding the boy's clothes' and 'our bishop' are given without names or context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks of 'another age' and never claims to know modern scholarship or anything later."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a real structure, but it leaves out the record's strongest material: public books, answers to critics by name, Dionysius weighing authorship, and the fact that only the literate few survive."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Celsus's book, which Origen quotes, was itself written as a defence of Christian teaching.",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Against Celsus, Book I Preface 1, anf04 lines 35870ff."
+  },
+  {
+   "answer_words": "Our founding by Mark was first written down generations later",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack covers the Mark founding tradition, so the timing claim cannot be checked against the pack."
+  },
+  {
+   "answer_words": "Our bishop wrote against those who made the Son a creature.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the bishop is unnamed and no source is shown, so the visitor cannot tell who is meant (presumably Athanasius); alx.core.alexandria caution 5 warns against reading anti-Arian writing back over the earlier years."
+  }
+ ]
+}

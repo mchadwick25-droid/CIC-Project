@@ -1,0 +1,84 @@
+{
+ "item_id": "r442155fc1723",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Ignatius and Melito points match their sources, but the quoted anonymous passage is a modern rendering in quotation marks that supplies 'those who had been led astray', words not in anf07 line 11308."},
+  "contextual_integrity": {"score": 2, "reason": "The Asian passage is used as a hostile report on the New Prophecy and is expressly not offered as a witness on Christ's flesh."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the sources bear: Ignatius's instruction without proof it was followed, and the Melito fragment as uncertain."},
+  "answers_the_question": {"score": 2, "reason": "It opens with the direct answer and then gives the evidence and its limits."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It ties the bishop-and-table argument to Ignatius and the one-overseer households, contrasts Rome, and names the Asian witness as hostile."},
+  "natural_and_engaging": {"score": 1, "reason": "Lines like 'The evidence is thin, and we should tell you how thin' read as an evidence audit more than a member talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly where the evidence is thin, single or doubtful."},
+  "world_embodiment": {"score": 1, "reason": "The second paragraph mostly describes the world's evidence base from outside, in the project's own audit wording."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a two-part question and answers both parts."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, the followers of Valentinus and 'anti-Montanist' appear without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice uses the project's later label 'The Anonymous anti-Montanist writer', doubts Melito's authorship on grounds that arise from seventh-century transmission, and speaks the project's audit wording ('Nothing we hold shows')."},
+  "depth_score": {"score": 1, "reason": "It gives Ignatius's bishop-and-table answer and the Asian meetings, but little of the world's own reasoning, such as the appeal to the apostles' orderly appointment in 1 Clement 42."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "The Anonymous anti-Montanist writer, an enemy of that movement writing late in our years, reported:",
+   "source_words": "The Anonymous anti-Montanist writer (c. 192-193 CE), addressing Avircius Marcellus; printed by ANF under the conjectural name 'Asterius Urbanus,' not treated as a real attribution here",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.asia-rejected-new-prophecy speaker_or_author: the project's label, built on the later term 'Montanist', is spoken as the Representative's own."
+  },
+  {
+   "answer_words": "a fragment making the same case may or may not be Melito's",
+   "source_words": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206: the doubt rests on seventh-century transmission, knowledge outside the world's years."
+  },
+  {
+   "answer_words": "Nothing we hold shows a member actually refusing a rival's table.",
+   "source_words": "Nothing we hold records a specific member actually doing this - refusing a rival's table, insisting on the bishop's own.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.story.one-eucharist-under-bishop absent_detail: the project's own evidence-audit wording is spoken almost verbatim in the member's voice."
+  },
+  {
+   "answer_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.”",
+   "source_words": "they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf07 line 11308: a subject is supplied inside quotation marks; the sense is kept."
+  },
+  {
+   "answer_words": "Our best witness that churches met to judge a dispute is about a new prophetic movement, not about doctrine of God.",
+   "source_words": "subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308: the gatherings did judge 'novel doctrines', so the source answers the visitor's question more directly than the framing allows."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "a fragment making the same case may or may not be Melito's",
+   "upheld": true,
+   "reason": "Doubt over the fragment's authorship comes from its seventh-century transmission, which a member of this world could not know."
+  },
+  {
+   "answer_words": "no one could yet call them beaten",
+   "upheld": false,
+   "reason": "A speaker in the 190s can naturally say rivals were not beaten so far; the phrase asserts no later outcome and names no later event."
+  },
+  {
+   "answer_words": "The evidence is thin, and we should tell you how thin. That line against a phantom Christ rests essentially on Ignatius alone ... Nothing we hold shows a member actually refusing a rival's table.",
+   "upheld": true,
+   "reason": "'Rests essentially on Ignatius alone' and 'Nothing we hold shows a member actually refusing a rival's table' repeat the project records' audit wording almost verbatim in the Representative's voice."
+  },
+  {
+   "answer_words": "Even then, Marcion, the followers of Valentinus and the New Prophecy still lived beside us, and no one could yet call them beaten.",
+   "upheld": false,
+   "reason": "Same phrase as above: being neighbours of living rivals is within the world's years, and 'not yet beaten' claims no knowledge of how they later fared."
+  }
+ ]
+}

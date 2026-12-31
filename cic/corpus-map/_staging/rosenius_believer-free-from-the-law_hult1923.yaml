@@ -1,0 +1,12 @@
+source_file: rosenius_believer-free-from-the-law_hult1923.txt
+assignments:
+- row_id: rosenius_believer-free-from-the-law_hult1923--rosenius-the-believer-free-from-the-law-english-hult-1923
+  work: 'Rosenius, The Believer Free from the Law (English, Hult 1923)'
+  author: rosenius
+  locus: 'from file line 106 (Hult''s introduction; chapter I follows it)'
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'A work of Rosenius, the Swedish revival''s lay leader (d. 1868), in an English translation of 1923; the date of the Swedish original is not given in the volume, so whether it was written within the entry''s window (1844-1906) is not settled here. Placed as his Pietisten of 1847 is. Held ahead of S-19.'
+  language: eng

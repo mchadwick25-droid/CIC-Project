@@ -1,0 +1,105 @@
+{
+ "item_id": "idc457e95adad",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The book, its subject and its Latin-only state match alx.limit.marriage, but 'said the body itself was evil' sharpens the record's 'despised', and 'has come down in a form we cannot quote' gives the wrong cause for the gap."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "On the disagreement I side with the first reader: the editor's note says Book III's opponents were 'despising the ordinances of the Creator', so calling it a defence of marriage against those who despised the body fits its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It keeps to the record's 'heart' and refuses to invent a ceremony, but adds small glosses ('not only a legal arrangement', 'tested and lived out') that the records do not give."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both halves directly: what marriage was held to be, and that the rite is not recorded."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Clement's defence is made the whole community's 'high view', and the ascetic preference running beside it is not mentioned."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "On the disagreement I side with the first reader: the closing line is good, but the 'honored, not despised, formation' formula comes twice and half the answer is a statement of limits."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "On the disagreement I side with the first reader: it is plain that the rite is unknown, but it gives the gap as a loss in transmission when it is an editor's choice and a copyright limit, so the limit is slightly overstated."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "On the disagreement I side with the first reader: it speaks as a member, but the talk of tongues, quoting and 'our record' is a project limitation voiced from outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question, with the answer in the first sentence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "On the disagreement I side with the first reader: 'Stromateis' is placed as Clement's book, but 'presbyter' is used without a gloss."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Marriage was honored among us, the body was not despised, and the home was held as a place of formation. We had a high view",
+   "source_words": "In the former Book, Clement has shown, not without a decided leaning to chaste celibacy, that marriage is a holy estate, and consistent with the perfect man in Christ.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Stromata III, editor's head-note (lines 35134-37492). Clement is the only witness, and he is made to speak for 'us', with the celibacy-leaning strand left out. Both readers flagged it at tier 2, and that is upheld. The 'leaning' is the ANF editor's own judgment, not Clement's words. The reading note shares the generalisation: alx.limit.marriage's statement voices Clement's 'heart' as 'among us'."
+  },
+  {
+   "answer_words": "We had a high view: marriage was lasting, honorable, a bond where souls are formed, not only a legal arrangement.",
+   "source_words": "What we held about marriage itself was high: lasting, honorable, a place where souls are formed.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.demo.marriage-ending representative text. No cited record contrasts marriage with a legal arrangement, so the phrase is an added gloss. The second reader's tier 3 is upheld."
+  },
+  {
+   "answer_words": "What we can tell you is what marriage was held to be: a lifelong bond, a place where the soul's formation was tested and lived out, never something despised.",
+   "source_words": "We can tell you the heart of it: marriage was honored, the body was not despised, and the home was a place of formation.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.marriage statement and its not_for 'stating Clement's views on sexuality beyond the stated heart'. 'Lifelong' is close to the record's 'lasting', but 'tested and lived out' is the answer's own elaboration."
+  },
+  {
+   "answer_words": "there were teachers in our day who said the body itself was evil, and marriage with it. Clement said no.",
+   "source_words": "Clement wrote a whole book defending marriage against those who despised it",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.marriage statement; anf02 lines 35134ff. ('despising the ordinances of the Creator'). The second reader's tier 2 is lowered to tier 3. The editor's note confirms opponents who despised the Creator's order, so the point stands. Only the sharpening of 'despised' into 'said ... was evil' goes past the record, and it describes the opponents, not Clement's views on sexuality."
+  },
+  {
+   "answer_words": "The fullest treatment we have of it cannot be given to you in your tongue, because it has come down in a form we cannot quote.",
+   "source_words": "After much consideration, the Editors have deemed it best to give the whole of this book in Latin.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the cause of the gap is misdescribed. anf02 lines 35134ff.; alx.limit.marriage why_sources_cannot_answer ('ANF left it in Latin; the modern translations are in copyright'). The book survives, and English versions exist, but none is public domain. The wording comes from the reading note alx.demo.marriage-ending ('That book has come down in a form we cannot quote'), which carries the same misdescription. The first reader's tier 3 is upheld."
+  },
+  {
+   "answer_words": "whether a bishop or a presbyter presided - our record does not show us that in detail",
+   "source_words": "The detail we must leave in the sources.",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.limit.marriage statement. No cited record raises clergy presiding at a marriage, and 'in detail' implies the record shows some of it. Because it is framed as an unknown, the harm is small. The second reader's tier 3 is upheld."
+  },
+  {
+   "answer_words": "a bishop or a presbyter",
+   "source_words": "The Stromata, or Miscellanies",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. 'Presbyter' has no gloss. The first reader also listed 'Stromateis', but that part is not upheld: the answer introduces it as 'a whole book' of Clement's, so its sense is given."
+  }
+ ]
+}

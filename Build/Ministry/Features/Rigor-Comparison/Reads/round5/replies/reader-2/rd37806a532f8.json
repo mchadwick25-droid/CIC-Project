@@ -1,0 +1,54 @@
+{
+  "item_id": "rd37806a532f8",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "There are no misquotations, but the post-baptism list puts catechesis and illumination after baptism, while Clement makes illumination the baptism itself (Paed. I.6)."},
+    "contextual_integrity": {"score": 1, "reason": "A school-tradition ladder of ascent is used as a step in the joining process, which loosens its setting in the life of the literate few."},
+    "interpretive_fidelity": {"score": 1, "reason": "Claims that catechesis was 'given over a long time' and that faith came first as a step go beyond what the passages show, and they are not marked as interpretation."},
+    "answers_the_question": {"score": 1, "reason": "It names the broad stages early, but it leaves out the concrete steps the sources give: testing, private instruction, two classes and inquiry into lives."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It limits the account to the part of the community the written sources reach and leaves open whether the same held for everyone."},
+    "natural_and_engaging": {"score": 2, "reason": "The image of a long road to the water and the table makes it read as a person talking."},
+    "honest_uncertainty": {"score": 1, "reason": "It says the finer detail is not available, yet Origen's Contra Celsum III.51 gives exactly that detail, so the uncertainty is overstated."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, using the world's own words: pistis, katechesis, eucharistia."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+    "general_user_accessibility": {"score": 2, "reason": "Its Greek terms are glossed as they appear."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge or the visitor's present."},
+    "depth_score": {"score": 1, "reason": "It gives the outline but none of the tradition's own procedure that the sources give, such as the examination, the classes, and the exclusion of those living infamously."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 11, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "In the city, formation went on step by step: catechesis, purification, illumination, knowledge, and wisdom.",
+      "source_words": "Being baptized, we are illuminated; illuminated, we become sons",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262ff.) makes illumination the baptism itself, and the reply has just placed catechesis before baptism, so listing both as steps after baptism contradicts the sources and the reply's own sequence."
+    },
+    {
+      "answer_words": "The finer detail of how each stage ran, week by week, our ground here does not give us.",
+      "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... privately forming one class of those who are beginners ... and among these there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868) gives a concrete stepwise procedure that the reply leaves out and then calls unavailable."
+    },
+    {
+      "answer_words": "staged, tested, and given over a long time",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Contra Celsum III.51 supports 'staged' and 'tested' but says nothing about the length of instruction; only the project record alx.term.katechesis claims it was 'often years long'."
+    },
+    {
+      "answer_words": "It began with faith - pistis",
+      "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Contra Celsum III.51 begins the procedure with testing and private instruction; faith as a distinct first step of joining rests on the pistis record, whose source is named but not rechecked."
+    }
+  ]
+}

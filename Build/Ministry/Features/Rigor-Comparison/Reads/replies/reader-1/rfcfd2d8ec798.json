@@ -1,0 +1,109 @@
+{
+ "item_id": "rfcfd2d8ec798",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood details (Abgar, the western wall, 'the temple of the church of the Christians') match the chronicle as known, but 'The king's own scribes, not of us' says the scribes were not Christians, which nothing establishes."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A single line in a civic flood report is stretched into evidence of a church 'standing in the city like any other', a little beyond how the entry works."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our record keeps the opposite' and 'like any other' overreach from one disputed line and the covenant's town life, though the doubt about the line is mentioned."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'For us, no' at once and then gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks 'for us' and separates the Persian side's persecution from Edessa, without claiming to speak for Christians elsewhere."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a person talking, with concrete images and a question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags that the church line may not be original, but it states the scribes' non-Christian status and the bishops' conduct more firmly than any source in the pack can carry."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within ('our vowed ones', 'our bishops')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Brief and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative cites 'the Chronicle of Edessa', a compilation from long after his years, as his city's record, and points to 'Some who study these things' who question the line, a later scholarly dispute."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a correct outline of open church life but little of the world's own reasoning about witness or persecution."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "The earliest line our city's record gives about a church comes from the Chronicle of Edessa.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The Chronicle of Edessa is a compilation made long after the world's c.200-410 horizon; the voice cites it by name as a work it knows. No passage in this pack supports it."
+  },
+  {
+   "answer_words": "Some who study these things question whether it belongs to the first writing.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The doubt about the church line is a modern scholarly dispute; voicing it as known reports later scholarship from inside the Representative's speech."
+  },
+  {
+   "answer_words": "The king's own scribes, not of us, set that line down.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack; the chronicle names the scribes (Mar Yahab Bar Shemesh, Kajuma Bar Magartat) but says nothing of their religion, so 'not of us' asserts what no source shows."
+  },
+  {
+   "answer_words": "As it stands, it shows a house of the church the court knew of, standing in the city like any other.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The flood entry names only 'the temple of the church of the Christians' among the losses; 'like any other' and the inference of open public standing go beyond that single line."
+  },
+  {
+   "answer_words": "When the king's hand fell on us on the Persian side, our bishops were found at their posts, not in hiding.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack speaks to the bishops' conduct under Shapur II; it is stated as a general fact about all the bishops without support."
+  },
+  {
+   "answer_words": "Our record keeps the opposite of a people hiding under the ground.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack holds no evidence either way; 'the opposite' claims more positive support than one disputed chronicle line and the covenant's town life provide."
+  }
+ ]
+}

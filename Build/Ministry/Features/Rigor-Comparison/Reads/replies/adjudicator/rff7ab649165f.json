@@ -1,0 +1,97 @@
+{
+ "item_id": "rff7ab649165f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The checkable facts (homoousios as 'of one substance with the Father', Arius's Son as the highest thing God made, Dionysius's three days with village presbyters and teachers) match the creed wording and Eusebius HE VII.24."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Arsinoe conference is used as Dionysius frames it, as patient public argument, and Nicaea's definition for what it confesses."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "'Relief and burden at once' and the move from teachers to bishops to council are given as the world's own reflection, not as source statements."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that Chalcedon lies outside its knowledge, then turns usefully to the council it did know."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps both faces of deciding, persuasion at Arsinoe and imperially backed ruling at Nicaea, and frames Arsinoe as a preferred picture, not the rule."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's images of the drawn line and brothers arguing over the confession of the Word."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It declines plainly to speak for a council it does not know, without hedging what it does know."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "'Our voice reaches to about the year 400' describes the world from outside as a bounded construct before it speaks from within."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and well sized for a question it can only partly answer."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Homoousios is glossed at once and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It frames itself in the project's own words ('Our voice reaches to about the year 400') and then treats Chalcedon as a known 'later council' that drew a 'line'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The Nicaea and Arsinoe material is correct but only an outline of the tradition's own reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "How a later council's line was received is a question for those who lived after us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Having said no council by that name stands in its knowledge, the voice still calls it 'a later council' with a doctrinal 'line', which assumes knowledge of its date and character from after the world's years; no pack source places Chalcedon."
+  },
+  {
+   "answer_words": "Our voice reaches to about the year 400, and no council by that name stands in our record.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project framing (alx.core.alexandria horizon 'c. 150-400 CE') voiced by the Representative: a member does not speak of 'our voice' reaching to a date or of 'our record'."
+  },
+  {
+   "answer_words": "under an emperor who called them and backed the ruling with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.dw.councils states this; no pack passage shows it, though it is not false."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "How a later council's line was received is a question for those who lived after us.",
+   "upheld": true,
+   "reason": "Both readers flag it: calling Chalcedon 'a later council' that drew a 'line' claims knowledge from after the world's years that the voice has just disclaimed."
+  },
+  {
+   "answer_words": "Our voice reaches to about the year 400, and no council by that name stands in our record.",
+   "upheld": true,
+   "reason": "'Our voice reaches to about the year 400' is the project's horizon framing, not a member's speech, which the rubric counts as a breach of measure 11."
+  }
+ ]
+}

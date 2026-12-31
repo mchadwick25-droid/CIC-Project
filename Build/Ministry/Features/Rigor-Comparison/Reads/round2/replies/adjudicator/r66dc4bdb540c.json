@@ -1,0 +1,115 @@
+{
+ "item_id": "r66dc4bdb540c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misstated, but 'the great fast gathered everyone' runs against Timothy's answers excusing new mothers and the sick from the Paschal fast, and his dismissal of non-communicants from the oblation."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled from its setting; prayer at set times has support in Clement's own notice that some assign the third, sixth and ninth hours."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Daily Scripture for all, and the weekly table and fast as gathering everyone, are stated as general fact where the sources are literate and do not reach the whole community."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a few features of the day, then steps back with 'The hour-by-hour round of such a house is not where our life dwelt' instead of describing one."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Practices attested for the literate stratum are given as everyone's, against the world's own caution on stratum bias."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with a concrete picture of the mixed household and of the master tested by how he treats his slave."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that the slave's and the daughter's days are lost, but it overstates how universal daily Scripture and the gatherings were."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's conviction that the household tests what a person professes."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short but turns away from the concrete day the visitor asked about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'the weekly table' and 'the great fast' are clear enough in context for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words reaches past the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the household outline but none of Clement's own daily-life teaching in the Instructor, such as plain eating or praising while farming and sailing, which the record names as its strength."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The weekly table and the great fast gathered everyone.",
+   "source_words": "the deacon, after the kiss, makes a proclamation, “Let all that are not Communicants walk off;” ... Question VIII. Ought a woman in child-bed to keep the Paschal fast? Answer . No. ... Question X. Is a sick man obliged to keep the Paschal fast? Answer . No.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Timothy of Alexandria, Canonical Answers IX, VIII, X (npnf214 lines 44111-44129): non-communicants are sent out before the oblation and new mothers and the sick are excused from the fast."
+  },
+  {
+   "answer_words": "The same Scriptures were taken up daily, never used up.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria cautions (1) and thinness (everyday believers who could not read); no pack passage shows daily Scripture across the whole community."
+  },
+  {
+   "answer_words": "That mixed house formed most of us.",
+   "source_words": "How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.oikos senses.translational; the same record's informational sense makes the household where most were formed, so this is a mild overstatement rather than a misleading one."
+  },
+  {
+   "answer_words": "The hour-by-hour round of such a house is not where our life dwelt.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness: the record is 'strong on teaching for daily life in the city, through the Paedagogus, books II and III'; the line also sits awkwardly with the reply's own 'Most of it was lived in the household'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The weekly table and the great fast gathered everyone.",
+   "upheld": true,
+   "reason": "Both readers logged it; Timothy's answers (npnf214 44111-44129) exclude non-communicants from the oblation and excuse new mothers and the sick from the fast, so 'everyone' overstates."
+  },
+  {
+   "answer_words": "That mixed house formed most of us.",
+   "upheld": false,
+   "reason": "Downgraded to tier 3: the world's own oikos record holds the household as where most believers were formed, and Clement's Instructor addresses households directly; only the reach to non-readers is unattested, a mild overstatement."
+  },
+  {
+   "answer_words": "The day was held by prayer at set times, and by Scripture returned to again and again.",
+   "upheld": false,
+   "reason": "Clement's Stromateis VII.7 notes that some assign definite hours for prayer (the third, sixth and ninth; anf02 around line 50850), so set times are attested; the stratum overreach on daily Scripture is upheld separately under the second reader's 'taken up daily' entry."
+  },
+  {
+   "answer_words": "The same Scriptures were taken up daily, never used up.",
+   "upheld": true,
+   "reason": "Nothing in the pack shows daily Scripture for the whole community, and the world core cautions that every source is literate and holds for that group only."
+  }
+ ]
+}

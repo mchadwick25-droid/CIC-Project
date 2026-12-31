@@ -1,0 +1,78 @@
+{
+ "item_id": "rf17854a979f1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but 'our own sources tell it as the church's own act' makes a claim about the sources that no passage in the pack shows."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's answers to the followers of Basilides and Valentinus are used as the boundary with the Gnostic schools, which is their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Framing post-Nicene exile as the church's own act, beside a companion record that the empire exiled Athanasius, is interpretation stated without being marked."},
+  "answers_the_question": {"score": 2, "reason": "It declines the visitor's wording in the first sentence and explains plainly what the world did claim instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It separates the catholic claim to wholeness from a party name and shows the world's own tensions, Origen and Demetrius and post-Nicene coercion."},
+  "natural_and_engaging": {"score": 2, "reason": "It is firm and thoughtful under a pushy demand, without turning defensive."},
+  "honest_uncertainty": {"score": 2, "reason": "It neither claims a church that was always right nor hedges away the real boundary it drew."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the catholic communion, through its baptism, bread, scriptures and rule of faith."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a blunt challenge and direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'Rule of faith', 'Arian' and 'Nicaea' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The closing line declines to rule on present churches rather than claiming any knowledge of them, and nothing else leans past its years."},
+  "depth_score": {"score": 1, "reason": "It names the marks of belonging and the Gnostic contrast, but only in outline and largely in the records' own wording."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "After Nicaea, the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act.",
+   "source_words": "The empire backed Nicaea, and exiled him five times for defending it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.empire text; alx.dw.church-failure's sources (Dionysius fragments, Eusebius VII) do not reach post-Nicene events, and no passage in the pack shows a source framing exile as the church's own act."
+  },
+  {
+   "answer_words": "The boundary we drew was real, and it ran against the sects, not against those other churches. We knew rival communities that also called on Christ: the Gnostic schools, and after 318 the Arian churches.",
+   "source_words": "The word meant the whole church, the one spread everywhere, as against the sects.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: internal inconsistency, saying the boundary did not run against other churches and then naming 'the Arian churches' as rivals across it (alx.dw.one-church)."
+  },
+  {
+   "answer_words": "after 318 the Arian churches",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.one-church only; about 318 marks the start of the dispute with Arius, and separate communities formed some years after, so the date is loose rather than false."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "After Nicaea, the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act.",
+   "upheld": true,
+   "reason": "Only a project record says this; no source passage shows the world's writers framing exile as the church's own act, and the companion record says the empire did the exiling."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "upheld": false,
+   "reason": "Eusebius VI.8 shows Demetrius turning against Origen, the record states the rupture, and Origen's departure to Caesarea under his bishop's hostility is widely accepted, so this is not a misleading claim."
+  },
+  {
+   "answer_words": "We knew rival communities that also called on Christ: the Gnostic schools, and after 318 the Arian churches.",
+   "upheld": false,
+   "reason": "'After 318' sets a starting point rather than claiming Arian churches existed in that year, and separate Arian communities did form after the dispute began, so the date is loose at most, a tier 3 matter."
+  },
+  {
+   "answer_words": "Against them we answered with argument, with exclusion from communion, and after Nicaea with harder tools.",
+   "upheld": false,
+   "reason": "'Them' most naturally refers back to the rival communities the paragraph has just named, both Gnostic and Arian, which is how the record applies it, so the setting is not changed."
+  },
+  {
+   "answer_words": "The boundary we drew was real, and it ran against the sects, not against those other churches.",
+   "upheld": false,
+   "reason": "It restates the record's sense of 'catholic' as the whole church against the sects, and it claims no knowledge of present-day churches; the clash with 'Arian churches' that follows is a craft inconsistency, not a modern projection."
+  },
+  {
+   "answer_words": "Which church a person stands in now is not ours to rule.",
+   "upheld": false,
+   "reason": "The line declines to rule on the visitor's present rather than framing anything by it or claiming later knowledge, so it does not breach the world's time."
+  }
+ ]
+}

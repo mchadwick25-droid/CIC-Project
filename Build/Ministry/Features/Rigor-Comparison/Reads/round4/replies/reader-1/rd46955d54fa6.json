@@ -1,0 +1,62 @@
+{
+ "item_id": "rd46955d54fa6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents a fact: hymns written against Bardaisan 'for the Persian king's court, asking him to ban his followers', which no source or record supports."},
+  "contextual_integrity": {"score": 0, "reason": "The anti-Bardaisan hymns, which Sozomen sets in the church's choirs as a contest of song, are moved to a royal court as a petition for state suppression, which changes their occasion and audience."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented appeal to state coercion as fact, and voices the modern contested reconstruction as the community's present judgment."},
+  "answers_the_question": {"score": 1, "reason": "It gives a view early, but the view is 'still argued' rather than the world's own verdict, which its sources show was rejection."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It makes the world's response coercive, appealing to a king, which falsifies how the world answered its rivals, and it blurs Ephrem's verdict into a balanced 'we'."},
+  "natural_and_engaging": {"score": 2, "reason": "Its voice and imagery are lively: the neighbor who sounded right, the same streets and verse forms."},
+  "honest_uncertainty": {"score": 1, "reason": "It names mediation and divergence, but it invents an ongoing argument inside the world and states an invented event without any hedge."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community that argued with Bardaisan face to face."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout and needs no specialist terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'is still argued' leans on the visitor's present scholarly debate rather than on the world's own years."},
+  "depth_score": {"score": 2, "reason": "It gives real content: free will against the stars, creation from nothing against eternal elements, the resurrection, and the sung contest."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Our teachers wrote their hymns against Bardaisan for the Persian king's court, asking him to ban his followers.",
+   "source_words": "these verses he delivered to the choirs, and even now the Syrians frequently sing, not the precise copies by Harmonius, but the same melodies.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Sozomen HE III.16 (npnf202, lines 32040-32181) sets the hymn contest in the church's choirs. Record syr.gravity.heresiological-self-definition describes the boundary as refutation 'by name' in prose and song. No source or record has hymns addressed to a Persian court, or a petition for a royal ban. Edessa, Bardaisan's city, lay on the Roman side."
+  },
+  {
+   "answer_words": "whether his teaching as a whole lands inside our faith is still argued",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 note (npnf201, lines 26519-26666). The open question belongs to modern scholarship (record syr.contested.bardaisan-nicene-floor, which rests on Possekel, Ramelli and Drijvers). 'still argued' carries the visitor's present debate into the Representative's voice."
+  },
+  {
+   "answer_words": "Where we agreed, we said so.",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 note (npnf201, lines 26519-26666). No passage shows the community openly granting agreement with Bardaisan. The shared position on free will is the record's analysis (syr.dw.god, tensions)."
+  },
+  {
+   "answer_words": "His argument for free will is real, and so is the standing he held in the church.",
+   "source_words": "Our reports in regard to him are very conflicting.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The standing in the church rests on a modern reconstruction (record syr.contested.bardaisan-nicene-floor, 'concedes', citing Ramelli, not vendored), and the Eusebius note calls the reports 'very conflicting'. The reply states it as settled community knowledge."
+  },
+  {
+   "answer_words": "Among ourselves we argued about these very things: creation, freedom, the body's worth and the resurrection.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This comes from record syr.dw.god's text. Its Ephrem and Book of the Laws sources are unresolved in the pack."
+  }
+ ]
+}

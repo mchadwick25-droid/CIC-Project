@@ -1,0 +1,73 @@
+{
+ "item_id": "i6f592b88fefa",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The taunt that Aphrahat answers is given to 'Marcion's followers', but in the cited Demonstration XXI it comes from the heathen and from 'a man, who is called wise amongst the Jews'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The roll-call keeps its point that God was with the persecuted, but its occasion is changed from a reply to heathen and Jewish reproach into an argument with Marcionites."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Aphrahat's meaning is rightly marked ('he meant'), but the Physician, whom the record names as Jesus, becomes a title of God the maker, which bends 'He exists for them' into a claim the record does not make."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The opening paragraph states directly who God is for this world, one maker, good and just, and the rest shows that character at work."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly places the persecution on the Persian side, but drops the record's 'Among ourselves we argued about exactly these things' and presents one poet's polemical boundary as the community's united stance."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and personal, with the world's own images: blood in the mouth, the roll-call of the persecuted, the Physician who is not scandalized by wounds."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Bardaisan's cosmology is set out as a known position to be refuted, with no word that his teaching survives only through a student and hostile attacks and that the reports conflict."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions and experience throughout."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three focused paragraphs, sized to a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Each rival is defined by the view rejected, and the rest is plain English, though 'our sage' is never named."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Taunted by Marcion's followers that our prayers had not stopped the killing, our sage did not claim they had.",
+   "source_words": "The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. ... It happened one day, that a man, who is called wise amongst the Jews, questioned me, saying:— ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXI.1 (npnf213 lines 27414-27992): the reproach comes from the heathen and from a Jewish sage, and Marcion's followers do not appear. syr.dw.suffering names no taunter ('The sage, taunted that our prayers had not stopped the killing'). The swap also hides the one-sided Jewish-Christian dispute that syr.core.syriac, cautions 4, says must be stated plainly."
+  },
+  {
+   "answer_words": "We also knew God as the Physician. A physician is not scandalized by wounds. He exists for them.",
+   "source_words": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: a title of Jesus is given to God the maker. syr.dw.physician: text; use_note.means 'This world's voice names Jesus the Physician who does not reject the penitent'; positions 'Jesus is the Physician; wounds are the reason for his coming, not an obstacle to it'. Coming right after 'one God, maker of all things', the line makes God's very existence about wounds, which is not what the record says."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god, tensions. The answer drops the record's own line 'Among ourselves we argued about exactly these things'. syr.core.syriac, cautions 1 and 5: Bardaisan's words survive 'only second-hand', and Ephrem's grouping of the three rivals is 'polemic meant to draw a boundary'. Eusebius HE IV.30, editor's note (npnf201 lines 26519-26666): 'Our reports in regard to him are very conflicting', and he 'apparently maintained always the supremacy of the one Christian God'."
+  }
+ ]
+}

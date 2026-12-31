@@ -1,0 +1,18 @@
+{
+  "world_key": "fix",
+  "package_dir": "packages/fix/2026-08-22T03-27-40Z",
+  "manifest_hash": "sha256:568bbfb7a4b072382ebe7c5810971b4e9860375bb29b471b3a858f7ce156f0fc",
+  "measurements": {
+    "cold_load_seconds": 0.0014585060000626981,
+    "warm_load_seconds (cache hit)": 9.070000714928028e-07,
+    "unload_seconds": 6.789999815737247e-07,
+    "cold_reload_seconds (proves unload actually evicted)": 0.0011148550000825708
+  },
+  "cache_hit_flags": {
+    "cold_load": false,
+    "warm_load": true,
+    "cold_reload": false
+  },
+  "note": "This fixture package is small (312K total across manifest+compiled+records+validation) - the timings here prove the MECHANISM (lazy on first use, cache hit avoids a second read, unload actually evicts) rather than production latency at real-world scale, which will carry larger compiled artifacts (FAISS indexes, a longer prompt/capsule) once a real world is built.",
+  "mechanism_proven": true
+}

@@ -1,0 +1,13 @@
+source_file: las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909.txt
+assignments:
+- row_id: las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909--las-casas-apologetica-historia-sumaria
+  work: Las Casas, Apologética historia sumaria (Serrano y Sanz's edition, Madrid, 1909)
+  author: las-casas
+  locus: the whole volume; the work's text from file line 629 (host line 625); chapters not mapped
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: provisional
+  note: 'His own work, here in its first modern edition of 1909 by Serrano y Sanz: his case that the Indians''
+    religion and culture compare with those of antiquity. Chapters not mapped.'
+  language: spa

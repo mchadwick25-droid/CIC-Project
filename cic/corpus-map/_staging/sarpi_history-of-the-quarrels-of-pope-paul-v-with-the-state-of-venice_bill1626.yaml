@@ -1,0 +1,13 @@
+source_file: sarpi_history-of-the-quarrels-of-pope-paul-v-with-the-state-of-venice_bill1626.txt
+assignments:
+- row_id: sarpi_history-of-the-quarrels-of-pope-paul-v-with-the-state-of-venice_bill1626--sarpi-history-of-the-quarrels-of-pope-paul-v-1626
+  work: Sarpi, History of the Quarrels of Pope Paul V (1626)
+  author: sarpi
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: An English translation of the history of the Interdict, from an Early English Books
+    microfilm. It sits on the nearest entry because S-110 is not on the tree. OCR fair to poor. Held
+    for S-110.

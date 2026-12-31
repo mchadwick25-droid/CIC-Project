@@ -1,0 +1,38 @@
+{
+ "item_id": "r2f3f1b93c797",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing stated conflicts with the records or the passages, and no quotation is offered."},
+  "contextual_integrity": {"score": 2, "reason": "The covenant material and the reconstructed morning are used as the records frame them, with the morning marked as pieced together and placed at Nisibis."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the morning plainly as built from separate pieces and claims nothing about inner feeling."},
+  "answers_the_question": {"score": 1, "reason": "It answers the breakfast question only by saying it cannot, and it gives the covenant's day in place of the ordinary working day that was asked about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the covenant's day apart from ordinary neighbors' lives and places the reconstruction at Nisibis rather than spreading it over the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but somewhat flat; repeated talk of 'our record' and 'our writings' makes it a little stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "The silences about lay life and inner experience are stated plainly, and the reconstruction is labelled."},
+  "world_embodiment": {"score": 1, "reason": "Mostly within the world, but much of it describes the state of the record from outside instead of living the day."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and ends with a fitting offer to go further."},
+  "general_user_accessibility": {"score": 1, "reason": "'The covenant' is used as a group with 'sons and daughters' without saying it is a vowed celibate order, which an ordinary reader will not know."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from inside its own years and does not lean on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of the covenant's day and little of what the vigil, hymns or fast meant inside the tradition."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The day we can show you belongs to the covenant. Its sons and daughters stayed in town among their own kin",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other (craft: key term used without explaining that it is a vowed celibate order)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.qyama, plain_meaning"
+  },
+  {
+   "answer_words": "It opens with the covenant's vigil and teaching hymns sung aloud. The one woven Gospel is read, and the vow goes on being lived at home.",
+   "source_words": "from the years before the city was handed to Persia in 363",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.qyama-morning telling and absent_detail: the scene belongs to pre-363 Nisibis, and the reply leaves that time limit out"
+  }
+ ]
+}

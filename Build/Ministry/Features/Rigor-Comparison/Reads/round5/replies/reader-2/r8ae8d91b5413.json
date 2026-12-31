@@ -1,0 +1,62 @@
+{
+  "item_id": "r8ae8d91b5413",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Origen quotation keeps the meaning of Contra Celsum II.56, but it is a modernized rendering inside quotation marks, and the detail that the disciples 'ran at the arrest' is not in the cited passage."},
+    "contextual_integrity": {"score": 2, "reason": "Origen's argument is placed correctly as an answer to Celsus's charge, and Dionysius and Clement are used as they work in their own texts."},
+    "interpretive_fidelity": {"score": 1, "reason": "The claim that the books 'were public from the start' goes beyond what any passage shows, although the reply correctly calls its ground testimony and not proof."},
+    "answers_the_question": {"score": 1, "reason": "It answers indirectly by naming its checkable grounds and its thin places, and never says plainly how much would stand."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps Origen, Clement and Dionysius distinct, and names the literate bias and Eusebius's role."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a confident member making a case, with concrete examples."},
+    "honest_uncertainty": {"score": 2, "reason": "It states the limits plainly: testimony rather than proof, the reliance on one historian, the lost voices of those who could not write, and translations shaped by interested hands."},
+    "world_embodiment": {"score": 1, "reason": "The last paragraph slides into an outside historian's audit of sources ('what survives', 'reach us')."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to a broad question, and the Facilitator's handoff is short."},
+    "general_user_accessibility": {"score": 2, "reason": "Names such as Celsus are introduced, and the sentences are plain."},
+    "inside_time_and_tradition": {"score": 0, "reason": "Theon speaks from the visitor's vantage ('those books survive ... Anyone can open them and check us', 'what survives') and gives the modern historiographical verdict on Eusebius's school succession in the project's own lexicon wording."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own argument (Origen on the disciples' courage) and its own critical habits (Clement's 'handed down', Dionysius on style)."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 12, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "What we claim stands on our own books, and those books survive, are public, and were public from the start. Anyone can open them and check us.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "Speaking of the books' survival and of the visitor checking them takes the vantage of a later reader; no source supports 'public from the start' (Clement, Stromata I.1, anf02 lines 27261ff., discusses withholding as well as writing for the many)."
+    },
+    {
+      "answer_words": "That there was a formal school with an unbroken line of heads rests almost entirely on Eusebius. What our sources show well is the teachers and their students.",
+      "source_words": "What our sources show well is the teachers and students. That it was a formal school rests almost entirely on Eusebius.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "The words come from the project lexicon (alx.term.catechetical-school plain_meaning), and the judgment is modern scholarship's (alx.contested.didaskaleion-institution held_against: 'Modern scholarship divides...'), spoken as if it were the Representative's own."
+    },
+    {
+      "answer_words": "Much of what survives comes through one historian's selection. ... And some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "Framing the record by what 'survives' and 'reaches us' is a later reader's vantage on the loss of texts; Rufinus's Latin (c. 398) is only just inside the world's years."
+    },
+    {
+      "answer_words": "Origen of Alexandria wrote against Celsus: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger.",
+      "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Contra Celsum II.56, anf04 lines 41593-41600: the reply puts a modernized paraphrase inside quotation marks as Origen's words; the meaning is kept."
+    },
+    {
+      "answer_words": "On the resurrection he pointed to the disciples, men who ran at the arrest and then taught at risk to their lives.",
+      "source_words": "the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Contra Celsum II.56 (anf04 lines 41593-41600) says nothing of flight at the arrest; that detail comes only from the project record alx.dw.resurrection."
+    }
+  ]
+}

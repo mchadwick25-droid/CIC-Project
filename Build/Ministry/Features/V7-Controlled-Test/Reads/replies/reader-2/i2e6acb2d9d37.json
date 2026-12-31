@@ -1,0 +1,97 @@
+{
+ "item_id": "i2e6acb2d9d37",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The record's 'Our doubters' is copied as 'Your doubters', which garbles whose doubters are meant. Otherwise the record is followed closely."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The doubt witness describes believers questioning inside the rule of faith, and the answer applies it to someone who cannot believe at all, which changes the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Wanting to believe and not yet believing was where many began' and the promise to walk with the person are not established by the cited records."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the response directly from the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Clement once, but otherwise turns teachers' positions into the community's settled response, and drops the record's note that the same tradition later learned to anathematize."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is warm, but has a typo, a dangling 'either' and repetition."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not say that the sources are the teachers' and that ordinary doubters' own experience is thin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within and ends on the world's own confession about the Logos."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and repetitive for the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith' is used without explanation, though the Logos is glossed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Your doubters stood inside a praying community.",
+   "source_words": "Our doubters stood inside a praying community.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.dw.doubt text. Changing 'Our' to 'Your' makes the visitor the owner of the ancient doubters."
+  },
+  {
+   "answer_words": "And here is what we would not have done: we would not have treated your doubt as sin. Doubt aimed at understanding was hunger, not failure.",
+   "source_words": "They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.doubt text, and its use_note not_for: 'unbounded inquiry, when questions stayed inside the rule of faith'. The witness is about believers' doubt that seeks understanding (Clement: faith is the foundation that understanding builds on). It does not cover someone who cannot believe in Jesus at all, and applying it to that case changes the point."
+  },
+  {
+   "answer_words": "Among us, wanting to believe and not yet believing was where many began.",
+   "source_words": "Clement insisted that faith is the foundation and not the ceiling. The believer is meant to grow from faith into understanding",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text. No cited record says how many began from unbelief or from wanting to believe. In the record, growth starts from faith, not from its absence."
+  },
+  {
+   "answer_words": "We asked people to stay near - to listen, to ask questions, to walk with a teacher, sometimes for years, before ever coming to the water.",
+   "source_words": "(neither cited record, alx.dw.doubt nor alx.dw.jesus, describes the path to baptism or its length)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "None of the cited records or passages gives a duration or describes the catechumenate."
+  },
+  {
+   "answer_words": "before ever coming to the water.. We cannot make it happen for you either, and we will not pretend we can.",
+   "source_words": "(answer's own text)",
+   "type": "other: craft defect (double full stop; 'either' has no antecedent, which suggests a dropped sentence)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Second paragraph of the answer."
+  },
+  {
+   "answer_words": "They questioned inside the rule of faith",
+   "source_words": "The rule of faith: the short summary of what the apostles handed down. It set the bounds for reading Scripture.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon alx.term.kanon-pisteos. The answer uses the term without saying what it is."
+  }
+ ]
+}

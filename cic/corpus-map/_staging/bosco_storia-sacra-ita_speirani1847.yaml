@@ -1,0 +1,12 @@
+source_file: bosco_storia-sacra-ita_speirani1847.txt
+assignments:
+- row_id: bosco_storia-sacra-ita_speirani1847--bosco-storia-sacra-1847
+  work: Bosco, Storia sacra (1847)
+  author: bosco
+  locus: whole file
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: Don Bosco's school Bible history in Italian. It sits on the nearest entry because S-104 is
+    not on the tree. OCR good. Held for S-104.

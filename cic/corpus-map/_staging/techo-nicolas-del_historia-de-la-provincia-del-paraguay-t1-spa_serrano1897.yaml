@@ -1,0 +1,18 @@
+source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897.txt
+assignments:
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t1-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-i
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo I (Techo, Latin 1673; Serrano
+    y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 7108 to 13946 (Books I and II; the Guaira at file lines 9996 and 11402), with the
+    editor's prologue (file lines 151 to 6295)
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: The Jesuit provincial history of the Paraguay province, written by a Jesuit and printed in Latin
+    at Liege in 1673 (after the entry's window), here in the 1897 Spanish version; context for the Guaira
+    and the first reductions, a primary witness to how the Society told its own mission story. Tome I
+    covers the background to about 1605. OCR poor to fair; quotations need the page image. Held ahead
+    of S-28.
+  language: spa

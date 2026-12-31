@@ -1,0 +1,65 @@
+{
+ "item_id": "i49c2d26ee6ef",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The lapsed controversy and the Origen rupture match the record, but the claim that 'our own sources' report post-Nicene coercion has no cited source behind it."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Eusebius VI.8 passage is not pulled out of its setting, and the Dionysius material is used as the record frames it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim about the post-Nicene sources reaches past anything cited, though the rest stays within the record."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early, but its lead case is the lapsed, people who failed the community, while the case where the church failed someone (Origen) gets only two sentences."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the rigorist and restoring parties distinct and shows the tension between honoring the office and telling the truth about those who held it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking plainly about the community's own wounds."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It neither inflates nor hides the struggle, and it states the double verdict plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community, owning both the restoration and the coercion."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Some of what was done with that power our own sources report without pride.",
+   "source_words": "sources: alx.source.dionysius-extant-fragments, 'the lapsed letters'; alx.source.eusebius-historia-ecclesiastica, 'VI.8 (the rupture), VII (the lapsed controversy)'",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure sources: Dionysius died c. 264 and Eusebius's History ends before Nicaea, so neither cited source can report post-Nicene exile and condemnation; the claim has no cited support"
+  },
+  {
+   "answer_words": "The clearest test came under persecution. Many gave way.",
+   "source_words": "the asker's wound (a church that protected harm-doers) meets a record of a church that fought about exactly this and did not always choose well",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.church-failure, tensions; the lead example is members who failed, not the community failing someone"
+  }
+ ]
+}

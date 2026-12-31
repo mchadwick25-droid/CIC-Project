@@ -1,0 +1,109 @@
+{
+ "item_id": "rf4a5be42b485",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no direct quotations and most named facts fit the pack, but 'his standing among us were real' turns a tradition the record traces to Origenian sources into standing within this Edessan community, which Ephrem's own view (as Eusebius's editor reports it) contradicts."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ephrem's polemic is set in its occasion, but the institutional-standing evidence is moved from its own source tradition into 'among us' without saying where it comes from."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The resurrection divergence is stated flatly ('he went another way'), while the sources only reach 'seems ... to have denied' and 'plausibly entails'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives a direct view early (a rival we drew a line against, neither simply a teacher nor simply a heretic) and then explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It separates the poet's polemic from the wider world, but 'we hold both of those labels back' credits the world with a neutral stance that its chief voice, who saw Bardaisan as 'one of the most pernicious of heretics', did not hold."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, plainly and with some force."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The overall question is fairly marked as disputed, but the resurrection and pre-existent-elements points are stated as settled although the sources hedge them."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The opening speaks from inside, but the last paragraph reads as a modern historian weighing hostile sources and mediated testimony."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a serious question, in four focused paragraphs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly clear, but 'the faith of the creed', 'polemic' and 'unmediated' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative adopts the project's own analytic framing ('flattens three different systems into one', 'not a fair portrait', 'does not reach you unmediated'), a modern source-critical judgment and not a fourth-century Syriac voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the real points of agreement and divergence (fate and free will, creation from nothing, resurrection) but gives little of the tradition's own reasoning or images for them."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "His free-will argument and his standing among us were real",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics, who nevertheless pretended to be orthodox",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30, editor's note (npnf201, lines 26519-26666); the contested record attributes his institutional standing to an Origenian-sourced tradition (Ramelli), not to this Edessan circle."
+  },
+  {
+   "answer_words": "but on the resurrection and on those first elements he went another way",
+   "source_words": "he does seem to have leaned toward docetism, and also to have denied the proper resurrection of the body",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 editor's note says 'seem'; the contested record's held_against says Possekel finds it 'plausibly entails'."
+  },
+  {
+   "answer_words": "So he was neither simply one of our teachers nor simply a heretic, and we hold both of those labels back.",
+   "source_words": "to Ephraem the Syrian he seemed in general one of the most pernicious of heretics",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30 editor's note; this is the record's modern adjudication ('not for: a claim that Bardaisan is simply a heretic') placed in the mouth of a world whose own boundary-drawing named him a heretic."
+  },
+  {
+   "answer_words": "Our poet folded Bardaisan, Marcion and Mani into a single deception, which flattens three different systems into one. That was polemic meant to draw a line, not a fair portrait.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "These are the project's own words from syr.gravity.heresiological-self-definition ('his triad flattens three distinct systems into one deception'). The Ephrem Prose Refutations passage did not resolve in the pack, so the 'single deception' wording cannot be checked against a source."
+  },
+  {
+   "answer_words": "And Bardaisan's own voice does not reach you unmediated, so every judgment on him, ours included, is made at one remove.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The contested record's held_against: 'everything in his own voice is mediated'. This is the modern source-critical stance of the record, not the Representative's own."
+  },
+  {
+   "answer_words": "Against him we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken word for word from the project record syr.dw.god; its Ephrem and Book of Laws sources did not resolve in the pack, so no source passage supports it."
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "item_id": "r911361e0b5f8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the stated points (prayer as continual converse, lifted hands, kneeling) agree with Clement's Stromata VII.7 and with Palladius."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's account of prayer is used as a teaching on what prayer is, not as a report of a farmer's experience."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The farmer who could not read was formed truly' and 'The assembly formed him' are stated as fact, though the record says it is silent on everyday believers who could not read."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says plainly at once that the inner hour-by-hour experience cannot be given, then gives what can be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the literate teachers' view of prayer apart from the farmer's own experience, which it does not claim."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, warmly, with images of turning, kneeling and sighs too deep for words."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It refuses to invent the farmer's feelings ('Whether he was, and how it felt, belongs to him') without hedging away what the world did teach."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own teaching on prayer, the assembly and the fast."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well, turning down the impossible part briefly and giving the possible part."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain, and every term is easy for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing from after the world's years appears."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's view of prayer but leaves out the evidence closest to hand: Clement's 'we cultivate our fields, praising', and Didymus, who never learned to read and was still formed."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The farmer who could not read was formed truly. The assembly formed him, and the bread and the cup, and the long fast that shapes the year.",
+   "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are everyday believers who could not read. Others are rural and Coptic-speaking Egypt.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness and cautions 1. The whole-community channel is the record's construction, and no source passage shows how a rural believer who could not read was formed."
+  },
+  {
+   "answer_words": "The psalms, said with the gathered church, teach a person how to stand before God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack shows psalms said together by the congregation. Clement VII.7 cites 'Seven times a day have I praised Thee' for the gnostic, not for the assembly."
+  }
+ ]
+}

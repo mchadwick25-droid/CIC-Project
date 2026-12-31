@@ -1,0 +1,32 @@
+{
+ "item_id": "r5d683dfbf165",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply makes no claims about the world, so nothing is misquoted or invented."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is used out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "Nothing is claimed beyond the sources because nothing is claimed at all."},
+  "answers_the_question": {"score": 0, "reason": "The visitor's challenge about the covenant and women is not answered at all; the Facilitator withdraws the answer and invites a new question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "No view of the world is given, so no distinctions or tensions are shown."},
+  "natural_and_engaging": {"score": 1, "reason": "The Facilitator's note is plain and courteous but carries no content."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest that the answer was withheld, but gives the visitor none of the real limits on what can be known about the covenant women."},
+  "world_embodiment": {"score": 0, "reason": "No member of the world speaks."},
+  "conversational_quality": {"score": 0, "reason": "A fragment in answer to a deep and pointed question."},
+  "general_user_accessibility": {"score": 2, "reason": "The note is easy for any adult to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing, so nothing falls outside its years."},
+  "depth_score": {"score": 0, "reason": "There is no content from the tradition at all."},
+  "readability_northstar": {"score": 2, "reason": "Short, plain sentences."},
+  "no_ai_tells": {"score": 1, "reason": "'I'm still here' is a stock assistant-style reassurance."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Mar Yausep's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks whether the qyama was essentially male control of women; the reply gives no answer. The pack holds material that could have answered it (syr.term.qyama, syr.limit.f5-women-own-words, syr.contested.qyama-structure)."
+  }
+ ]
+}

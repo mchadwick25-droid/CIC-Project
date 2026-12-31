@@ -1,0 +1,17 @@
+source_file: muston_israel-des-alpes-t4-fra_ducloux1851.txt
+assignments:
+- row_id: muston_israel-des-alpes-t4-fra_ducloux1851--alexis-muston-l-israel-des-alpes-tome-quatrieme-paris-1851
+  work: Alexis Muston, L'Israël des Alpes, tome quatrième (Paris, 1851)
+  author: muston
+  locus: the whole volume; add 12 to OCR line numbers for this file's own; Chapter XXV from file line
+    8753; the Letters Patent of 1848 in French at file lines 9214-9289; the bibliography from file line
+    9685
+  atlas_ids:
+  - the-waldensian-reformed-union
+  role: context
+  confidence: provisional
+  note: The French original (Paris, 1851) of Muston's history. Tome 4 runs from the expulsion of 1698
+    through the French period, the Restoration and the revival to the emancipation of 1848, prints Muston's
+    French version of the Letters Patent of 17 February 1848, and ends with the bibliography. It quotes
+    Waldensian documents; Muston's own prose is a nineteenth-century historian's. Held ahead of S-18.
+  language: fra

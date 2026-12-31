@@ -1,0 +1,121 @@
+{
+ "item_id": "i951052634143",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Didache quotation matches its faithful modern_rendering and the Hermas and Justin details fit their passages, but 'One of Justin's communities' misdescribes Justin's account of his own Roman community."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas's parable, which is teaching 'for the servants of God', is presented as how rich and poor actually lived 'among us', and the marriage line is pulled into a question it does not bear on."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It claims the Two Ways was set 'before every person who came looking' and attributes a non-judging stance to the community, neither of which the sources establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to say how the asker would have been regarded, offers the boundary teaching instead without applying it, and drifts to marriage and wealth."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Ruling for the first reader: 'our teaching manual' and 'what we set before every person who came looking' present one community's catechesis as universal, which matches the rubric's 0 anchor and the quote record's not_for exactly."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The elm-and-vine image gives some life, but the Didache line is said twice, there is a stray double full stop, and the turn to marriage is abrupt."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges a boundary the cited texts settle (the unwashed did not come to the table) while overstating the reach of the two-ways teaching and treating Hermas's ideal as fact."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Ruling for the second reader: it speaks as 'we' through the water, the two ways and the gathering, but the repeated non-judging stance is a modern pastoral voice, not the world's own."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The marriage and wealth paragraph is a digression that makes the answer longer and less direct than the question needs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Ruling for the first reader: 'the water' is used before it is tied to baptism, and Justin and Hermas appear without introduction, though the Didache is glossed and the language is otherwise plain."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "You have not said who you are, and we would not judge it if you had.",
+   "source_words": "of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins, and unto regeneration, and who is so living as Christ has enjoined",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader; the first reader did not log it. Justin, First Apology LXVI (anf01 lines 16401-16535). The world drew a clear line by belief, washing and way of life. The two-ways teaching (Didache I, anf07 lines 12704-12706) also sets a way of death against the way of life. No cited record gives the community a stance of not judging, so this modern pastoral posture is attributed to the world."
+  },
+  {
+   "answer_words": "It is not our place to judge what you are.",
+   "source_words": "of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader. Justin, First Apology LXVI. The same non-judging stance is repeated as the community's view, and neither the two-ways teaching nor Justin's account supports it."
+  },
+  {
+   "answer_words": "That was what we set before every person who came looking.",
+   "source_words": "not_for: \"a claim that every household in this world taught newcomers this way\" / \"how widely it was actually used as catechesis, no source says\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree). pahc.quote.two-ways-one-of-life-and-one-of-death use_note.not_for; pahc.term.two-ways senses.evidential ('one community's manual'). Calling the Didache 'our teaching manual' earlier in the answer makes the same move. Didache I (anf07 lines 12704-12706) says nothing about who received it."
+  },
+  {
+   "answer_words": "We cannot tell you whether the person you are asking about would have been turned away. Our own texts do not settle that.",
+   "source_words": "And this food is called among us Εὐχαριστία [the Eucharist], of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed",
+   "type": "other: a settled boundary hedged into nothing",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader. Justin, First Apology LXVI (anf01 lines 16401-16535); pahc.term.two-ways ('The teaching given before baptism'). Together these settle the general case: an unbaptized inquirer was taught the way of life but kept from the thanksgiving until washed. The answer promises 'how we taught the boundary of belonging' but never states that boundary, and calls the matter unsettled."
+  },
+  {
+   "answer_words": "And rich and poor were bound together among us: Hermas was shown a vine on an elm, and told the rich man helped the poor man, and the poor man prayed for him - that prayer was a wealth the rich man needed, and neither stood alone.",
+   "source_words": "This similitude, therefore, is for the servants of God—for the poor man and for the rich. / not_for: \"a claim that Hermas's rich-and-poor image describes lived practice rather than teaching\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree). Shepherd of Hermas, Similitude II (anf02 lines 2930-3021); pahc.witness.marriage-and-wealth use_note.not_for and tensions ('Both are teaching, not a census'). 'Were bound together among us' states a teaching as lived fact. A minor slip as well: in the source Hermas is himself observing the elm and vine when the Shepherd appears; he is not 'shown' them."
+  },
+  {
+   "answer_words": "The Didache - our teaching manual - put it plainly: there are two ways, one of life and one of death, and there is a great difference between the two: “There are two ways: one of life and one of death, and there is a great difference between the two ways.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "other: duplicated quotation (paraphrase immediately followed by the same words quoted)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree). Didache I.1, anf07 lines 12704-12706. The quotation itself matches the pahc.quote.two-ways-one-of-life-and-one-of-death modern_rendering, and that rendering is faithful to the source."
+  },
+  {
+   "answer_words": "One of Justin's communities, in Rome, gathered on the day named for the sun.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place / telling: \"He tells them plainly what his community at Rome does on the day named for the sun.\"",
+   "type": "other: misdescription (Justin reports his own community's practice as 'we'; he had no set of communities)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers agree). Justin, First Apology LXVII; pahc.story.justin-sunday-gathering telling. The phrase also leaves Justin unintroduced."
+  },
+  {
+   "answer_words": "What we held about marriage you should know too.. Marriage was not simply a private matter between two people.",
+   "source_words": "source_passages_unresolved: pahc.source.ignatius-letters, \"passage not located: the locus and the record's words did not resolve in the vendored text\"",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree). pahc.witness.marriage-and-wealth. Marriage has no bearing on how the community would regard the asker. The line also leaves out the content that gives it meaning (the bishop's approval), rests on an Ignatius passage that did not resolve, and has a typographic slip ('too..')."
+  },
+  {
+   "answer_words": "Before the water came the teaching of the two ways.",
+   "source_words": "The water: the washing that marks entry into the community.",
+   "type": "other: term used before it is explained",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the first reader. lexicon_risk_flags pahc.term.baptisma plain_meaning. 'The water' is tied to baptism only two paragraphs later ('After baptism')."
+  }
+ ]
+}

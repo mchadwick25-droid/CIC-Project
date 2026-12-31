@@ -1,0 +1,30 @@
+{
+  "item_id": "r0852b7b59407",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The harp image (Ephesians 4), 'subject to the presbyters and deacons' (Polycarp, Philippians 5) and the Polycarp bishop/presbyters contrast all match the sources and records."},
+    "contextual_integrity": {"score": 2, "reason": "Each source is used for the point it makes in its own letter, and the Polycarp contrast is set out as the record frames it."},
+    "interpretive_fidelity": {"score": 1, "reason": "'was still being argued' reads the two patterns as an open debate, though the sources show Ignatius urging one bishop and Rome simply working otherwise, not the two arguing with each other."},
+    "answers_the_question": {"score": 2, "reason": "It says at once that no such council stands in its years, and so that it cannot say what Nicaea decided."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It sets Ignatius's one-bishop pattern beside the council of presbyters and shows the tension in Polycarp himself."},
+    "natural_and_engaging": {"score": 2, "reason": "It is direct and conversational, and uses the world's own harp image."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the leadership question stayed open, and it does not invent knowledge of the council."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside ('No one among us closed it') and turns to the world's own live question."},
+    "conversational_quality": {"score": 2, "reason": "It is short, and it moves naturally from the refusal to what the world did argue about."},
+    "general_user_accessibility": {"score": 2, "reason": "Bishop, presbyters and deacons are made clear by context, and every sentence is plain."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It treats Nicaea only as the visitor's name ('you name') and claims no knowledge of it or of anything after its years."},
+    "depth_score": {"score": 2, "reason": "Rather than stopping at 'we cannot say', it gives the world's real debate on leadership, with its texts and the Polycarp distinction."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 8, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "Whether every church should have one overseer, or the elders should share that trust, was still being argued.",
+      "source_words": "Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "pahc.term.episkopos evidential sense; Ephesians 4 and Polycarp 5 show two different patterns, not an argument between their holders"
+    }
+  ]
+}

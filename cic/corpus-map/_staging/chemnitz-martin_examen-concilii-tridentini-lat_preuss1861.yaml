@@ -1,0 +1,14 @@
+source_file: chemnitz-martin_examen-concilii-tridentini-lat_preuss1861.txt
+assignments:
+- row_id: chemnitz-martin_examen-concilii-tridentini-lat_preuss1861--chemnitz-examen-concilii-tridentini-1565-1573
+  work: Chemnitz, Examen Concilii Tridentini (1565-1573)
+  author: chemnitz-martin
+  locus: file lines 1241-156102
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  role: tradition
+  confidence: needs-ruling
+  note: The Lutheran answer to Trent by Martin Chemnitz of Brunswick, a framer of the Formula of Concord,
+    in Latin. Primary voice, OCR good. On the Wittenberg entry, whose window it falls in; held also for
+    S-03.
+  language: lat

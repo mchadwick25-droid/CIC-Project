@@ -1,0 +1,93 @@
+{
+ "item_id": "rad66a9ba19f3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Mandate 9 paraphrases are close, but 'does not remember evils the way we do' softens the source's 'He Himself remembers not evils' into a claim that God remembers them differently."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9 concerns doubt in prayer and is used loosely as an answer about unforgivable sin, and the Vision 2 deadline is reported without the same passage's warning to those who deny the Lord."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The limit we did speak of was one of time, not of a single deed' claims more than Hermas bears, because Vision 2.2 ties the limit both to a fixed day and to denying the Lord in the coming days."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early ('leaned the other way'), but leaves out the world's own named exceptions, so the answer is only partial."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names Hermas as its source, but 'The limit we did speak of' and 'we were taught to do the same' turn one Roman visionary into the whole world's teaching."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, with the text's own images: the old woman who is the Church, the closing door, the double-souled."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that circulation is unknown, but it presents 'not of a single deed' as settled when the world's texts point both ways."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member recalling what 'we were taught'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and 'double-souled' is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing comes from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real Hermas content and reasoning, but from one text only, and it misses the tradition's own distinctions about sins that are not forgiven."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "The limit we did speak of was one of time, not of a single deed.",
+   "source_words": "For the Lord hath sworn by His Son, that those who denied their Lord have abandoned their life in despair, for even now these are to deny Him in the days that are coming.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Shepherd of Hermas, Vision 2.2, lines 910-932: the limit is tied to a fixed day and also to denying the Lord in the coming tribulation."
+  },
+  {
+   "answer_words": "He was told that God does not remember evils the way we do.",
+   "source_words": "For He is not like men, who remember evils done against them; but He Himself remembers not evils, and has compassion on His own creature.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Mandate 9, pack passage lines 2377-2431: the source says God does not remember evils at all, not that he remembers them differently."
+  },
+  {
+   "answer_words": "What we were taught leaned the other way.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Not in the pack; the Didache (11.7), which this world's own lexicon draws on, names a sin that 'shall not be forgiven' (testing a prophet speaking in the Spirit), and the reply does not address it."
+  },
+  {
+   "answer_words": "we were taught to do the same.",
+   "source_words": "This teaching comes from one Roman visionary text ... it does not claim to speak for how every member in every household handled doubt",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.doubt-and-asking, tensions field."
+  }
+ ]
+}

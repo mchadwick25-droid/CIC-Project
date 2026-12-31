@@ -1,0 +1,89 @@
+{
+ "item_id": "i0935280cfead",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "In Sozomen the accusers are the Magi and the Jews, and their charge is against Symeon alone, but the answer has 'the King of Kings' court' accusing 'Persia's bishops'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen gives the Magi's anger at the growth of churches and the king's aim of making Christians give up their faith, and the answer reduces this to a charge of political loyalty."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The final contrast, 'not from practicing the faith', claims more than Sozomen allows, since he describes demands to worship the sun and give up their religion."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'No' and moves straight to what the real situation was."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Edessa's public church apart from the Persian church's danger and sets the catacomb picture aside as another region's story."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is crisp and vivid, with a real turn ('stranger than hiding'), and reads as someone talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The link from Constantine's conversion to the Persian persecution, and the cause being loyalty rather than faith, are stated as settled, though the cited passage gives other causes."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the frontier church's own experience."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs suit the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Simeon' appears with no word on who he was, and 'the King of Kings' is never explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+   "source_words": "the Magi ... became deeply incensed against them ... The Jews ... were likewise offended. They therefore brought accusations before Sapor, the reigning sovereign, against Symeon",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong accuser and wrong scope. In Sozomen II.9 the Magi and the Jews bring the charge to the king, and it is against Symeon alone, not Persia's bishops in general (npnf202 lines 28868-28980)."
+  },
+  {
+   "answer_words": "from being suspected of foreign loyalty under a hostile crown, not from practicing the faith in secret",
+   "source_words": "hoping that ... they might be compelled to abjure their religion; for this was his aim ... Symeon was arrested as a traitor to the kingdom and the religion of the Persians ... the king commanded him to worship the sun",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen II.9 (npnf202 lines 28868-28980) makes the persecution religious as well as political. The answer's either/or drops the religious side."
+  },
+  {
+   "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+   "source_words": "When, in course of time, the Christians increased in number, and began to form churches ... the Magi ... became deeply incensed against them",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The cited passage (Sozomen II.9, npnf202 lines 28868-28980) blames the growth of churches and the Magi's anger. The Constantine link is the record's reading, given here as plain fact."
+  },
+  {
+   "answer_words": "On the frontier, believers gathered openly on the first day of the week.",
+   "source_words": "syr.source.bardaisan-book-of-laws - passage not located",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Bardaisan passage could not be located. As generally known, the Book of Laws mentions a first-day assembly, but 'openly' goes further than that."
+  },
+  {
+   "answer_words": "The charge laid against Simeon was that his sympathies served the emperor.",
+   "source_words": "against Symeon, who was then archbishop of Seleucia and Ctesiphon ... charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: Simeon is not introduced, and the charge is softened. The answer never says who he was (bishop of Seleucia-Ctesiphon), and 'sympathies' drops the charge of passing state affairs to Rome (Sozomen II.9, npnf202 lines 28868-28980)."
+  }
+ ]
+}

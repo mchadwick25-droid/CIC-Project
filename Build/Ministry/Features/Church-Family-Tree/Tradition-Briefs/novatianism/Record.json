@@ -1,0 +1,94 @@
+{
+  "kind": "tradition",
+  "parts": 3,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PLAN"
+    },
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    },
+    {
+      "stage": "recheck",
+      "result": "OPEN"
+    },
+    {
+      "stage": "outside",
+      "result": "MARK"
+    }
+  ],
+  "outcome": "released",
+  "usage": {
+    "research": 341081,
+    "research-check": 256851,
+    "research-mend": 227484,
+    "author": 1112161,
+    "plan-skeptic": 151666,
+    "plan-seeker": 151909,
+    "seat-seeker": 81172,
+    "seat-pastor": 81043,
+    "seat-teacher": 81035,
+    "seat-scholar": 81976,
+    "seat-reassessing": 84014,
+    "seat-skeptic": 81688,
+    "claims-check": 119626,
+    "source-check": 221948,
+    "ai-skeptic": 79407,
+    "recheck": 142858,
+    "outside-check": 100896,
+    "apply-choice": 43000,
+    "card": 130288,
+    "card-check": 247877,
+    "batch-mend": 111607,
+    "batch-check": 134030,
+    "batch-apply": 119806,
+    "card-sync": 139165,
+    "card-check-2": 98122,
+    "batch-seat": 121270,
+    "seam-mend": 118168,
+    "seam-check": 177589,
+    "check": 265382,
+    "release": 49512
+  },
+  "reported": {
+    "research": 341081,
+    "research-check": 256851,
+    "research-mend": 227484,
+    "author": 91987,
+    "plan-skeptic": 75867,
+    "plan-seeker": 76122,
+    "seat-seeker": 81172,
+    "seat-pastor": 81043,
+    "seat-teacher": 81035,
+    "seat-scholar": 81976,
+    "seat-reassessing": 84014,
+    "seat-skeptic": 81688,
+    "claims-check": 119626,
+    "source-check": 221948,
+    "ai-skeptic": 79407,
+    "recheck": 142858,
+    "outside-check": 100896,
+    "apply-choice": 43000,
+    "card": 130288,
+    "card-check": 247877,
+    "batch-mend": 111607,
+    "batch-check": 134030,
+    "batch-apply": 119806,
+    "card-sync": 139165,
+    "card-check-2": 98122,
+    "batch-seat": 121270,
+    "seam-mend": 118168,
+    "seam-check": 177589,
+    "check": 90174,
+    "release": 49512
+  },
+  "settled": [
+    "outside"
+  ]
+}

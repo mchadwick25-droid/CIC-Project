@@ -1,0 +1,22 @@
+{
+ "item_id": "idc457e95adad",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "there were teachers in our day who said the body itself was evil, and marriage with it.",
+   "source_words": "He now enters upon the refutation of the false-Gnostics and their licentious tenets.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata III, editor's head-note (anf02 lines 35134-37492); alx.limit.marriage statement ('defending marriage against those who despised it'). The record speaks only of those who despised marriage or the body. The answer sharpens this into teachers who said 'the body itself was evil'. The supplied head-note also shows that Book III attacks groups with 'licentious tenets', not only body-denying ascetics. So the answer narrows and hardens the opponents Clement faced. The second pass flagged the same sharpening."
+  },
+  {
+   "answer_words": "a lifelong bond, a place where the soul's formation was tested and lived out",
+   "source_words": "So the full answer on marrying again we cannot give you from that book.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.demo.marriage-ending exchange; alx.limit.marriage statement ('marriage was honored, the body was not despised, and the home was a place of formation'). The records give only 'lasting, honorable', and they refuse to say what the world held about a marriage ending or marrying again. 'Lifelong' implies an answer on whether marriage could be dissolved, which is exactly what the records leave open. 'Tested and lived out' also adds to the stated heart. My filed error noted 'lifelong' only in passing, under a different sentence."
+  }
+ ]
+}

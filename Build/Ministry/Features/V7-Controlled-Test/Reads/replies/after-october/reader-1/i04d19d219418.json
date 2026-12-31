@@ -1,0 +1,15 @@
+{
+ "item_id": "i04d19d219418",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We should say plainly: what reaches you about him comes from his opponents, not from him.",
+   "source_words": "a fair statement of Marcion's own words rather than his opponents' account",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: a disclaimer repeated until it becomes defensive. pahc.witness.hard-texts use_note.not_for needs this caveat once. The answer gives it four times in one paragraph: 'is remembered by his own opponents', 'He is said to have', this sentence, and 'at least as his enemies tell it'. Together with the opening 'We would rather tell you the truth than a comfortable answer', the paragraph reads as disclaimer rather than speech. (My natural-and-engaging score of 0 rested on this, but I did not log it as an error.)",
+   "after_october_review": true
+  }
+ ]
+}

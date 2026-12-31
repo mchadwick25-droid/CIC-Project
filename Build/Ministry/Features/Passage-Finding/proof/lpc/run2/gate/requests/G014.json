@@ -1,0 +1,33 @@
+{
+ "item_id": "G014",
+ "reader": "R1",
+ "work": {
+  "title": "The Enchiridion (On Faith, Hope, and Love)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Both the First and the Second Deaths are the Consequence of Sin. Punishment is Proportioned to Guilt.",
+ "text_before": "body, bringing with them the diseased and deformed limbs which they possessed here, it would be labor lost to inquire. For we need not weary ourselves speculating about their health or their beauty, which are matters uncertain, when their eternal damnation is a matter of certainty. Nor need we inquire in what sense their body shall be incorruptible, if it be susceptible of pain; or in what sense corruptible, if it be free from the possibility of death. For there is no true life except where there is happiness in life, and no true incorruption except where health is unbroken by any pain. When, however, the unhappy are not permitted to die, then, if I may so speak, death itself dies not; and where pain without intermission afflicts the soul, and never comes to an end, corruption itself is not completed. This is called in Holy Scripture “the second death.”",
+ "passage": "Chapter 93.—Both the First and the Second Deaths are the Consequence of Sin. Punishment is Proportioned to Guilt. And neither the first death, which takes place when the soul is compelled to leave the body, nor the second death, which takes place when the soul is not permitted to leave the suffering body, would have been inflicted on man had no one sinned. And, of course, the mildest punishment of all will fall upon those who have added no actual sin, to the original sin they brought with them; and as for the rest who have added such actual sins, the punishment of each will be the more tolerable in the next world, according as his iniquity has been less in this world.",
+ "text_after": "Chapter 94.—The Saints Shall Know More Fully in the Next World the Benefits They Have Received by Grace. Thus, when reprobate angels and men are left to endure everlasting punishment, the saints shall know more fully the benefits they have received by grace. Then, in contemplation of the actual facts, they shall see more clearly the meaning of the expression in the psalms, “I will sing of mercy and judgment;” for it is only of unmerited mercy that any is redeemed, and only in well-merited judgment that any is condemned.",
+ "proposal": {
+  "speaker": "Cyprian",
+  "setting": {
+   "said_by": "Cyprian",
+   "occasion": "a handbook chapter on the first and second deaths and on punishment matched to guilt",
+   "answers": "the preceding talk of the second death and of the lost enduring everlasting pain"
+  },
+  "claim": "The passage shows that Augustine says the mildest punishment of all falls on those who have added no sin of their own to original sin."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

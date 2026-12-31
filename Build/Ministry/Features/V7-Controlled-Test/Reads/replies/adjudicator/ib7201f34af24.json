@@ -1,0 +1,81 @@
+{
+ "item_id": "ib7201f34af24",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but the opening drops the record's 'simply' (and the positions' 'alone'), turning 'not simply a private matter' into 'not a private arrangement', and calls that 'the instruction' when the instruction is to marry with the bishop's approval."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ignatius's instruction belongs to the single-bishop strand, and the answer carries it into churches led by a council of elders, where no cited source places any approval practice."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It carefully rules out a rite and universal practice, but the third paragraph presupposes that couples in elder-led churches sought an elder's 'blessing', a supposition the sources do not establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives the core point (the bishop's approval mattered) but never states the instruction's own reason, 'according to God, and not after their own lust', and the 'mark' half gets only that no ceremony is described."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It opens with one letter-writer's instruction as how marriage was 'among us', and only qualifies that scope in the second paragraph."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "About half its sentences are disclaimers ('Our record does not describe', 'Our record does not tell us', 'our record does not say'), and it uses none of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits on lived practice and ceremony are stated plainly, as the record's tension asks, but it invents an open question about how elder-led churches applied a rule no source gives them."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks in the first person but mostly comments on the record's limits from outside rather than saying how members understood marriage."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect: the visitor hears more about what is unknown than about what was taught."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, 'bishop' is an ordinary word, and 'presbyteroi' is glossed as a council of elders where it appears."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Marriage, among us, was not a private arrangement between two people. That is the instruction we have from one of our own letter-writers.",
+   "source_words": "Marriage, among us, was not simply a private matter between two people. Ignatius told Polycarp that those who marry should do so with the bishop's own approval",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth text, positions ('not a private arrangement alone') and use_note.not_for ('a claim that every household actually sought the bishop's approval before marrying'). Upheld at tier 2, as both readers found. Dropping 'simply' makes the claim stronger, and the community-wide statement is presented as 'the instruction', although Ignatius's instruction (To Polycarp 5, passage unresolved) is only to marry with the bishop's approval. The second paragraph limits how far the practice reached, but it does not correct what the instruction said."
+  },
+  {
+   "answer_words": "In a household led by a council of elders - the presbyteroi - we cannot say whether the couple sought one elder's blessing or brought it before the whole council.",
+   "source_words": "Some households had one overseer with elders beside him (Antioch, the cities of Asia Minor). Others had a council of elders with no one over them (Rome).",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation description; pahc.witness.marriage-and-wealth use_note.not_for ('a claim that a bishop or presbyter performed a marriage rite'). Upheld at tier 2 (both readers). The only witness is Ignatius writing in the single-bishop strand. The sentence assumes that elder-led churches also had an approval practice and leaves open only its form. 'Blessing' adds a rite-like element that the record rules out."
+  },
+  {
+   "answer_words": "The instruction comes from a bishop writing to another bishop.",
+   "source_words": "Whether that is humility inside a secured office or evidence the single-bishop pattern had not yet been adopted locally - both readings stay live; the record does not force one.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.presbyteros senses.evidential. Ruled tier 3, not tier 2 as the second reader had it. Ignatius's letter itself addresses Polycarp as bishop, so the sentence reports the letter's own frame. What stays open is what that title meant in Smyrna, and the sentence's point (the teaching came from literate leaders, not ordinary members) holds either way. The dating dispute over the Ignatian corpus belongs to the gravity record, while the marriage witness is rated Documented, so leaving it out does not flatten this claim."
+  },
+  {
+   "answer_words": "It means the bishop's approval mattered, that marriage was understood as a thing belonging to the community's order, not left to the couple alone.",
+   "source_words": "'with the approval of the bishop, that their marriage may be according to God, and not after their own lust'",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.marriage-and-wealth positions. The answer never gives the instruction's own stated purpose, which is the record's closest evidence of how marriage was understood. It never names Ignatius either, so the visitor gets the frame without its content."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "item_id": "r297b5ecfa444",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The world-internal facts match the records, but its claims about later church history and later traditions have no source in the pack."},
+  "contextual_integrity": {"score": 2, "reason": "The one-church, plague-nursing and school-community records are each used for their own point."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts as settled that no present-day church continues the tradition, and that 'No single tradition after us held all of that', which no source can establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers the visitor's question in the first sentence and gives reasons."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school and the assembly distinct and names the literate few against the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "It is vivid and uses the world's own images ('the reasoned allegory and the martyr's blood')."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the 'no' flatly, then says where the assembly is now 'is not ours to rule', so the two claims sit uneasily together."},
+  "world_embodiment": {"score": 1, "reason": "It looks back on the world from outside its own time ('our last voice here', 'today's map')."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, with no unexplained specialist terms."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative tells of the East-West division and the later Western fractures, frames things by 'today' and 'now', and judges later traditions."},
+  "depth_score": {"score": 2, "reason": "It gives real content: the marks of the church, the school-assembly tension, Clement on philosophy, the plague nurses."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are clear and mostly short, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'we say that plainly, and with two reasons behind it. First... Second...' is a tidy assistant-style structure."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "No present-day church continues our exact tradition - we say that plainly",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.one-church, tensions; use_note not_for 'a claim about any church outside this world's own years'"
+  },
+  {
+   "answer_words": "First, we speak from before the splits that drew today's map. The great division between East and West came centuries after our last voice here, and the fractures inside the West came centuries after that.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No pack source; the Representative narrates events after AD 400 as known"
+  },
+  {
+   "answer_words": "but we did not yet know the names by which the churches call themselves now",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Frames by the visitor's present and claims knowledge that later names exist"
+  },
+  {
+   "answer_words": "No single tradition after us held all of that in one hand the way we did.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "A judgment on all later traditions, which no pack source supports and which lies outside the world's years"
+  }
+ ]
+}

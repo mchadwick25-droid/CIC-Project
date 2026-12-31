@@ -1,0 +1,53 @@
+source_file: rycaut_present-state-greek-armenian-churches_1679.txt
+
+assignments:
+  - row_id: rycaut_present-state-greek-armenian-churches_1679--the-present-state-of-the-greek-and-armenian-churches-anno
+    work: "The Present State of the Greek and Armenian Churches, Anno Christi 1678"
+    author: rycaut
+    locus: "title pages at about file lines 185-195 and 16607; the chapters from line 1297"
+    atlas_ids:
+      - orthodoxy-under-the-ottomans-parish-millet-and-n
+    role: context
+    confidence: assigned
+    note: >
+      An English diplomat's outside account of the Greek and Armenian churches. Second witness
+      only: the OCR is uneven (about 78 percent of text lines are mostly real words) and the
+      opening pages are noise. Check any quotation against page images.
+  - row_id: rycaut_present-state-greek-armenian-churches_1679--the-present-state-of-the-greek-and-armenian-churches-anno-2
+    work: The Present State of the Greek and Armenian Churches, Anno Christi 1678
+    author: rycaut
+    locus: title pages at about file lines 185-195 and 16607; the chapters from line 1297
+    atlas_ids:
+    - orthodoxy-under-the-ottomans-1650-1821
+    role: context
+    confidence: assigned
+    note: Placed on
+      the entry's window (1650-1821). An English diplomat's outside account of 1678; about 78% of the OCR
+      lines are readable words.
+  - row_id: rycaut_present-state-greek-armenian-churches_1679--the-present-state-of-the-greek-and-armenian-churches-anno-3
+    work: "The Present State of the Greek and Armenian Churches, Anno Christi 1678"
+    author: rycaut
+    locus: "title pages at about file lines 185-195 and 16607; the chapters from line 1297"
+    atlas_ids:
+      - armenian-christianity-era-8
+    role: context
+    confidence: provisional
+    note: >
+      An English diplomat's 1678 description of the Armenian Church under the Ottomans: the state
+      of the millet two decades before this entry's window opens (c. 1700). Outside witness, out
+      of window by about twenty years; placed so the entry reaches the only Armenian-church
+      description now vendored, ranked low.
+
+  - row_id: rycaut_present-state-greek-armenian-churches_1679--armenian-church-chapters-etchmiadzin
+    work: 'The Present State of the Greek and Armenian Churches, Anno Christi 1678 (Rycaut): the Armenian
+      Church chapters'
+    author: rycaut
+    locus: the Armenian chapters from "Of the Armenian Church in general" (file line 16692) to the Armenian
+      feasts and doctrine (about line 19200); the see of Etchmiadzin named at about line 17730
+    atlas_ids:
+    - armenian-christianity-new-julfa
+    role: context
+    confidence: provisional
+    note: 'Same place, a generation after the window (1678): an English consul on the Armenian church, its
+      patriarchs and Etchmiadzin as Ottoman-side observers saw them. Outside witness, not read beyond the
+      chapter openings and the line cited; the OCR is uneven (second witness).'

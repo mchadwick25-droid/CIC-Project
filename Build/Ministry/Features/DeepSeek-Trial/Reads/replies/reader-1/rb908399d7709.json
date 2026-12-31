@@ -1,0 +1,40 @@
+{
+ "item_id": "rb908399d7709",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "What it says of Nicaea matches the creed ('begotten, not made', anathema on 'he is a creature') and the project record on the council."},
+  "contextual_integrity": {"score": 2, "reason": "The creed is used for what it does in its own setting, confessing the Son as God against the view that he was made."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Relief and burden at once' is the project's characterisation, stated as fact without being marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It never says plainly that Chalcedon lies after its years; the visitor has to infer that from the last line."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks of Nicaea as the churches' shared confession without making one author the world's voice."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but compressed; the first sentence strings three clauses together like a summary."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit of its knowledge is there but stated vaguely ('the edge of my witness')."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member from memory, not as an encyclopedia."},
+  "conversational_quality": {"score": 1, "reason": "Brief and somewhat indirect: it gives Nicaea without linking it to what the visitor asked."},
+  "general_user_accessibility": {"score": 1, "reason": "Nicaea and Arius are named without explanation for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only of Nicaea, within its years, and names Chalcedon only as the visitor's word, claiming no verdict on it."},
+  "depth_score": {"score": 0, "reason": "It gives almost none of the tradition's own reasoning, for example why the Son had to be genuinely God."},
+  "readability_northstar": {"score": 1, "reason": "The opening sentence runs about 35 words with three joined clauses, though the rest is short."},
+  "no_ai_tells": {"score": 1, "reason": "The neat closing line ('That is the edge of my witness, not a verdict on Chalcedon.') reads as a tidy summary close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "That is the edge of my witness, not a verdict on Chalcedon.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply never states that Chalcedon falls after the world's horizon (alx.core.alexandria horizon 'c. 150-400 CE'), nor what can or cannot be said of it; the visitor's question is only answered by implication."
+  },
+  {
+   "answer_words": "That settlement was relief and burden at once",
+   "source_words": "The settlement was relief and burden at once.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The phrase is lifted from the project-authored record alx.force.arian-controversy; no source passage in the pack supports it, and it is stated as fact rather than as reading."
+  }
+ ]
+}

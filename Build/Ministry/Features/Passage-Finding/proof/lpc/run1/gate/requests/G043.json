@@ -1,0 +1,30 @@
+{
+ "item_id": "G043",
+ "reader": "R2",
+ "work": "Life of Cyprian",
+ "section_heading": "The Life and Passion of Cyprian, Bishop and Martyr. By Pontius the Deacon.",
+ "text_before": "(the seat was by chance covered with linen, so that even in the very moment of his passion he might enjoy the honour of the episcopate), one of the officers (“Tesserarius”), who had formerly been a Christian, offered him his clothes, as if he might wish to change his moistened garments for drier ones; and he doubtless coveted nothing further in respect of his proffered kindness than to possess the now blood-stained sweat of the martyr going to God. He made reply to him, and said, “We apply medicines to annoyances which probably to-day will no longer exist.” Is it any wonder that he despised suffering in body who had despised death in soul? Why should we say more? He was suddenly announced to the proconsul; he is brought forward; he is placed before him; he is interrogated as to his name. He answers who he is, and nothing more.",
+ "passage": "17. And thus, therefore, the judge reads from his tablet the sentence which lately in the vision he had not read,—a spiritual sentence, not rashly to be spoken,—a sentence worthy of such a bishop and such a witness; a glorious sentence, wherein he was called a standard-bearer of the sect, and an enemy of the gods, and one who was to be an example to his people; and that with his blood discipline would begin to be established. Nothing could be more complete, nothing more true, than this sentence. For all the things which were said, although said by a heathen, are divine. Nor is it indeed to be wondered at, since priests are accustomed to prophesy of the passion. He had been a standard-bearer, who was accustomed to teach concerning the bearing of Christ’s standard; he had been an enemy of the gods, who commanded the idols to be destroyed. Moreover, he gave example to his friends, since, when many were about to follow in a similar manner, he was the first in the province to consecrate the first-fruits of martyrdom. And by his blood discipline began to be established; but it was the discipline of martyrs, who, emulating their teacher, in the imitation of a glory like his own, themselves also gave a confirmation to discipline by the very blood of their own example.",
+ "text_after": "18. And when he left the doors of the prætorium, a crowd of soldiery accompanied him; and that nothing might be wanting in his passion, centurions and tribunes guarded his side. Now the place itself where he was about to suffer is level, so that it affords a noble spectacle, with its trees thickly planted on all sides. But as, by the extent of the space beyond, the view was not attainable to the confused crowd, persons who favoured him had climbed up into the branches of the trees, that there might not even be wanting to him (what happened in the case of Zacchæus), that he was gazed upon from the trees. And now, having with his own hands bound his eyes, he tried to hasten the slowness of the executioner, whose office was to wield the sword, and who with difficulty clasped the blade in his failing right",
+ "proposal": {
+  "speaker": "Cyprian",
+  "setting": {
+   "said_by": "Cyprian",
+   "occasion": "Cyprian's trial before the proconsul, when the sentence is read",
+   "answers": "the vision in which the judge had not read the sentence"
+  },
+  "claim": "The passage shows that Pontius reports a sentence calling Cyprian an enemy of the gods, with discipline to be made firm by his blood."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

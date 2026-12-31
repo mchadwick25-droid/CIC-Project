@@ -1,0 +1,570 @@
+{
+  "knownFor": "A philosopher who became a Christian teacher at Rome, defended Christians to the emperor, and was beheaded for refusing to sacrifice.",
+  "shortDescription": "Justin was a Greek-speaking philosopher from Flavia Neapolis in Palestine who became a Christian and still called himself a philosopher. At Rome he wrote to the emperor in defense of the Christians, and for that faith he was beheaded there.",
+  "datesNote": "He wrote the First Apology about 150, by his own count of a hundred and fifty years since Christ's birth under Quirinius. He died at Rome some years later, under the prefect Rusticus. No old source gives the year.",
+  "placeNote": "Flavia Neapolis in Palestine, a town in Samaria by the note to Eusebius's translation, then Rome",
+  "role": "Teacher and apologist",
+  "keyWorks": [
+    {
+      "title": "First Apology",
+      "about": "addressed to Antoninus Pius, with the Word shared by every race and a Sunday service"
+    },
+    {
+      "title": "Second Apology",
+      "about": "a shorter defense, in which he names Crescens"
+    },
+    {
+      "title": "Dialogue with Trypho",
+      "about": "his conversion story, and an argument with a Jewish man that the prophets spoke of Jesus"
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Date unknown",
+      "headline": "A seeker among the schools",
+      "witness": "Justin's own account, in his Dialogue with Trypho and his Apologies",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "He is from Flavia Neapolis in Palestine, the son of Priscus and grandson of Bacchius.",
+          "reference": "First Apology 1, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 72-75; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 13965-13969",
+          "note": "The note to Eusebius's translation places the town near the ruins of ancient Sychem, in Samaria (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22420-22422). Whether his own people were Samaritans is not settled: see the open questions."
+        },
+        {
+          "when": "Date unknown",
+          "text": "He goes first to a Stoic, from whom he learns nothing about God. A second teacher, called a Peripatetic, asks him to set a fee after the first days, and he leaves him. A Pythagorean asks if he has studied music, astronomy and geometry and sends him away when he has not. Then he joins a Platonist, who is new in his city, and hopes in his folly soon to see God.",
+          "reference": "Dialogue with Trypho 2, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 139-169",
+          "note": "His own account. He gives no place or year for any of these teachers."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Seeking quiet, he walks to a place not far from the sea, where an old man of gentle and dignified manner follows him. The old man tells him of men long before all the philosophers, blessed, just and loved by God, who spoke by the Holy Spirit and whom people call prophets, and tells him to pray that the gates of light be opened to him.",
+          "reference": "Dialogue 3 and 7, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 175-180 and cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 399-403, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 419-420",
+          "note": "Justin gives the old man no name and no calling."
+        },
+        {
+          "when": "Date unknown",
+          "text": "The old man goes away, bidding him pursue these things, and Justin never sees him again. A fire is lit at once in his soul and a love takes hold of him for the prophets and for the friends of Christ. Turning the old man's words over, he finds the Christian teaching the only sure and useful philosophy, and so he is a philosopher.",
+          "reference": "Dialogue 8.1-2, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 428-435; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17851-17857",
+          "note": "The Greek word for sure is rendered safe in the English edition."
+        },
+        {
+          "when": "Date unknown",
+          "text": "He says that while he still took pleasure in the teachings of Plato, hearing Christians slandered and seeing them unafraid of death and of all that is thought terrible, he judged it impossible that they lived in vice and love of pleasure.",
+          "reference": "Second Apology 12, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt lines 368-370; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 17172-17176",
+          "note": "He gives this in the Second Apology, which is later than the turn it helps to explain."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "Teaching at Rome in a philosopher's cloak",
+      "witness": "Eusebius and Jerome, who wrote long after Justin",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Eusebius says that, in the guise of a philosopher, he preached the divine word and contended for the faith in his writings, and that he lived at Rome.",
+          "reference": "Eusebius, Church History IV.11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22442-22456 and cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22595-22601",
+          "note": "Eusebius's translator reads in the guise of a philosopher as the philosopher's cloak, and says Justin refers to it in the Dialogue."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Jerome calls him a philosopher who wore the garb of a philosopher, and says he held discussions in the city of Rome.",
+          "reference": "Jerome, Lives of Illustrious Men 23, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39971-39974 and cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39991-39993"
+        }
+      ]
+    },
+    {
+      "when": "About 150",
+      "headline": "The defense to the emperor",
+      "witness": "Justin's own First Apology",
+      "lines": [
+        {
+          "when": "About 150",
+          "text": "He writes to the emperor Antoninus Pius, to his sons, to the Senate and to the whole people of Rome, on behalf of people of every race who are unjustly hated and abused, himself one of them.",
+          "reference": "First Apology 1, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 68-75; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 13961-13969",
+          "note": "The year is reached by his own count: he says it is a hundred and fifty years since Christ was born under Quirinius (First Apology 46, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1226-1229). None of the held sources records an answer from the emperor."
+        },
+        {
+          "when": "About 150",
+          "text": "He says Christians count themselves harmed by no one unless they are shown to be evildoers, and tells the rulers they can kill the Christians but not hurt them.",
+          "reference": "First Apology 2, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 93-96; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 13988-13994"
+        },
+        {
+          "when": "About 150",
+          "text": "He argues that a name is neither good nor bad apart from the deeds behind it, and that as far as the name Christian goes, Christians are most excellent.",
+          "reference": "First Apology 4, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 124-127; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 14037-14040",
+          "note": "The English edition's note explains the play on Christos, Christ, and chrestos, good."
+        },
+        {
+          "when": "About 150",
+          "text": "He points out that those accused before the rulers are not punished before they are proved guilty, yet for Christians the name is taken as the proof: a man who denies it is let go, and one who confesses it is punished for the confession.",
+          "reference": "First Apology 4, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 134-137 and cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 141-144"
+        },
+        {
+          "when": "About 150",
+          "text": "He says Christians are called godless because they will not worship such supposed gods, though they do not deny the true God, the father of justice and the other virtues.",
+          "reference": "First Apology 6, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 186-189",
+          "note": "The English edition prints atheists for the Greek word."
+        },
+        {
+          "when": "About 150",
+          "text": "He names Marcion of Pontus, still teaching, as one who holds that there is another god greater than the maker. He says he has a book against all the heresies and will give it to the rulers if they wish to read it.",
+          "reference": "First Apology 26, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 729-731 and cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 743-745",
+          "note": "Eusebius's translator notes that Justin's work against Marcion is lost, apart from a short fragment that Irenaeus keeps (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 22457-22460)."
+        },
+        {
+          "when": "About 150",
+          "text": "He teaches that Christ is the firstborn of God and the Word, in whom every race of people has had a share. Those who lived with the Word are Christians even if they were counted godless: Socrates and Heraclitus among the Greeks, and among those outside the Greeks Abraham, Ananias, Azarias, Misael and Elijah.",
+          "reference": "First Apology 46, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1230-1235; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15684-15696",
+          "note": "The Greek word logos means word, and also reason. The English edition's note reads the phrase as with reason, or the Word (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 15686-15688)."
+        },
+        {
+          "when": "About 150",
+          "text": "So that he will not seem unfair by leaving it out, he sets out how Christians dedicated themselves to God, made new through Christ.",
+          "reference": "First Apology 61, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1577-1579; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16229-16232"
+        },
+        {
+          "when": "About 150",
+          "text": "He describes the Sunday gathering. Christians from town and country meet in one place. The memoirs of the apostles or the writings of the prophets are read as long as time allows. The one presiding urges them to live by these good things. They stand and pray, and bread, wine and water are brought. The one presiding gives prayers and thanks as well as he can, the people say Amen, and portions are shared and sent by the deacons to those who are absent.",
+          "reference": "First Apology 67, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1759-1773; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16502-16528",
+          "note": "The memoirs of the apostles is his own name for the books read."
+        },
+        {
+          "when": "About 150",
+          "text": "Those who are well off give what they choose, and what is gathered is kept with the one presiding, who helps orphans and widows, those left in need by sickness or any other cause, prisoners, and strangers staying in the town: all who are in need.",
+          "reference": "First Apology 67, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1773-1778"
+        },
+        {
+          "when": "About 150",
+          "text": "He gives his reason for Sunday: it is the first day, on which God, changing the darkness and matter, made the world, and the day on which Jesus Christ our Savior rose from the dead.",
+          "reference": "First Apology 67, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1779-1785; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16527-16534",
+          "note": "He says he sets these things before the rulers for their consideration."
+        },
+        {
+          "when": "About 150",
+          "text": "He closes by asking the rulers to honor what seems to them reasonable and true, and, if it seems foolish, to disregard it, but not to decree death against the innocent as against enemies. He warns that they will not escape God's coming judgment if they persist in injustice.",
+          "reference": "First Apology 68, cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt lines 1788-1793"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The Dialogue with Trypho",
+      "witness": "Justin's own Dialogue with Trypho",
+      "lines": [
+        {
+          "when": "After the First Apology",
+          "text": "He recalls that he had a communication in writing with Caesar, and calls the Samaritans his people in the same sentence. So the Dialogue is later than his writing to the emperor.",
+          "reference": "Dialogue 120, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 5690-5694; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 24245-24252"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Walking at dawn in the colonnades of the Xystus, he is greeted by a man with his friends: Philosopher, greetings. The man says he approaches anyone he sees in such a dress, in the hope that something useful may come of the talk.",
+          "reference": "Dialogue 1, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 72-82",
+          "note": "The place is Justin's own. Eusebius, long after, says the talk was held in the city of Ephesus (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24309-24312)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "The man is Trypho, a Hebrew of the circumcision, who has fled the war that has just taken place and lives mostly in Greece, at Corinth.",
+          "reference": "Dialogue 1, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 87-89",
+          "note": "The Dialogue does not name the war."
+        },
+        {
+          "when": "Date unknown",
+          "text": "He argues, from the writings of the prophets that his hearers also hold, that they spoke of the Christ, whom he names as Jesus.",
+          "reference": "Dialogue 120 and 142, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 5672-5677 and cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 6603-6607; Eusebius's summary, Church History IV.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24309-24315"
+        },
+        {
+          "when": "Date unknown",
+          "text": "When Justin has told his turn, Trypho's companions laugh. Trypho says he admires Justin's zeal for the divine, but that it would have been better to keep to the philosophy of Plato or another, than to be deceived by false words and follow worthless men.",
+          "reference": "Dialogue 8, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 443-449"
+        },
+        {
+          "when": "Date unknown",
+          "text": "He tells Trypho that circumcision was given as a sign, so that his people alone would suffer what they now justly suffer: their lands laid waste, their cities burned, and no one of them allowed to set foot in Jerusalem.",
+          "reference": "Dialogue 16, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 788-791",
+          "note": "Justin's own charge in his own account."
+        },
+        {
+          "when": "Date unknown",
+          "text": "He charges them with killing the Righteous One and the prophets before him, and with cursing in their synagogues those who believe in Christ. He says they have no power now to be the Christians' murderers, but did so whenever they could.",
+          "reference": "Dialogue 16, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 801-806"
+        },
+        {
+          "when": "Date unknown",
+          "text": "At the end Trypho says he is especially glad of the meeting and asks Justin to remember them as friends. Justin urges them to put the Christ of the almighty God before their teachers. They leave praying for his safety, and he prays for them that they will see that Jesus is the Christ of God.",
+          "reference": "Dialogue 142, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt lines 6589-6607"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The second appeal and Crescens",
+      "witness": "Justin's own Second Apology",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "He writes of what happened in the city of Rome under Urbicus. A woman's former husband turns on her teacher, Ptolemaeus, and persuades a centurion to seize him and ask only whether he is a Christian. Ptolemaeus says yes and is kept long in prison. Before Urbicus he is asked the same, and confesses.",
+          "reference": "Second Apology 1-2, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt lines 97-100 and cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt lines 135-145",
+          "note": "The second text opens with the words O Romans, and whether it is a separate work from the First Apology is not settled."
+        },
+        {
+          "when": "Date unknown",
+          "text": "A Christian named Lucius protests to Urbicus that Ptolemaeus is charged with no adultery, murder, theft or other wrong, only with bearing the name Christian. Urbicus answers only that Lucius seems to be one of them too. Lucius agrees, and both are ordered led away. A third man who came forward is ordered punished.",
+          "reference": "Second Apology 2, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt lines 148-158",
+          "note": "Justin says punished and led away, and does not say executed."
+        },
+        {
+          "when": "Date unknown",
+          "text": "He says he expects to be plotted against and fixed to a stake by some of those he has named, or perhaps by Crescens. He says Crescens testifies in public against the Christians about what he does not know, and that Justin, questioning him, showed that he knows nothing of it. He adds that a Cynic, who makes indifference his goal, cannot know the good.",
+          "reference": "Second Apology 3, cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt lines 273-293; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16845-16855"
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "The trial before Rusticus",
+      "witness": "The account of his trial, by an author we do not know",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "Decrees are passed against Christians in town and country, to force them to pour out offerings to idols. Justin and others are seized and brought before Rusticus, the prefect of Rome.",
+          "reference": "Martyrdom of Justin 1, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1300-1306; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29266-29271",
+          "note": "The prefect is the governor of the city. The account gives no year."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Rusticus tells Justin to obey the gods at once and submit to the emperors. Justin answers that to obey the commandments of our Savior Jesus Christ is worthy of neither blame nor condemnation.",
+          "reference": "Martyrdom of Justin 2, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1308-1313; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29271-29274"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Asked what teachings he follows, Justin says he has tried to learn every teaching and has settled on the true teachings of the Christians, though they do not please those who hold false opinions.",
+          "reference": "Martyrdom of Justin 2, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1314-1317; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29275-29278"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Asked where the Christians meet, Justin says wherever each one chooses and can, since the God of the Christians is not shut in a place. Pressed for the place where he gathers his followers, he says he lives above one Martinus, at the bath, that he is in Rome for the second time, that he knows no other meeting, and that he shared the words of truth with anyone who came to him. Asked if he is a Christian, he says yes.",
+          "reference": "Martyrdom of Justin 3, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1339-1354; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29302-29314",
+          "note": "The words naming Martinus and the bath are marked as corrupt in Franchi's text (cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 1669-1677), and the copies read the bath's name differently (cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1363)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Six others are examined: Chariton, Charito, Euelpistus, Hierax, Paeon and Liberianus. Each says he or she is a Christian. Asked whether Justin made them Christians, Hierax says he was a Christian and will be, Paeon says they had it from their parents, and Euelpistus says he gladly heard Justin's words but learned it from his parents too.",
+          "reference": "Martyrdom of Justin 4, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1355-1400; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29323-29353",
+          "note": "Euelpistus is a servant of Caesar, freed by Christ."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Rusticus asks Justin if he believes he will go up to heaven if he is scourged and beheaded. Justin says he hopes to have God's gifts if he endures, for he knows that divine favor stays with all who have lived so until the whole world is finished. Rusticus asks again whether he supposes he will go up into the heavens to receive some reward, and Justin answers that he does not suppose it, but knows it and is fully sure.",
+          "reference": "Martyrdom of Justin 5, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1402-1411 and cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1420-1421; Franchi's text, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 1754-1757; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29362-29374",
+          "note": "For the word rendered gifts, the copies read gifts, teachings or dwellings (cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1405-1406, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1414; English note, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29365-29369)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Told to come together and sacrifice to the gods, Justin says no right-thinking person falls from piety to impiety. Rusticus threatens merciless punishment. Justin says that through prayer they can be saved even when punished, since this will be their salvation and confidence at the Lord's judgment seat. The others say: Do what you will, we are Christians and do not sacrifice to idols.",
+          "reference": "Martyrdom of Justin 5, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1421-1432; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29374-29387"
+        },
+        {
+          "when": "Date unknown",
+          "text": "Rusticus sentences those who refused to sacrifice to the gods and to yield to the emperor's command to be scourged and led away to be beheaded, according to the laws. They are beheaded at the accustomed place, and some of the faithful secretly take their bodies and lay them in a suitable place.",
+          "reference": "Martyrdom of Justin 5-6, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1433-1441; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29396-29406",
+          "note": "Some copies add that Justin died of hemlock (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 29219-29220). The account itself says scourged and beheaded."
+        }
+      ]
+    },
+    {
+      "when": "After his death",
+      "headline": "What his readers kept",
+      "lines": [
+        {
+          "when": "After his death",
+          "text": "Irenaeus quotes Justin's book against Marcion: Justin says he would not have believed the Lord himself, if he had announced any other than the one who is our framer, maker and nourisher.",
+          "reference": "Irenaeus, Against Heresies IV.6.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 44907-44917"
+        },
+        {
+          "when": "After his death",
+          "text": "Irenaeus also quotes Justin's remark that before the Lord's appearance Satan never dared to blaspheme God, since he did not yet know his own sentence.",
+          "reference": "Irenaeus, Against Heresies V.26.2, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 53355-53360"
+        },
+        {
+          "when": "After his death",
+          "text": "Irenaeus says Tatian was a hearer of Justin's and held no such views as long as he stayed with him. After Justin's martyrdom, he says, Tatian separated from the Church, puffed up by the thought of being a teacher, as if he were superior to others, and taught that marriage was corruption and fornication.",
+          "reference": "Irenaeus, Against Heresies I.28.1, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 33655-33671",
+          "note": "Irenaeus is hostile to Tatian. Tatian himself does not say he heard Justin, and no source names the city."
+        },
+        {
+          "when": "After his death",
+          "text": "Hippolytus calls Tatian a disciple of Justinus the Martyr who did not hold the same opinions as his master.",
+          "reference": "Hippolytus, Refutation VIII, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 13005-13006"
+        },
+        {
+          "when": "After his death",
+          "text": "Tatian calls him the most admirable Justin and repeats his teaching that the demons people worship as gods are like robbers who capture people and give them back for a ransom.",
+          "reference": "Tatian, Address to the Greeks 18, cic/texts/tatian_oratio-ad-graecos-grc-lat_otto1851.txt lines 7956-7960; English, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 6526-6533"
+        },
+        {
+          "when": "After his death",
+          "text": "Tatian says Crescens, who professed to despise death, was so afraid of it that he tried to bring death on Justin, and on Tatian too, because Justin, proclaiming the truth, had shown the philosophers to be gluttons and cheats.",
+          "reference": "Tatian, Address 19, cic/texts/tatian_oratio-ad-graecos-grc-lat_otto1851.txt lines 8105-8111; English, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 6550-6556",
+          "note": "Eusebius's copy of this sentence lacks the words on me too. His translator reports that others charged him with changing it, and doubts he did so on purpose (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 23876-23914)."
+        },
+        {
+          "when": "After his death",
+          "text": "Tertullian names Justin among those who wrote against the founders of the heresies in their own time, and calls him \"Justin, philosopher and martyr\".",
+          "reference": "Tertullian, Against the Valentinians 5, cic/texts/anf03_tertullian.xml lines 43157-43163"
+        },
+        {
+          "when": "After his death",
+          "text": "Eusebius, who wrote long after, says Justin left a great many writings, and that he won the prize of martyrdom through a plot laid against him by Crescens, whom Justin had often refuted in public.",
+          "reference": "Eusebius, Church History IV.16 and IV.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 23749-23799 and cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 24209-24212"
+        },
+        {
+          "when": "After his death",
+          "text": "Eusebius says Tatian formed a combination and collection of the Gospels, to which he gave the title Diatessaron.",
+          "reference": "Eusebius, Church History IV.29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 26424-26433",
+          "note": "Eusebius adds that he does not know how Tatian did it."
+        },
+        {
+          "when": "After his death",
+          "text": "Jerome lists his works and says that, accused of being a Christian, through the efforts and wiles of Crescens he shed his blood for Christ.",
+          "reference": "Jerome, Lives of Illustrious Men 23, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 39971-39997"
+        }
+      ]
+    }
+  ],
+  "legacy": {
+    "traces": [
+      "Irenaeus of Lyon and Hippolytus of Rome both say Tatian, who wrote the Address to the Greeks, heard Justin teach.",
+      "Irenaeus of Lyon quotes his book against Marcion, in which Justin says he would not have believed the Lord himself had he announced any God other than our maker.",
+      "Tatian calls him the most admirable Justin and repeats his teaching that the gods people worship are demons who act like robbers."
+    ],
+    "remembered": [
+      "The account of his trial before Rusticus was kept as the Martyrdom of Justin.",
+      "Eusebius of Caesarea calls him \"a genuine lover of the true philosophy.\"",
+      "Tertullian names him \"Justin, philosopher and martyr\", and Hippolytus of Rome calls him Justinus the Martyr."
+    ]
+  },
+  "uncertain": [
+    "Whether Crescens brought about his death. Justin says only that he expects a plot against him by some of those he has named, or perhaps by Crescens. Tatian says Crescens tried to bring death on Justin and on Tatian too. Eusebius says Justin was martyred through a plot laid by Crescens, and Jerome says the same, both long after. The account of his trial does not name Crescens.",
+    "The year of his death. No old source gives it. Eusebius dates it only by a phrase, about this time, which his translator's note reads as the reign of Marcus Aurelius and Lucius Verus. Epiphanius, writing long after, puts it under the prefect Rusticus and the emperor Hadrian, when Justin was thirty. The account of his trial names Rusticus and no emperor.",
+    "The author and date of the account of his trial are unknown. The Greek is held in two printed texts, which differ in places, as in the word for what Justin hopes to have if he endures. Some copies add that Justin died of hemlock; the account itself says scourged and beheaded.",
+    "Whether he was a Samaritan by birth. He calls the Samaritans his people, and Epiphanius says he was a Samaritan by descent. He names his father and grandfather as Priscus and Bacchius.",
+    "Whether the Second Apology is a separate work. Eusebius and Jerome speak of a second work addressed to Marcus Aurelius and Lucius Verus, but the held Greek's second text opens with the words O Romans and names no emperor in its opening.",
+    "Where the Dialogue took place. Justin names only the colonnades of the Xystus. Eusebius, long after, says the city of Ephesus.",
+    "Where Tatian heard him. Irenaeus and Hippolytus say Tatian was his hearer, but Tatian does not say so himself, and no source names the city."
+  ],
+  "sources": {
+    "ownWords": [
+      {
+        "title": "First and Second Apology; Dialogue with Trypho",
+        "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+        "language": "English"
+      },
+      {
+        "title": "First Apology (Greek)",
+        "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+        "language": "Greek"
+      },
+      {
+        "title": "Second Apology (Greek)",
+        "file": "cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt",
+        "language": "Greek"
+      },
+      {
+        "title": "Dialogue with Trypho (Greek)",
+        "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+        "language": "Greek"
+      }
+    ],
+    "about": [
+      {
+        "title": "The Martyrdom of the Holy Martyrs Justin, Chariton and others",
+        "author": "Unknown",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+      },
+      {
+        "title": "Against Heresies I.28.1, IV.6.2 and V.26.2",
+        "author": "Irenaeus of Lyon",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+      },
+      {
+        "title": "Refutation of All Heresies, Book VIII",
+        "author": "Hippolytus of Rome",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+      },
+      {
+        "title": "Address to the Greeks 18, 19 and 42",
+        "author": "Tatian",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+      },
+      {
+        "title": "Oratio ad Graecos 18 and 19 (Greek, ed. Otto)",
+        "author": "Tatian",
+        "date": "1851",
+        "language": "Greek",
+        "file": "cic/texts/tatian_oratio-ad-graecos-grc-lat_otto1851.txt"
+      },
+      {
+        "title": "Against the Valentinians 5",
+        "author": "Tertullian",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf03_tertullian.xml"
+      },
+      {
+        "title": "Against the Valentinians 5 (Latin, ed. Kroymann)",
+        "author": "Tertullian",
+        "date": "1906",
+        "language": "Latin",
+        "file": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt"
+      },
+      {
+        "title": "Church History, Book 4, chapters 8, 11, 16, 18 and 29",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Lives of Illustrious Men 23",
+        "author": "Jerome",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+      },
+      {
+        "title": "Panarion 46 (Greek, ed. Karl Holl)",
+        "author": "Epiphanius of Salamis",
+        "date": "1922",
+        "language": "Greek",
+        "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+      },
+      {
+        "title": "The Martyrdom of Justin and his companions, Greek, in Acta martyrum selecta (ed. Oscar von Gebhardt)",
+        "author": "Unknown",
+        "date": "1902",
+        "language": "Greek",
+        "file": "cic/texts/acta-martyrum-selecta_gebhardt1902.txt"
+      },
+      {
+        "title": "The Martyrdom of Justin and his companions, Greek, Franchi de' Cavalieri's text, in Ausgewählte Märtyrerakten (ed. Rudolf Knopf and Gustav Krüger)",
+        "author": "Unknown",
+        "date": "1929",
+        "language": "Greek",
+        "file": "cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt"
+      }
+    ]
+  },
+  "briefSources": [
+    {
+      "title": "Dialogue with Trypho",
+      "author": "Justin Martyr",
+      "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt"
+    },
+    {
+      "title": "First Apology",
+      "author": "Justin Martyr",
+      "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt"
+    },
+    {
+      "title": "The Martyrdom of the Holy Martyrs Justin, Chariton and others, tr. Dods",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+      "title": "Against Heresies I.28.1 and IV.6.2",
+      "author": "Irenaeus of Lyon",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml"
+    },
+    {
+      "title": "Refutation of All Heresies, Book VIII",
+      "author": "Hippolytus of Rome",
+      "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+      "title": "Address to the Greeks 18",
+      "author": "Tatian",
+      "file": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml"
+    },
+    {
+      "title": "Against the Valentinians 5",
+      "author": "Tertullian",
+      "file": "cic/texts/anf03_tertullian.xml"
+    }
+  ],
+  "briefReferences": [
+    "Dialogue 2 (Greek, Archambault, cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 139-169): the Stoic, the Peripatetic, the Pythagorean and the Platonist. Dialogue 3 and 7 (cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 175-180, 399-403): the old man near the sea, and the prophets, older than all the philosophers.",
+    "Dialogue 8.1-2 (cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 428-435; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml 17851-17857): he never sees the old man again; the fire in his soul, the only sure and useful philosophy, and why he is a philosopher.",
+    "Dialogue 1 (cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 72-82): Trypho greets him as a philosopher because of his dress. Eusebius, Church History IV.11, with the translator's note (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml 22420-22422, 22442-22456, 22595-22601): Flavia Neapolis in Samaria; in the guise of a philosopher he preached the divine word at Rome.",
+    "First Apology 1 (cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt 68-75; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml 13961-13969): Justin, of Flavia Neapolis, writes to Antoninus Pius, his sons and the Senate on behalf of people of every race unjustly hated and abused, himself one of them. First Apology 46 (cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt 1226-1229): a hundred and fifty years since Christ's birth.",
+    "First Apology 4 (cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt 124-127): a name is judged neither good nor bad apart from the deeds behind it. First Apology 6 (cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt 186-189): Christians called godless because they will not worship such gods.",
+    "First Apology 46 (cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt 1230-1235; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml 15684-15692, with the note on μετὰ λόγου, with reason or the Word): Christ the firstborn of God and the Word, shared by every race; those who lived with the Word are Christians though counted godless, Socrates and Heraclitus among them.",
+    "First Apology 61 and 67 (cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt 1577-1579, 1759-1785; English, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml 16229-16232, 16502-16534): so as not to leave it out, what Christians did when they met on Sunday: the memoirs of the apostles or the prophets read, prayer, bread and wine, and gifts for orphans, widows, prisoners and strangers; his reason for Sunday.",
+    "Dialogue 1 (cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 87-89): Trypho, a Hebrew who fled the recent war. Dialogue 120 (cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 5690-5694): writing to Caesar, so the Dialogue is later than the First Apology. Dialogue 16 (cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 788-791): his people's present sufferings justly suffered. Dialogue 142 (cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt 6589-6607): the parting as friends, each praying for the other.",
+    "Martyrdom of Justin (Greek, Otto's text, cic/texts/acta-martyrum-selecta_gebhardt1902.txt 1300-1441; Franchi's text, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt 1754-1757; English tr. Dods, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml 29266-29406): the six companions before Rusticus, prefect of Rome; the order to obey the gods and submit to the emperors, said to Justin; Rusticus's question and Justin's answer; the sentence on those who refused to sacrifice, scourging and beheading. Dods (same English file 29216-29218): nothing known of its date or author.",
+    "First Apology 26 (cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt 729-731): Marcion's other, greater God. Irenaeus, Against Heresies IV.6.2 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml 44907-44919): Justin's book against Marcion, for the one God who made us.",
+    "Irenaeus, Against Heresies I.28.1 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml 33655-33671): Tatian a hearer of Justin, who after his martyrdom separated from the Church and taught that marriage was corruption. Hippolytus, Refutation VIII (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml 13005-13006): Tatian a disciple of Justin. Tatian, Address 18 (Greek, cic/texts/tatian_oratio-ad-graecos-grc-lat_otto1851.txt 7956-7960; English, cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml 6526-6533): the most admirable Justin, and the gods as robbers who hold people for ransom.",
+    "Tertullian, Against the Valentinians 5 (cic/texts/anf03_tertullian.xml 43161-43163; Latin, cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt 9708): Justin, philosopher and martyr."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "At once a fire was lit in my soul. A love took hold of me for the prophets, and for those men who are friends of Christ. As I turned his words over in my mind, I found this to be the only philosophy that is sure and useful. That is how, and why, I am a philosopher.",
+      "printed": "Ἐμοὶ δὲ παραχρῆμα πῦρ ἐν τῇ ψυχῇ ἀνήφθη, καὶ ἔρως εἶχέ με τῶν προφητῶν καὶ τῶν ἀνδρῶν ἐκείνων, οἵ εἰσι Χριστοῦ φίλοι· διαλογιζόμενός τε πρὸς ἐμαυτὸν τοὺς λόγους αὐτοῦ ταύτην μόνην εὕρισκον φιλοσοφίαν ἀσφαλῆ τε καὶ σύμφορον. Οὕτως δὴ καὶ διὰ ταῦτα φιλόσοφος ἐγώ.",
+      "work": "Dialogue with Trypho 8.1-2, Greek, ed. Georges Archambault",
+      "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+      "lines": "429-435",
+      "englishPrinted": "But straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me; and whilst revolving his words in my mind, I found this philosophy alone to be safe and profitable. Thus, and for this reason, I am a philosopher.",
+      "englishFile": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "englishLines": "17853-17857",
+      "uncertain": "Πῦρ is rendered \"fire\", where the ANF English prints \"flame\"; ἀσφαλῆ is rendered \"sure\", where it prints \"safe\", and σύμφορον \"useful\", where it prints \"profitable\"; \"At once\" renders παραχρῆμα, and \"That is how, and why\" renders Οὕτως δὴ καὶ διὰ ταῦτα."
+    },
+    {
+      "modern": "We have been taught that Christ is the firstborn of God. We have shown already that he is the Word, in whom every race of people has had a share. And those who lived with the Word are Christians, even if they were counted godless.",
+      "printed": "Τὸν Χριστὸν πρωτότοκον τοῦ θεοῦ εἶναι ἐδιδάχθημεν καὶ προεμηνύσαμεν λόγον ὄντα, οἷ πᾶν γένος ἀνθρώπων μετέσχε. Καὶ οἱ μετὰ λόγου βιώσαντες Χριστιανοί εἰσι, κἂν ἄθεοι ἐνομίσθησαν",
+      "work": "First Apology 46, Greek, ed. Gerhard Rauschen",
+      "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+      "lines": "1230-1233",
+      "englishPrinted": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers; and those who lived reasonably are Christians, even though they have been thought atheists",
+      "englishFile": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "englishLines": "15684-15692",
+      "uncertain": "The file prints οἷ for οὗ (of whom). \"Lived with the Word\" renders μετὰ λόγου, which the ANF English prints as \"lived reasonably\", with a note giving with reason, or the Word; \"godless\" renders ἄθεοι, where the ANF English prints \"atheists\"."
+    },
+    {
+      "modern": "So you suppose that you will go up into the heavens, to receive some good rewards?",
+      "printed": "Do you suppose, then, that you will ascend into heaven to receive some recompense?",
+      "work": "Martyrdom of Justin V.3 (Rusticus), English tr. Dods",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "29371-29372",
+      "uncertain": "The Greek is held only in damaged scans (Franchi's text, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 1754-1756, with Greek letters read as Latin; Otto's text, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1410-1411), so the English is printed alone. \"Good\" renders χρηστάς, which stands in Franchi's text and not in Otto's text or the English."
+    },
+    {
+      "modern": "I do not suppose it. I know it for certain, and I am fully sure of it.",
+      "printed": "I do not suppose it, but I know and am fully persuaded of it.",
+      "work": "Martyrdom of Justin V.3 (Justin), English tr. Dods",
+      "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
+      "lines": "29373-29374",
+      "uncertain": "The Greek is held only in damaged scans (Franchi's text, cic/texts/knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt lines 1756-1757, with Greek letters read as Latin; Otto's text, cic/texts/acta-martyrum-selecta_gebhardt1902.txt lines 1420-1421), so the English is printed alone. \"For certain\" renders ἀκριβῶς, which stands in Franchi's text and not in Otto's text or the English."
+    },
+    {
+      "modern": "Justin, philosopher and martyr.",
+      "printed": "Justin, philosopher and martyr",
+      "work": "Against the Valentinians 5, English tr. in Ante-Nicene Fathers",
+      "file": "cic/texts/anf03_tertullian.xml",
+      "lines": "43162-43163",
+      "original": "lustinus, philosophus et martyr",
+      "originalFile": "cic/texts/tertullian_opera-pars3-lat_kroymann-csel47.txt",
+      "originalLines": "9708",
+      "secondReading": "checked at card",
+      "uncertain": "The Latin file prints l for the capital I in Iustinus."
+    }
+  ]
+}

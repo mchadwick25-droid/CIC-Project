@@ -1,0 +1,14 @@
+source_file: white-andrew_relatio-itineris-in-marylandiam-lat_dalrymple1874.txt
+assignments:
+- row_id: white-andrew_relatio-itineris-in-marylandiam-lat_dalrymple1874--relatio-itineris
+  work: White, Relatio Itineris in Marylandiam (the 1874 edition with the English)
+  author: white-andrew
+  locus: the Latin from file line 207 to 3540; the English from 229
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: A Jesuit's own Latin report of the Maryland colony and mission, 1633-1638, with the English beside
+    it. Whether Maryland falls inside the Jesuits' entry (1540-1650) or in an entry of its own is the
+    tree's question (S-83).
+  language: lat-eng

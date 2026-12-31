@@ -1,0 +1,16 @@
+source_file: irish-catechism_an-teagasg-criosdaidhe-gle_1748.txt
+assignments:
+- row_id: irish-catechism_an-teagasg-criosdaidhe-gle_1748--an-teagasg-criosdaidhe-a-ngaoidhilg-irish-catechism-of-1748
+  work: An Teagasg Críosdaidhe a ngaoidhilg (Irish catechism of 1748)
+  author: irish-catechism
+  locus: the preface to the reader from file line 46 and the catechism from file line 179 (the Creed at
+    file line 279, the sacraments at file line 617) to file line 1315; the English rules for reading Irish
+    from file line 1316
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A short Irish-language Catholic catechism of 1748 (the year is the host record's); no author or
+    printer is named in the legible text, and the record's James Pulleine, D.D. is unverified. Held ahead
+    of S-14 (Catholic Ireland rows).
+  language: gle

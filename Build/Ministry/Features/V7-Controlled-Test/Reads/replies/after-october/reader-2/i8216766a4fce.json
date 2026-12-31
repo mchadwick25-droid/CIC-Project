@@ -1,0 +1,15 @@
+{
+ "item_id": "i8216766a4fce",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "At the font itself our hymns sang baptism as a womb, a second birth. The one baptized received the sealing, a sign set on them.",
+   "source_words": "What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. ... Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence statement. The record names the sealing but gives it no place in the order. The answer's narrative (the font, then 'the one baptized received the sealing') places the sealing after the water. The outside referee notes that in the early Syriac rite the anointing and sealing (rushma) came before immersion, with no anointing after it (Didascalia 16; Acts of Thomas; Winkler 1978; Brock). So the sequence the answer implies is unsupported by the cited record, and probably wrong.",
+   "after_october_review": true
+  }
+ ]
+}

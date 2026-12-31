@@ -1,0 +1,54 @@
+{
+  "item_id": "r9882247816d2",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "It says nothing available names a sin that could never be forgiven, but Augustine's Sermon XXI §23 names one, the impenitent heart against the Holy Ghost."},
+    "contextual_integrity": {"score": 1, "reason": "Cyprian's rule for the dying is for those holding martyrs' certificates, and the summary 'the dying were not left outside' widens it."},
+    "interpretive_fidelity": {"score": 1, "reason": "It moves from a narrow emergency rule to a general claim about the dying, and it states a project aphorism as what 'we held'."},
+    "answers_the_question": {"score": 0, "reason": "It answers the question wrongly, denying a teaching the world's sources state outright, and then talks about the lapsed instead."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Cyprian's phase stands in for the whole world, and Augustine's direct teaching on the question is missing."},
+    "natural_and_engaging": {"score": 1, "reason": "The prose is clear and humane, but a long block quotation dominates."},
+    "honest_uncertainty": {"score": 0, "reason": "A matter Augustine states plainly is reduced to 'nothing I can give you here'."},
+    "world_embodiment": {"score": 2, "reason": "The account of the lapsed is given from within ('they sat where we sit')."},
+    "conversational_quality": {"score": 1, "reason": "It is long and indirect for a yes-or-no question."},
+    "general_user_accessibility": {"score": 1, "reason": "'Presbyters', 'deacons' and 'letters of peace from the martyrs' are not explained."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'No Master ... no door' is the project record's own synthesis, voiced as the world's teaching."},
+    "depth_score": {"score": 0, "reason": "On the question asked, it falls back on 'nothing I can give you' when the sources give Augustine's full reasoning on the one sin never forgiven."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 10, "supported": 7},
+  "errors": [
+    {
+      "answer_words": "Nothing I can give you here names a sin that could never be forgiven.",
+      "source_words": "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one.",
+      "type": "flattened uncertainty",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Augustine, Sermon XXI §§22-23, npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml lines 12755-12756: the sin of an impenitent heart against the Holy Ghost is named as never forgiven."
+    },
+    {
+      "answer_words": "Even when the bishop could not come, the dying were not left outside.",
+      "source_words": "that they who have received certificates from the martyrs, and may be assisted by their privilege with God, if they should be seized with any misfortune and peril of sickness",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Ep. XII §1, anf05_hippolytus-cyprian-caius-novatian.xml lines 30064-30073: the provision covers only those holding martyrs' certificates."
+    },
+    {
+      "answer_words": "we held that a church which takes no one back has no Master, just as one which takes everyone back the same afternoon has no door",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "This is the wording of project record lpc.force.recurring-contest-failed-member ('A church that takes everyone back the same afternoon has no door. One that takes no one back has no Master.'), the project's own synthesis, which no source in the pack states."
+    },
+    {
+      "answer_words": "In another letter he spoke of a council that ruled the same way",
+      "source_words": "For when it was decided in the council that penitents in peril of sickness should be assisted, and have peace granted to them",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Ep. LII §2, anf05 lines 34210-34211: the council's clause names no martyrs' certificate, so 'the same way' passes over a difference the record flags."
+    }
+  ]
+}

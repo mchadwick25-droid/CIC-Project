@@ -1,0 +1,38 @@
+{
+ "item_id": "rd98e12fbba1c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Stone quotation matches the record's rendering of Demonstration I.2, and the order, the virtues, the king's dwelling and the judgment of a small fault all match I.3, I.4 and XXII.18 in npnf213."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's building image and his teaching on the judgment are used as they work in his own Demonstrations on faith and on death."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no single saving act and leaves the reckoning to the judge, which is what the sources bear."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'both' in the first words and then explains."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The teaching is attributed to 'our teacher', the Persian sage, rather than presented as every voice in the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It uses the world's own images of the Stone, the house and the king's dwelling in a natural voice."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no single act is named in the writings and leaves the reckoning to the judge."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as one who received the sage's teaching."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to a deep question, with three short paragraphs."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain; 'justified' and 'Demonstration' are the only slightly specialist words and the sense is clear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or later frames."},
+  "depth_score": {"score": 2, "reason": "It gives Aphrahat's own sequence, image and judgment teaching, with the tradition's reasoning intact."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "first a person believes, and believing, loves; loving, hopes; hoping, is justified, and then is made perfect.",
+   "source_words": "When he hopes, he is justified. When he is justified, he is perfected. When he is perfected, he is consummated.",
+   "type": "other: slight truncation of the sequence",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration I.3, lines 24618-24624; the last step, 'consummated', is dropped, which is harmless but presents a shortened list as the whole order."
+  },
+  {
+   "answer_words": "For the one who falls on the way, he named penitence as the medicine for the wound.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.limit.what-must-one-do cites Hallock VII.2 for this, but source_passages_unresolved lists that passage as not located, so it cannot be confirmed from the pack."
+  }
+ ]
+}

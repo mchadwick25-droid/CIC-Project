@@ -1,0 +1,14 @@
+{
+ "item_id": "i5b8eabf749c9",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "And the Paschal night, when the catechumens crossed from the long preparation into baptism and first received the bread and cup",
+   "source_words": "This work is variously called grace, χάρισμα and illumination, and perfection, and washing",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Instructor I.6 (anf02 lines 19262-20137) names baptism but gives it no season or night. My filed error on this sentence says it has no support. This is a separate error: the sentence states a disputed question as settled. Talley (The Origins of the Liturgical Year, 1986) and Bradshaw and Johnson (The Origins of Feasts, Fasts and Seasons) argue for an Alexandrian tradition that tied baptism to the end of a forty-day fast after Epiphany. They find Easter baptism secure only later. The outside referee raised the same point."
+  }
+ ]
+}

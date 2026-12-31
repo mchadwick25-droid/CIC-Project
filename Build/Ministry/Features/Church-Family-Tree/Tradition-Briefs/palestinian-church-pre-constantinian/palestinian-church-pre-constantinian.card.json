@@ -1,0 +1,1106 @@
+{
+ "shortDescription": "In Roman Palestine, above all at Caesarea, Christians such as the church elder Pamphilus gave themselves to the Scriptures and to those in need. In the persecution that began in 303 and lasted eight years, many of them confessed one God and Christ Jesus as king, and died for it. The church of Roman Palestine is the tree's own name; the record speaks of the bishops of Palestine and of two seats, Caesarea and Jerusalem.",
+ "briefSources": [
+  {
+   "title": "Church History and the Martyrs of Palestine (shorter form), in English",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+  },
+  {
+   "title": "Church History, Books VI to X, and the Martyrs of Palestine, in Greek",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt"
+  },
+  {
+   "title": "The Passion of Procopius, the first chapter of the longer Martyrs of Palestine, in Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt"
+  },
+  {
+   "title": "Chronicle, in Jerome's Latin",
+   "author": "Eusebius of Caesarea",
+   "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+  },
+  {
+   "title": "Lives of Illustrious Men and Apology against Rufinus, in English",
+   "author": "Jerome",
+   "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+  },
+  {
+   "title": "Letter 34 to Marcella, in Latin",
+   "author": "Jerome",
+   "file": "cic/texts/jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt"
+  },
+  {
+   "title": "Apology for Origen, Book I, in Rufinus's Latin",
+   "author": "Pamphilus",
+   "file": "cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt"
+  },
+  {
+   "title": "Library 118, on Pamphilus and the Defense of Origen",
+   "author": "Photius",
+   "file": "cic/texts/photius_library-v1_freese1920.txt"
+  },
+  {
+   "title": "Letter to Origen, Origen's Letter to Africanus and Against Celsus, in English",
+   "author": "Julius Africanus and Origen",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml"
+  },
+  {
+   "title": "Commentary on John, in English",
+   "author": "Origen",
+   "file": "cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml"
+  },
+  {
+   "title": "Epistle to Aristides and fragments of the Chronography, in English",
+   "author": "Julius Africanus",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+  },
+  {
+   "title": "Oration and Panegyric addressed to Origen, in English",
+   "author": "Gregory Thaumaturgus",
+   "file": "cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml"
+  },
+  {
+   "title": "Letter 75 to Cyprian, in Latin",
+   "author": "Firmilian of Caesarea in Cappadocia",
+   "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt"
+  },
+  {
+   "title": "Letter 75 to Cyprian, in English",
+   "author": "Firmilian of Caesarea in Cappadocia",
+   "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+  },
+  {
+   "title": "Panarion 64, in Greek",
+   "author": "Epiphanius of Salamis",
+   "file": "cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt"
+  },
+  {
+   "title": "Church History V.21, in English",
+   "author": "Sozomen",
+   "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+  },
+  {
+   "title": "A Syriac chronicle, in Latin",
+   "file": "cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt"
+  }
+ ],
+ "timeline": [
+  {
+   "when": "From the siege under Hadrian to about 189",
+   "headline": "Jerusalem's bishops run in a line from the siege under Hadrian to Narcissus",
+   "witness": "Eusebius of Caesarea, writing at Caesarea more than a century later, and Jerome's Latin version of his Chronicle",
+   "lines": [
+    {
+     "when": "after the siege under Hadrian",
+     "text": "Eusebius counts Narcissus the fifteenth bishop of Jerusalem since the siege of the Jewish people under Hadrian, and the thirtieth in regular succession from the apostles. From that time, he says, the church at Jerusalem was made up of Gentiles, after those of the circumcision, the Jewish believers, and Marcus was the first Gentile bishop to lead it.",
+     "reference": "Eusebius, Church History V.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 28831-28836, 28887-28888"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome's Latin Chronicle says the times of the single bishops of Jerusalem could not be told apart, because the years of their episcopates have not been kept down to the present day.",
+     "reference": "Jerome, Chronicle, Jerusalem's bishops, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43249-43257"
+    }
+   ]
+  },
+  {
+   "when": "In the time of Victor, bishop of Rome from about 189",
+   "headline": "The bishops of Palestine meet on the passover and write to the churches",
+   "witness": "Eusebius, who quotes the bishops' own closing words, and Jerome's Latin Chronicle",
+   "lines": [
+    {
+     "when": "in the time of Victor, bishop of Rome",
+     "text": "Eusebius says bishops everywhere, by letters among them, drew up one decree: the resurrection of the Lord is to be kept on no day but the Lord's day. He adds that a writing of those gathered in Palestine is still extant, with Theophilus, bishop of Caesarea, and Narcissus, bishop of Jerusalem, presiding.",
+     "reference": "Eusebius, Church History V.23.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31262-31269",
+     "note": "About 189 is counted from the start of Victor's time as bishop of Rome, which Eusebius places in the tenth year of the emperor Commodus. The meeting itself is not dated."
+    },
+    {
+     "when": "same meeting",
+     "text": "Eusebius says Narcissus and Theophilus joined Cassius, bishop of Tyre, Clarus of Ptolemais and those who met with them. Together they set out much about the tradition of the passover, the Christian Easter, which had come to them in succession from the apostles.",
+     "reference": "Eusebius, Church History V.25.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31679-31687",
+     "note": "The writing is lost except its closing words."
+    },
+    {
+     "when": "same meeting",
+     "text": "At the close they ask that copies of the letter go to every church, so that they give no opening to those who easily deceive their souls. They show that Alexandria keeps the day on the same date, since letters pass between the two churches.",
+     "reference": "Church History V.25.2, the bishops' closing words, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 31691-31696"
+    },
+    {
+     "when": "in the time of Commodus",
+     "text": "Jerome's Latin Chronicle names Narcissus of Jerusalem and Theophilus of Caesarea. It says Victor of Rome and Narcissus of Jerusalem, with Polycrates, Irenaeus, Bacchylus and very many shepherds of the churches, published in letters what seemed right to them.",
+     "reference": "Jerome, Chronicle, the passover question, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43382-43398"
+    }
+   ]
+  },
+  {
+   "when": "Early third century",
+   "headline": "Narcissus and Alexander lead the church at Jerusalem together, and Origen finds a translation of the Psalms at Jericho",
+   "witness": "Eusebius, quoting Alexander's own letters, and the people of Jerusalem, whose telling of Narcissus's wonder he reports; Jerome for Narcissus's age",
+   "lines": [
+    {
+     "when": "after the persecution under Severus",
+     "text": "Eusebius says Alexander, who stood out in his confession of Christ, was thought worthy of the bishopric of Jerusalem while Narcissus, his predecessor, was still living.",
+     "reference": "Eusebius, Church History VI.8.7, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33315-33320",
+     "note": "Eusebius gives no year."
+    },
+    {
+     "when": "date unknown",
+     "text": "The brethren of Jerusalem say that at the great vigil before Easter the oil for the lamps failed while the deacons watched through the night. They say Narcissus had water drawn and brought to him, prayed over it, and had it poured into the lamps, and that it became oil. Eusebius adds that many of the brethren there still kept a little of it as a memento.",
+     "reference": "Eusebius, Church History VI.9.1-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33334-33346",
+     "note": "A wonder, told in the brethren's voice as Eusebius reports it."
+    },
+    {
+     "when": "date unknown",
+     "text": "The people of Jerusalem tell that base men spread a terrible slander against Narcissus and swore to it with oaths, though the believers knew his life too well to be moved. He could not endure their wickedness, and since he had long followed the philosophic life, a strict, simple life of study and prayer, he left the whole body of the church and hid for many years in desert and secret places.",
+     "reference": "Eusebius, Church History VI.9.4-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33353-33372"
+    },
+    {
+     "when": "date unknown",
+     "text": "With Narcissus gone and no one knowing where he was, the heads of the neighboring churches thought it best to ordain another bishop, Dius. Germanio followed him, and then Gordius, in whose time Narcissus appeared again, as if raised from the dead, and the brethren begged him to take the bishopric back.",
+     "reference": "Eusebius, Church History VI.10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33399-33416"
+    },
+    {
+     "when": "date unknown",
+     "text": "Alexander came from Cappadocia, where he first held the bishopric, to Jerusalem to keep a vow and to learn about its places. Eusebius says another revelation seen at night by the people, and the agreement of the bishops of the neighboring churches, made him stay.",
+     "reference": "Eusebius, Church History VI.11.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33519-33532",
+     "note": "The night visions are in Eusebius's voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Alexander wrote to the Antinoites that Narcissus, who held the bishopric of Jerusalem before him, now joined him in prayer. He was one hundred and sixteen years old, and he urged them to be of one mind.",
+     "reference": "Eusebius, Church History VI.11.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33553-33556",
+     "note": "The Ante-Nicene Fathers English, in another volume, prints his one hundred and tenth year (cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 15701-15702). Jerome says about one hundred and sixteen (Lives of Illustrious Men 63, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40726-40730)."
+    },
+    {
+     "when": "date unknown, in prison",
+     "text": "Alexander wrote to the church of Antioch from prison. He says the Lord made his bonds light and easy there, since he had learned that by divine providence Asclepiades had taken up the bishopric of Antioch.",
+     "reference": "Eusebius, Church History VI.11.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33600-33606",
+     "note": "The letter does not name the place of the prison."
+    },
+    {
+     "when": "date unknown",
+     "text": "Alexander wrote to Origen that the friendship they had from their fathers should stay unshaken, warmer and stronger. He names Pantaenus and the holy Clement as his master and teacher.",
+     "reference": "Eusebius, Church History VI.14.8-9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 34335-34356"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says letters of learned men of that time were kept to his own day in the library at Aelia, the Roman name for Jerusalem. Alexander founded it while he led that church, and Eusebius drew material for his history from it.",
+     "reference": "Eusebius, Church History VI.20.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35434-35443",
+     "note": "No held line gives a year for the founding or a count of the books."
+    },
+    {
+     "when": "in the time of Antoninus, the son of Severus",
+     "text": "Eusebius says Origen added to the four chief translations of the Psalms a fifth, a sixth and a seventh. Origen states that he found one of them in a jar at Jericho.",
+     "reference": "Eusebius, Church History VI.16.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 34705-34713"
+    }
+   ]
+  },
+  {
+   "when": "About 220 and after; the letters are undated",
+   "headline": "Julius Africanus restores Emmaus, doubts the story of Susanna, and counts the world's years",
+   "witness": "Africanus's own letters and the fragments of his Chronography; Origen's reply in his own words; Eusebius and Jerome on his life",
+   "lines": [
+    {
+     "when": "about 220",
+     "text": "Jerome says Julius Africanus received a commission to restore the city of Emmaus, afterward called Nicopolis. His Latin Chronicle says Nicopolis was founded, with Africanus, the writer of the chronology, taking on the work of the embassy for it.",
+     "reference": "Jerome, Lives of Illustrious Men 63, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40745-40748; Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43625-43633",
+     "note": "About 220 is counted from the reign of the emperor Antoninus who followed Macrinus, the third year in the Chronicle. No held line says where Africanus lived."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says a letter of Africanus to Origen is still extant, doubting the story of Susanna in Daniel as spurious and fictitious, and that Origen answered it very fully. He also names Africanus's five books on chronology, and says Africanus tells there that he went to Alexandria for the great fame of Heraclas.",
+     "reference": "Eusebius, Church History VI.31.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36787-36797"
+    },
+    {
+     "when": "date unknown",
+     "text": "Africanus writes to Origen that, in his sacred discussion with Agnomon, Origen referred to the prophecy of Daniel told of his youth. Africanus once accepted it as genuine but now cannot see how it escaped Origen that this part of the book is spurious.",
+     "reference": "Africanus, Letter to Origen, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35069-35073",
+     "note": "No old source dates the letter. The printed letter names Agnomon as the man Origen debated."
+    },
+    {
+     "when": "date unknown",
+     "text": "Africanus writes that in the story Daniel asks Susanna's two accusers apart where they saw her. One says under a holm oak, and Daniel answers that the angel will saw him in two; the other says under a mastic tree, and Daniel threatens him with being split in two. In Greek, Africanus says, each threat sounds like the tree's name, but in Hebrew the words are quite distinct. All the books of the Old Testament, he adds, were translated from Hebrew into Greek.",
+     "reference": "Africanus, Letter to Origen, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35082-35095"
+    },
+    {
+     "when": "date unknown",
+     "text": "He adds that this section, with the other two at the end of the book, is not in the Daniel received among the Jewish people, and that its style differs. He ends by asking Origen to send back an echo, to answer and teach him, and sends greetings from the learned.",
+     "reference": "Africanus, Letter to Origen, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35111-35123"
+    },
+    {
+     "when": "in Origen's Caesarean years; no year given",
+     "text": "Origen answers from Nicomedia, where he had spent a few days. He says the Greek Daniel, with the Susanna story, is found in every church of Christ. When he checked the Hebrew copies against theirs, he found many other passages in the Greek that are not in the Hebrew.",
+     "reference": "Origen, Letter to Africanus, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35144-35145, 35161-35168",
+     "note": "The printed letter names Bassus in Origen's reply; no old source dates either letter."
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen asks whether, on such grounds, the churches must throw out the copies they use and tell the brethren to put away the sacred books among them.",
+     "reference": "Origen, Letter to Africanus, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35245-35248"
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen says he asked not a few Jewish people for the Hebrew words behind the play on words, and is cautious about saying whether anything in the Hebrew answers to it.",
+     "reference": "Origen, Letter to Africanus, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35299-35318"
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen guesses that those with a name for wisdom, the rulers and elders, took out of the people's books every passage that might bring them into discredit among the people.",
+     "reference": "Origen, Letter to Africanus, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35420-35423",
+     "note": "Origen's own view, given as his guess; no other held source speaks to it."
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen ends with greetings from his brother Ambrose, who wrote the letter at his dictation and corrected it as he pleased.",
+     "reference": "Origen, Letter to Africanus, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 35726-35728"
+    },
+    {
+     "when": "date unknown",
+     "text": "Africanus explains to Aristides that the two Gospel family lines of Jesus agree. In Israel the generations were counted either by nature, through lawful children, or by law, when a man raised up children to the name of a brother who died childless. One evangelist, he says, reckons by nature and the other by law.",
+     "reference": "Africanus, Epistle to Aristides, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 13025-13038"
+    },
+    {
+     "when": "date unknown",
+     "text": "He argues against making the family line a proof of Christ's kingship and priesthood by interchanges of names, which he calls religious trifling.",
+     "reference": "Africanus, Epistle to Aristides, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 12972-12975"
+    },
+    {
+     "when": "date unknown",
+     "text": "He reports that relatives of the Savior, called desposyni, came from Nazara and Cochaba, villages of Judea, to other parts of the country. They set out the family line from the Book of Days as exactly as they could.",
+     "reference": "Africanus, Epistle to Aristides, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 13195-13208",
+     "note": "As Africanus reports it."
+    },
+    {
+     "when": "date unknown",
+     "text": "He adds that the matter is not supported by testimony, because he has nothing more satisfactory or true to give on it, but that the Gospel states the truth in any case.",
+     "reference": "Africanus, Epistle to Aristides, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 13232-13235"
+    },
+    {
+     "when": "date unknown",
+     "text": "The Hebrew histories, Africanus says, give 5500 years up to the coming of the Word of salvation, announced in the time of the Caesars.",
+     "reference": "Africanus, Chronography, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 13611-13615"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Thallus, in his History, calls the darkness at the passion an eclipse of the sun without reason. It was a darkness brought by God because the Lord was then suffering, and calculation shows Daniel's seventy weeks completed at this time.",
+     "reference": "Africanus, Chronography, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 14274-14297"
+    },
+    {
+     "when": "date unknown",
+     "text": "Africanus asks that no one think him unskilled in astronomy, since he fixes the days of the year at 365 and a quarter.",
+     "reference": "Africanus, Chronography, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 14314-14316"
+    },
+    {
+     "when": "date unknown",
+     "text": "He says Jacob's shepherd tent, kept at Edessa until the time of the emperor Antonine, was destroyed by a thunderbolt. Jerome's Latin Chronicle has Abgar, a holy man, reigning at Edessa, as Africanus has it.",
+     "reference": "Africanus, Chronography, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 13777-13779; Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43600-43604"
+    }
+   ]
+  },
+  {
+   "when": "In the reign of the emperor Alexander, about 231, and after",
+   "headline": "Origen preaches at Caesarea, is ordained, moves there, and teaches pupils from other countries",
+   "witness": "Eusebius; the bishops of Jerusalem and Caesarea in their own letter; Origen in his own words; Gregory, a pupil, speaking at Caesarea",
+   "lines": [
+    {
+     "when": "before his ordination",
+     "text": "Origen went to Palestine and stayed at Caesarea. The bishops of that country asked him to preach and explain the Scriptures in public, though he was not yet ordained an elder of the church.",
+     "reference": "Eusebius, Church History VI.19.16, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35315-35322",
+     "note": "The year is not given in the held lines."
+    },
+    {
+     "when": "date unknown",
+     "text": "Demetrius, bishop of Alexandria, wrote that it was never heard of before for laymen to preach in the presence of bishops. Alexander of Jerusalem and Theoctistus of Caesarea answered that wherever people able to instruct the brethren are found, the holy bishops call on them to speak to the people. They gave three cases: Euelpis at Laranda, Paulinus at Iconium and Theodorus at Synada.",
+     "reference": "Eusebius, Church History VI.19.17-18, the bishops' letter, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35391-35401"
+    },
+    {
+     "when": "in the reign of the emperor Alexander",
+     "text": "Eusebius says the bishops of Caesarea and Jerusalem, notable among the bishops of Palestine, judged Origen worthy of the honor and ordained him an elder. Demetrius made accusations, and dared to include in them those who had raised him to the rank of elder.",
+     "reference": "Eusebius, Church History VI.8.4-5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 33218-33233"
+    },
+    {
+     "when": "in the reign of the emperor Alexander",
+     "text": "At this time, Eusebius says, Origen was sent to Greece on a pressing necessity in church affairs, went through Palestine, and was ordained an elder at Caesarea by the bishops of that country. The matters stirred up about him on this account, and the decisions of those who led the churches, would need a separate treatise. He says he told them to some extent in the second book of his Defense of Origen.",
+     "reference": "Eusebius, Church History VI.23.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 35956-35963",
+     "note": "The second book of the Defense is lost."
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says Origen, on his way to Athens by way of Palestine under a church letter, was ordained an elder by Theoctistus and Alexander, bishops of Caesarea and Jerusalem. He says Demetrius was so wildly enraged that he wrote everywhere to injure his reputation.",
+     "reference": "Jerome, Lives of Illustrious Men 54, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40534-40538",
+     "note": "Jerome and Eusebius name the same two bishops. Photius's summary of Pamphilus names a different bishop of Caesarea, in the next line.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Photius, in the ninth century, sums up Pamphilus's account: Origen was ordained by Theotecnus, bishop of Caesarea, contrary to the rule of the church and with the approval of Alexander of Jerusalem. After Origen was banished from Alexandria, Photius says, Theotecnus welcomed him at Caesarea, let him live there and gave him permission to preach.",
+     "reference": "Photius, Library 118, cic/texts/photius_library-v1_freese1920.txt lines 11479-11499",
+     "note": "Eusebius names Theoctistus as bishop of Caesarea in Origen's time and has Theotecnus come later (Church History VII.14).",
+     "confidence": "Contested"
+    },
+    {
+     "when": "about 231",
+     "text": "Origen moved from Alexandria to Caesarea, leaving the charge of the catechetical school, the school that taught those learning the faith, to Heraclas.",
+     "reference": "Eusebius, Church History VI.26, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36330-36334; Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43741-43743",
+     "note": "Eusebius places the move in the tenth year of the emperor Alexander; Jerome's Chronicle sets it against the eleventh. About 231 is counted from the start of that reign.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen says that after the storm in Alexandria he was brought out of Egypt. His ready writers did not appear to take down his words, and what he had written at Alexandria was not brought with him.",
+     "reference": "Origen, Commentary on John VI.1-2, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 24727-24755",
+     "note": "He names no city for his new home."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Firmilian, a bishop in Cappadocia, urged Origen to come to that country for the benefit of the churches. He also visited Origen in Judea and stayed some time to improve in divine things. Alexander of Jerusalem and Theoctistus of Caesarea attended Origen constantly as their only teacher, and let him explain the Scriptures and do the other work of church discourse.",
+     "reference": "Eusebius, Church History VI.27, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36373-36392"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says that while Origen carried on his customary duties at Caesarea, many pupils came to him from the district and from other countries. Among them was Theodorus, later distinguished among the bishops under the name of Gregory. Gregory and his brother Athenodorus stayed five years, and both later became bishops in Pontus.",
+     "reference": "Eusebius, Church History VI.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36568-36571, 36676-36684"
+    },
+    {
+     "when": "date unknown",
+     "text": "Gregory says the governor of Palestine had suddenly taken a friend of his, his sister's husband, into his service. This seemed the cause of his coming to Caesarea, but the real causes, he says, were different, and brought him blind and ignorant of the way to his salvation.",
+     "reference": "Gregory, Oration and Panegyric to Origen, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 2845-2894"
+    },
+    {
+     "when": "date unknown",
+     "text": "Gregory says love for the Holy Word, and for Origen, the Word's friend and advocate, took fire in him and in his companions.",
+     "reference": "Gregory, Oration and Panegyric to Origen, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 3018-3021"
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen taught geometry as the secure groundwork of all learning and astronomy to lift the pupils to what is highest above them, as ladders reaching the skies.",
+     "reference": "Gregory, Oration and Panegyric to Origen, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 3265-3270"
+    },
+    {
+     "when": "date unknown",
+     "text": "He introduced them to every school of Greek philosophy, so that they would be ignorant of no kind of Greek teaching. Then he counseled them to attach themselves to none of them and to devote themselves to God alone and the prophets, whom he explained himself.",
+     "reference": "Gregory, Oration and Panegyric to Origen, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 3877-3881, 3914-3918"
+    },
+    {
+     "when": "date unknown",
+     "text": "As he leaves, Gregory calls the place a paradise of comfort, where he and his companions had true gladness and pleasure.",
+     "reference": "Gregory, Oration and Panegyric to Origen, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 4001-4003"
+    },
+    {
+     "when": "about this time; no year given",
+     "text": "Eusebius says that, after a stay at Athens, Origen came back to Caesarea and completed ten books on the Song of Songs, five of which he had written at Athens. He says Origen prepared his commentaries on Isaiah and on Ezekiel about this time.",
+     "reference": "Eusebius, Church History VI.32.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36816-36881"
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen says the cave where Jesus was born and the manger are shown at Bethlehem. The sight is talked of in the surrounding places, he says, even among the enemies of the faith.",
+     "reference": "Origen, Against Celsus I.51, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 38155-38164",
+     "note": "What was shown and said; Origen does not date his visit."
+    },
+    {
+     "when": "date unknown",
+     "text": "Origen says he visited the places to inquire into the footsteps of Jesus, his disciples and the prophets. Bethabara, he says, is pointed out on the banks of the Jordan, where John is said to have baptized.",
+     "reference": "Origen, Commentary on John VI.24, cic/texts/anf09_gospel-of-peter-diatessaron-origen-commentaries.xml lines 26432-26440"
+    },
+    {
+     "when": "when Origen was over sixty",
+     "text": "Eusebius says Origen allowed his public discourses to be taken down by shorthand writers, a thing he had never before allowed.",
+     "reference": "Eusebius, Church History VI.36.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37093-37102",
+     "note": "Eusebius names no city."
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius, who opposed Origen and wrote more than a century later, tells that Origen was made at Alexandria to let incense fall into the fire of the altar. He says the confessors and martyrs who judged him cast him out of the church, and that he withdrew to the land of Judea, unable to bear the mockery.",
+     "reference": "Epiphanius, Panarion 64.2, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 31298-31355",
+     "note": "No other held source tells it. Eusebius has Origen leave Alexandria for Caesarea and be ordained there.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Epiphanius also tells that at Jerusalem the priests urged Origen to speak in church. He stood, read only a verse of Psalm 49 that begins with God's question to the sinner, closed the book, and sat down weeping while all wept with him.",
+     "reference": "Epiphanius, Panarion 64.2-3, cic/texts/epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922.txt lines 31355-31376",
+     "note": "Told only by this hostile writer; Eusebius gives Origen's preaching in Palestine at the bishops' asking, with no such scene.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "In the persecution under Decius, about 250, and after",
+   "headline": "Alexander dies in prison at Caesarea and Origen suffers",
+   "witness": "Eusebius; Jerome, writing a century and a half later; Photius, six centuries later, who reports two accounts of Origen's death",
+   "lines": [
+    {
+     "when": "in the persecution under Decius, about 250",
+     "text": "Eusebius says Alexander, bishop of Jerusalem, was brought again on Christ's account before the governor's judgment seat at Caesarea. In a second confession he was cast into prison, crowned with the gray hair of old age. He fell asleep in prison, and Mazabanes became his successor.",
+     "reference": "Eusebius, Church History VI.39.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37439-37458",
+     "note": "About 250 is counted from the reign of Decius, which lasted not quite two years."
+    },
+    {
+     "when": "in the reign of Decius",
+     "text": "Jerome says Alexander was brought to Caesarea and shut up in prison, where he received the crown of martyrdom for confessing Christ. His Latin Chronicle says Alexander, bishop of Jerusalem, was put to death at Caesarea in Palestine for his witness.",
+     "reference": "Jerome, Lives of Illustrious Men 62, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40732-40738; Jerome, Chronicle, cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt lines 43906-43910",
+     "note": "Eusebius says Alexander fell asleep in prison and does not say he was put to death."
+    },
+    {
+     "when": "under Decius; no place named",
+     "text": "Eusebius says Origen suffered bonds, bodily tortures, the iron collar and the dungeon, and for many days lay with his feet stretched four spaces in the stocks. He bore threats of fire and the rest that his enemies inflicted, and his judge strove with all his might not to end his life.",
+     "reference": "Eusebius, Church History VI.39.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 37489-37508",
+     "note": "Eusebius names no place."
+    },
+    {
+     "when": "when Gallus took the throne after Decius",
+     "text": "Eusebius says that at this time Origen died, being sixty-nine years of age. He gives no place.",
+     "reference": "Eusebius, Church History VII.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39162-39163"
+    },
+    {
+     "when": "date unknown",
+     "text": "Photius, writing in the ninth century, says Pamphilus the martyr and many others wrote an accurate account of Origen, from those who knew him. They assert that he left this life by a glorious martyrdom at Caesarea in the cruel persecution under Decius. Others say, Photius adds, that he lived to the times of Gallus and Volusianus, and died at Tyre in his sixty-ninth year and was buried there.",
+     "reference": "Photius, Library 118, cic/texts/photius_library-v1_freese1920.txt lines 11449-11458",
+     "note": "Photius gives both reports and prefers Tyre. Eusebius gives no place.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "Jerome says Origen lived until the time of Gallus and Volusianus, until his sixty-ninth year, and died at Tyre, where he was also buried.",
+     "reference": "Jerome, Lives of Illustrious Men 54, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40589-40591",
+     "note": "Jerome says nothing of martyrdom.",
+     "confidence": "Contested"
+    }
+   ]
+  },
+  {
+   "when": "About 251 to the 260s",
+   "headline": "The bishops of Palestine and the churches around them",
+   "witness": "Eusebius, quoting Dionysius of Alexandria's letters; Firmilian, bishop in Cappadocia, an outside witness writing to Cyprian",
+   "lines": [
+    {
+     "when": "about 251 to 256",
+     "text": "Dionysius, bishop of Alexandria, writes that Helenus, bishop of Tarsus, and others with him, Firmilian, bishop in Cappadocia, and Theoctistus of Palestine, invited him to meet them at the synod in Antioch, where some persons were trying to establish the schism of Novatus. He also writes of the bishop of Jerusalem: the blessed Alexander, confined in prison, passed away happily.",
+     "reference": "Eusebius, Church History VI.46.3-4, quoting Dionysius, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39022-39057",
+     "note": "A synod is a meeting of bishops."
+    },
+    {
+     "when": "after the persecution; Dionysius writing to Stephen of Rome",
+     "text": "Dionysius tells how all the churches of the East that were once divided have become united, and all the bishops are of one mind and rejoice in the peace. He names Demetrianus in Antioch, Theoctistus in Caesarea, Mazabanes in Aelia and Marinus in Tyre, Alexander having fallen asleep.",
+     "reference": "Eusebius, Church History VII.5.1, quoting Dionysius, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 39358-39367"
+    },
+    {
+     "when": "in the time of Stephen of Rome",
+     "text": "Firmilian, bishop of Caesarea in Cappadocia, writes to Cyprian that those at Rome do not keep in all things what was handed down from the beginning. One sees it, he says, in the days of Easter and many other sacred rites. He adds that not everything kept at Jerusalem is kept the same way there, just as in very many other provinces many things vary with the place and the people.",
+     "reference": "Firmilian, letter to Cyprian (Cyprian, Letter 75.6), cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt lines 16084-16091; English, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 39578-39582",
+     "note": "Firmilian's claim, from outside Palestine."
+    },
+    {
+     "when": "under the emperor Valerian",
+     "text": "Eusebius says three men in Caesarea in Palestine, Priscus, Malchus and Alexander, conspicuous in their confession of Christ, were adorned with divine martyrdom, becoming food for wild beasts. They say these men, who lived in the country, at first seemed careless and cowardly, holding back lest they seize the crown of martyrdom too soon; then they hastened to Caesarea and went before the judge. In the same persecution and the same city a woman endured the same, but she is reported to have belonged to the sect of Marcion, a separate Christian group.",
+     "reference": "Eusebius, Church History VII.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40459-40474"
+    },
+    {
+     "when": "in the time of Xystus of Rome",
+     "text": "Eusebius says that when Theoctistus of Caesarea in Palestine died, Domnus received the episcopate there. He held it a short time, and Theotecnus, Eusebius's contemporary, succeeded him, also a member of Origen's school. At Jerusalem, after Mazabanes died, Hymenaeus, celebrated among them for a great many years, succeeded to his seat.",
+     "reference": "Eusebius, Church History VII.14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40588-40622"
+    }
+   ]
+  },
+  {
+   "when": "The 260s and after",
+   "headline": "A peace of the churches under Gallienus, and bishops at the synods of Antioch",
+   "witness": "Eusebius, who writes of his own church's recent past",
+   "lines": [
+    {
+     "when": "when the peace of the churches had been restored under Gallienus",
+     "text": "Eusebius tells of Marinus at Caesarea. When Marinus came out from the tribunal, Theotecnus, the bishop there, took him aside and led him into the church. Standing in the sanctuary, he raised his cloak a little to show the sword at his side. He set the Scripture of the divine Gospels before him and told him to choose which of the two he wished. Marinus reached out his right hand and took the Scripture, and Theotecnus told him to hold fast to God.",
+     "reference": "Eusebius, Church History VII.15.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40667-40678"
+    },
+    {
+     "when": "date unknown",
+     "text": "Astyrius, a Roman of senatorial rank, was present at the martyr's death. He took the body on his shoulder, arrayed it in a splendid and costly garment, and gave it fitting burial.",
+     "reference": "Eusebius, Church History VII.16, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40700-40705"
+    },
+    {
+     "when": "at the synods against Paul of Samosata; no year given",
+     "text": "Eusebius names Hymenaeus of the church of Jerusalem and Theotecnus of the neighboring church of Caesarea among the bishops who gathered at Antioch. He names them again in a list with Theophilus, Maximus, Proclus and Nicomas.",
+     "reference": "Eusebius, Church History VII.28.1, VII.30.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 41882-41884, 42014"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Theotecnus, bishop of Caesarea in Palestine, first ordained Anatolius as bishop, meaning to make him his successor after his death. For a short time both of them presided over the same church.",
+     "reference": "Eusebius, Church History VII.32.21, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 42925-42928"
+    }
+   ]
+  },
+  {
+   "when": "The decades before 303",
+   "headline": "Pamphilus's life and school at Caesarea, and the last bishops before the persecution",
+   "witness": "Eusebius, who knew Pamphilus and calls him his dearest friend, quoted in part through Jerome, who wrote more than seventy years later",
+   "lines": [
+    {
+     "when": "in Agapius's time",
+     "text": "Eusebius says Agapius succeeded Theotecnus, who had most zealously performed the duties of his episcopate. Of Agapius, Eusebius says he too labored diligently and showed the most genuine providence in his oversight of the people, particularly caring for all the poor with a liberal hand.",
+     "reference": "Eusebius, Church History VII.32.24, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43003-43007"
+    },
+    {
+     "when": "in Agapius's time",
+     "text": "Eusebius says that in Agapius's time he came to know Pamphilus, a church elder of Caesarea, a most eloquent man of truly philosophical life. He says he tells all the particulars of Pamphilus's life, the school he established and his confessions in the persecution, in a separate work.",
+     "reference": "Eusebius, Church History VII.32.25, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43009-43046"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says Pamphilus was famed for renouncing and despising the world, for sharing his possessions with the needy, for contempt of earthly hopes, and for philosophic deportment. He especially excelled all in his time in sincere devotion to the Divine Scriptures and in tireless industry, and in his helpfulness to relatives and associates.",
+     "reference": "Eusebius, Martyrs of Palestine 11.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47075-47080"
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says he described Pamphilus's virtue in a separate treatise on his life, in three books.",
+     "reference": "Eusebius, Martyrs of Palestine 11.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47082-47086",
+     "note": "The Life of Pamphilus is lost except for one passage Jerome quotes."
+    },
+    {
+     "when": "date unknown",
+     "text": "The longer form of the Martyrs of Palestine says Pamphilus came of a noble family by birth and had made a name in the public offices of his home city. Eusebius there calls him his master, since it is not right for him to call the blessed Pamphilus by any other name.",
+     "reference": "Eusebius, Martyrs of Palestine 11, longer form, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 24670-24673, 24682-24683",
+     "note": "The lines do not name the city. Eusebius's word for master is not on its own a word for teacher."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius says that in the narrative of Pamphilus's life he gives a catalog of the library Pamphilus collected. It held works of Origen and of other church writers. He says he first shows how great Pamphilus's diligence was in divine things.",
+     "reference": "Eusebius, Church History VI.32.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 36887-36894",
+     "note": "The catalog is not held."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius, in his Life of Pamphilus as Jerome quotes it, asks what lover of books did not find a friend in Pamphilus. Pamphilus helped with the necessaries of life any he knew to be in want. He would lend copies of the Holy Scriptures to read, and give them most readily, to women as well as men if he saw they were given to reading. He kept a store of manuscripts for that purpose.",
+     "reference": "Jerome, Apology against Rufinus I.9, quoting Eusebius, Life of Pamphilus III, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 51430-51437"
+    },
+    {
+     "when": "date unknown",
+     "text": "The same passage says Pamphilus wrote nothing of his own except private letters sent to his friends, so humble was his estimate of himself.",
+     "reference": "Jerome, Apology against Rufinus I.9, quoting Eusebius, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 51437-51439",
+     "note": "Photius says Pamphilus wrote five books of the Defense of Origen in prison, and Jerome says he wrote a defense of Origen.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "in the time of Theonas, bishop of Alexandria",
+     "text": "Eusebius says Achillas, appointed an elder at Alexandria at the same time as Pierius, became celebrated and was placed over the school of the sacred faith.",
+     "reference": "Eusebius, Church History VII.32.30, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43172-43204"
+    },
+    {
+     "when": "before the persecution of 303",
+     "text": "Eusebius says Zambdas received the episcopate of the church of Jerusalem after the bishop Hymenaeus and died in a short time. Hermon, the last bishop before the persecution in Eusebius's day, then succeeded to the apostolic chair, which has been preserved there until now.",
+     "reference": "Eusebius, Church History VII.32.29, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43142-43154"
+    }
+   ]
+  },
+  {
+   "when": "Spring 303",
+   "headline": "Edicts order the churches torn down and the Scriptures burned",
+   "witness": "Eusebius of Caesarea, who lived through the persecution and saw part of it; he wrote the Martyrs of Palestine in a shorter and a longer form",
+   "lines": [
+    {
+     "when": "\"in the nineteenth year of the reign of Diocletian\", spring 303",
+     "text": "Eusebius says letters were published everywhere. They commanded that the churches be leveled to the ground and the Scriptures destroyed by fire. Those who held places of honor were to be degraded, and household servants who persisted in the profession of Christianity deprived of freedom. It was near the feast of the Savior's passion.",
+     "reference": "Eusebius, Martyrs of Palestine, introduction, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 45892-45911; Church History VIII.2.4, lines 43460-43491",
+     "note": "The month is in doubt: the Martyrs of Palestine says April and the Church History says March. Both give the year and a time near the feast.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "from 303; no place named",
+     "text": "Eusebius says he saw with his own eyes the houses of prayer thrown down to their foundations and the Scriptures burned in the marketplaces. He saw the shepherds of the churches hidden here and there, and some captured and mocked by their enemies.",
+     "reference": "Eusebius, Church History VIII.2.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43431-43437"
+    },
+    {
+     "when": "from 303; no place named",
+     "text": "Eusebius says he does not think it proper to record the divisions and unnatural conduct of the churches toward each other before the persecution. He will not mention those shaken by it.",
+     "reference": "Eusebius, Church History VIII.2.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43441-43449"
+    }
+   ]
+  },
+  {
+   "when": "The first year of the persecution, from spring 303",
+   "headline": "Procopius is the first martyr at Caesarea, and some leaders give way",
+   "witness": "Eusebius, in the shorter Martyrs of Palestine and in the Latin Passion of Procopius, the first chapter of the longer form",
+   "lines": [
+    {
+     "when": "before 303",
+     "text": "The Latin Passion of Procopius says he was of Aelia, the Roman name for Jerusalem, by birth, and of Scythopolis, a city of the province, by his dwelling. There he served the church in three ways: he read the Scriptures aloud, he put the reading into Syriac, and he laid on hands against evil spirits.",
+     "reference": "Passion of Procopius, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 39844-39858",
+     "note": "The Latin of the longer form is held; its Greek is not."
+    },
+    {
+     "when": "before 303",
+     "text": "He ate and drank bread and water only, and came back to food only after two or three days, sometimes after a week.",
+     "reference": "Passion of Procopius, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 39849-39850"
+    },
+    {
+     "when": "the first year, summer 303",
+     "text": "The Martyrs of Palestine says Procopius was the first martyr of Palestine. He declared that he knew only one to whom it was proper to sacrifice, as that one himself wills. When he was commanded to offer libations to the four emperors, he quoted a sentence that displeased them and was at once beheaded, the first example given at Caesarea in Palestine.",
+     "reference": "Eusebius, Martyrs of Palestine 1.1-2, shorter form, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 45924-45994"
+    },
+    {
+     "when": "before the governor, in the first year",
+     "text": "The Latin Passion says that before the governor Flavianus at Caesarea, Procopius declared in a loud voice that there are not many gods, but one, the maker of all things. Scorning the governor's words, he quoted a line of Homer: it is not good to have many lords, there is one Lord, one King.",
+     "reference": "Passion of Procopius, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 39863-39870",
+     "note": "The shorter form gives the same line of Homer, in Greek."
+    },
+    {
+     "when": "the seventh of Desius, the first year",
+     "text": "The shorter form gives the day of Procopius's death as the seventh before the Ides of June, which is June 7. The Latin Passion of the longer form gives the seventh of Desius, the Nones of July, which is July 7. Both say it was in the first year of the persecution, and the Latin says this was the first martyrdom completed at Caesarea.",
+     "reference": "Eusebius, Martyrs of Palestine 1.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 45981-45992; Passion of Procopius, cic/texts/ruinart_acta-martyrum-sincera-lat-grc_ratisbon1859.txt lines 39873-39876",
+     "note": "The brief says summer 303, which holds for both days. The day is in doubt.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "the first year",
+     "text": "Eusebius says many rulers of the country churches readily endured terrible sufferings and gave the onlookers an example of noble conflicts. Others, numbed by terror, were easily weakened at the first blow. One man's hands were seized and he was led to the altar, and the polluted offering was thrust into his right hand. He was dismissed as if he had sacrificed.",
+     "reference": "Eusebius, Martyrs of Palestine 1.3-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46010-46022"
+    },
+    {
+     "when": "the first year, in November",
+     "text": "Eusebius says the only ones honored with the crown of the holy martyrs were Alphaeus and Zacchaeus, who confessed one only God and Christ Jesus as king.",
+     "reference": "Eusebius, Martyrs of Palestine 1.5, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46032-46044"
+    },
+    {
+     "when": "the first year, at Antioch",
+     "text": "Eusebius tells of Romanus, a native of Palestine, a deacon and exorcist, one who prayed over those thought to be held by evil spirits, in the parish of Caesarea. He suffered at Antioch, and Eusebius reports him asking where the fire was for him.",
+     "reference": "Eusebius, Martyrs of Palestine 2.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46086-46116",
+     "note": "The place is Antioch, not Palestine."
+    }
+   ]
+  },
+  {
+   "when": "The second year of the persecution, about 304",
+   "headline": "A general order to sacrifice, and young men bind their own hands",
+   "witness": "Eusebius, writing of what he saw at Caesarea",
+   "lines": [
+    {
+     "when": "the second year",
+     "text": "Eusebius says imperial edicts were first issued commanding by a general decree that all the people should sacrifice at once in the different cities and offer libations to the idols. At Gaza, a city of Palestine, Timotheus endured countless tortures and was afterward subjected to a slow and moderate fire.",
+     "reference": "Eusebius, Martyrs of Palestine 3.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46170-46229"
+    },
+    {
+     "when": "the second year",
+     "text": "Eusebius says young men at Caesarea bound their own hands and hurried to Urbanus, who was about to open the shows, showing great zeal for martyrdom. Dionysius, who had supplied them with the necessaries of life, was beheaded with them, all eight on one day at Caesarea.",
+     "reference": "Eusebius, Martyrs of Palestine 3.3-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46264-46280",
+     "note": "About 304 is counted from the spring of 303."
+    }
+   ]
+  },
+  {
+   "when": "The third to the fifth year, about 306 to 307",
+   "headline": "Apphianus seizes the governor's hand, and the sentences to the mines begin",
+   "witness": "Eusebius, who lived in the same house as Apphianus and says he saw what he tells",
+   "lines": [
+    {
+     "when": "the third year, the second of Xanthicus, in April, about 306",
+     "text": "Eusebius says Apphianus was not yet twenty. He belonged to a very wealthy family at Pagae, a city in Lycia, and had spent a long time at Berytus in a secular Greek education. He left his family secretly because they did not live by the rules of religion, and came to Caesarea. There he stayed with Eusebius and the others in the house and studied the Scriptures for a short time.",
+     "reference": "Eusebius, Martyrs of Palestine 4.3-8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46333-46396",
+     "note": "About 306 is counted from the spring of 303."
+    },
+    {
+     "when": "the third year, the second of Xanthicus",
+     "text": "Eusebius says Apphianus slipped past those in the house and the soldiers around the governor. He rushed up to Urbanus as he offered libations, seized him fearlessly by the right hand, and stopped his sacrificing. He urged him to give up his delusion, because it was not well to forsake the one true God. He was torn by the governor and those with him, held in the stocks a night and a day, and tortured with fire set to his feet. Then he was thrown into the sea. Eusebius says what happened next will scarcely be believed by those who did not see it, but all the inhabitants of Caesarea were witnesses. The sea threw out the body before the gates of the city, as if unable to endure it.",
+     "reference": "Eusebius, Martyrs of Palestine 4.8-15, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46389-46458",
+     "note": "A wonder, in Eusebius's voice."
+    },
+    {
+     "when": "the third year",
+     "text": "Aedesius, the brother of Apphianus, was sentenced by the governor to the mines in Palestine. At Alexandria, seeing women of the greatest modesty and even religious virgins given over to procurers for shameful treatment, he acted like his brother.",
+     "reference": "Eusebius, Martyrs of Palestine 5.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46518-46537"
+    },
+    {
+     "when": "date unknown",
+     "text": "The longer form says Aedesius, even before his brother's godly zeal, had given himself to philosophy. He had a share in learning of every kind, took hold of Roman education as well as Greek, and spent a long time in Pamphilus's school.",
+     "reference": "Eusebius, Martyrs of Palestine 5, longer form, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 23749-23753",
+     "note": "The scan is faulty in places."
+    },
+    {
+     "when": "the fourth year, at Maximinus's birthday shows",
+     "text": "A man named Agapius testified in a loud voice that he would readily and with pleasure endure whatever was inflicted on him. He said it was not for any fault, but for the religion of the Creator of the universe.",
+     "reference": "Eusebius, Martyrs of Palestine 6.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46602-46607"
+    },
+    {
+     "when": "the fifth year, on the Lord's day of the resurrection",
+     "text": "Theodosia, a virgin from Tyre, not yet eighteen, went up to prisoners who were confessing the kingdom of Christ before the judgment seat and saluted them. The soldiers seized her and led her to the governor, who tortured her sides and breasts to the bones and had her thrown into the sea. He then condemned the other confessors to the copper mines at Phaeno in Palestine.",
+     "reference": "Eusebius, Martyrs of Palestine 7.1-2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46653-46668"
+    },
+    {
+     "when": "the fifth year, the fifth of Dius, the Nones of November",
+     "text": "Silvanus, then a church elder and confessor, and those with him were condemned to labor in the same copper mines, their ankles first disabled with hot irons. Eusebius says Silvanus was honored with the episcopate soon after and died a martyr.",
+     "reference": "Eusebius, Martyrs of Palestine 7.3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46653-46692"
+    },
+    {
+     "when": "the fifth year",
+     "text": "The governor delivered to the flames Domninus, well known to all in Palestine for his exceeding fearlessness. He condemned three to single combat and gave Auxentius, a grave and holy old man, to the wild beasts. He made others in mature life eunuchs and condemned them to the same mines, and cast others, after severe tortures, into prison.",
+     "reference": "Eusebius, Martyrs of Palestine 7.3-4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46681-46692"
+    },
+    {
+     "when": "the fifth year, about 307",
+     "text": "Eusebius says that among those cast into prison was his dearest friend Pamphilus, by reason of every virtue the most illustrious of the martyrs of his time. Urbanus first tested him in rhetorical philosophy and learning, then tried to force him to sacrifice. When Pamphilus refused, Urbanus had his sides scraped and put him in prison with the confessors.",
+     "reference": "Eusebius, Martyrs of Palestine 7.4-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46694-46709",
+     "note": "About 307 is counted from the spring of 303; the count is open by a year."
+    }
+   ]
+  },
+  {
+   "when": "From about 307 to 310, in prison",
+   "headline": "Pamphilus's Defense of Origen, written for the confessors bound for the mines",
+   "witness": "Pamphilus's own book, known only in Rufinus's Latin, and Photius, who read it six centuries later",
+   "lines": [
+    {
+     "when": "in prison, about 307 to 310",
+     "text": "Photius, in the ninth century, says the Defense of Origen is in six books. Pamphilus wrote five in prison in the company of Eusebius, and Eusebius wrote the sixth alone after Pamphilus was put to death by the sword.",
+     "reference": "Photius, Library 118, cic/texts/photius_library-v1_freese1920.txt lines 11436-11442",
+     "note": "The Life of Pamphilus as Jerome quotes it says Pamphilus wrote only letters. Jerome says elsewhere that Pamphilus wrote an Apology for Origen, and that he found six volumes under Eusebius's name at Caesarea.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "date unknown",
+     "text": "The first book opens with a preface to the confessors condemned to the mines of Palestine. Pamphilus tells them it is no wonder, brothers, that Origen's meaning has escaped them too. The Latin is Rufinus's; Pamphilus's Greek is lost.",
+     "reference": "Pamphilus, Apology for Origen I, preface, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 14112-14119"
+    },
+    {
+     "when": "date unknown",
+     "text": "Pamphilus says Origen often adds that he does not pronounce these things as a final judgment or settle them as fixed teaching. He searches as far as he can and examines the sense of the Scriptures.",
+     "reference": "Pamphilus, Apology for Origen I, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 14212-14223"
+    },
+    {
+     "when": "date unknown",
+     "text": "Pamphilus says Origen's service as an elder in the church and his self-denying, truly philosophic life are plain. So above all are the sermons he gave almost every day in the church without preparation. Shorthand writers took them down for those to come.",
+     "reference": "Pamphilus, Apology for Origen I, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 14363-14371",
+     "note": "Pamphilus names no city."
+    },
+    {
+     "when": "date unknown",
+     "text": "Pamphilus says many who accuse Origen admit, if asked in which books or places the things charged were said, that they do not know what they assert. They have never read it, but have heard others say it.",
+     "reference": "Pamphilus, Apology for Origen I, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 14475-14479"
+    },
+    {
+     "when": "date unknown",
+     "text": "Pamphilus sums up Origen's rule: the only truth to be received and believed is the one that in nothing goes against the teaching of the apostles and the church.",
+     "reference": "Pamphilus, Apology for Origen I, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 15199-15201"
+    },
+    {
+     "when": "date unknown",
+     "text": "Pamphilus lists the charges against Origen, the first being that he calls the Son of God unbegotten and the last the charge that souls pass into animals, and answers each in turn.",
+     "reference": "Pamphilus, Apology for Origen I, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 17617-17690"
+    },
+    {
+     "when": "date unknown",
+     "text": "On the charge about the soul, Pamphilus says churchmen differ, some thinking one thing and some another. Why, he asks, should Origen be accused more than the rest?",
+     "reference": "Pamphilus, Apology for Origen I, cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt lines 20443-20446"
+    }
+   ]
+  },
+  {
+   "when": "The sixth to the eighth year of the persecution",
+   "headline": "Maimings, women martyrs, and a bishop's prayer at the stake",
+   "witness": "Eusebius, giving days of the month but not always the year",
+   "lines": [
+    {
+     "when": "the sixth year",
+     "text": "Eusebius says one hundred men, lacking three, with women and infants, were sent to the governor of Palestine. The sentence was that they be maimed by burning the sinews of the ankle of the left foot, and that their right eyes, with eyelids and pupils, first be cut out.",
+     "reference": "Eusebius, Martyrs of Palestine 8.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46754-46765"
+    },
+    {
+     "when": "the sixth year, at Gaza and Caesarea",
+     "text": "At Gaza, others who had gathered to hear the Scriptures read were seized. One woman spoke directly against the tyrant and was scourged and tortured. A second cried out to the judge from the crowd, asking how long he would torture her sister, and was seized too. The judge bound the two together and condemned them to death by fire. Eusebius says it is said that the first was from the country of Gaza and the other, Valentina, was of Caesarea and well known to many.",
+     "reference": "Eusebius, Martyrs of Palestine 8.4-8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46781-46819"
+    },
+    {
+     "when": "the sixth year, the twenty-fifth of Panemus",
+     "text": "Eusebius says Paul, condemned to death, first prayed aloud to God for his fellow Christians, for their pardon and that freedom might soon be restored to them. Then he asked for the conversion of the Jewish people to God through Christ, and for the Samaritans. He also asked the God of the universe for the judge who had condemned him, for the highest rulers, and for the one about to behead him.",
+     "reference": "Eusebius, Martyrs of Palestine 8.10-11, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46827-46842"
+    },
+    {
+     "when": "date unknown, under Maximinus's renewed letters",
+     "text": "Eusebius says new letters ordered that things for sale in the market be polluted with libations from the sacrifices. Guards were to be stationed before the baths to defile those who went to wash. Even the unbelieving heathen, he says, blamed the severity and the exceeding absurdity of what was done.",
+     "reference": "Eusebius, Martyrs of Palestine 9.2-3, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46914-46923"
+    },
+    {
+     "when": "the thirteenth of Dius, the Ides of November",
+     "text": "Three believers, Antoninus, Zebinas of Eleutheropolis and Germanus, rushed on the governor Firmilianus as he sacrificed to the idols. They cried out to him to cease from his delusion, there being no other God than the Maker and Creator of the universe. Asked who they were, they confessed that they were Christians, and he sentenced them to death. That day the judge also condemned Ennathas, a woman from Scythopolis, to be burned alive. The tribune Maxys had stripped her, dragged her through the marketplaces of Caesarea and beaten her with thongs. Eusebius says the governor went so far as to deny burial to the bodies of the sacred men.",
+     "reference": "Eusebius, Martyrs of Palestine 9.4-8, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46930-46971",
+     "note": "The governor Firmilianus is not the bishop Firmilian of Cappadocia."
+    },
+    {
+     "when": "after the bodies were left unburied",
+     "text": "Eusebius says that throughout the city many drops fell like tears from the pillars that held up the public porches. He says he knows well this may seem idle and fabulous to those who come after, but not to those to whom the truth was confirmed at the time.",
+     "reference": "Eusebius, Martyrs of Palestine 9.12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 46997-47007",
+     "note": "A wonder, in Eusebius's voice."
+    },
+    {
+     "when": "the nineteenth day before the Kalends of January",
+     "text": "Persons from Egypt, sent to minister to the confessors in Cilicia, were again seized by those who examined people passing the gates. They received the same sentence as those they had gone to help, being mutilated in the eyes and feet. Three of them showed marvelous bravery at Ascalon, where they were imprisoned. Ares was condemned to the flames, and Probus and Elias were beheaded.",
+     "reference": "Eusebius, Martyrs of Palestine 10.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47028-47041"
+    },
+    {
+     "when": "the third day before the Ides of January",
+     "text": "Peter, an ascetic also called Apselamus, from the village of Anea, gave proof of his faith by fire at Caesarea. The judge and those around him begged him many times to spare his youth. A certain Asclepius, supposed to be a bishop of the sect of Marcion, a separate Christian group, ended his life on the same funeral pyre.",
+     "reference": "Eusebius, Martyrs of Palestine 10.2, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47045-47058"
+    }
+   ]
+  },
+  {
+   "when": "February, about 310",
+   "headline": "Pamphilus and the others die at Caesarea",
+   "witness": "Eusebius, the friend of Pamphilus, who lived in his house; the longer form of the Martyrs of Palestine for the twelve and their ranks",
+   "lines": [
+    {
+     "when": "the nineteenth of Peritius, the fourteenth day before the Kalends of March; February, about 310",
+     "text": "After Pamphilus and the others had continued in prison two entire years, the occasion of their martyrdom was a second arrival of Egyptian brethren. There were five of them. They had gone with the confessors in Cilicia to the mines there and were returning home. The guards at the gates of Caesarea questioned them, and they were seized as malefactors taken in the act.",
+     "reference": "Eusebius, Martyrs of Palestine 11.5-6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47106-47117",
+     "note": "About 310 is counted from the fifth year of the persecution, about 307, and is open by a year."
+    },
+    {
+     "when": "the same day",
+     "text": "The governor tested the Egyptians with tortures, and asked their leader who he was. He heard the name of a prophet instead of his own, since it was their custom to take names such as Elijah, Jeremiah, Isaiah, Samuel or Daniel in place of the names their fathers had given them. Asked his country, he gave a second answer like the first: Jerusalem, meaning the Jerusalem of which Paul says it is above and free, our mother. The judge, thinking only of the earth, searched to learn what city that was, suspecting that the Christians were about to establish a city somewhere hostile to the Romans.",
+     "reference": "Eusebius, Martyrs of Palestine 11.8-12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47138-47180"
+    },
+    {
+     "when": "the same day",
+     "text": "Porphyry, a young man of Pamphilus's household, educated in the life and teaching of such a man, heard the sentence on his master. He cried out from the crowd, asking that their bodies be buried. He was seized and said he was a Christian. The governor had him scraped to the bone and burned, and when the flame reached him he cried out for the help of Jesus, the Son of God.",
+     "reference": "Eusebius, Martyrs of Palestine 11.15-19, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47200-47244",
+     "note": "Eusebius gives no age."
+    },
+    {
+     "when": "the same day",
+     "text": "Seleucus, a confessor from the army, brought Pamphilus word of Porphyry's death. He was seized at once and put to death. He came from Cappadocia, and after he left the army he set himself to imitate the religious ascetics zealously. Like a father and guardian, Eusebius says, he became overseer and helper of orphans left alone, of widows with no one, and of those cast aside by poverty and sickness.",
+     "reference": "Eusebius, Martyrs of Palestine 11.20-22, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47247-47270"
+    },
+    {
+     "when": "the same day",
+     "text": "Eusebius says that day the chief gate was opened, and a ready way into the kingdom of heaven was given to Pamphilus and the others with him. Seleucus was the tenth to die that day. Theodulus, a grave old man of the governor's household whom the governor had honored above the rest, followed him and was condemned to the cross. To complete the twelve, Julian, who had just arrived from abroad, rushed to see the martyrs, embraced and kissed them all, was seized, and was condemned to a slow fire.",
+     "reference": "Eusebius, Martyrs of Palestine 11.23-25, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47274-47302",
+     "note": "In Eusebius's voice."
+    },
+    {
+     "when": "the longer form",
+     "text": "The longer form says Pamphilus held the rank of elder among them, and Valens that of deacon. Others held the rank of those who read before the people. With them were catechumens, those learning the faith before baptism, and the baptized.",
+     "reference": "Eusebius, Martyrs of Palestine 11, longer form, cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt lines 24700-24706"
+    },
+    {
+     "when": "after the twelve died",
+     "text": "Eusebius says their bodies were left as food for wild beasts four days and as many nights. Strange to say, nothing came near them, neither beast of prey, nor bird, nor dog. They were taken up unharmed and buried in the customary manner.",
+     "reference": "Eusebius, Martyrs of Palestine 11.28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47317-47323",
+     "note": "A wonder, in Eusebius's voice."
+    },
+    {
+     "when": "date unknown",
+     "text": "Eusebius calls Pamphilus, a church elder, the great glory of the parish of Caesarea and among the men of his time most admirable.",
+     "reference": "Eusebius, Church History VIII.13.6, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 44790-44792"
+    }
+   ]
+  },
+  {
+   "when": "The seventh and eighth years of the persecution, to about 311",
+   "headline": "Confessors build places of worship at the mines, and the persecution ends in Palestine",
+   "witness": "Eusebius, in the Martyrs of Palestine and the Church History",
+   "lines": [
+    {
+     "when": "during the persecution; Eusebius tells it after Pamphilus's death",
+     "text": "Eusebius says he will not tell of the lust for power on the part of many, the disorderly and unlawful ordinations, and the schisms among the confessors themselves. He passes over, too, the novelties zealously devised against the remnants of the church by new and factious members. He judges it more suitable to shun and avoid the account.",
+     "reference": "Eusebius, Martyrs of Palestine 12, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47383-47390"
+    },
+    {
+     "when": "during the persecution",
+     "text": "Eusebius says he watched Meletius, bishop of Pontus, who for seven full years was escaping the persecution's fury in the regions of Palestine.",
+     "reference": "Eusebius, Church History VII.32.28, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 43128-43130"
+    },
+    {
+     "when": "the seventh and eighth years",
+     "text": "Eusebius says a large number of confessors were collected at the copper mines in Palestine and acted with considerable boldness, even building places of worship.",
+     "reference": "Eusebius, Martyrs of Palestine 13.1, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47409-47411"
+    },
+    {
+     "when": "date unknown",
+     "text": "Silvanus, a bishop from Gaza, presided over them and set a worthy and genuine example of Christianity. Eusebius says he was astonished when he first saw John, a blind Egyptian, standing in the midst of a large congregation repeating portions of the Divine Scripture.",
+     "reference": "Eusebius, Martyrs of Palestine 13.4-9, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47436-47487",
+     "note": "It was John, not Silvanus, whom Eusebius saw reciting the Scriptures."
+    },
+    {
+     "when": "the eighth year, at the command of Maximinus",
+     "text": "The Martyrs of Palestine says that at the command of Maximinus, forty, lacking one, were beheaded in one day. The Church History says Silvanus, bishop of the churches about Gaza, was beheaded with thirty-nine others at the copper mines of Phaeno.",
+     "reference": "Eusebius, Martyrs of Palestine 13.10, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47497-47499; Church History VIII.13.5, lines 44772-44780",
+     "note": "The two counts differ by one: forty lacking one is thirty-nine, and Silvanus with thirty-nine others is forty."
+    },
+    {
+     "when": "about 311, after eight years",
+     "text": "Eusebius says these martyrdoms were accomplished in Palestine during eight complete years. The persecution began with the demolition of the churches and grew as the rulers rose up from time to time. He says the empire was divided in two during it, the brethren in one part enjoying peace and those in the other enduring trials without number. At last the rulers through whom the wars against the Christians had been carried on changed their minds in a most wonderful manner and published a recantation. By favorable edicts and mild decrees, he says, they put out the fire against the Christians.",
+     "reference": "Eusebius, Martyrs of Palestine 13.11, 13.14, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 47501-47536",
+     "note": "Eight years counted from spring 303 gives about 311. The held lines do not give the recantation's text or date."
+    }
+   ]
+  },
+  {
+   "when": "After the persecution, and in later centuries",
+   "headline": "Eusebius writes his history, the library is kept and restored, and later writers pass the story on",
+   "witness": "Eusebius, writing at Caesarea by the 320s; Jerome, who wrote of the library from the 380s and found books in it; the Maronite Chronicle of the seventh century; Photius of the ninth",
+   "lines": [
+    {
+     "when": "at Caesarea, by the 320s",
+     "text": "Eusebius says it is beyond his power to produce a perfect and complete history, and that, being the first to enter on the subject, he is traveling a lonely and untrodden path.",
+     "reference": "Eusebius, Church History I.1.4, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 6934-6937"
+    },
+    {
+     "when": "in Eusebius's own day",
+     "text": "Eusebius says the chair of James has been preserved until now. James first received the episcopate of the church at Jerusalem from the Savior himself. The brethren who followed him in succession show the reverence that those of old and of his own day keep for holy men.",
+     "reference": "Eusebius, Church History VII.19, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40828-40863"
+    },
+    {
+     "when": "in Eusebius's own day",
+     "text": "At Caesarea Philippi, otherwise called Paneas, they say a statue is an image of Jesus. Eusebius says it has remained to his day and that he saw it himself when staying in the city.",
+     "reference": "Eusebius, Church History VII.18, cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml lines 40767-40803",
+     "note": "Paneas is a city to the north, not Caesarea on the coast."
+    },
+    {
+     "when": "in Sozomen's day, in the fifth century",
+     "text": "Sozomen tells that Julian commanded the statue at Paneas to be taken down and a statue of himself put in its place. The statue of Christ was dragged around the city and mutilated by the pagans. The Christians recovered the fragments and set the statue in the church, where he says it is still preserved.",
+     "reference": "Sozomen, Church History V.21, cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml lines 36969-36983"
+    },
+    {
+     "when": "about the 380s",
+     "text": "Jerome writes that the blessed martyr Pamphilus, whose life Eusebius set out in about three volumes, wished to equal Demetrius of Phalerum and Pisistratus in zeal for a library of sacred books. He says Pamphilus searched the whole world for them and, above all, went after the books of Origen at great cost and gave them to the church of Caesarea.",
+     "reference": "Jerome, Letter 34 to Marcella, cic/texts/jerome_epistulae-1-70-lat_hilberg-csel54-1910.txt lines 13124-13159; English as Rufinus quotes it, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 49611-49618",
+     "note": "Written seventy years and more after Pamphilus's death."
+    },
+    {
+     "when": "in 392",
+     "text": "Jerome says Pamphilus, patron of Eusebius, was so inflamed with love of sacred literature that he copied the greater part of Origen's works with his own hand. These are still preserved, Jerome says, in the library at Caesarea. He has twenty-five volumes of Origen's commentaries on the twelve prophets in Pamphilus's hand, which he guards with great joy. He adds that Pamphilus wrote an Apology for Origen before Eusebius wrote his, and was put to death at Caesarea in the persecution of Maximinus.",
+     "reference": "Jerome, Lives of Illustrious Men 75, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40958-40970",
+     "note": "Eusebius dates Pamphilus's death within the eight years that began in 303."
+    },
+    {
+     "when": "in 392",
+     "text": "Jerome says Origen sought out a fifth, sixth and seventh translation and compared them with other editions, and that Jerome himself has them from Origen's library.",
+     "reference": "Jerome, Lives of Illustrious Men 54, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 40562-40564"
+    },
+    {
+     "when": "in 392",
+     "text": "Jerome says Eusebius of Caesarea was diligent in the study of the Divine Scriptures and, with Pamphilus the martyr, a most diligent investigator of the Holy Bible. His surname Pamphilus arose, Jerome says, from his friendship for Pamphilus the martyr.",
+     "reference": "Jerome, Lives of Illustrious Men 81, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41061-41077"
+    },
+    {
+     "when": "after Eusebius; no year given",
+     "text": "Jerome says Euzoius was educated at Caesarea as a young man and later became bishop of that city. With great pains he attempted to restore the library collected by Origen and Pamphilus, which had already suffered injury. At last, in the reign of the emperor Theodosius, he was expelled from the church.",
+     "reference": "Jerome, Lives of Illustrious Men 113, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 41514-41519"
+    },
+    {
+     "when": "about 402",
+     "text": "Jerome says that in the library of Caesarea he found the six volumes of Eusebius's Apology for Origen.",
+     "reference": "Jerome, Apology against Rufinus III.12, cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml lines 54979-54980"
+    },
+    {
+     "when": "in the seventh century",
+     "text": "The Maronite Chronicle, a Syriac chronicle, says that Agapius held the see at Caesarea of Palestine after Theotecnus. A church elder there named Pamphilus, it says, taught Eusebius, who was named Pamphilus because of him.",
+     "reference": "Maronite Chronicle, in Latin, cic/texts/chronica-minora-pars-prior-versio-lat_guidi1903.txt lines 3727-3729",
+     "note": "No other held source says Pamphilus taught Eusebius.",
+     "confidence": "Contested"
+    },
+    {
+     "when": "in the ninth century",
+     "text": "Photius says of Pierius that he is reputed to have been the teacher of the martyr Pamphilus in church studies and to have been president of the school at Alexandria.",
+     "reference": "Photius, on Pierius, cic/texts/anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius.xml lines 16034-16036",
+     "note": "Photius gives this only as report. Eusebius names Achillas, made an elder with Pierius, as the head of the school at Alexandria in that time.",
+     "confidence": "Contested"
+    }
+   ]
+  }
+ ],
+ "uncertain": [
+  "When Origen moved to Caesarea. Eusebius places it in the tenth year of the emperor Alexander, about 231. Jerome's Chronicle places it in Alexander's eleventh year, about 232.",
+  "How long Origen taught at Caesarea. No old source gives the number of years. Eusebius gives the move in Alexander's tenth year, and says Origen died at sixty-nine in the time of Gallus.",
+  "Who ordained Origen. Eusebius says the bishops of Caesarea and Jerusalem ordained him, and names Theoctistus as bishop of Caesarea in his time. Jerome names Theoctistus and Alexander of Jerusalem. Photius, six centuries later, sums up Pamphilus's account with Theotecnus, bishop of Caesarea, as the ordainer, and Eusebius has Theotecnus come to the see later. Eusebius told the quarrel in the second book of the Defense of Origen, which is lost.",
+  "Where Origen died. Eusebius gives his age, sixty-nine, and the time of Gallus, and names no place. Jerome says Tyre, with no word of martyrdom. Photius gives two reports: a martyrdom at Caesarea under Decius, and a death at Tyre under Gallus, and prefers Tyre.",
+  "What Epiphanius says of Origen. Epiphanius opposed Origen and wrote more than a century later. He tells that Origen was made to let incense fall on an altar at Alexandria, was cast out of the church, and then withdrew to Palestine. He tells too that Origen sat down weeping at Jerusalem after reading one verse. Eusebius has Origen leave Alexandria for Caesarea and preach in Palestine at the bishops' asking, with neither scene. No other held source tells them.",
+  "Narcissus's age. Alexander's letter, as Eusebius gives it in the English we hold, says one hundred and sixteen. The Ante-Nicene Fathers English in another volume prints one hundred and ten, and Jerome says about one hundred and sixteen.",
+  "When the persecution began in Palestine. Eusebius gives the nineteenth year of Diocletian, so spring 303, near the feast of the passion. His Church History names the month March, and his Martyrs of Palestine names April.",
+  "The two forms of the Martyrs of Palestine. Eusebius wrote it in a shorter form and a longer one. The longer form is held only in Greek fragments and in the Latin of its first chapter, the Passion of Procopius. The shorter form says Procopius quoted a sentence that displeased them, and gives it as the line of Homer the Latin Passion also gives. The shorter form dates Procopius's death to the seventh before the Ides of June, and the Latin Passion to the Nones of July. Both say it was in the first year of the persecution.",
+  "How many died at Phaeno. The Martyrs of Palestine says forty, lacking one, were beheaded in one day at the command of Maximinus. The Church History says Silvanus was beheaded with thirty-nine others. The first counts thirty-nine and the second forty.",
+  "How the persecution ended. Eusebius says the martyrdoms in Palestine went on for eight complete years, and that the rulers who had made the wars against the Christians changed their minds and published a recantation. Eight years from spring 303 gives about 311. No held line gives the text or the date of the recantation, or tells what Maximinus did after it. Jerome says Pamphilus was put to death in the persecution of Maximinus, while Eusebius places his death within the eight years that began in 303.",
+  "The year Pamphilus died. No old source gives it. Eusebius says Pamphilus was jailed in the fifth year of the persecution and stayed in prison two entire years. He died on the fourteenth day before the Kalends of March, a day in February. Counted from spring 303, that gives about 310. Eusebius's year numbers leave the count open by a year.",
+  "Whether Pamphilus taught Eusebius. Eusebius calls him his dearest friend, and in the longer form of the Martyrs of Palestine calls him his master. Jerome calls Pamphilus the patron of Eusebius, and says the surname came from their friendship. Only a Syriac chronicle written after these events says Pamphilus taught him.",
+  "Who taught Pamphilus. Photius says Pierius is reputed to have taught Pamphilus and to have headed the school at Alexandria. He gives it only as report, six centuries on. Eusebius names Achillas as the one placed over that school, and says nothing of Pierius teaching Pamphilus. No older held source names Pamphilus's teacher.",
+  "What Pamphilus wrote. The Life of Pamphilus, as Jerome quotes it, says he wrote nothing of his own except private letters. Photius says he wrote five of the six books of the Defense of Origen in prison with Eusebius. Jerome says Pamphilus wrote an Apology for Origen before Eusebius wrote his, and later that he found the six volumes of Eusebius's Apology at Caesarea. Only the first book survives, in Rufinus's Latin.",
+  "The library at Caesarea. Eusebius says Pamphilus collected the works of Origen and of other church writers. Jerome says Pamphilus went after Origen's books at great cost and gave them to the church at Caesarea. Neither gives a count of the books.",
+  "Where the Hexapla was kept. Eusebius says Origen set the Hebrew text and the Greek translations opposite each other, the work called the Hexapla. The held lines do not say where it was kept. Jerome says only that some of the translations came from Origen's library.",
+  "Where Africanus lived and what he was. Jerome says Africanus received a commission to restore Emmaus, later called Nicopolis. Eusebius names no home for him. No held line says he was a soldier or where he wrote his books.",
+  "When Africanus and Origen wrote. No old source dates the two letters. Origen wrote his reply from Nicomedia. The printed letter of Africanus names Agnomon as the man Origen debated, and Origen's reply names Bassus.",
+  "Alexander's library. Eusebius says Alexander founded the library at Aelia, the Roman name for Jerusalem, and that letters of learned men were kept there. The held lines give no year for its founding and no count of its books.",
+  "What Eusebius leaves out. Eusebius says he will not record the divisions and unnatural conduct of the churches toward each other before the persecution, nor those shaken by it. In the Martyrs of Palestine he passes over the lust for power, the unlawful ordinations and the schisms among the confessors. He names no person and, in the Church History, no place.",
+  "One main witness. Nearly every held line on the persecution in Palestine and on Pamphilus comes from Eusebius, a friend of Pamphilus who lived in his house. He saw the churches torn down, the Scriptures burned and some of the martyrs. For other events he is a later reporter, not a witness on the spot. His account of Pamphilus's life, in three books, is held here only in a passage Jerome quotes.",
+  "Jerusalem and Caesarea. The held lines treat the two as separate seats. At Jerusalem they tell of a line of bishops traced to the apostles, the chair of James kept to Eusebius's day, Alexander's library, and the vigil before Easter. After Hadrian's siege the church there was made up of Gentiles, after those of the circumcision. At Caesarea, where the governor of Palestine had his seat, they tell of Origen's school, Pamphilus's books and most of the persecution. The bishops of the two seats wrote together on the passover and together let Origen preach.",
+  "The rest of Palestine. Tyre and Ptolemais join the bishops' meeting on the passover. Scythopolis, Gaza, Ascalon, Emmaus, Bethlehem and Paneas appear in single lines. The held lines say little of ordinary believers outside Caesarea, and Jewish believers appear only as Jerusalem's church of the circumcision before Hadrian's siege, and as the Lord's relatives from Nazara and Cochaba in Africanus.",
+  "Whether this church continued as the church of Jerusalem. The tree rates the link to the later church of Jerusalem Inferential-Thin, and no held line makes it. The earlier church served the whole province, not Jerusalem alone."
+ ],
+ "quotationOriginals": [
+  {
+   "modern": "Try to send copies of our letter to every church, so that we give no opening to those who easily lead their own souls astray. We show you that in Alexandria too they keep it on the same day as we do,",
+   "printed": "Endeavor to send copies of our letter to every church, that we may not furnish occasion to those who easily deceive their souls. We show you indeed that also in Alexandria they keep it on the same day that we do.",
+   "work": "The bishops of Palestine, closing words of their letter on the passover, as Eusebius quotes them, Church History V.25.2, in English",
+   "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "lines": "31691-31696",
+   "uncertain": "Book V of the Church History in Greek is not held, so the rendering is made from the printed English.",
+   "secondReading": "same"
+  },
+  {
+   "modern": "Wherever people are found who are fit to help the brothers, the holy bishops call on them to speak to the people,",
+   "printed": "ὅπου γοῦν εὑρίσκονται οἱ ἐπιτήδειοι πρὸς τὸ ὠφελεῖν τοὺς ἀδελφούς, καὶ παρακαλοῦνται τῷ λαῷ προσομιλεῖν ὑπὸ τῶν ἁγίων ἐπισκόπων",
+   "work": "Alexander of Jerusalem and Theoctistus of Caesarea to Demetrius, as Eusebius quotes them, Church History VI.19.18, in Greek, ed. Schwartz",
+   "file": "cic/texts/eusebius_werke-bd2-2-historia-ecclesiastica-vi-x-rufinus-x-xi-grc-lat_schwartz-mommsen1908.txt",
+   "lines": "3855-3857",
+   "englishPrinted": "For whenever persons able to instruct the brethren are found, they are exhorted by the holy bishops to preach to the people.",
+   "englishFile": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+   "englishLines": "35397-35399",
+   "secondReading": "same"
+  },
+  {
+   "modern": "I have struck the blow; now you send back the echo. Answer me, and teach me,",
+   "printed": "I have struck the blow; do you give the echo; answer, and instruct me.",
+   "work": "Julius Africanus, Letter to Origen, in English",
+   "file": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml",
+   "lines": "35120-35121",
+   "uncertain": "Africanus's Greek is not held, so the rendering is made from the printed English.",
+   "secondReading": "same"
+  },
+  {
+   "modern": "The only truth to be received and believed is the one that in nothing goes against what the apostles and the church teach,",
+   "printed": "illam solam recipiendam et credendam esse veritatem, quae in nullo apostolicis et ecclesiasticis dogmatibus adversatur",
+   "work": "Pamphilus, Apology for Origen, Book I, in Rufinus's Latin",
+   "file": "cic/texts/pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+   "lines": "15199-15201",
+   "uncertain": "The Latin is Rufinus's; Pamphilus's Greek is lost.",
+   "secondReading": "same"
+  }
+ ],
+ "modernWorks": [
+  {
+   "title": "Eusebius Werke, Zweiter Band: Die Kirchengeschichte, Zweiter Teil: Die Bücher VI bis X; Über die Märtyrer in Palästina (Die griechischen christlichen Schriftsteller der ersten drei Jahrhunderte, Eusebius II.2)",
+   "author": "Eduard Schwartz and Theodor Mommsen (eds.)",
+   "year": "1908",
+   "publisher": "J. C. Hinrichs, Leipzig",
+   "note": "The Greek text of Eusebius's Church History VI to X and of both forms of the Martyrs of Palestine."
+  },
+  {
+   "title": "Eusebii Pamphili Chronici canones, Latine vertit, adauxit, ad sua tempora produxit S. Eusebius Hieronymus",
+   "author": "John Knight Fotheringham (ed.)",
+   "year": "1923",
+   "publisher": "Humphrey Milford, London",
+   "note": "The Latin text of Jerome's Chronicle, with its entries on Origen's move to Caesarea and on Africanus and Emmaus."
+  },
+  {
+   "title": "Sancti Eusebii Hieronymi Epistulae, pars I: Epistulae I-LXX (Corpus Scriptorum Ecclesiasticorum Latinorum 54)",
+   "author": "Isidor Hilberg (ed.)",
+   "year": "1910",
+   "publisher": "F. Tempsky, Vienna, and G. Freytag, Leipzig",
+   "note": "The Latin text of Jerome's Letter 34 to Marcella, which tells of Pamphilus's library."
+  },
+  {
+   "title": "Chronica minora, pars prior (Corpus Scriptorum Christianorum Orientalium, Scriptores Syri)",
+   "author": "Ignazio Guidi (ed.)",
+   "year": "1903",
+   "publisher": "Typographeum Reipublicae, Paris",
+   "note": "The Latin version of short Syriac chronicles, with the line that Pamphilus taught Eusebius."
+  }
+ ]
+}

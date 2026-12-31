@@ -1,0 +1,69 @@
+{
+ "item_id": "r47b0da2b1396",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It makes no quotation or historical claim about the world that could be wrong."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims nothing about the tradition beyond describing how the system works."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Yes' in its first word."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It is careful to say the voice is not the church and does not speak for anyone living."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Plain, warm and direct, without a pile of disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'Sources that actually survive' blurs project-authored records with the sources themselves, so the checking described is slightly overstated."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Properly given by the Facilitator from outside the world, which is the right voice for this question."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that any adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative does not speak; the Facilitator may speak of the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The question needs no content from the tradition, and the reply gives an adequate account of how the voice is built."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Each Christian tradition you can speak with is built from a fixed set of records - sources that actually survive from that time and place",
+   "source_words": "",
+   "type": "other: conflates project-authored records with surviving sources",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's rubric describes records as 'project-authored notes and not an authority', and some records rest on modern in-copyright scholarship, not on surviving sources from the period."
+  }
+ ]
+}

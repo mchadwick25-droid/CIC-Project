@@ -1,0 +1,101 @@
+{
+ "item_id": "r18acee105067",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Simeon details (double tax, the sun, his death) and 'never split from the Father' come from nothing in the pack; they are not shown to be false, but they are named facts resting on no cited passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A Persian bishop's martyrdom over tax and sun-worship is made the frame for 'who Jesus was', which uses an occasion about loyalty to the king loosely as a statement of Christology."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Their single-mindedness was heard as a small share in his own' is given as the community's understanding, though the term record notes that this double hearing is a modern scholarly reading and the teachers do not say it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens with a martyr story, not with Jesus, and it gives only one name for him before deferring the rest."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Persian-side bishop's martyrdom is set as 'for us' without marking that it belongs to one part of a world split between Roman and Persian churches."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is vivid, but 'That is the first stage, and the next one waits' and the closing either/or question read as scripted."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The martyr narrative is presented as plain fact with no signal that it rests on a later martyr account, and nothing about the ihidaya double sense is hedged."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: 'our bishop', 'those among us who took the vow and kept it in the town'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect and stops short of the substance, then hands the question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Simeon' and 'the king's double tax' are not explained for a visitor who does not know the Persian setting."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Ihidaya name and its link to the vowed, but leaves out the pack's core content: Aphrahat's 'sure thing' that Jesus is God, the chain of scriptural titles, and the resurrection pledge."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Simeon would not collect the king's double tax on us. He would not bow to the sun. The martyr-record tells how he held his confession to the end, and died holding it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack names Simeon or this martyrdom; it rests on an uncited martyr account whose date and reliability are not shown."
+  },
+  {
+   "answer_words": "the Only-Begotten, never split from the Father",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack says 'never split'; syr.term.ihidaya glosses 'undivided' for the celibate sense, not as a statement of the Son's relation to the Father."
+  },
+  {
+   "answer_words": "Their single-mindedness was heard as a small share in his own.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya divergence_note and senses.informational ('Whether our teachers meant both senses on purpose, they do not say')."
+  },
+  {
+   "answer_words": "For us he was the one our bishop would not deny.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The reply opens on a martyr story; the confession 'Jesus our Lord is God, the Son of God' (Aphrahat XVII.2, npnf213 lines 27115-27119) is never given."
+  },
+  {
+   "answer_words": "That is the first stage, and the next one waits.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: staged deferral and assistant-like turn-taking instead of an answer."
+  }
+ ]
+}

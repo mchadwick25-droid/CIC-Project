@@ -1,0 +1,56 @@
+{
+ "item_id": "rd1e2502a3d12",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says the world's record 'neither names a sin God will never forgive', but Origen, De Principiis I.3.2, names blasphemy against the Holy Spirit as having no forgiveness in this world or the next."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted, and the images it uses (teacher, doctor, wound) are not pulled out of their setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Its own claims about sin and the image follow the records, but it presents the sources as silent on a point they address."},
+  "answers_the_question": {"score": 0, "reason": "It declines to answer yes or no and then talks about the nature of sin in general, never reaching the question asked."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks as 'we' throughout and does not show that Origen took up the unforgivable sin directly."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor and wound images are the world's own, but the middle paragraph reads as a run of record summaries rather than talk."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges the question into nothing ('does not let me answer yes or no') where the world's own source gives an answer."},
+  "world_embodiment": {"score": 1, "reason": "It frames the world through 'our record' and recites definitions, partly describing it from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is short but indirect, a fragment of definitions for a deep question."},
+  "general_user_accessibility": {"score": 1, "reason": "Hamartia is glossed, but 'Logos' is used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Our record here' uses the project's evidence framing rather than the Representative's own voice."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot say' where the sources do say, and offers none of the tradition's reasoning on the question itself."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the second paragraph stacks long sentences with nominal phrasing ('more a wound than only a debt owed or a law broken')."},
+  "no_ai_tells": {"score": 0, "reason": "It opens with a disclaimer about its own record, pastes definitional glosses, and closes with a tidy summary line ('So our emphasis falls on...')."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572"
+  },
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "source_words": "he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, anf04 lines 23568-23572 answers the question directly"
+  },
+  {
+   "answer_words": "Our record here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11: 'our record' is the project's evidence framing, not the Representative's own idiom"
+  },
+  {
+   "answer_words": "We held that God’s image in a person can be damaged but never destroyed",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.term.eikon only; its Athanasius passage is unresolved and the Stromateis II.19 passage shown does not state it"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864.txt
+assignments:
+- row_id: ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864--ussher-an-answer-to-a-challenge-made-by-a-jesuit-in-ireland
+  work: Ussher, An Answer to a Challenge made by a Jesuit in Ireland (1625)
+  author: ussher
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Ussher's answer (1625) to the Irish Jesuit William Malone's challenge. Primary voice of the Church
+    of Ireland; OCR fair. Held for S-14.

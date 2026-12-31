@@ -1,0 +1,54 @@
+{
+ "item_id": "r74422a1f13d5",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Death's rule from Adam over those who had not sinned matches Demonstration XXII.1, but 'the way Adam did' adds a qualifier the passage does not give, a slip that does not change the meaning."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration XXII is used for what it argues, death's reign from Adam's transgression."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only that the inheritance was not called guilt, follows the reviewed record's 'sickness' wording, and marks plainly where the teaching stops."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once with 'Not in those terms' and says what was inherited instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Aphrahat's teaching is voiced as what 'we said' without naming him as its source."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but a little stiff, with a long middle sentence and little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the teaching gives no fuller account of a newborn's standing and declines to invent one."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'our surviving words' views the world as an archive from outside."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "The second sentence runs past forty words, joined by a semicolon, which makes it hard going."},
+  "inside_time_and_tradition": {"score": 1, "reason": "One phrase, 'our surviving words', leans on a later view of what survived; 'the teaching that has come down to us' is the world's own idiom of received tradition."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of death's rule and the cross but none of Aphrahat's own reasoning from Romans and Genesis or his hope that death's kingdom is made void."},
+  "readability_northstar": {"score": 1, "reason": "One long, nested second sentence weighs on an otherwise short reply."},
+  "no_ai_tells": {"score": 1, "reason": "'so we cannot honestly claim one' is a disclaimer-style close."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Our surviving words do not work out a fuller account of a newborn’s standing before God in the terms you are using",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'surviving words' speaks from a vantage after the world's own time."
+  },
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "other: paraphrase narrows the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1, lines 27994ff."
+  },
+  {
+   "answer_words": "so we cannot honestly claim one",
+   "source_words": "",
+   "type": "other: AI tell (disclaimer cadence)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Reply text, final clause."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "a sickness in the human race", "upheld": false, "reason": "The wording comes from the reviewed record, and Aphrahat's 'sentence of judgment' concerns death's reign, which the reply also states, so 'sickness' does not mislead; at most it is an unsourced craft point."},
+  {"answer_words": "Our surviving words do not work out a fuller account", "upheld": true, "reason": "Speaking of what words 'survive' places the speaker after the world's own years, a measure 11 breach."},
+  {"answer_words": "Not in those terms, in the teaching that has come down to us.", "upheld": false, "reason": "Teaching 'come down to us' is the world's own idiom of received tradition and need not imply a later observer's vantage."},
+  {"answer_words": "Our surviving words do not work out a fuller account of a newborn's standing before God in the terms you are using", "upheld": true, "reason": "'Surviving words' takes the view of a later observer of what survived, which the Representative cannot hold."}
+ ]
+}

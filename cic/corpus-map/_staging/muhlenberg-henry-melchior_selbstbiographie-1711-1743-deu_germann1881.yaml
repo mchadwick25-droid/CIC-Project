@@ -1,0 +1,13 @@
+source_file: muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881.txt
+assignments:
+- row_id: muhlenberg-henry-melchior_selbstbiographie-1711-1743-deu_germann1881--selbstbiographie
+  work: Muhlenberg, Selbstbiographie 1711-1743 (ed. Germann, 1881)
+  author: muhlenberg-henry-melchior
+  locus: the whole book
+  atlas_ids:
+  - german-pietism-spener-francke-halle
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Halle-trained Lutheran pastor''s own account of his life to 1743, from the Halle mission archive,
+    within the entry''s window of 1675-1750. S-22 is not yet on the tree; whether the entry takes the
+    text is the tree''s question. German. OCR poor (Fraktur): second witness.'

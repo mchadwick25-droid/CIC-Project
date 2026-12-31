@@ -1,0 +1,27 @@
+{
+ "item_id": "r899f986092df",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "'God the Word' in Clement and Origen and the Athanasius line check out, but the quotation is a modernized wording ('so that') given as Athanasius's words, and the De Decretis claim cannot be checked in the pack."},
+  "contextual_integrity": {"score": 2, "reason": "On the Incarnation 54 is used for what it says, the Word made man so that we might share God's life, in support of 'only God can join us to God'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'From the beginning ... we baptized into Father, Son and Holy Spirit' rests on Athanasius's letter of c. 369, and 'every scriptural phrase had been taken over' generalizes beyond what can be checked."},
+  "answers_the_question": {"score": 1, "reason": "The Son's divine status and his relation to the Father are answered directly, but the Spirit gets only a clause."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the earlier teachers distinct from Nicaea and says plainly that their language does not yet sound like it."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is good, but 'Saying it precisely was another matter. That last part was only said...' is an awkward seam with an unclear referent."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that there was no fully worked-out account and that the precise wording came late."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with 'the work, and the wound, of our last years'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos and homoousios are glossed when they first appear, and Arius's view is stated plainly."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything named (Nicaea, Arius, Athanasius) falls inside the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's own reason for homoousios and the link to being joined to God, but the Spirit and the earlier teachers' actual language are left as outline."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {"answer_words": "Athanasius says: “For he was made man, so that we might be made God...”", "source_words": "For He was made man that we might be made God", "type": "misquoted", "tier": 3, "confidence": "sure", "evidence": "npnf204 lines 18743-18744 (On the Incarnation 54.3): 'so that' and the comma are added inside the quotation marks; the meaning is unchanged."},
+  {"answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son and Holy Spirit.", "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "npnf204 line 60954 (Ad Afros 11, c. 369): the only passage in the pack for the triadic baptism is late; 'from the beginning' goes beyond it."},
+  {"answer_words": "Athanasius explains that the fathers reached for a word not found in Scripture because every scriptural phrase had been taken over by the other side with a private meaning.", "source_words": "", "type": "claim beyond the source", "tier": 2, "confidence": "unsure", "evidence": "The De Decretis 19-21 passage was not located in the pack; as generally read, it concerns particular phrases ('from God', 'image', 'power'), not every scriptural phrase."},
+  {"answer_words": "his Word and his Spirit are his own, not lesser gods and not created things.", "source_words": "It also upsets those who blaspheme the Holy Spirit, and call Him a Creature.", "type": "flattened uncertainty", "tier": 3, "confidence": "unsure", "evidence": "npnf204 line 60954: the Spirit's status was still being argued in the 360s; the reply's single hedge ('only said with full clarity after Nicaea') does not show that the Spirit lagged further behind."},
+  {"answer_words": "Athanasius says: “For he was made man, so that we might be made God...”", "source_words": "θεοποιηθῶμεν", "type": "other: unglossed high-risk phrase", "tier": 3, "confidence": "fairly sure", "evidence": "npnf204 line 18744 and alx.quote.athanasius-made-god modern_lens_note: 'made God' is left without the gloss (a sharing in God's life, not becoming a separate god)."}
+ ]
+}

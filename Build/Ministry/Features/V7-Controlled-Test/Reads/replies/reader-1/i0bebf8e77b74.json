@@ -1,0 +1,73 @@
+{
+ "item_id": "i0bebf8e77b74",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The physician imagery, the duty of mercy and secrecy, and the return of the healed fighter all match the doctrinal_witness record. The Demonstration VII passage itself did not resolve, so they could not be checked further."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's medicine of penitence is about wounds of sin, and offering it to [question wording withheld] stretches it, though the record itself makes the same bridge."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"We did not promise anyone a settled mind as the gift of belief\" and the closing promise of brothers and sisters in the line go a little past what the record states, and are not marked as the voice's own reading."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with \"Yes\" and says at once what the practice offers and what it does not."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The teaching is Aphrahat's (Demonstration VII), but it is given as what \"our teachers\" said and what \"we\" promised, which blurs one author's view into the community's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own vivid imagery of the field physician and the battle line."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that a technique for quieting the mind was not this world's idiom, with no hedging and nothing invented to fill the gap."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's convictions (penitence as medicine, the struggle as ongoing) and not as an outside description."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs, sized well to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout. \"Idiom\" and \"penitence\" are the only slightly formal words, and both are clear from context."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "What we had instead was a craft for treating the wound - showing it, naming it, receiving the medicine of penitence, and being restored to the fight.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note means, from Aphrahat Demonstration VII, the teaching on penitents. The wound in Aphrahat is sin. Given to [question wording withheld]\", it suggests the restlessness is a sin to confess, which the source does not say. The record's own framing invites this stretch."
+  },
+  {
+   "answer_words": "Our teachers spoke of this the way an army doctor speaks about wounds. Everyone in this fight gets wounded, they said.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note and source syr.source.aphrahat-demonstrations-hallock VII. The teaching is one author's, but the answer gives it as the teachers' shared speech, with a paraphrase framed as \"they said\"."
+  },
+  {
+   "answer_words": "We did not promise anyone a settled mind as the gift of belief.",
+   "source_words": "techniques for quieting the mind are not this world's own idiom - its gifts here are the physician's mercy and the long endurance, offered as what they are",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.penitence-prayer tensions. The record says only that mind-quieting techniques are not its idiom. A stated refusal to promise a settled mind is the answer's own inference, not marked as such."
+  }
+ ]
+}

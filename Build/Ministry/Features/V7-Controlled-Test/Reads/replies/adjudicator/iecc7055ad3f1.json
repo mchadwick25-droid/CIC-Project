@@ -1,0 +1,65 @@
+{
+ "item_id": "iecc7055ad3f1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Nativity Hymn I and the record claims are carried faithfully, but with the sage sentence dropped, 'He used Scripture's own names' follows a paragraph whose subject is Jesus, so the sage's method is now attributed to Jesus; that is a wrong attribution under the rubric's 0 anchor, and I side with the first reader."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Hymn I is used as the fulfilment hymn it is, and the contrast between naming and defining matches the record's own tension ('argues by naming, not by essence-language'); the answer makes no claim that the confession stands free of Demonstration XVII's disputational frame, so I do not uphold the first reader's out-of-context finding and side with the second reader."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The confession stays sung and symbolic, it is not recast as a creedal formula, and the welcome stays tied to repentance, as the physician record requires."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly (the Only-Begotten, the Ihidaya), and each paragraph adds one facet."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "'The poet' and 'our own sage' are kept as distinct voices inside the community's shared confession, as the records support."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking in the world's own images: Physician, medicine, Sheol, the open door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Little here is disputed, and the answer avoids the Nicaea and essence-language claims that the records warn against, without inventing any doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks fully from inside: 'our own name for him', 'we loved to tell', 'our native tongue for that faith was praise'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized for an open question, with one facet per paragraph, though the last two paragraphs turn a little abruptly."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaya and Sheol are glossed where they appear, and the sentences are short and plain."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "He used Scripture's own names, not a philosopher's definition.",
+   "source_words": "The sage calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He used a chain of Scripture's own names, not a philosopher's definition.",
+   "type": "other: wrong attribution through a lost antecedent (the sage's method attributed to Jesus)",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god text; Aphrahat, Demonstration XVII.2 (npnf213 lines 27096-27412): 'it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son ... and by many (such) names is He surnamed.' The answer drops the sage sentence. The paragraph before ends 'His own resurrection became the promise that he would bring the rest of us out after him', so 'He' reads as Jesus, and an act of Aphrahat's becomes an act of Jesus. Upheld at tier 1, as the first reader had it. The first reader's tier 2 out-of-context finding on this sentence is not upheld: the naming-not-defining contrast is the record's own reading ('argues by naming, not by essence-language'), and the answer asserts nothing about the disputational frame. The first reader's tier 3 'ambiguous subject' finding on 'he does not reject the one who repents' is not upheld: the physician record makes Jesus the Physician who does not reject the penitent."
+  },
+  {
+   "answer_words": "The poet sang him this way: he left his place with God and made his home in the Virgin, and by being born as we are born, he became the brother of many.",
+   "source_words": "He left his place with God and made his home in the Virgin, and by being born as we are born, he became the brother of many.",
+   "type": "other: attribution and genre not checkable against a located passage",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The syr.dw.jesus text gives this line without naming the poet. Its source, Ephrem's On Our Lord (opening sections), is listed in source_passages_unresolved, and that work is a homily, so 'sang' cannot be verified."
+  }
+ ]
+}

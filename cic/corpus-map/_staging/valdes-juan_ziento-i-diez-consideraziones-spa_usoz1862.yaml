@@ -1,0 +1,13 @@
+source_file: valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862.txt
+assignments:
+- row_id: valdes-juan_ziento-i-diez-consideraziones-spa_usoz1862--valdes-ziento-i-diez-consideraziones-spanish
+  work: Valdés, Ziento i diez consideraziones (Spanish)
+  author: valdes-juan
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The 110 Considerations in Spanish, from the Hamburg manuscript and the 1855 edition. OCR fair.
+    Held for S-52.
+  language: spa

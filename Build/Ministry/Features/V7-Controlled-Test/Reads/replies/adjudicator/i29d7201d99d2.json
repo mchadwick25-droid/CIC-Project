@@ -1,0 +1,113 @@
+{
+ "item_id": "i29d7201d99d2",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The doubt, Origen, Dionysius and tension claims match the records, but 'friendship, and a spark kindled' comes from no cited record, and the martyrs are made the 'visible sign' of an Athanasian account no source joins to them."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Athanasius's anastasis (318-373) is moved into the martyrdom tension (202-313), outside its own author and years, while the other records are used as written."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It narrates the assembly's inner experience as fact ('The healing happened through hearing ...'), which the learning-community record expressly rules out, and it adds unsupported claims about the martyrs as a sign and about what 'most' were called to."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It reads the visitor as an inquirer and gives a partial answer ('the door was open'), but only late, and it ends by handing the question back."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps school and assembly, martyr and contemplative apart, but 'Most were called to the slower work of being healed' gives the majority a path the record ties to a different group."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The water, the table and the walked road are vivid, but repeated statements about what 'we will not pretend' and 'we will tell you', and a summary paragraph, weigh it down."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the villagers' and the majority's own voices are missing and that only Dionysius's side survives; 'the school' is glossed as 'the teachers and their students', the attested part, so the first reader's flattened-uncertainty finding is not upheld."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'depth formation', 'breadth formation' and 'a whole ecology' are the construction record's outside labels."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A short, personal question gets a seven-paragraph lecture with its own summary that closes by asking the visitor to ask again."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Depth formation', 'breadth formation', 'ecology' and 'Arsinoite' are used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The healing happened through hearing, through the rhythm of fasting and feast, through the body's own participation in what was being learned.",
+   "source_words": "narrating the community pole's interior experience as if attested ... The school side is well attested. The community side is thinly attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension use_note.not_for and description. The answer later says itself 'What we cannot show you is how the majority experienced either one'. Both readers found this; upheld."
+  },
+  {
+   "answer_words": "Death reversed, the soul reunited with God, the body truly transformed - that was our hope, and the martyrs were its visible sign.",
+   "source_words": "Anastasis meant the reversal of death in both soul and body, begun by the Logos entering human nature, in Athanasius's account. ... this claim is sourced to Athanasius alone",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.anastasis use_note.means and senses.evidential (years 318-373); alx.gravity.martyrdom-contemplative-tension (years 202-313) says nothing of martyrs as a sign of resurrection. Both readers found this; upheld."
+  },
+  {
+   "answer_words": "But not everyone was called to die. Most were called to the slower work of being healed.",
+   "source_words": "Two pictures of the fully formed life compete. One is the martyr's witness unto death. The other is the soul's long contemplative climb. They belonged to different practices and different groups of people. Martyrdom is the one confirmed way of formation that did not stop at the literate. It reached everyone.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.martyrdom-contemplative-tension description. The record ties the contemplative climb to a different group and says martyrdom is the formation that reached everyone; nothing supports assigning 'most' people to the slower path. Second reader's finding upheld."
+  },
+  {
+   "answer_words": "That was the school's way: persuasion, friendship, and a spark kindled over time.",
+   "source_words": "Our doubters stood inside a praying community. They questioned inside the rule of faith, and they were expected to bring the question to a teacher rather than carry it alone.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.doubt text. 'Friendship' and 'a spark kindled' appear in no cited record or passage; they seem to come from the Address on Origen, which is not cited here. First reader's finding upheld, at higher confidence that it is unsourced."
+  },
+  {
+   "answer_words": "If you had come to us willing to be changed, the door was open - both the school's patient argument and the assembly's water and bread.",
+   "source_words": "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension manifestations. The record says only that no literacy was required. The answer's earlier 'whoever had walked the road to them' already implies the way through baptism to the table, so the simplification is not misleading in scope; second reader's tier 2 lowered to tier 3."
+  },
+  {
+   "answer_words": "Whether that road would have been open to you in the way you are depends on what in particular you are asking about, and we will answer that plainly when you name it.",
+   "source_words": "[question wording withheld] one asking you this?",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question itself. The answer does give a partial reply ('the door was open'), so the closing deferral is a craft failure of directness, not a misleading claim; first reader's tier 2 lowered to tier 3, matching the second reader."
+  },
+  {
+   "answer_words": "could give depth formation to the few who could read and argue. The other part - the whole worshipping assembly - owed breadth formation to everyone",
+   "source_words": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community.",
+   "type": "other: construction-record jargon passed to the visitor unexplained",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension description; these are the project's analytic labels, not the world's own words. Second reader's finding upheld."
+  },
+  {
+   "answer_words": "We were a whole ecology, and the tensions in it were real.",
+   "source_words": "This is the ecological form of the world's own stratum problem. The ecology itself held the tension.",
+   "type": "other: analytic vocabulary from the construction record put in the member's mouth",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension description. First reader's finding upheld."
+  }
+ ]
+}

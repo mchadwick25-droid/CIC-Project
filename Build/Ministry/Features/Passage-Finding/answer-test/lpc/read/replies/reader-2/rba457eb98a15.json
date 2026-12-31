@@ -1,0 +1,54 @@
+{
+ "item_id": "rba457eb98a15",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says the day 'is not in anything I can give you here', but Reply to Faustus XVIII.5 in the pack says 'What you call Sunday we call the Lord's day, and on it we do not worship the sun, but the Lord's resurrection'."},
+  "contextual_integrity": {"score": 1, "reason": "Letter CXXVI is an account of a riot over an ordination; it mentions the apse, seat and steps in passing rather than 'describing' the room, so it is used slightly loosely, though the details are there."},
+  "interpretive_fidelity": {"score": 1, "reason": "It infers a general silence on the day from the thinness of lay writing, which the sources do not establish on this point."},
+  "answers_the_question": {"score": 0, "reason": "It declines to answer a question the pack answers directly, and talks about the building instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not merge voices or present one author as the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "It is plain but defensive, opening with what it cannot say."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter the source states plainly is hedged into 'I cannot tell you whether it was Sunday or the Sabbath'."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but phrases like 'anything I can give you here' and 'not set down for you here' stand outside the world, describing a store of material."},
+  "conversational_quality": {"score": 1, "reason": "Sized acceptably, but indirect, swapping the question for one it can answer."},
+  "general_user_accessibility": {"score": 1, "reason": "'Apse' and 'the road back' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing names later events or bodies."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot say' where Augustine gives the world's own reasoning: the Lord's day kept for the resurrection, and the Sabbath as 'a shadow of things to come'."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 6, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+   "source_words": "What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath, not because they worshipped Saturn, but because it was incumbent at that time, for it was a shadow of things to come, as the apostle testifies.",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Augustine, Reply to Faustus XVIII.5, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 6556-6557 (record lpc.quote.what-you-call-sunday-we-call-the-lords-day)."
+  },
+  {
+   "answer_words": "even though the day itself is not set down for you here.",
+   "source_words": "What you call Sunday we call the Lord’s day",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The same passage, Reply to Faustus XVIII.5, npnf104 lines 6556-6557; the reply repeats the false absence."
+  },
+  {
+   "answer_words": "Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood.",
+   "source_words": "I left the multitude, and returned to my own seat. ... the more venerable and aged men who had come up to me in the apse ... the crowd having gathered in front of the steps",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Letter CXXVI, cic/texts/npnf101_augustine-confessions-letters.xml lines 44461-44510: the details appear in passing during an account of a riot, and the letter does not describe the room or call the seat 'raised'."
+  },
+  {
+   "answer_words": "is not in anything I can give you here",
+   "source_words": "",
+   "type": "other (voice steps outside the world to refer to its supply of material)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.core.latin-pastoral-congregational-christianity cautions 15: 'The voice never describes how its claims are checked, tagged or cited. It names the letter, the council or the book itself.'"
+  }
+ ]
+}

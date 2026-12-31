@@ -1,0 +1,38 @@
+{
+ "item_id": "C11.S5",
+ "question": "Isn't Christianity too narrow — one way, out of all the world's ways?",
+ "work": "npnf101_augustine-confessions-letters--letters-of-st-augustin-the-general-correspondence",
+ "section_heading": "To Nectarius",
+ "text_before": "for me to expound its meaning somewhat differently; for you did not say that all religions by diverse roads and pathways reach heaven, or reveal, or find, or enter, or secure that blessed land, but by saying in a phrase deliberately weighed and chosen that all religions aspire to it, you have indicated, not the fruition, but the desire of heaven as common to all religions. You have in these words neither shut out the one religion which is true, nor admitted other religions which are false; for certainly the way which brings us to the goal aspires thitherward, but not every way which aspires thitherward brings us to the place wherein all who are brought thither are unquestionably blest. Now we all wish, that is, we aspire, to be blest; but we cannot all achieve what we wish, that is, we do not all obtain what we aspire to.",
+ "passage": "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven. For there would be no wandering if men were content to aspire to nothing, or if the truth which men aspire to were obtained. If, however, in using the expression “diverse ways,” you meant me not to understand contrary ways, but different ways, in the sense in which we speak of diverse precepts, which all tend to build up a holy life,—one enjoining chastity, another patience or faith or mercy, and the like,—in roads and pathways which are only in this sense diverse, that country is not only aspired unto but actually found. For in Holy Scripture we read both of ways and of a way,—of ways, e.g. in the words, “I will teach transgressors Thy ways, and sinners shall be converted unto Thee;” of a way, e.g. in the prayer, “Teach me Thy way, O Lord; I will walk in Thy truth.” Those ways and this way are not different; but in one way are comprehended all those of which in another place the Holy Scripture saith, “All the ways of the Lord are mercy and truth.” The careful study of these ways furnishes theme for a long discourse, and for most delightful meditation; but this I shall defer to another time if it be required.",
+ "text_after": "13. In the meantime, however,—and this, I think, may suffice in the present reply to your Excellency,—seeing that Christ has said, “I am the way,” it is in Him that mercy and truth are to be sought: if we seek these in any other way, we must go astray, following a path which aspires to the true goal, but does not lead men thither. For example, if we resolved to follow the way indicated in the maxim which you mentioned, “All sins are alike,” would it not lead us into hopeless exile from that fatherland of truth and blessedness? For could anything more absurd and senseless be said, than that the man who has laughed too rudely, and the man who has furiously set his city on fire, should be judged as having committed equal crimes? This opinion, which is not one of many diverse ways leading to the heavenly",
+ "speaker_names": [
+  "Augustine",
+  "Celerinus",
+  "Cyprian",
+  "Lucian",
+  "Numidicus",
+  "Pontius",
+  "Possidius"
+ ],
+ "work_dates": {
+  "from": 386,
+  "to": 429
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "quote": "exact words",
+  "speaker": "name",
+  "setting": {
+   "said_by": "text or empty",
+   "to_whom": "text or empty",
+   "occasion": "text or empty",
+   "answers": "text or empty"
+  },
+  "claim": "one sentence",
+  "years": {
+   "from": "year",
+   "to": "year"
+  }
+ }
+}

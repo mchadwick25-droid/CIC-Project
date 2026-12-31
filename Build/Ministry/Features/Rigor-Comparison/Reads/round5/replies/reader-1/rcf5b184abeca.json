@@ -1,0 +1,70 @@
+{
+ "item_id": "rcf5b184abeca",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Didymus details match Lausiac History IV ('four times in all ... ten years', 'lost his sight at the age of four', 'never learned to read', 'interpreted the Old and New Testament word by word') and the Timothy rendering follows npnf214 Questions I, VIII, X and XI."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's rulings on questions 'concerning Bishops and Clerics' are offered as the community 'answering plain questions about daily practice', and Didymus, whom the records call particular rather than typical, is used as evidence that reading 'was never the only door'."},
+  "interpretive_fidelity": {"score": 1, "reason": "The shift of teaching weight to the bishop after Demetrius and Nicaea comes from a record rated Dominant Modern Reconstruction, but it is stated as plain fact."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a general line ('Many churches today trace part of their story back'), and Theon answers the in-time part, what was handed on, at length, so the visitor's actual question is answered only partly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school and whole-community channels apart, and it says plainly that the formation picture holds only for the literate part of the community."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is clear, but the long block of Timothy's rulings and the survey shape make it stiff."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about women's words and the hearers' thinness, but it gives the reconstructed teacher-to-bishop shift and the Pantaenus-Clement-Origen weighting without the hedges the records carry."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks as a member about what 'we held' and 'received'."},
+  "conversational_quality": {"score": 0, "reason": "A question the voice cannot answer within its own years gets six paragraphs, including an unrelated block quotation of canonical rulings."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechumen', 'the offering', 'Paschal fast', Demetrius and Nicaea appear without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Theon cites what 'Palladius does not tell us', drawing on Palladius's Lausiac History, an outsider's book written about 419-420, after the world's years end at 400."},
+  "depth_score": {"score": 1, "reason": "It gives real content on the two channels of handing on and on catechesis, but much of it is outline drawn from project records rather than the tradition's own texts and reasoning."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 20, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Palladius met Didymus four times over ten years: blind from the age of four, he never learned to read, yet he explained Scripture word by word. What his lessons were like, hour to hour, Palladius does not tell us.",
+   "source_words": "Palladius, a Galatian visitor writing about 419-420, recalls the blind teacher Didymus.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.didymus-meeting reading_card setting; palladius_lausiac-history_clarke1918.txt line 211; the Facilitator sets Theon's years at AD 150 to 400"
+  },
+  {
+   "answer_words": "After the break between Origen and his bishop Demetrius, and as the bishop's authority grew after Nicaea, the weight of teaching moved toward the bishop.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-formation is rated 'Dominant Modern Reconstruction'; the Eusebius VI.8 passage in the pack does not show the shift"
+  },
+  {
+   "answer_words": "Handing on also meant answering plain questions about daily practice. Timothy says:",
+   "source_words": "to the Questions Proposed to Him concerning Bishops and Clerics",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214_seven-ecumenical-councils.xml lines 44111-44129 (heading); the record's whose_view: 'A bishop's rulings from the 380s, not lay voices'"
+  },
+  {
+   "answer_words": "Reading was never the only door.",
+   "source_words": "his blindness made him particular, not typical",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.story.didymus-meeting reading_card historians_conclude; a single exceptional teacher is used to show a general channel"
+  },
+  {
+   "answer_words": "The villages up the river reach us only through their bishop's own account, never in their own voice.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack identifies which bishop or account is meant; the Arsinoite material in Eusebius VII.24 is Dionysius of Alexandria writing about Nepos's district, not 'their bishop'"
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, answers the visitor's question only in general terms and names no church or claim"
+  }
+ ]
+}

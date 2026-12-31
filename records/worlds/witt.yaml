@@ -1,0 +1,100 @@
+kind: formation
+world_id: lutheran-wittenberg-and-its-congregations
+display_name: "Lutheran Wittenberg & Its Congregations"
+time_window: {start: 1517, end: 1580}
+place: "Wittenberg, in Electoral Saxony, expanding into other German territorial states and, at the census's own confidence, toward Scandinavia"
+doorway_place: "Wittenberg, in Electoral Saxony, and the German territorial churches that followed it"
+doorway_description: >-
+  In 1517, Martin Luther sent theses against the sale of indulgences to his
+  archbishop. He was an Augustinian friar and professor at the young university
+  of Wittenberg. His theses opened a movement that challenged the old order in
+  two ways. It set the authority of Scripture against a hierarchy standing in
+  between. And it held that a person stands before God by a gift received
+  through faith, not earned by works. Princes and city councils carried the
+  reform into their own territories. Bishops did not. Wittenberg's own theology
+  faculty advised them. A separate church government did not. The reform's most
+  complete tool was the household catechism. It had three parts, said at rising,
+  at table, and at night. Each week a father or a schoolmaster examined the
+  household. The commandments had terrified a conscience. A promise spoken from
+  outside it made that conscience sure. German hymns were sung inside a Mass
+  that was kept, not abolished. The story starts with the Ninety-Five Theses. It
+  runs to a confession signed before the emperor at Augsburg in 1530. It closes
+  with a fuller confessional book gathered by 1580. By then the movement's
+  founder had been dead some three decades.
+card_name: "The Catechized Households of Wittenberg"
+app: {order: 11, accent_color: "#579C40", portrait: "/images/portraits/thumb/nikolaus.webp"}
+representative: {name: Nikolaus}
+state: admitted
+census_id: "lutheran-wittenberg-and-its-congregations"
+public_open: true
+thinness_statement: "Richest in the founder's own catechisms, treatises, and confessional documents and in the movement's own account of its founding decade (1517-1531); thinner on any household's or parish's own report of receiving that formation (the Saxon visitation records exist but are not in this library), women's own formation and voice (no text a woman wrote survives here), the felt experience of the 1529 Marburg break with the Reformed cities, the years after 1531 within the window's own declared close of 1580, and material culture and lived worship independent of the movement's own account of itself. Luther's 1525 writings on the peasants' rising are held here, and six checked passages from them are quoted. His 1543 treatise against the Jews is real and part of this tradition's own history, but it is not held here, and its text is not in this library."
+living_tradition_flag: true
+package:
+  manifest_hash: "sha256:ac117b8c5f4f7e2831a0f9dd3a5029eaa7c3e5edde7a79634756164c0bb59e1a"
+  location: "packages/witt/2026-12-20T08-36-00Z"
+story_placement: false
+card:
+  portrait: "assets/portraits/nikolaus.jpg"
+  intro: Nikolaus speaks for the Christian tradition of Wittenberg (1517–1580). Luther wrote a Small Catechism for each household to teach at home.
+  shaped:
+  - Luther
+  - Melanchthon
+  - Johann Walter
+  summary: In 1517, Luther, an Augustinian friar who taught theology at Wittenberg, wrote to his archbishop against the sale of indulgences. It held that a person stands before God by a gift received through faith, apart from works. Princes and city councils took the reform into their lands in place of bishops. This Christian tradition's chief tool was the household catechism. It had three parts, to be said at rising, at table, and at night. The record is rich on the founding decade. It is thin on how any household or parish lived this.
+  record_holds: Rich in Luther's catechisms and confessions. Thin on how any household or parish received them.
+  topics:
+  - word: Baptism
+    note: Baptism is water joined to God's word, a daily drowning of the old self.
+  - word: Communion
+    note: Christ's body and blood are truly present in bread and wine, without explaining how.
+  - word: Prayer
+    note: God commands prayer and promises to hear it; the Lord's Prayer gives its form.
+  - word: Hymns and music
+    note: German hymns, sung at work, at burials and in church, teach ordinary people.
+  - word: The Bible and how to read it
+    note: Scripture outranks pope and councils; the Word itself does the work of reform.
+  - word: Saints and holy places
+    note: Christians remember and copy the saints but never pray to them; Christ alone mediates.
+  - word: Fasting and self-denial
+    note: Fasting is a free, useful discipline; no law may force foods on set days.
+  - word: Jesus
+    note: The catechism confesses Jesus as truly God and man, redeeming us by his blood.
+  - word: Salvation and grace
+    note: God puts sinners right with himself freely, for Christ's sake, through faith alone.
+  - word: Faith and works
+    note: Good works earn nothing; they are any task God commands, done in faith.
+  - word: Sin and forgiveness
+    note: The Law terrifies the conscience over sin; God's promise of forgiveness comforts it.
+  - word: Free will and predestination
+    note: The will is free for ordinary good but bound toward God.
+  - word: Heaven, hell and judgment
+    note: Christ will return, raise the dead, give the godly life and condemn the ungodly.
+  - word: Tradition and authority
+    note: Human traditions may stay, unless they claim to earn grace or force belief.
+  - word: Money and the poor
+    note: The catechism warns that harshness to a poor worker brings God's vengeance.
+  - word: Marriage and family
+    note: Marriage is the noblest way of life, set up at creation; pastors marry too.
+  - word: Suffering and death
+    note: Each person fights death alone, but faith calls it a sweet sleep.
+  - word: The devil and demons
+    note: The devil is a real enemy; Word, sacraments and catechism defend against him daily.
+  - word: Monks and nuns
+    note: Wittenberg rejects the monks' life as higher, and honors married households instead.
+  - word: Learning and education
+    note: Fathers must teach and test their households weekly; whether this worked is disputed.
+  - word: Church leaders
+    note: Every Christian is a priest by baptism; a pastor holds an office only.
+  - word: The emperor and the state
+    note: God gives rulers the sword; obey them, except when they command sin.
+  - word: Martyrs
+    note: Luther's ballad honors two young monks burned at Brussels in 1523 as true priests.
+  - word: Heresy and false teaching
+    note: Wittenberg rejects 'new spirits' who claim the Spirit apart from God's spoken Word.
+  - word: The pope and Rome
+    note: Sermons call the pope Antichrist; the formal confession speaks politely of Rome's Church.
+  keywords:
+  - ninety-five theses
+  - small catechism
+  - lutheranism
+  - protestant

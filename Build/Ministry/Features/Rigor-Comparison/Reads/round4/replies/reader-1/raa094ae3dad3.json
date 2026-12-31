@@ -1,0 +1,62 @@
+{
+ "item_id": "raa094ae3dad3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It states as fact an invented scholarly consensus that Nicaea 'settled this by giving every city one bishop', which no source supports and which is historically false."},
+  "contextual_integrity": {"score": 2, "reason": "The Ignatius harp image and Polycarp's call to be subject to presbyters and deacons are each used in line with their own letters."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented account of what Nicaea decided as agreed fact, and it states the contested Roman council-of-elders reading without marking it as contested."},
+  "answers_the_question": {"score": 1, "reason": "It rightly begins by saying it cannot speak to Nicaea, then undercuts that with a false claim, and turns to its own leadership debate without saying plainly that Nicaea lies after its years."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Ignatius's Asia Minor pattern apart from Rome's, but 'neither is called wrong' blurs Ignatius's own strong insistence on the bishop."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle reads naturally with the harp image, but the opening jumps abruptly from refusal to a contradictory claim."},
+  "honest_uncertainty": {"score": 0, "reason": "It calls a fabricated reading of Nicaea something 'modern scholars agree' on, and it gives the contested Roman pattern as settled."},
+  "world_embodiment": {"score": 1, "reason": "Most of it speaks from inside the leadership debate, but the second sentence speaks from outside in modern scholarly voice."},
+  "conversational_quality": {"score": 1, "reason": "It is sized well, but the opening contradiction makes it indirect and confusing."},
+  "general_user_accessibility": {"score": 2, "reason": "Episkopos is glossed as overseer, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative names a fourth-century council and 'modern scholars' as known, and reports their supposed verdict."},
+  "depth_score": {"score": 1, "reason": "It names the two patterns and two texts, but gives little of the tradition's own reasoning, such as Ignatius's grounding of unity in the bishop."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Modern scholars agree that Nicaea settled this by giving every city one bishop.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No passage or record speaks to Nicaea; the claim is historically false (the single-bishop pattern was not created by Nicaea) and contradicts the reply's own previous sentence."
+  },
+  {
+   "answer_words": "Modern scholars agree that Nicaea settled this by giving every city one bishop.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record years for pahc.gravity.authority-consolidation run 70-200; Nicaea (325) and 'modern scholars' lie far outside the Representative's time, yet the voice treats both as known."
+  },
+  {
+   "answer_words": "while in Rome a council of elders led with no one over them",
+   "source_words": "That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.gravity.authority-consolidation, description, and formation_confidence 'Contested'; Hermas Vision 2.4 (anf02 lines 991-1027) shows presbyters who preside but does not establish that no one stood over them."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) presses obedience to one bishop as the shape of unity; saying 'neither is called wrong' copies the record's framing and understates Ignatius's position."
+  },
+  {
+   "answer_words": "Among us, office was argued for in letters, not assumed.",
+   "source_words": "Office was argued for, not assumed.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record pahc.force.authority-consolidation, description: the voice repeats the project's own analytical wording."
+  }
+ ]
+}

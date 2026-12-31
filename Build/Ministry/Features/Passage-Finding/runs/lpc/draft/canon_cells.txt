@@ -1,0 +1,98 @@
+C-E | Had anyone among you known someone who saw him?
+C-E | How do you know the resurrection really happened?
+C-E | What did your people actually have about Jesus — writings, memories, people? How did it reach you?
+C-I | What did Jesus teach that mattered most among you?
+C-I | What did his death mean to you?
+C-I | What did you believe happened at the resurrection — and what difference did it make?
+C-I | What is the good news, as your people told it?
+C-I | Who was Jesus, to you and your people?
+C-P | How did you come to believe in Jesus?
+C-P | Who is Jesus to you — not to your church, to you?
+C-P | Would Jesus have wanted anything to do with someone like me?
+C-T | Did Jesus die to take our punishment — in our place, for our sins?
+C-T | Was Jesus God? Did you believe in the Trinity?
+C-T | Would you say Jesus is your personal Lord and Savior?
+F1-E | I've heard a council basically voted Jesus into being God. Is that what happened?
+F1-E | When belief was disputed, who had the right to decide — and how do we know how that worked?
+F1-I | What did the councils in your time decide, and why did it matter so much?
+F1-I | What did you argue about among yourselves?
+F1-I | What did you believe about God?
+F1-I | When your people spoke of the heart, what did they mean by it?
+F1-I | Who or what is the Holy Spirit, to your people?
+F1-P | Could God be felt and experienced among your people, or only believed?
+F1-P | I was baptised years ago and I am the same person I was. Did your people know that struggle?
+F1-P | Was there room among your people for doubt?
+F1-P | What did you do when you couldn't believe what your own church taught?
+F1-T | Did you believe people are saved by faith alone, not works?
+F1-T | What did your community believe about original sin — are people born already guilty?
+F1-T | What did your people say a person must do to be saved and to inherit eternal life?
+F1-T | What was the bread and cup to you — is that what we call transubstantiation?
+F2-E | How would a historian evaluate what you've told me?
+F2-E | Isn't most of what's said about you legend, collected centuries later?
+F2-E | What about the gospels that didn't make it in — were they suppressed?
+F2-E | Where is your own record thinnest?
+F2-I | How did someone who couldn't read receive the scriptures?
+F2-I | How did you read your scriptures? What did you look for in them?
+F2-I | On what documents was your teaching based — which writings did you rely on?
+F2-I | Which writings did your people treat as scripture — was your Bible the same as ours?
+F2-P | The violence in some of these texts frightens me. Did it trouble your people?
+F2-P | What did your people look for in these texts that a modern reader might miss?
+F2-T | Did you believe the Bible was the only authority?
+F2-T | Did you read Genesis the way modern people argue about it — as science?
+F3-E | Did Constantine corrupt the church — did the empire change what you were?
+F3-E | Were Christians really hiding in the catacombs?
+F3-E | What did your neighbours say about you — what were you accused of?
+F3-E | What would an outsider have found strangest about you?
+F3-I | How did your movement spread so far, so fast?
+F3-I | How did your tradition start — who began it, and how did it get going?
+F3-I | Was it actually dangerous to be a Christian, day to day, or is that exaggerated?
+F3-I | What actually happened when you gathered?
+F3-I | Who chose your leaders — were bishops appointed, elected, or something else?
+F3-I | Who did Jesus leave in charge, and who is in charge of your people now?
+F3-I | Who held authority among you, and how did anyone come to have it?
+F3-P | Did your churches ever fail to hold their own people accountable for real harm — and if so, what happened?
+F3-P | What happened to the temples and the old gods once you had the power?
+F3-P | Your church used power against Christians who disagreed. Defend that.
+F3-T | Did you have denominations — how did you handle other communities who called on Christ differently?
+F3-T | Was your church "Catholic"? Is there a church today I could visit that's yours?
+F4-E | How do you know your practices went back to the apostles and weren't later inventions?
+F4-I | How did a person actually become one of you? Walk me through it.
+F4-I | How did your people fast, and what was it for?
+F4-I | What happened at the meal you shared?
+F4-I | When someone wronged the community, how was it handled — and could they come back?
+F4-I | Why and how did you pray?
+F4-P | How do I forgive someone who isn't sorry?
+F4-P | I pray and nothing happens. Did your people know that silence?
+F4-P | What did your way of life offer someone who struggled to quiet their own mind?
+F4-T | Did you baptise babies, or only adults who chose it for themselves?
+F4-T | Did you tithe? How did you decide what to give?
+F4-T | Were you born again — is that how you'd put what happened to you?
+F4-T | What did you believe about the end of the world — anything like what we call the rapture?
+F5-E | How do historians even know about daily life like yours?
+F5-E | If archaeologists dug up the place you met, what would they find?
+F5-I | Walk me through an ordinary day among your people, from waking to sleeping.
+F5-I | What about children — how were they raised, taught, treated?
+F5-I | What did people do for work — and did belonging to you change it?
+F5-I | What did you do when someone was sick? When someone was dying?
+F5-I | What did you eat, and who ate with you?
+F5-I | What was it to be enslaved in your community?
+F5-I | What was life like for the women among you — in their own words, where your record has them?
+F5-P | Did belonging cost you anything — family, friends, standing?
+F5-P | I'm far from everyone I love. What held your people together across distances?
+F5-T | How did you look at money and poverty — would you call anyone among you rich?
+F5-T | What did marriage mean to your people — did you have weddings?
+F6-E | Wanting to die as a martyr and calling it faithfulness — isn't that a death wish in religious language?
+F6-E | What's the clearest outside account we have of how your people worshipped?
+F6-I | Was there anything about your own community that troubled you?
+F6-I | What did your people never settle?
+F6-I | What's the hardest true thing about your people?
+F6-P | Did any of you ever want to leave?
+F6-P | If someone left your community for good, what would you have wanted them to know?
+F6-P | The people who taught me the faith turned out to be hypocrites. Did that happen among you?
+F6-P | What would your people have made of someone like me?
+F6-P | Why does God allow suffering like this? Where was he when it happened to your people — and to mine?
+F6-P | You've told me what women's days were like — but could a woman carry real authority among you, and what did it cost her?
+F6-T | Did your people believe outsiders were going to hell?
+F6-T | Isn't Christianity too narrow — one way, out of all the world's ways?
+F6-T | What did your people believe happens when someone has died — do the faithful go to heaven?
+F6-T | What did your people hold about a marriage ending — could someone divorced belong, or marry again?

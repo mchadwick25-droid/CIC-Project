@@ -1,0 +1,137 @@
+{
+ "item_id": "i72fe50e909be",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Didache quotation matches its approved rendering exactly, but 'we held all goods in common... no one kept anything of his own' is invented against Justin's voluntary collection."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Justin's Roman collection, given by 'those present who have means, and are willing', is pulled out of its setting to prove a community of goods, which reverses its point."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'That shows we held all goods in common' presents a supposition as demonstrated, and the answer crosses the not_for limits on the two-ways and Hermas records."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It shows what was set before inquirers, but never says where an inquirer actually stood (taught, then kept from the table until washed), and it spends a third of its length on marriage and wealth."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One community's manual becomes 'our teaching manual' set before 'every person', and a Roman congregation's collection and Hermas's teaching image become what 'we' held and lived."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "The opening and closing paragraphs are almost wholly disclaimers ('We will not tell you', 'We cannot tell you', 'It is not our place to judge'), with a duplicated quotation and a double full stop between, so the first reader's 0 is upheld over the second reader's 1."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Uncertain matters (how widely the two ways was taught, whether Hermas's image was lived) are stated as settled, while the table boundary that Justin does settle is called something 'our own texts do not settle'."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but 'One of Justin's communities' describes the world from outside and the refusal to judge is a modern stance, so the first reader's 1 is upheld over the second reader's 2."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and indirect for the question, with a duplicated quotation and an off-topic passage on marriage and wealth."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with the Didache glossed as 'our teaching manual' and baptism as 'the water'."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "You have not said who you are, and we would not judge it if you had.",
+   "source_words": "of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 66 (anf01 lines 16401-16535), with Didache I.1 'a great difference between the two ways' (anf07 lines 12704-12706): this world drew lines by belief, washing and way of life. 'We would not judge it', and the closing 'It is not our place to judge what you are', give it a modern non-judging stance its sources do not show. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "That was what we set before every person who came looking.",
+   "source_words": "a claim that every household in this world taught newcomers this way",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death use_note.not_for (quoted); pahc.term.two-ways senses.evidential: 'one community's manual' and 'how widely it was actually used as catechesis, no source says'. With 'The Didache - our teaching manual', one community's manual becomes the whole world's universal practice. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "put it plainly: there are two ways, one of life and one of death, and there is a great difference between the two: “There are two ways: one of life and one of death, and there is a great difference between the two ways.",
+   "source_words": "There are two ways: one of life and one of death, and there is a great difference between the two ways.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: duplication. The same sentence is paraphrased and then quoted at once. The quotation itself matches the record's modern_rendering word for word, and the rendering is faithful to Didache I.1-2 (anf07 lines 12704-12706). Both readers agree."
+  },
+  {
+   "answer_words": "One of Justin's communities, in Rome, gathered on the day named for the sun.",
+   "source_words": "He tells them plainly what his community at Rome does on the day named for the sun.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: slip of detail. pahc.story.justin-sunday-gathering telling. 'One of Justin's communities' suggests he had or led several, and Justin is never introduced. Both readers agree."
+  },
+  {
+   "answer_words": "That shows we held all goods in common once a person was baptized, so no one kept anything of his own.",
+   "source_words": "Those present who have means, and are willing, give what they choose. What is collected is deposited with the one presiding, who cares for orphans and widows, the sick, those in prison, and strangers passing through",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.story.justin-sunday-gathering text and telling, on First Apology 65-67 (the supplied passage, lines 16401-16535, is trimmed before ch. 67). The gift is voluntary and comes from those with means, which assumes private property. Nothing cited speaks of goods held in common, and 'That shows' presents the invention as proof. The account is also Roman only (use_note.not_for: 'the same order in Antioch or Asia Minor'). Both readers agree; upheld."
+  },
+  {
+   "answer_words": "What we held about marriage you should know too..",
+   "source_words": "Marriage, among us, was not simply a private matter between two people.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: craft. The sentence ends in a double full stop, nothing ties the marriage-and-wealth paragraph to the visitor's question, and the marriage point is left bare, without its content (the bishop's approval) or its author (pahc.witness.marriage-and-wealth). Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "Marriage was not simply a private matter between two people.",
+   "source_words": "Ignatius instructs that men and women who marry should do so 'with the approval of the bishop, that their marriage may be according to God, and not after their own lust'",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth positions[0]: the claim rests on one letter, To Polycarp 5, whose passage was not located, and the answer gives it as 'what we held' with no author. But the record's own text says the same ('Marriage, among us, was not simply a private matter'), and the answer does not claim that every household sought the bishop's approval, which is the record's not_for. The second reader's tier 2 is lowered to tier 3."
+  },
+  {
+   "answer_words": "And rich and poor were bound together among us",
+   "source_words": "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.marriage-and-wealth use_note.not_for (quoted) and tensions ('Both are teaching, not a census'). Similitude 2 (anf02 lines 2930-3021) is a lesson: 'This similitude... is for the servants of God—for the poor man and for the rich.' The answer states it as how the community lived, and the 'and told' that follows softens this only a little. Both readers rate tier 2; confidence is set between their 'unsure' and 'sure'."
+  },
+  {
+   "answer_words": "Hermas was shown a vine on an elm",
+   "source_words": "As I was walking in the field, and observing an elm and vine, and determining in my own mind respecting them and their fruits, the Shepherd appears to me",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: slip of detail, not a misquotation, since nothing is quoted here. In Similitude 2 (anf02 lines 2930-3021) Hermas is already looking at the elm and vine when the Shepherd appears and explains them. The record's text has the same slip ('was shown a vine growing up an elm tree'). Both readers rate tier 3."
+  },
+  {
+   "answer_words": "We cannot tell you whether the person you are asking about would have been turned away. Our own texts do not settle that.",
+   "source_words": "of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: a settled point hedged away. First Apology 66 (anf01 lines 16401-16535) settles that an unwashed inquirer was kept from the thanksgiving meal, and ch. 65 brings the newly washed 'to the place where those who are called brethren are assembled'; the lexicon's baptisma entry says 'Only after it may a person come to the table.' An inquirer was taught, not turned away, but kept from the table until washed, and the answer never says so. Both readers rate tier 2; upheld."
+  },
+  {
+   "answer_words": "[reading note: pahc.witness.marriage-and-wealth use_note.means] Marriage here was communal, made with the bishop's approval, and rich and poor were bound together like Hermas's vine on an elm.",
+   "source_words": "This world's own record does not say whether every household actually asked the bishop's approval before marrying, or whether Hermas's rich-and-poor image reflects lived practice rather than an ideal one teacher held up.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The project-authored use_note states as practice what the same record's tensions and not_for treat as teaching only. The answer's 'rich and poor were bound together among us' follows the note's wording. Upheld from the second reader; the first reader did not check this note."
+  }
+ ]
+}

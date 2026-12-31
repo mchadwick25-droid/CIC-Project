@@ -1,0 +1,44 @@
+# Plan: <subject>
+
+Kind: · Parts: <n> of a top of <n> (or none)
+
+A plan runs to 1,200 words at most. It names rows by number and does not retell them.
+
+**The center** (one line, as they would say it):
+
+**The weights**
+
+| What their own record dwells on | Share of the record | Share of the brief |
+|---|---|---|
+| What came of them (the research's list, heaviest first) | — | |
+
+**Whose record this is, and where the brief says so:**
+
+## Part 1
+
+**Told short** (about 110 words, a story 145, and at most 110 for a tradition; the people as the subject):
+
+**Rows** (numbers only):
+
+## Part 2
+
+**Told short:**
+
+**Rows** (numbers only):
+
+## Across the brief
+
+**Opening** (the moment in a line, with row numbers):
+
+**Quotes** (row number, and its job in a few words):
+
+**Ending** (in a line, with row numbers):
+
+**Out, and where it goes**
+
+| A piece of the record (a few words, with row numbers) | Its one home | Home exists? |
+|---|---|---|
+
+**To the card** (a few words each, with row numbers):
+
+**Flags for Mark:**

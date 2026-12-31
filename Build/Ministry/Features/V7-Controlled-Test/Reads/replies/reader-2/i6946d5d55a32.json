@@ -1,0 +1,89 @@
+{
+ "item_id": "i6946d5d55a32",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Dionysius's 'seemed to lack nothing of martyrdom' becomes 'close to martyrdom', and the reason he gives for the comparison is changed."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's account of Origen's wide curriculum (philosophers, poets, sciences) is reduced to reading Scripture together."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The school' is given as the centre of the literate day, with no note that it may not have been a formal school or that it faded after the school period."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers only in part, and late, after an opening disclaimer; the limits are real, but the reply sketches channels of formation more than a day."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It separates the literate and non-literate channels well, but blurs the school tradition's limits in time and shape."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Opening and closing with what it cannot give makes it somewhat defensive, though the plague paragraph is vivid."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about missing evidence, but treats the disputed 'school' as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but it often describes 'the record' and 'the sources we have' from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long for what it can actually deliver."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Clear, with 'psyche' explained as it is used."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He called their deaths close to martyrdom, because they took on others' suffering willingly.",
+   "source_words": "\"so that this form of death, through the great piety and strong faith it exhibited, seemed to lack nothing of martyrdom.\"",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127"
+  },
+  {
+   "answer_words": "For the few who could read and argue, the day had the school at its center.",
+   "source_words": "lexicon the didaskaleion: \"whether it was a formal school is disputed\"; alx.gravity.learning-formation: \"Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late\"",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.catechetical-school (lexicon flag); alx.gravity.learning-formation description and use_note not_for \"describing it as undiminished in the late horizon\""
+  },
+  {
+   "answer_words": "They read Scripture together at depth, questioning, testing one reading against another.",
+   "source_words": "\"we should read with utmost diligence all that has been written, both by the philosophers and by the poets of old, rejecting nothing\"; manifestations: \"logic, physics, geometry, astronomy, ethics - Address VII-IX; theology - Address XIII\"",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory, Address to Origen XIII, anf06 line 3661; alx.gravity.learning-formation manifestations"
+  },
+  {
+   "answer_words": "The household mattered. It was a place of formation, not only of shelter.",
+   "source_words": "No cited record mentions the household; only the lexicon's oikos entry: \"The oikos was the whole household, a place of formation.\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Cited records alx.force.apostolic-tradition, alx.gravity.learning-formation, alx.limit.f5-women-own-words, alx.story.plague-nursing, alx.term.psyche"
+  },
+  {
+   "answer_words": "(reading note, alx.story.plague-nursing) It shows care as witness, a death 'lacking nothing of martyrdom'.",
+   "source_words": "\"seemed to lack nothing of martyrdom\"",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.8, npnf201 lines 41084-41127; the note's quotation marks enclose words that are not verbatim and drop 'seemed'"
+  }
+ ]
+}

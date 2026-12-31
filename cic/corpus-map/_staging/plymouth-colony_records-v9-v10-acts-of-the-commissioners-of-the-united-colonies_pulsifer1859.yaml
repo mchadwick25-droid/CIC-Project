@@ -1,0 +1,25 @@
+source_file: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859.txt
+assignments:
+- row_id: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859--druillettes-embassy
+  work: Acts of the Commissioners of the United Colonies of New England, vol. I, the French agents of 1650-1651
+  author: plymouth-colony
+  locus: from p. 199, file line 10706, to the answer to the French propositions (pp. 202-204)
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: context
+  confidence: needs-ruling
+  note: The New England record of d'Ailleboust's agent "Gabriell Derwellets" (Druillettes), October 1650,
+    and of the Commissioners' answer at New Haven in September 1651. The Commissioners' record, not Plymouth's
+    own court record. The other side of the embassy that Druillettes's own journal records in Jesuit Relations
+    vol. 36. S-53 is not yet on the tree.
+- row_id: plymouth-colony_records-v9-v10-acts-of-the-commissioners-of-the-united-colonies_pulsifer1859--acts-of-the-commissioners
+  work: Acts of the Commissioners of the United Colonies of New England, vols. I-II (1643-1679)
+  author: plymouth-colony
+  locus: the whole file; vol. I to file line 13949
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: The yearly acts of the confederation of Massachusetts, Plymouth, Connecticut and New Haven, from
+    1643, on Indian affairs, the Dutch and French, and the support of the Indian mission. Records of the
+    Puritan colonies, partly within the entry's window (to c. 1660), partly after it. OCR good.

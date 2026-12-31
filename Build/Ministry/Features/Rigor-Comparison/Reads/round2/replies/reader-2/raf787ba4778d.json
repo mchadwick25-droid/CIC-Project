@@ -1,0 +1,93 @@
+{
+ "item_id": "raf787ba4778d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Leonides and Origen details match Eusebius, but 'the church of Egypt began to count its years from it' is a slip, since the Egyptian era ran from Diocletian's accession, not from the persecution."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Leonides story and the waves of persecution are used as they work in Eusebius."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We met in houses' and 'early on it fell hardest on teachers and their households' claim more than the sources establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and gives the reason."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks for the community without letting one author stand for the whole."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, with a fitting close on courage as a soul turned toward God."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The flat 'No' leaves out the flight and hiding the sources do show in the waves of persecution ('they drove us away', 'bishops fled'), and it does not mention how little the record says about meeting places."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside ('the teacher we love most', 'the courage we honour')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized for the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The teacher we love most' is never named, so an ordinary reader cannot tell who is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named (Severus, Decius, the great persecution) falls inside the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives concrete content from the tradition and its own idea of martyr-courage as a soul that will not turn away."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Late in our life a persecution reached everyone, so widely that the church of Egypt began to count its years from it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack; the Egyptian era of Diocletian was reckoned from his accession (284), not from the persecution (303), and calling it an era of the martyrs is a later usage"
+  },
+  {
+   "answer_words": "We met in houses and at the table",
+   "source_words": "describing buildings or meeting rooms as if attested",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.material-remains use_note not_for; statement 'Our own writings describe souls and books far more than rooms and walls.'"
+  },
+  {
+   "answer_words": "Early on it fell hardest on teachers and their households.",
+   "source_words": "athletes of God were brought from Egypt and all Thebais according to their merit, and won crowns from God through their great patience under many tortures and every mode of death",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.1, npnf201 lines 32388-32663; McGiffert's note there says the edict was aimed at new converts, not at teachers"
+  },
+  {
+   "answer_words": "No. Our own life carries no picture of believers living under the ground as their regular way.",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Dionysius, Epistle XII, anf06 lines 11396-11545; alx.dw.empire 'Bishops fled' - hiding and flight in the persecutions go unmentioned"
+  }
+ ]
+}

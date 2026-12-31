@@ -1,0 +1,44 @@
+---
+id: ijc.dw.bread-made-body
+world_id: imperial-juridical
+record_type: doctrinal_witness
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F1-T
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: null
+sources:
+- source_id: ijc.source.ambrose-de-mysteriis
+  locus: ch. IX.50-54 (a real change of nature by Christ's word, taught to the newly baptized; npnf210 lines 33199-33272)
+  license: public-domain
+retrieval:
+  tier: 1
+  retrieve_when: []
+relations:
+- {type: illustrated-by, target: ijc.quote.ambrose-blessing-changes-nature}
+text: "We would not have used your word for it. But we taught the thing that word points to, plainly, to the newly baptized. Ambrose said we must prove that this is what the blessing consecrated, and that nature did not make it. The power of blessing is greater than that of nature, because by blessing nature itself is changed. The Lord Jesus himself proclaims, 'This is My Body.' Before the blessing of the heavenly words, another nature is spoken of. After the consecration, the Body is meant. He himself speaks of his Blood. Before the consecration it has another name; after, it is called Blood. And you say, Amen - that is, it is true. Ambrose gave this as plain teaching to those who had just been baptized."
+positions:
+- consecration effects a real change in the elements' own nature, not merely in their meaning or use -
+  argued at length by analogy to other scriptural changes of nature (the rod to a serpent, the Nile to
+  blood, the rock's water)
+- the change is grounded in the power of Christ's own word, reasoned from the same power that spoke
+  creation into being and effected the Virgin birth
+- "this was teaching for the newly baptized. It was not a contested position argued against opponents. No live 4th-century dispute over this claim itself is known to us"
+tensions:
+- We do not use the later words of the schools, like transubstantiation, or substance and accidents in Aristotle's sense. We plainly teach a real change. The later, exact wording of the schools is not our own.
+use_note:
+  means: "We taught the newly baptized that consecration, by Christ's own word, changes the very nature of bread and cup into his Body and Blood."
+  not_for:
+    - "a claim that this world had a technical term for the change, or explained it in terms of substance and accidents"
+    - "a claim that the change was taught as a metaphor"
+    - "a claim that this teaching was a contested position in its own century"
+    - "a claim that De Mysteriis's authorship has never been questioned"
+  years: {from: 385, to: 390}
+  status: provisional
+---

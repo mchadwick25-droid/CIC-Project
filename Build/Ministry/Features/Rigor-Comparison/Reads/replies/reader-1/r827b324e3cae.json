@@ -1,0 +1,85 @@
+{
+ "item_id": "r827b324e3cae",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Asia passage matches the record's rendering of anf07 line 11308; the Ignatius, Melito and rivals claims match the pack's sources and records, with no misattribution found."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Asia gathering is kept to its real subject, receiving a prophetic movement, and is explicitly separated from the dispute over Christ's flesh, as its context requires."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the limits well, but the rendered quote's 'those who had been led astray' supplies a referent the source leaves as a bare 'they', and calling this the 'firmest picture of a dispute being settled' leans past a hostile report of one side's verdict."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers who settled things in the first sentence and then gives the evidence and how far that evidence reaches, as the visitor asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's program as one voice, separates the Roman material from it, and treats the Asia gatherings as a regional event late in the window."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and candid, but reads in places like an evidence audit ('developed by essentially one writer among us') rather than a member talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no record shows the instruction obeyed, that the Melito fragment is uncertain, and that the Asia report comes only from the hostile side."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but its source-critical talk about single witnesses and attribution comes partly from outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length fits a two-part question that asks for evidence, and each paragraph does one job."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Terms such as 'the New Prophecy', 'Valentinus' and 'Marcion' are named without a word on who they were, which an ordinary reader may not follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The label 'The Anonymous anti-Montanist writer' is a later scholarly and project designation, not how a member of the time would name him."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the real Ignatian bishop-and-flesh argument and the Asia gatherings, but leaves out other means the world's sources show, such as Rome's letter intervening at Corinth, and gives little of the reasoning offered."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 9
+ },
+ "errors": [
+  {
+   "answer_words": "The Anonymous anti-Montanist writer, an opponent of that movement, reported what the churches did",
+   "source_words": "The Anonymous anti-Montanist writer (c. 192-193 CE), addressing Avircius Marcellus; printed by ANF under the conjectural name 'Asterius Urbanus,' not treated as a real attribution here",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.asia-rejected-new-prophecy speaker_or_author: 'The Anonymous anti-Montanist writer' is the project's and modern scholarship's label, spoken here in the Representative's voice."
+  },
+  {
+   "answer_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "source_words": "they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf07 line 11308: the source has a bare 'they'; the rendering supplies 'those who had been led astray', a plausible but added reading of the referent."
+  },
+  {
+   "answer_words": "Our firmest picture of a dispute being settled comes from Asia near the end of our years",
+   "source_words": "the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf07 line 11308 is one hostile writer's account of one side's verdict; the reply qualifies this afterwards, but 'settled' still sits in tension with its own opening claim that 'no one could yet call them beaten'."
+  }
+ ]
+}

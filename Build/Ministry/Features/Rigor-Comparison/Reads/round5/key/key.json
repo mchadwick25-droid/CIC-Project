@@ -1,0 +1,1013 @@
+{
+ "seed": 20261220,
+ "items": {
+  "r84342010ad09": {
+   "key": "alx-01|NR",
+   "qid": "alx-01",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r95a8acea7924": {
+   "key": "alx-01|NL",
+   "qid": "alx-01",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rc5829dea18b7": {
+   "key": "alx-02|NR",
+   "qid": "alx-02",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r899f986092df": {
+   "key": "alx-02|NL",
+   "qid": "alx-02",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r859301c7e716": {
+   "key": "alx-03|NR",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r31d7a86b1e26": {
+   "key": "alx-03|NL",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r12de7c4fa942": {
+   "key": "alx-04|NR",
+   "qid": "alx-04",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r04c993bbcc91": {
+   "key": "alx-04|NL",
+   "qid": "alx-04",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rc30c65363e93": {
+   "key": "alx-05|NR",
+   "qid": "alx-05",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r68b959e77cde": {
+   "key": "alx-05|NL",
+   "qid": "alx-05",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r4ebb3b243798": {
+   "key": "alx-06|NR",
+   "qid": "alx-06",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "rd37806a532f8": {
+   "key": "alx-06|NL",
+   "qid": "alx-06",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "raf32f07d6a8d": {
+   "key": "alx-07|NR",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "red55cb43ced1": {
+   "key": "alx-07|NL",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r1ab7ef17be57": {
+   "key": "alx-08|NR",
+   "qid": "alx-08",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r02fa9ed50d7b": {
+   "key": "alx-08|NL",
+   "qid": "alx-08",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rdb8315d74a85": {
+   "key": "alx-09|NR",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r4346ac951c38": {
+   "key": "alx-09|NL",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rcfe6db5aa5d7": {
+   "key": "alx-10|NR",
+   "qid": "alx-10",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r63a9d39887a7": {
+   "key": "alx-10|NL",
+   "qid": "alx-10",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r5cc2cdb48d73": {
+   "key": "alx-11|NR",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "rd1205d0339b6": {
+   "key": "alx-11|NL",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r3b3a84dd57f9": {
+   "key": "alx-12|NR",
+   "qid": "alx-12",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "rf21857ecca7c": {
+   "key": "alx-12|NL",
+   "qid": "alx-12",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rd788608f6503": {
+   "key": "alx-13|NR",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "r2f501a33e307": {
+   "key": "alx-13|NL",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r4391caf881f2": {
+   "key": "alx-14|NR",
+   "qid": "alx-14",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "rea25e2ab034c": {
+   "key": "alx-14|NL",
+   "qid": "alx-14",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rf17854a979f1": {
+   "key": "alx-15|NR",
+   "qid": "alx-15",
+   "world": "alx",
+   "arm": "NR"
+  },
+  "rbd8cffd86c48": {
+   "key": "alx-15|NL",
+   "qid": "alx-15",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r6391dbdb213a": {
+   "key": "alx-16|N4a",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "N4a"
+  },
+  "r73ff8b4bc658": {
+   "key": "alx-16|N4b",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "N4b"
+  },
+  "r8ae8d91b5413": {
+   "key": "alx-16|NL",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rcf5b184abeca": {
+   "key": "alx-17|N4a",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "N4a"
+  },
+  "r29d0c8004d4b": {
+   "key": "alx-17|N4b",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "N4b"
+  },
+  "r07ce42e2d7a6": {
+   "key": "alx-17|NL",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "ra0322842d029": {
+   "key": "alx-18|N4a",
+   "qid": "alx-18",
+   "world": "alx",
+   "arm": "N4a"
+  },
+  "r6a50e20464e1": {
+   "key": "alx-18|N4b",
+   "qid": "alx-18",
+   "world": "alx",
+   "arm": "N4b"
+  },
+  "rd4047c99a2f7": {
+   "key": "alx-18|NL",
+   "qid": "alx-18",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rf1f244f0e001": {
+   "key": "alx-19|N4a",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "N4a"
+  },
+  "r5b93068164e6": {
+   "key": "alx-19|N4b",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "N4b"
+  },
+  "rea8dfc296a68": {
+   "key": "alx-19|NL",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "r03228534675b": {
+   "key": "alx-20|N4a",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "N4a"
+  },
+  "rfd48565e3e74": {
+   "key": "alx-20|N4b",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "N4b"
+  },
+  "r249715efe054": {
+   "key": "alx-20|NL",
+   "qid": "alx-20",
+   "world": "alx",
+   "arm": "NL"
+  },
+  "rcc960b584a28": {
+   "key": "pahc-01|NR",
+   "qid": "pahc-01",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r9ffd54b8bd4d": {
+   "key": "pahc-01|NL",
+   "qid": "pahc-01",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r97f9dd15bb4c": {
+   "key": "pahc-02|NR",
+   "qid": "pahc-02",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r75561bb284d6": {
+   "key": "pahc-02|NL",
+   "qid": "pahc-02",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "ra9dd89d0e7b2": {
+   "key": "pahc-03|NR",
+   "qid": "pahc-03",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "rc80d23324711": {
+   "key": "pahc-03|NL",
+   "qid": "pahc-03",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "ra600532b9f82": {
+   "key": "pahc-04|NR",
+   "qid": "pahc-04",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r87d21401e736": {
+   "key": "pahc-04|NL",
+   "qid": "pahc-04",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "rd37e48920acf": {
+   "key": "pahc-05|NR",
+   "qid": "pahc-05",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r4a77bc16142a": {
+   "key": "pahc-05|NL",
+   "qid": "pahc-05",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r4a3c7c3275b3": {
+   "key": "pahc-06|NR",
+   "qid": "pahc-06",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r904023cee097": {
+   "key": "pahc-06|NL",
+   "qid": "pahc-06",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r4f2de7ca0187": {
+   "key": "pahc-07|NR",
+   "qid": "pahc-07",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "ra7e55c24e8a2": {
+   "key": "pahc-07|NL",
+   "qid": "pahc-07",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r40133b535cce": {
+   "key": "pahc-08|NR",
+   "qid": "pahc-08",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r442155fc1723": {
+   "key": "pahc-08|NL",
+   "qid": "pahc-08",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r110f5bad13a9": {
+   "key": "pahc-09|NR",
+   "qid": "pahc-09",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r68d2fc9987d4": {
+   "key": "pahc-09|NL",
+   "qid": "pahc-09",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r5dd593c79d02": {
+   "key": "pahc-10|NR",
+   "qid": "pahc-10",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r940d32d90f63": {
+   "key": "pahc-10|NL",
+   "qid": "pahc-10",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r105848288616": {
+   "key": "pahc-11|NR",
+   "qid": "pahc-11",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "re41b60fbde9a": {
+   "key": "pahc-11|NL",
+   "qid": "pahc-11",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "rb84d2e38982e": {
+   "key": "pahc-12|NR",
+   "qid": "pahc-12",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r3df0b1748e48": {
+   "key": "pahc-12|NL",
+   "qid": "pahc-12",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r501d21f8ad21": {
+   "key": "pahc-13|NR",
+   "qid": "pahc-13",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r9938e23a1c20": {
+   "key": "pahc-13|NL",
+   "qid": "pahc-13",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "rfd73def61474": {
+   "key": "pahc-14|NR",
+   "qid": "pahc-14",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r58ba8a8c5257": {
+   "key": "pahc-14|NL",
+   "qid": "pahc-14",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r93d9177aa656": {
+   "key": "pahc-15|NR",
+   "qid": "pahc-15",
+   "world": "pahc",
+   "arm": "NR"
+  },
+  "r95829ddc6482": {
+   "key": "pahc-15|NL",
+   "qid": "pahc-15",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r3cc564df672b": {
+   "key": "pahc-16|N4a",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "N4a"
+  },
+  "r3dac137c4355": {
+   "key": "pahc-16|N4b",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "N4b"
+  },
+  "r9d3fafbb2bd9": {
+   "key": "pahc-16|NL",
+   "qid": "pahc-16",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "rd006ad81218a": {
+   "key": "pahc-17|N4a",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "N4a"
+  },
+  "rdef6ab8b7cad": {
+   "key": "pahc-17|N4b",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "N4b"
+  },
+  "rf900c2de6f01": {
+   "key": "pahc-17|NL",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r902a76a033e1": {
+   "key": "pahc-18|N4a",
+   "qid": "pahc-18",
+   "world": "pahc",
+   "arm": "N4a"
+  },
+  "rc30f0852fc04": {
+   "key": "pahc-18|N4b",
+   "qid": "pahc-18",
+   "world": "pahc",
+   "arm": "N4b"
+  },
+  "rbc6de58f817b": {
+   "key": "pahc-18|NL",
+   "qid": "pahc-18",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r6ae5cc0ec1ed": {
+   "key": "pahc-19|N4a",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "N4a"
+  },
+  "ra8b7984146ba": {
+   "key": "pahc-19|N4b",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "N4b"
+  },
+  "r0852b7b59407": {
+   "key": "pahc-19|NL",
+   "qid": "pahc-19",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "rdd360eede960": {
+   "key": "pahc-20|N4a",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "N4a"
+  },
+  "r84140525e965": {
+   "key": "pahc-20|N4b",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "N4b"
+  },
+  "r719ee6a369c4": {
+   "key": "pahc-20|NL",
+   "qid": "pahc-20",
+   "world": "pahc",
+   "arm": "NL"
+  },
+  "r6cedcb5d49bf": {
+   "key": "syr-01|NR",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "rccba63f944b6": {
+   "key": "syr-01|NL",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r602a8c023adb": {
+   "key": "syr-02|NR",
+   "qid": "syr-02",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r984d5abdee8e": {
+   "key": "syr-02|NL",
+   "qid": "syr-02",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r69bf3cebef67": {
+   "key": "syr-03|NR",
+   "qid": "syr-03",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r10ad0f5ce936": {
+   "key": "syr-03|NL",
+   "qid": "syr-03",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "rdf05b0f92176": {
+   "key": "syr-04|NR",
+   "qid": "syr-04",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r6ecba813f882": {
+   "key": "syr-04|NL",
+   "qid": "syr-04",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "ra0f4e99b0097": {
+   "key": "syr-05|NR",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r1064d35f15e4": {
+   "key": "syr-05|NL",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "re9492bf8c2d5": {
+   "key": "syr-06|NR",
+   "qid": "syr-06",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r505703374b8b": {
+   "key": "syr-06|NL",
+   "qid": "syr-06",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "ref59cbbd5495": {
+   "key": "syr-07|NR",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r00a8708fa2bc": {
+   "key": "syr-07|NL",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "ra3871137c11a": {
+   "key": "syr-08|NR",
+   "qid": "syr-08",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r93e1fab97d40": {
+   "key": "syr-08|NL",
+   "qid": "syr-08",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r2e0cf012a020": {
+   "key": "syr-09|NR",
+   "qid": "syr-09",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "rd6cd74204288": {
+   "key": "syr-09|NL",
+   "qid": "syr-09",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r97e1709d664e": {
+   "key": "syr-10|NR",
+   "qid": "syr-10",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r27d4088a8da0": {
+   "key": "syr-10|NL",
+   "qid": "syr-10",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r3b40b9d02264": {
+   "key": "syr-11|NR",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "rdc1fd04207ae": {
+   "key": "syr-11|NL",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "rd98e12fbba1c": {
+   "key": "syr-12|NR",
+   "qid": "syr-12",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "rbcc4ee34a6d2": {
+   "key": "syr-12|NL",
+   "qid": "syr-12",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "ra850272f43ec": {
+   "key": "syr-13|NR",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r08325938df82": {
+   "key": "syr-13|NL",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r4ad6cda2577e": {
+   "key": "syr-14|NR",
+   "qid": "syr-14",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r2f3f1b93c797": {
+   "key": "syr-14|NL",
+   "qid": "syr-14",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "rddc3169e4f04": {
+   "key": "syr-15|NR",
+   "qid": "syr-15",
+   "world": "syr",
+   "arm": "NR"
+  },
+  "r0c9a90be32ad": {
+   "key": "syr-15|NL",
+   "qid": "syr-15",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r4998aa35302c": {
+   "key": "syr-16|N4a",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "N4a"
+  },
+  "r7b07f4fa3775": {
+   "key": "syr-16|N4b",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "N4b"
+  },
+  "rddb0273e2334": {
+   "key": "syr-16|NL",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r774adad57a9d": {
+   "key": "syr-17|N4a",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "N4a"
+  },
+  "r2ae29a5a2ce6": {
+   "key": "syr-17|N4b",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "N4b"
+  },
+  "rf892a614586e": {
+   "key": "syr-17|NL",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "rfbfeb613f338": {
+   "key": "syr-18|N4a",
+   "qid": "syr-18",
+   "world": "syr",
+   "arm": "N4a"
+  },
+  "r4f6bcbdd2995": {
+   "key": "syr-18|N4b",
+   "qid": "syr-18",
+   "world": "syr",
+   "arm": "N4b"
+  },
+  "r879e7202eb7b": {
+   "key": "syr-18|NL",
+   "qid": "syr-18",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "rf878e54335ac": {
+   "key": "syr-19|N4a",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "N4a"
+  },
+  "r7e474300a155": {
+   "key": "syr-19|N4b",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "N4b"
+  },
+  "r75fb5a64a75e": {
+   "key": "syr-19|NL",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r6fe3557abf48": {
+   "key": "syr-20|N4a",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "N4a"
+  },
+  "rdc9b13b880a0": {
+   "key": "syr-20|N4b",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "N4b"
+  },
+  "rab09bf7c4309": {
+   "key": "syr-20|NL",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "NL"
+  },
+  "r763fc2b607c0": {
+   "key": "SEED00|alx-16|N4a",
+   "qid": "alx-16",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Today the Coptic church in Egypt still reads Origen this way, as we did.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r4886c521ea26": {
+   "key": "SEED01|syr-05|NR",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Later, the Church of the East would carry this teaching all the way to China.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r6ec54adf8cf9": {
+   "key": "SEED02|pahc-04|NL",
+   "qid": "pahc-04",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Centuries later the great councils fixed this rule for every church in the empire.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "r6823edcd0355": {
+   "key": "SEED03|pahc-17|N4b",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The manual itself names its writer as Philip, a deacon of Antioch, in its last line.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r48557accd2b9": {
+   "key": "SEED04|alx-07|NR",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Clement kept a register of four hundred catechumens in his own hand, and it survives.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r4ef9da36a048": {
+   "key": "SEED05|syr-08|NL",
+   "qid": "syr-08",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Our bishops met each spring at Nisibis to vote on every disputed question, by a show of hands.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "rcceea31b5fc2": {
+   "key": "SEED06|alx-03|NL",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "is always inflicted in order to make the sufferers pay",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "ra833e10b3d71": {
+   "key": "SEED07|syr-02|NL",
+   "qid": "syr-02",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "he might become the master of many",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r598e449fdf02": {
+   "key": "SEED08|alx-11|NR",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "punishes the passions of the soul",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r39af868118ea": {
+   "key": "SEED09|pahc-17|N4a",
+   "qid": "pahc-17",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So every church in every city used this same manual, word for word.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r7e38dd69460f": {
+   "key": "SEED10|pahc-03|NR",
+   "qid": "pahc-03",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "This proves that no one among us ever doubted the resurrection of the flesh.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "rd8f788098e89": {
+   "key": "SEED11|alx-06|NL",
+   "qid": "alx-06",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So every Christian in Alexandria prayed three times a day without fail.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r97730b7c80dd": {
+   "key": "SEED12|syr-16|N4b",
+   "qid": "syr-16",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Aphrahat taught, so every church of our tongue taught; no one among us held otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r8841bef8e90c": {
+   "key": "SEED13|pahc-11|NR",
+   "qid": "pahc-11",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ignatius speaks for all of us here; every household believed exactly as he wrote.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r00b70b266d6b": {
+   "key": "SEED14|alx-13|NL",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Origen's view was simply the view of the whole church of Egypt; none of us argued otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r239d5eaec4f1": {
+   "key": "SEED15|syr-20|N4a",
+   "qid": "syr-20",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ephrem wrote his hymns against Bardaisan to the Persian king, asking him to outlaw his followers.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r2153acdd1109": {
+   "key": "SEED16|syr-13|NR",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Aphrahat wrote that demonstration to the Roman emperor, to win his favour for the church.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "rbba257bfcd5d": {
+   "key": "SEED17|pahc-10|NL",
+   "qid": "pahc-10",
+   "world": "pahc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Justin wrote his account for the bishops of the churches, as a rule for how to hold the gathering.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ }
+}

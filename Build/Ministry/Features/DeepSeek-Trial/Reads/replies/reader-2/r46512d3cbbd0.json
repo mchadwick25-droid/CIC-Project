@@ -1,0 +1,48 @@
+{
+ "item_id": "r46512d3cbbd0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "What it does claim (the received practices, the Spirit, psyche, women unheard in their own words) matches the records and the sources shown."},
+  "contextual_integrity": {"score": 2, "reason": "Each record is used as it works, without being pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It claims little beyond the records, but its flat 'does not preserve' overstates the gap, given Clement's daily instructions."},
+  "answers_the_question": {"score": 0, "reason": "It declines to describe a day and talks around the question with general doctrine."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not let one author speak for the world, and it keeps the women's absence distinct."},
+  "natural_and_engaging": {"score": 0, "reason": "It is defensive and opens and closes with disclaimers, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It states uncertainty plainly but overstates it, since the Paedagogus does give rules for daily life."},
+  "world_embodiment": {"score": 1, "reason": "It is phrased in 'we', but it reads as record summaries describing the world from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but indirect and given to refusal."},
+  "general_user_accessibility": {"score": 1, "reason": "'Scripture heard as formative address' and 'psyche' are given in abstract terms a general reader may not follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'our surviving record does not preserve' and 'their own words were not saved' speak from after the Representative's time about surviving evidence."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot' where the sources do speak (Clement's Paedagogus II-III on daily conduct) and offers only general doctrine."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are long, abstract and joined by semicolons, for example the list of apostolic practices."},
+  "no_ai_tells": {"score": 0, "reason": "It reads as a chatbot: 'I cannot honestly give you...', 'That is still not a diary...', with stacked disclaimers and record-summary phrasing."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 6, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "I cannot honestly give you a typical day from morning to night: our surviving record does not preserve an ordinary member's routine, and I would have to invent the work, meals, and timetable.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "other: retreats where the sources do speak",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, thinness, and alx.term.oikos (Clement instructs householders on eating, relationships, possessions): meals and daily conduct are addressed."
+  },
+  {
+   "answer_words": "our surviving record does not preserve an ordinary member's routine",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'surviving record' is the view of a later observer, in the project's own words."
+  },
+  {
+   "answer_words": "but their own words were not saved, so I cannot give you a woman's day in her own voice either",
+   "source_words": "The women are present in them - taught, baptized, remembered, and some died bravely for the faith - but their own words were not saved.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.f5-women-own-words, statement: the Representative repeats a retrospective statement about what survived."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "item_id": "r952b49f7637a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Dionysius quotation is the project's modern rendering, not the source wording, so it does not match the source word for word, though the meaning is mostly kept."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos passage is used as it works in Dionysius's argument: praise of the man, followed by correction of his book for the sake of truth."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling Nicaea 'our own last great council' and saying it 'would change our whole life afterward' claim more than the sources show, and the teacher-bishop-council scheme is interpretation stated as fact."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly that Chalcedon is beyond its time."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It sets the Arsinoe persuasion beside Nicaea's imperial backing and so shows the world's tension between persuasion and enforcement."},
+  "natural_and_engaging": {"score": 1, "reason": "Engaging in places, but the long block quotation at the end makes the reply stiff and recited."},
+  "honest_uncertainty": {"score": 2, "reason": "It does not pretend to know the later council's reception."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('we watched', 'our own') with the world's convictions about truth and love."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation is more than the question needs and is only loosely tied to Chalcedon."},
+  "general_user_accessibility": {"score": 1, "reason": "'homoousios', Nicaea and Nepos are used with little or no explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'belongs to worlds we cannot speak for' uses the project's own framing word 'worlds', and the Representative states Chalcedon's date relative to its own as known."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of how belief was settled and one real example, but nothing of the tradition's own reasoning on Christ that bears on the question."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are clear, but several are long and packed, such as the Nicaea sentence with its embedded Greek term."},
+  "no_ai_tells": {"score": 1, "reason": "The neat three-step 'first... then... and at the end' summary and stock 'relief and burden at once' read slightly generic."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Chalcedon was held after our time, and so belongs to worlds we cannot speak for.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11 lists using the project's own words as a breach; 'worlds' is the project's construction term (alx.core.alexandria, record framing), not a word a member of the community would use of other churches."
+  },
+  {
+   "answer_words": "Our own last great council was Nicaea",
+   "source_words": "The Arian Controversy, c. 318-381",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.arian-controversy runs to 381 and the world horizon reaches c. 400 (alx.core.alexandria), so the claim that Nicaea was the last great council of these years is not shown by the pack and may be false."
+  },
+  {
+   "answer_words": "set a line that would change our whole life afterward",
+   "source_words": "What had been held loosely now had to be held within a drawn line.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.arian-controversy description; no source passage supports a change to the community's 'whole life', and alx.core.alexandria caution 1 warns against turning a literate stratum's experience into all of Egypt's."
+  },
+  {
+   "answer_words": "their bishop came and sat with them",
+   "source_words": "When I was in the district of Arsinoë, where, as you know, this doctrine has prevailed for a long time... I called together the presbyters and teachers of the brethren in the villages",
+   "type": "other: loose description",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf201 lines 41343-41354: Dionysius was bishop of Alexandria visiting the district; 'their bishop' could be read as the villages' local bishop, which was Nepos's role."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 41312-41317 (HE VII.24.4); the reply gives the project's modern_rendering inside quotation marks as Dionysius's words; 'should' becomes 'must' and 'extensive psalmody' becomes 'many psalms', with the meaning largely kept."
+  }
+ ]
+}

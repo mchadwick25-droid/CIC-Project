@@ -1,0 +1,49 @@
+{
+ "held": {
+  "tree/justin-martyr": [
+   {
+    "quote": "a Jewish man who had fled the recent war",
+    "missing": "what",
+    "weight": 1,
+    "weights": [
+     1,
+     1
+    ],
+    "asks": "Which war?",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "Jerusalem closed to them",
+    "missing": "why",
+    "weight": 2,
+    "weights": [
+     1,
+     2
+    ],
+    "asks": "Closed by whom, and why?",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/justin-martyr",
+   "test": "bare statement",
+   "f": {
+    "quote": "He told Trypho that the sufferings of his people, their land laid waste and Jerusalem closed to them, came justly.",
+    "missing": "why",
+    "weight": 2,
+    "asks": "Why did Justin say these sufferings were just?"
+   },
+   "weights": [
+    2
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/justin-martyr": "Justin was a Greek-speaking philosopher who became a Christian and never stopped calling himself a philosopher. At Rome he wrote to the emperor in defence of the Christians, and for that faith he was beheaded there."
+ }
+}

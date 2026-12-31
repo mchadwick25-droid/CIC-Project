@@ -1,0 +1,60 @@
+{
+ "item_id": "r7b5cf484839f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply makes no claims about the world's sources, so there is nothing misquoted or misattributed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It describes the system's limits without claiming anything about the tradition beyond what is warranted."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: AI is used, it is not a person, and it does not speak for anyone living."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It explicitly declines to let the voice stand for the church or any living body."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is plain, warm and candid, without defensive filler."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what the voice is and where it falls silent, neither overstating nor hedging."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Only the Facilitator speaks, from outside the world as is proper for this question, so there is no member's voice to judge."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to a simple, direct question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Any adult can follow it; there is no specialist vocabulary."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative does not speak, and the Facilitator may speak of the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The question is about the system, not the tradition, so no tradition content is given, which is appropriate but leaves depth at outline level."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": []
+}

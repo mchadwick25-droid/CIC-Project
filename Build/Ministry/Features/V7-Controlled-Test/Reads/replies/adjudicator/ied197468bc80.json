@@ -1,0 +1,129 @@
+{
+ "item_id": "ied197468bc80",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The anti-Montanist passage is put in quotation marks but changes the record's verified rendering, replacing 'those who had been led astray' with 'they', so the quoted report seems to say the faithful were expelled."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement is offered as the clearest case of settling doctrine, though it is a dispute over removal from office, and it is framed as correcting a church that 'clearly thought otherwise', when chapter 1 answers points Corinth consulted Rome on and blames 'a few rash and self-confident persons'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Even the wording of this earliest succession-claim is not secure' and 'Rome had to write at all' go beyond anything the cited records or passages establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no single authority settled disputes and then gives evidence for each way of deciding: letters, one man's letters, and gatherings."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ignatius is kept as one voice, the anonymous anti-Montanist writer is marked as hostile, and the split between one bishop and a council of elders is left open."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly a thoughtful voice, but the second paragraph announces what the letter says and never gives it, and the block quotation sits stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is strong on what the record cannot show, but it flattens the rivals' contested dates into 'the whole time' and adds an uncertainty about the succession wording that no cited source raises."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who knows the letters and quarrels of the network from inside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Its length suits a two-part question, but the broken second paragraph and the long quotation make it less direct than it should be."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Most terms are explained in plain words, but 'eucharist' is used without explanation and the second paragraph cannot be followed as written."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Because of that, they were thrown out of the Church and shut out of communion.",
+   "source_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Ruling on a tier disagreement (first reader tier 1, second reader tier 2): upheld at tier 1. Record pahc.quote.asia-rejected-new-prophecy, modern_rendering. The answer's quotation drops the subject the verified rendering supplies. After three sentences whose subject is 'the faithful', 'they' now reads as the faithful being expelled, which is the opposite of the report. The ANF original (anf07 line 11308) also says 'they were in consequence of that expelled', but there the preceding sentence about the deluded Phrygians makes the subject clear. The answer's short-sentence version, placed in quotation marks, removes that anchor."
+  },
+  {
+   "answer_words": "Here is what that letter says about how authority was supposed to pass on. That is advocacy, not proof.",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, Or, “having tested them in spirit.” to be bishops and deacons of those who should afterwards believe.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: announced content missing. 1 Clement 42 (anf01 lines 1840-1870). The answer promises what the letter says about succession and never gives it, so 'That is advocacy' points to nothing. Ruled tier 3 for the missing content itself (second reader). The first reader's tier 2 concern about the conclusion is upheld separately in the next entry."
+  },
+  {
+   "answer_words": "So even the wording of this earliest succession-claim is not secure.",
+   "source_words": "Widely Accepted that Rome intervened this way; Contested on the exact date (traditional c. 96 CE, Welborn's broadened range 80-140 CE - see pahc.contested.first-clement-dating). The letter is anonymous in its own text; attribution to Clement is traditional, not self-declared.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.story.first-clement-corinthian-dispute divergence_note. The cited records contest the letter's date and authorship, not the wording of its succession passage. The first reader cites an ANF editor's note on 1 Clement 44 (anf01 lines 1911-1945) calling the passage controverted. That chapter is not among the supplied passages, so the note cannot be confirmed here. Even if it exists, the answer never presents it, and no cited record says the wording is insecure."
+  },
+  {
+   "answer_words": "It is one side's account of how succession should work, written to correct a church that clearly thought otherwise.",
+   "source_words": "we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren, the personal friends of their apostle St. Paul. Clement’s own name does not appear in this Epistle.] and especially to that shameful and detestable sedition, utterly abhorrent to the elect of God, which a few rash and self-confident persons have kindled",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). 1 Clement 1 (anf01 lines 514-553). In the vendored translation Rome replies to points Corinth consulted it on, and it blames 'a few rash and self-confident persons', not the Corinthian church as a whole. 'A church that clearly thought otherwise' assigns the deposition to the whole church."
+  },
+  {
+   "answer_words": "The very fact that Rome had to write at all shows the process was not settled.",
+   "source_words": "the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Second reader's tier 2 finding, ruled down to tier 3. 1 Clement 1 (anf01 lines 514-553). It is a fair inference that a dispute over deposing presbyters shows succession was contested, and pahc.witness.what-we-never-settled supports that leadership was unsettled. The weak point is 'had to write at all', which rests on the reading note's 'unrequested letter' (pahc.story.first-clement-corinthian-dispute modern_contrast). The vendored chapter 1 contradicts that reading note, which needs correcting."
+  },
+  {
+   "answer_words": "We never had one settled way of deciding. What we had was letters - argument, appeal, correction - and no central authority to close them. The clearest case we can show you is the long letter Rome wrote to Corinth.",
+   "source_words": "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First reader's finding, upheld. pahc.witness.our-own-failures use_note and pahc.story.first-clement-corinthian-dispute. The visitor asked how disagreements about doctrine were settled. The cited records call Corinth this world's clearest institutional conflict, over removing presbyters from office. The answer offers it as the clearest case of deciding doctrine without saying that the dispute was about office."
+  },
+  {
+   "answer_words": "Rome argued its view at length. What it did not do was command.",
+   "source_words": "It does not command, in the tone of a later church authority. It appeals - at length, and with real theological seriousness - as one church writing to another out of concern.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "First reader's tier 2 finding, ruled down to tier 3. pahc.story.first-clement-corinthian-dispute text. The record supports the point directly, and the supplied passage contains no command. The answer drops the record's qualifier 'in the tone of a later church authority' and leaves out that the letter 'calls on those who started the revolt to submit to the presbyters'. pahc.witness.our-own-failures marks the reading of the intervention as Contested. This is compression, not a false claim."
+  },
+  {
+   "answer_words": "Marcion, the followers of Valentinus, and the New Prophecy were live, contemporary neighbors the whole time.",
+   "source_words": "Documented that Marcion, Valentinian Christianity, and Montanism existed and were geographically overlapping with this world's own core regions in these decades; Contested on precise founding/break dates for each.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). pahc.contested.rivals-undefeated claim ('within this world's own 70-200 CE window') and divergence_note. 'Within' the window does not mean throughout it, since none of the three movements is present from 70. The answer contradicts itself, saying two paragraphs earlier that the New Prophecy gathering happened 'near the very end of our own time, not at the beginning'."
+  },
+  {
+   "answer_words": "whether anyone actually refused a rival's table the way Ignatius told them to",
+   "source_words": "Take ye heed, then, to have but one Eucharist. For there is one flesh of our Lord Jesus Christ, and one cup to [show forth Literally, “into.” ] the unity of His blood; one altar; as there is one bishop, along with the presbytery and deacons",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers' tier 2 finding, ruled down to tier 3. Philadelphians 4 (anf01 lines 7490-7574) and Smyrnaeans 8, as given in pahc.story.one-eucharist-under-bishop. Ignatius's instruction to keep one eucharist and treat only the bishop's as proper does imply that he told them to refuse other tables, so the clause fairly paraphrases his instruction. The overreach is mild: placed after the docetists, 'a rival's table' suggests they held their own eucharist, which pahc.force.boundary-drawing denies ('He does not say they held a rival eucharist'). The reading notes conflict on this point: pahc.gravity.boundary-drawing's manifestation 'refusing a rival teacher's separate eucharist' should be brought into line with the force record."
+  },
+  {
+   "answer_words": "He tied refusal of their teaching directly to keeping one eucharist under the bishop.",
+   "source_words": "The thanksgiving: the meal of bread and cup over which thanks is given.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained term. Lexicon pahc.term.eucharistia plain_meaning. The answer uses 'eucharist' twice and never gives its plain meaning."
+  }
+ ]
+}

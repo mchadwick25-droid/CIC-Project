@@ -1,0 +1,101 @@
+{
+ "item_id": "r25debecfe29e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its dates and named facts (persecution from the 340s, martyred bishops, Demonstration VI in 337, the covenant order) agree with Sozomen II.9 and the records, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record on how Scripture was received is pulled in to explain why teachers 'carried weight', which is not what that record argues."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The motive for the twenty-year vacancy ('because taking it meant near-certain death') is stated as fact although the record says the lived interior of the vacancy is attested nowhere."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the footings of authority but never says how a bishop was made or how a teacher came to be trusted, which is the 'how established' the visitor asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'On our side, those martyred bishops and clergy became the community's models' blurs whether this holds for the Persian side only or for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, moving clearly from office to vow to teaching to the test of persecution."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the head was contested and untitled and that the ranking of the footings was left open."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing his own community's paths of authority."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Appropriately sized for an explanatory question, without lecturing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Barba'shmin and 'the first seat' are dropped in without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our first datable witness' frames Aphrahat's text with a later historian's source-critical vocabulary."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the three footings but gives little of the world's own reasoning, such as Aphrahat's teaching on pastors, about what made authority legitimate."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 19,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Teachers carried weight too, since Scripture always reached us through the church's worship, our teachers and the covenant's practice.",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.reading is about how Scripture was received, not about how teachers gained authority; the reply turns it into a causal argument ('since') that the record does not make."
+  },
+  {
+   "answer_words": "when our first datable witness to it was written in 337",
+   "source_words": "Its first datable witness is Demonstration 6, from 337.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.force.qyama-commitment: the reply repeats the project's own source-critical wording ('first datable witness') in the Representative's voice."
+  },
+  {
+   "answer_words": "After Barba'shmin the first seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.shapur-persecution description. Sozomen II.9 (npnf202, lines 28868-29198) shows the persecution but not the vacancy or why no one took the seat; the reply states the reason as fact."
+  },
+  {
+   "answer_words": "On our side, those martyred bishops and clergy became the community's models.",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "other: scope blurred between the Persian side and the whole world",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.persecution-endurance description and its use_note not_for: 'a claim that endurance was this world's uniform ideal'."
+  },
+  {
+   "answer_words": "and needing correction more than founding",
+   "source_words": "Let us now awake from our sleep ... Let us be strangers to the world, even as Christ was not of it.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's Demonstration VI passage (npnf213, lines 25634-26374) is general exhortation; the corrective instruction the record relies on is not shown."
+  }
+ ]
+}

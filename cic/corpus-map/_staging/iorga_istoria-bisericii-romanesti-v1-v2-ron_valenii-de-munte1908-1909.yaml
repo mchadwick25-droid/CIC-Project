@@ -1,0 +1,22 @@
+source_file: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909.txt
+assignments:
+- row_id: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909--iorga-istoria-bisericii-1517-1650
+  work: 'Iorga, Istoria Bisericii Românești și a vieții religioase a Românilor (Vălenii-de-Munte: Neamul Românesc, 1908-1909)'
+  author: iorga
+  locus: 'Volume I, from Cartea I Partea IV (file line 5421) through Cartea a II-a Partea a V-a (to file line 18048), with Coresi''s prints at Cartea a II-a, Partea I (file line 8501). Subtract 113 from host line numbers for this file''s own.'
+  atlas_ids:
+  - orthodoxy-under-the-ottomans-parish-millet-and-n
+  role: context
+  confidence: needs-ruling
+  note: 'A later history by a Romanian historian; it is context for the Orthodox Church in Wallachia, Moldavia and Transylvania in the 16th and early 17th centuries, not a voice from the period. The Ottoman Orthodoxy entry is Greek-centred, so whether the Romanian principalities sit under it is the tree''s question. Held ahead of S-79.'
+  language: ron
+- row_id: iorga_istoria-bisericii-romanesti-v1-v2-ron_valenii-de-munte1908-1909--iorga-istoria-bisericii-1650-1821
+  work: 'Iorga, Istoria Bisericii Românești și a vieții religioase a Românilor (Vălenii-de-Munte: Neamul Românesc, 1908-1909)'
+  author: iorga
+  locus: 'Volume I from Cartea a II-a Partea a VI-a, ''dela 1653-88'' (file line 18049) to the end of volume I''s text, and all of volume II (file line 22478 to the end). Subtract 113 from host line numbers for this file''s own.'
+  atlas_ids:
+  - orthodoxy-under-the-ottomans-1650-1821
+  role: context
+  confidence: needs-ruling
+  note: 'The same Iorga history, the part after 1653: the Romanian church under the Phanariot and Habsburg rule, to the 19th century. It is context, not a voice from the period. Held ahead of S-79 for its first part; the later parts follow the tree''s own entry.'
+  language: ron

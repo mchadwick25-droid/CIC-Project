@@ -1,0 +1,13 @@
+source_file: shea_history-of-the-catholic-church-in-the-united-states-v3_1890.txt
+assignments:
+- row_id: shea_history-of-the-catholic-church-in-the-united-states-v3_1890--history-v3
+  work: Shea, History of the Catholic Church in the United States, vol. III (1808/1815-1843), 1890
+  author: shea
+  locus: the whole volume, from file line 12
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: 'Shea''s account of the Catholic Church in the United States from the division of Baltimore (1808)
+    and Carroll''s death (1815) to 1843, printed in 1890. The candidate is not yet on the tree: whether
+    this entry carries the American church of those years is the tree''s question. OCR good.'

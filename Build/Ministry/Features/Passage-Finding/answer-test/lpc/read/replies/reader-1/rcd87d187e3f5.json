@@ -1,0 +1,46 @@
+{
+ "item_id": "rcd87d187e3f5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says 'we' confess the Son is lesser than the Father, the Arian position the world opposed, against Augustine's own 'The Father is God, the Son is God, the Holy Spirit is God... The Trinity is one God'."},
+  "contextual_integrity": {"score": 1, "reason": "The creed's order in Enchiridion 56 is used fairly, but the Maximinus conference is turned into an endorsement of the opponent's view."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents the Arian supposition as the world's own teaching, and claims the creed's order shows 'what it is for', which no source says."},
+  "answers_the_question": {"score": 1, "reason": "The first sentence gives a partial answer, but it never says plainly what the Tractate 39 passage in the pack says plainly: three, each God, not one another, and one God."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It merges an Arian opponent's view into 'we', erasing the very division the world fought over."},
+  "natural_and_engaging": {"score": 1, "reason": "It has some of the world's imagery (the house and its dweller, being washed), but reads as a stitched-together set of notes."},
+  "honest_uncertainty": {"score": 1, "reason": "It rightly says the doctrine was contested, but contradicts itself by also adopting the contesting view."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the creed and the practice of baptism, as a member would."},
+  "conversational_quality": {"score": 1, "reason": "It is sized right for a plain-words request, but indirect and confusing in the middle."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Only-begotten', 'Godhead' and 'Arian' are not explained, and the sentence about 'the man Christ Jesus' will lose an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names only figures and events of its own years."},
+  "depth_score": {"score": 1, "reason": "It gives some of the creed's structure, but not the tradition's own plain statement of three and one, which the pack holds."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "As Maximinus put it to Augustine, the Son is lesser than the Father, and we confess that too.",
+   "source_words": "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father... The Trinity is one God. The Trinity is one eternity, one power, one majesty",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Tractate 39 on John, cic/texts/npnf107_augustine-homilies-john-soliloquies.xml lines 6071-6072; Possidius ch. 17 (possidius_vita-augustini_weiskotten1919.txt lines 2942-2950) contrasts what 'this crafty and unreasonable heresy professes' with 'what the Catholic Church maintains and teaches regarding the divine Trinity'."
+  },
+  {
+   "answer_words": "What it is for shows in where it stands in the creed.",
+   "source_words": "Therefore the true order of the Creed demanded that the Church should be made subordinate to the Trinity, as the house to Him who dwells in it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 56, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 21850-21866, speaks of the order of speech, not of what the Trinity is 'for'."
+  },
+  {
+   "answer_words": "Everything we say of the man Christ Jesus points back to that one person, the Only-begotten.",
+   "source_words": "for all that is said of the man Christ Jesus has reference, of course, to the unity of the person of the Only-begotten",
+   "type": "other: dropped in without explanation, unreadable for a plain-words request",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Enchiridion 56, lines 21850-21866; accurate, but unexplained and off the visitor's question."
+  }
+ ]
+}

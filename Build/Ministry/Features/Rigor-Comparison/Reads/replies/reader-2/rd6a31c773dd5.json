@@ -1,0 +1,93 @@
+{
+ "item_id": "rd6a31c773dd5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The pastoral details match Aphrahat's Demonstration VII.1-4, but the quotation is a modern rendering in quotation marks, not Hallock's words ('smitten', 'there will be healing when a skilled physician shall have found them')."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The physician and battle images are used as they work in Demonstration VII's own address to penitents and to physicians."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The only fatal mistake is hiding the wound' slightly overreaches, since VII.6 also warns that a wound struck again in the scar is hard to heal."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that the witness names no such sin, then gives the world's frame of penitence as medicine."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teachers said' and 'Our teachers talked like field surgeons' spread Aphrahat's single Demonstration across plural teachers."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It speaks in the world's vivid field-surgeon imagery, plainly and warmly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The closing 'does not settle' undersells what Demonstration VII does say: God does not reject the penitent, and only the hidden, gangrenous wound cannot be healed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's own pastoral practice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct, well sized and well paced for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'penitence' and the medical image explain each other."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or speaks for another tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the medicine image and the duties of confession, but leaves out the text's most direct answer ('God does not reject the penitent') and its own cases of refused repentance (Adam, Cain, Noah's generation)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other (rendering shown as verbatim quotation): cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (VII.2); the quoted words are the record's modern_rendering, not the edition's text."
+  },
+  {
+   "answer_words": "our teachers said the only fatal mistake is hiding the wound until it gets worse.",
+   "source_words": "For the healing of him who has been smitten a second time will be difficult for a skilled physician, for the wound which is in the scar will not have been healed completely",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.3 and VII.5 (lines 40, 42) support the danger of hiding the wound, but 'only' overstates it, because VII.6 (line 43) names a second danger; the phrase also comes from the project record syr.dw.penitence-prayer, not from Aphrahat."
+  },
+  {
+   "answer_words": "Whether any one sin lay beyond all healing is a question our record, as I have it here, does not settle.",
+   "source_words": "For God does not reject the penitent ... And he who becomes gangrenous is not able to be healed",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.2-3 (lines 39-40) and VII.9 (line 46): Aphrahat places the limit in refusing or hiding the wound, not in any kind of sin, and says twice that God does not reject the penitent; the reply undersells what the text says."
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The only witness in the pack is Aphrahat's Demonstration VII (Hallock lines 38-49); the Ephrem source cited by syr.dw.penitence-prayer did not resolve in the pack."
+  }
+ ]
+}

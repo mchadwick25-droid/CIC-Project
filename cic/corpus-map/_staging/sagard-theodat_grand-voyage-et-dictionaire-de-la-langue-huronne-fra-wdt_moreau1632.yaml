@@ -1,0 +1,13 @@
+source_file: sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632.txt
+assignments:
+- row_id: sagard-theodat_grand-voyage-et-dictionaire-de-la-langue-huronne-fra-wdt_moreau1632--grand-voyage-et-dictionaire-1632
+  work: Sagard, Le Grand Voyage and Dictionaire de la langue huronne (1632 original)
+  author: sagard-theodat
+  locus: the whole file; the Dictionaire from file line 18103
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: tradition
+  confidence: assigned
+  note: 'The original print of 1632 of the Recollet''s book and the first dictionary of Huron, inside
+    the entry''s window (1610-1650). Second witness: poor OCR; the Huron cannot be read from it.'
+  language: fra-wdt

@@ -1,0 +1,12 @@
+source_file: rothmann_zwei-schriften-bekentnisse-van-beyden-sacramenten-gml_detmer-krumbholtz1904.txt
+assignments:
+- row_id: rothmann_zwei-schriften-bekentnisse-van-beyden-sacramenten-gml_detmer-krumbholtz1904--rothmann-bekentnisse-van-beyden-sacramenten-1533-and-van
+  work: Rothmann, Bekentnisse van beyden Sacramenten (1533) and Van verborgenheit der schrifft
+  author: rothmann
+  locus: from about file line 3312
+  atlas_ids:
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: Rothmann's writings of 1533-1534, in Low German. Primary voice, OCR fair. Held for S-76.
+  language: gml-deu

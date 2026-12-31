@@ -1,0 +1,34 @@
+{
+ "item_id": "C11.S1",
+ "reader": "R3",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "On the words of the Gospel, Matt. xv. 21,’Jesus went out thence, and withdrew into the parts of Tyre and Sidon. And behold, a Canaanitish woman,’ etc.",
+ "text_before": "that whereas he was afore called Saul, he chose afterwards to be called Paul; but that he acknowledged in himself that the name of Saul when he was a persecutor, had been a name of pride? He chose therefore a humble name; to be called Paul, that is, the least. For Paul is, “the least.” Paul is nothing else but little. And now glorying in this name, and giving us a lesson of humility, he says, “I am the least of the Apostles.” Whence then, whence was he, but of the people of the Jews? Of them were the other Apostles, of them was Paul, of them were they whom the same Paul mentions, as having seen the Lord after His resurrection. For he says, “That He was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep.”",
+ "passage": "4. Of this people too, of the people of the Jews, were they, who when Peter was speaking, setting forth the Passion, and Resurrection, and Divinity of Christ (after that the Holy Ghost had been received, when all they on whom the Holy Ghost had come, spake with the tongues of all nations), being pricked in spirit as they heard him, sought counsel for their salvation, understanding as they did that they were guilty of the Blood of Christ; because they had crucified, and slain Him, in whose name though slain by them they saw such great miracles wrought; and saw the presence of the Holy Ghost. And so seeking counsel they received for answer; “Repent, and be baptized every one of you, in the name of our Lord Jesus Christ, and your sins shall be forgiven you.” Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it? They were converted from among this people of the Jews; were converted, and baptized. They came to the Lord’s table, and in faith drank that Blood, which in their fury they had shed. Now in what sort they were converted, how decidedly, and how perfectly, the Acts of the Apostles show.",
+ "text_after": "“For they sold all that they possessed, and laid the prices of their things at the Apostles’ feet; and distribution was made unto every man according as he had need; and no man said that ought was his own, but they had all things common.” And, “They were,” as it is written, “of one heart and of one soul.” Lo here are the sheep of whom He said, “I am not sent but unto the lost sheep of the house of Israel.” For to them He exhibited His Presence, for them in the midst of their violence against Him He prayed as He was being crucified, “Father, forgive them, for they know not what they do.” The Physician understood how those frenzied men were in their madness putting the Physician to death, and in putting their Physician to death, though they knew it not, were preparing a medicine for themselves.",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, preaching in his own voice",
+   "to_whom": "His congregation",
+   "occasion": "A sermon on Matt. xv. 21, speaking of Jews who heard Peter preach and were baptized",
+   "answers": "Whether the Jews were guilty of Christ's death, and whether that guilt could be forgiven"
+  },
+  "claim": "The passage shows that Augustine held the Jews who crucified Christ to be guilty of his death, yet to be forgiven when they repented and were baptized."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

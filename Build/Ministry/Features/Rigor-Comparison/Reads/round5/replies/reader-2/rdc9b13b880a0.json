@@ -1,0 +1,70 @@
+{
+ "item_id": "rdc9b13b880a0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The creation-from-nothing disagreement, the shared rejection of fate, and Bardaisanite song lasting into Ephrem's day all match the records, the Book of the Laws passage and Sozomen III.16."},
+  "contextual_integrity": {"score": 1, "reason": "Ephrem's polemical boundary is used as if it were the community's neutral verdict, when the record names it as his rhetorical construction."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Outside, as our people drew the line' presents one teacher's construction as the whole people's teaching."},
+  "answers_the_question": {"score": 1, "reason": "The Representative gives a view at once, but the Facilitator says 'I'll answer it' and then declines to sum up the scholarly debate the visitor asked about."},
+  "fidelity_to_the_world": {"score": 0, "reason": "One author speaks for the world: the record says the boundary is 'substantially Ephrem's own rhetorical achievement' and that Aphrahat never names the triad, yet the reply says 'our people drew the line' and closes with 'the view I can give you is ours, not one person's'."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraph is vivid, but the closing self-description reads as a system label, and the Facilitator calls Mar Yausep 'its'."},
+  "honest_uncertainty": {"score": 1, "reason": "It leaves out the attested tradition of Bardaisan's standing in the church (deacon or presbyter, remaining until death), so the 'outside' verdict reads as more settled than the record allows."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly from within, but the last sentence steps outside the world to describe the speaker as a representative of a category."},
+  "conversational_quality": {"score": 1, "reason": "The Facilitator's preamble is long and procedural for what it delivers."},
+  "general_user_accessibility": {"score": 2, "reason": "The theological points are put in plain words that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'I am a representative of Syriac Christianity (Edessa/Nisibis)' uses the project's own framing in the Representative's voice."},
+  "depth_score": {"score": 1, "reason": "It names the creation and free-will points but leaves out the resurrection question and the gap between church standing and doctrine that the record develops."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "I am a representative of Syriac Christianity (Edessa/Nisibis), so the view I can give you is ours, not one person's.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the voice uses the project's own words and labels ('a representative of Syriac Christianity (Edessa/Nisibis)')."
+  },
+  {
+   "answer_words": "Outside, as our people drew the line",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition description and not_for ('a claim that the heresy boundary is neutral description rather than Ephrem's construction'); syr.dw.god tensions."
+  },
+  {
+   "answer_words": "so the view I can give you is ours, not one person's",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.god tensions; the reply explicitly denies the one-author dependence that the record names."
+  },
+  {
+   "answer_words": "Outside, as our people drew the line, though on one great point we stood with him.",
+   "source_words": "there is a real, positively-attested Origenian-sourced tradition of his institutional Christian standing (deacon or presbyter, remaining in the church until death; none of those sources calls him a heretic)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.bardaisan-nicene-floor concedes; Eusebius IV.30 note in the pack ('Our reports in regard to him are very conflicting')."
+  },
+  {
+   "answer_words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here. ... Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator promises an answer on the scholarly debate and gives none, though record syr.contested.bardaisan-nicene-floor sets out the positions (Possekel, Ramelli, Drijvers)."
+  },
+  {
+   "answer_words": "I'll ask Mar Yausep what its own writings and witnesses say",
+   "source_words": "",
+   "type": "other: craft ('its' for a person)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Facilitator text."
+  }
+ ]
+}

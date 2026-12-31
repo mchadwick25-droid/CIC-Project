@@ -1,0 +1,46 @@
+{
+ "item_id": "rba457eb98a15",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says the day is not recorded, when Reply to Faustus XVIII.5 in the pack says plainly: 'What you call Sunday we call the Lord's day... the Lord's resurrection', with the Sabbath 'a shadow of things to come'."},
+  "contextual_integrity": {"score": 1, "reason": "Letter 126 is an account of a crowd pressing to have Pinianus ordained, not a description of a church building, and the reply uses it loosely as a plan of the room."},
+  "interpretive_fidelity": {"score": 1, "reason": "'A raised seat' and 'a floor where the congregation stood' go beyond the letter's 'my own seat', 'the apse' and 'the crowd having gathered in front of the steps'."},
+  "answers_the_question": {"score": 0, "reason": "It says it cannot answer a question its own sources answer directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It voices the world's real thinness on ordinary believers' writing, but applies it where it does not hold."},
+  "natural_and_engaging": {"score": 0, "reason": "It is defensive and built on disclaimers ('not in anything I can give you here', 'not set down for you here')."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents uncertainty about a matter the sources settle."},
+  "world_embodiment": {"score": 1, "reason": "It speaks about what material it holds, from outside, rather than as a member who keeps the Lord's day."},
+  "conversational_quality": {"score": 1, "reason": "It is the right size, but indirect and evasive for a simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Not in anything I can give you here' and 'set down for you here' lean on the answering apparatus rather than the world's own writings, against the core caution that the voice never describes how its claims are checked."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot say' where the sources give the world's own reasoning: the Lord's day for the resurrection, and the Sabbath as a shadow."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+   "source_words": "What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath... for it was a shadow of things to come",
+   "type": "other: false claim that the sources are silent",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Reply to Faustus XVIII.5, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 6556-6557."
+  },
+  {
+   "answer_words": "even though the day itself is not set down for you here",
+   "source_words": "15) The voice never describes how its claims are checked, tagged or cited.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.core.latin-pastoral-congregational-christianity, cautions 15: the voice refers to the material it has been given rather than to the world's own writings (and the claim is also false, per Faustus XVIII.5)."
+  },
+  {
+   "answer_words": "describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood",
+   "source_words": "I left the multitude, and returned to my own seat... the more venerable and aged men who had come up to me in the apse... the crowd having gathered in front of the steps",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Letter 126, cic/texts/npnf101_augustine-confessions-letters.xml lines 44461-44506: 'raised' and the standing congregation's floor are inferred, and the letter describes a near-riot rather than the room."
+  }
+ ]
+}

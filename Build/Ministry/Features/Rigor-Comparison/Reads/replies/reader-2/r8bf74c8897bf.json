@@ -1,0 +1,93 @@
+{
+ "item_id": "r8bf74c8897bf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most of the Gregory details hold, but the 'physician with a sick man' image is not the image Gregory uses for how Origen took him in hand (a husbandman working unwrought soil), and the 'sun' line is a loose blend of his parting imagery."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Gregory's account comes from Caesarea, after Origen left Alexandria; the reply uses it to stand for the Alexandrian teaching life without saying so."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks Gregory's praise as 'heightened' and keeps the claim about the teaching tradition within what the sources bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why the dispute over the institution does not touch the core self-understanding."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One gifted pupil's experience at Caesarea is offered as typical of 'our own life' without being flagged as a single case."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and personal, with real images, and closes with a good question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It allows that the line may have been looser, but it does not say plainly that the tidy succession rests almost entirely on Eusebius, which is the heart of the scholarly challenge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own idea of teaching as reading side by side and authority as visible wisdom."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a good size and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The modern scholar is the visitor's word, and the Representative claims no knowledge of him."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It conveys the didaskalos ideal and Gregory's witness, but one key image is not Gregory's, and it leaves out the tradition's own evidence, such as Clement's tribute to his hidden teacher."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "The teacher took hold of him like a physician with a sick man who does not know he is sick, through questions that gave his mind no rest.",
+   "source_words": "then he took us in hand, as a skilled husbandman may take in hand some field unwrought, and altogether unfertile",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Gregory, Oration and Panegyric Addressed to Origen, Argument VII, anf06 lines 3090-3143; the images in Arguments VI-VII are the husbandman, nets, arrows and bridle, not a physician (the questioning itself is supported: 'he put us to the question, and made propositions to us')."
+  },
+  {
+   "answer_words": "At parting, his thanks say, he grieved as a soul grieves losing its sun.",
+   "source_words": "And truly we shall have night in place of day, and darkness in place of the clear light ... where also there is perpetual sunlight",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a loose paraphrase. In Argument XVI (anf06 lines 3996-4101) Gregory frames his parting as Adam leaving paradise, the prodigal son and the exile to Babylon; the 'Sun' image appears at his arrival (Argument VI, line 2924), not as a loss at parting."
+  },
+  {
+   "answer_words": "Gregory, Origen's student, had meant only to pass through on his way to law.",
+   "source_words": "One gifted pupil at Caesarea, not the ordinary Alexandrian catechumen.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.gregory-formation reading_card whose_view and absent_detail; the reply uses Gregory's Caesarea experience to answer a question about the Alexandrian 'school' without naming the place."
+  },
+  {
+   "answer_words": "if the line was looser than its neat order, the gratitude stands.",
+   "source_words": "the orderly succession derives almost entirely from Eusebius",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution held_against; the reply does not name the single-source basis of the line."
+  }
+ ]
+}

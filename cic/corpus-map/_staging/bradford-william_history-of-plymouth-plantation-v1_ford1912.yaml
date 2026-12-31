@@ -1,0 +1,14 @@
+source_file: bradford-william_history-of-plymouth-plantation-v1_ford1912.txt
+assignments:
+- row_id: bradford-william_history-of-plymouth-plantation-v1_ford1912--history-of-plymouth-plantation-v1
+  work: Bradford, History of Plymouth Plantation, vol. I (to 1626)
+  author: bradford-william
+  locus: the whole volume; Book I from file line 1457, the Scrooby covenant near 2764
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Plymouth governor''s own account of the Separatist church from Scrooby through Amsterdam
+    and Leyden to Plymouth. S-01 is not yet on the tree: puritanism is the nearest entry that covers the
+    date, and whether the Pilgrims belong inside it or in an entry of their own is the tree''s question
+    (the sweep''s S-01). Primary voice; quote only after checking the page image.'

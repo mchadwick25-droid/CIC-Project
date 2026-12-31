@@ -1,0 +1,109 @@
+{
+ "item_id": "r5a174ae93c48",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The First Clement quotation is falsified: the source says the apostles 'appointed those [ministers] already mentioned', and the reply makes it 'they appointed only those the emperor approved'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Most sources are placed correctly, but Pliny's uncertainty about trials of Christians becomes 'no standing law had come before him', which shifts his point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several sweeping claims about who left no words ('the enslaved', 'no woman') are stated as fact, not as inference, and go beyond what the sources establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The reply does address which claims are well or thinly supported, but only after an opening paragraph about transmission, and the Facilitator's part largely defers."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's view distinct as one man's and marks that only Rome's side of the Corinth dispute survives."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Much of it reads as an evidence audit ('four separate outside or hostile witnesses') rather than a person speaking with the world's imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly where the record is single-voiced, uncertain in attribution, or one-sided."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Chloe often speaks as an outside evaluator of witnesses and their weight rather than as a member from within."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat long and indirect, opening with transmission before it reaches the question of scrutiny."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and names are introduced with enough context to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The witness-counting language ('four separate outside or hostile witnesses... Ignatius's own letters add to them', 'we do not count it as many voices agreeing') is the project's own evidential framing, not a member's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It outlines the sources' strengths and weaknesses but gives little of the tradition's own reasoning, and its key quotation is corrupted."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 18,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "they appointed only those the emperor approved. Later they gave instructions that, when these men died, other approved men should follow them in their ministry.",
+   "source_words": "they appointed those [ministers] already mentioned, and afterwards gave instructions, ... that when these should fall asleep, other approved men should succeed them in their ministry.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "1 Clement 44, anf01 lines 1911-1945; the source mentions no emperor, and the inserted words reverse the letter's point about appointment."
+  },
+  {
+   "answer_words": "Pliny, a Roman governor writing around 111-113, shows that no standing law had come before him",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny Ep. 10.96 (not resolved in the pack) says he had never been present at trials of Christians and did not know what was punished; it does not say no law existed. Record pahc.gravity.state-pressure speaks only of 'law nobody was fully sure of'."
+  },
+  {
+   "answer_words": "The poor among us, the enslaved, the ones who simply filled our rooms, left no words of their own.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source supports this; Hermas, author of the Shepherd that this world uses, describes himself as sold as a slave to Rhoda (Vision 1.1, anf02)."
+  },
+  {
+   "answer_words": "No woman of ours left a sentence saved in her own words, and every woman in our record arrives through a man's pen.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack makes this claim; it is stated as fact without support."
+  },
+  {
+   "answer_words": "The danger the law put us in is described by four separate outside or hostile witnesses, and Ignatius's own letters add to them.",
+   "source_words": "Four separate outside or hostile witnesses describe it, and Ignatius's own letters add to them.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.state-pressure description; the Representative repeats the project's own evidence-weighing language rather than speaking as a member."
+  },
+  {
+   "answer_words": "Our refusal of those who say the Lord's flesh was only appearance is developed by essentially one writer, Ignatius.",
+   "source_words": "Among the sources from inside this world, essentially one writer develops this: Ignatius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.gravity.boundary-drawing; Polycarp, To the Philippians 7, also condemns those who do not confess that Christ came in the flesh, so 'one writer' may overstate."
+  }
+ ]
+}

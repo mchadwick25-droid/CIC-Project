@@ -1,0 +1,97 @@
+{
+ "item_id": "idc10ad9d5e9b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement illumination material and the post-baptismal Paedagogus are right, but 'years, not weeks' and the baptismal formula are not in the cited sources."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's testing of candidates is softened ('not to catch them out') and its direction reversed (the hearer tests the life), against what Contra Celsum III.51 says."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Duration and some ordering details are stated as fact where the sources do not give them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps in order, directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The last paragraph keeps the school's road distinct from the majority and the Coptic villages, which is the world's own stratum tension."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person walking you down the road, with the world's water, table and light imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits are named well at the end, but the length of the process is stated as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within throughout."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a request for a step-by-step account."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Pistis, catechesis, the rule of faith and photismos are each explained when used."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "It was long - years, not weeks - and it asked for a changed life, not only new opinions.",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868. It describes stages and testing but gives no length of time. Only the record's own informational sense says 'often years long', and no cited passage backs it."
+  },
+  {
+   "answer_words": "They were accepted as a hearer - someone listening at the edge, testing whether this life was one they could walk.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51. In the source the community tests the candidate, and teaches them in private before admitting them. The answer makes the hearer the one doing the testing, at the edge of the assembly."
+  },
+  {
+   "answer_words": "All through this, their life was watched. Not to catch them out, but because formation showed itself in conduct.",
+   "source_words": "there are certain persons appointed to make inquiries regarding the lives and behaviour of those who join them, in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51. The stated purpose of the scrutiny is partly to keep people out, so 'not to catch them out' contradicts the source."
+  },
+  {
+   "answer_words": "They learned how to live - how to love, how to give, how their household should be ordered.",
+   "source_words": "treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.katechesis use_note not_for. The rules for household order come from the Paedagogus (books II-III, per alx.core.alexandria thinness), which addresses the baptized. No cited passage puts household teaching in the instruction before baptism."
+  },
+  {
+   "answer_words": "They went down into the water in the name of the Father and of the Son and of the Holy Spirit, and they came up changed.",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons; being made sons, we are made perfect; being made perfect, we are made immortal.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paed. I.6, anf02 lines 19262ff. No cited record or passage gives the baptismal formula. The detail is probable but has no source here."
+  },
+  {
+   "answer_words": "After baptism they joined the community at the table for the first time.",
+   "source_words": "(no cited record or passage describes first communion after baptism)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited records alx.dw.apostolic, alx.term.baptism, alx.term.photismos and alx.term.katechesis name the bread and cup, but none says the newly baptized first came to the table at that point."
+  }
+ ]
+}

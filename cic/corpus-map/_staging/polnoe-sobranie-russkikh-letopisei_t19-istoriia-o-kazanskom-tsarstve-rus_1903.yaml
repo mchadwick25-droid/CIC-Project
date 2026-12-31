@@ -1,0 +1,12 @@
+source_file: polnoe-sobranie-russkikh-letopisei_t19-istoriia-o-kazanskom-tsarstve-rus_1903.txt
+assignments:
+- row_id: polnoe-sobranie-russkikh-letopisei_t19-istoriia-o-kazanskom-tsarstve-rus_1903--kazan-chronicler
+  work: 'Полное собраніе русскихъ лѣтописей, т. 19, Исторія о Казанскомъ царствѣ (Казанскій лѣтописецъ) (С.-Петербургъ: Типографія И. Н. Скороходова, 1903)'
+  author: polnoe-sobranie-russkikh-letopisei
+  locus: 'The appointment of Archbishop Gurii at file lines 41445-41459, with the variants and chapter titles at file lines 41497-41516 and the illustration caption at file lines 41705-41709. The preface (file lines 89-297) lists the manuscripts. Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - russian-church-stoglav-to-nikon
+  role: context
+  confidence: needs-ruling
+  note: 'A Muscovite chronicle of the conquest of Kazan, printed from manuscripts of the late sixteenth to the eighteenth century per its preface; it gives the date of Gurii''s appointment (7 February 7063, i.e. 1555) and the sending of two archimandrites. Context for the Russian church''s mission on the Volga, not a mission voice. The OCR mixes the text with variant readings; check quotations against the scan. Held ahead of S-42.'
+  language: rus

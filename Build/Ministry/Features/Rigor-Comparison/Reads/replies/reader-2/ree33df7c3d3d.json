@@ -1,0 +1,85 @@
+{
+ "item_id": "ree33df7c3d3d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its facts (Aphrahat quotes the harmony, Ephrem comments on it, the harmony was the worship Gospel) match the records and are standard; no quotation or date is wrong, though the pack has no source passages to check them against."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or taken out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'For our whole life as a people' and 'were not the Gospel we read' state the harmony's monopoly more absolutely than the contested record allows, given the argument that the Peshitta predates Rabbula."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to judge the decision and explains why, then gives what the harmony meant, so it answers only part of what was asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the sage and the poet distinct and speaks for the shared practice without making one author the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Calm and clear, with the world's own image of the one woven story."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the Rabbula attribution as disputed, but in doing so speaks of a scholarly dispute the world could not know, while flattening the dating of the separated Gospels."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member for whom 'the Gospel' meant one story."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms are glossed ('one continuous woven story', 'four separate books')."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The voice places the change 'at their close or just after' and reports that Rabbula's role 'is disputed', both knowledge from after its years presented as its own."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core distinction, one story against four books, but little of the tradition's own reasons for valuing the harmony."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "the change you are naming stands at the very edge of our years, at their close or just after",
+   "source_words": "the four 'separated' Gospels displaced it only after this world's window closed",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ewangeliyon-da-mhallete, senses.translational; syr.contested.rabbula-peshitta use_note 'not_for: a claim that this transition occurred inside the world's own window'. The voice dates an event at or past its own end as something it knows."
+  },
+  {
+   "answer_words": "And whether Bishop Rabbula himself set the harmony aside by his own act is disputed, so we will not lay it on him as settled.",
+   "source_words": "Arthur Voobus argued the Peshitta's own composition predates Rabbula's episcopate",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta held_against: the dispute is modern scholarship; the Representative reports it as known."
+  },
+  {
+   "answer_words": "So the four separate books of the Peshitta, as you are calling it, were not the Gospel we read.",
+   "source_words": "Arthur Voobus argued the Peshitta's own composition predates Rabbula's episcopate, which would make him a promoter rather than the originator of the shift",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.contested.rabbula-peshitta: if the Peshitta predates Rabbula, separated Gospels may have been read within the window; the reply states an absolute it cannot support."
+  }
+ ]
+}

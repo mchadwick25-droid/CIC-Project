@@ -1,0 +1,30 @@
+{
+ "item_id": "G031",
+ "reader": "R1",
+ "work": "Tractate 25 on the Gospel of John (NPNF Tractate XXV)",
+ "section_heading": "Chapter VI. 15–44.",
+ "text_before": "“hath sealed”? Bestowed on Him something peculiar, which puts Him out of comparison with all other men. For that reason it is said of Him, “God, even Thy God, hath anointed Thee with the oil of gladness above Thy fellows.” What is it then to seal, but to have Him excepted? This is the import of “above Thy fellows.” And so, do not, saith He, despise me because I am the Son of man, but seek from me, “not the meat that perisheth, but that which endureth to eternal life.” For I am the Son of man in such manner as not to be one of you: I am Son of man in such manner that God the Father sealed me. What does that mean, He “sealed me”? Gave me something peculiarly my own, that I should not be confounded with mankind, but that mankind should be delivered by me.",
+ "passage": "12. “They said therefore unto Him, What shall we do, that we may work the works of God?” For He had said to them, “Labor not for the meat which perisheth, but for that which endureth unto eternal life.” “What shall we do?” they ask; by observing what, shall we be able to fulfill this precept? “Jesus answered and said unto them, This is the work of God, that ye believe on Him whom He has sent.” This is then to eat the meat, not that which perisheth, but that which endureth unto eternal life. To what purpose dost thou make ready teeth and stomach? Believe, and thou hast eaten already. Faith is indeed distinguished from works, even as the apostle says, “that a man is justified by faith without the works of the law:” there are works which appear good, without faith in Christ; but they are not good, because they are not referred to that end in which works are good; “for Christ is the end of the law for righteousness to every one that believeth.” For that reason, He willeth not to distinguish faith from work, but declared faith itself to be work. For it is that same faith that worketh by love. Nor did He say, This is your work; but, “This is the work of God, that ye believe on Him whom He has sent;” so that he who glories, may glory in the Lord. And because He invited them to faith, they, on the other hand, were still asking for signs by which they might believe. See if the Jews do not ask for signs. “They said therefore unto Him, What sign doest thou, that we may see and believe thee? what dost thou work?” Was it a trifle that they were fed with five loaves? They knew this indeed, but they preferred manna from heaven to this food.",
+ "text_after": "But the Lord Jesus declared Himself to be such an one, that He was superior to Moses. For Moses dared not say of himself that ge gave, “not the meat which perisheth, but that which endureth to eternal life.” Jesus promised something greater than Moses gave. By Moses indeed was promised a kingdom, and a land flowing with milk and honey, temporal peace, abundance of children, health of body, and all other things, temporal goods indeed, yet in figure spiritual; because in the Old Testament they were promised to the old man. They considered therefore the things promised by Moses, and they considered the things promised by Christ. The former promised a full belly on the earth, but of the meat which perisheth; the latter promised, “not the meat which perisheth, but that which endureth unto eternal life.” They gave attention to Him that promised the more, but just as",
+ "proposal": {
+  "speaker": "Possidius",
+  "setting": {
+   "said_by": "Possidius",
+   "occasion": "a sermon on John chapter 6 and the bread of life",
+   "answers": "the crowd's question in the Gospel, what they must do to work the works of God"
+  },
+  "claim": "The passage shows that Augustine says the food of the Lord that lasts is faith in the one God sent, so to believe is to have eaten already."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "rca7d386c1c22",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The facts match the sources, but the quotation from the anti-Montanist writer is the project's modern rendering, not the source's words, and it adds 'those who had been led astray', which the source leaves as 'they'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatius's argument is kept to Antioch and Asia Minor, and the New Prophecy meeting is kept to its own subject, prophecy, not the flesh of Christ."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims are well bounded, but 'neither stood below the other' about apostolic writing and living testimony goes beyond what 1 Clement 42 shows."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers both parts directly: no single body settled doctrine, and here is how thin the evidence for each process is."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's view distinct from Rome's and says the refusal was not held the same way in every household."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and honest, but somewhat dry and report-like, with little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the evidence rests on one writer and on hostile witnesses, and that no member is recorded acting on Ignatius's instruction."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but the closing evidence section reads like an outside assessment of sources."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length fits a two-part question that asks for evidence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The New Prophecy', 'Valentinus' and 'anti-Montanist' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The Anonymous anti-Montanist writer' uses a later scholarly label, and 'reaches you only through hostile or later witnesses' leans on knowledge of sources written after the world's years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives real mechanisms (apostolic chain, Ignatius's bishop-and-eucharist link, the Asian meetings) and weighs the evidence for each."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "“The faithful all over Asia met many times, in many places in Asia, to talk this over. They looked closely at these new teachings. They declared them false and rejected them as heresy. Because of that, those who had been led astray were thrown out of the Church and shut out of communion.”",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf07 line 11308: the quoted words are the record's modern rendering, not the source text, and 'those who had been led astray' is an added gloss"
+  },
+  {
+   "answer_words": "The Anonymous anti-Montanist writer",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.asia-rejected-new-prophecy speaker_or_author: 'anti-Montanist' is a later scholarly label; in the world's own words the movement is the New Prophecy"
+  },
+  {
+   "answer_words": "what Marcion, the followers of Valentinus and the New Prophecy held reaches you only through hostile or later witnesses",
+   "source_words": "Tertullian writes against Marcion c. 207-208 CE, after this world's own close",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.rivals-undefeated held_against: the Representative implicitly knows witnesses written after its own years"
+  },
+  {
+   "answer_words": "What the apostles had written stood together with what could still be received from their living testimony, and neither stood below the other.",
+   "source_words": "The apostles have preached the Gospel to us from the Lord Jesus Christ ... they appointed the first-fruits [of their labours] ... to be bishops and deacons",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 1 Clement 42 (lines 1840-1870) shows the chain of appointment but says nothing about writings and living testimony having equal standing; the claim comes from pahc.witness.scripture-and-testimony"
+  }
+ ]
+}

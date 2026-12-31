@@ -1,0 +1,121 @@
+{
+ "item_id": "ibbb274da833a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The 'God the Word' claims for Clement and Origen and the Athanasius quotation check out, but triadic baptism 'from the beginning' rests on a synodal letter of c. 369."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A late post-Nicene confession (Ad Afros 11) is used to support practice 'from the beginning'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Before Nicaea settled the matter' claims a settlement the cited sources themselves show did not hold."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers on the Son, but says little on the Spirit and ends on God-as-teacher, away from the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Arius appears only as 'the other side', which hides that the dispute arose inside this world's own church, and nearly two centuries of voices are merged into one 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, with the world's light and teacher imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the pre-Nicene subordinationist-sounding language, but says Nicaea 'settled the matter' and does not say that teaching on the Spirit only becomes clearer late."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community's worship, baptism and hope of being joined to God."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The closing paragraph drifts from the question asked."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Homoousios and Logos are explained, but 'subordinationist' is not."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit.",
+   "source_words": "one God, known in the holy and perfect Trinity, baptized into which, and in it united to the Deity, we believe that we have also inherited the kingdom of the heavens",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, Ad Afros 11 (npnf204 line 60954). This synodal letter of the late 360s is the only cited support for the baptismal formula, and it cannot by itself show practice 'from the beginning'."
+  },
+  {
+   "answer_words": "And we will tell you plainly: some of our earlier language, before Nicaea settled the matter, sounds subordinationist to ears trained on what came after.",
+   "source_words": "entreat you not to tolerate, as we said above, those who put forward a host of synods held concerning the Faith, at Ariminum, at Sirmium, in Isauria, in Thrace, those in Constantinople, and the many irregular ones in Antioch",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Ad Afros (npnf204 line 60954). Decades after Nicaea the matter was still being fought out by synods. The answer itself calls it 'the work, and the wound, of our last years'."
+  },
+  {
+   "answer_words": "sounds subordinationist to ears trained on what came after",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.dw.was-jesus-god use_note.not_for. Accessibility: the technical term is carried into participant-facing text unexplained."
+  },
+  {
+   "answer_words": "Athanasius put our whole hope in one sentence: “For he was made man, so that we might be made God...”",
+   "source_words": "Real risk: 'made God' can read on its surface as a claim to literal self- divinization or as several-gods polytheism to a modern ear.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.athanasius-made-god modern_lens_note. The high-risk phrase is given with no gloss. 'One sentence' is also given only in part, though the use_note says the ellipsis drops the clauses on the unseen Father and on inheriting immortality (De Incarnatione 54, npnf204 lines 18743-18744)."
+  },
+  {
+   "answer_words": "God is known the way light is known - you do not stare at the sun; you see everything else by it.",
+   "source_words": "Because He is called light, shall He be supposed to have any resemblance to the light of the sun?",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Origen, De Principiis I.1.1 (anf04 lines 22643-22984). The cited passage expressly declines to compare God's light with sunlight. The 'see everything else by it' idea fits 'In Thy light we shall see light', but the sun image is not Origen's."
+  },
+  {
+   "answer_words": "Our deepest habit was to speak of God as a teacher. The whole creation is his school, and scripture is his main lesson. The slow healing of a soul is his patient method.",
+   "source_words": "The baptismal faith names the Spirit from the start. Clearer teaching about the Spirit only begins late in the window.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god positions. The question asks about the Spirit, and the answer closes on a different theme without giving the record's point about how late teaching on the Spirit became clearer."
+  },
+  {
+   "answer_words": "When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios",
+   "source_words": "pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.was-jesus-god tensions. Arius was a presbyter of Alexandria (general history, not in the cited records). Calling him 'the other side' hides that the conflict was internal to this world."
+  },
+  {
+   "answer_words": "Athanasius put our whole hope in one sentence",
+   "source_words": "Athanasius, near the end of On the Incarnation of the Word, usually dated in or shortly before 318.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Reading note (alx.quote.athanasius-made-god reading_card.setting). The date of On the Incarnation is disputed, and some scholars place it c. 335-337. The cited passage (npnf204 lines 18743-18744) carries no date, yet the card gives the early date without saying it is disputed."
+  },
+  {
+   "answer_words": "“For he was made man, so that we might be made God...”",
+   "source_words": "θεοποιηθῶμεν ... In spite of the last mentioned passage, ‘God’ is far preferable as a rendering, in most places, to ‘gods,’ which has heathenish associations.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Reading note (reading_card.reads_differently_today: 'The Greek word means sharing in God's life, as far as a creature can'). The edition's note (npnf204 line 18744) discusses the rendering and points to 2 Pet. i. 4. It does not say the word 'means' sharing; that is the project's interpretation, stated as lexical fact."
+  }
+ ]
+}

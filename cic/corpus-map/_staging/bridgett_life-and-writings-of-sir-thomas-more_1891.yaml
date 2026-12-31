@@ -1,0 +1,13 @@
+source_file: bridgett_life-and-writings-of-sir-thomas-more_1891.txt
+assignments:
+- row_id: bridgett_life-and-writings-of-sir-thomas-more_1891--bridgett-life-and-writings-of-sir-thomas-more-1891
+  work: Bridgett, Life and Writings of Sir Thomas More (1891)
+  author: bridgett
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A Catholic life of More by T. E. Bridgett, 1891, with a study of his writings. It sits on
+    the nearest entry, the-tridentine-church, as context because S-106 is not on the tree. OCR fair.
+    Held for S-106.

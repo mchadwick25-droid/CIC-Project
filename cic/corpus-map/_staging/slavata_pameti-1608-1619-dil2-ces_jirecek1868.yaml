@@ -1,0 +1,12 @@
+source_file: slavata_pameti-1608-1619-dil2-ces_jirecek1868.txt
+assignments:
+- row_id: slavata_pameti-1608-1619-dil2-ces_jirecek1868--pameti-vilema-slavaty-dil-ii-1611-1615-1617-1619
+  work: 'Paměti Viléma Slavaty, díl II (1611, 1615, 1617-1619) (Prague: I. L. Kober, 1868)'
+  author: slavata
+  locus: 'whole volume; contents at file line 105; the 23 May 1618 contents item at file line 455; the account at file lines 4846-4901 and 5532-5606 (host lines 4880-4935 and 5566-5640 less 34). A host line number minus 34 gives this file''s line number.'
+  atlas_ids:
+  - czech-churches-last-century
+  role: context
+  confidence: assigned
+  note: 'The second volume of the memoirs the title page presents as Slavata''s, sister to the held díl I and overlapping it in 1618-1619. It points back to díl I for the morning of the defenestration and adds the later account of how his written report was passed around. Staged as díl I is. Readable Czech; check wording against the page image.'
+  language: ces

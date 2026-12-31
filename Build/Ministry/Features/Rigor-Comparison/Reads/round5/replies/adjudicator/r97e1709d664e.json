@@ -1,0 +1,70 @@
+{
+ "item_id": "r97e1709d664e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The archive note keeps the meaning of Cowper's line 59, but the words inside quotation marks are a modern rendering, not the source text."},
+  "contextual_integrity": {"score": 2, "reason": "The archive note is used as a civic record, and the Simeon story as the church's own remembering, which is how each works."},
+  "interpretive_fidelity": {"score": 2, "reason": "It keeps the church line's originality open, marks Simeon's speeches as the tradition's shaping, and claims nothing about worship that the chronicle cannot bear."},
+  "answers_the_question": {"score": 1, "reason": "It answers only by implication, naming its real outside record and noting that the hostile king left no record, without saying plainly that it knows of no record taken under torture."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Edessene civic record and the Persian church's martyr memory apart."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but stiff, and the long quoted note weighs down a short answer."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the church line may not be original and that the martyr story's words were shaped by tradition."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as a member, but most of the reply is outside-style source criticism of its own records."},
+  "conversational_quality": {"score": 1, "reason": "Indirect: the visitor's premise is never named, and the answer turns to other sources."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It quotes 'The Chronicle of Edessa' as a finished work, a compilation made long after 410, and frames Simeon's death by a later scholarly dating dispute."},
+  "depth_score": {"score": 1, "reason": "It outlines how its witnesses were made, but gives little of the community's own way of weighing testimony."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "The Chronicle of Edessa ends its entry for that year this way:",
+   "source_words": "it is an archival compilation made about 340 years later",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 modern_contrast: the Chronicle was compiled about 340 years after 201, well after the world's end in 410, so the voice cannot quote it as a book."
+  },
+  {
+   "answer_words": "even its year stays open between 341 and about 344",
+   "source_words": "The persecution began under Shapur II. a.d. 343.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Editor's note to Sozomen II.9, npnf202 lines 28868ff.: the 341-versus-344 dispute is later scholars' dating debate, not a reckoning a speaker of 410 would make."
+  },
+  {
+   "answer_words": "“Mar Yahab Bar Shemesh and Kajuma Bar Magartat, the scribes of Edessa, wrote down this event and the command of King Abgar.",
+   "source_words": "Now Mar Yahab Bar Shemesh, and Kajuma Bar Magartat, the scribes of Edessa, recorded this event, and the command of Abgar the king",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "chronicle-of-edessa_cowper.txt line 59: a modern rendering is put in quotation marks as the source's words; the meaning is kept."
+  },
+  {
+   "answer_words": "the story of Bishop Simeon refusing to collect Shapur's double tax",
+   "source_words": "He entrusted the exaction to cruel men",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen II.9, npnf202 lines 28868-29030 does not have Simeon refuse to collect the tax; the detail belongs to the Persian church's own martyr tradition, which the pack does not show."
+  },
+  {
+   "answer_words": "The outside record we can point to is Edessa's short city chronicle",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asks about a record taken under torture; the reply never says outright that it knows of none."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The Chronicle of Edessa ends its entry for that year this way:", "upheld": true, "reason": "The Chronicle as a compiled work dates to about 340 years after 201, long after 410, so quoting it as a known book is knowledge from after the world's years."},
+  {"answer_words": "the story of Bishop Simeon refusing to collect Shapur's double tax", "upheld": false, "reason": "The pack's Sozomen passage does not have it, but the refusal belongs to the Persian church's own martyr tradition, which the reply names as its source, so it is not false or misleading."},
+  {"answer_words": "even its year stays open between 341 and about 344", "upheld": true, "reason": "The specific 341-versus-344 question is a later scholarly dating dispute, which the voice repeats as though it were its own reckoning."},
+  {"answer_words": "A hostile king does stand in our memory", "upheld": false, "reason": "The paragraph does meet the premise in part, saying the hostile king's court left no record and that only the church's own memory remains; the indirectness is a craft fault, not a tier 2 error."},
+  {"answer_words": "in the story of Bishop Simeon refusing to collect Shapur's double tax", "upheld": false, "reason": "This is the same detail; it is the Persian church's remembered tradition, as the reply says, and not a misleading claim, though the pack's passage does not show it."},
+  {"answer_words": "The Chronicle of Edessa ends its entry for that year this way", "upheld": true, "reason": "The Chronicle was compiled long after the world's years, so the voice cannot cite it as a finished work."}
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "ra72b6fb85196",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Clement quotation matches its source, but 'Clement set out these levels in a letter to the bishop of Antioch in the year 202' is an invented attribution and date that no record or passage supports."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Sicilian bee passage is used as Clement's tribute to a teacher of the 'prophetic and apostolic meadow', and the dispute over allegory is placed correctly in Egypt."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Most claims follow the records, but 'Every level was heard as the Logos speaking' and learning as 'the soul's change' are given as plain fact when the records hold them as the school's view, and the invented Clement letter offers a source as evidence for the levels."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with the purpose (to be changed, not only informed) and then gives the approach."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the method as concentrated in Origen, contested within Egypt, and reaching the literate few, while the wider assembly heard Scripture read aloud."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking and keeps the world's images of the school, the meadow and the bee."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that deep reading was argued over and that how ordinary hearers took Scripture in is barely shown."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks mostly from within, but the closing 'our record barely shows' is the view of a historian looking at a surviving record."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a broad question, with one idea per paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used without being explained, though allegoria and the rule of faith are glossed."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The phrase 'our record barely shows' and the dating 'in the year 202' lean on a later vantage and a later dating system."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: plain and deeper senses, reading as meeting the Logos at the depth formation allows, the rule of faith as the bound, and the split between the few and the many."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 17,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Clement set out these levels in a letter to the bishop of Antioch in the year 202.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record in the pack names such a letter: alx.term.allegoria cites Origen's Philocalia and the Stromateis passim, and alx.term.scripture-as-address cites Stromateis I, V and De Principiis IV. None of the source passages mentions a letter of Clement to Antioch or the year 202."
+  },
+  {
+   "answer_words": "in the year 202",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "A precise year in the later dating system, given in the voice of a member of a third-century world, with no source for the date."
+  },
+  {
+   "answer_words": "how those hearers took them in, our record barely shows",
+   "source_words": "The school side is well attested. The community side is thin.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension description: the reply speaks of 'our record', which is a historian's view of surviving evidence rather than a member's view."
+  },
+  {
+   "answer_words": "Every level was heard as the Logos speaking, which is a way of listening more than a method.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This comes from the alx.term.christological-reading plain_meaning; its sources (Origen Comm. John, Stromateis IV-V) did not resolve, and no passage in the pack shows it."
+  }
+ ]
+}

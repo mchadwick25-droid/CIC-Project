@@ -1,0 +1,77 @@
+{
+ "item_id": "re85d3b5c4ac6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotations, and the definitions of sin, metanoia and Origen's hope match the records without a misstated fact."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's restoration hope is used fairly, but the answer bypasses the world's own reading of the unforgivable-sin text, so the sources it does use stand in for a fuller picture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We know of no wrong act so great God cannot heal it' goes beyond what the world's sources bear, since Origen named relapse after receiving the Spirit as 'blasphemy against the Holy Spirit', set against the sin that 'is deserving of forgiveness'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first two sentences: no act is too great, only the turning refused."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It voices one strand as the world's position and omits the rigorist pressure and Origen's own reading of the sin against the Spirit, both inside the world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and vivid, using the world's own arrow image of sin."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly marks Origen's hope as exploration, but it presents 'no wrong act' as settled where the world's own teachers drew a harder line."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within, with the world's convictions on freedom and healing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Metanoia is glossed before use and the prose is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; the later condemnation is not mentioned."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's healing logic but omits the obvious text the question turns on, the sin against the Holy Spirit, which Origen treats directly."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "We know of no wrong act so great God cannot heal it in a soul that turns.",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23764-23772 (Rufinus-mediated)."
+  },
+  {
+   "answer_words": "What stands in the way is the turning refused, not the size of the sin.",
+   "source_words": "The deeper question was whether failure was final. The church said no, though its rigorists disagreed.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.lapsi 'personal' sense; alx.dw.church-failure: 'The strict party demanded they stay out.' The world's internal disagreement is not shown."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: evans-christmas_marwnad-samuel-breeze-cym_llanidloes1846.txt
+assignments:
+- row_id: evans-christmas_marwnad-samuel-breeze-cym_llanidloes1846--christmas-evans-marwnad-er-coffadwriaeth-am-y-parch-samuel-b
+  work: 'Christmas Evans, Marwnad er coffadwriaeth am y Parch. Samuel Breeze (printed 1846)'
+  author: evans-christmas
+  locus: 'from file line 13 (the title page; the life of Breeze from file line 64, the elegy from file line 109)'
+  atlas_ids:
+  - the-welsh-revival-tradition
+  role: tradition
+  confidence: needs-ruling
+  note: 'A Welsh elegy by the Baptist preacher Christmas Evans on a minister who died in September 1812, within the entry''s window (1735-1815); the date of writing is not printed and the printing is of 1846. Placed as his Sermons are. Held ahead of S-20.'
+  language: cym

@@ -1,0 +1,93 @@
+{
+ "item_id": "rab7aa3b2d2b6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Dionysius quotation is a faithful modern rendering of HE VII.22.7, but 'teachers' fathers beheaded' turns the single attested case of Leonides into a plural."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The plague letter is used as what it is, a bishop's festal letter praising his flock, and its limit ('most, not all') is kept."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The scriptures were read aloud to anyone who came' and 'Our own books were public from the start' are asserted without any supporting passage."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that the record does not show regular hiding underground, and gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the bishop's view marked as a bishop's and names the literate few as the record's limit."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the vivid plague witness at its centre."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that meeting places and the unlettered majority's experience cannot be recovered."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's memory of persecution and plague."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Five paragraphs run a little long for a yes-or-no question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; Celsus is glossed as a critic."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Little that we built, buried or carved has come down' leans on a later vantage about what survived."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It reasons the distinction between fleeing in a hard season and living hidden, and grounds public conduct in Dionysius's own words."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "teachers' fathers beheaded",
+   "source_words": "Among these was Leonides, who was called the father of Origen",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VI.1, npnf201 lines 32388-32663; only one teacher's father (Leonides) is attested in the pack."
+  },
+  {
+   "answer_words": "The scriptures were read aloud to anyone who came",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage attests open reading to all comers; only record alx.dw.record asserts it."
+  },
+  {
+   "answer_words": "Our own books were public from the start.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Asserted only in record alx.dw.record; no source passage supports it."
+  },
+  {
+   "answer_words": "Little that we built, buried or carved has come down",
+   "source_words": "Little that we built, buried or carved has come down to show you.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.limit.material-remains statement; the phrasing speaks from a later vantage about what survived to the present."
+  }
+ ]
+}

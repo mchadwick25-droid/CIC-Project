@@ -1,0 +1,81 @@
+{
+ "item_id": "i54d5ba1a073b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Hermas paraphrases ('put away doubting', 'wicked and senseless', 'with difficulty be saved') match Mandate 9."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas's Mandate 9 is about a believer's doubting in prayer, and the answer uses it, without saying so, for someone struggling to believe at all."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The answer stretches prayer-doubt teaching into a statement about room for unbelief, and adds an unmarked inference that the Two Ways continued after baptism."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says directly whether there was room for the struggling person, and the most relevant cited material (Justin's long search) is reduced to one detached opening line."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'So we held both at once' turns one Roman visionary text into the world's view, although the record warns that it speaks only for how this one figure was taught."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is mostly clear, but phrases like 'a thing with no power' and the jump to 'faces of the saints' read stiff and unconnected."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no account survives of how a household handled someone at the edge of belief."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world, through its own texts and practices."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length suits the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Double-souled' and 'the faces of the saints' are used without explanation."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of us, Hermas, was told plainly: put doubting away from yourself. That kind of doubt - the thought that you have no right to ask - was met with instruction to keep asking anyway.",
+   "source_words": "Put away doubting from you and do not hesitate to ask of the Lord, saying to yourself, ‘How can I ask of the Lord and receive from Him, seeing I have sinned so much against Him?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hermas, Commandment Ninth (anf02 lines 2377-2431): the doubt in question is a sinner's hesitation to ask in prayer. The record's use_note excludes 'a claim that Hermas mainly addresses doubt about whether to believe', yet the answer uses it to answer a question about struggling to believe and drops the context of sin and prayer."
+  },
+  {
+   "answer_words": "So we held both at once: doubt was something to work against, not an unforgivable failure.",
+   "source_words": "This teaching comes from one Roman visionary text... it does not claim to speak for how every member in every household handled doubt, only for how this one figure was taught to answer it.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.doubt-and-asking tensions field. The answer turns Hermas's instruction into what 'we held'."
+  },
+  {
+   "answer_words": "We cannot promise you a moment of sudden certainty.",
+   "source_words": "For the one among us who wrote about it, belief came at the end of a long search. Justin said he had already gone looking through other philosophies.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.coming-to-belief; Justin, Dialogue 8 (anf01 lines 17846-17900). The answer borrows the opening line of Justin's record but leaves out its substance, the long search kindled by an old man, which is the material that speaks most directly to someone struggling to believe."
+  },
+  {
+   "answer_words": "But even after the water, the way of life did not end. It asked a person to seek out the faces of the saints day by day.",
+   "source_words": "Once this teaching had been given, the one preparing would be baptized.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.two-ways-catechumen text. The Didache gives the Two Ways as teaching before baptism ('Having first said all these things, baptize', Didache 7). That it 'did not end' after the water is an unmarked inference. The 'faces of the saints' line (Didache 4:2) is outside the trimmed passage shown (lines 12696-12743), and the answer never ties it to doubt."
+  }
+ ]
+}

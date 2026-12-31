@@ -1,0 +1,105 @@
+{
+ "item_id": "i60e4267d238c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Trallians 9 quotation matches its modern_rendering and the source, but the paraphrase gives Ignatius the editor's bracketed 'truly' before 'died', and the bread prayer's 'life and knowledge' and scattered-and-gathered image are credited to the cup prayer."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Trallians 9 is read correctly as an argument against those who said Christ only seemed to suffer, and the Didache order is placed in a single community."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The thanksgiving itself was the story we returned to' is an unmarked interpretive flourish, and 'We called him God' stretches Ignatius's documented usage to the whole world."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with who Jesus was: a real man, truly raised, the one through whom thanks is given, and called God."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It mostly keeps Ignatius and the Didache community apart, but the unqualified 'we' over the Didache's cup prayer and 'We called him God' let single voices speak for the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Ruling for the first reader: the vine and cup imagery is vivid, but the Trallians chain comes three times (paraphrase, quotation, restatement) and the last two sentences say the same thing twice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Ruling for the second reader: it says plainly that no surviving writer explained how Jesus and the Father are both God, which matches the record's own wording, and the counter-evidence the first reader cites lies outside the supplied passages."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from inside the community's worship and its argument against rival teaching."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The repetition of the Ignatius material and the doubled closing make it a little long for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Eucharistia' is glossed and the rest is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He was truly persecuted under Pilate, truly crucified, and truly died.",
+   "source_words": "He was truly crucified, and [truly] died / not_for: \"a claim that the bracketed 'truly' before 'died' is Ignatius's own wording\"",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree). Trallians IX, anf01 lines 6612-6623; pahc.quote.ignatius-truly-born use_note.not_for. The answer gives this as how Ignatius 'put it'. The answer's own quotation ('He was truly crucified, and he died') is correct, so the paraphrase contradicts it. The record pahc.witness.who-was-jesus carries the same slip in its text and positions and should be corrected there too."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup - the eucharistia, our own word for that thanksgiving - we thanked the Father for the holy vine of David his servant, made known to us through Jesus.",
+   "source_words": "not_for: \"an order known or adopted outside the Didache's own community\" / not_for: \"any one shape of the meal as the shape everywhere\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers agree). pahc.story.didache-eucharist and pahc.gravity.liturgical-practice use_note.not_for; Didache IX.2, anf07 lines 12954-12977. The vine prayer is as local to the Didache's community as its cup-first order, yet the answer gives the prayer as what 'we' did and narrows only the order to 'one of our communities'. The wording of the prayer itself is accurate."
+  },
+  {
+   "answer_words": "In one of our communities, the prayer over the cup came first, before the bread. It spoke of the vine, of life and knowledge, and of a scattered people gathered into one.",
+   "source_words": "2. First, concerning the cup: ... We thank thee, our Father, for the holy vine of David Thy servant ... 3. And concerning the broken bread : ... We thank Thee, our Father, for the life and knowledge ... 4. Even as this broken bread was scattered over the hills, ... and was gathered together and became one",
+   "type": "other: content attributed to the wrong prayer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld from the second reader; the first reader did not log it. Didache IX.2-4, anf07 lines 12954-12977. 'It' refers back to 'the prayer over the cup', but only the vine belongs to the cup prayer; 'life and knowledge' and the scattered-and-gathered image belong to the bread prayer. The story record's tellable_as uses the plural ('the prayers... They speak of'), which the answer collapsed into one prayer."
+  },
+  {
+   "answer_words": "We called him God.",
+   "source_words": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers agree). pahc.witness.jesus-as-god divergence_note and use_note.means name Ignatius's usage only, and its Ignatius locus is unresolved in this item. The answer moves from 'Ignatius called him our God' to the world's 'we'. The record's own text makes the same move ('We can tell you plainly that we called him God'), so the record needs the same correction."
+  },
+  {
+   "answer_words": "Ignatius answered that he was truly raised, the same way we ourselves will be raised, by the same Father.",
+   "source_words": "He was also truly raised from the dead, His Father quickening Him, even as after the same manner His Father will so raise up us who believe in Him",
+   "type": "other: redundant restatement",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers agree). Trallians IX, anf01 lines 6612-6623. The quotation immediately before has already said this, so the content appears a third time."
+  },
+  {
+   "answer_words": "The thanksgiving itself was the story we returned to.",
+   "source_words": "We thank Thee, our Father, for the life and knowledge which Thou madest known to us through Jesus Thy Servant / formation_confidence: Inferential-Thin",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld at tier 3 (both readers agree). Didache IX, anf07 lines 12954-13006; pahc.story.didache-eucharist is a tier-4 reconstruction. Saying the thanksgiving 'was the story' is an unmarked interpretation of a reconstructed practice, presented as fact."
+  },
+  {
+   "answer_words": "We cannot tell you we had explained how he could be God when the Father is God, and God is one.",
+   "source_words": "How calling Jesus God fits with calling the Father God, with there being one God, none of us whose writing survives ever worked out.",
+   "type": "other: craft - closing sentence repeats the one before it",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The source words here are the answer's own preceding sentence, which this one restates. The first reader noted the repetition inside another finding. Ruling on the first reader's separate tier 2 finding against 'none of us whose writing survives ever worked out': not upheld. It restates pahc.witness.jesus-as-god ('No one whose writing survives explained...') at the same strength. The Justin passage the reader relies on (First Apology XLVI) is not among the supplied passages, and the supplied First Apology LXV doxology offers no account of the relation."
+  }
+ ]
+}

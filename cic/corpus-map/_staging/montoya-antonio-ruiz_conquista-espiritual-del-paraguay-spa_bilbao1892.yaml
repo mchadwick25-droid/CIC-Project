@@ -1,0 +1,15 @@
+source_file: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_bilbao1892.txt
+assignments:
+- row_id: montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_bilbao1892--conquista-espiritual
+  work: Conquista espiritual, Bilbao reprint (record's year 1892)
+  author: montoya-antonio-ruiz
+  locus: the editors' prologue (host line 213); the book from host line 492; Guairá (1236); the transmigration
+    (6537); index (12775)
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: Montoya's text in clean modern type with modernized spelling and editor's notes, a quoting witness
+    beside the 1639 print, which remains the source for his own spelling; OCR good. Held ahead of S-28
+    (the Paraguay river missions to 1650).
+  language: spa

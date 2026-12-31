@@ -1,0 +1,93 @@
+---
+id: don.term.ecclesia
+world_id: donatism
+record_type: term
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F3-T
+- F6-T
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: 'The petition language is verified directly (Optatus, Book III, `optatus_against-the-donatists.txt`
+    lines 1954-1958), but it reaches this record entirely inside Optatus''s own hostile narrative frame, which
+    turns a formal legal self-designation into an accusation -- the dominant Author-Gravity concentration for
+    this naming material (Doc_03 Cluster 2). Two further qualifications are carried rather than hidden: this term
+    was never run through Doc_04''s six-test gravity apparatus as an independent candidate (it carries no G-number
+    and no Cross-Check finding; Doc_06 SS3 corroborates it for Tier-1 lexicon purposes only), and whether
+    Augustine says ''Donatist'' or ''the party of Donatus'', and in which contexts (Doc_03 SS6), has not
+    been checked.'
+sources:
+- source_id: don.source.optatus-against-the-donatists
+  locus: Book III -- the 313 petition text, 'of the party of Donatus'; Book VII, ch. I, the Catholic Church in
+    Africa 'in few places' (cic/texts/optatus_against-the-donatists.txt, line 4843)
+  license: public-domain
+- source_id: don.source.passio-donati-sermon
+  locus: the preacher's mockery of the rival's name 'catholic' (chs. III and XI) and the persecution named after
+    Caecilian (ch. VIII) (cic/texts/monumenta-vetera-donatistarum_migne-pl8.txt, lines 308-316, 532-539 and 644-651)
+  license: public-domain
+- source_id: don.source.cyprian-de-unitate
+  locus: the one-church theology both African parties claim
+  license: public-domain
+- source_id: don.source.gesta-collationis-carthaginiensis-411
+  locus: the 411 Conference, where both hierarchies argue the title in one room
+  license: public-domain
+retrieval:
+  tier: 1
+  retrieve_when:
+  - a participant asks which church was the 'real' one, or why both sides claimed the same name
+  - a participant uses 'catholic', 'the church', or 'Donatist' and asks what the word meant from this side
+  - the conversation reaches what makes a church legitimate
+  prefer_instead:
+  - '''church'' is being used for a building or a gathering, with no bearing on the contested-legitimacy question'
+relations:
+- type: presupposed-by
+  target: don.term.episcopus
+- type: associated-with
+  target: don.term.pars-donati
+- type: associated-with
+  target: don.term.catholicus
+- type: associated-with
+  target: don.term.schisma
+- type: associated-with
+  target: don.term.rebaptism
+plain_meaning: There was no neutral word for the church here. The word itself was the argument. Two whole
+  rival bodies claimed it, town by town, bishop for bishop. We held that we were the true one, and that
+  our rival's favor with the state settled nothing.
+world_word: ecclesia
+false_friend:
+- a breakaway sect measured against a 'real' or mainstream church that obviously counts more
+- a denominational label, as though two churches could simply agree to differ and coexist
+- '''the Church'' as one settled institution whose identity nobody in the room disputes'
+senses:
+  informational: "Both African churches claimed to be the ecclesia, and the rival also took 'catholic' as its
+    own title. We refused it that title. Our preacher mocked the rival's claim to be called catholic. He named
+    the persecution of our Carthage dead after Caecilian, the bishop we would not accept. Optatus quotes our
+    clergy signing a formal petition 'of the party of Donatus'. He turns that very phrase into a charge, that
+    they had named a man instead of the Church of Christ."
+  evidential: "Optatus, who wrote against us, quotes our bishops' own petition to the emperor, and he quotes it
+    to accuse us. Our own preacher shows the other side of the quarrel. He mocks the rival for taking the name
+    catholic."
+  personal: Even Optatus, who wrote against us, said his church in Africa stood in only a few places.
+    We were a whole church, with our own bishops in town after town. So 'sect' and 'schism' landed
+    backward from inside. On our terms, the rival the state favored was the one that
+    had departed. To say 'the church' at all, in one's own city, was already a contested act.
+  translational: '''Surely the bigger, established church was the real one?'' -- that is the one move this claim
+    refuses. Numerical size, imperial recognition and possession of the word ''catholic'' are three things; being
+    the body of Christ is a fourth, and none of the first three settles it. If recognition by the ruling power
+    decided the question, there would have been no reason to stand apart.'
+quick_meaning: The church -- the one word two whole rival hierarchies both claim, town by town.
+distortion_risk: high
+use_note:
+  means: "Two rival bodies claimed the word church town by town, so the word was itself the argument; Donatists held the rival's state favor settled nothing."
+  not_for:
+    - "a claim that the Donatists were a breakaway sect measured against a real mainstream church"
+    - "a claim that the two churches were parallel bodies that could agree to differ and coexist"
+    - "a claim that the church was one settled institution whose identity nobody disputed"
+  years: {from: 311, to: 439}
+  status: provisional
+---

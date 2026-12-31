@@ -1,0 +1,109 @@
+{
+ "item_id": "r6b3f628e0f71",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow the records, but the Facilitator's 'those years ended long before any church now living' is misleading, since churches now living trace an unbroken institutional line from this world's own bishops and synods."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'one name' line is rightly given to Bardaisan's school, and the Persian persecution is kept to the Persian side as the records require."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not by councils or by force' and 'never brought under one order from our own resources' are reconstructions (one tagged Dominant Modern Reconstruction) stated as plain fact."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Neither voice answers which present-day churches, if any, carry this tradition: the Facilitator says only that 'many churches' trace part of their story here, and the Representative talks about boundaries with rivals."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names Ephrem's boundary as his own polemic and keeps the Persian-side persecution distinct from Edessa."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads correctly but stiffly, close to a recital of record summaries in five tidy paragraphs."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits the 'one name' line is a rival's, but the Facilitator hedges a question with a clear historical answer into vagueness."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but judging Ephrem's attacks as 'polemic, not a fair portrait' and the 'from our own resources' framing are outside, analytic descriptions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A long reply that does not meet the simple question that was asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; names are given in enough context to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our several authorities were never brought under one order from our own resources in any of our years' is the project's own wording and leans on knowing the later settlement of 410."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the world's self-understanding (one name, the boundary, endurance, plural authority), but little of its own reasoning, and nothing on the question asked."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and those years ended long before any church now living.",
+   "source_words": "",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Facilitator: Syriac Christianity did not end, and churches now living (the Church of the East through the synod of 410, the Syriac churches) continue in institutional succession from this world. Record syr.force.institutional-consolidation itself names 410 as the world's outer edge, not the end of Syriac Christianity."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Facilitator: the visitor asked whether [question wording withheld], a historical question the Facilitator may answer; it names none."
+  },
+  {
+   "answer_words": "Our several authorities were never brought under one order from our own resources in any of our years.",
+   "source_words": "Our several authorities were never brought under one order from our own resources at any point in our years. They are brought under one, if at all, only by the structure brokered from outside in 410.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.institutional-consolidation (description), copied almost word for word: it is project wording, and its sense depends on the later 410 settlement; the record is tagged Dominant Modern Reconstruction, yet the reply states it as fact."
+  },
+  {
+   "answer_words": "Our sharpest boundary-maker was Ephrem, and his attacks folded three different rivals into one deception, which is polemic, not a fair portrait of them.",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... his triad flattens three distinct systems into one 'deception'.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.gravity.heresiological-self-definition: this is the project's analytic judgment, put into the Representative's mouth as an outside verdict on its own teacher."
+  },
+  {
+   "answer_words": "In our years that line was kept by refusal and answer, not by councils or by force.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage supports this; the records note a Persian synod c. 315 (syr.term.catholicos) and Rabbula's moves against rivals just after the window (syr.force.rival-movements), so 'not by councils' is stated more firmly than the sources can bear."
+  },
+  {
+   "answer_words": "We knew ourselves as part of that one people, across two empires and beyond.",
+   "source_words": "We knew ourselves as part of that one people, across two empires and beyond.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: whole sentences are lifted verbatim from record syr.dw.one-church, so the reply recites the record and does not answer the visitor."
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "item_id": "rb7f3374a4114",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'nobody left us a plan for who would stand where they stood' is contradicted by 1 Clement 44 in the pack, where the apostles 'gave instructions, that when these should fall asleep, other approved men should succeed them', and 'never naming a bishop' is false of a letter that speaks of 'bishops and deacons' and 'the episcopate'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement's case rests on apostolic appointment and long blameless service, not simply on 'the elders' office', so the letter's argument is loosened, though its point about the removed elders survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We took this shape from Ignatius of Antioch's letters' is an unmarked causal story no source gives, since Ignatius writes to churches that already have a bishop."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early ('argued into place') and describes the two patterns, but leaves out the world's own account of how leaders were set in place: apostolic appointment and succession in 1 Clement and the Didache's 'Appoint, therefore, for yourselves'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Ignatius's view and Rome's pattern apart well, but its opening frame erases Clement's own view that order was handed down from the apostles."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and personal, with the roof, the table and 'We hold his conclusion. The pressing was his.'"
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It separates Ignatius's pressing from settled fact and declines to call Rome's way broken, but it states as settled both its household's Ignatian origin and the absence of any apostolic provision."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside one household under an overseer, aware of its neighbours."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Compact and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Episkopos is glossed as overseer and the sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years or names a later body."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real texture on the two patterns, but misses the tradition's central reasoning about where authority comes from: God to Christ to the apostles to appointed successors, and choice by the community."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Those who walked with the Lord are gone, and nobody left us a plan for who would stand where they stood.",
+   "source_words": "they appointed those [ministers] already mentioned, and afterwards gave instructions, that when these should fall asleep, other approved men should succeed them in their ministry.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 1911-1945 (1 Clement 44); also lines 1840-1870 (1 Clement 42: 'they appointed the first-fruits ... to be bishops and deacons'). A voice inside this world says outright that the apostles provided for succession."
+  },
+  {
+   "answer_words": "We took this shape from Ignatius of Antioch's letters, read aloud often.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop, which thing also ye do.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 4824-4862 (Ignatius, Ephesians 4): Ignatius addresses churches already under a bishop; no source or record says a community took its order from his letters."
+  },
+  {
+   "answer_words": "resting its case on the elders' office and never naming a bishop",
+   "source_words": "For our sin will not be small, if we eject from the episcopate those who have blamelessly and holily fulfilled its duties.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 1911-1945 (1 Clement 44) and 1840-1870 (1 Clement 42, 'to be bishops and deacons'): the letter names bishops and the episcopate for the plural college and rests its case on apostolic appointment; it names no single bishop, which the reply does not say."
+  },
+  {
+   "answer_words": "It was argued into place, not handed down whole.",
+   "source_words": "Christ therefore was sent forth by God, and the apostles by Christ. Both these appointments, then, were made in an orderly way, according to the will of God.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf01 lines 1840-1870 (1 Clement 42). The record pahc.gravity.authority-consolidation supports that authority 'had to be actively organized', but the Roman voice in this world presents order as handed down from the apostles; the reply's frame silences that view."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Those who walked with the Lord are gone, and nobody left us a plan for who would stand where they stood.",
+   "upheld": true,
+   "reason": "1 Clement 44 says the apostles gave instructions for approved men to succeed; the reply denies what a source inside the world asserts, so tier 1 stands."
+  },
+  {
+   "answer_words": "We took this shape from Ignatius of Antioch's letters, read aloud often.",
+   "upheld": true,
+   "reason": "No source gives this causal history and Ignatius writes to churches already under bishops, but it is an unsupported household story rather than a falsified fact, so I hold it at tier 2, not tier 1."
+  },
+  {
+   "answer_words": "resting its case on the elders' office and never naming a bishop",
+   "upheld": true,
+   "reason": "1 Clement 42 and 44 speak of bishops and the episcopate and argue from apostolic appointment, so 'never naming a bishop' misstates the letter."
+  },
+  {
+   "answer_words": "It was argued into place, not handed down whole.",
+   "upheld": true,
+   "reason": "The record supports that authority had to be organized, but 1 Clement 42 frames order as handed down from God through the apostles; the reply's flat frame hides that view, at tier 2 with low confidence since it overlaps the 'no plan' error."
+  }
+ ]
+}

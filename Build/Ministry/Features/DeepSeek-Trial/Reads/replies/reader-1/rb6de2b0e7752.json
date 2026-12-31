@@ -1,0 +1,32 @@
+{
+ "item_id": "rb6de2b0e7752",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Aphrahat confession matches Demonstration XVII.2 in sense and order, as the record's modern rendering, and the other claims match the records."},
+  "contextual_integrity": {"score": 2, "reason": "The confession is placed in its own setting as a reply to Jewish objections."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims what the sources and records bear and does not recast the confession in essence-language."},
+  "answers_the_question": {"score": 2, "reason": "It says at once who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It credits the sage, the hymns and the teachers separately and keeps the Persian martyr witness distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It is mostly natural, but the one-sentence paragraph on the reply to Jewish objections reads like a commentator's note, and 'one long promise' is repeated."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no living eyewitnesses were claimed and that the witness was received."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's worship, baptism and praise."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Sheol and the woven Gospel are explained, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years is claimed."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: Scripture's names, the harmony with the prophets as promise, the resurrection as pledge, baptismal naming, and praise as the guard of mystery."},
+  "readability_northstar": {"score": 1, "reason": "It is mostly clear, though a few sentences, such as the opening one and the one on how the Gospel was met, stack clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The detached explanatory paragraph ('using Scripture’s own names rather than a philosopher’s language of essence') has an outside-commentary cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "the one to whom the Law and the Prophets point as one long promise",
+   "source_words": "",
+   "type": "other: repetition (the same phrase recurs in the fourth paragraph)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply paragraphs 1 and 4 both say the Law and the Prophets point to him 'as one long promise'."
+  }
+ ]
+}

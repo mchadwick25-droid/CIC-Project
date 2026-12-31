@@ -1,0 +1,46 @@
+{
+ "item_id": "r95829ddc6482",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Pliny passage is a faithful modern rendering of the vendored translation (torture, two female slaves, 'deaconesses (ministrae)', 'superstition depraved and immoderate', turning to the emperor for advice), and the named facts match the sources."},
+  "contextual_integrity": {"score": 2, "reason": "Pliny's report is kept inside its own setting: an outside governor, writing to the emperor, reporting what he got under torture."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying the two models were 'fought over, letter after letter' and that the only evidence on women is 'narrower' and 'from outside' claims more than the sources show; the record says both patterns sit in the same letters with neither called wrong, and Hermas names Grapte."},
+  "answers_the_question": {"score": 2, "reason": "It refuses the leading claim in its first words and gives the reason at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It casts the overseer-or-elders question as an open quarrel across the world, where the record says the two patterns coexist without either condemning the other, and it leaves out the in-world witness of Grapte."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking firmly and plainly, with concrete images (the table, the torture, the letters) and no disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly what the Pliny evidence cannot tell (the women's own word, the nature of their service) and declines to speak past its years."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our own record', 'our years', 'we'), though it treats a governor's private letter to the emperor as something the community itself holds."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to a pushy yes-or-no question."},
+  "general_user_accessibility": {"score": 2, "reason": "Episkopos and ministrae are both explained in plain words where they appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It explicitly declines to speak about what happened to women after its own years and names no later body or scholar."},
+  "depth_score": {"score": 1, "reason": "It gives the two leadership patterns and the Pliny evidence, but only in outline, without the world's own reasoning (Ignatius's harp image, Rome's college of elders) or its other witness to women's service."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Those were the two answers we fought over, letter after letter.",
+   "source_words": "Both patterns are held in the same correspondence without either declaring the other wrong.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.episkopos record, senses.informational; Ignatius, Ephesians 4 (anf01 lines 4824-4862) urges harmony with the bishop and does not attack plural-elder churches; 1 Clement 42 and Hermas Vision 2.4 show the plural pattern without dispute"
+  },
+  {
+   "answer_words": "What we do have is narrower, and it comes from outside, under torture.",
+   "source_words": "And Grapte will admonish the widows and the orphans. But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Vision 2.4 (anf02 lines 991-1027): an in-world text gives a named woman, Grapte, a charge in the Roman church, so the only evidence on women's service does not come from outside"
+  },
+  {
+   "answer_words": "Ministrae is his Latin word for them, and no one wrote down what those women called themselves.",
+   "source_words": "two female slaves who were called deaconesses ( ministræ )",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "npnf201 Eusebius volume, lines 19502-19507: 'who were called' reports a title they bore, which Pliny may have taken from the Christians themselves; the source does not establish that the word was only his"
+  }
+ ]
+}

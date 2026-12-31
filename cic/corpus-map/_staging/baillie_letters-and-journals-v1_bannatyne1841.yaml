@@ -1,0 +1,12 @@
+source_file: baillie_letters-and-journals-v1_bannatyne1841.txt
+assignments:
+- row_id: baillie_letters-and-journals-v1_bannatyne1841--baillie-letters-and-journals-v1-1841
+  work: Baillie, Letters and Journals v1 (1841)
+  author: baillie
+  locus: whole file
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: tradition
+  confidence: needs-ruling
+  note: Baillie's letters of 1637 on the Service-book and the Covenant. It sits on the nearest entry
+    because S-109 is not on the tree. OCR good. Held for S-109.

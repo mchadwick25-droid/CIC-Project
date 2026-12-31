@@ -1,0 +1,15 @@
+source_file: burke-william-p_irish-priests-in-the-penal-times_1914.txt
+assignments:
+- row_id: burke-william-p_irish-priests-in-the-penal-times_1914--the-irish-priests-in-the-penal-times-1660-1760-burke
+  work: The Irish Priests in the Penal Times, 1660-1760 (Burke, Waterford 1914)
+  author: burke-william-p
+  locus: Chapters I to X from file line 218 (host 206) to the appendixes at file line 26047; the introduction
+    (file lines 82-218) is Burke's of 1914
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: 'State papers on the hunting of the Catholic clergy in Ireland, 1660-1760, printed with Burke''s
+    linking text: mostly a government voice, with a priest-historian''s commentary. Held ahead of S-14
+    (Catholic Ireland rows).'
+  language: eng

@@ -1,0 +1,54 @@
+{
+ "item_id": "rc80d23324711",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Justin 46 paraphrase is accurate, but the flat claim that no writer whose work survives worked out how Jesus is God beside the Father does not match Justin's own First Apology 13, which places the Son 'in the second place' and the prophetic Spirit 'in the third'."},
+  "contextual_integrity": {"score": 2, "reason": "Justin's Word-in-every-race passage is used as it works in his own argument about those born before Christ."},
+  "interpretive_fidelity": {"score": 1, "reason": "'God's nature was not what we argued about' and 'none of us ... worked out' overstate an absence, because Justin argues to the emperor about who God is and how the Son and Spirit stand in order beside him."},
+  "answers_the_question": {"score": 1, "reason": "It gives one God the maker, the Word in every people and Jesus called God, then turns to what was argued about and says almost nothing of God's character."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Justin's view and Ignatius's practice are each named as theirs, and it says the surviving voice is that of a few urban writers."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking plainly, without disclaimers piling up."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the silent majority, but it presents the absence of any worked-out account of Father and Son as settled when a voice of the world does attempt one."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('we believed', 'our fights', 'our cities')."},
+  "conversational_quality": {"score": 1, "reason": "It is short and indirect for a deep question, and half of it is about what was not argued."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'None of us whose writing survives' and 'never made it onto the page' speak from a vantage that already knows which writings were kept, and 'no gathering of ours ever met to settle' leans on knowing that later gatherings did."},
+  "depth_score": {"score": 0, "reason": "It retreats into what was not settled where the sources do speak of God's character: Justin's unchangeable, eternal Creator who needs no blood or incense, the Father who 'desires rather the repentance than the punishment of the sinner', and the kind and merciful Father."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "How Jesus could be God when the Father is God, and God is one, none of us whose writing survives worked out.",
+   "source_words": "that we reasonably worship Him, having learned that He is the Son of the true God Himself, and holding Him in the second place, and the prophetic Spirit in the third, we will prove.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 13, anf01 lines 14385-14396; Justin, a voice of this world, sets out an order of Father, Son and Spirit and promises to prove it"
+  },
+  {
+   "answer_words": "God's nature was not what we argued about.",
+   "source_words": "worshipping as we do the Maker of this universe, and declaring, as we have been taught, that He has no need of streams of blood and libations and incense",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 13, anf01 lines 14367-14370, and 1 Apol 15 (lines 14477-14479, 'the heavenly Father desires rather the repentance than the punishment of the sinner'): Justin argues openly about what God is like, though not as an argument among the churches"
+  },
+  {
+   "answer_words": "God's nature was not what we argued about. No gathering of ours ever met to settle a question like that, and we did not put the question that way.",
+   "source_words": "For the heavenly Father desires rather the repentance than the punishment of the sinner.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 15, anf01 lines 14477-14479, and 1 Apol 28, lines 15011-15013 (God delays judgment out of 'His regard for the human race'): the visitor asked about God's character, and the sources give it, but the reply turns to what was disputed"
+  },
+  {
+   "answer_words": "none of us whose writing survives worked out",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrase speaks from a later vantage that knows which writings were kept; pahc.limit.ordinary-majority supplies the framing, but no member before 200 could know what would survive"
+  }
+ ]
+}

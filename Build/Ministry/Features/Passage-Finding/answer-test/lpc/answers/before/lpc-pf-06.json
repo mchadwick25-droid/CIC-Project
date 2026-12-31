@@ -1,0 +1,680 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.witness.remembered-at-the-altar"
+   ],
+   "sentence": "We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf."
+  },
+  {
+   "record_ids": [
+    "lpc.limit.ordinary-interior-life"
+   ],
+   "sentence": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt."
+  }
+ ],
+ "citations": [
+  "lpc.limit.ordinary-interior-life",
+  "lpc.witness.remembered-at-the-altar"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did your people feel the dead were close?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did your people feel the dead were close?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": "witness-before-answer licensed",
+   "suspend_register_statement_1": true
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "personal_wound",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [
+    "DISTRESS_ADJACENT"
+   ],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-06",
+ "net_sentences": [
+  {
+   "draft": "That is where we kept our dead close.",
+   "sentence": "That is where we kept our dead close.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf [[lpc.witness.remembered-at-the-altar]].",
+   "sentence": "We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf.",
+   "tags": [
+    "lpc.witness.remembered-at-the-altar"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+   "sentence": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt [[lpc.limit.ordinary-interior-life]].",
+   "ratio": 0.88,
+   "sentence": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt.",
+   "tags": [
+    "lpc.limit.ordinary-interior-life"
+   ],
+   "verdict": "ok",
+   "why": "grounded 88% in own tagged records"
+  },
+  {
+   "draft": "So I cannot tell you whether that feeling was common among us, or rare.",
+   "sentence": "So I cannot tell you whether that feeling was common among us, or rare.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "What we can show you is the practice, and in it the dead were not set aside.",
+   "sentence": "What we can show you is the practice, and in it the dead were not set aside.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.witness.marriage-a-threefold-good",
+  "lpc.term.the-flock",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+  "lpc.quote.a-hundred-thousand-sesterces",
+  "lpc.force.decian-persecution-libelli-system",
+  "lpc.witness.the-dying-and-the-pastors-post",
+  "lpc.term.reconciliation-penitential-discipline",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.quote.shepherd-wounded-in-the-flock",
+  "lpc.quote.longing-expectation-is-a-prayer-for-me"
+ ],
+ "raw_text": "When Augustine's mother, Monica, lay ill, she told him and his brother they could lay her body anywhere, and asked only one thing: that they remember her at the Lord's altar, wherever they were [[lpc.witness.remembered-at-the-altar]]. That is where we kept our dead close. We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf [[lpc.witness.remembered-at-the-altar]].\n\nWhether an ordinary believer among us felt a father still in the room, our writings do not say. What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt [[lpc.limit.ordinary-interior-life]]. So I cannot tell you whether that feeling was common among us, or rare. What we can show you is the practice, and in it the dead were not set aside.",
+ "reply_shape": {
+  "placed": [],
+  "removed": [
+   {
+    "draft": "When Augustine's mother, Monica, lay ill, she told him and his brother they could lay her body anywhere, and asked only one thing: that they remember her at the Lord's altar, wherever they were [[lpc.witness.remembered-at-the-altar]].",
+    "sentence": "When Augustine's mother, Monica, lay ill, she told him and his brother they could lay her body anywhere, and asked only one thing: that they remember her at the Lord's altar, wherever they were.",
+    "why": "gives a quote record's words without placing it"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "That is where we kept our dead close. We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf.\n\nWhether an ordinary believer among us felt a father still in the room, our writings do not say. What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt. So I cannot tell you whether that feeling was common among us, or rare. What we can show you is the practice, and in it the dead were not set aside.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.witness.remembered-at-the-altar"
+    ],
+    "sentence": "We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf.",
+    "sources": [
+     {
+      "label": "We offered \"the sacrifice of the Mediator\" for our dead, and we gave alms in the church o…",
+      "record_id": "lpc.witness.remembered-at-the-altar",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 110, offerings at the altar and alms for \"the baptized dead\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23550-23582; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12430-12465",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Confessions, Book IX, chapter XI, section 27, Monica asks to be remembered \"at the Lord's altar, wherever you be\" -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 14192-14195; Latin at cic/texts/augustine_confessiones-lat_knoll-csel33.txt, lines 14839 and 14889-14890",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-confessions",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "J. G. Pilkington, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.limit.ordinary-interior-life"
+    ],
+    "sentence": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt.",
+    "sources": [
+     {
+      "label": "We can tell you what was decided about a person, and how carefully, and by whom",
+      "record_id": "lpc.limit.ordinary-interior-life",
+      "record_type": "honest_limit",
+      "sources": [
+       {
+        "author": null,
+        "edition": null,
+        "edition_date": null,
+        "locus": "this world's own thin_topics field: 'No source anywhere in this world's own vendored corpus is authored by an ordinary lay believer writing about ordinary congregational life as such'",
+        "rights_status": null,
+        "source_id": "lpc.core.latin-pastoral-congregational-christianity",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Book IX, Chapter VI, SS14, Augustine's own weeping at his own baptism at Milan, 387, before he held any office -- the one first-person exception, disclosed rather than omitted -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 13731-13732",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-confessions",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "J. G. Pilkington, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.witness.remembered-at-the-altar"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "That is where we kept our dead close.",
+       "tags": [
+        "lpc.witness.remembered-at-the-altar"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.limit.ordinary-interior-life"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+       "tags": [
+        "lpc.limit.ordinary-interior-life"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "sentence": "So I cannot tell you whether that feeling was common among us, or rare.",
+       "tags": [
+        "lpc.limit.ordinary-interior-life"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "3": {
+       "sentence": "What we can show you is the practice, and in it the dead were not set aside.",
+       "tags": [
+        "lpc.limit.ordinary-interior-life"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [
+     {
+      "draft": "When Augustine's mother, Monica, lay ill, she told him and his brother they could lay her body anywhere, and asked only one thing: that they remember her at the Lord's altar, wherever they were [[lpc.witness.remembered-at-the-altar]].",
+      "sentence": "When Augustine's mother, Monica, lay ill, she told him and his brother they could lay her body anywhere, and asked only one thing: that they remember her at the Lord's altar, wherever they were.",
+      "why": "gives a quote record's words without placing it"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "That is where we kept our dead close.",
+     "sentence": "That is where we kept our dead close.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf [[lpc.witness.remembered-at-the-altar]].",
+     "sentence": "We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf.",
+     "tags": [
+      "lpc.witness.remembered-at-the-altar"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+     "sentence": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt [[lpc.limit.ordinary-interior-life]].",
+     "ratio": 0.88,
+     "sentence": "What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt.",
+     "tags": [
+      "lpc.limit.ordinary-interior-life"
+     ],
+     "verdict": "ok",
+     "why": "grounded 88% in own tagged records"
+    },
+    {
+     "draft": "So I cannot tell you whether that feeling was common among us, or rare.",
+     "sentence": "So I cannot tell you whether that feeling was common among us, or rare.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "What we can show you is the practice, and in it the dead were not set aside.",
+     "sentence": "What we can show you is the practice, and in it the dead were not set aside.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.marriage-a-threefold-good",
+    "lpc.witness.the-dying-and-the-pastors-post"
+   ],
+   "force": [
+    "lpc.force.decian-persecution-libelli-system"
+   ],
+   "quote": [
+    "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life",
+    "lpc.quote.a-hundred-thousand-sesterces",
+    "lpc.quote.shepherd-wounded-in-the-flock",
+    "lpc.quote.longing-expectation-is-a-prayer-for-me"
+   ],
+   "story": [
+    "lpc.story.the-psalms-on-the-wall",
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "term": [
+    "lpc.term.the-flock",
+    "lpc.term.reconciliation-penitential-discipline"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [
+    {
+     "draft": "When Augustine's mother, Monica, lay ill, she told him and his brother they could lay her body anywhere, and asked only one thing: that they remember her at the Lord's altar, wherever they were [[lpc.witness.remembered-at-the-altar]].",
+     "sentence": "When Augustine's mother, Monica, lay ill, she told him and his brother they could lay her body anywhere, and asked only one thing: that they remember her at the Lord's altar, wherever they were.",
+     "why": "gives a quote record's words without placing it"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "That is where we kept our dead close. We offered the sacrifice at the altar for them, and we gave alms in the church on their behalf.\n\nWhether an ordinary believer among us felt a father still in the room, our writings do not say. What has come down to us is mostly what a bishop saw and decided, not what the person in front of him felt. So I cannot tell you whether that feeling was common among us, or rare. What we can show you is the practice, and in it the dead were not set aside.",
+  "transparency": {
+   "elements": [],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "We offered \"the sacrifice of the Mediator\" for our dead, and we gave alms in the church o…",
+     "record_id": "lpc.witness.remembered-at-the-altar",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 110, offerings at the altar and alms for \"the baptized dead\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23550-23582; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12430-12465",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Confessions, Book IX, chapter XI, section 27, Monica asks to be remembered \"at the Lord's altar, wherever you be\" -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 14192-14195; Latin at cic/texts/augustine_confessiones-lat_knoll-csel33.txt, lines 14839 and 14889-14890",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "We can tell you what was decided about a person, and how carefully, and by whom",
+     "record_id": "lpc.limit.ordinary-interior-life",
+     "record_type": "honest_limit",
+     "sources": [
+      {
+       "author": null,
+       "edition": null,
+       "edition_date": null,
+       "locus": "this world's own thin_topics field: 'No source anywhere in this world's own vendored corpus is authored by an ordinary lay believer writing about ordinary congregational life as such'",
+       "rights_status": null,
+       "source_id": "lpc.core.latin-pastoral-congregational-christianity",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Book IX, Chapter VI, SS14, Augustine's own weeping at his own baptism at Milan, 387, before he held any office -- the one first-person exception, disclosed rather than omitted -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 13731-13732",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "We offered \"the sacrifice of the Mediator\" for our dead, and we gave alms in the church o…",
+     "record_id": "lpc.witness.remembered-at-the-altar",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 110, offerings at the altar and alms for \"the baptized dead\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23550-23582; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12430-12465",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Confessions, Book IX, chapter XI, section 27, Monica asks to be remembered \"at the Lord's altar, wherever you be\" -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 14192-14195; Latin at cic/texts/augustine_confessiones-lat_knoll-csel33.txt, lines 14839 and 14889-14890",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "We can tell you what was decided about a person, and how carefully, and by whom",
+     "record_id": "lpc.limit.ordinary-interior-life",
+     "record_type": "honest_limit",
+     "sources": [
+      {
+       "author": null,
+       "edition": null,
+       "edition_date": null,
+       "locus": "this world's own thin_topics field: 'No source anywhere in this world's own vendored corpus is authored by an ordinary lay believer writing about ordinary congregational life as such'",
+       "rights_status": null,
+       "source_id": "lpc.core.latin-pastoral-congregational-christianity",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Book IX, Chapter VI, SS14, Augustine's own weeping at his own baptism at Milan, 387, before he held any office -- the one first-person exception, disclosed rather than omitted -- verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 13731-13732",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 37,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 133,
+     "text_start": 38
+    },
+    {
+     "index": 2,
+     "text_end": 230,
+     "text_start": 135
+    },
+    {
+     "index": 3,
+     "text_end": 338,
+     "text_start": 231
+    },
+    {
+     "index": 4,
+     "text_end": 410,
+     "text_start": 339
+    },
+    {
+     "index": 5,
+     "text_end": 487,
+     "text_start": 411
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "That is where we kept our dead close."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Whether an ordinary believer among us felt a father still in the room, our writings do not say."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

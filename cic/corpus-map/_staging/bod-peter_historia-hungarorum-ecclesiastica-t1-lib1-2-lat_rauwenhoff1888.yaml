@@ -1,0 +1,12 @@
+source_file: bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888.txt
+assignments:
+- row_id: bod-peter_historia-hungarorum-ecclesiastica-t1-lib1-2-lat_rauwenhoff1888--historia-hungarorum-ecclesiastica
+  work: 'Petrus Bod, Historia Hungarorum ecclesiastica, Tomus I, Lib. I-II (Leiden: Brill, 1888)'
+  author: bod-peter
+  locus: 'Lib. II (file line 8082 to the end, file line 26562): the synods in Caput XI from file line 17660 (Erdőd 1545 at file line 17792, Temesvár 1549 at 17952, Erdőd 1555 at 18023, Kolozsvár 1557 at 18369, Debrecen 1567 at 19161), the confessions in Caput XII from file line 19427 (file line 19447 and 19543), and the Eger petition of 1562 at file lines 9874-9975. Add 12 to OCR (host) line numbers for this file''s own.'
+  atlas_ids:
+  - hungarian-and-transylvanian-protestantism-1650-1815
+  role: tradition
+  confidence: needs-ruling
+  note: 'A later history in Latin, written by a Reformed minister and synod notary (title page) in the 18th century, and printing the texts of the 16th-century synods and confessions; Rauwenhoff''s preface and contents are editorial matter. Its account of the 16th century falls within this entry''s window as a source written in it; a ruling is needed on whether it counts as tradition for this entry. Held also ahead of S-04.'
+  language: lat

@@ -1,0 +1,14 @@
+source_file: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930.txt
+assignments:
+- row_id: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t2-fra_jamet1930--ecrits-spirituels-t2
+  work: Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. II (1930)
+  author: marie-de-l-incarnation-quebec
+  locus: the spiritual writings of Quebec from file line 5869; the Relation of 1654 from 5983
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: tradition
+  confidence: provisional
+  note: The Ursuline founder's Relation of 1654, written at Quebec, in Jamet's critical edition of 1930,
+    with the retreats of 1634 and 1636 from Tours before it. Written after the entry's window (1610-1650)
+    about her life in it, as the 1681 Lettres are. OCR good.
+  language: fra

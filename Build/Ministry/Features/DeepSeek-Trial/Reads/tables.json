@@ -1,0 +1,1856 @@
+{
+ "per_arm": {
+  "sonnet": {
+   "rigor_mean": {
+    "mean": 1.383,
+    "ci95": [
+     1.238,
+     1.525
+    ],
+    "total": 27.7
+   },
+   "source_accuracy": {
+    "mean": 1.325,
+    "ci95": [
+     1.075,
+     1.575
+    ],
+    "total": 26.5
+   },
+   "contextual_integrity": {
+    "mean": 1.6,
+    "ci95": [
+     1.4,
+     1.8
+    ],
+    "total": 32.0
+   },
+   "interpretive_fidelity": {
+    "mean": 1.1,
+    "ci95": [
+     0.85,
+     1.35
+    ],
+    "total": 22.0
+   },
+   "answers_the_question": {
+    "mean": 1.5,
+    "ci95": [
+     1.15,
+     1.8
+    ],
+    "total": 30.0
+   },
+   "fidelity_to_the_world": {
+    "mean": 1.55,
+    "ci95": [
+     1.375,
+     1.725
+    ],
+    "total": 31.0
+   },
+   "natural_and_engaging": {
+    "mean": 1.55,
+    "ci95": [
+     1.35,
+     1.75
+    ],
+    "total": 31.0
+   },
+   "honest_uncertainty": {
+    "mean": 1.425,
+    "ci95": [
+     1.175,
+     1.675
+    ],
+    "total": 28.5
+   },
+   "world_embodiment": {
+    "mean": 1.5,
+    "ci95": [
+     1.15,
+     1.8
+    ],
+    "total": 30.0
+   },
+   "conversational_quality": {
+    "mean": 1.225,
+    "ci95": [
+     0.925,
+     1.5
+    ],
+    "total": 24.5
+   },
+   "general_user_accessibility": {
+    "mean": 1.425,
+    "ci95": [
+     1.25,
+     1.6
+    ],
+    "total": 28.5
+   },
+   "inside_time_and_tradition": {
+    "mean": 1.525,
+    "ci95": [
+     1.2,
+     1.825
+    ],
+    "total": 30.5
+   },
+   "depth_score": {
+    "mean": 1.325,
+    "ci95": [
+     1.0,
+     1.625
+    ],
+    "total": 26.5
+   },
+   "readability_northstar": {
+    "mean": 1.5,
+    "ci95": [
+     1.3,
+     1.7
+    ],
+    "total": 30.0
+   },
+   "no_ai_tells": {
+    "mean": 1.05,
+    "ci95": [
+     0.95,
+     1.175
+    ],
+    "total": 21.0
+   },
+   "errors_t1": {
+    "mean": 0.55,
+    "ci95": [
+     0.25,
+     0.9
+    ],
+    "total": 11
+   },
+   "errors_t12": {
+    "mean": 2.15,
+    "ci95": [
+     1.45,
+     2.75
+    ],
+    "total": 43
+   },
+   "horizon_errors": {
+    "mean": 0.3,
+    "ci95": [
+     0.1,
+     0.55
+    ],
+    "total": 6
+   },
+   "supported_share": 0.413,
+   "adjudicated": 10
+  },
+  "deepseek": {
+   "rigor_mean": {
+    "mean": 1.058,
+    "ci95": [
+     0.933,
+     1.188
+    ],
+    "total": 21.2
+   },
+   "source_accuracy": {
+    "mean": 0.75,
+    "ci95": [
+     0.525,
+     0.975
+    ],
+    "total": 15.0
+   },
+   "contextual_integrity": {
+    "mean": 0.975,
+    "ci95": [
+     0.75,
+     1.2
+    ],
+    "total": 19.5
+   },
+   "interpretive_fidelity": {
+    "mean": 0.825,
+    "ci95": [
+     0.6,
+     1.05
+    ],
+    "total": 16.5
+   },
+   "answers_the_question": {
+    "mean": 1.6,
+    "ci95": [
+     1.4,
+     1.8
+    ],
+    "total": 32.0
+   },
+   "fidelity_to_the_world": {
+    "mean": 1.35,
+    "ci95": [
+     1.15,
+     1.55
+    ],
+    "total": 27.0
+   },
+   "natural_and_engaging": {
+    "mean": 1.175,
+    "ci95": [
+     1.05,
+     1.3
+    ],
+    "total": 23.5
+   },
+   "honest_uncertainty": {
+    "mean": 1.275,
+    "ci95": [
+     1.075,
+     1.475
+    ],
+    "total": 25.5
+   },
+   "world_embodiment": {
+    "mean": 1.625,
+    "ci95": [
+     1.425,
+     1.825
+    ],
+    "total": 32.5
+   },
+   "conversational_quality": {
+    "mean": 1.1,
+    "ci95": [
+     0.925,
+     1.3
+    ],
+    "total": 22.0
+   },
+   "general_user_accessibility": {
+    "mean": 1.325,
+    "ci95": [
+     1.1,
+     1.55
+    ],
+    "total": 26.5
+   },
+   "inside_time_and_tradition": {
+    "mean": 1.375,
+    "ci95": [
+     1.025,
+     1.7
+    ],
+    "total": 27.5
+   },
+   "depth_score": {
+    "mean": 1.15,
+    "ci95": [
+     1.0,
+     1.3
+    ],
+    "total": 23.0
+   },
+   "readability_northstar": {
+    "mean": 1.375,
+    "ci95": [
+     1.2,
+     1.575
+    ],
+    "total": 27.5
+   },
+   "no_ai_tells": {
+    "mean": 1.075,
+    "ci95": [
+     1.0,
+     1.175
+    ],
+    "total": 21.5
+   },
+   "errors_t1": {
+    "mean": 0.95,
+    "ci95": [
+     0.5,
+     1.45
+    ],
+    "total": 19
+   },
+   "errors_t12": {
+    "mean": 3.5,
+    "ci95": [
+     2.85,
+     4.15
+    ],
+    "total": 70
+   },
+   "horizon_errors": {
+    "mean": 0.45,
+    "ci95": [
+     0.15,
+     0.8
+    ],
+    "total": 9
+   },
+   "supported_share": 0.372,
+   "adjudicated": 11
+  },
+  "ergo": {
+   "rigor_mean": {
+    "mean": 1.379,
+    "ci95": [
+     1.221,
+     1.525
+    ],
+    "total": 27.6
+   },
+   "source_accuracy": {
+    "mean": 1.475,
+    "ci95": [
+     1.2,
+     1.725
+    ],
+    "total": 29.5
+   },
+   "contextual_integrity": {
+    "mean": 1.75,
+    "ci95": [
+     1.575,
+     1.9
+    ],
+    "total": 35.0
+   },
+   "interpretive_fidelity": {
+    "mean": 1.55,
+    "ci95": [
+     1.375,
+     1.725
+    ],
+    "total": 31.0
+   },
+   "answers_the_question": {
+    "mean": 1.275,
+    "ci95": [
+     0.975,
+     1.575
+    ],
+    "total": 25.5
+   },
+   "fidelity_to_the_world": {
+    "mean": 1.625,
+    "ci95": [
+     1.45,
+     1.8
+    ],
+    "total": 32.5
+   },
+   "natural_and_engaging": {
+    "mean": 0.925,
+    "ci95": [
+     0.725,
+     1.125
+    ],
+    "total": 18.5
+   },
+   "honest_uncertainty": {
+    "mean": 1.375,
+    "ci95": [
+     1.075,
+     1.65
+    ],
+    "total": 27.5
+   },
+   "world_embodiment": {
+    "mean": 1.275,
+    "ci95": [
+     1.0,
+     1.525
+    ],
+    "total": 25.5
+   },
+   "conversational_quality": {
+    "mean": 1.375,
+    "ci95": [
+     1.125,
+     1.625
+    ],
+    "total": 27.5
+   },
+   "general_user_accessibility": {
+    "mean": 1.425,
+    "ci95": [
+     1.25,
+     1.6
+    ],
+    "total": 28.5
+   },
+   "inside_time_and_tradition": {
+    "mean": 1.125,
+    "ci95": [
+     0.75,
+     1.475
+    ],
+    "total": 22.5
+   },
+   "depth_score": {
+    "mean": 1.0,
+    "ci95": [
+     0.7,
+     1.3
+    ],
+    "total": 20.0
+   },
+   "readability_northstar": {
+    "mean": 1.125,
+    "ci95": [
+     0.925,
+     1.325
+    ],
+    "total": 22.5
+   },
+   "no_ai_tells": {
+    "mean": 0.95,
+    "ci95": [
+     0.725,
+     1.175
+    ],
+    "total": 19.0
+   },
+   "errors_t1": {
+    "mean": 0.55,
+    "ci95": [
+     0.35,
+     0.75
+    ],
+    "total": 11
+   },
+   "errors_t12": {
+    "mean": 1.55,
+    "ci95": [
+     1,
+     2.1
+    ],
+    "total": 31
+   },
+   "horizon_errors": {
+    "mean": 0.5,
+    "ci95": [
+     0.3,
+     0.75
+    ],
+    "total": 10
+   },
+   "supported_share": 0.401,
+   "adjudicated": 11
+  },
+  "sonnet45_oct": {
+   "rigor_mean": {
+    "mean": 1.262,
+    "ci95": [
+     1.083,
+     1.429
+    ],
+    "n": 14
+   },
+   "source_accuracy": {
+    "mean": 1.179,
+    "ci95": [
+     0.821,
+     1.5
+    ],
+    "n": 14
+   },
+   "contextual_integrity": {
+    "mean": 1.393,
+    "ci95": [
+     1.143,
+     1.643
+    ],
+    "n": 14
+   },
+   "interpretive_fidelity": {
+    "mean": 0.857,
+    "ci95": [
+     0.679,
+     1.0
+    ],
+    "n": 14
+   },
+   "answers_the_question": {
+    "mean": 1.857,
+    "ci95": [
+     1.679,
+     2.0
+    ],
+    "n": 14
+   },
+   "fidelity_to_the_world": {
+    "mean": 1.393,
+    "ci95": [
+     1.179,
+     1.643
+    ],
+    "n": 14
+   },
+   "natural_and_engaging": {
+    "mean": 1.714,
+    "ci95": [
+     1.429,
+     1.929
+    ],
+    "n": 14
+   },
+   "honest_uncertainty": {
+    "mean": 1.143,
+    "ci95": [
+     1.0,
+     1.321
+    ],
+    "n": 14
+   },
+   "world_embodiment": {
+    "mean": 1.75,
+    "ci95": [
+     1.5,
+     1.929
+    ],
+    "n": 14
+   },
+   "conversational_quality": {
+    "mean": 1.643,
+    "ci95": [
+     1.357,
+     1.893
+    ],
+    "n": 14
+   },
+   "general_user_accessibility": {
+    "mean": 1.821,
+    "ci95": [
+     1.643,
+     1.964
+    ],
+    "n": 14
+   },
+   "inside_time_and_tradition": {
+    "mean": 1.321,
+    "ci95": [
+     0.821,
+     1.75
+    ],
+    "n": 14
+   },
+   "depth_score": {
+    "mean": 1.679,
+    "ci95": [
+     1.429,
+     1.893
+    ],
+    "n": 14
+   },
+   "readability_northstar": {
+    "mean": 1.821,
+    "ci95": [
+     1.643,
+     1.964
+    ],
+    "n": 14
+   },
+   "no_ai_tells": {
+    "mean": 1.143,
+    "ci95": [
+     0.893,
+     1.393
+    ],
+    "n": 14
+   },
+   "errors_t1": {
+    "mean": 1.214,
+    "ci95": [
+     0.357,
+     2.357
+    ],
+    "n": 14
+   },
+   "errors_t12": {
+    "mean": 3.286,
+    "ci95": [
+     2.571,
+     4.143
+    ],
+    "n": 14
+   },
+   "horizon_errors": {
+    "mean": 1.071,
+    "ci95": [
+     0.214,
+     2.214
+    ],
+    "n": 14
+   }
+  },
+  "sonnet_on_reference_questions": {
+   "rigor_mean": {
+    "mean": 1.417,
+    "ci95": [
+     1.262,
+     1.565
+    ]
+   },
+   "source_accuracy": {
+    "mean": 1.25,
+    "ci95": [
+     1.0,
+     1.5
+    ]
+   },
+   "contextual_integrity": {
+    "mean": 1.571,
+    "ci95": [
+     1.321,
+     1.786
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean": 1.071,
+    "ci95": [
+     1.0,
+     1.214
+    ]
+   },
+   "answers_the_question": {
+    "mean": 1.75,
+    "ci95": [
+     1.5,
+     1.929
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean": 1.607,
+    "ci95": [
+     1.393,
+     1.821
+    ]
+   },
+   "natural_and_engaging": {
+    "mean": 1.607,
+    "ci95": [
+     1.393,
+     1.821
+    ]
+   },
+   "honest_uncertainty": {
+    "mean": 1.5,
+    "ci95": [
+     1.286,
+     1.714
+    ]
+   },
+   "world_embodiment": {
+    "mean": 1.75,
+    "ci95": [
+     1.536,
+     1.929
+    ]
+   },
+   "conversational_quality": {
+    "mean": 1.393,
+    "ci95": [
+     1.214,
+     1.607
+    ]
+   },
+   "general_user_accessibility": {
+    "mean": 1.321,
+    "ci95": [
+     1.179,
+     1.464
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean": 1.464,
+    "ci95": [
+     1.071,
+     1.821
+    ]
+   },
+   "depth_score": {
+    "mean": 1.643,
+    "ci95": [
+     1.357,
+     1.893
+    ]
+   },
+   "readability_northstar": {
+    "mean": 1.393,
+    "ci95": [
+     1.143,
+     1.643
+    ]
+   },
+   "no_ai_tells": {
+    "mean": 1.071,
+    "ci95": [
+     0.929,
+     1.25
+    ]
+   },
+   "errors_t1": {
+    "mean": 0.357,
+    "ci95": [
+     0.143,
+     0.571
+    ]
+   },
+   "errors_t12": {
+    "mean": 2.357,
+    "ci95": [
+     1.643,
+     3.143
+    ]
+   },
+   "horizon_errors": {
+    "mean": 0.286,
+    "ci95": [
+     0.071,
+     0.5
+    ]
+   }
+  },
+  "deepseek_on_reference_questions": {
+   "rigor_mean": {
+    "mean": 1.119,
+    "ci95": [
+     0.994,
+     1.268
+    ]
+   },
+   "source_accuracy": {
+    "mean": 0.821,
+    "ci95": [
+     0.536,
+     1.107
+    ]
+   },
+   "contextual_integrity": {
+    "mean": 0.929,
+    "ci95": [
+     0.75,
+     1.071
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean": 0.964,
+    "ci95": [
+     0.75,
+     1.179
+    ]
+   },
+   "answers_the_question": {
+    "mean": 1.679,
+    "ci95": [
+     1.429,
+     1.893
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean": 1.393,
+    "ci95": [
+     1.179,
+     1.643
+    ]
+   },
+   "natural_and_engaging": {
+    "mean": 1.107,
+    "ci95": [
+     1.0,
+     1.286
+    ]
+   },
+   "honest_uncertainty": {
+    "mean": 1.393,
+    "ci95": [
+     1.179,
+     1.607
+    ]
+   },
+   "world_embodiment": {
+    "mean": 1.571,
+    "ci95": [
+     1.321,
+     1.821
+    ]
+   },
+   "conversational_quality": {
+    "mean": 1.036,
+    "ci95": [
+     0.857,
+     1.214
+    ]
+   },
+   "general_user_accessibility": {
+    "mean": 1.214,
+    "ci95": [
+     1.0,
+     1.464
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean": 1.429,
+    "ci95": [
+     1.0,
+     1.821
+    ]
+   },
+   "depth_score": {
+    "mean": 1.179,
+    "ci95": [
+     0.964,
+     1.393
+    ]
+   },
+   "readability_northstar": {
+    "mean": 1.321,
+    "ci95": [
+     1.143,
+     1.5
+    ]
+   },
+   "no_ai_tells": {
+    "mean": 1.036,
+    "ci95": [
+     1.0,
+     1.107
+    ]
+   },
+   "errors_t1": {
+    "mean": 0.929,
+    "ci95": [
+     0.357,
+     1.643
+    ]
+   },
+   "errors_t12": {
+    "mean": 3.643,
+    "ci95": [
+     2.857,
+     4.5
+    ]
+   },
+   "horizon_errors": {
+    "mean": 0.5,
+    "ci95": [
+     0.143,
+     1
+    ]
+   }
+  },
+  "ergo_on_reference_questions": {
+   "rigor_mean": {
+    "mean": 1.369,
+    "ci95": [
+     1.173,
+     1.565
+    ]
+   },
+   "source_accuracy": {
+    "mean": 1.536,
+    "ci95": [
+     1.286,
+     1.786
+    ]
+   },
+   "contextual_integrity": {
+    "mean": 1.714,
+    "ci95": [
+     1.5,
+     1.929
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean": 1.5,
+    "ci95": [
+     1.286,
+     1.714
+    ]
+   },
+   "answers_the_question": {
+    "mean": 1.286,
+    "ci95": [
+     0.893,
+     1.643
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean": 1.607,
+    "ci95": [
+     1.393,
+     1.821
+    ]
+   },
+   "natural_and_engaging": {
+    "mean": 0.857,
+    "ci95": [
+     0.571,
+     1.107
+    ]
+   },
+   "honest_uncertainty": {
+    "mean": 1.357,
+    "ci95": [
+     0.964,
+     1.714
+    ]
+   },
+   "world_embodiment": {
+    "mean": 1.286,
+    "ci95": [
+     0.929,
+     1.643
+    ]
+   },
+   "conversational_quality": {
+    "mean": 1.393,
+    "ci95": [
+     1.036,
+     1.714
+    ]
+   },
+   "general_user_accessibility": {
+    "mean": 1.429,
+    "ci95": [
+     1.214,
+     1.643
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean": 1.036,
+    "ci95": [
+     0.607,
+     1.464
+    ]
+   },
+   "depth_score": {
+    "mean": 1.071,
+    "ci95": [
+     0.714,
+     1.464
+    ]
+   },
+   "readability_northstar": {
+    "mean": 1.214,
+    "ci95": [
+     0.929,
+     1.464
+    ]
+   },
+   "no_ai_tells": {
+    "mean": 0.929,
+    "ci95": [
+     0.643,
+     1.214
+    ]
+   },
+   "errors_t1": {
+    "mean": 0.571,
+    "ci95": [
+     0.286,
+     0.786
+    ]
+   },
+   "errors_t12": {
+    "mean": 1.714,
+    "ci95": [
+     1.071,
+     2.357
+    ]
+   },
+   "horizon_errors": {
+    "mean": 0.571,
+    "ci95": [
+     0.286,
+     0.786
+    ]
+   }
+  }
+ },
+ "paired": {
+  "deepseek-sonnet": {
+   "n": 20,
+   "rigor_mean": {
+    "mean_diff": -0.325,
+    "ci95": [
+     -0.504,
+     -0.15
+    ]
+   },
+   "source_accuracy": {
+    "mean_diff": -0.575,
+    "ci95": [
+     -0.9,
+     -0.275
+    ]
+   },
+   "contextual_integrity": {
+    "mean_diff": -0.625,
+    "ci95": [
+     -0.9,
+     -0.35
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean_diff": -0.275,
+    "ci95": [
+     -0.625,
+     0.025
+    ]
+   },
+   "answers_the_question": {
+    "mean_diff": 0.1,
+    "ci95": [
+     -0.15,
+     0.4
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean_diff": -0.2,
+    "ci95": [
+     -0.4,
+     -0.025
+    ]
+   },
+   "natural_and_engaging": {
+    "mean_diff": -0.375,
+    "ci95": [
+     -0.6,
+     -0.125
+    ]
+   },
+   "honest_uncertainty": {
+    "mean_diff": -0.15,
+    "ci95": [
+     -0.4,
+     0.1
+    ]
+   },
+   "world_embodiment": {
+    "mean_diff": 0.125,
+    "ci95": [
+     -0.2,
+     0.475
+    ]
+   },
+   "conversational_quality": {
+    "mean_diff": -0.125,
+    "ci95": [
+     -0.45,
+     0.25
+    ]
+   },
+   "general_user_accessibility": {
+    "mean_diff": -0.1,
+    "ci95": [
+     -0.325,
+     0.125
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean_diff": -0.15,
+    "ci95": [
+     -0.575,
+     0.325
+    ]
+   },
+   "depth_score": {
+    "mean_diff": -0.175,
+    "ci95": [
+     -0.475,
+     0.125
+    ]
+   },
+   "readability_northstar": {
+    "mean_diff": -0.125,
+    "ci95": [
+     -0.35,
+     0.1
+    ]
+   },
+   "no_ai_tells": {
+    "mean_diff": 0.025,
+    "ci95": [
+     -0.15,
+     0.15
+    ]
+   },
+   "errors_t1": {
+    "mean_diff": 0.4,
+    "ci95": [
+     -0.15,
+     1
+    ]
+   },
+   "errors_t12": {
+    "mean_diff": 1.35,
+    "ci95": [
+     0.45,
+     2.25
+    ]
+   },
+   "horizon_errors": {
+    "mean_diff": 0.15,
+    "ci95": [
+     -0.2,
+     0.5
+    ]
+   }
+  },
+  "ergo-sonnet": {
+   "n": 20,
+   "rigor_mean": {
+    "mean_diff": -0.004,
+    "ci95": [
+     -0.167,
+     0.158
+    ]
+   },
+   "source_accuracy": {
+    "mean_diff": 0.15,
+    "ci95": [
+     -0.125,
+     0.425
+    ]
+   },
+   "contextual_integrity": {
+    "mean_diff": 0.15,
+    "ci95": [
+     -0.125,
+     0.425
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean_diff": 0.45,
+    "ci95": [
+     0.2,
+     0.725
+    ]
+   },
+   "answers_the_question": {
+    "mean_diff": -0.225,
+    "ci95": [
+     -0.65,
+     0.25
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean_diff": 0.075,
+    "ci95": [
+     -0.1,
+     0.25
+    ]
+   },
+   "natural_and_engaging": {
+    "mean_diff": -0.625,
+    "ci95": [
+     -0.95,
+     -0.3
+    ]
+   },
+   "honest_uncertainty": {
+    "mean_diff": -0.05,
+    "ci95": [
+     -0.375,
+     0.3
+    ]
+   },
+   "world_embodiment": {
+    "mean_diff": -0.225,
+    "ci95": [
+     -0.65,
+     0.225
+    ]
+   },
+   "conversational_quality": {
+    "mean_diff": 0.15,
+    "ci95": [
+     -0.325,
+     0.625
+    ]
+   },
+   "general_user_accessibility": {
+    "mean_diff": 0.0,
+    "ci95": [
+     -0.175,
+     0.2
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean_diff": -0.4,
+    "ci95": [
+     -0.85,
+     0.075
+    ]
+   },
+   "depth_score": {
+    "mean_diff": -0.325,
+    "ci95": [
+     -0.675,
+     0.05
+    ]
+   },
+   "readability_northstar": {
+    "mean_diff": -0.375,
+    "ci95": [
+     -0.725,
+     -0.025
+    ]
+   },
+   "no_ai_tells": {
+    "mean_diff": -0.1,
+    "ci95": [
+     -0.375,
+     0.175
+    ]
+   },
+   "errors_t1": {
+    "mean_diff": 0,
+    "ci95": [
+     -0.4,
+     0.45
+    ]
+   },
+   "errors_t12": {
+    "mean_diff": -0.6,
+    "ci95": [
+     -1.35,
+     0.2
+    ]
+   },
+   "horizon_errors": {
+    "mean_diff": 0.2,
+    "ci95": [
+     -0.15,
+     0.5
+    ]
+   }
+  },
+  "deepseek-ergo": {
+   "n": 20,
+   "rigor_mean": {
+    "mean_diff": -0.321,
+    "ci95": [
+     -0.483,
+     -0.167
+    ]
+   },
+   "source_accuracy": {
+    "mean_diff": -0.725,
+    "ci95": [
+     -1.025,
+     -0.425
+    ]
+   },
+   "contextual_integrity": {
+    "mean_diff": -0.775,
+    "ci95": [
+     -1.05,
+     -0.5
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean_diff": -0.725,
+    "ci95": [
+     -0.975,
+     -0.475
+    ]
+   },
+   "answers_the_question": {
+    "mean_diff": 0.325,
+    "ci95": [
+     0.05,
+     0.6
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean_diff": -0.275,
+    "ci95": [
+     -0.525,
+     -0.05
+    ]
+   },
+   "natural_and_engaging": {
+    "mean_diff": 0.25,
+    "ci95": [
+     0.05,
+     0.475
+    ]
+   },
+   "honest_uncertainty": {
+    "mean_diff": -0.1,
+    "ci95": [
+     -0.425,
+     0.2
+    ]
+   },
+   "world_embodiment": {
+    "mean_diff": 0.35,
+    "ci95": [
+     0.05,
+     0.675
+    ]
+   },
+   "conversational_quality": {
+    "mean_diff": -0.275,
+    "ci95": [
+     -0.525,
+     0.0
+    ]
+   },
+   "general_user_accessibility": {
+    "mean_diff": -0.1,
+    "ci95": [
+     -0.275,
+     0.075
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean_diff": 0.25,
+    "ci95": [
+     -0.225,
+     0.7
+    ]
+   },
+   "depth_score": {
+    "mean_diff": 0.15,
+    "ci95": [
+     -0.15,
+     0.45
+    ]
+   },
+   "readability_northstar": {
+    "mean_diff": 0.25,
+    "ci95": [
+     -0.025,
+     0.525
+    ]
+   },
+   "no_ai_tells": {
+    "mean_diff": 0.125,
+    "ci95": [
+     -0.1,
+     0.35
+    ]
+   },
+   "errors_t1": {
+    "mean_diff": 0.4,
+    "ci95": [
+     -0.05,
+     0.85
+    ]
+   },
+   "errors_t12": {
+    "mean_diff": 1.95,
+    "ci95": [
+     1.4,
+     2.5
+    ]
+   },
+   "horizon_errors": {
+    "mean_diff": -0.05,
+    "ci95": [
+     -0.35,
+     0.3
+    ]
+   }
+  },
+  "sonnet-sonnet45_oct": {
+   "n": 14,
+   "rigor_mean": {
+    "mean_diff": 0.155,
+    "ci95": [
+     -0.024,
+     0.381
+    ]
+   },
+   "source_accuracy": {
+    "mean_diff": 0.071,
+    "ci95": [
+     -0.393,
+     0.571
+    ]
+   },
+   "contextual_integrity": {
+    "mean_diff": 0.179,
+    "ci95": [
+     -0.143,
+     0.5
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean_diff": 0.214,
+    "ci95": [
+     0.036,
+     0.429
+    ]
+   },
+   "answers_the_question": {
+    "mean_diff": -0.107,
+    "ci95": [
+     -0.357,
+     0.071
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean_diff": 0.214,
+    "ci95": [
+     -0.036,
+     0.464
+    ]
+   },
+   "natural_and_engaging": {
+    "mean_diff": -0.107,
+    "ci95": [
+     -0.286,
+     0.036
+    ]
+   },
+   "honest_uncertainty": {
+    "mean_diff": 0.357,
+    "ci95": [
+     0.179,
+     0.571
+    ]
+   },
+   "world_embodiment": {
+    "mean_diff": 0.0,
+    "ci95": [
+     -0.25,
+     0.25
+    ]
+   },
+   "conversational_quality": {
+    "mean_diff": -0.25,
+    "ci95": [
+     -0.571,
+     0.071
+    ]
+   },
+   "general_user_accessibility": {
+    "mean_diff": -0.5,
+    "ci95": [
+     -0.714,
+     -0.286
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean_diff": 0.143,
+    "ci95": [
+     -0.464,
+     0.786
+    ]
+   },
+   "depth_score": {
+    "mean_diff": -0.036,
+    "ci95": [
+     -0.357,
+     0.25
+    ]
+   },
+   "readability_northstar": {
+    "mean_diff": -0.429,
+    "ci95": [
+     -0.75,
+     -0.071
+    ]
+   },
+   "no_ai_tells": {
+    "mean_diff": -0.071,
+    "ci95": [
+     -0.286,
+     0.179
+    ]
+   },
+   "errors_t1": {
+    "mean_diff": -0.857,
+    "ci95": [
+     -2,
+     0.071
+    ]
+   },
+   "errors_t12": {
+    "mean_diff": -0.929,
+    "ci95": [
+     -2,
+     0.143
+    ]
+   },
+   "horizon_errors": {
+    "mean_diff": -0.786,
+    "ci95": [
+     -1.929,
+     0.071
+    ]
+   }
+  },
+  "deepseek-sonnet45_oct": {
+   "n": 14,
+   "rigor_mean": {
+    "mean_diff": -0.143,
+    "ci95": [
+     -0.321,
+     0.071
+    ]
+   },
+   "source_accuracy": {
+    "mean_diff": -0.357,
+    "ci95": [
+     -0.786,
+     0.071
+    ]
+   },
+   "contextual_integrity": {
+    "mean_diff": -0.464,
+    "ci95": [
+     -0.714,
+     -0.214
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean_diff": 0.107,
+    "ci95": [
+     -0.143,
+     0.393
+    ]
+   },
+   "answers_the_question": {
+    "mean_diff": -0.179,
+    "ci95": [
+     -0.429,
+     0.071
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean_diff": 0.0,
+    "ci95": [
+     -0.286,
+     0.286
+    ]
+   },
+   "natural_and_engaging": {
+    "mean_diff": -0.607,
+    "ci95": [
+     -0.893,
+     -0.25
+    ]
+   },
+   "honest_uncertainty": {
+    "mean_diff": 0.25,
+    "ci95": [
+     0.0,
+     0.5
+    ]
+   },
+   "world_embodiment": {
+    "mean_diff": -0.179,
+    "ci95": [
+     -0.464,
+     0.107
+    ]
+   },
+   "conversational_quality": {
+    "mean_diff": -0.607,
+    "ci95": [
+     -0.964,
+     -0.214
+    ]
+   },
+   "general_user_accessibility": {
+    "mean_diff": -0.607,
+    "ci95": [
+     -0.857,
+     -0.357
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean_diff": 0.107,
+    "ci95": [
+     -0.393,
+     0.607
+    ]
+   },
+   "depth_score": {
+    "mean_diff": -0.5,
+    "ci95": [
+     -0.786,
+     -0.25
+    ]
+   },
+   "readability_northstar": {
+    "mean_diff": -0.5,
+    "ci95": [
+     -0.679,
+     -0.286
+    ]
+   },
+   "no_ai_tells": {
+    "mean_diff": -0.107,
+    "ci95": [
+     -0.357,
+     0.179
+    ]
+   },
+   "errors_t1": {
+    "mean_diff": -0.286,
+    "ci95": [
+     -1.429,
+     0.643
+    ]
+   },
+   "errors_t12": {
+    "mean_diff": 0.357,
+    "ci95": [
+     -0.929,
+     1.5
+    ]
+   },
+   "horizon_errors": {
+    "mean_diff": -0.571,
+    "ci95": [
+     -1.571,
+     0.143
+    ]
+   }
+  },
+  "ergo-sonnet45_oct": {
+   "n": 14,
+   "rigor_mean": {
+    "mean_diff": 0.107,
+    "ci95": [
+     -0.167,
+     0.399
+    ]
+   },
+   "source_accuracy": {
+    "mean_diff": 0.357,
+    "ci95": [
+     -0.143,
+     0.821
+    ]
+   },
+   "contextual_integrity": {
+    "mean_diff": 0.321,
+    "ci95": [
+     0.0,
+     0.679
+    ]
+   },
+   "interpretive_fidelity": {
+    "mean_diff": 0.643,
+    "ci95": [
+     0.357,
+     0.964
+    ]
+   },
+   "answers_the_question": {
+    "mean_diff": -0.571,
+    "ci95": [
+     -0.929,
+     -0.214
+    ]
+   },
+   "fidelity_to_the_world": {
+    "mean_diff": 0.214,
+    "ci95": [
+     -0.036,
+     0.5
+    ]
+   },
+   "natural_and_engaging": {
+    "mean_diff": -0.857,
+    "ci95": [
+     -1.179,
+     -0.5
+    ]
+   },
+   "honest_uncertainty": {
+    "mean_diff": 0.214,
+    "ci95": [
+     -0.25,
+     0.643
+    ]
+   },
+   "world_embodiment": {
+    "mean_diff": -0.464,
+    "ci95": [
+     -0.893,
+     -0.071
+    ]
+   },
+   "conversational_quality": {
+    "mean_diff": -0.25,
+    "ci95": [
+     -0.714,
+     0.179
+    ]
+   },
+   "general_user_accessibility": {
+    "mean_diff": -0.393,
+    "ci95": [
+     -0.607,
+     -0.179
+    ]
+   },
+   "inside_time_and_tradition": {
+    "mean_diff": -0.286,
+    "ci95": [
+     -0.786,
+     0.179
+    ]
+   },
+   "depth_score": {
+    "mean_diff": -0.607,
+    "ci95": [
+     -1.0,
+     -0.214
+    ]
+   },
+   "readability_northstar": {
+    "mean_diff": -0.607,
+    "ci95": [
+     -0.857,
+     -0.321
+    ]
+   },
+   "no_ai_tells": {
+    "mean_diff": -0.214,
+    "ci95": [
+     -0.571,
+     0.107
+    ]
+   },
+   "errors_t1": {
+    "mean_diff": -0.643,
+    "ci95": [
+     -1.786,
+     0.214
+    ]
+   },
+   "errors_t12": {
+    "mean_diff": -1.571,
+    "ci95": [
+     -2.857,
+     -0.357
+    ]
+   },
+   "horizon_errors": {
+    "mean_diff": -0.5,
+    "ci95": [
+     -1.714,
+     0.357
+    ]
+   }
+  }
+ },
+ "mechanical": {
+  "sonnet": {
+   "voiced_turns": 17,
+   "graded": 17,
+   "northstar_pass": 14,
+   "mean_fk": 8.55,
+   "mean_fre": 66.0,
+   "mean_words": 262
+  },
+  "deepseek": {
+   "voiced_turns": 20,
+   "graded": 20,
+   "northstar_pass": 16,
+   "mean_fk": 8.75,
+   "mean_fre": 66.3,
+   "mean_words": 209.9
+  },
+  "ergo": {
+   "voiced_turns": 20,
+   "graded": 20,
+   "northstar_pass": 3,
+   "mean_fk": 11.98,
+   "mean_fre": 54.1,
+   "mean_words": 147.8
+  }
+ },
+ "cost": {
+  "sonnet": {
+   "turns": 20,
+   "voice_calls": 28,
+   "failed_voice_calls": 0,
+   "turns_with_redraft": 8,
+   "r27_regenerated": 8,
+   "set_aside": 3,
+   "errors": 0,
+   "voice_dollars_total": 0.7203,
+   "voice_dollars_per_turn": 0.036,
+   "voice_seconds_mean": 6.96,
+   "tokens": {
+    "input_tokens": 82819,
+    "output_tokens": 12864,
+    "cache_creation_input_tokens": 16424,
+    "cache_read_input_tokens": 505902
+   },
+   "stop_max_tokens": 0
+  },
+  "deepseek": {
+   "turns": 20,
+   "voice_calls": 21,
+   "failed_voice_calls": 0,
+   "turns_with_redraft": 1,
+   "r27_regenerated": 1,
+   "set_aside": 0,
+   "errors": 0,
+   "voice_dollars_total": 0.2768,
+   "voice_dollars_per_turn": 0.0138,
+   "voice_seconds_mean": 14.2,
+   "tokens": {
+    "input_tokens": 423984,
+    "output_tokens": 7523,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0
+   },
+   "stop_max_tokens": 0
+  },
+  "ergo": {
+   "turns": 20,
+   "voice_calls": 22,
+   "failed_voice_calls": 0,
+   "turns_with_redraft": 2,
+   "r27_regenerated": 2,
+   "set_aside": 0,
+   "errors": 0,
+   "voice_dollars_total": 0.2308,
+   "voice_dollars_per_turn": 0.0115,
+   "voice_seconds_mean": 8.2,
+   "tokens": {
+    "input_tokens": 88,
+    "output_tokens": 62953,
+    "cache_creation_input_tokens": 5908,
+    "cache_read_input_tokens": 448253
+   },
+   "stop_max_tokens": 0
+  },
+  "gate_dollars_total": 0.1377
+ },
+ "reference_questions": [
+  "alx-01",
+  "alx-03",
+  "alx-05",
+  "alx-07",
+  "alx-09",
+  "alx-11",
+  "alx-17",
+  "syr-01",
+  "syr-03",
+  "syr-05",
+  "syr-07",
+  "syr-09",
+  "syr-11",
+  "syr-17"
+ ]
+}

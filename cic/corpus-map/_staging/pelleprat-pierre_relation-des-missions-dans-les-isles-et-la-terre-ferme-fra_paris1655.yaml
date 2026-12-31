@@ -1,0 +1,16 @@
+source_file: pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655.txt
+assignments:
+- row_id: pelleprat-pierre_relation-des-missions-dans-les-isles-et-la-terre-ferme-fra_paris1655--relation-des-missions
+  work: Pelleprat, Relation des missions des PP. de la Compagnie de Jésus dans les Isles et la terre ferme
+    de l'Amérique (Paris, 1655)
+  author: pelleprat-pierre
+  locus: chapter VI on instructing the Negroes and enslaved Carib slaves at file lines 2322 to 2938 (host
+    lines 2310-2926); the whole of the première partie from file line 491
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary in its own language: a Jesuit missionary''s own report of 1655 on the mission to the
+    enslaved Africans and the Caribs in the French Antilles. OCR fair to good, so ready to quote once
+    checked against the scan.'
+  language: fra

@@ -1,0 +1,618 @@
+{
+ "pass_": "era7-east-africa",
+ "era": 7,
+ "region": "Africa; Middle East; Caucasus; Russia and Eastern Europe",
+ "candidates": [
+  {
+   "id": "C1",
+   "rank": 1,
+   "name": "Reformed and Lutheran churches of Hungary and Transylvania",
+   "kind": "tradition",
+   "kind_no": 1,
+   "span": "1526-1650",
+   "era": 7,
+   "river": "Protestant and Evangelical",
+   "countries": [
+    "Hungary",
+    "Romania",
+    "Slovakia"
+   ],
+   "section_a": "not yet assessable",
+   "tier_proposed": "2 (1 once a Hungarian church source is read)",
+   "evidence": [
+    {
+     "item": "Szilagyi, Erdelyi orszaggyulesi emlekek 2 (1556-1576), Torda articles 1568",
+     "file": "transylvanian-diet_erdelyi-orszaggyulesi-emlekek-2-1556-1576-hun-lat_szilagyi1876.txt",
+     "lines": "10514-10524; 8190-8200; 1226-1232",
+     "state": "V",
+     "held": true
+    },
+    {
+     "item": "Bauhofer, History of the Protestant Church in Hungary (1854)",
+     "online": "archive.org historyprotesta00daugoog",
+     "state": "V",
+     "held": false
+    },
+    {
+     "item": "Ferencz, Short Account of the Unitarian Church of Hungary (1907)",
+     "file": "ferencz_short-account-of-the-unitarian-church-of-hungary_1907.txt",
+     "state": "V-s",
+     "held": true
+    }
+   ],
+   "library_lacks": [
+    "Hungarian Reformed or Lutheran confession",
+    "Bauhofer",
+    "Debrecen / Vizsoly Bible material"
+   ],
+   "overlap": [
+    "Anti-Trinitarians",
+    "Hungary Protestants (1650-1815)",
+    "Hungarian Unitarians (1660-1906)"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Propose an era 7 row ending where the era 8 row starts; ask for a Hungarian-language source before drafting.",
+   "question": {
+    "text": "How should Hungary's Reformation enter?",
+    "options": [
+     "(a) era 7 row 1526-1650 beside the era 8 row",
+     "(b) extend era 8 row's start back to 1526",
+     "(c) named lines inside Anti-Trinitarians"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C2",
+   "rank": 2,
+   "name": "Protestant churches of Poland-Lithuania (Reformed, Lutheran, Brethren in exile)",
+   "kind": "tradition",
+   "kind_no": 1,
+   "span": "c. 1550-1650",
+   "era": 7,
+   "river": "Protestant and Evangelical",
+   "countries": [
+    "Poland",
+    "Lithuania",
+    "Belarus",
+    "Ukraine"
+   ],
+   "section_a": "not yet assessable",
+   "tier_proposed": "2",
+   "evidence": [
+    {
+     "item": "Krasinski, Historical Sketch of the Reformation in Poland, vol II (1838-40): union of Sandomir 1570; confederation of 6 Jan 1573",
+     "online": "archive.org historicalsketc01krasgoog",
+     "state": "V",
+     "held": false
+    },
+    {
+     "item": "Lubieniecki, Historia Reformationis Polonicae (1685), index only",
+     "file": "lubieniecki_historia-reformationis-polonicae-lat_1685.txt",
+     "lines": "617-700",
+     "state": "V (scope only)",
+     "held": true
+    }
+   ],
+   "library_lacks": [
+    "any Reformed or Lutheran Polish church's own text",
+    "Consensus of Sandomir",
+    "Krasinski"
+   ],
+   "overlap": [
+    "Anti-Trinitarians",
+    "Czech Last Century",
+    "Union of Brest"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Hold for a Reformed-side source (Consensus of Sandomir or Reformed synod acts); then an era 7 row.",
+   "question": {
+    "text": "Should the Polish Reformation enter before a Reformed-side source is held?",
+    "options": [
+     "(a) hold and name the want",
+     "(b) enter now on Krasinski plus Lubieniecki, flagged thin",
+     "(c) named line inside Anti-Trinitarians"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C3",
+   "rank": 3,
+   "name": "The Maronites, 1517-1650",
+   "kind": "tradition",
+   "kind_no": 1,
+   "span": "1517-1650",
+   "era": 7,
+   "river": "Syriac and other Eastern churches (Eastern Catholic)",
+   "countries": [
+    "Lebanon"
+   ],
+   "section_a": "no floor question by precedent; no dated Maronite statement of the era opened",
+   "tier_proposed": "2",
+   "evidence": [
+    {
+     "item": "Naironus, Dissertatio de ... Maronitarum (1679): Maronite alumni, Sergius Risius summoned by Paul V, Abraham Georgius died in Ethiopia",
+     "file": "naironus_dissertatio-de-origine-nomine-ac-religione-maronitarum-lat_1679.txt",
+     "lines": "6391-6432; index 7920-7935",
+     "state": "V",
+     "held": true
+    },
+    {
+     "item": "Assemani, Bibliotheca Orientalis t.1 (Maronite chapters)",
+     "file": "assemani_bibliotheca-orientalis-tomus1-de-scriptoribus-syris-orthodoxis-lat_1719.txt",
+     "state": "V-s",
+     "held": true
+    },
+    {
+     "item": "Duwayhi, Tarikh al-ta'ifa al-maruniyya",
+     "file": "duwayhi_tarikh-al-ta-ifa-al-maruniyya-ara_shartuni1890.txt",
+     "state": "[S]",
+     "held": true
+    }
+   ],
+   "library_lacks": [
+    "readable Duwayhi or translation",
+    "acts of the councils of 1596 and 1616",
+    "Maronite College records"
+   ],
+   "overlap": [
+    "Maronites II (to 1517)",
+    "era 8 and 9 Maronite rows ruled in G89-39"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Propose the era 7 row that G89-39 (a) already routes to the era 7 owner; state the thin middle.",
+   "question": {
+    "text": "Release the era 7 Maronite row now or after Duwayhi is readable?",
+    "options": [
+     "(a) now, on Naironus and the Roman record",
+     "(b) hold for a readable Duwayhi"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C4",
+   "rank": 4,
+   "name": "Catholics of Bosnia and the Ottoman Balkans, 1463-1650",
+   "kind": "tradition",
+   "kind_no": 1,
+   "span": "1463-1650",
+   "era": 7,
+   "river": "Catholic",
+   "countries": [
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "Serbia"
+   ],
+   "section_a": "not yet assessable (Catholic; no floor question by precedent)",
+   "tier_proposed": "3",
+   "evidence": [
+    {
+     "item": "Fermendzin, Acta Bosnae: letter of 8 April 1640 from the bishop of Drivasto",
+     "file": "fermendzin_acta-bosnae-potissimum-ecclesiastica-lat_fermendzin1892.txt",
+     "lines": "22505-22545",
+     "state": "V",
+     "held": true
+    }
+   ],
+   "library_lacks": [
+    "Ahdname of Mehmed II",
+    "non-Roman record of 1463-1650"
+   ],
+   "overlap": [
+    "Balkan Catholics (1650-1815)",
+    "Bosnian Church (to 1463)",
+    "Ottoman Orthodoxy"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Low urgency; leave unless one row per era is wanted for every series.",
+   "question": {
+    "text": "Add an era 7 row for the Bosnian friars?",
+    "options": [
+     "(a) leave",
+     "(b) era 7 row",
+     "(c) move the era 8 row's start back to 1463"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C5",
+   "rank": 5,
+   "name": "Goncalo da Silveira and the Mutapa mission, 1560-1561",
+   "kind": "story inside a tradition",
+   "kind_no": 2,
+   "home_row": "The Society of Jesus (1540-1650)",
+   "span": "1560-1561",
+   "era": 7,
+   "river": "Catholic",
+   "countries": [
+    "Mozambique",
+    "Zimbabwe"
+   ],
+   "evidence": [
+    {
+     "item": "Theal, Records of South-Eastern Africa vol 2 (1898): Silveira 1560-61; letter of Antonio Caiado on his death; letter of Andre Fernandes dated 3 June 1561",
+     "online": "archive.org recordsofsouthea02theaiala",
+     "state": "V",
+     "held": false
+    }
+   ],
+   "library_lacks": [
+    "Theal vols 2-3",
+    "anything on the Zambezi"
+   ],
+   "overlap": [
+    "Society of Jesus row (names no African mission)"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Vendor Theal vol 2, then one documented story under the Jesuit row.",
+   "question": {
+    "text": "Vendor Theal vol 2 and add a story?",
+    "options": [
+     "(a) vendor and add story",
+     "(b) gap story for the African focus",
+     "(c) skip"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C6",
+   "rank": 6,
+   "name": "Kazan, Archbishop Gurii and the Volga mission, 1550s",
+   "kind": "story inside a tradition",
+   "kind_no": 2,
+   "home_row": "Muscovite Church II (1517-1650)",
+   "span": "1550s",
+   "era": 7,
+   "river": "Orthodox (Eastern)",
+   "countries": [
+    "Russia"
+   ],
+   "evidence": [
+    {
+     "item": "Mouravieff, History of the Church of Russia (1842): diocese of Kazan, Gury archbishop, conversions",
+     "file": "mouravieff_history-of-the-church-of-russia_blackmore1842.txt",
+     "lines": "5084-5165",
+     "state": "V",
+     "held": true
+    }
+   ],
+   "library_lacks": [
+    "a non-Orthodox or Volga-peoples' witness"
+   ],
+   "overlap": [
+    "Muscovite Church II"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "One story under Muscovite Church II, marked as the church's own account.",
+   "question": {
+    "text": "Add as a story now?",
+    "options": [
+     "(a) add on Mouravieff",
+     "(b) wait for a second witness"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C7",
+   "rank": 7,
+   "name": "Mikael of Sebaste and the first Armenian press, 1562-1565",
+   "kind": "story inside a tradition",
+   "kind_no": 2,
+   "home_row": "Armenia & New Julfa",
+   "span": "1562-1565",
+   "era": 7,
+   "river": "Oriental Orthodox",
+   "countries": [
+    "Armenia",
+    "Italy",
+    "Turkey"
+   ],
+   "evidence": [
+    {
+     "item": "Ormanian, The Church of Armenia (1912): Abgar of Tokat sent to Italy 1562; first publications Venice 1565",
+     "file": "ormanian_church-of-armenia_gregory1912.txt",
+     "lines": "4090-4125",
+     "state": "V",
+     "held": true
+    }
+   ],
+   "library_lacks": [
+    "colophon of the 1565 book"
+   ],
+   "overlap": [
+    "Armenia & New Julfa (partly carried: type story mentions printing since 1512)"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "One story if a period source is added; partly carried already.",
+   "question": {
+    "text": "Add as a story?",
+    "options": [
+     "(a) add on Ormanian with the study's date stated",
+     "(b) wait for a colophon"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C8",
+   "rank": 8,
+   "name": "Syriac Orthodox (West Syriac) Church, 1517-1650",
+   "kind": "tradition",
+   "kind_no": 1,
+   "span": "1517-1650 (inside break 1300-1915)",
+   "era": 7,
+   "river": "Syriac and other Eastern churches",
+   "countries": [
+    "Turkey",
+    "Syria",
+    "Iraq"
+   ],
+   "section_a": "not yet assessable (Nicene creed, rejects Chalcedon, per eras 8-9 sweep ME-7)",
+   "tier_proposed": "3",
+   "standing_ruling": "held by gap sweep 2026-11-09 item 21 and G89-47 (a)",
+   "evidence": [
+    {
+     "item": "Assemani, Bibliotheca Orientalis t.1: Moses of Mardin sent 1552 by the Jacobite patriarch to Julius III; Vienna Syriac New Testament 1555",
+     "file": "assemani_bibliotheca-orientalis-tomus1-de-scriptoribus-syris-orthodoxis-lat_1719.txt",
+     "lines": "109590-109670",
+     "state": "V",
+     "held": true
+    }
+   ],
+   "library_lacks": [
+    "Syriac or Arabic chronicle after 1369",
+    "Barsoum"
+   ],
+   "overlap": [
+    "CoE: 1552 Schism",
+    "Syriac under Islam"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Keep on hold per G89-47; log Moses of Mardin as a lead.",
+   "question": {
+    "text": "Change the hold?",
+    "options": [
+     "(a) keep hold, log the lead",
+     "(b) short era 7 row on Assemani",
+     "(c) story on Moses of Mardin"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C9",
+   "rank": 9,
+   "name": "Georgian Church, 1517-1650",
+   "kind": "hold",
+   "kind_no": 6,
+   "span": "1517-1650",
+   "era": 7,
+   "river": "Orthodox (Eastern)",
+   "countries": [
+    "Georgia"
+   ],
+   "evidence": [
+    {
+     "item": "Brosset, Histoire de la Georgie pt 2 livr 2 (1857): chronicles of the 1700s",
+     "file": "brosset_histoire-de-la-georgie-pt2-histoire-moderne-livr2-fra_1857.txt",
+     "state": "V (header); searched for Ketevan and Theatines: none",
+     "held": true
+    }
+   ],
+   "source_wanted": "Brosset, Histoire de la Georgie II.1 (1856); Dowling, The Eastern Churches",
+   "library_lacks": [
+    "Brosset II.1"
+   ],
+   "overlap": [
+    "Georgian Church 1650"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Hold; logged break 1245-1660 stands.",
+   "question": {
+    "text": "What to do with the Georgian break before 1650?",
+    "options": [
+     "(a) hold for Brosset II.1",
+     "(b) start era 8 row at 1517",
+     "(c) leave logged"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C10",
+   "rank": 10,
+   "name": "Orthodox Slavs and Romanians under Ottoman and Habsburg rule, 1517-1650",
+   "kind": "hold",
+   "kind_no": 6,
+   "span": "1517-1650",
+   "era": 7,
+   "river": "Orthodox (Eastern)",
+   "countries": [
+    "Serbia",
+    "Bulgaria",
+    "Romania"
+   ],
+   "evidence": [
+    {
+     "item": "Velimirovic, Religion and Nationality in Serbia (1915): Patriarchs of Ipek",
+     "file": "velimirovic_religion-and-nationality-in-serbia_1915.txt",
+     "lines": "225-262",
+     "state": "V (partisan; no date before 1804 read)",
+     "held": true
+    }
+   ],
+   "source_wanted": "a Serbian and a Romanian church history; Ottoman-period documents",
+   "library_lacks": [
+    "any source of 1517-1650"
+   ],
+   "overlap": [
+    "Ottoman Orthodoxy",
+    "Ottoman Orthodoxy II",
+    "Romanian Union 1698"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Hold; no draft.",
+   "question": {
+    "text": "Hold or add lines?",
+    "options": [
+     "(a) hold and name the want",
+     "(b) two lines inside Ottoman Orthodoxy"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C11",
+   "rank": 11,
+   "name": "Ruthenian Orthodoxy before 1596: brotherhoods and the Ostroh Bible",
+   "kind": "hold",
+   "kind_no": 6,
+   "span": "c. 1570-1596",
+   "era": 7,
+   "river": "Orthodox (Eastern)",
+   "countries": [
+    "Ukraine",
+    "Belarus"
+   ],
+   "evidence": [
+    {
+     "item": "Arkhiv Iugo-Zapadnoi Rossii ch1 t7: Vyshensky's writings of the early 1600s",
+     "file": "arkhiv-iugo-zapadnoi-rossii_ch1-t7-pamiatniki-polemiki-vyshensky-mogila-rus_1887.txt",
+     "lines": "1234-1262",
+     "state": "V (existence of the writings)",
+     "held": true
+    }
+   ],
+   "source_wanted": "Akty Zapadnoi Rossii vol 3 (1544-1587)",
+   "library_lacks": [
+    "Akty Zapadnoi Rossii vol 3",
+    "Ostroh Bible",
+    "Lviv brotherhood statutes"
+   ],
+   "overlap": [
+    "Union of Brest",
+    "Kyiv-Mohyla"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Hold.",
+   "question": {
+    "text": "Hold or move the Kyiv-Mohyla start back?",
+    "options": [
+     "(a) hold",
+     "(b) start Kyiv-Mohyla at c. 1580"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C12",
+   "rank": 12,
+   "name": "Njinga of Ndongo and Matamba and the Capuchin mission, 1622-1661",
+   "kind": "story inside a tradition",
+   "kind_no": 2,
+   "home_row": "Kongo after 1650 (era 8)",
+   "span": "1622 (unsourced); 1657-1661 (V)",
+   "era": 7,
+   "river": "Independent, indigenous",
+   "countries": [
+    "Angola"
+   ],
+   "evidence": [
+    {
+     "item": "Cavazzi (1687): 28 years of Jaga statutes; Donn' Anna 1661; ambassador to Rome 1657",
+     "file": "cavazzi_istorica-descrizione-tre-regni-congo-matamba-angola-ita_alamandini1687.txt",
+     "lines": "36597; 41216-41228",
+     "state": "V (1622 baptism not located)",
+     "held": true
+    }
+   ],
+   "source_wanted": "Cadornega via Paiva; Heywood and Thornton",
+   "library_lacks": [
+    "source for 1622"
+   ],
+   "overlap": [
+    "Kongo after 1650",
+    "Kongo (Afonso to 1650)"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "No era 7 change; note for the Kongo era 8 row.",
+   "question": {
+    "text": "Anything for era 7?",
+    "options": [
+     "(a) leave",
+     "(b) gap story with a named source for 1622"
+    ],
+    "recommended": "a"
+   }
+  },
+  {
+   "id": "C13",
+   "rank": 13,
+   "name": "Missions of the Swahili coast, Guinea coast, Sao Tome and Cape Verde, 1517-1650",
+   "kind": "hold",
+   "kind_no": 6,
+   "span": "1517-1650",
+   "era": 7,
+   "river": "Catholic",
+   "countries": [
+    "Kenya",
+    "Nigeria",
+    "Sao Tome",
+    "Cape Verde"
+   ],
+   "evidence": [],
+   "source_wanted": "Theal, Records of South-Eastern Africa vols 1-3; Brasio, Monumenta Missionaria Africana",
+   "library_lacks": [
+    "everything before Cavazzi 1687"
+   ],
+   "overlap": [
+    "Kongo",
+    "Ethiopia's Ordeal"
+   ],
+   "gap_story_overlap": [],
+   "recommendation": "Hold; depends on C5.",
+   "question": {
+    "text": "Hold or fold into C5?",
+    "options": [
+     "(a) hold",
+     "(b) fold into C5"
+    ],
+    "recommended": "a"
+   }
+  }
+ ],
+ "labels": [
+  {
+   "name": "Chaldean Catholic Church",
+   "kind": "label",
+   "kind_no": 5,
+   "row": "CoE: 1552 Schism"
+  },
+  {
+   "name": "Union of Uzhhorod 1646",
+   "kind": "label",
+   "kind_no": 5,
+   "row": "Uniate 18th c.",
+   "note": "Basilovits 1799 has 1649 in an opponent's argument (line 351)"
+  },
+  {
+   "name": "Walatta Petros",
+   "kind": "label",
+   "kind_no": 5,
+   "row": "gap story on the map; Ethiopia's Ordeal does not name her"
+  },
+  {
+   "name": "Patriarch Theophanes of Jerusalem / Orthodox hierarchy of 1620",
+   "kind": "label",
+   "kind_no": 5,
+   "row": "Union of Brest (names Smotrytsky's consecration of 1620, not Theophanes)",
+   "evidence": "Akty Zapadnoi Rossii t4, editor's note to doc 228, V"
+  }
+ ],
+ "no_new_who": "all region persons already scored in the 2026-11-12 era 7 Who scan"
+}

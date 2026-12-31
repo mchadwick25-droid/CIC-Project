@@ -1,0 +1,73 @@
+{
+ "item_id": "i7b4e5a7111f2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No source passage resolved, and against the records the answer states the flood date as a certain 201 and says the scribes' account 'names the building', both of which the records hold open."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The chronicle and the baptistery are used for what the records say they show."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'That is our earliest hard trace' and 'It names the building' are stated flatly before the dispute over the line's originality is raised."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens straight away with the physical remains at Nisibis and Edessa."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the two cities distinct and separates what was built from what was written."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct but clipped, with a two-sentence paragraph that sits awkwardly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the dispute over the interpolation, but only after asserting the church line as fact, and it gives 201 without noting the edition's reckoning of 202."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside ('our bishop', 'our letters', 'our hymns')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Baptistery' and 'the siege' are left unexplained; the reader is not told which siege or which bishop."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The church the great flood destroyed in 201 lives only in a line the city chronicler copied from the royal archives.",
+   "source_words": "a claim that the date is certainly 201, as the edition's footnote computes 202",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 use_note not_for; the telling says 'around the year 201'. The Chronicle of Edessa passage is unresolved."
+  },
+  {
+   "answer_words": "The account was written by the king's own scribes, not by anyone among us. It names the building.",
+   "source_words": "It was compiled about 340 years later from the archives where the royal scribes had filed it. ... Whether the line is original, or was added later by another hand, is not settled.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.story.edessa-flood-201 telling and absent_detail. The surviving account is a compilation made centuries later. Whether the scribes' original named the church is exactly the open question, which the answer settles here before raising it."
+  },
+  {
+   "answer_words": "That is our earliest hard trace.",
+   "source_words": "If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.edessa-flood-201 telling. The record makes this claim conditional on the line being original; the answer states it outright."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r4a3c7c3275b3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Two Ways, the fasting before baptism, the running water, the varying table and the Hermas vision of the old woman as the Church all match the Didache, Ignatius, Justin and Hermas passages or the records built on them."},
+  "contextual_integrity": {"score": 1, "reason": "The second-repentance message is folded into an account of joining, and the 'council of elders' is shown holding the table's presidency, which Hermas and Clement do not say in those terms."},
+  "interpretive_fidelity": {"score": 1, "reason": "'in others a council of elders held the trust' of presiding at the table goes a step beyond what the Roman sources show of who presided at the thanksgiving."},
+  "answers_the_question": {"score": 1, "reason": "It gives the steps (teaching, fasting, water, table), but loosely, and it leaves out the rule that only the baptized may eat and Justin's account of the newly washed being brought to the assembly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the Didache as one community's manual and shows the bishop-and-elders difference between churches."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking, with the world's own images of the table, the water and the old woman who is the Church."},
+  "honest_uncertainty": {"score": 1, "reason": "It says the path 'comes from one community's own manual' as though it had no other support, though Justin's Rome independently shows teaching, fasting and washing before the assembly."},
+  "world_embodiment": {"score": 2, "reason": "The voice speaks from inside ('our eucharistia', 'among us'), not as an outside description."},
+  "conversational_quality": {"score": 1, "reason": "The visitor asked for steps, and the reply drifts into leadership and repentance instead of finishing the sequence."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as the Two Ways and eucharistia are explained as they come up."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or names later bodies."},
+  "depth_score": {"score": 1, "reason": "The outline is right, but it gives little of the Two Ways' content and none of Justin's account of prayer, the kiss and the first sharing of the table."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "That path comes from one community's own manual, and we cannot say how far it reached.",
+   "source_words": "But we, after we have thus washed him who has been convinced and has assented to our teaching, bring him to the place where those who are called brethren are assembled",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 65 (anf01 lines 16401-16535) independently shows teaching before washing and then entry into the assembly in Rome. The general shape is not one community's alone, though the Didache's specific details are."
+  },
+  {
+   "answer_words": "Belonging then went on at the table.",
+   "source_words": "But let no one eat or drink of your Thanksgiving (Eucharist), but they who have been baptized into the name of the Lord",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9:5 (anf07 lines 12954-13006) and Justin 66: the step from water to table is a gate, since only the baptized may eat. The reply leaves out this step in a step-by-step answer."
+  },
+  {
+   "answer_words": "in some churches a single bishop led it, while in others a council of elders held the trust",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027) shows presbyters presiding over the Church at Rome, but not over the table; Justin 65 and 67 speak of a single 'president' at the Roman thanksgiving. The claim about who led the table in plural-elder churches goes beyond the passages."
+  },
+  {
+   "answer_words": "In Rome, Hermas reported visions given by an old woman who turned out to be the Church herself. Their message was that God had granted one more chance to repent after baptism, before that door closed.",
+   "source_words": "Who do you think that old woman is from whom you received the book?\u201d And I said, \u201cThe Sibyl.\u201d \u201cYou are in a mistake,\u201d says he; \u201cit is not the Sibyl.\u201d \u201cWho is it then?\u201d say I. And he said, \u201cIt is the Church.\u201d",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hermas Vision 2.4 supports the old woman as the Church. The single-repentance message is developed mainly through the Shepherd (per the pahc.story.hermas-visions record: 'Through her, and later through a figure called the Shepherd'), and the pack holds no passage showing it, so assigning it to her visions alone simplifies."
+  }
+ ]
+}

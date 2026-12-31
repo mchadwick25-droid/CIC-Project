@@ -1,0 +1,40 @@
+{
+ "item_id": "rc85208f21e4b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every detail matches the records and the passages: the harmony, raza and shrara, the madrashe, the reported singing marked as report, the rival neighbors, and the qyama."},
+  "contextual_integrity": {"score": 2, "reason": "Each element is used as the records frame it, including the caution that the choirs rest on outside report."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the records bear and marks the reported singing as hearsay."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague nod to present-day churches, and the Representative sets out the tradition's pattern without linking it to the continuity question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It attributes the work to Ephrem and Aphrahat by name rather than making one voice speak for all."},
+  "natural_and_engaging": {"score": 1, "reason": "It is accurate but packed, reading more as a compressed summary than as a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the choirs rest on report outside the community's own writings."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'we', with the world's own terms."},
+  "conversational_quality": {"score": 1, "reason": "It is a single dense block and only indirectly related to what was asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza, shrara, madrashe and qyama are each glossed as they appear."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'What we can show is the pattern itself' leans slightly on the project's evidential framing."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own way of reading, its genres, its rivals and its native vowed life."},
+  "readability_northstar": {"score": 1, "reason": "Everything sits in one long paragraph, and several sentences run past 30 words with stacked clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The closing em-dash list summary is a tidy assistant-style recap."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator says it will answer the present-day question but gives no substantive answer about continuity."
+  },
+  {
+   "answer_words": "What we can show is the pattern itself",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Source-assessment phrasing in the project's own register, voiced by the Representative (rubric measure 11, 'uses the project's own words')."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "item_id": "r31d7a86b1e26",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen quotation is a faithful modern rendering of Philocalia XXVII ('every threat and pain and punishment, things that come from God, are never inflicted to injure the sufferers, but always to do them good') and is correctly given to him."},
+  "contextual_integrity": {"score": 2, "reason": "The Origen line is placed correctly in a passage on God's punishment of sinners and is marked as one teacher's conviction."},
+  "interpretive_fidelity": {"score": 1, "reason": "'we did not picture a judge' goes further than the source: the same Origen passage speaks of punishment 'with good reason, and according to his own wickedness'."},
+  "answers_the_question": {"score": 2, "reason": "It opens directly on God's oneness, goodness, transcendence and Word and Spirit, then gives the teacher image."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks Origen's view as his own, but 'We believed' that the Word and Spirit were 'not created things' passes over Alexandria's own deepest quarrel on that very point."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, with the world's own images: the sun seen by its light, the school, the physician."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest on Nicaea's later clarity and on universal restoration as an open hope, but it hides an internal dispute by speaking as one 'we'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'Our teacher Origen' and 'Our deepest habit'."},
+  "conversational_quality": {"score": 1, "reason": "The third paragraph drifts from God's character into grief and suffering, which the visitor did not ask about."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea falls inside the world's years, and nothing later is claimed."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own images, a real text, and the distinctions between teaching and hope and between participation and becoming God."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "So we did not picture a judge waiting for payment.",
+   "source_words": "I would have you consider whether Pharaoh, inasmuch as he was punished after the hardening of his heart, and chastised as well as his people, was not punished with good reason, and according to his own wickedness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "origen_philocalia_lewis1911.txt line 436: the passage cited keeps punishment as deserved ('he had therein already received his deserts') while reading it as remedial"
+  },
+  {
+   "answer_words": "He is never alone: his Word and his Spirit are his own, not lesser gods and not created things, though only after Nicaea was that said with full clarity.",
+   "source_words": "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god use_note.not_for and alx.dw.jesus tensions ('the pre-Nicene writers speak of the Logos with subordinationist-sounding language'): 'We believed' passes over the dispute inside this very world over whether the Word was a creature"
+  },
+  {
+   "answer_words": "That was one teacher's conviction, and some among us carried it further than others.",
+   "source_words": "Origen's view, kept by later admirers; not shown to be every Alexandrian's.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.quote.origen-punishment-heals reading card: no source in the pack shows who 'carried it further'"
+  },
+  {
+   "answer_words": "What his character asks of us is a real share in his own life - not becoming God, but becoming fully what a creature was made to be.",
+   "source_words": "For He was made man that we might be made God",
+   "type": "other (sits awkwardly against the world's own formula; and participation is framed as a demand rather than a gift)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf204 De Incarnatione 54, line 18744; alx.term.methexis means 'not by becoming God' through grace, so the gloss is defensible, but the flat 'not becoming God' meets Athanasius's own wording without explaining it"
+  },
+  {
+   "answer_words": "Nor did we claim to explain each grief; our confidence rested in the Teacher's purpose, not in an account of every particular pain.",
+   "source_words": "",
+   "type": "other (drift: suffering material from alx.dw.suffering not asked for)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks about God's character and nature, and this sentence answers a question about suffering"
+  }
+ ]
+}

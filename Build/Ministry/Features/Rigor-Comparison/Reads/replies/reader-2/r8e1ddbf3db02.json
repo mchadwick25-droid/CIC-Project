@@ -1,0 +1,77 @@
+{
+ "item_id": "r8e1ddbf3db02",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every named fact matches the records (the font as womb, the sealing, the covenant vow before the water, the qyama, the house image, the bread and cup), and no quotation is misworded."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's house of faith teaching is presented as a picture of 'what the new believer stepped into', which ties to joining a teaching that the record gives about faith and works in general."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The heart of joining was the water' and the shared name with Christ are fair readings, but they are not marked as interpretation, and the record notes that the deliberate double sense of ihidaya is a modern reading."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once, and honestly, that no step-by-step order survives, then gives the attested pieces, which is the right answer to the question as asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the vow as 'for some' rather than universal, and credits the house image to 'our teacher' rather than to the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own imagery: the font as a womb, the king's dwelling not left bare."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the missing order of worship plainly at the start and end, without hedging the attested elements into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout from within ('our hymns sang', 'we received with reverence')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to the question and direct about what can and cannot be given."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Sealing' is used without explaining what it was, though qyama and the Single Ones are explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own images and distinctions (womb-font, covenant in town, Single One shared with Christ, house built on faith) rather than a generic answer."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What the new believer stepped into, our teacher pictured as a house.",
+   "source_words": "The sage taught faith with a picture. Christ was the foundation stone, and faith rested on him.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.adam-grace, sourced to Aphrahat Dem. I (faith and its works); the record presents the house as teaching on faith, not as an account of what a new member entered when joining. The Dem. I text is not among the pack's passages."
+  },
+  {
+   "answer_words": "We also called them the Single Ones, a name they shared with Christ the Only-Begotten.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.ihidaya, divergence_note. The reply states only the shared word and not that it was meant on purpose, so the overreach is slight at most."
+  }
+ ]
+}

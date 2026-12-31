@@ -1,0 +1,46 @@
+{
+ "item_id": "rcfe6db5aa5d7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (public books, Clement's 'handed down', the lapsed controversy and deathbed restoration) match the records, and no quotation is offered."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's 'handed down' is again offered as a habit of checking, though in Quis Dives 42 Clement uses it to vouch for the story's truth ('not a tale but a narrative')."},
+  "interpretive_fidelity": {"score": 2, "reason": "It declines to weigh a source it does not hold, and it does not claim more than its records say."},
+  "answers_the_question": {"score": 1, "reason": "It says rightly that the source is not its own, but then turns to the lapsed, a different matter, and never says what such a source could or could not show."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It speaks for its own community's record and does not claim other churches' sources."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraph is a list of the record's limits that reads more like a stock disclaimer than an answer to this question."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that it cannot weigh the source and names the limits of its own record."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our own people gave way', 'our teachers')."},
+  "conversational_quality": {"score": 1, "reason": "Somewhat indirect: two of three paragraphs speak about the record in general rather than the visitor's source."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome' leans on the later loss of Origen's Greek and the Origenist quarrel, beyond an Alexandrian of c. 400."},
+  "depth_score": {"score": 1, "reason": "Correct outline, but little of the tradition's own reasoning about testimony or about the lapsed beyond the bare fact of restoration."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome",
+   "source_words": "Stay inside our own years. Writings from after them sit among the texts, but they are not ours to cite.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 4 (earlier wording names the Origenist controversy, c. 399-553); at c. 400 Origen's Greek was still at hand in Alexandria."
+  },
+  {
+   "answer_words": "Clement marked a story as handed down rather than seen",
+   "source_words": "listen to a tale, which is not a tale but a narrative, handed down and committed to the custody of memory, about the Apostle John.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 57246-57249 (Quis Dives XLII): the phrase vouches for the story; it is not a mark of critical doubt."
+  },
+  {
+   "answer_words": "We cannot weigh that source, because no outsider's account of our worship, taken under torture, stands among our records.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The visitor's source is outside this world, so declining is defensible, but the reply then moves to the lapsed instead of saying anything about what testimony under torture could show."
+  }
+ ]
+}

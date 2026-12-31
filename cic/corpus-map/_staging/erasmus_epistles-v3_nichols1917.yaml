@@ -1,0 +1,11 @@
+source_file: erasmus_epistles-v3_nichols1917.txt
+assignments:
+- row_id: erasmus_epistles-v3_nichols1917--erasmus-epistles-english-by-nichols-vol-3-to-1518
+  work: Erasmus, Epistles, English by Nichols, vol. 3 (to 1518)
+  author: erasmus
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's letters of 1517-1518 in English; Allen's Latin is the original. Held for S-59.

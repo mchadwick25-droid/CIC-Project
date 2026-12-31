@@ -1,0 +1,16 @@
+source_file: kierkegaard_afsluttende-uvidenskabelig-efterskrift-first-printing-dan_reitzel1846.txt
+assignments:
+- row_id: kierkegaard_afsluttende-uvidenskabelig-efterskrift-first-printing-dan_reitzel1846--kierkegaard-afsluttende-uvidenskabelig-efterskrift-first
+  work: Kierkegaard, Afsluttende uvidenskabelig Efterskrift (first printing, 1846)
+  author: kierkegaard
+  locus: whole file
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Kierkegaard''s Concluding Unscientific Postscript (1846) as first printed, a clean CC0 transcription
+    with the modern apparatus stripped: primary, ready to quote once verified. Placed under the Nordic
+    shelf ruling of the batch 7 follow-up: the only Nordic entry whose window (1844-1906) covers the date
+    these words were written; whether Kierkegaard and Grundtvig belong on it or on an entry of their own
+    is the tree''s question. Held ahead of S-122.'
+  language: dan

@@ -1,0 +1,81 @@
+{
+ "item_id": "i0d5759b992f0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the record does not show who decided the next elder, though the cited Didache 15:1 and 1 Clement 42 describe appointment, and it calls ministrae a title 'of office' that the term record says is not established."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's outside word, from a report produced under torture, is presented as a name the women carried 'among us', which strips it of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The ministrae-as-office reading goes beyond what the evidence bears (Inferential-Thin), though the one-bishop/council-of-elders split is held correctly."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers who led, but on how leaders were established it says the record is silent, when the cited sources speak to exactly that."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the two leadership patterns distinct, but blurs a Roman governor's word into the community's own voice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member naming hard truths, with a clear voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents a silence about how elders were chosen where the sources speak, and flattens the open question of whether ministrae was an office."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks consistently from within ('our towns', 'our record')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last two paragraphs move from the question to the record's general silences, and one sentence has no clear referent."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The Greek terms are glossed, but 'But that argument was made in a letter correcting another church's dispute' cannot be followed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "How authority actually moved from hand to hand in an ordinary household - who decided that this man should be the next elder, how a prophet's claim to speak was tested, what happened when someone disagreed - our record does not show.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "other: false claim of silence. Didache 15:1 (anf07 lines 13106-13127), with the editor's note '(4) The choice by the people also indicates an early period'. Also 1 Clement 42 (anf01 lines 1840-1870): 'they appointed the first-fruits [of their labours], having first proved them by the Spirit ... to be bishops and deacons'. Both are cited by pahc.gravity.authority-consolidation and pahc.term.episkopos, and they show how leaders were appointed."
+  },
+  {
+   "answer_words": "how a prophet's claim to speak was tested",
+   "source_words": "One who speaks as the Spirit prompts. Welcomed where genuine, tested where doubtful.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "other: false claim of silence. Lexicon pahc.term.prophetes plain_meaning says the world's record shows prophets being tested. The Didache's tests are not among the supplied passages, so how far the record shows the method cannot be confirmed here."
+  },
+  {
+   "answer_words": "Two women among us carried the name ministrae - a title of service, of office.",
+   "source_words": "ministrae (Pliny's word, not the community's own) ... deaconess as a settled office title (the equivalence with diakonos is not established)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.term.ministrae world_word, false_friend and divergence_note ('Inferential-Thin ... whether it names a recognized office at all ... are not settled'; 'the word is Pliny's Latin, not the community's own self-designation'). The answer also omits that the women were enslaved and interrogated under torture. The same overclaim sits in the project record pahc.limit.womens-own-words statement, which conflicts with the term record."
+  },
+  {
+   "answer_words": "But that argument was made in a letter correcting another church's dispute.",
+   "source_words": "this is a peer appeal, grounded in a shared apostolic inheritance and long-serving presbyters' own claim to blameless service, not a command backed by office",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unclear referent and loose framing. pahc.story.first-clement-corinthian-dispute modern_contrast. 'That argument' points to nothing stated in the preceding sentences, and 'correcting' leans toward the command-reading the record warns against."
+  }
+ ]
+}

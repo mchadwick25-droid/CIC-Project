@@ -1,0 +1,18 @@
+source_file: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t5-spa_serrano1897.txt
+assignments:
+- row_id: techo-nicolas-del_historia-de-la-provincia-del-paraguay-t5-spa_serrano1897--historia-de-la-provincia-del-paraguay-tomo-v
+  work: Historia de la provincia del Paraguay de la Compania de Jesus, tomo V and last (Techo, Latin 1673;
+    Serrano y Sanz's Spanish version, 1897)
+  author: techo-nicolas-del
+  locus: file lines 234 to 450 (the Guaira and the Mamaluco raids); the whole tome is file lines 78 to
+    2703
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: The Jesuit provincial history, last tome, with the raids of the 'mamelucos' on the Guaira and
+    the move to the Parana and Uruguay in the Spanish version of 1897 (Latin of 1673, after the entry's
+    window); a primary witness to how the Society told its own mission story. The tome number and the
+    translator are not printed in the OCR of this scan; they are read from the series and from the index
+    and closing line. OCR fair to poor; quotations need the page image. Held ahead of S-28.
+  language: spa

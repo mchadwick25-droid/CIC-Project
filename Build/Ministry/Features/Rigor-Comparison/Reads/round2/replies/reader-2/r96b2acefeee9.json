@@ -1,0 +1,101 @@
+{
+ "item_id": "r96b2acefeee9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It states as fact that the Assyrian Church of the East 'still keeps this same order', which no source supports and which is out of the world's reach entirely."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It runs the Edessene Addai-Palut legend straight into the Persian vacancy after Barba'shmin as though they were one church's story, which loosens each from its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a three-way balance of bishop, teacher and martyr-memory, with 'none of the three ruled the others', as settled fact, but no source or record establishes it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a founding story and one episode, but only a partial account of how authority was in fact set up, with nothing on the contested primacy that the records describe."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It blurs the Roman-side Edessene legend and the Persian-side see, two settings the records insist must be kept apart."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "'Now the second stage' and 'That is as far as' read as process narration rather than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that where authority finally sat is unsettled, but it supplies the inside of the vacancy ('our teaching went on being received'), which the record says is attested nowhere."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks mostly from inside, but the 'Today' sentence steps outside the world altogether."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect, with staged sections where a straight account was asked for."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Aggai, Palut, Barba'shmin, 'see' and 'the synod' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'Today the Assyrian Church of the East still keeps this same order' names a later church body and speaks from the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The legend of ordination reaching out to Antioch is real content, but the reasoning about authority stays in outline and the three-way claim is unsupported."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Today the Assyrian Church of the East still keeps this same order.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source in the pack; the voice names a later church body and speaks of 'today', against measure 11 and the world's years (to 410)"
+  },
+  {
+   "answer_words": "Among us a bishop's office never stood alone. The trusted teacher and the martyr's memory stood beside it, and none of the three ruled the others.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack sets out such a three-way balance; syr.term.catholicos describes 'plural, contested bishops', with Papa's primacy 'fiercely contested in his own lifetime by Miles of Susa and Aqib-Alaha at a synod c. 315'"
+  },
+  {
+   "answer_words": "and our teaching went on being received the whole time.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.shapur-persecution description"
+  },
+  {
+   "answer_words": "After Barba'shmin died, his see stood empty twenty years",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "other: blurs Edessene and Persian settings",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.persecution-endurance description: the reply moves from the Edessene Addai-Palut succession to the Persian see after Barba'shmin with no mark that they are different churches in different empires"
+  },
+  {
+   "answer_words": "It was set in order only from outside, at the synod, at the edge of our life.",
+   "source_words": "Papa's actual primacy was fiercely contested in his own lifetime by Miles of Susa and Aqib-Alaha at a synod c. 315.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.catholicos senses.evidential; the reply's synod is unnamed, and no passage in the pack shows authority being 'set in order only from outside'"
+  }
+ ]
+}

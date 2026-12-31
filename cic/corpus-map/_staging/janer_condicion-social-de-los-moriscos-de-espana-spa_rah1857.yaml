@@ -1,0 +1,12 @@
+source_file: janer_condicion-social-de-los-moriscos-de-espana-spa_rah1857.txt
+assignments:
+- row_id: janer_condicion-social-de-los-moriscos-de-espana-spa_rah1857--janer-condicion-social-de-los-moriscos-de-espana-1857
+  work: Janer, Condicion social de los moriscos de Espana (1857)
+  author: janer
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: A prize study of the Moriscos with an appendix of documents. It sits on the nearest entry as
+    context because S-113 is not on the tree. OCR good. Held for S-113.

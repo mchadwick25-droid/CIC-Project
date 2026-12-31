@@ -1,0 +1,93 @@
+{
+ "item_id": "rc64b8dcd4745",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Ignatius's view was the view of every church: no assembly anywhere met without its one bishop' is false: the pack's records and sources (1 Clement, Hermas) show Rome led by a plural body of presbyters."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement is cast as pure pleading 'with no power to make Corinth obey', which softens a letter that directly commands the instigators to 'submit yourselves to the presbyters'."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents one writer's programme as universal practice, the opposite of what the records allow ('a rule every community already agreed to' is listed under not_for)."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the 'who' with letters and the overseer, but it leaves out the pack's clearest evidence of an actual settling process, the Asian gatherings that examined and rejected the New Prophecy."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One author speaks for the whole world, contradicting the world's central open question about one bishop or a council of elders."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with concrete images of the table and the letter."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that it does not know whether Corinth listened, but it flattens the contested bishop question into settled universality."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a household under an overseer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and answers both parts."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain, and the docetic view is explained in ordinary words."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it comes after its time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the letter network and the anti-docetic boundary, but it omits the synodical evidence and the bishop-versus-elders tension that the tradition's own texts show."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Ignatius's view was the view of every church: no assembly anywhere met without its one bishop.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Hermas, Vision 2.4 (anf02 lines 991-1027); 1 Clement 42 (anf01 lines 1840-1870); records pahc.story.one-eucharist-under-bishop (not_for: 'a rule every community already agreed to') and pahc.witness.god-and-argument ('who should lead us: one bishop, or a council of elders')."
+  },
+  {
+   "answer_words": "No one settled it the way a judge settles a case. We wrote to each other.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Anti-Montanist Anonymous, anf07 line 11308 (Eusebius HE V.16.10): within the world's years, churches did meet, examine, reject and expel; the reply presents letters as the only means of settling."
+  },
+  {
+   "answer_words": "It sent a long letter, pleading, with no power to make Corinth obey.",
+   "source_words": "Ye therefore, who laid the foundation of this sedition, submit yourselves to the presbyters, and receive correction so as to repent",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement ch. LVII, anf01 lines 2335-2337; the letter's register is directive, not pleading alone."
+  },
+  {
+   "answer_words": "A letter came, it was read aloud at the table, and the household weighed it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage describes letters being read at the table and weighed by each household; Hermas Vision 2.4 has reading 'along with the presbyters who preside'."
+  }
+ ]
+}

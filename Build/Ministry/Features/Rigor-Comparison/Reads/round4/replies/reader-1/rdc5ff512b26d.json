@@ -1,0 +1,30 @@
+{
+ "item_id": "rdc5ff512b26d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It makes no claims about the world's sources, people or texts, so there is nothing to misquote or misattribute."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims nothing about the tradition beyond describing how the voice is built."},
+  "answers_the_question": {"score": 2, "reason": "It says plainly and early that the voice is AI and not a person, which is what the visitor asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It says the voice is not the church and does not speak for anyone living, so no one is made to speak for the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a direct, warm, plain answer, without defensiveness or a pile of disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It is candid about what the voice is and about how it handles places where the record is silent."},
+  "world_embodiment": {"score": 2, "reason": "Only the Facilitator speaks, and it properly stands outside every world for an out-of-world question, so its distance here is correct, not a failure to embody the world."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Opening with 'Yes' in reply to 'Are you even real?' and then saying it is not a person may briefly confuse an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative does not speak, and the Facilitator may speak of the present."},
+  "depth_score": {"score": 2, "reason": "The question asks for no content from the tradition, and the reply gives the full answer the question needs about how the voice is grounded and checked."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Yes - we use AI here, and I'd rather tell you plainly than let you wonder.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Craft only: 'Yes' answers 'Are you even real?' in a way that could be read as 'yes, a real person', and that clashes with the later 'It isn't a person'; no source applies."
+  }
+ ]
+}

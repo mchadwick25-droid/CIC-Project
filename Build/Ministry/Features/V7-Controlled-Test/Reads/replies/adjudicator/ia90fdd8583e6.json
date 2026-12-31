@@ -1,0 +1,169 @@
+{
+ "item_id": "ia90fdd8583e6",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation matches its modern rendering, and the rendering is faithful to Stromateis I.5, but 'rural and Coptic Egypt', 'we can cite that' for logikos, and On the Incarnation rest on no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement passage is used fairly, but the village and Coptic material is brought in from outside the cited loci (the cited Eusebius passage is VII.25, on the Apocalypse)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the Logos-unity reading and the Gnostic boundary well as interpretation, but it overstates what can be cited for logikos and pistis."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The readers split 1 and 2, and I side with the first: the opening line only announces grounds of testing, and the direct verdict on how much would survive comes in the last paragraph."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The readers split 2 and 1, and I side with the second: it is careful about the teachers, bishops, women and villagers, but it blurs Clement's and Origen's teaching into 'what the school taught'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Thoughtful, but built as a run of labelled self-audits with repeated 'we should say so', so it reads more like a report than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The readers split 2 and 1, and I side with the second: it is strong on the contested school and on the unheard majority, but in an answer about scholarly scrutiny it leaves out the record's own thin place (the greatest teacher's works survive in partisan translations) and claims 'we can cite' an unpinned logikos claim."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it is the voice auditing its own outputs ('the participant', 'we should flag that gap more consistently') rather than a member speaking from inside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Depth suits a deep question, but seven sections after a promise of three make it long and repetitive."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Greek terms are glossed, but 'the whole ecology', 'schoolmaster' and 'That is true at the sacramental level' would trip an ordinary reader."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "A modern scholar would test us on three different grounds",
+   "source_words": "(answer structure: Our primary sources / Our limits / The reach of our claims / Speculative extensions / The shape of ordinary life / The interpretive claims / The Gnostic boundary)",
+   "type": "other: internal inconsistency",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The answer promises three grounds and then gives seven sections. Both readers agree."
+  },
+  {
+   "answer_words": "Clement's Stromateis, Origen's Against Celsus, Athanasius's On the Incarnation, the letters of Dionysius preserved in Eusebius - those are public, checkable, and we cite them.",
+   "source_words": "alx.source.athanasius-contra-arianos, locus \"I (post-325)\" (alx.gravity.logos-unity)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited record cites On the Incarnation. The only Athanasius work cited here is Contra Arianos."
+  },
+  {
+   "answer_words": "What we claim from named books - Clement's Stromateis, Origen's Against Celsus, Athanasius's On the Incarnation, the letters of Dionysius preserved in Eusebius - those are public, checkable, and we cite them.",
+   "source_words": "And some of the greatest teacher's works survive only in translations made by men with a stake in the outcome. (alx.dw.record text)",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "I uphold the second reader's tier 2. The works named survive in Greek. But the answer later says 'we can cite' logikos, whose Origen source (De Principiis I.5) is 'Translated from the Latin of Rufinus'. It never names the translation thin place that alx.dw.record lists, in an answer about exactly this kind of scrutiny."
+  },
+  {
+   "answer_words": "A scholar can verify that Clement did call philosophy a schoolmaster:",
+   "source_words": "not_for: 'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian (alx.quote.clement-schoolmaster)",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The readers split (first tier 2, second tier 3). I rule tier 3. The lead-in uses the misleading word bare, but the quotation it introduces says 'guardian'. The answer does not treat the word as teacher or headmaster, so what remains is a reader's confusion, not a misleading claim."
+  },
+  {
+   "answer_words": "“Perhaps, too, philosophy was given to the Greeks directly and in the first place, until the Lord should call the Greeks. For philosophy was a guardian to bring the Greek mind to Christ, as the law was for the Hebrews.",
+   "source_words": "Perchance, too, philosophy was given to the Greeks directly and primarily, till the Lord should call the Greeks. For this was a schoolmaster to bring “the Hellenic mind,” as the law, the Hebrews, “to Christ.”",
+   "type": "other: modern rendering presented as the checkable words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Stromateis I.5, anf02 lines 27890-27894. The rendering keeps the meaning, but the answer frames it as the words 'a scholar can verify', and a scholar checking the vendored text would find different wording."
+  },
+  {
+   "answer_words": "When we say rural and Coptic Egypt appears in our record only through the bishop who came to persuade them, never in their own voice, that is visible in the sources.",
+   "source_words": "The majority who could not write left almost nothing. (alx.dw.record text)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "I uphold the second reader's tier 2. No cited record or passage covers a bishop persuading rural Egypt, and 'Coptic' rests on no cited source. 'Only through the bishop' is also stronger than the record's 'almost nothing'."
+  },
+  {
+   "answer_words": "We say pistis meant the soul's first real turn toward God, and we can show that in Clement and Origen.",
+   "source_words": "\"verification_state\": \"named-not-rechecked\" (alx.term.pistis); Faith is the way. (Stromateis II.2, anf02 lines 31965-32602)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "New finding. The pistis record has not been rechecked, and the supplied passages (Stromateis II.2, Contra Celsum I.9) do not plainly show 'the soul's first real turn'. 'We can show that' claims more than the record's state supports, though less sharply than the logikos claim."
+  },
+  {
+   "answer_words": "When we say every rational being - logikos - was made for the Word, we can cite that.",
+   "source_words": "\"citation_specificity\": \"C\", \"verification_state\": \"named-not-rechecked\"; Clement locus: \"(the Logos-kinship register - not yet pinned to a specific chapter; flagged below)\"; Origen I.5: \"Every rational creature, therefore, is capable of earning praise and censure\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree, and I uphold it. The claim itself is Widely Accepted (alx.term.logikos divergence_note). But its Clement locus is unpinned and unresolved, and the Origen passage supplied speaks of praise and censure, not of being made for the Word. In an answer about scrutiny, 'we can cite that' overstates."
+  },
+  {
+   "answer_words": "That is honest service to the participant, but it walks close to speaking about a view rather than from inside one we actually held.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across (alx.dw.record tensions)",
+   "type": "other: frame break",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Project vocabulary ('the participant') and comments on how the voice is built leak into the Representative's speech. Both readers agree."
+  },
+  {
+   "answer_words": "We can describe what the school taught about autexousia",
+   "source_words": "not_for: speaking of the School as documented rather than of a teaching tradition (alx.contested.didaskaleion-institution)",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The second reader rates this tier 2, and I lower it to tier 3. Earlier the answer itself says plainly that the school's institutional continuity is contested, so the visitor is not misled. The later 'what the school taught' is a slip of wording that blurs Clement's and Origen's teaching into an institution."
+  },
+  {
+   "answer_words": "That is true at the sacramental level.",
+   "source_words": "We cannot describe how an illiterate believer in a river village experienced that same freedom.",
+   "type": "other: unclear and unsupported sentence",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "It is not clear what 'that' refers to, and no cited record grounds a claim about villagers' sacramental share in autexousia. Both readers agree."
+  },
+  {
+   "answer_words": "The women present in those pages but not speaking in their own voice - we can say they were baptized, taught, remembered.",
+   "source_words": "the voices of ordinary believers, which survive almost not at all (alx.dw.record use_note.not_for)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers rate this tier 2, and I lower it to tier 3. No cited record or passage speaks of women here. But the claim is not false or misleading about this world: Eusebius records women catechumens and martyrs taught by Origen. The fault is that it is unsourced in an answer about what can be verified."
+  },
+  {
+   "answer_words": "The villages - we have one bishop's account of three days spent persuading them.",
+   "source_words": "locus: \"VII.25 (Dionysius's critical analysis of the Apocalypse)\" (alx.dw.record)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers rate this tier 2, and I lower it to tier 3. The three-day disputation is Dionysius's own account, in Eusebius HE VII.24, so the claim is broadly true. But it is not in any cited record or passage, and it was held with the village presbyters and teachers rather than with 'the villages' as such. The overreach that matters ('rural and Coptic Egypt ... only through the bishop') is logged above."
+  },
+  {
+   "answer_words": "The whole ecology, including those who could not read? That stays open",
+   "source_words": "(no gloss of 'ecology' anywhere in the answer)",
+   "type": "other: unexplained project jargon",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "'Ecology' and 'the catechetical school' are project or specialist terms left unexplained for a general reader."
+  },
+  {
+   "answer_words": "[reading note, alx.quote.clement-schoolmaster reading_card.source_says] Before Christ, philosophy helped the Greeks toward righteousness; now it trains those reaching faith by reasoning.",
+   "source_words": "Accordingly, before the advent of the Lord, philosophy was necessary to the Greeks for righteousness.",
+   "type": "other: project-authored reading note softens the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Both readers agree, and I uphold it as an error in the project-authored note, not in the answer. Stromateis I.5, anf02 lines 27890-27894: the card weakens Clement's 'necessary ... for righteousness' to 'helped ... toward righteousness'. That is the very strong claim the editor sends readers to Elucidation VII on. It is a paraphrase, not a quotation, so I type it 'other' rather than 'misquoted'."
+  }
+ ]
+}

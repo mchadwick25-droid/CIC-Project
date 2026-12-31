@@ -1,0 +1,105 @@
+{
+ "item_id": "i31aee82ac2b4",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Dionysius quotation matches its modern_rendering and the npnf201 text, and the Demetrius and Arsinoe episodes match their records, but Nepos, an 'Egyptian bishop' in the source, is twice called a teacher, and synods and letters are wrongly called new."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Nepos quotation and the Arsinoite conference are used as they work in Dionysius's own setting, loving the man while refuting the book, and Dionysius's way is not made the usual one."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Clement and Origen won their hearing that way, not through appointment' and 'The bishop held that boundary' go beyond what the cited records establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Ruling for the first reader: from its first sentence it says where authority lay and what it rested on in each period, which is what 'established' asks, though the making of presbyters gets little room."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the persuasion-versus-enforcement tension the record names, and it calls Dionysius 'our best', not the usual way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as someone telling their own history, with concrete scenes (three days, morning to evening)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names plainly whose voices survive and whose do not, though it does not flag that the Demetrius story reaches us through an admirer of Origen."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within as 'our' teachers, bishops and 'harder picture'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs long for one question, with a full block quotation and a summary paragraph that restates the arc."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Episkopos and the rule of faith are explained, but 'presbyters', 'synods' and 'Arsinoite' are not."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "When the village churches of the Arsinoite district split over a teacher's book about the end of the world ... loved the dead teacher whose book he was refuting",
+   "source_words": "Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other: wrong role, a bishop called a teacher",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf201 HE VII.24, line 41227ff.; alx.story.arsinoite-conference text ('Nepos, a bishop they loved'); alx.quote.dionysius-nepos reading_card ('Dionysius praises the dead bishop'). In an answer about authority, this was one bishop answering another bishop's book, and the error fits it to the answer's teachers-then-bishops arc. Both readers upheld."
+  },
+  {
+   "answer_words": "with tools the earlier years did not have: exile, letters to every church, and synods",
+   "source_words": "The synods' rulings from the break are lost.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.origen-demetrius telling and use_note ('citing the synodal documents, which are lost'); the alx.dw.councils locus has Demetrius writing 'to the bishops throughout the world'. Synods and letters were already used c. 231. alx.force.post-nicene-authority-shift calls the Nicene change a new scope ('a new doctrinal-boundary scope'), not new tools. Both readers upheld at tier 2."
+  },
+  {
+   "answer_words": "Clement and Origen won their hearing that way, not through appointment. Authority was earned, not conferred.",
+   "source_words": "At this time while Origen was conducting catechetical instruction at Alexandria",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VI.8.1, line 33134; alx.story.origen-demetrius reading_card ('leaving the school to Heraclas'); alx.dw.councils says only 'Authority went to proven wisdom'. Eusebius (HE VI.3, not supplied) has Demetrius entrusting the instruction to Origen, so a flat 'not through appointment' is unsupported and may be false. Both readers upheld."
+  },
+  {
+   "answer_words": "The bishop held that boundary.",
+   "source_words": "The handed-down summary of apostolic teaching - one God, the Christ, the Spirit, the resurrection - carried by the churches and used as the frame within which Scripture was read and speculation bounded.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.kanon-pisteos informational sense: the churches carry the rule, and its witness is the teacher Origen. alx.term.episkopos does say the bishop 'guards what the community received', which partly supports the sentence. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "They stood on what the community could see in them - wisdom tested through years, lives lived openly, and love for those they taught.",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils text; alx.term.didaskalos ('authority rests on visible wisdom'). No cited record supplies 'lives lived openly' or 'love for those they taught'."
+  },
+  {
+   "answer_words": "When Origen was ordained in another city without his own bishop's consent, his bishop Demetrius condemned the ordination and Origen left Alexandria. That was the bishop's power, exercised.",
+   "source_words": "Nearly all we know of what came next comes from Eusebius. He admired Origen, and he was hostile to the memory of Demetrius.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.origen-demetrius telling and absent_detail. The episode is told as plain fact, with no mention that it reaches us through an interested narrator."
+  },
+  {
+   "answer_words": "Reading note (project-authored) on alx.story.arsinoite-conference, contributes: 'It shows disputed belief settled by patient argument, not decree.'",
+   "source_words": "the result was a decided victory for Dionysius. He was evidently afraid, however, that the book of Nepos, which was widely circulated, would still continue to do damage ... chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 HE VII.24 editor's note (lines 41227-41382). The note holds for the local conference, but it should say that the settlement was local and that Dionysius also had to answer the book in writing. Its own 'open' field half-concedes this."
+  }
+ ]
+}

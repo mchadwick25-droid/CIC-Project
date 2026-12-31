@@ -1,0 +1,113 @@
+{
+ "item_id": "i77e1ceb588e9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There is no misquotation, but the answer denies the exclusionary purpose that Contra Celsum III.51 gives for examining candidates, and it adds claims no cited record carries (baptism called a mysterion; the hope to kindle love for the Word)."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's screening of entrants is softened into encouragement, and the literate tradition's lifelong formation steps are moved into the pre-baptismal road."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Unmarked extensions go past the records: the gravity record's sequence (which includes illumination, that is, baptism itself) is given as the steps of joining, and mysterion is applied to baptism."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "A sequence emerges (teaching and testing, baptism, the table), but the concrete stages Origen gives are missing, the promised 'short way' never comes, and digressions bury the steps."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names the school-versus-community tension honestly, yet it still presents the school tradition's formation steps as the road 'for most'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has vivid lines ('the water and the table', 'led as far as you could walk'), but record sentences stitched in verbatim read stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what cannot be shown: the teaching given to the unlettered, and the documentary gap back to the apostles."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks throughout as a member, in the community's own words and convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long and diffuse for a step-by-step question, with detours into apostolic continuity and mystery."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The Greek terms are glossed, but 'depth-formation', 'breadth-formation' and 'poles separated by population' are unexplained project jargon."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Formation meant healing, step by step, and the steps were catechesis, purification, illumination, knowledge, and wisdom.",
+   "source_words": "The steps are catechesis, purification, illumination, knowledge, and wisdom. It is not the same as theosis. ... This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation, description and use_note.not_for ('claiming it is Primary for the whole community'). Under 'The teaching was gradual', the answer makes a lifelong formation sequence into the pre-baptismal steps of joining, but illumination is baptism itself (alx.term.photismos: 'The light given at baptism'), and knowledge and wisdom come after it. Both readers' tier 2 findings are upheld."
+  },
+  {
+   "answer_words": "And you were watched: not to catch you failing, but to see whether the teaching was taking root.",
+   "source_words": "there are certain persons appointed to make inquiries regard ing the lives and behaviour of those who join them, in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868). The source names exclusion as a purpose of the inquiry, and the answer denies it. The passage also gives the clearest staged detail on offer ('one class of those who are beginners, and are receiving admission, but who have not yet obtained the mark of complete purification'), and the answer leaves it out. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "That is what we hoped the teaching would do: kindle love for the Word himself, through the words taught and the teacher who taught them.",
+   "source_words": "Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record states this as the aim of catechesis. The only nearby support is a manifestation in alx.gravity.soul-transformation, and its passage (Gregory's Address) is unresolved; Gregory describes one pupil's study with Origen, not pre-baptismal teaching. 'That' also points back to nothing. The first reader's tier 2 is upheld over the second reader's tier 3, because one pupil's experience is presented unmarked as the hope of the whole community."
+  },
+  {
+   "answer_words": "We called what happened in baptism a mysterion - not a puzzle waiting to be solved, but a depth known only from inside.",
+   "source_words": "Clement treats mystery as the movement from surface to depth in both Scripture and formation; Origen reads Scripture's depths as genuinely present but received only as far as the reader's formation allows.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.mysterion, evidential sense; its sources (Stromateis I, V; De Principiis IV) concern Scripture and formation. Neither alx.term.baptism nor alx.term.photismos uses the word, yet the answer gives the naming as the community's own usage. Both readers' findings are upheld."
+  },
+  {
+   "answer_words": "The answer depends on when you ask it - the long way or the short way - and on what kind of person you were.",
+   "source_words": "The staged instruction of those coming to baptism - often years long, with teaching, testing, prayer, and a changed life expected before the water.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.term.katechesis, informational sense. The answer never describes a 'short way' or how the road changed over time, and no cited record describes a short way in."
+  },
+  {
+   "answer_words": "For most, the road was long.",
+   "source_words": "The school side is well attested. The community side is thinly attested.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension, description. The confident 'for most' sits badly with the answer's own later admission that it cannot say what the teaching for the unlettered looked like."
+  },
+  {
+   "answer_words": "One pole was the depth-formation the school could give the few. The other was the breadth-formation owed to the whole worshipping community. The poles were separated by population.",
+   "source_words": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population.",
+   "type": "other: construction-record jargon copied into the voice",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension, description. The record's analytic language is copied almost word for word and never explained to the visitor."
+  },
+  {
+   "answer_words": "What we cannot show, and did not think to show, is documentary proof of unbroken practice for each rite back to the apostles.",
+   "source_words": "This witness claims the community received baptism, eucharist, scripture and the rule of faith from the apostles, citing Origen, while conceding a documentary gap.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic, use_note.means. The paragraph is faithful to its record but names no step in joining, so it adds bulk to a step-by-step answer. The first reader's tier 2 finding on 'The teaching had levels...' is not upheld: reading Scripture at levels suited to the hearer is attested in alx.term.mysterion and the allegoria lexicon entry, and nothing in the answer makes those levels secret or exclusive."
+  }
+ ]
+}

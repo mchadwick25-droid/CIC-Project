@@ -1,0 +1,85 @@
+{
+ "item_id": "r565c0380a0c6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Pliny details (a governor unsure what to do, two enslaved women tortured, the word ministrae, a letter to the emperor) match the records and the known letter, and nothing is quoted or misdated, though the Pliny passage itself did not resolve in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny's letter is presented as an outsider's report produced by torture, which is how it works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It refuses to invent, but 'Even what they said under torture reaches us only as he chose to record it' suggests some of their words survive, when Pliny reports only his conclusion."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says straight away that her own words cannot be given and why, then gives what can be known."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's voice separate from the governor's outside view, and is clear about whose writing survives."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is grave and humane and speaks plainly, without a pile of disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silence of the sources is stated plainly, and the uncertain meaning of ministrae is handled with care."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('our rooms', 'among us') facing the limits of its own record."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to a hard question, and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The one technical word, ministrae, is explained as it is introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years is used, and Pliny's letter falls inside its window."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the one real witness, but leaves out what Pliny says the questioning showed (the oath, the dawn hymn, the meal) and the wider point about who could write."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Even what they said under torture reaches us only as he chose to record it.",
+   "source_words": "The women's own words were extracted under torture and not even those were recorded; what survives is what their torturer chose to report.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.ministrae senses.evidential; Pliny 10.96 reports only his finding ('nothing except a superstition depraved and immoderate'), not their statements."
+  },
+  {
+   "answer_words": "the enslaved among us are among those we cannot let you hear",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The statement is sweeping. The Shepherd's author Hermas describes himself as once sold as a slave (Vision 1.1, anf02, not opened here), and outside accounts record words of enslaved martyrs, so 'cannot let you hear' any enslaved member may overstate the silence. The record pahc.witness.what-we-never-settled supports the narrower 'almost none'."
+  },
+  {
+   "answer_words": "A Roman governor, unsure what to do about the Christians brought before him, had them tortured to learn what our community did, and then wrote to the emperor.",
+   "source_words": "",
+   "type": "other: not checkable against the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Pliny 10.96 passage did not resolve (source_passages_unresolved). The claim matches the record pahc.story.pliny-interrogation, but no source passage was available to check it against."
+  }
+ ]
+}

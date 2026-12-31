@@ -1,0 +1,12 @@
+source_file: dowling_sketches-of-georgian-church-history_spck1912.txt
+assignments:
+- row_id: dowling_sketches-of-georgian-church-history_spck1912--sketches-of-georgian-church-history
+  work: 'Dowling, Sketches of Georgian Church History (London: SPCK, 1912)'
+  author: dowling
+  locus: 'The chapter on St Ketevan, Queen of Kachetia, Chapter XX: file lines 7582-7958 (host 7570-7946); further notices at file lines 1614, 1939 and 4345-4349 (host 1602, 1927, 4333-4337). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - georgian-church-1650-1811
+  role: context
+  confidence: needs-ruling
+  note: 'A later history by an Anglican archdeacon (1912), in English, giving the martyrdom of Queen Ketevan in 1627 and the Georgian church''s calendar. Context only; he writes from printed sources and does not speak for the Georgian church. OCR good. Held also ahead of S-78.'
+  language: eng

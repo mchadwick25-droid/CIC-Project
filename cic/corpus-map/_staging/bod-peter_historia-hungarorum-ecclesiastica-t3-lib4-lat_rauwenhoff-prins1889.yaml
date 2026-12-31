@@ -1,0 +1,12 @@
+source_file: bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889.txt
+assignments:
+- row_id: bod-peter_historia-hungarorum-ecclesiastica-t3-lib4-lat_rauwenhoff-prins1889--historia-hungarorum-ecclesiastica
+  work: 'Petrus Bod, Historia Hungarorum ecclesiastica, Tomus III, Lib. IV (Leiden: Brill, 1889)'
+  author: bod-peter
+  locus: 'Whole volume; Book IV from file line 206 (Caput I at file line 216, Pest commission of 1721 at file line 555, Maria Theresa in Hungary at file line 11941). Add 12 to OCR (host) line numbers for this file''s own.'
+  atlas_ids:
+  - hungarian-and-transylvanian-protestantism-1650-1815
+  role: tradition
+  confidence: provisional
+  note: 'A history in Latin by a Reformed minister and synod notary (title page), covering the 18th century within this entry''s window; read the editor''s preface and contents (file lines 116-205) as later matter. OCR fair to good; check quotations against the page image.'
+  language: lat

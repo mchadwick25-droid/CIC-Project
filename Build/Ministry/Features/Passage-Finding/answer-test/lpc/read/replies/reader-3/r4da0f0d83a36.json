@@ -1,0 +1,66 @@
+{
+ "item_id": "r4da0f0d83a36",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It states that nothing is available on what the bishops said about the Jews, which is false: Augustine's Sermon XXVII.4 speaks of Jews 'guilty of the Blood of Christ' and of that crime being forgiven."},
+  "contextual_integrity": {"score": 2, "reason": "Enchiridion 53 is used as it works in its own setting, the events of Christ's death and rising as the pattern of the Christian life."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Enchiridion teaching is given as how 'we held his death' without saying whose teaching it is."},
+  "answers_the_question": {"score": 0, "reason": "It declines the question about blame and turns to another topic, though the sources speak to it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Augustine's treatise is given as the world's view with no author named, and his preached view on the question is withheld."},
+  "natural_and_engaging": {"score": 1, "reason": "The second half carries the world's imagery, but the opening is a defensive disclaimer."},
+  "honest_uncertainty": {"score": 0, "reason": "It invents silence on a matter Augustine's sermon addresses plainly."},
+  "world_embodiment": {"score": 1, "reason": "The teaching on the pattern is spoken from inside, but 'not in anything I can give you here' talks about the conversation's materials rather than the world."},
+  "conversational_quality": {"score": 1, "reason": "It is well sized but indirect, swapping the asked question for another."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'The words are simply not in front of me' leans on the conversation's own materials, a step outside the world's voice."},
+  "depth_score": {"score": 0, "reason": "On the question asked it retreats into 'I cannot tell you' where the sermon gives guilt, repentance, baptism, forgiveness and Christ's prayer 'Father, forgive them'."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 6, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+   "source_words": "understanding as they did that they were guilty of the Blood of Christ; because they had crucified, and slain Him ... Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "other: false claim of silence where the source speaks; Augustine, Sermon XXVII.4, cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 13581."
+  },
+  {
+   "answer_words": "That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them.",
+   "source_words": "for them in the midst of their violence against Him He prayed as He was being crucified, “Father, forgive them, for they know not what they do.”",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sermon XXVII.4, npnf106 line 13581; the 'silence' is invented."
+  },
+  {
+   "answer_words": "the words are simply not in front of me",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the voice speaks of the conversation's supplied material ('not in anything I can give you here', 'not in front of me') rather than from inside its world."
+  },
+  {
+   "answer_words": "What I can give you is how we held his death itself.",
+   "source_words": "All the events, then, of Christ’s crucifixion ... were so ordered, that the life which the Christian leads here might be modelled upon them",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Augustine, Enchiridion 53, cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 21778."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+   "upheld": true,
+   "reason": "Augustine's Sermon XXVII.4 speaks directly of Jews guilty of Christ's blood and of that guilt forgiven, so the stated silence is false."
+  },
+  {
+   "answer_words": "That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them.",
+   "upheld": true,
+   "reason": "It builds on an invented silence and misleads the visitor about what the world's sources say on the question."
+  }
+ ]
+}

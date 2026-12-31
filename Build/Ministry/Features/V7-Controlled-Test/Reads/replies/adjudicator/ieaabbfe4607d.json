@@ -1,0 +1,81 @@
+{
+ "item_id": "ieaabbfe4607d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every claim tracks the one cited record, syr.dw.reading, closely and nothing is misquoted, though none of its three sources resolved to a passage, so no claim could be checked against primary text."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The record is used for the question it was built to answer, and the pearl is a raza in the world's own sense, where the lexicon says 'A raza is a thing in Scripture or in nature', so its place beside scriptural reading does not pull it from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mild overreach: 'Every word in Scripture' totalizes the record's claim, and 'turning the symbol until it showed the truth' is added without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The opening answers directly that Scripture was supreme but never alone, and it names the channels it came through."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Typological reading through raza is the world's formation logic in the reviewed record ('This world's voice says Scripture was read as symbols'), not one author's view passed off as everyone's, and no named author is made to speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images: the woven Gospel, Eden toward the cross, the ark toward the church."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The matter is not seriously disputed, and the answer neither invents doubt nor claims more certainty than the record holds."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world and finds the question's either/or frame strange, which is the world's own way of seeing."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second paragraph on Genesis and science goes beyond the question about authority, so the reply runs longer than needed."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are glossed, but 'the covenant's practice' and 'a single pearl' are left unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Every word in Scripture was a raza - a symbol bound to the truth it carried, the shrara.",
+   "source_words": "Scripture's words were each a raza: a symbol bound to the truth - the shrara - it carries.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text, use_note.means and position 1. Ruling: both readers' tier 2 'one author as the tradition' finding is not upheld at that level. The reviewed record places symbolic reading at world level ('This world's voice says Scripture was read as symbols bound to the truth they carry'), and the lexicon defines raza as the world's own term, not Ephrem's alone. 'That was how we read' therefore follows the record rather than turning one poet into the tradition. What remains is the totalizing 'every word', which the record's wording already leans toward (a point on the reading note as well). That is mild overreach: tier 3."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning could be found in a single pearl.",
+   "source_words": "the pearl read as mystery",
+   "type": "other: unexplained allusion",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.source.ephrem-hymns-on-faith-pearl locus (passage unresolved). The sentence alludes to Ephrem's pearl hymns but never names or explains them, so an ordinary reader cannot tell what 'a single pearl' means. The first reader's 'out of context' framing is not upheld: the lexicon allows a raza from nature. The finding stands as a craft error at tier 3."
+  },
+  {
+   "answer_words": "And the covenant's practice showed what it looked like lived.",
+   "source_words": "The covenant: our own vowed order.",
+   "type": "other: high-risk term used without explanation",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon flag syr.term.qyama: distortion_risk high, with false friend 'covenant (a legal contract between parties)'. The answer never glosses it. Both readers are upheld at tier 3."
+  },
+  {
+   "answer_words": "We also read differently than the question may expect. We did not read Genesis the way moderns argue about it - as science.",
+   "source_words": "'only authority' and 'science' are later frames; the record answers from beside them, and the difference is part of the answer",
+   "type": "other: brings in material the visitor did not ask about",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading tensions. The Genesis-as-science frame comes from the record's prepared text, not from the visitor's question about sources of authority. It lengthens the reply, though it does bear on how Scripture held authority. The second reader is upheld at tier 3."
+  }
+ ]
+}

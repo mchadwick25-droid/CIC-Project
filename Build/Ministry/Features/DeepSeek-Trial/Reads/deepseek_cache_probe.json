@@ -1,0 +1,10 @@
+[
+ {
+  "call": 1,
+  "error": "Bedrock Converse call failed: An error occurred (AccessDeniedException) when calling the Converse operation: You invoked an unsupported model or your request did not allow prompt caching. See the documentation for more information."
+ },
+ {
+  "call": 2,
+  "error": "Bedrock Converse call failed: An error occurred (AccessDeniedException) when calling the Converse operation: You invoked an unsupported model or your request did not allow prompt caching. See the documentation for more information."
+ }
+]

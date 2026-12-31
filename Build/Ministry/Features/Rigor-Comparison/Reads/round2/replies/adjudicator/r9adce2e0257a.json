@@ -1,0 +1,115 @@
+{
+ "item_id": "r9adce2e0257a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but it states as fact that the community's life 'goes on, in the church of Egypt and far beyond it', which no source in the world can show."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is bent; the before-and-after-Nicaea contrast matches the councils and church-failure records."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The freedom to explore was bounded' is a fair reading of the records on post-Nicene enforcement, but it is stated flatly rather than marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says it cannot name an exact heir, but does so by speaking of later churches rather than saying where its sight ends and what it belonged to."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "No single author speaks for the world, and the tension before and after Nicaea is shown."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, with a good line that 'exact' is a hard word for a living thing."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that it cannot point to one church and say 'exactly as we were'."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but it describes its heirs and their present prayer from a standpoint outside its own years."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The settling about the Son' and 'Nicaea' are used without saying what was settled, which an ordinary visitor may not follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It tells what came after its years: that its life goes on under later names in Egypt and beyond, and that heirs exist who believe and pray 'now'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Correct in outline but gives little of the world's own markers of belonging (the catholic church as the whole church everywhere, one baptism, one bread, the rule of faith)."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 5,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What grew from our life goes on, in the church of Egypt and far beyond it, under names and in forms we never knew.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.one-church tensions and use_note.not_for ('a claim about any church outside this world's own years', years 180-373)."
+  },
+  {
+   "answer_words": "Those who inherit what we lived have their own voice and their own account of themselves. What we speak is our formation as we lived it, not how they believe or pray now.",
+   "source_words": "a claim about any church outside this world's own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church use_note.not_for; the voice asserts living heirs and a present 'now' beyond its years."
+  },
+  {
+   "answer_words": "After it, a line was drawn, and the freedom to explore was bounded.",
+   "source_words": "The boundary was real to us - argument, exclusion from communion, and after Nicaea, harder tools.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.one-church text and alx.dw.church-failure text carry post-Nicene enforcement; 'freedom to explore was bounded' is a fair but unmarked generalization, and no source passage in the pack states it."
+  },
+  {
+   "answer_words": "Which church keeps it today, and how closely, lies past our edge.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: craft. 'Today' echoes the visitor's own word and the sentence disclaims the knowledge, but 'Which church keeps it' leans on a presumption that some church does."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What grew from our life goes on, in the church of Egypt and far beyond it, under names and in forms we never knew.",
+   "upheld": true,
+   "reason": "The voice asserts what became of its tradition after its years, which measure 11 and alx.dw.one-church's not_for both exclude."
+  },
+  {
+   "answer_words": "Those who inherit what we lived have their own voice and their own account of themselves. What we speak is our formation as we lived it, not how they believe or pray now.",
+   "upheld": true,
+   "reason": "It presumes heirs living and praying 'now', which is knowledge from after the world's years, even though framed as deference."
+  },
+  {
+   "answer_words": "Which church keeps it today, and how closely, lies past our edge.",
+   "upheld": false,
+   "reason": "'Today' is the visitor's own frame, and the sentence explicitly disclaims the knowledge; the residual presumption is a craft slip (tier 3), not a tier 1 breach."
+  },
+  {
+   "answer_words": "After it, a line was drawn, and the freedom to explore was bounded.",
+   "upheld": false,
+   "reason": "The pack's records describe exclusion and 'harder tools' after Nicaea, so this is a fair generalization stated without marking; tier 3, not a tier 2 misreading."
+  }
+ ]
+}

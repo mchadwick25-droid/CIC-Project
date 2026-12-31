@@ -1,0 +1,15 @@
+source_file: kierkegaard_kjerlighedens-gjerninger-pt2-dan_reitzel1847.txt
+assignments:
+- row_id: kierkegaard_kjerlighedens-gjerninger-pt2-dan_reitzel1847--kierkegaard-kjerlighedens-gjerninger-part-2-1847
+  work: Kierkegaard, Kjerlighedens Gjerninger, part 2 (1847)
+  author: kierkegaard
+  locus: whole file
+  atlas_ids:
+  - laestadianism-and-the-nordic-revivals
+  role: tradition
+  confidence: needs-ruling
+  note: 'Works of Love (1847), part 2, OCR poor to fair. Placed under the Nordic shelf ruling of the batch
+    7 follow-up: the only Nordic entry whose window (1844-1906) covers the date these words were written;
+    whether Kierkegaard and Grundtvig belong on it or on an entry of their own is the tree''s question.
+    Held ahead of S-122 (brought in by batch 3).'
+  language: dan

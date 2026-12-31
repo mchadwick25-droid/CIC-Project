@@ -1,0 +1,13 @@
+source_file: ainsworth-henry_true-confession-of-the-faith-1596_with-broughton-epistle.txt
+assignments:
+- row_id: ainsworth-henry_true-confession-of-the-faith-1596_with-broughton-epistle--true-confession-of-the-faith
+  work: A True Confession of the Faith (1596)
+  author: ainsworth-henry
+  locus: the Confession only, file lines 12 to 2408; the bound-in Epistle of Broughton from 2409 is a
+    different work and is not assigned
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: 'A confession of faith of 1596 by those the title page calls "falsely called Brownists"; the Ainsworth
+    attribution rests on the host record. Held ahead of S-01. Second witness: OCR poor.'

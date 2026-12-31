@@ -1,0 +1,16 @@
+source_file: parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839.txt
+assignments:
+- row_id: parish-woodbine_buenos-ayres-and-the-provinces-of-the-rio-de-la-plata_london1839--san-luis-memorial-1768-guarani
+  work: Memorial of the cabildo of San Luis, 28 February 1768, in Guaraní (Parish, Buenos Ayres, 1839, appendix
+    no. 5)
+  author: parish-woodbine
+  locus: appendix no. 5, file lines 18463 to 18529 (host lines 18451-18517)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: 'Written in Guaraní by the cabildo and caciques of the mission town of San Luis at the expulsion of
+    the Jesuits, asking the governor to leave the Fathers with them: the Guaraní voice in its own language,
+    printed by Parish in 1839. The Guaraní OCR loses accents; quotations need the page image. The Spanish translation
+    is in Hernández 1913, tomo II, doc. 64.'
+  language: grn

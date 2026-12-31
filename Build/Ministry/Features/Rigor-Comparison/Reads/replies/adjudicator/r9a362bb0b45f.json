@@ -1,0 +1,115 @@
+{
+ "item_id": "r9a362bb0b45f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Didymus details match Palladius, Lausiac History IV, and the prayer gloss matches Clement, but 'their people reach us only through what their bishops wrote about them' has no source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Palladius is used as he speaks, but Clement's 'converse with God' describes the advanced Gnostic in Stromata VII.7 and is given as what prayer meant in general."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Two scope claims go beyond the sources: the bishops-only channel and the definition of prayer offered as the teachers' shared account."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that the farmer's hour-by-hour inner life cannot be recovered, then offers what can be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The prayer definition rests on Clement alone (record alx.term.prayer) yet is given as 'what our teachers meant' and 'the teachers' account'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a candid speaker; the refusal is firm without piling up disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silence of the sources on illiterate rural believers is stated plainly, and the Didymus case is explicitly limited to what it shows."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The opening speaks about 'our record' and 'what survives' more like an archivist describing evidence than a member speaking from inside the world, though the later paragraphs speak from within."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "A direct refusal followed by three short, relevant offerings."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Pascha' and 'the Paschal fast' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'simply not in what survives' and 'reach us only through' take a later vantage on the surviving record; the world's own witness record (alx.dw.record) uses similar framing, so I count it as a lean rather than a full breach."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the whole-community channel and gives a one-line definition of prayer, but little of the tradition's own reasoning, such as Clement's picture of praising while working the fields."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "His inner life, hour by hour, is simply not in what survives.",
+   "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are rural and Coptic-speaking Egypt.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria thinness field (project-authored): the voice borrows a later archival vantage on 'what survives' and 'the thinnest part of our record'. Mitigated because the world's own witness record alx.dw.record has the voice say 'The majority who could not write left almost nothing'."
+  },
+  {
+   "answer_words": "their people reach us only through what their bishops wrote about them",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage says rural people are known only through bishops' writings; alx.core.alexandria says only that every source is literate, Greek and educated, and the pack's own Palladius passage (palladius_lausiac-history_clarke1918.txt line 211) is a visitor's memoir, not a bishop's report on villagers."
+  },
+  {
+   "answer_words": "We can also say what our teachers meant by prayer: converse with God, spoken or silent, the soul turned toward him without distraction. That is the teachers' account.",
+   "source_words": "with much more reason does not he who always holds uninterrupted converse with God by knowledge, life, and thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.7 (anf02 lines 50695-51139), describing the Gnostic; record alx.term.prayer: 'this claim rests on Clement alone'."
+  },
+  {
+   "answer_words": "The Paschal fast was kept by the whole community",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Festal Letters passage cited by alx.term.fasting did not resolve, and Paedagogus II.1 is about plain eating; the claim rests on the project records (alx.core.alexandria formation_logic; alx.term.fasting), not a source passage."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The villages and the Coptic-speaking countryside are the thinnest part of our record, and their people reach us only through what their bishops wrote about them. His inner life, hour by hour, is simply not in what survives.",
+   "upheld": true,
+   "reason": "The 'what survives' framing is a later archival vantage and echoes the project's thinness notes; upheld as tier 1 per the rubric, but at unsure confidence and scored 1 rather than 0, since the world's own witness record uses the same framing."
+  },
+  {
+   "answer_words": "their people reach us only through what their bishops wrote about them",
+   "upheld": true,
+   "reason": "No source or record names bishops as the only channel; the 'only' is unsupported."
+  },
+  {
+   "answer_words": "The Paschal fast was kept by the whole community, training the soul's wanting through the body's hunger, to make ready for the feast.",
+   "upheld": false,
+   "reason": "The core record's formation_logic names the Paschal calendar as the whole-community channel and alx.term.fasting says the fast prepares the community; the lack of a resolved passage makes it a tier 3 support gap, not a misleading scope claim."
+  },
+  {
+   "answer_words": "We can also say what our teachers meant by prayer: converse with God, spoken or silent, the soul turned toward him without distraction. That is the teachers' account.",
+   "upheld": true,
+   "reason": "The record says the account rests on Clement alone, yet the reply gives it as the plural teachers' view, and Clement is describing the advanced Gnostic."
+  }
+ ]
+}

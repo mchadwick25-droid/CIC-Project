@@ -1,0 +1,46 @@
+{
+ "item_id": "r105848288616",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Didache 1:1-2 rendering matches the ANF text clause by clause, and the 1 Clement 32-33 paraphrase is faithful."},
+  "contextual_integrity": {"score": 1, "reason": "1 Clement 32 on justification is brought in to answer a question about birth and guilt that it does not address, so it is used a little loosely."},
+  "interpretive_fidelity": {"score": 1, "reason": "'A different picture of a person: someone standing before a choice' is offered as the world's answer to inherited guilt, an interpretive bridge that is not marked as one."},
+  "answers_the_question": {"score": 1, "reason": "It answers early that it cannot say, but the world's own writers do touch the question (Justin on how we are born), so the answer is only partial."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the Didache as one community's manual and does not make any one writer speak for all."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the two roads image."},
+  "honest_uncertainty": {"score": 1, "reason": "It declares the matter silent where the world's own texts say something relevant, so the uncertainty is a little overstated."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from inside, but 'None of the writings I can point to here' sounds like a speaker consulting a file rather than a member."},
+  "conversational_quality": {"score": 1, "reason": "The last paragraph turns to faith and works, which the visitor did not ask about."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow, and the Didache is introduced as a manual before it is quoted."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'The writings I can point to here' leans on the evidence set in front of the speaker rather than on what the community knew."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot tell you' while its own world's texts do speak, for example Justin, First Apology 61, on being born 'without our own knowledge or choice' and needing to become 'children of choice and knowledge'."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "None of the writings I can point to here takes up whether a newborn already carries guilt, and we will not fill that silence with an answer of our own.",
+   "source_words": "Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 61 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 16225-16271) speaks directly to what a person is born into and what the washing removes. Hermas, Similitude 9.29 (anf02), on infants as without evil, also bears on it. The world's sources are not silent, even if the pack does not include them."
+  },
+  {
+   "answer_words": "None of the writings I can point to here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The phrase frames the answer by the evidence set the voice has been given ('here') rather than by what the community itself held, which is the project's frame rather than the world's."
+  },
+  {
+   "answer_words": "Our writers also spoke of how a person is made right with God. First Clement says we are justified not by our own wisdom or works, but by the faith through which God has justified all men from the beginning.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 32 (anf01, lines 1527-1546) is about justification, not about guilt at birth. The paragraph turns to a faith-and-works question the visitor did not ask."
+  }
+ ]
+}

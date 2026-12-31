@@ -1,0 +1,12 @@
+source_file: laud_works-v3-devotions-diary-history-of-troubles_lact1853.txt
+assignments:
+- row_id: laud_works-v3-devotions-diary-history-of-troubles_lact1853--laud-works-vol-3-1853
+  work: Laud, Works vol. 3 (1853)
+  author: laud
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: Laud's devotions, diary and own account of his trial, in the Parker edition. It sits on the
+    nearest entry because S-108 is not on the tree. OCR good. Held for S-108.

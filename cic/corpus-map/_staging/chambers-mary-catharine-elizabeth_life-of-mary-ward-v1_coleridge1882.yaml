@@ -1,0 +1,12 @@
+source_file: chambers-mary-catharine-elizabeth_life-of-mary-ward-v1_coleridge1882.txt
+assignments:
+- row_id: chambers-mary-catharine-elizabeth_life-of-mary-ward-v1_coleridge1882--chambers-the-life-of-mary-ward-vol-i-1882-with-her-letters
+  work: Chambers, The Life of Mary Ward, vol. I (1882), with her letters
+  author: chambers-mary-catharine-elizabeth
+  locus: whole file
+  atlas_ids:
+  - recusant-english-catholicism
+  role: context
+  confidence: needs-ruling
+  note: A life of Mary Ward by a member of her Institute (1882), printing many of her letters in English.
+    Context, with primary letters inside. Held for S-68.

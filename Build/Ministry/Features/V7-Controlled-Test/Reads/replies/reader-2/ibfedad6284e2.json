@@ -1,0 +1,89 @@
+{
+ "item_id": "ibfedad6284e2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Polycrates quotation silently drops the ellipsis that marks a long omission and adds the word 'So', so it is not verbatim against the approved modern rendering."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycrates' letter is about the date of Passover, but it is placed straight after a sentence on bishops versus elders, and it is given without its setting: the Quartodeciman dispute and Victor's excommunication of Asia."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The arguments that split later traditions into separate churches came after us' passes over the fact that the very letter it quotes led Rome to cut Asia out of communion inside this world's window."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once ('None that we know of') and explains why: the questions that separated later traditions were still open."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Didache order to one community and shows the leadership question as unresolved inside the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "A long block quotation dominates the answer and is never explained, and the Constantine aside arrives abruptly."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly how far the Didache order reached is unknown and that the world closed before later lines were settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, naming what 'was still being argued among us'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A fairly simple question gets an eight-sentence quotation whose bearing on the question is left unstated."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Polycrates, Victor of Rome, 'the exact day' and 'the day when the people put away the leaven' are never explained, so the quoted paragraph needs specialist knowledge."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "For in Asia great luminaries have gone to their rest, and they will rise again on the day the Lord comes. And I too, Polycrates, the least of you all,",
+   "source_words": "For in Asia great luminaries have gone to their rest, and they will rise again on the day the Lord comes... And I too, Polycrates, the least of you all,",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.quote.polycrates-to-victor, modern_rendering; source anf08 lines 72578-72600, which shows the omitted list (Philip, John, Polycarp, Thraseas, Sagaris, Melito ... 'These all kept the passover on the fourteenth day of the month'). The answer removes the ellipsis, so two separated passages read as one continuous text."
+  },
+  {
+   "answer_words": "So I am not frightened by the things people say to terrify us.",
+   "source_words": "I am not frightened by the things people say to terrify us.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.quote.polycrates-to-victor, modern_rendering. The word 'So' is added inside the quotation marks. It is small, but the quote is no longer verbatim."
+  },
+  {
+   "answer_words": "We never agreed on whether one bishop or a council of elders should lead. Polycrates told Victor of Rome that he would not be frightened into changing what his own relatives had held:",
+   "source_words": "The dispute is over the date of the Passover: Asia kept it on the fourteenth day of the month whenever it fell, Rome always on a Sunday. \"The things which are said to terrify us\" is Victor's threat to cut Asia out of communion, which he then did.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.polycrates-to-victor, modern_lens_note; source anf08 lines 72578-72600 ('Concerning the Day of Keeping the Passover'). Placed after the leadership sentence and given no setting, the quotation reads as if it concerned church government. The answer never says the dispute is about the Passover date, nor that Victor carried out the threat."
+  },
+  {
+   "answer_words": "The arguments that split later traditions into separate churches came after us.",
+   "source_words": "\"The things which are said to terrify us\" is Victor's threat to cut Asia out of communion, which he then did.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.polycrates-to-victor, modern_lens_note (c. 189-199, inside the window). A break in communion over practice is already happening in the episode the answer quotes, so the clean 'came after us' line is too tidy."
+  },
+  {
+   "answer_words": "Constantine, whose reign some call a watershed, came more than a hundred years after our own record ends. He is simply not part of our story.",
+   "source_words": "We can't tell you whether Constantine corrupted anything either. He reigned more than a hundred years after our own record ends. He is simply not part of our story.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view. The visitor did not mention Constantine, and the lines, carried over from a record written for a different question, sit unprompted in this answer. This is a craft defect."
+  }
+ ]
+}

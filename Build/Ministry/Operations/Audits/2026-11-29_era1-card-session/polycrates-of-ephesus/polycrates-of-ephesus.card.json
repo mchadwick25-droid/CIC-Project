@@ -1,0 +1,520 @@
+{
+  "shortDescription": "Polycrates was bishop of Ephesus, in the Roman province of Asia, near the end of the second century, and led the bishops of Asia in keeping Easter on the day of the Jewish Passover. When Victor, the bishop of Rome, pressed for one custom, he answered in a letter that named the apostles and martyrs buried in Asia, and refused to give the day up.",
+  "knownFor": "Bishop of Ephesus who led the bishops of the Roman province of Asia in keeping Easter on the day of the Jewish Passover, whatever day of the week it fell, and defended the custom in a letter to Victor of Rome.",
+  "otherNames": [
+    "Polycrates"
+  ],
+  "datesNote": "Bishop while Victor was bishop of Rome; Jerome of Strido says he flourished under the emperor Severus",
+  "placeNote": "Ephesus",
+  "role": "Bishop of Ephesus",
+  "timeline": [
+    {
+      "when": "About 189",
+      "headline": "Victor becomes bishop of Rome",
+      "witness": "Eusebius, Church History",
+      "lines": [
+        {
+          "when": "About 189",
+          "text": "Victor becomes bishop of Rome, in the tenth year of the emperor Commodus.",
+          "reference": "Eusebius, Church History V.22.1 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31002-31003)",
+          "note": "Eusebius gives the tenth year of Commodus; McGiffert counts it as 189 (lines 31003-31005). Victor is the bishop to whom Polycrates later writes."
+        }
+      ]
+    },
+    {
+      "when": "Date unknown",
+      "headline": "Polycrates, bishop of Ephesus",
+      "lines": [
+        {
+          "when": "Date unknown",
+          "text": "He is bishop of the parish of Ephesus.",
+          "reference": "Eusebius, Church History III.31.2 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 19072-19079)",
+          "note": "No source gives the year he became bishop or the year he died (McGiffert's note, lines 31099-31101)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "Seven of his relatives were bishops, and he is the eighth; he says he follows the tradition of his relatives, some of whom he has closely followed.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.6 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31385-31388)",
+          "note": "Which churches his relatives led is not known."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Eusebius lists him among the bishops of the time, and says he has named only those whose soundness of faith has come down in writing.",
+          "reference": "Eusebius, Church History V.22.1 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31120-31127)",
+          "note": "Eusebius wrote early in the fourth century."
+        },
+        {
+          "when": "In the reign of Severus",
+          "text": "Jerome says he flourished in the reign of the emperor Severus, in the same period as Narcissus of Jerusalem.",
+          "reference": "Jerome, Lives of Illustrious Men 45 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 40414-40416)"
+        }
+      ]
+    },
+    {
+      "when": "In Victor's time",
+      "headline": "Two customs for ending the fast before Easter",
+      "witness": "Eusebius, Church History V.23",
+      "lines": [
+        {
+          "when": "In Victor's time",
+          "text": "The churches of all Asia, as from an older tradition, hold that the fourteenth day of the moon, when the Jews were commanded to sacrifice the lamb, is to be kept as the feast of the Savior's passover.",
+          "reference": "Eusebius, Church History V.23.1 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31136-31140)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Asia ends its fast before Easter on that day, whatever day of the week it is.",
+          "reference": "Eusebius, Church History V.23.1 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31216-31218)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "The churches of the rest of the world, Eusebius says, end the fast on no other day than the day of the resurrection, a practice from apostolic tradition.",
+          "reference": "Eusebius, Church History V.23.1 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31218-31222)",
+          "note": "That the whole rest of the world kept Sunday is Eusebius's claim; McGiffert notes that Athanasius and Jerome speak of others who kept the fourteenth (lines 31249-31261)."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Polycrates says his relatives always kept the day when the Jewish people put away the leaven.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.6 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31387-31394)"
+        }
+      ]
+    },
+    {
+      "when": "In Victor's time",
+      "headline": "Bishops meet in many places; Asia holds to its custom",
+      "witness": "Eusebius, Church History V.23 and V.24, and Polycrates's own letter",
+      "lines": [
+        {
+          "when": "In Victor's time",
+          "text": "Polycrates says he summoned the bishops of Asia at Victor's desire.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.8 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31404-31407)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Synods and assemblies of bishops are held, and by letters among them draw up a decree that the resurrection of the Lord is to be kept on the Lord's day only, and the fast ended on that day only.",
+          "reference": "Eusebius, Church History V.23.2 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31224-31225, 31261-31265)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Eusebius still has the letters of the bishops of Palestine (Theophilus of Caesarea and Narcissus of Jerusalem presiding), of those at Rome, of Pontus, of the churches of Gaul under Irenaeus, of Osrhoene, and a letter of Bacchylus of Corinth; all give the same judgment.",
+          "reference": "Eusebius, Church History V.23.3 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31266-31298)",
+          "note": "None of these letters survives (McGiffert's note, lines 31271-31277)."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "The bishops of Palestine write that in Alexandria they keep the sacred day on the same day as themselves.",
+          "reference": "Eusebius, Church History V.25.2 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31691-31696)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "The bishops of Asia, led by Polycrates, decide to hold to the old custom handed down to them.",
+          "reference": "Eusebius, Church History V.24.1 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31310-31312)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "The bishops he gathered, a great many, he says, give their consent to his letter.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.8 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31406-31413)",
+          "note": "He says that, seeing his littleness, they agreed, knowing he had not worn his gray hairs in vain."
+        },
+        {
+          "when": "In the fourth year of Severus, as Jerome puts it",
+          "text": "Jerome's Chronicle places in one year the writings of Victor of Rome, Narcissus of Jerusalem, Polycrates, Irenaeus and Bacchylus on whether Easter is to be kept on the fourteenth day of the month.",
+          "reference": "Jerome, Chronicle (cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt, lines 43388-43397)",
+          "note": "Jerome gives only an approximate date, McGiffert says (Eusebius, Church History V.23, note on lines 31241-31247); no single year is fixed."
+        }
+      ]
+    },
+    {
+      "when": "In Victor's time",
+      "headline": "Polycrates writes to Victor and the church of Rome",
+      "witness": "Polycrates's own letter, as Eusebius quotes it",
+      "lines": [
+        {
+          "when": "In Victor's time",
+          "text": "He writes to Victor and the church of Rome, setting out the tradition that had come down to him.",
+          "reference": "Eusebius, Church History V.24.1 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31313-31316)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He says Asia keeps the exact day, neither adding nor taking away.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.2 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31324-31325)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He says great lights have fallen asleep in Asia, who will rise on the day of the Lord's coming, when he comes with glory from heaven and seeks out all the saints.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.2 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31325-31328)",
+          "note": "Fallen asleep means died. Eusebius's English reads lights; Jerome's Latin reads elementa maxima, the greatest elements (cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt, lines 55121-55122)."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Among them he names Philip, whom he calls one of the twelve apostles, who fell asleep at Hierapolis, with two aged virgin daughters, and another daughter who rests at Ephesus.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.2 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31328-31331)",
+          "note": "Whether this Philip was the apostle or Philip the evangelist of the book of Acts is disputed: McGiffert thinks Polycrates confused them, and says Lightfoot held that he was right (lines 19096, 19107-19110)."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He names John, who reclined on the bosom of the Lord and, being a priest, wore the sacerdotal plate, and who fell asleep at Ephesus.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.2-3 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31331-31336)",
+          "note": "The sense of the plate is uncertain: McGiffert says the word is the term for the high priest's plate and takes it as a figure for John's priestly character, or, with Hefele, as a legend (lines 19154-19167)."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He names Polycarp, bishop and martyr, at Smyrna, and Thraseas, bishop and martyr from Eumenia, who fell asleep in Smyrna.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.4 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31338-31349)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He names Sagaris, bishop and martyr, at Laodicea, the blessed Papirius, and Melito the eunuch, who lies at Sardis awaiting the visitation from heaven.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.5 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31351-31362)",
+          "note": "Eusebius's English reads awaiting the episcopate from heaven; the Ante-Nicene Fathers English reads visitation (cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml, lines 72608-72610)."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He says all these kept the fourteenth day of the passover according to the Gospel, deviating in no respect, but following the rule of faith.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.6 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31364-31366)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He says that he too, the least of those he writes to, keeps the day as his relatives did, and that he has lived sixty-five years in the Lord, has met the brethren throughout the world, and has gone through every Holy Scripture.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.6-7 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31385-31398)",
+          "note": "Whether sixty-five years in the Lord is his age or his years as a believer, the Greek leaves open; Jerome and Hefele read it as his age."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "He says he is not frightened by terrifying words, since those greater than he have said that we ought to obey God rather than man.",
+          "reference": "Polycrates, letter to Victor, in Eusebius, Church History V.24.7 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31398-31400)",
+          "note": "The words are from the book of Acts, as Eusebius's translator notes. That Victor's letters held threats is read from this line; the letters do not survive."
+        }
+      ]
+    },
+    {
+      "when": "In Victor's time",
+      "headline": "Victor's answer, and the bishops who rebuke him",
+      "witness": "Eusebius, Church History V.24",
+      "lines": [
+        {
+          "when": "In Victor's time",
+          "text": "Victor, who presided over the church at Rome, immediately attempts to cut off from the common unity the parishes of all Asia, with the churches that agreed with them, as heterodox; he writes letters and declares all the brethren there wholly excommunicate.",
+          "reference": "Eusebius, Church History V.24.9 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31415-31419)",
+          "note": "Whether the break took hold is disputed. McGiffert holds that it did; Hefele, following Valesius, says Victor thought of it and was kept from carrying it out (lines 31419-31429; cic/texts/hefele_history-of-the-councils-v1-to-nicaea_clark1872.txt, lines 20373-20377)."
+        },
+        {
+          "when": "In Victor's time",
+          "text": "This does not please all the bishops: they urge him to consider the things of peace, and of neighborly unity and love, and words of theirs are extant sharply rebuking Victor.",
+          "reference": "Eusebius, Church History V.24.10 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31431-31436)"
+        },
+        {
+          "when": "In Victor's time",
+          "text": "Irenaeus, writing in the name of the brethren in Gaul, maintains that the resurrection is to be kept only on the Lord's day, and admonishes Victor not to cut off whole churches of God that keep the tradition of an ancient custom.",
+          "reference": "Eusebius, Church History V.24.11 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31436-31441)"
+        },
+        {
+          "when": "Fifth century",
+          "text": "Socrates of Constantinople says Victor, influenced by too ardent a zeal, fulminated a sentence of excommunication against the Asians.",
+          "reference": "Socrates of Constantinople, Church History V.22 (cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml, lines 16224-16228)",
+          "note": "Socrates wrote long after the events; he also holds that none of the apostles legislated a feast day (lines 16219-16222)."
+        },
+        {
+          "when": "Date unknown",
+          "text": "No old source tells how the break ended, or when or how Polycrates died.",
+          "reference": "Eusebius, Church History V.22, note on Polycrates (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31099-31101, 31185-31187)"
+        }
+      ]
+    },
+    {
+      "when": "A generation after Polycrates",
+      "headline": "At Rome, the fourteenth day is set among the heresies",
+      "witness": "Hippolytus, Refutation of All Heresies",
+      "lines": [
+        {
+          "when": "A generation later",
+          "text": "Hippolytus lists those who keep Easter on the fourteenth day of the first month, whatever day of the week, in his book against heresies, as contentious by nature, wholly uninformed and quarrelsome.",
+          "reference": "Hippolytus, Refutation of All Heresies VIII.11 (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 13066-13075)",
+          "note": "The word heretics in parentheses is the translator's supplement; the chapter stands in his book against heresies."
+        },
+        {
+          "when": "A generation later",
+          "text": "He grants that in other respects these consent to all the traditions delivered to the Church by the apostles.",
+          "reference": "Hippolytus, Refutation of All Heresies VIII.11 (cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 13092-13094)"
+        }
+      ]
+    },
+    {
+      "when": "Early fourth century",
+      "headline": "Eusebius keeps the letter",
+      "witness": "Eusebius, Church History",
+      "lines": [
+        {
+          "when": "Early fourth century",
+          "text": "Eusebius quotes the letter first, in Book 3, to show where John was buried, and says that the burial place is shown by this letter of Polycrates to Victor.",
+          "reference": "Eusebius, Church History III.31.2-3 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 19072-19079)"
+        },
+        {
+          "when": "Early fourth century",
+          "text": "Eusebius quotes the longer part of the letter in Book 5, where he tells the Easter quarrel.",
+          "reference": "Eusebius, Church History V.24 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 31310-31413)",
+          "note": "These two passages are all that survives of the letter (McGiffert's note, lines 31104-31106)."
+        }
+      ]
+    },
+    {
+      "when": "325",
+      "headline": "Nicaea sets one day for Easter",
+      "witness": "The letters of Constantine and of the council",
+      "lines": [
+        {
+          "when": "325",
+          "text": "The council at Nicaea resolves, in Constantine's account, that the feast ought to be kept by all and in every place on one and the same day.",
+          "reference": "Eusebius, Life of Constantine III.18 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 64606-64609)",
+          "note": "The council is Widely Accepted as 325; the letter gives no year."
+        },
+        {
+          "when": "325",
+          "text": "Constantine's letter urges that the churches have nothing in common with the detestable Jewish crowd, and withdraw from all participation in their baseness.",
+          "reference": "Eusebius, Life of Constantine III.18 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 64619-64624)",
+          "note": "The hostility to the Jewish people is in Constantine's own words."
+        },
+        {
+          "when": "325",
+          "text": "The council writes that all brethren in the East who formerly followed the custom of the Jews are henceforth to keep Easter at the same time as the Romans and all who have kept it from the beginning.",
+          "reference": "Synodal letter of the Council of Nicaea (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 6400-6406)"
+        },
+        {
+          "when": "325",
+          "text": "Constantine's letter counts the dioceses of Asia and Pontus, and Cilicia, among those already keeping the common day, with entire unity of judgment.",
+          "reference": "Eusebius, Life of Constantine III.19 (cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml, lines 64678-64681)",
+          "note": "When and how Asia changed its custom, no old source says."
+        }
+      ]
+    },
+    {
+      "when": "Fourth century",
+      "headline": "Later councils do what Victor tried",
+      "witness": "The canons of the councils",
+      "lines": [
+        {
+          "when": "341",
+          "text": "The council at Antioch decrees in its first canon that a bishop, presbyter or deacon who keeps Easter with the Jews shall be an alien from the Church, and that laity who set aside the Nicene decree are to be excommunicated and cast out.",
+          "reference": "Council of Antioch, canon 1 (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 9438-9449)",
+          "note": "The council is Widely Accepted as 341; the canon gives no year."
+        },
+        {
+          "when": "Fourth century",
+          "text": "A canon at Laodicea names the Quartodecimans among the heresies whose converts must anathematize them before being received.",
+          "reference": "Council of Laodicea, canon 7 (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 10713-10717)",
+          "note": "The council's year is not fixed in the held text."
+        }
+      ]
+    },
+    {
+      "when": "Late fourth century onward",
+      "headline": "What later writers made of the letter",
+      "witness": "Later writers, for their use of the letter",
+      "lines": [
+        {
+          "when": "Late fourth century",
+          "text": "Jerome copies the letter from Eusebius to show through a small example the genius and authority of the man.",
+          "reference": "Jerome, Lives of Illustrious Men 45 (cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml, lines 40382-40387, 40413-40414)",
+          "note": "Jerome copies Eusebius (McGiffert's note, lines 31107-31117)."
+        },
+        {
+          "when": "Twelfth century",
+          "text": "Abelard, copying the Latin Eusebius, cites Polycrates's letter to Victor for the apostle Philip and his daughters.",
+          "reference": "Abelard, Opera (Patrologia Latina 178) (cic/texts/abelard_opera-pl178-lat_migne1885.txt, lines 130335-130344)"
+        },
+        {
+          "when": "1680",
+          "text": "Thomas Smith, an Oxford scholar, cites the letter to answer those who doubted that John died at Ephesus.",
+          "reference": "Thomas Smith, An Account of the Greek Church (cic/texts/smith-thomas_account-of-the-greek-church_1680.txt, lines 1936-1940)"
+        },
+        {
+          "when": "1900 edition",
+          "text": "The Synaxaristes of Nikodemos the Hagiorite, the Greek Orthodox book of saints' lives, cites the letter to show that John truly died.",
+          "reference": "Nikodemos the Hagiorite, Synaxaristes (cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt, lines 12048-12056)"
+        }
+      ]
+    }
+  ],
+  "keyWorks": [
+    {
+      "title": "Letter to Victor and the church of Rome",
+      "about": "Asia's custom of keeping Easter on the day of the Jewish Passover, the apostles and martyrs buried in Asia, and his own family of bishops; kept in part by Eusebius of Caesarea"
+    }
+  ],
+  "legacy": {
+    "traces": [
+      "The letter survives only in the two passages Eusebius quotes, in Book 3, chapter 31, and Book 5, chapter 24 of his Church History."
+    ],
+    "remembered": [
+      "Eusebius quotes his letter twice, once to show where the apostle John was buried.",
+      "Jerome of Strido copied the letter \"to show through a small example the genius and authority of the man.\"",
+      "At Rome a generation later, Hippolytus listed those who keep Easter on the fourteenth day in his book against heresies, and granted that in other respects they held to all the traditions the apostles handed down.",
+      "In 325 the Council of Nicaea set one day for Easter everywhere. Later councils cast out any bishop who kept Easter with the Jews.",
+      "Later writers read the letter as a witness to the graves of the apostles in Asia: Abelard, for the apostle Philip and his daughters, and Thomas Smith in 1680 and the Synaxaristes of Nikodemos the Hagiorite in its 1900 edition, for John's death at Ephesus."
+    ]
+  },
+  "uncertain": [
+    "The letter is known only in the part Eusebius quotes. McGiffert says it is the only writing of Polycrates that is known, and that the years of his becoming bishop and of his death are not known.",
+    "McGiffert thinks Polycrates confused the apostle Philip with Philip the evangelist of the book of Acts. Lightfoot held that Polycrates was right.",
+    "Whether Victor excommunicated the churches of Asia or only threatened to is disputed. McGiffert holds that he did, and Socrates of Constantinople says so directly. Charles Joseph Hefele, the historian of the councils, follows Valesius: Victor only thought of it, and Irenaeus of Lyon kept him from carrying it out.",
+    "Polycrates says John \"wore the sacerdotal plate\". McGiffert says the Greek word is the term for the high priest's plate, and that its meaning here is uncertain. He takes it as a figure for John's priestly character, or, with Hefele, as a legend that arose later.",
+    "How the break with Rome ended is not recorded. McGiffert says it healed, \"just how and when we do not know.\"",
+    "The date of the synods is commonly given as 198, but McGiffert says there is \"no particular authority for that year.\"",
+    "Whether Victor later drew back is a further question. Duchesne thought it can be believed that he returned from his severe measures.",
+    "Polycrates says he has lived sixty-five years in the Lord. Jerome and Hefele read this as his age; the Greek leaves open whether it means his age or his years as a believer.",
+    "Polycrates says seven of his relatives were bishops. Which churches they led is not known; Hefele's reading, seven bishops of Ephesus, is his own addition.",
+    "McGiffert says the name Quartodeciman, from the Latin for fourteenth, is a later label carried back onto all who kept the fourteenth day, even in the second and third centuries.",
+    "Socrates of Constantinople, writing in the fifth century, held that none of the apostles laid down a day for the feast, and that Victor acted from too ardent a zeal. Both are his judgments.",
+    "McGiffert says the praise of Eusebius and Jerome shows how far the Easter question had been buried before their time."
+  ],
+  "sources": {
+    "ownWords": [
+      {
+        "title": "Letter to Victor, in Eusebius's Church History, Book 3, chapter 31 and Book 5, chapter 24",
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Letter to Victor",
+        "language": "English translation",
+        "file": "cic/texts/anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml"
+      }
+    ],
+    "about": [
+      {
+        "title": "Church History, Book 5, chapters 22 to 25",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Lives of Illustrious Men, chapter 45",
+        "author": "Jerome of Strido",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf203_theodoret-jerome-gennadius-rufinus.xml"
+      },
+      {
+        "title": "Lives of Illustrious Men, chapter 45",
+        "author": "Jerome of Strido",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/jerome_opera-pl23-part1-with-regula-pachomii-lat_migne1883.txt"
+      },
+      {
+        "title": "Church History, Book 5, chapter 22",
+        "author": "Socrates of Constantinople",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf202_socrates-sozomen-ecclesiastical-histories.xml"
+      },
+      {
+        "title": "Life of Constantine, Book 3, chapters 18 and 19",
+        "author": "Eusebius of Caesarea",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+      },
+      {
+        "title": "Refutation of All Heresies, Book 8, chapter 11",
+        "author": "Hippolytus of Rome",
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+      },
+      {
+        "title": "Synodal letter of the Council of Nicaea, and the canons of the councils of Antioch and Laodicea",
+        "author": null,
+        "date": null,
+        "language": "English translation",
+        "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+      },
+      {
+        "title": "Chronicle",
+        "author": "Jerome of Strido",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/jerome_eusebii-chronici-canones-lat_fotheringham1923.txt"
+      },
+      {
+        "title": "Opera, Patrologia Latina 178",
+        "author": "Abelard",
+        "date": null,
+        "language": "Latin",
+        "file": "cic/texts/abelard_opera-pl178-lat_migne1885.txt"
+      },
+      {
+        "title": "An Account of the Greek Church",
+        "author": "Thomas Smith",
+        "date": "1680",
+        "language": "English",
+        "file": "cic/texts/smith-thomas_account-of-the-greek-church_1680.txt"
+      },
+      {
+        "title": "Synaxaristes",
+        "author": "Nikodemos the Hagiorite",
+        "date": "1900 edition",
+        "language": "Greek",
+        "file": "cic/texts/nikodemos-hagiorite_synaxaristes-vol1-sep-feb-grc_1900.txt"
+      }
+    ]
+  },
+  "briefSources": [
+    {
+      "title": "Letter to Victor, in Eusebius's Church History, Book 5, chapter 24",
+      "author": "Polycrates of Ephesus",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Church History, Book 3, chapter 31, and Book 5, chapters 22 to 24",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Life of Constantine, Book 3, chapters 18 and 19",
+      "author": "Eusebius of Caesarea",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml"
+    },
+    {
+      "title": "Refutation of All Heresies, Book 8, chapter 11",
+      "author": "Hippolytus of Rome",
+      "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml"
+    },
+    {
+      "title": "Canon 1 of the Council of Antioch",
+      "file": "cic/texts/npnf214_seven-ecumenical-councils.xml"
+    }
+  ],
+  "briefReferences": [
+    "Polycrates, letter to Victor, in Eusebius, Church History V.24.2-8, tr. Arthur Cushman McGiffert: the day kept exactly, the great lights asleep in Asia who will rise when the Lord comes with glory from heaven; Philip, called one of the twelve apostles; John, who leaned on the Lord's breast, at Ephesus; Polycarp, bishop and martyr, at Smyrna; other bishops and martyrs; all of them keeping the fourteenth day; seven relatives bishops and he the eighth; the sixty-five years in the Lord and the refusal; the bishops he summoned at Victor's desire, and their consent to the letter.",
+    "Eusebius, Church History V.23: Asia's older tradition of the fourteenth day of the moon, when the Jews were to sacrifice the lamb, and the fast ended that day whatever day of the week; the other churches ending it only on the day of the resurrection, from apostolic tradition; the synods and their decree for the Lord's day, with letters from Palestine, Rome, Pontus, Gaul, Osrhoene and Corinth.",
+    "Eusebius, Church History V.24.1: the bishops of Asia, led by Polycrates, hold to the old custom, and he writes to Victor and the church of Rome.",
+    "Eusebius, Church History V.24.9-11: Victor's attempt to cut off the churches of all Asia as heterodox, and his letters declaring them all excommunicate; the bishops who sharply rebuked him; Irenaeus, holding to the Lord's day, against cutting off whole churches for an ancient custom.",
+    "McGiffert's notes on Church History V.24, Socrates of Constantinople, Church History V.22, and Charles Joseph Hefele, History of the Councils I, after Valesius: whether Victor's break took hold. McGiffert: how and when it healed is not known.",
+    "Eusebius, Church History III.31: the letter first quoted to show where John was buried.",
+    "Later readers of the letter for John's death and burial at Ephesus: Abelard (Patrologia Latina 178), Thomas Smith, An Account of the Greek Church (1680), and the Synaxaristes of Nikodemos the Hagiorite (1900 edition).",
+    "Hippolytus, Refutation of All Heresies VIII.11, Ante-Nicene Fathers vol. 5: those who keep Easter on the fourteenth day of the first month.",
+    "Constantine's letter after the Council of Nicaea, in Eusebius, Life of Constantine III.18: the feast kept by all and in every place on one and the same day.",
+    "Council of Antioch (341), canon 1, Nicene and Post-Nicene Fathers, second series, vol. 14: a bishop, presbyter or deacon keeping Easter with the Jews made an alien from the Church.",
+    "McGiffert's note on Church History V.22: the date of his death not known; no early source records his death or grave.",
+    "World census, The Scattered Households: Asia Minor, in today's Turkey."
+  ],
+  "quotationOriginals": [
+    {
+      "modern": "We keep the day exactly, neither adding nor taking away. For in Asia, too, great lights have fallen asleep.",
+      "printed": "We observe the exact day; neither adding, nor taking away. For in Asia also great lights have fallen asleep,",
+      "work": "Polycrates, letter to Victor, in Eusebius, Church History V.24.2, tr. Arthur Cushman McGiffert",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31324-31326",
+      "secondReading": "same"
+    },
+    {
+      "modern": "So, brothers, I have lived sixty-five years in the Lord. I have met the brothers all over the world, and I have gone through all of holy Scripture. I am not frightened by what is said to terrify us. For those greater than I have said, 'We must obey God rather than human beings.'",
+      "printed": "I, therefore, brethren, who have lived sixty-five years in the Lord, and have met with the brethren throughout the world, and have gone through every Holy Scripture, am not affrighted by terrifying words. For those greater than I have said ‘We ought to obey God rather than man.’",
+      "work": "Polycrates, letter to Victor, in Eusebius, Church History V.24.7, tr. Arthur Cushman McGiffert",
+      "file": "cic/texts/npnf201_eusebius-church-history-life-of-constantine.xml",
+      "lines": "31396-31400",
+      "secondReading": "same"
+    }
+  ]
+}

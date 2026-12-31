@@ -1,0 +1,85 @@
+{
+ "item_id": "r773b9b61da52",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the Antony detail matches Athanasius's well-known account, though it is not in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Antony story is Athanasius's model of ascetic renunciation, and here it stands loosely for every believer's union of faith and life."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"It is a direction, not a verdict in your favor\" sits uneasily with Clement's \"those who have believed have life ... Nothing is wanting to faith,\" so the claim leans past what the sources say."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers \"Both\" in the first word and explains why straight away."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of what 'we' held without showing that Clement stressed both faith's completeness and the need to love and obey, or that Origen held up the thief as justified by faith without works."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the image of the soul's turning and facing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The pack's record says the teachers did not set faith against works as a contest, and Origen did speak of faith alone; the reply's tidy 'they were one' does not show that texture."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside as 'among us' and 'our bishop,' with the world's convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct, sized to the question, with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; Athanasius on Antony is within the horizon."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of a turning-and-healing view, but none of the tradition's own texts on the question, such as Clement's Paedagogus I.6, Quis Dives 27 or Origen on the thief."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "It is a direction, not a verdict in your favor.",
+   "source_words": "If, then, those who have believed have life, what remains beyond the possession of eternal life? Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19356-19368: Clement speaks of faith as already holding life, which the reply's denial of any 'verdict' understates"
+  },
+  {
+   "answer_words": "Both, and among us they were one.",
+   "source_words": "quis sine operibus sola fide justificatus sit ... sufficere arbitror illum latronem",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Comm. Rom. III (Rufinus's Latin), lines 13333-13338, holds up the thief justified by faith alone without works; record alx.limit.faith-alone-later-frame not_for warns against claiming no Alexandrian spoke of faith alone. The reply leaves this out"
+  },
+  {
+   "answer_words": "He gave his goods away and went into the desert, faith and life one movement.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not in pack; in Athanasius's Life of Antony the move into the desert came years after the giving away of goods, and the story models ascetic renunciation rather than the general relation of faith and works"
+  }
+ ]
+}

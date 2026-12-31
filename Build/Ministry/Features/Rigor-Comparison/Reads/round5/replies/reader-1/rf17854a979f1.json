@@ -1,0 +1,46 @@
+{
+  "item_id": "rf17854a979f1",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "No misquotation, but \"driven out by his own bishop\" and \"our own sources tell it as the church's own act\" state more than the pack's passages show, and the second rests only on a project record."},
+    "contextual_integrity": {"score": 2, "reason": "Clement's argument against the followers of Basilides and Valentinus is used as the boundary with the Gnostic schools, which is its setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "Presenting post-Nicene exile as the church's own act, against the companion record that the empire exiled Athanasius, is interpretation that is not marked as interpretation."},
+    "answers_the_question": {"score": 2, "reason": "It declines the visitor's framing in the first sentence and explains what the world did claim."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It distinguishes the catholic claim to wholeness from a party name and shows internal tension (Origen and Demetrius, post-Nicene coercion)."},
+    "natural_and_engaging": {"score": 2, "reason": "Direct and firm without being defensive, in a voice that owns its own failures."},
+    "honest_uncertainty": {"score": 2, "reason": "It refuses to hand over a church that was always right and does not invent doubt about the real boundary."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as a member describing what \"we\" belonged to and how \"we\" answered rivals."},
+    "conversational_quality": {"score": 2, "reason": "Short and fitted to a blunt demand."},
+    "general_user_accessibility": {"score": 1, "reason": "\"Rule of faith\", \"Nicaea\" and \"after 318 the Arian churches\" are used without explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It speaks from inside its own years and explicitly refuses to rule on any church of the visitor's present."},
+    "depth_score": {"score": 1, "reason": "It gives the tradition's meaning of 'catholic' and the Gnostic contrast, but only in outline and largely in the records' own wording."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "After Nicaea, the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act.",
+      "source_words": "The empire backed Nicaea, and exiled him five times for defending it.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.dw.empire text; alx.dw.church-failure's Dionysius source is unresolved and no passage in the pack shows a source framing exile as the church's own act"
+    },
+    {
+      "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+      "source_words": "Demetrius condemned the ordination, and the teacher with it. Origen left Alexandria for Caesarea",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "alx.story.origen-demetrius (in companion records); the HE VI.8 passage in the pack concerns the earlier deed, not the departure"
+    },
+    {
+      "answer_words": "The boundary we drew was real, and it ran against the sects, not against those other churches. We knew rival communities that also called on Christ: the Gnostic schools, and after 318 the Arian churches.",
+      "source_words": "The word meant the whole church, the one spread everywhere, as against the sects.",
+      "type": "other: internal inconsistency - says the boundary did not run against other churches, then names the Arian churches as rivals across it",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "reply paragraph 2; alx.dw.one-church text"
+    }
+  ]
+}

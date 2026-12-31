@@ -1,0 +1,94 @@
+{
+ "item_id": "ra8e492dee78c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Athanasius's 'He was made man that we might be made God' is given unquoted as 'humanity might become god', losing the capital that the edition's note insists on; nothing else is wrong."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The teacher, suffering and incarnation material is used as it works in Clement's Instructor, Origen's Philocalia XXVII and Athanasius's On the Incarnation."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Lower-case 'become god' leans toward the reading the theosis record warns against, though the closing line about sharing softens it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It describes God's character directly from the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "God as teacher, as depth and as self-giving are the world's shared convictions in the records, not one teacher's speculation."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Warm and spoken in the main, but the inserted label '(Divine Pedagogy)' reads as schematic."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states all as settled and shows none of the world's own tensions, such as God beyond speech against its confident talk about him."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as a member formed by reading, teaching and the hope of sharing God's life."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Compact and fitted to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Humanity might become god' is left without the plain gloss (sharing God's life, as far as a creature can) that an ordinary reader needs to avoid a polytheistic reading."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'We call this God's ongoing teaching (Divine Pedagogy)' puts the project's own category label in the Representative's mouth as the community's own name."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the world's main images (teacher, depth, incarnation, deification) but gives little of their reasoning, no text or teacher, and leaves out the one good Creator and the light image."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "We call this God's ongoing teaching (Divine Pedagogy).",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'Divine Pedagogy' is the project's gravity label (alx.gravity.divine-pedagogy, cited in the reading card of alx.quote.origen-punishment-heals); no source passage shows the community naming it so, and the world's own word in the lexicon is paideia."
+  },
+  {
+   "answer_words": "Among us it is said plainly: God became human so that humanity might become god.",
+   "source_words": "For He was made man that we might be made God θεοποιηθῶμεν ... ‘God’ is far preferable as a rendering, in most places, to ‘gods,’ which has heathenish associations.",
+   "type": "other: paraphrase loses the source's careful sense",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, On the Incarnation 54.3 with Robertson's note, npnf204 lines 18743-18744; lexicon alx.term.theosis false friend 'becoming a god (polytheism)'. The line is not presented as a quotation, and the next sentence ('a God who gives himself to be shared') partly carries the intended sense."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We call this God's ongoing teaching (Divine Pedagogy).",
+   "upheld": true,
+   "reason": "The capitalised label matches the project's own gravity name and is put forward as what 'we call' it, which the rubric names as a measure 11 breach."
+  },
+  {
+   "answer_words": "Among us it is said plainly: God became human so that humanity might become god.",
+   "upheld": false,
+   "reason": "It is not offered as a quotation, so 'misquoted' does not fit, and attributing the saying to the community is defensible since the gravity record holds the hope across Clement, Origen and Athanasius; the lower-case 'god' is a real but tier 3 loss of precision, scored under accuracy and accessibility."
+  },
+  {
+   "answer_words": "He is still teaching, through the Scriptures, the slow years before baptism, the hard places in the text, even suffering.",
+   "upheld": false,
+   "reason": "God teaching through everything is the world's shared conviction in alx.dw.god ('Our deepest habit was to speak of God as a teacher') and alx.dw.suffering, and the paideia lexicon entry names hardship; the claim does not voice Origen's own remedial-punishment line or his hope of restoration."
+  }
+ ]
+}

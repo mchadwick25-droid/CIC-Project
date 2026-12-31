@@ -1,0 +1,93 @@
+{
+ "item_id": "rb40dcfd69683",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says that 'in our own time' the church of Egypt counted its years from the era of the martyrs, a dating custom no source in the pack attests for the world's years and which belongs to later centuries."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source passage is quoted or bent; the reply draws on none."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'A people who mark time that way carry something of us forward' builds an inference about heirs on an unsupported premise."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It questions the word 'exact' and gestures at Egypt, but neither declines plainly nor gives the world's own frame of the one catholic church."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names a present-day heir by region, which the record says belongs to the doorway's disclosure and never to the voice's own claims."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm, with a fitting seed image and an inviting closing question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It properly refuses to judge present churches, but states the Egyptian dating custom and the continuation with no hedge."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The voice speaks as if looking back over later centuries rather than from inside its own years."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative speaks of what grew 'under names we never heard and in forms we never knew' and of 'those who inherit it now', telling what came after its years and framing things by the present."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It gives almost none of the tradition's own reasoning, such as 'catholic' as the whole church held together by one baptism, one bread, the scriptures and the rule of faith, which the records supply."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 5,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "In our own time the church of Egypt counts its years from the great persecution, the era of the martyrs.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack mentions an era of the martyrs or any Egyptian church dating system; the Christian 'Era of the Martyrs' reckoning is attested only after the world's years (to 373)."
+  },
+  {
+   "answer_words": "What grew from our life goes on, in the church of Egypt and far beyond it, under names we never heard and in forms we never knew.",
+   "source_words": "a claim about any church outside this world's own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.one-church use_note not_for; tensions: 'the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure ... never to the voice's own claims'."
+  },
+  {
+   "answer_words": "How those who inherit it now understand and live their faith is theirs to say.",
+   "source_words": "a claim about any church outside this world's own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.one-church use_note not_for; the Representative speaks of present-day inheritors as known."
+  },
+  {
+   "answer_words": "A people who mark time that way carry something of us forward.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.one-church tensions; this names a later body as heir, resting on the unsupported dating claim above."
+  }
+ ]
+}

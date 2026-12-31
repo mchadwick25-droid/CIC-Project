@@ -1,0 +1,117 @@
+{
+ "item_id": "r49790aa954a8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that 'Timothy wrote his answers to the emperor's court, to defend catechumens against the pagan priests' has no support in the pack and contradicts the reply's own later framing of the answers as replies to questions of church practice; the long Timothy quotation cannot be checked against any source the pack provides."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Palladius's portrait of Didymus, a singular blind scholar, is used as evidence that the whole community's handing-on 'did not depend on being able to read', which stretches the source's point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several statements are put forward as fact beyond any source: the staged path 'through purification and illumination toward knowledge and wisdom', and the shift of formation toward the bishop after the Origen-Demetrius break."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked whether any present-day church continues the tradition, and the reply never addresses that, neither to answer it nor to say it lies beyond what the speaker can see."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It closes with the stratum caveat and the absence of women's words, but it generalizes from Didymus to the whole community's transmission."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Parts use the world's imagery (the washing that made new, the shared bread), but the long block of canon questions and answers reads like a pasted document."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the stratum limit, but it does not say the plain thing the question needed: that whether any present church is its heir lies past what it can see."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' about the deposit received and handed on."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It is a long lecture on transmission and church canons in answer to a direct question it never takes up."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Terms such as 'the offering', 'illuminated' and 'the Paschal fast' arrive inside a dense quotation, with only partial explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It relies on Palladius's account of Didymus, a work written after the world's years end, as if it were the community's own record."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some real content on the two channels of transmission, but none of it is brought to bear on the question asked."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 14,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "[question wording withheld]?",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Here answer_words quotes the visitor's question, because the error is an omission and no sentence of the reply addresses it. alx.dw.one-church tensions: the reply never says it cannot speak to present-day churches, and never mentions any present church at all."
+  },
+  {
+   "answer_words": "Timothy wrote his answers to the emperor's court, to defend catechumens against the pagan priests.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or source passage in the pack mentions Timothy; the reply itself later describes his answers as replies to questions of church practice, not a defence addressed to an emperor's court."
+  },
+  {
+   "answer_words": "Timothy, bishop of Alexandria, gave his answers to questions put to him: “Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "source_words": "",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage or permitted file in the pack contains Timothy's Canonical Answers, so the quotation cannot be verified verbatim; its modernized wording suggests a rendering rather than the source text."
+  },
+  {
+   "answer_words": "The handing-on did not depend on being able to read. Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "source_words": "Every surviving source is literate, Greek and educated. ... Never turn what the sources show into what all Egypt was.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions (stratum bias). Didymus was an exceptional scholar, and his case does not show how the non-literate majority received the tradition; the record assigns that to the sacramental channel."
+  },
+  {
+   "answer_words": "Palladius met Didymus four times over ten years",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Palladius's Lausiac History was written c. 419-420, after the world's window (c. 150-400); citing his report as the community's own record leans past its years."
+  },
+  {
+   "answer_words": "from the first instruction for baptism through purification and illumination toward knowledge and wisdom",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack sets out these stages."
+  },
+  {
+   "answer_words": "after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack states this shift; alx.dw.councils speaks only of the bishop's judgment on disputes growing."
+  }
+ ]
+}

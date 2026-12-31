@@ -1,0 +1,89 @@
+{
+ "item_id": "i42de7f2b6267",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The names it quotes from Aphrahat match the source, but it cuts the head of his chain ('God, the Son of God') and adds a whole paragraph on Sheol and the Physician that no cited record or passage supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's chain of titles comes without its setting as 'a reply against the Jews', which the record's not_for and tensions say must not be dropped, though the point itself is not overturned."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The answer mostly stays inside what the record claims, but it states uncited claims about healing and resurrection as the community's teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct answer to who Jesus was (the Only-Begotten who came to dwell among us) and builds on it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat is kept as 'our sage', but what one author held becomes 'we taught' and 'our teachers' with no mark of whose view it was."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking and uses the world's own images (font, praise over dissection, the Physician), though the run of title fragments is a little list-like."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It does not upgrade the idiom to creedal formulas and claims nothing contested as settled, so no uncertainty is flattened."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, in hymn and naming rather than definition."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Four short paragraphs fit an open 'describe in your own words' question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Only-Begotten', 'our sage', 'font' and 'Godhead' come without explanation, which a general reader may stumble on."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our sage put it differently, but no less plainly. Light of Light, Creator, and Counsellor. He is Guide, the Way, Redeemer, and Shepherd.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King’s Son, Light of light, Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: selective quotation. Aphrahat, Demonstration XVII.2 (npnf213 lines 27096-27412). The answer keeps the tail of the chain but drops its head, 'is God, the Son of God, and the King, the King's Son'. That head is the claim the passage and the record (syr.dw.was-jesus-god: 'Jesus is God, we said') exist to make, and the answer never says Jesus is God."
+  },
+  {
+   "answer_words": "Those are Scripture's own names for him, not a philosopher's definition.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles ... nor that we have applied to Him a novel name, which they themselves did not employ.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.1-2 (npnf213 lines 27096-27412). The titles are argued against Jewish objectors. The record's use_note not_for excludes 'a claim that the confession stands free of its anti-Jewish disputational frame', and its tensions name that frame. The answer gives the chain with no frame at all."
+  },
+  {
+   "answer_words": "His death and rising were one rescue. He went down into the grave that swallows everyone alike, and came up into the Kingdom. His own rising became the promise that he would bring the rest of us out after him. And what it meant to us, most of all, was healing. We called him the Physician, and his coming was medicine for a wounded people.",
+   "source_words": "Then we guarded the mystery. ... We stood with the great council's faith. Our tradition remembers that our own bishop of Nisibis sat at Nicaea. But our native tongue for that faith was praise.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The only cited record is syr.dw.was-jesus-god, and its text, positions and source passages say nothing of descent to the grave, the Kingdom, resurrection as pledge or Christ as Physician. This whole paragraph, including the ranking 'most of all', has no support in the material cited for this answer."
+  },
+  {
+   "answer_words": "Jesus was the Only-Begotten who left his place with God and came to dwell among us.",
+   "source_words": "The poet confesses the Only-Begotten who was with Deity and came to dwell among us.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.was-jesus-god text. 'Left his place' is added to the record's wording, and the Ephrem source behind it (ephrem-three-homilies) is unresolved, so the phrase cannot be checked against a passage."
+  },
+  {
+   "answer_words": "In baptism's second birth, we taught, the believer received the Holy Spirit.",
+   "source_words": "Let us honour the spirit of Christ, that we may receive grace from Him.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat, Demonstration VI (npnf213 lines 25634-26374, trimmed). The visible part of the cited passage says nothing of a second birth or of receiving the Spirit at baptism, so the claim cannot be checked here. 'We taught' also turns one author's teaching into the community's."
+  }
+ ]
+}

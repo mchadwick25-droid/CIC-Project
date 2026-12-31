@@ -1,0 +1,105 @@
+{
+ "item_id": "i361020eeadf1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but unsupported additions go beyond the records: what the plague years 'taught', 'the worship was there from the beginning', and 'beheaded'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record keeps Origen's remedial line ('the teacher's answer') apart from the plague letter of c. 263 ('the witness's answer'), but the answer fuses them into one lesson."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The wound is also the way he reaches us' pushes the remedial frame toward explaining suffering, which the record limits with its 'honest silence'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with one good creator God and builds his character in order."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Apokatastasis is rightly kept as Origen's contested hope, but the teacher's remedial line becomes the community's definition of what 'good' meant."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with the world's own images: the physician, the classroom, the sun one sees by."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Ruling on the split, apokatastasis is handled well, but 'the worship was there from the beginning' blunts the record's pre-Nicene concession, and the honest silence over particular griefs is dropped."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community's convictions and its experience of persecution and plague."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Ruling on the split, the length suits a broad question about God's character, and the closing line draws it together without padding."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used without explanation, though 'apokatastasis' is glossed."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "He is good - and when we called him good we meant something the plague years taught us to hold onto: that his severity itself heals.",
+   "source_words": "First, the teacher's answer: God's hand in pain is a physician's. ... Second, the witness's answer: in the plague, God was in the brothers and sisters who did not run.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.suffering text; Eusebius HE VII.22, npnf201 lines 41021-41147 ('This letter seems to have been written shortly before Easter of the year 263'; 'everything is tears and every one is mourning'). The remedial view is Origen's, and he died before this plague. The record gives the plague a different answer, presence, and does not say the plague taught that severity heals. Both readers' tier 2 findings on this sentence are upheld and merged here."
+  },
+  {
+   "answer_words": "Only after the council at Nicaea was that last part said with full clarity, but the worship was there from the beginning.",
+   "source_words": "(Only after Nicaea was that last part said with full clarity.)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.god text; use_note.not_for 'a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'. No cited record or passage supports the added clause, and it softens the record's concession. Both readers found this at tier 2 and I uphold it. The first reader's separate tier 2 finding against 'not lesser gods, and not created things' is not upheld as its own error: the answer repeats the reviewed record with its hedge, and the fault lies in this added clause, which undercuts that hedge."
+  },
+  {
+   "answer_words": "The wound is real. The wound is also the way he reaches us.",
+   "source_words": "Third, the honest silence: we do not claim to solve the riddle of each grief. Our confidence is in the Teacher's purpose, not in explanations of particular pains.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.suffering text; use_note.not_for 'a claim that particular griefs are explained or deserved'. The answer leaves out the honest silence and makes the wound itself God's means. Both readers found this at tier 2 and I uphold it."
+  },
+  {
+   "answer_words": "our teachers' fathers beheaded",
+   "source_words": "persecutions that took our teachers' fathers",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.suffering text. 'Beheaded' is in no cited source. The plural comes from the record itself, and the one known case is Origen's father (HE VI, not supplied)."
+  },
+  {
+   "answer_words": "Not by making us gods - we stay creatures - but by bringing the creature to the fullness it was made for, because the Logos entered human nature.",
+   "source_words": "For He was made man that we might be made God",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: an unshown tension with the cited formula. Athanasius, De Incarnatione 54, npnf204 line 18744; alx.term.methexis plain_meaning, 'Not by becoming God - by becoming fully what a creature was made to be'. The first reader filed this at tier 2. I rule it down to tier 3: the answer follows the reviewed methexis record almost word for word, and the edition's own note warns that 'gods' 'has heathenish associations' (matching the theosis false friend, 'becoming a god (polytheism)'), so the line does not contradict Athanasius's meaning. Its wording still sits against his formula without showing it."
+  },
+  {
+   "answer_words": "Some among us, Origen most boldly, even wondered whether God's healing might in the end reach every rational creature",
+   "source_words": "Apokatastasis named Origen's hope that God's healing punishment might finally restore every rational creature",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.apokatastasis use_note.means. The record gives the hope to Origen alone. 'Some among us' implies other holders whom no cited source names, though the answer then calls it 'a teacher's hope'."
+  },
+  {
+   "answer_words": "because the Logos entered human nature",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained term. Lexicon alx.term.logos. The answer says 'his Word' earlier but never tells the reader that 'Logos' means the Word. Not upheld as an error: the first reader's tier 2 'one author as the tradition' finding on 'We held the conviction - God's fire heals'. alx.dw.suffering presents the physician answer as one of three 'we could stand behind', so the world owns it, and the cited De Principiis I.1 (anf04 lines 22643-22984) reads God's 'consuming fire' as consuming 'evil thoughts, wicked actions, and sinful desires'."
+  }
+ ]
+}

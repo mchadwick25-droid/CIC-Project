@@ -1,0 +1,12 @@
+{
+ "item_id": "C2.S7",
+ "reader": "R1",
+ "who_speaks": "Augustine, the catalogued author, in his own voice, answering quoted arguments of an opponent.",
+ "to_whom": "Not shown; the opponent is spoken of in the third person (\"says he\", \"I request him to answer\"), so the addressee is a reader not named in the text.",
+ "occasion": "A written rebuttal in a dispute over original sin, asking whence the corrupt will arose.",
+ "speaker_agrees": "yes",
+ "setting_agrees": "no",
+ "claim_supported": "yes",
+ "unsupported_part": "An opponent whose words he quotes and answers, who argues that if sin comes from nature, nature is evil.",
+ "note": "The claim is stated plainly (angel and man were good works of God before evil arose, so evil arose out of good), but the opponent is answered in the third person, not addressed, so the text does not show him as the one spoken to."
+}

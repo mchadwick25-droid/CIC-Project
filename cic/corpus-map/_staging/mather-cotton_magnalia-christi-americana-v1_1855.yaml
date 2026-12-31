@@ -1,0 +1,12 @@
+source_file: mather-cotton_magnalia-christi-americana-v1_1855.txt
+assignments:
+- row_id: mather-cotton_magnalia-christi-americana-v1_1855--magnalia-v1
+  work: Mather, Magnalia Christi Americana, vol. I (Hartford edition)
+  author: mather-cotton
+  locus: the whole volume (Books I to III)
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: assigned
+  note: Mather's history of New England's churches, written in 1702 after the entry's window (to c. 1660)
+    but about it. Context. Also bears on S-09 (the churches after 1650), which is not yet on the tree.

@@ -1,0 +1,13 @@
+source_file: reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867.txt
+assignments:
+- row_id: reid_history-of-the-presbyterian-church-in-ireland-v1_killen1867--reid-history-of-the-presbyterian-church-in-ireland-vol-i
+  work: Reid, History of the Presbyterian Church in Ireland, vol. I (1867)
+  author: reid
+  locus: whole file
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: context
+  confidence: needs-ruling
+  note: A nineteenth-century history of the Ulster Presbyterians from 1603, with original papers, for S-14
+    in era 7; the Scottish Kirk entry is the nearest, as Ulster Presbyterians have none. Added by the eras
+    7 to 9 sweep, batch 4. Context.

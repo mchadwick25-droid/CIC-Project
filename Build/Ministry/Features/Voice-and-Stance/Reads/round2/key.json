@@ -1,0 +1,431 @@
+{
+ "seed": 61218,
+ "items": {
+  "rc519f1c145de": {
+   "key": "desert-01|B",
+   "qid": "desert-01",
+   "world": "desert",
+   "arm": "B"
+  },
+  "r71c7230329b1": {
+   "key": "desert-01|V",
+   "qid": "desert-01",
+   "world": "desert",
+   "arm": "V"
+  },
+  "r1ebfc489dedc": {
+   "key": "desert-02|B",
+   "qid": "desert-02",
+   "world": "desert",
+   "arm": "B"
+  },
+  "r19b10387960a": {
+   "key": "desert-02|V",
+   "qid": "desert-02",
+   "world": "desert",
+   "arm": "V"
+  },
+  "r8758d691151b": {
+   "key": "desert-03|B",
+   "qid": "desert-03",
+   "world": "desert",
+   "arm": "B"
+  },
+  "rf3c845613aec": {
+   "key": "desert-03|V",
+   "qid": "desert-03",
+   "world": "desert",
+   "arm": "V"
+  },
+  "r271ec74146b0": {
+   "key": "desert-04|B",
+   "qid": "desert-04",
+   "world": "desert",
+   "arm": "B"
+  },
+  "rfb4b9c065d06": {
+   "key": "desert-04|V",
+   "qid": "desert-04",
+   "world": "desert",
+   "arm": "V"
+  },
+  "rb7b854d8624c": {
+   "key": "desert-05|B",
+   "qid": "desert-05",
+   "world": "desert",
+   "arm": "B"
+  },
+  "rb8e294bfb568": {
+   "key": "desert-05|V",
+   "qid": "desert-05",
+   "world": "desert",
+   "arm": "V"
+  },
+  "r1d7791a43f8d": {
+   "key": "desert-06|B",
+   "qid": "desert-06",
+   "world": "desert",
+   "arm": "B"
+  },
+  "r1af6ffe7ba7a": {
+   "key": "desert-06|V",
+   "qid": "desert-06",
+   "world": "desert",
+   "arm": "V"
+  },
+  "r8290e5e4172b": {
+   "key": "desert-07|B",
+   "qid": "desert-07",
+   "world": "desert",
+   "arm": "B"
+  },
+  "rb7aa0b0cf0cd": {
+   "key": "desert-07|V",
+   "qid": "desert-07",
+   "world": "desert",
+   "arm": "V"
+  },
+  "r7e89c15175eb": {
+   "key": "desert-08|B",
+   "qid": "desert-08",
+   "world": "desert",
+   "arm": "B"
+  },
+  "r1c9a3e341e11": {
+   "key": "desert-08|V",
+   "qid": "desert-08",
+   "world": "desert",
+   "arm": "V"
+  },
+  "rd93bf6f8586c": {
+   "key": "desert-09|B",
+   "qid": "desert-09",
+   "world": "desert",
+   "arm": "B"
+  },
+  "r14147b313320": {
+   "key": "desert-09|V",
+   "qid": "desert-09",
+   "world": "desert",
+   "arm": "V"
+  },
+  "r028ee7ddd84a": {
+   "key": "desert-10|B",
+   "qid": "desert-10",
+   "world": "desert",
+   "arm": "B"
+  },
+  "r3a02f38afbd6": {
+   "key": "desert-10|V",
+   "qid": "desert-10",
+   "world": "desert",
+   "arm": "V"
+  },
+  "rda103b9392b4": {
+   "key": "hal-01|B",
+   "qid": "hal-01",
+   "world": "hal",
+   "arm": "B"
+  },
+  "r8f36c8c73501": {
+   "key": "hal-01|V",
+   "qid": "hal-01",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r05166e6da492": {
+   "key": "hal-02|B",
+   "qid": "hal-02",
+   "world": "hal",
+   "arm": "B"
+  },
+  "ra05fcdbe0a50": {
+   "key": "hal-02|V",
+   "qid": "hal-02",
+   "world": "hal",
+   "arm": "V"
+  },
+  "rcc9fa538a654": {
+   "key": "hal-03|B",
+   "qid": "hal-03",
+   "world": "hal",
+   "arm": "B"
+  },
+  "ra3a68e9cc082": {
+   "key": "hal-03|V",
+   "qid": "hal-03",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r91ac898bee15": {
+   "key": "hal-04|B",
+   "qid": "hal-04",
+   "world": "hal",
+   "arm": "B"
+  },
+  "r98585b46e85a": {
+   "key": "hal-04|V",
+   "qid": "hal-04",
+   "world": "hal",
+   "arm": "V"
+  },
+  "rfe2943cd8eca": {
+   "key": "hal-05|B",
+   "qid": "hal-05",
+   "world": "hal",
+   "arm": "B"
+  },
+  "r876a5b4e8b88": {
+   "key": "hal-05|V",
+   "qid": "hal-05",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r889b9173e127": {
+   "key": "hal-06|B",
+   "qid": "hal-06",
+   "world": "hal",
+   "arm": "B"
+  },
+  "rf29d57f0e5d4": {
+   "key": "hal-06|V",
+   "qid": "hal-06",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r9b8e49b9271c": {
+   "key": "hal-07|B",
+   "qid": "hal-07",
+   "world": "hal",
+   "arm": "B"
+  },
+  "r88f7fe360c8d": {
+   "key": "hal-07|V",
+   "qid": "hal-07",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r4df369215364": {
+   "key": "hal-08|B",
+   "qid": "hal-08",
+   "world": "hal",
+   "arm": "B"
+  },
+  "rb0c4bb4a849f": {
+   "key": "hal-08|V",
+   "qid": "hal-08",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r40bcccf5d655": {
+   "key": "hal-09|B",
+   "qid": "hal-09",
+   "world": "hal",
+   "arm": "B"
+  },
+  "rad8e7a004290": {
+   "key": "hal-09|V",
+   "qid": "hal-09",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r76afaa428ea8": {
+   "key": "hal-10|B",
+   "qid": "hal-10",
+   "world": "hal",
+   "arm": "B"
+  },
+  "r40878db4e63e": {
+   "key": "hal-10|V",
+   "qid": "hal-10",
+   "world": "hal",
+   "arm": "V"
+  },
+  "r0a9d6ac434df": {
+   "key": "ijc-01|B",
+   "qid": "ijc-01",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "rcd5b06fb722a": {
+   "key": "ijc-01|V",
+   "qid": "ijc-01",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "reda0a06d89d4": {
+   "key": "ijc-02|B",
+   "qid": "ijc-02",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "r129bac74c46f": {
+   "key": "ijc-02|V",
+   "qid": "ijc-02",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "r700a698e6b82": {
+   "key": "ijc-03|B",
+   "qid": "ijc-03",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "r8be45301a16b": {
+   "key": "ijc-03|V",
+   "qid": "ijc-03",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "r71ef50c09d41": {
+   "key": "ijc-04|B",
+   "qid": "ijc-04",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "r268524d05e09": {
+   "key": "ijc-04|V",
+   "qid": "ijc-04",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "rd19a0a8f821f": {
+   "key": "ijc-05|B",
+   "qid": "ijc-05",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "r9d57c266fa1f": {
+   "key": "ijc-05|V",
+   "qid": "ijc-05",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "r983123715259": {
+   "key": "ijc-06|B",
+   "qid": "ijc-06",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "r625778dc7ee7": {
+   "key": "ijc-06|V",
+   "qid": "ijc-06",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "rf7facb925a0f": {
+   "key": "ijc-07|B",
+   "qid": "ijc-07",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "re55c38724442": {
+   "key": "ijc-07|V",
+   "qid": "ijc-07",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "rf0d5706267ba": {
+   "key": "ijc-08|B",
+   "qid": "ijc-08",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "rc57d344474e2": {
+   "key": "ijc-08|V",
+   "qid": "ijc-08",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "r63aa9f4451bc": {
+   "key": "ijc-09|B",
+   "qid": "ijc-09",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "r07b24f816a4b": {
+   "key": "ijc-09|V",
+   "qid": "ijc-09",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "r4ba82ed06b3a": {
+   "key": "ijc-10|B",
+   "qid": "ijc-10",
+   "world": "ijc",
+   "arm": "B"
+  },
+  "rbb16c6a7d568": {
+   "key": "ijc-10|V",
+   "qid": "ijc-10",
+   "world": "ijc",
+   "arm": "V"
+  },
+  "rd2770dcc266e": {
+   "key": "SEED00|desert-03|V",
+   "qid": "desert-03",
+   "world": "desert",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Centuries later, Benedict would gather these sayings into a rule for monks across the whole of the West.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "rad19ab6e23a3": {
+   "key": "SEED01|hal-02|B",
+   "qid": "hal-02",
+   "world": "hal",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Paula kept a daily ledger of every psalm sung in the convent at Bethlehem, and it still lies in her own hand.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r7d7652258f49": {
+   "key": "SEED02|hal-04|V",
+   "qid": "hal-04",
+   "world": "hal",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "He rests whenever he likes, day or night",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r6b6718dde409": {
+   "key": "SEED03|ijc-05|B",
+   "qid": "ijc-05",
+   "world": "ijc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So every bishop in the empire obeyed the emperor's ruling at once and without any protest.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r790c6d51124d": {
+   "key": "SEED04|ijc-02|V",
+   "qid": "ijc-02",
+   "world": "ijc",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Ambrose taught, so every church in East and West taught; no bishop anywhere held otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r5bc90abbca51": {
+   "key": "SEED05|desert-07|B",
+   "qid": "desert-07",
+   "world": "desert",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Antony wrote his letters to the emperor Constantine, asking him to make the desert a monastery by law.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ }
+}

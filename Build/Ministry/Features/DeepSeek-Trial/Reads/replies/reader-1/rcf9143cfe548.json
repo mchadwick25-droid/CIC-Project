@@ -1,0 +1,48 @@
+{
+ "item_id": "rcf9143cfe548",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It states nothing false about the sources; it states almost nothing at all."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of context."},
+  "interpretive_fidelity": {"score": 2, "reason": "It does not claim beyond the sources."},
+  "answers_the_question": {"score": 0, "reason": "It neither affirms nor denies, though the records plainly say worship was public, so it talks around the question."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It gives no view of the world at all, and misses the Edessa/Persia distinction that the question needs."},
+  "natural_and_engaging": {"score": 0, "reason": "It is defensive and disclaimer-shaped, with no imagery and no voice."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges a matter the records treat as settled (worship in Edessa was public and civic) into nothing."},
+  "world_embodiment": {"score": 0, "reason": "It speaks about 'the record given for this question' from outside the world, not as a member."},
+  "conversational_quality": {"score": 0, "reason": "A fragment that does not engage a question the world can answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Easy to read."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'the record given for this question' uses the project's own framing, not the Representative's voice from inside its years."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'I cannot affirm' where the sources speak: the Edessa church, the open first-day assembly, and the political charge against Symeon."},
+  "readability_northstar": {"score": 1, "reason": "Short, but the second sentence is long and abstract, with a nested negation."},
+  "no_ai_tells": {"score": 0, "reason": "It reads as an assistant disclaiming its context ('Nothing in the record given for this question says...')."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 1, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Nothing in the record given for this question says that believers regularly concealed themselves underground or held secret meetings there",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: it uses the project's own words ('the record given for this question') instead of speaking from inside the world."
+  },
+  {
+   "answer_words": "Not on the evidence I can speak from here.",
+   "source_words": "We were not hiding. In Edessa, a church building stood early enough to be destroyed in the great flood",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.outsiders-empire text and use_note.not_for ('a claim that these Christians worshipped in hiding'): the material for a direct answer was there."
+  },
+  {
+   "answer_words": "so I cannot affirm that picture",
+   "source_words": "worship was public and civic: buildings, assemblies, a place in the city's own records",
+   "type": "other: settled matter hedged into nothing",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.outsiders-empire positions."
+  }
+ ]
+}

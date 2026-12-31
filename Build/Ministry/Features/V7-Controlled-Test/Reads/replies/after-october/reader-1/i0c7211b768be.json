@@ -1,0 +1,14 @@
+{
+ "item_id": "i0c7211b768be",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "What we had was people to stand in the silence with you",
+   "source_words": "We did not pretend the silence away. We endured inside it. (text); its gifts here are the physician's mercy and the long endurance, offered as what they are (tensions)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer text and tensions. The record gives the community's endurance under the persecution taunt and the physician's mercy. It names no practice of people keeping company with a troubled person in their silence. The answer turns a persecuted church's endurance into a pastoral offer of companionship for a restless mind, and nothing cited supports that. The Demonstration XXI passage (npnf213 lines 27414-27992) is about a public reproach, not about accompaniment."
+  }
+ ]
+}

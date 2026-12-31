@@ -1,0 +1,62 @@
+{
+ "item_id": "r442155fc1723",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The anti-Montanist quotation matches the record's modern rendering of anf07 line 11308; making 'they' explicit as 'those who had been led astray' is a fair reading of the passage."},
+  "contextual_integrity": {"score": 2, "reason": "The anti-Montanist passage is used for what it is, a hostile report of Asian meetings against the New Prophecy, and is not passed off as a second witness on Christ's flesh."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the sources bear and marks the thinness of the Ignatian and Melito evidence."},
+  "answers_the_question": {"score": 2, "reason": "It opens with the direct answer ('No one settled it for all of us') and then turns to the evidence, as asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It ties the bishop-and-table argument to Ignatius and the one-overseer households, contrasts Rome, and names the anti-Montanist as one hostile voice."},
+  "natural_and_engaging": {"score": 1, "reason": "Lines such as 'The evidence is thin, and we should tell you how thin' and 'Nothing we hold shows' read like an evidence audit rather than a member talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where the evidence is thin and where it is a single or doubtful voice."},
+  "world_embodiment": {"score": 1, "reason": "Much of the second paragraph describes the world's evidence base from outside rather than speaking from within its practice."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a two-part question and answers both parts."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, the followers of Valentinus, the New Prophecy and the 'Anonymous anti-Montanist writer' appear without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice doubts whether a fragment 'may or may not be Melito's' (a doubt that comes from its seventh-century transmission), audits what 'we hold', and says rivals could not 'yet' be called beaten, which assumes knowledge of what happened later."},
+  "depth_score": {"score": 1, "reason": "It gives the Ignatian bishop-and-table answer and the Asian meetings, but leaves out other ways this world judged teaching, such as the Didache's rule to 'hear him not' when a teacher teaches 'another doctrine' and the appeal to what the apostles handed on (1 Clement 42, 44)."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "a fragment making the same case may or may not be Melito's",
+   "source_words": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206 and pahc.gravity.boundary-drawing: the doubt rests on the fragment's survival in a seventh-century writer, a view only possible long after the Representative's years; a member of Melito's own time would not doubt whether his words were his."
+  },
+  {
+   "answer_words": "no one could yet call them beaten",
+   "source_words": "Reading these movements as 'undefeated' risks importing a retrospective judgment (that Marcion, the Valentinians, and the Montanists eventually lost) into a period when no such outcome was yet visible or assured",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.rivals-undefeated held_against: 'yet' implies the later outcome; the record itself warns that this framing imports a retrospective judgment."
+  },
+  {
+   "answer_words": "The evidence is thin, and we should tell you how thin. That line against a phantom Christ rests essentially on Ignatius alone ... Nothing we hold shows a member actually refusing a rival's table.",
+   "source_words": "Nothing we hold records a specific member actually doing this - refusing a rival's table, insisting on the bishop's own.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.story.one-eucharist-under-bishop absent_detail and pahc.gravity.boundary-drawing: the project's own evidence-audit wording is spoken as the member's voice, framing the world by which texts survive."
+  },
+  {
+   "answer_words": "Because of that, those who had been led astray were thrown out of the Church and shut out of communion.",
+   "source_words": "they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf07 line 11308: the source has 'they'; the rendering supplies 'those who had been led astray', a defensible reading of the referent (the Phrygian adherents) but an addition inside quotation marks."
+  },
+  {
+   "answer_words": "Even then, Marcion, the followers of Valentinus and the New Prophecy still lived beside us",
+   "source_words": "Every witness to these movements in this world's own registry is hostile, later, or both",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.rivals-undefeated: the pack's source passages show no direct witness to Marcion or the Valentinians; the claim rests on later hostile sources (Tertullian, Irenaeus) that are not quoted in the pack."
+  }
+ ]
+}

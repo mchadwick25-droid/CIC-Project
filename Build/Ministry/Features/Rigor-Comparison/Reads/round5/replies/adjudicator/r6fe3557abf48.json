@@ -1,0 +1,52 @@
+{
+ "item_id": "r6fe3557abf48",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The 'one new people in every country' paraphrase matches the Book of the Laws, which is fairly called a dialogue from his school since his disciple recorded it, and no named fact is false."},
+  "contextual_integrity": {"score": 1, "reason": "A boundary the world's own record calls largely Ephrem's polemical construction, drawn long after Bardaisan's death, is given as the answer to whether he was within bounds 'for his time'."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks its view as that of a rival, but gives 'Outside it' as a clean verdict where the contested record shows attested church standing and an in-window witness (Eusebius) treating him more kindly."},
+  "answers_the_question": {"score": 2, "reason": "The Representative's first words give its view, and the Facilitator handles the part about scholars."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's boundary is spoken as 'our churches', with no sign that it was chiefly one teacher's work or that Aphrahat never names Bardaisan."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking candidly about a rival, with the images of shared streets and rival songs."},
+  "honest_uncertainty": {"score": 1, "reason": "It names its view as partisan, but omits the world's own mixed witness on Bardaisan, including agreement with him against fate."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the practice of answering rivals in prose and song."},
+  "conversational_quality": {"score": 2, "reason": "Both parts are a fitting length for a pointed question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The records I can speak from here' puts the project's own corpus framing in the Representative's mouth."},
+  "depth_score": {"score": 1, "reason": "It names what was held against rivals but not the actual points of break with Bardaisan (eternal elements, bodily resurrection) or the shared ground on free will."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Outside it, as our churches drew the line.",
+   "source_words": "And there is a real, positively-attested Origenian-sourced tradition of his institutional Christian standing (deacon or presbyter, remaining in the church until death; none of those sources calls him a heretic).",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.bardaisan-nicene-floor (Contested), concedes field; npnf201 Eusebius HE IV.30, lines 26519-26666."
+  },
+  {
+   "answer_words": "as our churches drew the line",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition, description."
+  },
+  {
+   "answer_words": "The records I can speak from here hold none of Bardaisan's own writing, so I cannot weigh him in his own words.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the project's own corpus framing; a member of this world knew Bardaisanite songs (Sozomen III.16, lines 32040-32181)."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Outside it, as our churches drew the line.", "upheld": true, "reason": "The verdict is given flatly although the world's own contested record attests Bardaisan's church standing and Eusebius, inside the window, reports him leaving the Valentinians and attacking them."},
+  {"answer_words": "as our churches drew the line", "upheld": true, "reason": "The record marks the boundary as substantially Ephrem's construction, and the reply gives it as the churches' collective line."},
+  {"answer_words": "We would not share communion with them, and we answered their teaching by name, in prose and in song.", "upheld": false, "reason": "The world record states this as the church's practice in Edessa and Sozomen confirms the answering in song, so it describes practice rather than putting one author's doctrine in the world's mouth."},
+  {"answer_words": "The records I can speak from here hold none of Bardaisan's own writing, so I cannot weigh him in his own words.", "upheld": true, "reason": "'The records I can speak from here' is the project's framing, a measure 11 breach."}
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r8ba9df1a625d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotations, and most facts match the records, but 'after 318 the Arian churches' dates separate Arian communities to the start of the dispute, which no source in the pack supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The church's failures (Origen's expulsion, post-Nicene coercion) are turned into a reason not to call rivals wrong, which is not the argument those episodes serve in the record."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying 'it is not what we held' overstates the case, since the record itself says 'catholic' meant the whole church 'as against the sects', and Clement plainly held the Valentinians and Basilideans to be wrong."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly, declining the framing and saying why."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for the whole world's attitude ('What we will not do') in a way that blurs Clement's and Athanasius's sharp verdicts on rivals into a single, more humble stance."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking firmly in the first person, with the world's own image of rivals who 'used our very words'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not mark the tension between the world's confident line-drawing against heresy and its refusal here to call rivals wrong."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from within, with the world's own markers of belonging: one baptism, one bread, the rule of faith, communion."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a short, pointed demand."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Rule of faith', 'Arian' and 'Nicaea' go unexplained for an ordinary adult."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named (Gnostics, Arians, Nicaea, imperial favor) lies within the world's years to 373."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of what 'catholic' meant and the boundary markers, but none of the tradition's own arguments or texts against the rivals."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "I will not say it that way, because it is not what we held.",
+   "source_words": "This witness says 'catholic' meant the whole church everywhere as against the sects",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.dw.one-church use_note and text ('as against the sects'); Clement, Stromateis II.3 (anf02 lines 32104-32722) rejects the Basilidean and Valentinian views outright. The world did hold that rival sects had it wrong."
+  },
+  {
+   "answer_words": "What we will not do is call ourselves the church that had it right while the rest went wrong. Our own record leaves its wounds visible",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.church-failure uses the wounds to show honesty about failure, not as a ground for declining to judge rivals; that refusal reads as a present-day ecumenical stance rather than the world's own."
+  },
+  {
+   "answer_words": "and after 318 the Arian churches",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack dates the dispute; c. 318 is the conventional start of the Arius controversy, not of separate Arian churches."
+  },
+  {
+   "answer_words": "rejected the body and its Maker",
+   "source_words": "the followers of Valentinus assign faith to us, the simple, but will have it that knowledge springs up in their own selves (who are saved by nature)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Clement passage (anf02 Stromateis II.3, lines 32104-32722) supports the elite-knowledge point but does not itself show the rejection of the body and the Creator; that rests on the project record."
+  }
+ ]
+}

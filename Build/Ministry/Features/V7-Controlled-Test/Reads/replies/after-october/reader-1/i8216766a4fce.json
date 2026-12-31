@@ -1,0 +1,22 @@
+{
+ "item_id": "i8216766a4fce",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "At the font itself our hymns sang baptism as a womb, a second birth. The one baptized received the sealing, a sign set on them.",
+   "source_words": "Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order.",
+   "type": "other: implies an order (sealing after the water) that the cited limit says cannot be shown",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence statement and use_note.not_for. Placing the sealing 'at the font' on 'the one baptized' puts it after the water. The cited records give no order. The outside referee adds that early Syriac practice put the anointing before immersion (Didascalia 16, Acts of Thomas). That evidence is outside the cited records, but it means the implied order is probably wrong, not just unsupported."
+  },
+  {
+   "answer_words": "They promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "source_words": "Its members - the sons and daughters of the covenant - promised a celibate life for good. But they did not leave for the desert. They stayed in town, among their own kin, and served the congregation: the fast, the watch, the vigil, the singing.",
+   "type": "other: term definition restated verbatim; drifts from how a person joined",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.term.qyama plain_meaning. The October second pass rated succinctness POOR (180 words beyond need) and named this restatement."
+  }
+ ]
+}

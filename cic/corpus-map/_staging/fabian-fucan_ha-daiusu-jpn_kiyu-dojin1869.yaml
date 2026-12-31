@@ -1,0 +1,14 @@
+source_file: fabian-fucan_ha-daiusu-jpn_kiyu-dojin1869.txt
+assignments:
+- row_id: fabian-fucan_ha-daiusu-jpn_kiyu-dojin1869--ha-daiusu
+  work: 破提宇子 (Ha Daiusu, 1620; print of 1869)
+  author: fabian-fucan
+  locus: the whole text, from the heading 破提宇子 (file line 13) to the signature
+  atlas_ids:
+  - kirishitan-japan
+  role: context
+  confidence: needs-ruling
+  note: 'A Japanese former Christian''s refutation of the Christian teaching, in his own language, 1620: a
+    contemporary opponent''s witness to what the Kirishitan were taught. From a transcription of the 1869 print;
+    checked against the scan before quoting.'
+  language: jpn

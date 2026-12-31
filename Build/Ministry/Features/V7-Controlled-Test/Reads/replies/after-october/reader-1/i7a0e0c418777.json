@@ -1,0 +1,14 @@
+{
+ "item_id": "i7a0e0c418777",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We did not read Genesis the way people now argue about it - as science. That was not because we doubted the text. It was because we read for something else.",
+   "source_words": "let no one think there is anything allegorical in the work of the six days",
+   "type": "other: misleading omission (symbolic reading presented as replacing the literal)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, Commentary on Genesis, Prologue and 1.1 (tr. Mathews and Amar, FC 91; not vendored, wording as quoted by the outside referee). Ephrem insists that the six days and the creation account be read literally. In this world the symbolic reading sat beside a firm literal and historical reading; it did not replace it. Saying 'we read for something else' tells a modern reader that the creation account was not taken as a plain account of events, and Ephrem's own commentary contradicts that. The answer follows syr.dw.reading, whose text has the same omission, and none of that record's source passages resolved."
+  }
+ ]
+}

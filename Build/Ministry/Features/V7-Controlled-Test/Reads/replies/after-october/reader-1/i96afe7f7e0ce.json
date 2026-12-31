@@ -1,0 +1,30 @@
+{
+ "item_id": "i96afe7f7e0ce",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Where someone taught falsely, we refused their communion and answered them in prose and in verse.",
+   "source_words": "In practice, disputed belief was met with teaching, with answers in writing, and with our own boundary - not with a standing court. / refutation and communal boundary, not trial, were how false teaching was actually met",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.decides text and positions. The record says only 'our own boundary'. The answer turns that into one specific discipline, refusing communion, which no cited record or passage describes. It is then placed under 'That much the writings themselves show us plainly'."
+  },
+  {
+   "answer_words": "And only at the very end of our years did a synod under royal protection give the Persian church a settled order.",
+   "source_words": "Becoming indignant at the deception thus attempted the king commanded that the tribe of the magi should be decimated. When this was effected he permitted Maruthas",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Socrates HE VII.8 (npnf202 lines 19126-19205), the only source cited for this point. The passage tells of the king's favour to Maruthas and gives no synod and no settled church order. The 410 synod may be right on other evidence, but the cited source does not show it. The answer takes the sentence verbatim from syr.dw.decides."
+  },
+  {
+   "answer_words": "Doctrine was taught by singing it. The melody and the refrain carried the argument into the body, so the congregation learned the faith by keeping the tune.",
+   "source_words": "Among us, doctrine was taught by singing it. The melody and the refrain carry the argument into the body, so the congregation learns the faith by keeping the tune.",
+   "type": "other: restates the term definition almost verbatim, adding words beyond need and moving away from the evidence question",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.term.madrasha plain_meaning. The October second pass also noted that the second paragraph repeats the madrasha definition (90 words beyond need)."
+  }
+ ]
+}

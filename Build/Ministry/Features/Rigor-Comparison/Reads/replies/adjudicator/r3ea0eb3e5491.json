@@ -1,0 +1,115 @@
+{
+ "item_id": "r3ea0eb3e5491",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but the five-step sequence is attributed to the teachers ('named ... in order') when it is the project's own summary in alx.gravity.soul-transformation."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A ladder of lifelong formation drawn from the school tradition is set inside an account of joining, which blurs entry into the community with the learned ascent."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "A modern synthesis of stages is presented as the teachers' own list, and as the steps of joining, which goes beyond what the passages set out."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a rough order (turning, teaching, baptism) but leaves out the concrete steps the pack does give in Contra Celsum III.51: private testing, instruction, two classes, and inquiry into each candidate's life."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Gregory's path as one gifted student's at Caesarea and marks the literate and rural limits."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct in tone but abstract and term-laden for a joining story."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names real gaps (length of stages, words at the water, the villages), but 'no rulebook for each stage' undersells the procedure Origen does describe."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the close speaks of 'our record' and 'our literate sources' as an outside historian would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A request for steps gets a reflective account rather than clear steps."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "pistis, katechesis and eucharistia are glossed, but the five-stage list (purification, illumination, knowledge, wisdom) is given without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative frames the account by 'our record' and 'the one our literate sources show', which is the project's own evidence-vocabulary and a later vantage over surviving texts."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the theology of the turning but leaves out the tradition's own concrete procedure for admitting candidates by stages, which the pack attests."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Our teachers named the steps of that remaking in order: the teaching, then purification, then illumination, then knowledge, and at last wisdom.",
+   "source_words": "The steps are catechesis, purification, illumination, knowledge, and wisdom.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The sequence is the project's own description in alx.gravity.soul-transformation, which ties it to the school tradition. No passage in the pack shows a teacher naming these five in order, or naming them as the steps of joining."
+  },
+  {
+   "answer_words": "The road we have described is the one our literate sources show, and whether the villages up the river walked it the same way, our record does not say.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1 (stratum bias: 'Every surviving source is literate'). The Representative takes over the project's evidence frame instead of speaking as a member who would know nearby practice directly."
+  },
+  {
+   "answer_words": "Our record does not give a rulebook for each stage: how long it lasted, or the words spoken at the water.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "other: retreats where the source speaks",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868) gives a staged procedure the reply leaves out, though the length of each stage and the baptismal words are indeed not given."
+  },
+  {
+   "answer_words": "then purification, then illumination, then knowledge",
+   "source_words": "Being baptized, we are illuminated; illuminated, we become sons",
+   "type": "other: unclear placing of baptism",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Clement, Paedagogus I.6 (anf02 lines 19262-19924) makes illumination the name of baptism itself. The reply does not say so, and it mentions baptism separately, so the visitor cannot tell where the water falls in the steps."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our teachers named the steps of that remaking in order: the teaching, then purification, then illumination, then knowledge, and at last wisdom.",
+   "upheld": true,
+   "reason": "No passage shows the teachers naming this five-step order. It is the project's synthesis, attributed to the teachers and applied to joining."
+  },
+  {
+   "answer_words": "Our record does not give a rulebook for each stage: how long it lasted, or the words spoken at the water.",
+   "upheld": false,
+   "reason": "The statement is true as worded: no passage gives stage lengths or the baptismal words. Leaving out Contra Celsum III.51 is a depth and answer fault, logged at tier 3, not a misleading claim."
+  },
+  {
+   "answer_words": "then purification, then illumination, then knowledge",
+   "upheld": false,
+   "reason": "In the Alexandrian scheme, purification before baptism, illumination as baptism, and knowledge after it is a consistent order, so the sequence does not contradict Clement. The only fault is that the reply does not say illumination is the water, which is tier 3."
+  },
+  {
+   "answer_words": "whether the villages up the river walked it the same way, our record does not say",
+   "upheld": true,
+   "reason": "Together with 'our literate sources show', it frames the answer by the surviving evidence in the project's own vocabulary, which is a measure-11 breach."
+  }
+ ]
+}

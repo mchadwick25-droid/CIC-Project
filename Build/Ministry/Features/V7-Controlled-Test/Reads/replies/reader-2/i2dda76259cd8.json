@@ -1,0 +1,81 @@
+{
+ "item_id": "i2dda76259cd8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement, Polycarp and Ignatius paraphrases match their passages, but 'born before Christ or not' widens Justin's claim beyond the people born before Christ whom he was discussing."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's Two Ways, a moral teaching given before baptism, is set up as one of two answers [question wording withheld] outsiders, and the faithful-dead material answers a different question."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It leaves out Justin's own sentence condemning those who lived without reason, which makes his reach look wider and the tension with the Two Ways look sharper than the source shows."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Only the first paragraph addresses outsiders, and the answer never says plainly that the sources give no worked-out teaching on their eternal fate."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Justin's view, one community's catechesis and the uncertain reach of that catechesis clearly apart."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The first paragraph has a real voice, but the second is a stiff roll-call of who wrote what."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about how far the Two Ways reached, but it presents the tension as starker than the sources show and does not admit that outsiders' fate is not laid out."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('one of us, Justin', 'our own communities') and holds both strands as its own."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The second paragraph turns to the faithful dead, which makes the answer longer and less direct than the question needs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It uses plain language with no unexplained specialist terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "was, in a real sense, already a Christian, born before Christ or not.",
+   "source_words": "should cry out against us as though all men who were born before Him were irresponsible--let let us anticipate and solve the difficulty. ... So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). The chapter answers an objection about people born before Christ, and 'or not' extends the claim to pagans after Christ, which the passage does not address."
+  },
+  {
+   "answer_words": "And yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named.",
+   "source_words": "not_for: an afterlife threat drawn from the two ways / 2. The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.assurance-and-the-dead use_note.not_for; Didache 1 (anf07 lines 12696-12904) is moral instruction for a newcomer before baptism. Given as one of 'both of our own answers' to a question [question wording withheld] outsiders, it makes the Two Ways a verdict on outsiders' destiny, which it is not."
+  },
+  {
+   "answer_words": "We are not going to pretend it fits neatly together with Justin's own wider reach.",
+   "source_words": "So that even they who lived before Christ, and lived without reason, were wicked and hostile to Christ, and slew those who lived reasonably.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706). Justin's own chapter draws a two-sided line (reasonably / without reason), and the answer leaves this out, so his inclusiveness looks wider and his clash with the Two Ways sharper than the passage shows."
+  },
+  {
+   "answer_words": "Our writers also said two things about the faithful dead.",
+   "source_words": "You ask whether a believer who dies goes at once to heaven.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.limit.assurance-and-the-dead statement. This record answers a question about believers who have died, and the second paragraph reuses it in place of saying what was held, or not attested, about people outside the community."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "item_id": "r5cc2cdb48d73",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Clement quotation is a faithful modern rendering of 'Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations' (Paedagogus I.2), and it is rightly attributed."},
+  "contextual_integrity": {"score": 2, "reason": "The Clement line comes from his chapter on the Instructor's treatment of sins, where the Word is called the physician of the sick soul, so it is used as it works in its own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'No' and the line 'The cure ... came from inside our own nature' claim more, or something other, than the pack's sources establish."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence answers the question directly and then qualifies the answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Origen's soul-descent speculation apart as his own, but it gives the 'no guilt at birth' answer as the whole community's view, without noting that the teachers did not all speak alike on what is carried from birth."},
+  "natural_and_engaging": {"score": 2, "reason": "It speaks in the world's own sickroom-and-physician imagery and reads as a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "It flags Origen's speculation as open, but it presents the absence of any birth-guilt language as settled when the teachers' own language on inborn stain is mixed."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'our teachers' and 'our word was hamartia'."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a doctrinal question that needs some distinctions."},
+  "general_user_accessibility": {"score": 1, "reason": "The sentence 'The soul turned away from God, toward lesser goods - our word was hamartia - was more a wound than only a law broken' is ungrammatical and hard to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or later terms."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions: inherited death and weakness against inherited debt, a fall each soul signs onto, and the physician against the courtroom, all anchored in Clement's text."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No, we did not speak of guilt at birth",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The De Principiis passage behind alx.dw.original-sin is unresolved in the pack, so no source passage shows the absence. Origen elsewhere speaks of an inborn stain of sin that infant baptism answers, so a flat 'No' for the whole community is more certain than the sources can bear; the record itself says only that the phrase 'original sin' was not used."
+  },
+  {
+   "answer_words": "The cure, for us, came from inside our own nature.",
+   "source_words": "But the good Instructor, the Wisdom, the Word of the Father, who made man, cares for the whole nature of His creature; the all-sufficient Physician of humanity, the Saviour, heals both body and soul.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786: the cure comes from the Word as physician acting on human nature. The reply's wording suggests the healing arises from within human nature itself, which is not what the source or the record (the Word entering human nature) says."
+  },
+  {
+   "answer_words": "The soul turned away from God, toward lesser goods - our word was hamartia - was more a wound than only a law broken.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The sentence is ungrammatical (it has no subject for 'was more a wound'); the term record alx.term.hamartia gives the intended meaning."
+  },
+  {
+   "answer_words": "Adam's fall cast its shadow over every soul, and death and disorder came down to all of us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No resolved source passage in the pack speaks of Adam or of an inherited fall; the claim rests only on the project record alx.dw.original-sin, whose Origen source is unresolved."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: westphalia_friedens-schluss-zu-muenster-deu_heyll-fischer1648.txt
+assignments:
+- row_id: westphalia_friedens-schluss-zu-muenster-deu_heyll-fischer1648--friedens-schlu-zu-munster-german-1648
+  work: Friedens-Schluß zu Münster (German, 1648)
+  author: westphalia
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: The treaty of Münster in a German print of 1648. Second witness. Held for S-48.
+  language: deu

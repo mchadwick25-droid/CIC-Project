@@ -1,0 +1,77 @@
+{
+ "item_id": "r11572a1039b8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that Ephrem wrote a rule fixing twelve daughters of the covenant per church is invented: no source or record in the pack supports it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The qyama material is used as the term record frames it, but the invented Ephrem rule is dropped into a paragraph about the ordinary household, where it does not belong."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents an unsupported rule as fact, against the term record's not_for on a settled rule or hierarchy and on Ephrem's personal role with the women's choirs."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers only for the vowed, in outline, and says the ordinary day is unrecorded, then hands the question back."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The covenant's town-bound life is kept distinct from the ordinary household, but the invented rule credits one author with legislating for the whole order."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as speech, with concrete images: the fast, the watch, the market going on around the vowed."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the silence about ordinary households and about inner experience plainly, but states an invented rule with full confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community ('the vowed among us')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct, with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'daughters of the covenant' is used before it is explained, but the next paragraph makes it clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the reply reaches past the world's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a real outline of the covenanters' discipline, but little of the tradition's own reasoning, and nothing of the ordinary day the visitor asked about."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "Ephrem himself wrote a rule that fixed the number of daughters of the covenant in each church at twelve.",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented - existence and character are solid, structural detail is not.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.term.qyama evidential sense and not_for ('a claim that Ephrem personally led the women's choirs'; 'a claim that the order had a settled rule, enclosure or hierarchy in our years'); no passage in the pack mentions any such rule or number."
+  },
+  {
+   "answer_words": "They stood at the vigil and at the reading.",
+   "source_words": "served the congregation: the fast, the watch, the vigil, the singing.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama plain_meaning lists singing, not reading; the change is small and may be defensible, but the pack does not support it."
+  }
+ ]
+}

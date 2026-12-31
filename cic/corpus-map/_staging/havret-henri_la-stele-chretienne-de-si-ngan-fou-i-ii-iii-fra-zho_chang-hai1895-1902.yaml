@@ -1,0 +1,15 @@
+source_file: havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902.txt
+assignments:
+- row_id: havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902--la-stele-chretienne-de-si-ngan-fou
+  work: La stèle chrétienne de Si-Ngan-fou (Chang-hai, 1895-1902)
+  author: havret-henri
+  locus: 'the whole bound volume: the facsimile and text of the inscription (file line 325), part II,
+    "La découverte" (file line 948 to 7241), and the commentary of part III (file line 24793 to 28653)'
+  atlas_ids:
+  - the-church-of-the-east-on-the-silk-road
+  role: context
+  confidence: needs-ruling
+  note: A Jesuit sinologist's study of the Xi'an stele and its history, in French, written 1895-1902;
+    secondary on the Church of the East, primary for how the monument was found and studied, with the
+    Syriac part and its translation. The OCR is fair to poor and quotes need the page image.
+  language: fra

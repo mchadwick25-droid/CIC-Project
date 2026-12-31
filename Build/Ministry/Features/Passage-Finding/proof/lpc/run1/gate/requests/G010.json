@@ -1,0 +1,30 @@
+{
+ "item_id": "G010",
+ "reader": "R1",
+ "work": "Life of Cyprian",
+ "section_heading": "The Life and Passion of Cyprian, Bishop and Martyr. By Pontius the Deacon.",
+ "text_before": "bare his side, there in various manifestations of rage he had destroyed individuals with different kinds of overthrow. There needed some one who could, when men were wounded and hurt by the various arts of the attacking enemy, use the remedy of the celestial medicine according to the nature of the wound, either for cutting or for cherishing them. Thus was preserved a man of an intelligence, besides other excellences, also spiritually trained, who between the resounding waves of the opposing schisms could steer the middle course of the Church in a steady path. Are not such plans, I ask, divine? Could this have been done without God? Let them consider who think that such things as these can happen by chance. To them the Church replies with clear voice, saying, “I do not allow and do not believe that such needful then are reserved without the decree of God.”",
+ "passage": "9. Still, if it seem well, let me glance at the rest. Afterwards there broke out a dreadful plague, and excessive destruction of a hateful disease invaded every house in succession of the trembling populace, carrying off day by day with abrupt attack numberless people, every one from his own house. All were shuddering, fleeing, shunning the contagion, impiously exposing their own friends, as if with the exclusion of the person who was sure to die of the plague, one could exclude death itself also. There lay about the meanwhile, over the whole city, no longer bodies, but the carcases of many, and, by the contemplation of a lot which in their turn would be theirs, demanded the pity of the passers-by for themselves. No one regarded anything besides his cruel gains. No one trembled at the remembrance of a similar event. No one did to another what he himself wished to experience. In these circumstances, it would be a wrong to pass over what the pontiff of Christ did, who excelled the pontiffs of the world as much in kindly affection as he did in truth of religion. On the people assembled together in one place he first of all urged the benefits of mercy, teaching by examples from divine lessons, how greatly the duties of benevolence avail to deserve well of God. Then afterwards he subjoined, that there was nothing wonderful in our cherishing our own people only with the needed attentions of love, but that he might become perfect who would do something more than the publican or the heathen, who, overcoming evil with good, and practising a clemency which was like the divine clemency, loved even his enemies, who would pray for the salvation of those that persecute him, as the Lord admonishes and exhorts. God continually makes His sun to rise, and from time to time gives showers to nourish the seed, exhibiting all these kindnesses not only to His people, but to aliens also. And if a man professes to be a son of God, why does not he imitate the example of his Father? “It becomes us,” said he, “to answer to our birth; and it is not fitting that those who are evidently born of God should be degenerate, but rather that the propagation of a good Father should be proved in His offspring by the emulation of His goodness.”",
+ "text_after": "10. I omit many other matters, and, indeed, many important ones, which the necessity of a limited space does not permit to be detailed in more lengthened discourse, and concerning which this much is sufficient to have been said. But if the Gentiles could have heard these things as they stood before the rostrum, they would probably at once have believed. What, then, should a Christian people do, whose very name proceeds from faith? Thus the ministrations are constantly distributed according to the quality of the men and their degrees. Many who, by the straitness of poverty, were unable to manifest the kindness of wealth, manifested more than wealth, making up by their own labour a service dearer than all riches. And under such a teacher, who would not press forward to be found in some part of such a warfare, whereby he might please both God the Father, and",
+ "proposal": {
+  "speaker": "Pontius",
+  "setting": {
+   "said_by": "Pontius",
+   "occasion": "Pontius's account of Cyprian's life, telling of a plague in the city",
+   "answers": "Pontius's choice to glance at the rest of Cyprian's deeds"
+  },
+  "claim": "The passage shows that Pontius says that in the plague Carthage shuddered, fled, cast out its own people and left the dead in the streets."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

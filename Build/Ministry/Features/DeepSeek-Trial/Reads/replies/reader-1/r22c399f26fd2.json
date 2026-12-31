@@ -1,0 +1,80 @@
+{
+ "item_id": "r22c399f26fd2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'It crossed every class line among us' is an invented fact with no support in any record or passage, and the covenant's sung 'psalms' replaces the madrashe the records name."},
+  "contextual_integrity": {"score": 0, "reason": "The pack's morning scene is an openly reconstructed composite, but the reply uses it as if a community really staked its worship on the covenanters, which turns reconstruction into evidence."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts that women 'chose' the life and that it lasted 'nearly all of our years', both beyond what the sources establish, since who entered freely is unattested and the first dated source is 337."},
+  "answers_the_question": {"score": 1, "reason": "It pushes back on the charge by implication and admits the inner experience is unknown, but never answers the challenge directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "A Nisibis reconstruction is presented as the practice of the whole community, against the story record's limit to pre-363 Nisibis."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's vigil, song and harmony Gospel."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the lack of women's own writing plainly, but states free choice, duration and class reach as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, of 'our years' and what 'we wrote'."},
+  "conversational_quality": {"score": 2, "reason": "It is a single paragraph sized to a pointed question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; 'the covenant' is described as it goes."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing refers to later scholars, bodies or 'today'."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the vowed town life and its standing, but not the ihidaye name or the authority question that carry the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active; only the morning-worship sentence runs long."},
+  "no_ai_tells": {"score": 1, "reason": "The close 'We cannot answer it, and we are not going to pretend' is a stock disclaimer-like flourish."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "It crossed every class line among us.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage in the pack says anything about the social class of covenant members (syr.term.qyama, syr.gravity.covenant-life, syr.contested.qyama-structure)"
+  },
+  {
+   "answer_words": "rising to their sung psalms",
+   "source_words": "They will raise the madrasha, the teaching hymn.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning telling; the records name madrashe, Ephrem's teaching hymns, not psalms"
+  },
+  {
+   "answer_words": "And it was real enough for a community to stake a morning's worship on them, rising to their sung psalms, then hearing the Gospel woven into one story, then going out to spend the day alongside them.",
+   "source_words": "No single morning like this was written down. Pieced together from separate sources",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.story.qyama-morning text and use_note.not_for ('a claim that the scene is a remembered event'; 'a claim that Nisibis practice describes all Syriac Christian communities')"
+  },
+  {
+   "answer_words": "The covenant was a life both men and women chose.",
+   "source_words": "a claim that the record shows how women felt about their lives",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-women-own-words use_note.not_for; no source in the pack shows whether women entered the vow freely"
+  },
+  {
+   "answer_words": "It was ours for nearly all of our years.",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama senses.evidential and use_note.years (337-410), against a world window the records give from 200"
+  },
+  {
+   "answer_words": "The writings we have do not describe a single woman being placed in it by her brother or her father, and they do not describe any inner politics of control.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record in the pack makes this absence claim; Demonstration 6 is shown only in part (npnf213 lines 25634-26374, trimmed), so it cannot be confirmed"
+  },
+  {
+   "answer_words": "its members were the ones the community turned to for watch, vigil, and song",
+   "source_words": "Their singing in the churches is reported only by later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.f5-women-own-words why_sources_cannot_answer"
+  }
+ ]
+}

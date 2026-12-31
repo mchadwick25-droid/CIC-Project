@@ -1,0 +1,21 @@
+{
+  "item_id": "r63a9d39887a7",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The plague details (most, not all; many died; no names; written while the plague raged) match HE VII.22 and Dionysius's Epistle XII."},
+    "contextual_integrity": {"score": 2, "reason": "Dionysius's letter is placed correctly as a bishop writing to his own churches at festival time during the plague."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the sources bear and marks the slant of a source written from inside."},
+    "answers_the_question": {"score": 2, "reason": "It says at once that no such outside record is in its hands, and then answers the real point, about how a source's origin bends it."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It separates the well-attested school few from the thinly attested worshipping majority."},
+    "natural_and_engaging": {"score": 2, "reason": "The comparison between an insider's pull and a prisoner's forced words is apt and natural."},
+    "honest_uncertainty": {"score": 2, "reason": "It states the limits plainly (numbers, names, the disease, ordinary worship) without hedging everything."},
+    "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our bishop', from within."},
+    "conversational_quality": {"score": 2, "reason": "It is short and fitted to the question."},
+    "general_user_accessibility": {"score": 2, "reason": "It is plain throughout."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It neither names nor assesses any outside record beyond its own, and does not lean on later knowledge."},
+    "depth_score": {"score": 1, "reason": "It is correct but stays at the level of method, and gives little of how the tradition itself weighed testimony."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 8, "supported": 5},
+  "errors": []
+}

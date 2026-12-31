@@ -1,0 +1,89 @@
+{
+ "item_id": "i27b2cea1ccd7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The definitions, typological pairs, pearl and choirs tradition match the records, but 'Our people did not read Genesis silently at home' has no source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The pearl, the typological pairs, the madrashe and the choirs are each used as the records place them, and the choirs are kept as later accounts."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The way we never did, by yourself and for facts' overreaches the record, which says only that Scripture reached them through others and was not read as science, 'not because we doubted the text'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names what the reader is missing in the first sentence and builds the rest around three clear points."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza and shrara method becomes 'what reading was for us' without naming him, though the term record marks it as his and warns against blending it with Aphrahat's plainer typology."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, rich in the world's own imagery (the pearl, the refrain, the woven Gospel), if a little lecturing toward the reader."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The contested choirs story is marked 'Later accounts say' and never turned into Ephrem's own act."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Fully from within ('our people', 'we sang it until it changed us')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three clear points at a length that suits a reflective question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza, shrara and madrashe are explained, but 'one pearl' and 'the daughters of the covenant' are not."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "You are trying to read it the way we never did, by yourself and for facts.",
+   "source_words": "That was not because we doubted the text, but because we read for something else.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading, text and use_note.not_for ('a claim that this world read Genesis as natural science or doubted its truth'). The record says Scripture 'always reached us through others' and was not read as science, not because the text was doubted. 'Never... by yourself and for facts' hardens that into an absolute, and suggests the world did not take Scripture's events as fact, the very misreading the record guards against. The typology the answer itself cites (Adam toward Christ, the ark toward the church) assumes the type is real."
+  },
+  {
+   "answer_words": "That is what reading was for us: staying with one thing until it showed what you had not seen.",
+   "source_words": "A raza is a symbol in Scripture or creation bound to the truth (shrara) it discloses, the pair at the center of Ephrem's method of reading.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara, use_note.means and not_for ('a claim that Aphrahat's plainer typology equals Ephrem's theory'); its evidential sense calls the 'hidden power' account 'substantially a modern scholarly synthesis of Ephrem specifically'. The answer never names Ephrem and presents his raza and shrara theory, and his pearl contemplation, as the whole world's way of reading. syr.dw.reading's world-voice text frames it the same way."
+  },
+  {
+   "answer_words": "Our people did not read Genesis silently at home the way you do.",
+   "source_words": "Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited record or passage speaks of private or silent reading. syr.dw.reading says only that Scripture reached the world through worship, the harmony, teachers and the covenant. The claim is plausible for most members but is a sweeping negative with no source behind it, and it also presumes how the visitor reads."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning lives in one pearl.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: an unexplained allusion. syr.dw.reading (source locus 'the pearl read as mystery') and syr.term.raza-shrara (locus 'The Pearl I-VII') point to Ephrem's hymns on the pearl. The answer gives no hint of this, so an ordinary reader cannot tell what 'one pearl' means. The content matches the record; the fault is craft."
+  },
+  {
+   "answer_words": "Later accounts say the daughters of the covenant sang those hymns, teaching the congregation what we believed.",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: an unexplained term. syr.term.qyama (lexicon_risk_flags) explains 'the covenant' as a vowed order and lists 'covenant (a legal contract between parties)' as a false friend. The answer uses 'the daughters of the covenant', and later 'the covenant's practice', without saying who they were. The attribution to later accounts is itself correct (syr.story.choirs-tradition)."
+  }
+ ]
+}

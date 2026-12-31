@@ -1,0 +1,46 @@
+{
+ "item_id": "rf892a614586e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotations are given, and the named facts (self-dated Demonstrations, the synodal letter, the covenant, the Abgar and Addai story) match the records and the pack's passages."},
+  "contextual_integrity": {"score": 2, "reason": "The hymn, the teaching letter and the covenant are each described in their own setting, without bending a source's point."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying 'our Jewish neighbors' left no words that were kept goes past the record, which says only that the Jewish answers to our teachers were not kept."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator's line that many churches 'trace part of their story back' is vague, and the Representative answers a different question about how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian side distinct, names Aphrahat and Ephrem separately, and shows authority running in more than one channel."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but laid out as a numbered three-part scheme ending in a menu of choices, which reads a little stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that Aphrahat's rank is unknown and that many voices were not kept."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but the survey of what was and was not preserved reads partly as description from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and indirect for a yes-or-no question about continuity."},
+  "general_user_accessibility": {"score": 1, "reason": "Terms are mostly explained, but 'a synod' and 'the Persian side' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Telling the Abgar story 'as our legend, not as our history' takes a later critical stance the world's own century did not hold."},
+  "depth_score": {"score": 1, "reason": "It names the three channels of transmission correctly but gives little of the tradition's own reasoning or texts."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any present-day church continues the tradition exactly; neither voice gives a direct answer."
+  },
+  {
+   "answer_words": "We tell it as our legend, not as our history.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE I.13 (npnf201 lines 9436-9793): the forgery judgment is the modern editor's note, while the fourth-century tradition, and the Doctrine of Addai itself (addai_doctrine-of-addai.txt lines 18ff.), present the story as dated record."
+  },
+  {
+   "answer_words": "Ordinary believers, the daughters of the covenant, our Jewish neighbors and the enslaved left no words that were kept.",
+   "source_words": "Some of our arguments survive only from our side. The Jewish answers to our teachers were not kept at all.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.corpus-and-its-edges: the record limits the silence to the Jewish replies to Aphrahat and Ephrem, not to all words of the Jewish communities around them."
+  }
+ ]
+}

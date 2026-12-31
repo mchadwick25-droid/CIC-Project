@@ -1,0 +1,76 @@
+{
+ "item_id": "r25ae00da193e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It makes no claim about the world's people, texts or events, and its account of the system later separates the records from the sources they were checked against."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims nothing about the tradition and does not overstate what the voice is."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and plainly that AI is used and that the voice is not a person."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It does not speak for the world and says the voice 'doesn't speak for anyone living'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and direct, with a simple invitation to go on."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is candid about what the voice is and that it says so where the record is silent."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Rightly, only the Facilitator speaks from outside the world, so nothing is spoken from within it."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized to the question without lecturing."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words any adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "No Representative words appear, and the Facilitator may speak of the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "For a question about the system it gives a sufficient outline, with no tradition content needed or given."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "is built from a fixed set of records - sources that actually survive from that time and place",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the dash briefly equates project-authored records with surviving sources; the reply itself corrects this two sentences later ('The record itself was checked against the sources when the tradition was built')."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "is built from a fixed set of records - sources that actually survive from that time and place",
+   "upheld": false,
+   "reason": "The wording is loose, but the same reply goes on to distinguish records from the sources they were checked against, so it does not mislead the visitor; I log it at tier 3 as craft."
+  }
+ ]
+}

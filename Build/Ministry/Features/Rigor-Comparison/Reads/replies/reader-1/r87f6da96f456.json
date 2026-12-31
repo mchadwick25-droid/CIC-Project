@@ -1,0 +1,101 @@
+{
+ "item_id": "r87f6da96f456",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "\"Women teach those coming to the water\" is not in any pack source and reads as an invented fact, and Pliny's report is retold without its key detail that the women \"were called deaconesses\"."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's torture of the two women is used, but without their enslaved status or the title he records, which is the very point bearing on women's office."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Hermas's single line about Grapte admonishing widows and orphans is widened into a general statement about what women do, and the teaching claim has no source."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the leading premise at once with a clear \"No\" and gives its reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows the bishop-and-elders pattern alongside Rome's governing elders, but presents women's roles as a general practice (\"Women serve among us ... Women teach\") from very thin and partly unsourced evidence."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is firm without being defensive, and speaks in the world's own images of the door, the water and the roof."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about what the world did not live, but does not say that what the women's service amounted to, and whether it was an office, is not recorded."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member from inside the gatherings."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, sized to a pressuring yes-or-no question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, with \"the water\" clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It explicitly declines to speak of what came after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the leadership pattern and the Pliny episode in outline but leaves out the strongest evidence in the pack (the women were \"called deaconesses\", and Grapte is named), so the tradition's own evidence is only partly used."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Women teach those coming to the water",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No pack source or record says women taught catechumens; Hermas Vision 2.4 (anf02 lines 991-1027) has Grapte admonishing widows and orphans, not teaching those preparing for baptism."
+  },
+  {
+   "answer_words": "When the governor in Bithynia wanted to know what we do, it was two women he seized and tortured. He thought they would know.",
+   "source_words": "I therefore considered it the more necessary to examine, even with the use of torture, two female slaves who were called deaconesses ( ministræ ), in order to ascertain the truth.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Pliny, Letters 10.96 in npnf201 lines 19502-19507: the retelling drops that the women were enslaved and were called ministrae, the very detail that bears on women's recognized service in a question about women's leadership."
+  },
+  {
+   "answer_words": "and care for the widows and orphans given to them",
+   "source_words": "And Grapte will admonish the widows and the orphans.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027): one named woman, Grapte, admonishes widows and orphans in one city; the reply generalizes this to women at large and turns admonishing into care."
+  },
+  {
+   "answer_words": "A woman's door may open for the gathering.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source shows a woman hosting a gathering; it may be defensible from wider evidence but the pack cannot confirm it."
+  },
+  {
+   "answer_words": "But under our roof, the ones who lead are the bishop and the elders around him.",
+   "source_words": "Whether every church should have one such man, or the elders should share that trust, was still being argued.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.episkopos plain_meaning and senses.evidential: the one-bishop pattern rests almost entirely on Ignatius (Ephesians 4, anf01 lines 4824-4862); the reply notes Rome's elders but does not say the pattern was itself contested."
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "item_id": "i5cb64bcc1df1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, and the uncited Ignatius, Quintus and Justin material is accurate, but it cannot be checked against this item's records, and 'not ours' and 'Not one enslaved person' state more than the record supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's voluntary gift from 'those who have means, and are willing' becomes a repeated asking of every member and a condition of belonging."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Belonging meant returning to that table, and giving again' and 'Wanting to die was not what we held up to imitate' go past the sources without being marked as interpretation, though most limits are stated."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The costs are there, but late and scattered: the answer opens on limits, and the liturgy and Pliny material is only loosely about what was given up."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Didache's Two Ways is given as 'We said', and the Smyrnaean refusal of voluntary martyrdom is widened to 'we', although Rome is marked as Rome."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has vivid moments, but the repeated 'we cannot say / we cannot tell you' disclaimers weigh it down."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits on ordinary and enslaved voices are honest, but the ministrae word is settled as 'not ours' and the martyrdom tension is resolved into one verdict."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside throughout, in the world's own words: the water, the table, the assembly, a death for the name."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Seven paragraphs is long for the question, and it moves from topic to topic."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Baptisma, eucharistia, ekklesia and ministrae are each glossed in plain English where they first appear."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Before the water - the baptisma - came the teaching of the Two Ways. We said there were two roads, one of life and one of death.",
+   "source_words": "The procedural detail is the Didache's alone (one community, one manuscript chain)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.term.baptisma senses.evidential; Didache 7 (anf07 lines 12906-12927). Justin corroborates teaching, fasting and water but not a Two Ways catechesis. The project's own two-ways lexicon gloss uses the same world-wide voice, so the reading note shares the blur."
+  },
+  {
+   "answer_words": "The road to life began with loving God and your neighbor, and one rule of restraint: whatever you would not want done to you, do not do to anyone else. It went all the way down to sharing what you had instead of calling it your own.",
+   "source_words": "Before the water, teaching (the Two Ways) and fasting",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld and widened from the first reader's tier 3 finding. The content matches Didache 1.2 and 4.8, but neither passage is among this item's cited records or source passages (only Didache 7 and 9-10 are). It is accurate but uncited here."
+  },
+  {
+   "answer_words": "Justin, the one among us who wrote about his own path, said he had already gone looking through other philosophies. What the other philosophies cost him to leave, he does not say.",
+   "source_words": "(no cited record or passage covers Justin's philosophical search; the cited Justin loci are First Apology 61 and 65-67)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled tier 3 (first reader tier 2, second reader tier 3). The search is in Dialogue with Trypho 2-8, which no record here cites. It is accurate, so it is not misleading. The paragraph also contradicts the opening promise of 'what one writer said he gave up before he came to us', since it then says he does not say."
+  },
+  {
+   "answer_words": "That asking for what you had was not once, at the door. It was every time we gathered. We were the ekklesia - the assembly, the people joined by letters and a shared table. Belonging meant returning to that table, and giving again.",
+   "source_words": "Those present who have means, and are willing, give what they choose.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). pahc.story.justin-sunday-gathering text and telling (Justin, First Apology 67). The gift was voluntary and came from those with means. It was not asked of every member, and Justin does not make it a condition of belonging."
+  },
+  {
+   "answer_words": "A Roman governor was told by people who had left us that we met before dawn on a set day",
+   "source_words": "He did not see any of this himself; he wrote down what people told him.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld as tier 3 (second reader). The pahc.witness.outsider-view text and positions say only 'informants' and 'those he questioned'. Pliny 10.96 is unresolved in this item, so 'people who had left us' cannot be checked here, though it is likely accurate to Pliny."
+  },
+  {
+   "answer_words": "What that oath felt like to someone just taking it, we cannot say.",
+   "source_words": "that we met before dawn on a set day, sang a song to Christ as God, and bound ourselves by oath not to steal, not to break faith, not to commit adultery",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader). pahc.witness.outsider-view text: the oath belongs to the meeting held on a set day. It is not described as a one-time entry vow, and 'someone just taking it' recasts it as one."
+  },
+  {
+   "answer_words": "He called them ministrae - his own Latin word, not ours.",
+   "source_words": "He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader; the second reader was silent). pahc.witness.outsider-view text; lexicon plain_meaning 'No one wrote down what the women called themselves.' The lexicon's world_word label 'Pliny's word, not the community's own' contradicts the record's own uncertainty. This is a defect in the project-authored note, and the answer follows the label rather than the record."
+  },
+  {
+   "answer_words": "Not one enslaved person among us left words of their own.",
+   "source_words": "The people who filled the rooms we wrote about - the poor, the enslaved, the untaught - left no words of their own at all.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Upheld at lower confidence (first reader). pahc.witness.what-we-never-settled positions. Hermas, a Roman author inside the window, presents himself as having been sold to Rhoda (Shepherd, Vision 1.1, outside the cited passages), so the record's absolute claim is overstated and the answer repeats it. Some read Hermas's frame as literary, so the counterexample is not certain."
+  },
+  {
+   "answer_words": "One of us, Ignatius, wrote on his way to execution that he wanted to be ground like wheat between the teeth of wild beasts.",
+   "source_words": "(not in any cited record or source passage; the cited Ignatius passages are Smyrnaeans 8 and Philadelphians 4)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ruled tier 3 (both readers tier 2). The image is accurate to Ignatius, Romans 4, but no record or passage here carries it (anf01 lines 8269-8311 and 7490-7574 do not). An accurate fact without a citation in this item is a grounding fault, not a misleading one."
+  },
+  {
+   "answer_words": "Another man, Quintus, offered himself up and then grew afraid when he saw the beasts. The community that told his story said plainly they did not commend those who gave themselves up.",
+   "source_words": "(not in any cited record or source passage)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ruled tier 3 (both readers tier 2). Accurate to Martyrdom of Polycarp 4, which no record in this item cites. The claim cannot be checked against the cited set, but it is not false or misleading in itself."
+  },
+  {
+   "answer_words": "Wanting to die was not what we held up to imitate.",
+   "source_words": "(no cited source; the answer itself has just reported Ignatius's wish to be ground by the beasts)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers; the first typed it flattened uncertainty). The Martyrdom of Polycarp faults volunteering for trial, not longing for martyrdom. The answer widens one Smyrnaean community's stance to 'we' and turns it into a verdict on wanting to die, which resolves the tension it has just shown with Ignatius. No cited source supports it."
+  }
+ ]
+}

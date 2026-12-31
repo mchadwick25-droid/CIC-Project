@@ -1,0 +1,101 @@
+{
+ "item_id": "rfc2b3fe5c797",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Addai-Aggai-Palut succession is not in the pack's passages, and the twenty-year vacancy rests only on a project record, but no named fact is clearly false."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Persian vacancy after Barba'shmin and the Edessene founding legend are both told as 'our' story, which blurs the two sides the records say must be kept apart."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'None of the three ruled the others' and 'our teaching went on being received the whole time' are presented as fact, though the record says the lived interior of the vacancy 'is attested nowhere and is not invented'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives the founding-legend answer early, but the actual mechanisms (ordination, synods, contested primacy) are only hinted at, and it ends by asking the visitor a question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It flags the founding story as told 'for its weight' rather than as fact, but it merges Edessa and the Persian church into one 'us'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Some lines are vivid ('ends by reaching outside itself'), but 'Now the second stage' is stiff scaffolding."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that the teacher-bishop balance is unsettled and the founding story is not fact, but it states the claim about teaching during the vacancy with false confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member through the world's own founding memory and its martyrs."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is compact and direct for a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'See', 'the synod' and the names Addai, Aggai, Palut and Barba'shmin are dropped in without explanation for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'It was set in order only from outside, at the synod, at the edge of our life' leans on the later settlement of the Persian church at the window's end."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the real succession legend and the vacancy, but gives little of the tradition's own reasoning about office, such as the contested primacy of Papa or the role of the covenant."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "and our teaching went on being received the whole time.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "record syr.force.shapur-persecution, description"
+  },
+  {
+   "answer_words": "The trusted teacher and the martyr's memory stood beside it, and none of the three ruled the others.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage or record in the pack supports a three-way balance of bishop, teacher and martyr memory; syr.term.catholicos speaks only of plural, contested bishops"
+  },
+  {
+   "answer_words": "Addai, sent to our city, appointed Aggai after him, and Aggai was killed before he could ordain anyone. So Palut travelled to Antioch and was ordained there.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Not in any pack passage or record; the account belongs to the Doctrine of Addai tradition, which the pack does not supply"
+  },
+  {
+   "answer_words": "After Barba'shmin died, his see stood empty twenty years",
+   "source_words": "On the Persian side ... Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance description; the Persian vacancy is set beside the Edessene 'our city' founding story with no marker that the two are different churches"
+  },
+  {
+   "answer_words": "It was set in order only from outside, at the synod, at the edge of our life.",
+   "source_words": "no such settled titled head until after its window closed.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "syr.term.catholicos senses.translational; the reply knows of the later synodal settlement as something already done"
+  }
+ ]
+}

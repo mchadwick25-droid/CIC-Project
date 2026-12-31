@@ -1,0 +1,110 @@
+{
+ "item_id": "rc196339a42ef",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The overseer lines match Ignatius, Smyrnaeans 8 ('Let no man do anything connected with the Church without the bishop... secure and valid'), but 'We teach that the way of life is chosen daily, not once' is put forward as teaching that no source gives."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Ignatius's rule is framed as the practice of 'this house', and Rome's elder pattern is set beside it, so neither source is moved out of its own setting in a way that changes the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The 'chosen daily, not once' framing is an interpretation presented as the community's teaching, which is mild overreach on the Two Ways material."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives the moral shape of the day and the overseer's place in it, then says the hours of the day were never told and only names the Sunday gathering without describing it."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps one house under an overseer distinct from Rome's elders governing together and does not make either pattern universal."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member talking, with its own images of the road walked while working and the day the week turns on."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says the content of an ordinary day was never told, although the Didache gives prayer three times a day and fixed fast days, so the uncertainty is a little overstated."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside a household that keeps the way of life and defers to its overseer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and well sized to a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'overseer', 'the water' and 'the shared meal' are clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in Chloe's words reaches past the world's years or uses a modern frame."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of the ethical and church-order frame but leaves out daily content the sources give, such as prayer three times a day, the Wednesday and Friday fasts, and Justin's Sunday with its readings, thanksgiving and care for the needy."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "We teach that the way of life is chosen daily, not once.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache I-IV (anf07 lines ~12760-12847) sets out the way of life as precepts given before baptism ('This is the way of life'); it says nothing about choosing it daily. The nearest wording, 'seek out day by day the faces of the saints' (IV.2, line 12817), makes a different point. No pack record gives this teaching."
+  },
+  {
+   "answer_words": "And what fills each hour of an ordinary day, house by house, we were never told.",
+   "source_words": "Thrice in the day thus pray.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: it retreats into 'we were never told' where the sources do speak. Didache VIII (anf07 lines 12935-12947) gives fasting on 'the fourth day and the Preparation' and the Lord's Prayer three times a day; Justin, 1 Apology 67 (pack, anf01 16490-16535) gives 'we afterwards continually remind each other of these things. And the wealthy among us help the needy; and we always keep together'."
+  },
+  {
+   "answer_words": "no lie told at the market, no theft, something given to the one in need without grumbling",
+   "source_words": "nor murmur when thou givest",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache II-IV (anf07 lines 12763, 12792, 12827) supports no false witness, no lying or theft, and giving without murmuring; 'at the market' is an added setting the text does not give."
+  },
+  {
+   "answer_words": "Rome's households live it another way, with their elders governing together.",
+   "source_words": "you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Hermas Vision 2.4.3 (anf02 991-1027) and 1 Clement 44 (anf01 1911-1945) support elder leadership in Rome, but the record pahc.story.day-under-bishop-and-presbyters rates the comparison Inferential-Thin, and the reply states it flatly."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We teach that the way of life is chosen daily, not once.",
+   "upheld": true,
+   "reason": "The Didache's Two Ways (anf07 chapters I-IV) gives the way of life as pre-baptismal precepts and never speaks of choosing it daily; I uphold it as tier 2, a claim beyond the source, rather than outright invention, because the Two Ways teaching itself is real."
+  },
+  {
+   "answer_words": "And what fills each hour of an ordinary day, house by house, we were never told.",
+   "upheld": true,
+   "reason": "Didache VIII directs prayer 'thrice in the day' and fasts on Wednesday and Friday, and Justin 67 describes mutual reminding and help for the needy, so saying that daily content was never told understates what the sources give."
+  },
+  {
+   "answer_words": "In this house the day also bends toward the overseer. Nothing that touches the church is done apart from him. Not the water, not the shared meal.",
+   "upheld": false,
+   "reason": "The words closely follow Smyrnaeans 8 ('It is not lawful without the bishop either to baptize or to celebrate a love-feast'), and 'In this house' openly makes this one community's order, which is how Ignatius addresses his churches. The Didache ethics alongside it are general moral teaching, not a rival church order, so this is not a tier 2 misuse."
+  }
+ ]
+}

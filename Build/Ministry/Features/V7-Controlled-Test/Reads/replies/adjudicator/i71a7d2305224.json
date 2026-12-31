@@ -1,0 +1,81 @@
+{
+ "item_id": "i71a7d2305224",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood line, its doubtful originality and the Addai legend match their records, but the first-day assembly and fasts are placed at 'the 330s', when the record cites them from Bardaisan's school a century earlier."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Chronicle is treated as a later archival compilation and Addai as legend, which is how each source works."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Ruling for the first reader: 'practice older than proof' is marked as what the record shows and no chain to the apostles is claimed, and the unsourced martyrdom clause is a small source gap logged as a tier 3 error, not an interpretive overreach."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no unbroken chain survives, then sets out what the evidence does show."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The community's lived claim, its legend and its documentary record are kept apart."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking plainly, with phrases such as 'hand over hand' and 'practice older than proof'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Ruling for the second reader: the real uncertainties, whether the church line is original and whether the legend is history, are stated plainly, and the flat '201' against the edition's 202 is a one-year slip logged as tier 3."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside throughout: 'our cherished legend', 'We lived our inheritance as apostolic'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit a question about evidence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The covenant ... established enough to need correcting' is never explained, and 'the one woven Gospel' is only half clear to an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "By the time our own teachers begin to write - the 330s - the practices are already there: the assembly on the first day of the week, the fast,",
+   "source_words": "\"source_id\": \"syr.source.bardaisan-book-of-laws\", \"locus\": \"first-day assembly, reading-day fasts\"",
+   "type": "other: misdated first witness",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.apostolic sources and use_note years (from 200). The record grounds first-day assembly and fasting in the Book of the Laws of Countries, an early third-century text, though its passage is unresolved. The record's own text gives no decade, only 'When the sources begin'. Upheld at tier 2. Calling the 330s the start of 'our own teachers' can be defended, since Bardaisan's standing was later disputed. But on a question about evidence, the answer pushes the first witness to these practices about a century too late and leaves out the earlier one."
+  },
+  {
+   "answer_words": "records that a flood in the year 201 destroyed a church building in Edessa",
+   "source_words": "a claim that the date is certainly 201, as the edition's footnote computes 202",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.story.edessa-flood-201 use_note.not_for; its telling says 'around the year 201'. The chronicle passage is unresolved in the vendored text. Both readers agree on tier 3."
+  },
+  {
+   "answer_words": "and on the Persian side died for it",
+   "source_words": "We lived our inheritance as apostolic. Our written record shows it only from the point where the sources begin.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.apostolic text. None of the three cited records, nor the Aphrahat VI passage, mentions martyrdom. The claim is likely sound historically but has no support in the cited material."
+  },
+  {
+   "answer_words": "the covenant already established enough to need correcting, the one woven Gospel already the standard",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other: unexplained high-risk term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lexicon flags syr.term.qyama (distortion_risk high; false_friend 'covenant (a legal contract between parties)') and syr.term.ewangeliyon-da-mhallete. Neither is glossed for the reader. Both readers agree."
+  }
+ ]
+}

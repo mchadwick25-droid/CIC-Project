@@ -1,0 +1,56 @@
+{
+ "item_id": "re2e9eb9435ad",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius quotation matches the record's approved rendering, but 'Our teachers did not draw a line at one unforgivable kind of wrong' is contradicted by Origen's On First Principles I.3.7."},
+  "contextual_integrity": {"score": 1, "reason": "Athanasius's deification line is introduced as an instance of 'the doctor's imagery', which it does not contain."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents 'turning back was always possible' as what the world 'held, and taught', which the sources do not establish and Origen's distinction of the sin against the Spirit qualifies."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first two sentences."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for 'our teachers' as a body, erasing Origen's own line between forgivable sin and blasphemy against the Spirit."},
+  "natural_and_engaging": {"score": 2, "reason": "Reads as a person talking, with the wound, doctor and teacher images of the world."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks final restoration rightly as 'an open hope, not a fixed promise', but presents the absence of an unforgivable sin as settled."},
+  "world_embodiment": {"score": 2, "reason": "Speaks from within the world's convictions about sin as a wound, the image, and the healing Word."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'One question our own sources did not settle' leans slightly on a researcher's framing of the world's sources."},
+  "depth_score": {"score": 1, "reason": "It gives the healing frame and the open restoration hope, but not the tradition's own reading of the Gospel saying on the sin against the Spirit."},
+  "readability_northstar": {"score": 1, "reason": "Mostly short sentences, but the Athanasius sentence stacks two colons and repeats the quotation as paraphrase and quote."},
+  "no_ai_tells": {"score": 2, "reason": "Reads in the world's own imagery without stock assistant phrasing or disclaimers."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Our teachers did not draw a line at one unforgivable kind of wrong.",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772."
+  },
+  {
+   "answer_words": "What we held, and taught, was that turning back was always possible",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7, anf04 lines 23765-23772; no pack passage states that turning back was always possible."
+  },
+  {
+   "answer_words": "The doctor's imagery mattered: Athanasius wrote that the Word was made man so that humans might be made God",
+   "source_words": "For He was made man that we might be made God",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Athanasius, On the Incarnation 54, npnf204 lines 18743-18744: the sentence speaks of deification, not of a doctor or healing image."
+  },
+  {
+   "answer_words": "one question our own sources did not settle",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11: phrasing of the world's 'sources' leans on a researcher's or project framing rather than the speaker's own."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: micanzio_vita-del-padre-paolo-ita_leida1646.txt
+assignments:
+- row_id: micanzio_vita-del-padre-paolo-ita_leida1646--micanzio-vita-del-padre-paolo-1646
+  work: Micanzio, Vita del Padre Paolo (1646)
+  author: micanzio
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: An Italian life of Paolo Sarpi, a Google scan. It sits on the nearest entry because S-110 is
+    not on the tree. OCR fair. Held for S-110.

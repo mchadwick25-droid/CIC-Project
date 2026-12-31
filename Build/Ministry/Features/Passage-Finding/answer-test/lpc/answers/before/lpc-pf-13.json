@@ -1,0 +1,1399 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.core.latin-pastoral-congregational-christianity"
+   ],
+   "sentence": "Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms."
+  },
+  {
+   "record_ids": [
+    "lpc.core.latin-pastoral-congregational-christianity"
+   ],
+   "sentence": "No writing of ours comes from an ordinary believer telling what an ordinary week was like."
+  },
+  {
+   "record_ids": [
+    "lpc.core.latin-pastoral-congregational-christianity"
+   ],
+   "sentence": "Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood."
+  }
+ ],
+ "citations": [
+  "lpc.core.latin-pastoral-congregational-christianity"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did you worship on Sunday or the Sabbath?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did you worship on Sunday or the Sabbath?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-13",
+ "net_sentences": [
+  {
+   "draft": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+   "sentence": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['sabbath', 'sunday']) with no citation tag"
+  },
+  {
+   "draft": "Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms [[lpc.core.latin-pastoral-congregational-christianity]].",
+   "sentence": "Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms.",
+   "tags": [
+    "lpc.core.latin-pastoral-congregational-christianity"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "No writing of ours comes from an ordinary believer telling what an ordinary week was like [[lpc.core.latin-pastoral-congregational-christianity]].",
+   "sentence": "No writing of ours comes from an ordinary believer telling what an ordinary week was like.",
+   "tags": [
+    "lpc.core.latin-pastoral-congregational-christianity"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "What we can tell you of the room itself comes from one letter.",
+   "sentence": "What we can tell you of the room itself comes from one letter.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood [[lpc.core.latin-pastoral-congregational-christianity]].",
+   "ratio": 0.77,
+   "sentence": "Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood.",
+   "tags": [
+    "lpc.core.latin-pastoral-congregational-christianity"
+   ],
+   "verdict": "ok",
+   "why": "grounded 77% in own tagged records"
+  },
+  {
+   "draft": "That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.",
+   "sentence": "That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:['bishop']) with no citation tag"
+  }
+ ],
+ "offered": [
+  "lpc.core.latin-pastoral-congregational-christianity",
+  "lpc.limit.the-outsiders-own-view",
+  "lpc.quote.no-repentance-is-too-late"
+ ],
+ "raw_text": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath. Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms [[lpc.core.latin-pastoral-congregational-christianity]]. No writing of ours comes from an ordinary believer telling what an ordinary week was like [[lpc.core.latin-pastoral-congregational-christianity]].\n\nWhat we can tell you of the room itself comes from one letter. Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood [[lpc.core.latin-pastoral-congregational-christianity]]. That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.\n",
+ "reply_shape": {
+  "placed": [],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath. Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms. No writing of ours comes from an ordinary believer telling what an ordinary week was like.\n\nWhat we can tell you of the room itself comes from one letter. Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood. That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.core.latin-pastoral-congregational-christianity"
+    ],
+    "sentence": "Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms.",
+    "sources": [
+     {
+      "label": "lpc.core.latin-pastoral-congregational-christianity",
+      "record_id": "lpc.core.latin-pastoral-congregational-christianity",
+      "record_type": "world_core",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "82 letters, esp. Epistle XXXIX's own election language and Epistles XX-XXI",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "whole work -- Cyprian's own election and the Curubis exile",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "whole work, read in full -- Augustine's own formation-narrative counterpart to Pontius's Life",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "whole work -- Augustine's own conversion narrative",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-confessions",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "J. G. Pilkington, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "I.1.2, II.3, III ch. 2 SS2, VI ch. 2",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "ch. 7 SSSS23-29 -- the imperial-coercion defence",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Letter CXXVI, to Albina, Pinianus and Melania (411), the apse and the steps -- read directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44461-44560",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-general-correspondence",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. G. Cunningham, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": null,
+        "locus": "SS17 -- Augustine's own account of his earlier opinion against coercion",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "The Code of Canons of the African Church (Council of Carthage, 419), Nicene and Post-Nicene Fathers, Series II, vol. XIV",
+        "edition": "Nicene and Post-Nicene Fathers, Series II, vol. XIV, vendored as cic/texts/npnf214_seven-ecumenical-councils.xml; the Latin original (Bruns's 1839 edition) is separately vendored as row 202",
+        "edition_date": null,
+        "locus": "whole work -- the institutional skeleton of this world's own conciliar life",
+        "rights_status": null,
+        "source_id": "lpc.source.code-of-canons-of-the-african-church-419",
+        "translator": null,
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.core.latin-pastoral-congregational-christianity"
+    ],
+    "sentence": "No writing of ours comes from an ordinary believer telling what an ordinary week was like.",
+    "sources": [
+     {
+      "label": "lpc.core.latin-pastoral-congregational-christianity",
+      "record_id": "lpc.core.latin-pastoral-congregational-christianity",
+      "record_type": "world_core",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "82 letters, esp. Epistle XXXIX's own election language and Epistles XX-XXI",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "whole work -- Cyprian's own election and the Curubis exile",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "whole work, read in full -- Augustine's own formation-narrative counterpart to Pontius's Life",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "whole work -- Augustine's own conversion narrative",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-confessions",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "J. G. Pilkington, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "I.1.2, II.3, III ch. 2 SS2, VI ch. 2",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "ch. 7 SSSS23-29 -- the imperial-coercion defence",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Letter CXXVI, to Albina, Pinianus and Melania (411), the apse and the steps -- read directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44461-44560",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-general-correspondence",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. G. Cunningham, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": null,
+        "locus": "SS17 -- Augustine's own account of his earlier opinion against coercion",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "The Code of Canons of the African Church (Council of Carthage, 419), Nicene and Post-Nicene Fathers, Series II, vol. XIV",
+        "edition": "Nicene and Post-Nicene Fathers, Series II, vol. XIV, vendored as cic/texts/npnf214_seven-ecumenical-councils.xml; the Latin original (Bruns's 1839 edition) is separately vendored as row 202",
+        "edition_date": null,
+        "locus": "whole work -- the institutional skeleton of this world's own conciliar life",
+        "rights_status": null,
+        "source_id": "lpc.source.code-of-canons-of-the-african-church-419",
+        "translator": null,
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.core.latin-pastoral-congregational-christianity"
+    ],
+    "sentence": "Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood.",
+    "sources": [
+     {
+      "label": "lpc.core.latin-pastoral-congregational-christianity",
+      "record_id": "lpc.core.latin-pastoral-congregational-christianity",
+      "record_type": "world_core",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "82 letters, esp. Epistle XXXIX's own election language and Epistles XX-XXI",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "whole work -- Cyprian's own election and the Curubis exile",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "whole work, read in full -- Augustine's own formation-narrative counterpart to Pontius's Life",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "whole work -- Augustine's own conversion narrative",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-confessions",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "J. G. Pilkington, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "I.1.2, II.3, III ch. 2 SS2, VI ch. 2",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+         "year": 1887
+        },
+        "locus": "ch. 7 SSSS23-29 -- the imperial-coercion defence",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-correction-of-the-donatists",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+         "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+         "year": 1886
+        },
+        "locus": "Letter CXXVI, to Albina, Pinianus and Melania (411), the apse and the steps -- read directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44461-44560",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-general-correspondence",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. J. G. Cunningham, M.A.",
+         "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+        "edition_date": null,
+        "locus": "SS17 -- Augustine's own account of his earlier opinion against coercion",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "The Code of Canons of the African Church (Council of Carthage, 419), Nicene and Post-Nicene Fathers, Series II, vol. XIV",
+        "edition": "Nicene and Post-Nicene Fathers, Series II, vol. XIV, vendored as cic/texts/npnf214_seven-ecumenical-councils.xml; the Latin original (Bruns's 1839 edition) is separately vendored as row 202",
+        "edition_date": null,
+        "locus": "whole work -- the institutional skeleton of this world's own conciliar life",
+        "rights_status": null,
+        "source_id": "lpc.source.code-of-canons-of-the-african-church-419",
+        "translator": null,
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [
+   {
+    "class": "unsupported_named_claim",
+    "missing": [
+     "sabbath",
+     "sunday"
+    ],
+    "sentence": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+    "tags": []
+   }
+  ],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "82 letters, esp. Epistle XXXIX's own election language and Epistles XX-XXI",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "whole work -- Cyprian's own election and the Curubis exile",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+      "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+      "edition_date": {
+       "formation_confidence": "Documented",
+       "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+       "year": 1919
+      },
+      "locus": "whole work, read in full -- Augustine's own formation-narrative counterpart to Pontius's Life",
+      "rights_status": null,
+      "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+       "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "whole work -- Augustine's own conversion narrative",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-confessions",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "J. G. Pilkington, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "I.1.2, II.3, III ch. 2 SS2, VI ch. 2",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+       "year": 1887
+      },
+      "locus": "ch. 7 SSSS23-29 -- the imperial-coercion defence",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-correction-of-the-donatists",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+       "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter CXXVI, to Albina, Pinianus and Melania (411), the apse and the steps -- read directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44461-44560",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": null,
+      "locus": "SS17 -- Augustine's own account of his earlier opinion against coercion",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+      "translator": null,
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "The Code of Canons of the African Church (Council of Carthage, 419), Nicene and Post-Nicene Fathers, Series II, vol. XIV",
+      "edition": "Nicene and Post-Nicene Fathers, Series II, vol. XIV, vendored as cic/texts/npnf214_seven-ecumenical-councils.xml; the Latin original (Bruns's 1839 edition) is separately vendored as row 202",
+      "edition_date": null,
+      "locus": "whole work -- the institutional skeleton of this world's own conciliar life",
+      "rights_status": null,
+      "source_id": "lpc.source.code-of-canons-of-the-african-church-419",
+      "translator": null,
+      "work": null
+     }
+    ],
+    "text_start": 444
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.core.latin-pastoral-congregational-christianity"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.6,
+       "sentence": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+       "tags": [
+        "lpc.core.latin-pastoral-congregational-christianity"
+       ],
+       "verdict": "ok",
+       "why": "grounded 60% in own tagged records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.core.latin-pastoral-congregational-christianity"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "What we can tell you of the room itself comes from one letter.",
+       "tags": [
+        "lpc.core.latin-pastoral-congregational-christianity"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "ratio": 0.75,
+       "sentence": "That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.",
+       "tags": [
+        "lpc.core.latin-pastoral-congregational-christianity"
+       ],
+       "verdict": "ok",
+       "why": "grounded 75% in own tagged records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+     "sentence": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['sabbath', 'sunday']) with no citation tag"
+    },
+    {
+     "draft": "Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms [[lpc.core.latin-pastoral-congregational-christianity]].",
+     "sentence": "Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms.",
+     "tags": [
+      "lpc.core.latin-pastoral-congregational-christianity"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "No writing of ours comes from an ordinary believer telling what an ordinary week was like [[lpc.core.latin-pastoral-congregational-christianity]].",
+     "sentence": "No writing of ours comes from an ordinary believer telling what an ordinary week was like.",
+     "tags": [
+      "lpc.core.latin-pastoral-congregational-christianity"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "What we can tell you of the room itself comes from one letter.",
+     "sentence": "What we can tell you of the room itself comes from one letter.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood [[lpc.core.latin-pastoral-congregational-christianity]].",
+     "ratio": 0.77,
+     "sentence": "Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood.",
+     "tags": [
+      "lpc.core.latin-pastoral-congregational-christianity"
+     ],
+     "verdict": "ok",
+     "why": "grounded 77% in own tagged records"
+    },
+    {
+     "draft": "That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.",
+     "sentence": "That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:['bishop']) with no citation tag"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "honest_limit": [
+    "lpc.limit.the-outsiders-own-view"
+   ],
+   "quote": [
+    "lpc.quote.no-repentance-is-too-late"
+   ],
+   "world_core": [
+    "lpc.core.latin-pastoral-congregational-christianity"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath. Our writings argue hard about our rites, about the water and about the road back, but they take the rite itself for granted and do not describe it on its own terms. No writing of ours comes from an ordinary believer telling what an ordinary week was like.\n\nWhat we can tell you of the room itself comes from one letter. Augustine's Letter to Albina, written in 411, describes an apse, a raised seat for the clergy, steps, and a floor where the congregation stood. That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 4,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "This record synthesizes nine completed construction documents (Doc_01, Doc_02, Doc_07, and the Registry/Manifest pair they both rest on) rather than reading a text directly, so verification runs via those documents' own authority, not via a primary source reopened here. Doc_07 SS2I's own convergence finding -- that formation here runs through rite, penitential discipline, and communion preserved despite disagreement as one integrated mechanism rather than four separately-arrived-at concerns -- is this build's own synthetic judgment, stated as such at Doc_07 SS5, not a claim any single source states in those terms; external scholarly review should test whether it overstates the coherence of what was, on the ground, a more locally variable and contingent pastoral practice across two centuries and two cities. A further, disclosed uncertainty this record carries forward rather than resolves: Doc_01 SS8 item 10's own conciliar-authority axis (G5) is held open, not settled, and the strand-singular finding this record's own horizon states carries an explicit reopening caveat on exactly that axis.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Dominant Modern Reconstruction",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "lpc.core.latin-pastoral-congregational-christianity",
+     "record_id": "lpc.core.latin-pastoral-congregational-christianity",
+     "record_type": "world_core",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "82 letters, esp. Epistle XXXIX's own election language and Epistles XX-XXI",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "whole work -- Cyprian's own election and the Curubis exile",
+       "rights_status": null,
+       "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+       "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+       "edition_date": {
+        "formation_confidence": "Documented",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+        "year": 1919
+       },
+       "locus": "whole work, read in full -- Augustine's own formation-narrative counterpart to Pontius's Life",
+       "rights_status": null,
+       "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "whole work -- Augustine's own conversion narrative",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "I.1.2, II.3, III ch. 2 SS2, VI ch. 2",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "ch. 7 SSSS23-29 -- the imperial-coercion defence",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Letter CXXVI, to Albina, Pinianus and Melania (411), the apse and the steps -- read directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44461-44560",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-general-correspondence",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. G. Cunningham, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": null,
+       "locus": "SS17 -- Augustine's own account of his earlier opinion against coercion",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "The Code of Canons of the African Church (Council of Carthage, 419), Nicene and Post-Nicene Fathers, Series II, vol. XIV",
+       "edition": "Nicene and Post-Nicene Fathers, Series II, vol. XIV, vendored as cic/texts/npnf214_seven-ecumenical-councils.xml; the Latin original (Bruns's 1839 edition) is separately vendored as row 202",
+       "edition_date": null,
+       "locus": "whole work -- the institutional skeleton of this world's own conciliar life",
+       "rights_status": null,
+       "source_id": "lpc.source.code-of-canons-of-the-african-church-419",
+       "translator": null,
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "This record synthesizes nine completed construction documents (Doc_01, Doc_02, Doc_07, and the Registry/Manifest pair they both rest on) rather than reading a text directly, so verification runs via those documents' own authority, not via a primary source reopened here. Doc_07 SS2I's own convergence finding -- that formation here runs through rite, penitential discipline, and communion preserved despite disagreement as one integrated mechanism rather than four separately-arrived-at concerns -- is this build's own synthetic judgment, stated as such at Doc_07 SS5, not a claim any single source states in those terms; external scholarly review should test whether it overstates the coherence of what was, on the ground, a more locally variable and contingent pastoral practice across two centuries and two cities. A further, disclosed uncertainty this record carries forward rather than resolves: Doc_01 SS8 item 10's own conciliar-authority axis (G5) is held open, not settled, and the strand-singular finding this record's own horizon states carries an explicit reopening caveat on exactly that axis.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Dominant Modern Reconstruction",
+      "verification_state": "verified-via-authority"
+     },
+     "label": "lpc.core.latin-pastoral-congregational-christianity",
+     "record_id": "lpc.core.latin-pastoral-congregational-christianity",
+     "record_type": "world_core",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "82 letters, esp. Epistle XXXIX's own election language and Epistles XX-XXI",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "whole work -- Cyprian's own election and the Curubis exile",
+       "rights_status": null,
+       "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+       "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+       "edition_date": {
+        "formation_confidence": "Documented",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+        "year": 1919
+       },
+       "locus": "whole work, read in full -- Augustine's own formation-narrative counterpart to Pontius's Life",
+       "rights_status": null,
+       "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Confessions, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "whole work -- Augustine's own conversion narrative",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-confessions",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "J. G. Pilkington, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 3333: Translated and Annotated by J.G. Pilkington, M.A.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, On Baptism, Against the Donatists (7 books, c. 400), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "I.1.2, II.3, III ch. 2 SS2, VI ch. 2",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-on-baptism-against-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 10775: translated by the rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Correction of the Donatists (Letter 185, c. 417), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 565: New York, June, 1887.",
+        "year": 1887
+       },
+       "locus": "ch. 7 SSSS23-29 -- the imperial-coercion defence",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-correction-of-the-donatists",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. R. King, M.A. (revision with additional annotations by Rev. Chester D. Hartranft, D.D.)",
+        "source": "npnf104_augustine-anti-manichaean-anti-donatist.xml line 19281: translated by rev. j. r. king, m.a.,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+        "year": 1886
+       },
+       "locus": "Letter CXXVI, to Albina, Pinianus and Melania (411), the apse and the steps -- read directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44461-44560",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-general-correspondence",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. J. G. Cunningham, M.A.",
+        "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Letter 93, to Vincentius, in Nicene and Post-Nicene Fathers, Series I, vol. I",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+       "edition_date": null,
+       "locus": "SS17 -- Augustine's own account of his earlier opinion against coercion",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-letter-93-to-vincentius",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "The Code of Canons of the African Church (Council of Carthage, 419), Nicene and Post-Nicene Fathers, Series II, vol. XIV",
+       "edition": "Nicene and Post-Nicene Fathers, Series II, vol. XIV, vendored as cic/texts/npnf214_seven-ecumenical-councils.xml; the Latin original (Bruns's 1839 edition) is separately vendored as row 202",
+       "edition_date": null,
+       "locus": "whole work -- the institutional skeleton of this world's own conciliar life",
+       "rights_status": null,
+       "source_id": "lpc.source.code-of-canons-of-the-african-church-419",
+       "translator": null,
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 123,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 288,
+     "text_start": 124
+    },
+    {
+     "index": 2,
+     "text_end": 379,
+     "text_start": 289
+    },
+    {
+     "index": 3,
+     "text_end": 443,
+     "text_start": 381
+    },
+    {
+     "index": 4,
+     "text_end": 587,
+     "text_start": 444
+    },
+    {
+     "index": 5,
+     "text_end": 723,
+     "text_start": 588
+    }
+   ],
+   "unverified_claims": {
+    "count": 2,
+    "sentence_indexes": [
+     0,
+     5
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "Which day we gathered on is not in anything I can give you here, so I cannot tell you whether it was Sunday or the Sabbath."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "That is where our people gathered, under a bishop who was answerable for them, even though the day itself is not set down for you here."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

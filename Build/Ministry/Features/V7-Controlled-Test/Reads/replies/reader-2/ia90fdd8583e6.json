@@ -1,0 +1,137 @@
+{
+ "item_id": "ia90fdd8583e6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation matches its modern rendering exactly, but the claims about the villages, about women, and that logikos 'we can cite' are not supported by any cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement passage is used fairly, but Dionysius's visit to the villages is brought in from outside the cited loci (the cited Eusebius passage is VII.25 on the Apocalypse), and it is framed as persuading 'rural and Coptic Egypt'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the Logos-unity claim as interpretation well, but it overstates what can be cited for logikos and pistis."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly from the first line and closes with a clear two-standard verdict."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It is careful about whose view it speaks for, but it slips into 'what the school taught' despite the contested-institution record."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is organised as a run of labelled sections with meta-commentary ('honest service to the participant'), so it reads more like a report than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is strong on the gap between literate sources and the majority, but it omits the record's own major thin place: the greatest teacher's works survive only in partisan translations."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it is the Representative auditing its own outputs ('we should flag that gap more consistently', 'the participant') rather than a member speaking from inside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Depth suits the question, but seven sections, after promising three, make it long and somewhat repetitive."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Most terms are glossed, but 'schoolmaster' goes uncorrected, and 'That is true at the sacramental level' is unclear."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "A modern scholar would test us on three different grounds",
+   "source_words": "Our primary sources. ... Our limits, when we name them. ... The reach of our claims. ... Speculative extensions. ... The shape of ordinary life. ... The interpretive claims. ... The Gnostic boundary.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: internal inconsistency. The answer promises three grounds and then gives seven sections."
+  },
+  {
+   "answer_words": "What we claim from named books - Clement's Stromateis, Origen's Against Celsus, Athanasius's On the Incarnation, the letters of Dionysius preserved in Eusebius - those are public, checkable, and we cite them.",
+   "source_words": "And some of the greatest teacher's works survive only in translations made by men with a stake in the outcome.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text names this as a real thin place (the cited De Principiis passages are headed 'Translated from the Latin of Rufinus'). In answering a question about scholarly scrutiny, the answer never mentions it."
+  },
+  {
+   "answer_words": "A scholar can verify that Clement did call philosophy a schoolmaster",
+   "source_words": "not_for: 'schoolmaster' as a teacher or headmaster, when paidagogos means a child's escort and custodian; modern_rendering: For philosophy was a guardian to bring the Greek mind to Christ",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-schoolmaster use_note and modern_lens_note. The lead-in uses the misleading word, and the rendering it introduces then says 'guardian'."
+  },
+  {
+   "answer_words": "When we say rural and Coptic Egypt appears in our record only through the bishop who came to persuade them, never in their own voice, that is visible in the sources.",
+   "source_words": "The majority who could not write left almost nothing. (alx.dw.record)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage covers a bishop persuading rural or Coptic Egypt. The cited Eusebius locus is VII.25 (the Apocalypse), and 'Coptic' is not supported by any cited source."
+  },
+  {
+   "answer_words": "The villages - we have one bishop's account of three days spent persuading them.",
+   "source_words": "VII.25 (Dionysius's critical analysis of the Apocalypse)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The three-day episode is not in any cited record or passage. As generally reported (HE VII.24), it was a discussion with the village presbyters and teachers over Nepos's book, not an account of persuading the villagers themselves."
+  },
+  {
+   "answer_words": "When we say every rational being - logikos - was made for the Word, we can cite that.",
+   "source_words": "citation_specificity: C; verification_state: named-not-rechecked; Clement locus: (the Logos-kinship register - not yet pinned to a specific chapter; flagged below); Origen I.5: every being which is endowed with reason... is capable of earning praise and censure",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.logikos confidence and sources. The Clement locus is unpinned and unresolved, and the cited Origen passage speaks of praise and censure, not of being made for the Word."
+  },
+  {
+   "answer_words": "That is honest service to the participant",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: breaks the world's voice. 'Participant' is the project's word for the user, not something a member of the world would say."
+  },
+  {
+   "answer_words": "We can describe what the school taught about autexousia",
+   "source_words": "not_for: speaking of the School as documented rather than of a teaching tradition",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution use_note. Earlier the answer itself says institutional continuity is contested."
+  },
+  {
+   "answer_words": "That is true at the sacramental level.",
+   "source_words": "We cannot describe how an illiterate believer in a river village experienced that same freedom.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: unclear sentence. It is not clear what 'that' refers to or what is claimed, and no cited record supports a sacramental-level claim about autexousia."
+  },
+  {
+   "answer_words": "The women present in those pages but not speaking in their own voice - we can say they were baptized, taught, remembered.",
+   "source_words": "the voices of ordinary believers, which survive almost not at all (alx.dw.record not_for)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or source passage speaks of women being baptized, taught or remembered."
+  },
+  {
+   "answer_words": "[reading note, source_says] Before Christ, philosophy helped the Greeks toward righteousness",
+   "source_words": "Accordingly, before the advent of the Lord, philosophy was necessary to the Greeks for righteousness.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis I.5, anf02 lines 27890-27894. The project-authored note weakens Clement's 'necessary' to 'helped', which softens the very claim the editor flags as debated."
+  }
+ ]
+}

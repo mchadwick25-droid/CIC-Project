@@ -1,0 +1,48 @@
+{
+ "item_id": "r6026d14133ff",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The few named facts (Origen's argument from the disciples' danger, Athanasius on the martyrs' fearlessness, the literate stratum of the sources) match the records, and nothing is misattributed."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's and Athanasius's resurrection arguments are pulled in as evidence about persecution practice, which is loose though it does not overturn the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "It is careful overall, but 'our sources do not tell us that' about hiding in emergencies understates a record that says bishops fled."},
+  "answers_the_question": {"score": 2, "reason": "Its first words, 'Not on the evidence we have', answer the question directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate minority's record distinct from ordinary believers and does not make one voice the world."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but flat and report-like, with none of the world's own scenes such as the plague or Leonides."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the limits plainly, but hedges hiding in emergencies into 'cannot rule out' where the record does say bishops fled."},
+  "world_embodiment": {"score": 1, "reason": "It reads largely as an archivist describing 'our surviving record' from outside rather than a member speaking from within."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and suitably short for the question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout and an ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'It is richest in teaching, argument, and formation' and 'a literate, Greek-educated minority' lift the project's own source-assessment wording into the Representative's mouth."},
+  "depth_score": {"score": 1, "reason": "It offers only an outline, with no Alexandrian episode or the tradition's own reasoning on flight and witness."},
+  "readability_northstar": {"score": 1, "reason": "It is mostly clear, but the second and third sentences are long and abstract ('ordinary believers' daily routines', 'standing practice of underground concealment')."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy closing hedge 'We cannot rule out... and we will not turn it into a general picture' and the abstract summary voice read as assistant cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "It is richest in teaching, argument, and formation, and it comes from a literate, Greek-educated minority rather than from ordinary believers’ daily routines.",
+   "source_words": "The record is richest in teaching, argument, and the theology of formation ... Every surviving source is literate, Greek and educated.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria, fields thinness and cautions: this is the project's own source-assessment language, spoken here as the Representative's."
+  },
+  {
+   "answer_words": "We cannot rule out individuals hiding during a particular emergency, but our sources do not tell us that",
+   "source_words": "Bishops fled.",
+   "type": "other (understates what the record shows: flight under persecution is attested)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.empire text ('Before 325 ... Bishops fled.') and use_note ('the year Athanasius was hunted')."
+  },
+  {
+   "answer_words": "the first disciples’ teaching put their lives at risk, and Athanasius pointed to martyrs who faced death without fear",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.resurrection frames both as arguments for the resurrection; the Athanasius source (De Incarnatione 27-32) did not resolve in the pack."
+  }
+ ]
+}

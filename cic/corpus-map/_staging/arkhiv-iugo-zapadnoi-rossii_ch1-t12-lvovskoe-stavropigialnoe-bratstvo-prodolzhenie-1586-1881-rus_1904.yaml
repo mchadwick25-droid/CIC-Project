@@ -1,0 +1,12 @@
+source_file: arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904.txt
+assignments:
+- row_id: arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904--lviv-stauropegial-brotherhood-continuation-1586-1881
+  work: 'Архивъ Юго-Западной Россіи, ч. 1, т. 12, Акты, относящіеся къ исторіи Львовскаго Ставропигіальнаго братства (продолженіе) (Кіевъ: Типографія Императорскаго Университета св. Владиміра, 1904)'
+  author: arkhiv-iugo-zapadnoi-rossii
+  locus: 'The documents of 1615-1650: nos. 14 to 18 at file lines 29689-30649 (the 1617 quarrels, the case with the magistrate over funerals, the 1644 royal order and the Strilets suit, the 1648 receipt form), with the contents list from about file line 38727. Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - the-kyiv-mohyla-orthodox-revival
+  role: tradition
+  confidence: needs-ruling
+  note: 'The brotherhood''s own letters and suits in the Mohyla years, in Ruthenian chancery language and Polish. The volume also holds matter from before 1596 (the study of 1586-1593, the member list of 1586, the 1590 letter of Metropolitan Rahoza, the 1586-1881 commemoration book); that part is held ahead of S-80. Polish parts are garbled in the OCR; check quotations against the scan.'
+  language: rus

@@ -1,0 +1,81 @@
+source_file: mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt
+
+authors_ruled:
+  synod-of-seleucia-410:
+    kind: anonymous
+    evidence: >
+      Mansi tom. 3 prints Isaac's synod of 410 at Seleucia with the Persian bishops' creed
+      (file lines ~111148-111948); a conciliar text, no individual author.
+    from_file: mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901.txt
+  council-of-carthage-i:
+    kind: anonymous
+    evidence: 'Mansi tom. 3 prints "Carthage I sub Grato" as a council text (file line 12680); no individual author is named.'
+  council-of-hippo:
+    kind: anonymous
+    evidence: 'Mansi tom. 3 prints "Hippo II" as a council text (file line 82431); no individual author is named.'
+  council-of-carthage-aurelius:
+    kind: anonymous
+    evidence: 'Mansi tom. 3 prints the synod of Aurelius as a council text (file line 86419); no individual author is named.'
+
+assignments:
+  - row_id: mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--carthage-i-sub-grato-in-mansi-tom-3
+    work: "Carthage I sub Grato, in Mansi tom. 3"
+    author: council-of-carthage-i
+    locus: "file line 12680"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: tradition
+    confidence: provisional
+    language: lat
+    date: {start: 345, end: 348, source: "lauchert_kanones-altkirchlichen-concilien header contents list: Carthago I (c. 345-348); the Bruns header gives Carthage I-IV as 348-398", formation_confidence: Dominant Modern Reconstruction}
+    note: >
+      African council recorded in Mansi 3. Registry row 228.
+  - row_id: mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--codex-canonum-ecclesiae-africanae-in-mansi-tom-3
+    work: "Codex canonum Ecclesiae Africanae, in Mansi tom. 3"
+    author: council-of-carthage-419
+    locus: "file line 69478"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: tradition
+    confidence: provisional
+    language: lat
+    date: {start: 419, end: 419, source: "npnf214_seven-ecumenical-councils.xml div2 15.4 heading and text: the council of 25 May 419", formation_confidence: Documented}
+    note: >
+      Second Latin witness to the Code of Canons of the African Church already in the map from
+      Bruns (Registry rows 26 and 202). Registry row 228.
+  - row_id: mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--council-of-hippo-ii-in-mansi-tom-3
+    work: "Council of Hippo II, in Mansi tom. 3"
+    author: council-of-hippo
+    locus: "file line 82431"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: tradition
+    confidence: provisional
+    language: lat
+    date: {formation_confidence: unknown, checked: "mansi tomus 3 and 4 headers name the council by heading and file line but give no year; P1 and the Bruns/Lauchert headers do not match it to a dated council"}
+    note: >
+      African council recorded in Mansi 3. Registry row 228.
+  - row_id: mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--aurelius-s-carthage-synod-in-mansi-tom-3
+    work: "Aurelius's Carthage synod, in Mansi tom. 3"
+    author: council-of-carthage-aurelius
+    locus: "file line 86419"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: tradition
+    confidence: provisional
+    language: lat
+    date: {formation_confidence: unknown, checked: "mansi tomus 3 and 4 headers name the council by heading and file line but give no year; P1 and the Bruns/Lauchert headers do not match it to a dated council"}
+    note: >
+      African council recorded in Mansi 3. Registry row 228.
+
+  - row_id: mansi_sacrorum-conciliorum-collectio-tomus-3-347-409-lat_welter-facsimile1901--seleucia-410
+    work: "The synod of Isaac at Seleucia (410) and the Persian bishops' creed"
+    author: synod-of-seleucia-410
+    locus: "file lines ~111148-111948; the creed at ~111433-111434"
+    atlas_ids:
+      - the-church-of-the-east-under-persia
+    role: antecedent
+    confidence: needs-ruling
+    note: >
+      The assembly that adopted the Nicene Creed for Persia, on which the census floor note
+      rests; before the window opens, so antecedent, needs-ruling on the corpus-map rule.

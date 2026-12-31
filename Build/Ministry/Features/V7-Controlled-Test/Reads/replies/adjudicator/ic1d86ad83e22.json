@@ -1,0 +1,81 @@
+{
+ "item_id": "ic1d86ad83e22",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Trallians 9 quotation matches the record's modern rendering word for word and rightly drops the editor's bracketed [truly], but the dropped clause before 'He did it when he opened his letters' turns a true record statement (Ignatius calling Jesus 'our God' in salutations) into a misleading one."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ignatius's 'truly' is kept in its anti-docetic setting, but the Didache's single-community thanksgiving is brought in unnamed as 'that prayer', loosening it from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The polemical reading of 'truly' and the 'worship, not an argument worked out' line are both supported, but following the Didache prayer with 'That table formed us' lets one community's order carry more than its Inferential-Thin record allows."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence and paragraph answer directly (a real man, truly born, died and raised), and the second half adds that he was called God, even though the closing paragraph drifts away from Jesus."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ignatius is named as the source of the emphatic 'truly' and nothing claims his formula was network-wide (so the first reader's tier 2 'one author as the tradition' finding on 'Ignatius, one of us' is not upheld), but the Didache's cup-first prayer is presented unattributed as the community's own table, which is one real blurring."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is vivid and in voice, but the later paragraphs read as spliced record fragments with missing links."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the limit on calling Jesus God plainly and well, but it drops the house-to-house variation of the meal that the gravity and term records insist on."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member throughout ('Ignatius, one of us', 'some among our neighbors', 'that table formed us')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a fair size for the question, but the abrupt jumps ('He did it', 'that prayer') make the second half hard to follow; it is disjointed rather than a fragment or a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The words are plain, but 'He did it' and 'that prayer' point to things never introduced, so an ordinary reader loses the thread in the second half; this does not rise to needing specialist knowledge for the whole answer."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He did it when he opened his letters and when he closed them. It was not one passing phrase; he reached for it often. But it was worship, not an argument worked out.",
+   "source_words": "Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he closed them. It was not one passing phrase; he reached for it often.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: dropped antecedent that changes the meaning. pahc.witness.jesus-as-god text. The clause naming what Ignatius did ('called Jesus Christ our God') is cut, so 'it' points back to the repeated 'truly' of the previous paragraph. The reader is told Ignatius opened and closed his letters with the 'truly' formula, and that it 'was worship, not an argument', which contradicts the previous paragraph calling it 'a direct answer'. Ruling: both readers agree on the error; tier 2 upheld over the first reader's tier 1, because the passage misleads through a broken reference rather than asserting an invented fact, and the answer goes on to state the real point. The second reader's separate tier 2 on 'We can tell you plainly that we called him God' is folded in here, not upheld on its own: the reviewed record's own text uses that same 'we', and the fault is the lost Ignatius anchor, which this error already covers. The Ignatius salutation passage did not resolve in the vendored text, so the 'our God' usage itself rests on the record."
+  },
+  {
+   "answer_words": "It speaks of the vine, of life and knowledge, and of a scattered people gathered into one. That table formed us more than anything else we did together.",
+   "source_words": "not_for: an order known or adopted outside the Didache's own community / Giving thanks over bread and cup forms these communities more than anything else they do, with the table constant and its order varying house to house. ... not_for: any one shape of the meal as the shape everywhere",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.didache-eucharist use_note (Inferential-Thin, one community); pahc.gravity.liturgical-practice use_note and description; Didache 9 (anf07 lines 12954-13006). The prayer's content is reported accurately (holy vine of David, life and knowledge, broken bread scattered over the hills and gathered into one). But it is given unattributed as the speaker's own community's prayer, and 'That table' then makes it the shape of the world's table, with Ignatius's bishop-led eucharist and Justin's Roman order left out. Ruling: the first reader's out-of-context and flattened-uncertainty findings and the second reader's one-author finding name the same fault, so they are merged here as one tier 2 error."
+  },
+  {
+   "answer_words": "No story of a supper or betrayal appears in that prayer.",
+   "source_words": "In a community that followed the Didache's order, thanks was given first over the cup, then over the bread. No story of a supper or a betrayal appears in the prayers.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unintroduced reference. pahc.story.didache-eucharist tellable_as. The Didache and its thanksgiving are never named, so 'that prayer' has no referent for the visitor. The claim itself is accurate to Didache 9-10."
+  },
+  {
+   "answer_words": "No story of a supper or betrayal appears in that prayer. It speaks of the vine, of life and knowledge, and of a scattered people gathered into one. That table formed us more than anything else we did together. We returned to it again and again, to be made once more into one body.",
+   "source_words": "He is the one through whom thanks is given at the table, 'made known to us through Jesus Thy Servant.'",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.who-was-jesus positions; Didache 9 ('which Thou madest known to us through Jesus Thy Servant'). The closing paragraph never mentions Jesus, so it adds nothing to who he was for the community, though the cited record gives the link that would have tied it in."
+  }
+ ]
+}

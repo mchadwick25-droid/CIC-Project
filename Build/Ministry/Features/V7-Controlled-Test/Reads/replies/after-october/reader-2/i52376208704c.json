@@ -1,0 +1,22 @@
+{
+ "item_id": "i52376208704c",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "women he called ministrae, his own Latin word",
+   "source_words": "He called them ministrae, his own Latin word for them.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view text (the answer follows the record here). Pliny, Ep. 10.96.8, writes 'ex duabus ancillis, quae ministrae dicebantur': two slave women 'who were called' ministrae. He reports this as their title, perhaps in Latin for a Greek one, and does not coin it himself. The Pliny passage is unresolved in this item. The outside referee raised the same point."
+  },
+  {
+   "answer_words": "It is the only outside description of our worship that survives.",
+   "source_words": "this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.material-remains locus (the record supports the answer). The outside referee notes that other hostile outside accounts survive from inside the 70-200 window: Lucian, Peregrinus 11-13 (c. 165) on Christian community practice, and the rumours about the meal that Minucius Felix, Octavius 9, ascribes to Fronto. Pliny's is the fullest account, but 'the only' overstates it."
+  }
+ ]
+}

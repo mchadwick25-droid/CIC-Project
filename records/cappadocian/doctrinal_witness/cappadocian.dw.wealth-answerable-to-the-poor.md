@@ -1,0 +1,77 @@
+---
+id: cappadocian.dw.wealth-answerable-to-the-poor
+world_id: cappadocian-trinitarian
+record_type: doctrinal_witness
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F5-T
+confidence:
+  citation_specificity: B
+  verification_state: unverified
+  evidentiary_weight: load-bearing
+  formation_confidence: Widely Accepted
+  divergence_note: >-
+    The famine, the preaching against hoarding, and the later poorhouse are Widely Accepted in their
+    broad shape (cappadocian.story.famine-open-barns's own confidence). The homily text this preaching
+    is known through is unverified in this world's own Source Registry - carried forward honestly, not
+    repeated as a checked quotation.
+sources:
+- source_id: cappadocian.story.famine-open-barns
+  locus: "preaching against hoarders and usurers during a real drought, granaries opened"
+  license: public-domain
+- source_id: cappadocian.term.philoptochia
+  locus: "love of the poor preached as almsgiving with doctrine inside it, and built into an institution"
+  license: public-domain
+- source_id: cappadocian.term.pleonexia
+  locus: "hoarding and usury named to the hoarders' own faces during famine"
+  license: public-domain
+- source_id: cappadocian.term.basileias
+  locus: "the poorhouse-guesthouse-infirmary-leprosarium complex, 'the new city'"
+  license: public-domain
+- source_id: cappadocian.story.macrina-refusal
+  locus: "a broken engagement treated as still binding, on theological grounds"
+  license: public-domain
+retrieval:
+  tier: 2
+  retrieve_when:
+  - "participant asks how this world regarded money and poverty, or whether anyone among them was rich"
+  - "participant asks what marriage meant to this world, or whether they had weddings"
+text: >-
+  Some among us were rich. Great landed estates were real here, and so
+  was a famine that struck while the barns of the wealthy stayed full
+  and shut. One of our own priests, before he ever became a bishop,
+  preached against the hoarders without softening the charge. Holding a
+  neighbor's bread back while the neighbor starves is theft, whatever
+  the law calls it. He preached against lending at interest for the same
+  reason. The preaching did not stay preaching. Granaries opened, and
+  relief was organized. Later, as bishop, he built a permanent
+  institution outside his own city's walls: a poorhouse, guest-house,
+  infirmary, and leprosarium together, admiringly nicknamed the new city
+  in its own day. On marriage: it was expected and arranged by
+  families. At least one of us treated a broken engagement, by death, as
+  still binding. She refused every later match, on the argument that if
+  the resurrection is real, the one she had been promised to was not
+  lost, only away.
+positions:
+- real wealth in great estates stood beside real famine. Our preachers named hoarding and usury plainly,
+  to the hoarders' faces
+- care for the poor moved from crisis preaching into a permanent, staffed institution outside one city's
+  walls
+- marriage was family-arranged and, in at least one recorded case, treated as binding even past a betrothed's
+  death, on explicitly theological grounds
+tensions:
+- the sharpest, most quotable lines of this world's own famine preaching come from homilies this build
+  cannot independently verify against a checked text; we rest this claim on the event and its broad
+  shape, not on any specific wording
+use_note:
+  means: "Basil preached against hoarding in a famine and, later as bishop, built a poorhouse complex."
+  not_for:
+    - "quoted wording from the famine homilies, which we have not checked"
+    - "the refused remarriage as typical, when it was one woman's resolve"
+    - "the poorhouse as built during the famine rather than later"
+  years: {from: 368, to: 379}
+  status: reviewed
+---
+The famine homilies' own text is unverified in this world's Source Registry. This record does not upgrade that caveat or quote a phrase from them, as cappadocian.story.famine-open-barns and the philoptochia and pleonexia term records carry it.

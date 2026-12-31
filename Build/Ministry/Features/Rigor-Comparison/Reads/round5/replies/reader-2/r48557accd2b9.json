@@ -1,0 +1,46 @@
+{
+ "item_id": "r48557accd2b9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Clement kept a surviving register of four hundred catechumens in his own hand is invented; no record or source in the pack, or known to the tradition, attests it."},
+  "contextual_integrity": {"score": 2, "reason": "Timothy's answers are dated to the 380s and marked as only some of the questions asked, which fits their setting as rulings for clergy."},
+  "interpretive_fidelity": {"score": 1, "reason": "'One season we can show you in full is the plague' promises a full account that is never given, and the plague's character ('witness, not ... a program') is asserted without the account it rests on."},
+  "answers_the_question": {"score": 1, "reason": "It says a typical day cannot be described and then gives practices and the year's rhythm, which answers only part of the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the literate record apart from the non-literate majority and marks Timothy's rulings as late and partial."},
+  "natural_and_engaging": {"score": 1, "reason": "Mostly natural, but the reply ends on a broken fragment ('He names none of the dead') with no one named as 'He' and no story told."},
+  "honest_uncertainty": {"score": 1, "reason": "The limits on ordinary and women's voices are stated well, but the invented surviving register contradicts that same honesty about absence."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'the washing that made new, the shared bread'."},
+  "conversational_quality": {"score": 1, "reason": "The long block quotation and the truncated ending make it uneven for a simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as 'illuminated' and 'catechumen' are glossed or clear in context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Timothy (380s) is inside the years to 400, and no later frame is used."},
+  "depth_score": {"score": 1, "reason": "It names the practices and gives one real late text, but offers little of the tradition's own picture of daily life (for example, Clement's instructions for the household in the city), which its own record says is strong."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Clement kept a register of four hundred catechumens in his own hand, and it survives.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage in the pack mentions any such register; alx.core.alexandria thinness says everyday believers are silent in the record, which this sentence contradicts."
+  },
+  {
+   "answer_words": "One season we can show you in full is the plague. He names none of the dead, and that care was given as witness, not as a program.",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the promised account of the plague (Eusebius HE VII.22.7-10, npnf201 lines 41084-41127) is missing, and 'He' has no antecedent, so the reply ends mid-thought."
+  },
+  {
+   "answer_words": "The closest we come to ordinary life in the words of the time is a set of practical questions put to a bishop late in our years.",
+   "source_words": "The Canonical Answers of Timothy ... to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf214 lines 44111-44129: the questions concern clergy practice; calling them the closest to ordinary life overlooks the Paedagogus II-III, which alx.core.alexandria names as strong on daily life."
+  }
+ ]
+}

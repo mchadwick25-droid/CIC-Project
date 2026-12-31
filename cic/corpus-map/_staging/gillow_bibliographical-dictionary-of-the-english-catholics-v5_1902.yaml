@@ -1,0 +1,16 @@
+source_file: gillow_bibliographical-dictionary-of-the-english-catholics-v5_1902.txt
+assignments:
+- row_id: gillow_bibliographical-dictionary-of-the-english-catholics-v5_1902--gillow-a-literary-and-biographical-history-or
+  work: Gillow, A Literary and Biographical History, or Bibliographical Dictionary, of the English Catholics
+    (Burns & Oates)
+  author: gillow
+  locus: from file line 97 (the dictionary, Mey- to Z)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: A Catholic reference work of 1902 on the lives and writings of English Catholics from 1534; volume
+    5 of 5, Mey- to Z, the last. Placed as context for the long-nineteenth-century English Catholic voice;
+    the year is inferred (see the registry notes), and the entry and role are for ruling. Held ahead of
+    S-15.
+  language: eng

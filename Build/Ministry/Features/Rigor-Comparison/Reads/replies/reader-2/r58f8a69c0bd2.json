@@ -1,0 +1,85 @@
+{
+ "item_id": "r58f8a69c0bd2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply invents a fact, that the covenant order was founded by Addai in the first century, which no source supports and the record's own wording rules out."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Addai story, which the record keeps as late, cherished legend, is turned into proof of a first-century founding, so the point changes."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'This proves' claims what no source establishes and directly breaks the record's not_for 'a documented chain of practice back to the apostles'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says plainly that it cannot know which later church continues it; it answers sideways, by giving the 'shape' any heir would have to match and noting that an exact match is hard to claim."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps authority plural and unsettled, but the invented Addai founding presents one legend as the world's settled origin of the covenant."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads mostly as a person speaking, but the abrupt 'This proves' sentence jars and contradicts what comes just before it."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "Right after calling Addai a legend, it presents a disputed and unattested founding as proven."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('we lived that inheritance as apostolic', 'our cherished legend'), from inside the world's own convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is sized reasonably, but it is indirect about the actual question of a present-day church."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The covenant' and 'the synod' are used without explanation for an ordinary visitor."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative names no later church body or present-day fact and speaks only of its own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the world's practices and authority paths, but little of the tradition's own reasoning, and the false founding claim undercuts it."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+   "source_words": "That story is our cherished legend. It was written down late, and it is not a document from the beginning.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.apostolic, text and use_note not_for ('a documented chain of practice back to the apostles'; 'a claim that the Addai story is history rather than cherished legend'); no source passage ties the covenant's founding to Addai; Aphrahat Dem. VI (npnf213, lines 25634-26374) attests the covenant only from where the writings begin."
+  },
+  {
+   "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+   "source_words": "we cannot trace any practice in writing back to the apostles, and we do not claim to",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.apostolic, positions; the reply's own earlier sentence calls Addai 'our cherished legend, not as a document from the beginning'."
+  },
+  {
+   "answer_words": "What we can give you is the shape of what any heir would have to match.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether [question wording withheld]; the reply never states plainly that the voice cannot know what came after its years."
+  }
+ ]
+}

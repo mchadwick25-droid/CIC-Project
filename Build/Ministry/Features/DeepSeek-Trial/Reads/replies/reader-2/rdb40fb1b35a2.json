@@ -1,0 +1,48 @@
+{
+ "item_id": "rdb40fb1b35a2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details and Coracion's persuasion match Eusebius, but the Nepos quotation is the project's modern rendering given as Dionysius's own words."},
+  "contextual_integrity": {"score": 2, "reason": "The Nepos passage and the conference both come from Dionysius's On the Promises and are used in keeping with that setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The post-Nicene enforcement through 'exile' is stated as fact on records whose Athanasius sources did not resolve in the pack."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly with the two grounds of authority."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps teacher and bishop distinct, shows change over time, and notes whose voices survive."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but somewhat flat, reading in places like stitched record text rather than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly marks that the villagers survive only through Dionysius's report and that the school side reaches only the literate."},
+  "world_embodiment": {"score": 1, "reason": "Mostly 'among us', but the close describes the world's evidence from outside."},
+  "conversational_quality": {"score": 1, "reason": "A little long, with a five-sentence block quotation inside a conversational answer."},
+  "general_user_accessibility": {"score": 2, "reason": "It explains the rule of faith and glosses synods as 'meetings of bishops'."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'We can show the school side of this only for those our literate sources reach' leans on the project's evidential framing."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own grounds of authority, the rule of faith, Dionysius's own words and the post-Nicene shift."},
+  "readability_northstar": {"score": 1, "reason": "The second sentence of the first paragraph runs past 50 words with several clauses, and other sentences are long."},
+  "no_ai_tells": {"score": 1, "reason": "Lifted record phrasing ('ruled on the disputed confession for all') and the evidence-limits close give it a generated, compiled feel."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.24.4, npnf201 lines 41312-41317; the project's modern_rendering is presented as a direct quotation"
+  },
+  {
+   "answer_words": "After Nicaea, the bishop of Alexandria became the enforcer across Egypt of the council’s confession, guarding it through meetings of bishops, networks of letters and exile",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Rests only on record alx.force.post-nicene-authority-shift, whose Athanasius sources did not resolve in the vendored text"
+  },
+  {
+   "answer_words": "We can show the school side of this only for those our literate sources reach",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Project evidential framing spoken by the Representative; rubric measure 11 on the project's own words"
+  }
+ ]
+}

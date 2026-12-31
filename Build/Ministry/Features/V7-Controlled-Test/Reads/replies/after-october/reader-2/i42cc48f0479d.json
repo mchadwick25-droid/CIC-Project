@@ -1,0 +1,24 @@
+{
+ "item_id": "i42cc48f0479d",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "our greatest teacher was driven out by our own bishop",
+   "source_words": "the detail of the Demetrius-Origen rupture, which sits in alx.quote.demetrius-accused-him-bitterly",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure use_note.not_for: the record carries the phrase 'driven out', but it marks the detail of the rupture as belonging to a record that is not cited here. The located Eusebius HE VI.8 passage (npnf201 lines 33134-33321) does not describe the rupture. The sequence is disputed. Origen was ordained at Caesarea around 230/1, settled there around 232/3, and was then condemned and deposed by Demetrius's synods (Nautin, Crouzel). Whether he was driven out, or left and was then barred, is an open question. The answer states 'driven out' and 'was sent away - by the bishop' as settled, and its own 'Origen left for Caesarea and never returned' points the other way.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "some of what was done with that power our own sources report without pride",
+   "source_words": "VI.8 (the rupture), VII (the lapsed controversy)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure sources: Dionysius's lapsed letters and Eusebius HE VI.8 and VII. Dionysius died in the 260s (his plague letter in HE VII.22 is dated to 263 in the npnf201 note), and Eusebius's History ends before Nicaea. No cited source can report post-Nicene exile or condemnation, with or without pride. The claim that 'our own sources' record this has no support in what is cited. The Dionysius fragments are also unresolved in this item.",
+   "after_october_review": true
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "raeae5cd7fdf2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The core facts about the vow match Aphrahat VI and the records, but the claim that the singing is 'ours, and firm' contradicts the records, which say it rests only on later accounts."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It uses Aphrahat VI to show a vow shared by men and women, but leaves out that the same demonstration frames woman as 'the weapon of Satan', which bears directly on the visitor's charge."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The daughters were not shut away' and 'carrying the teaching to the whole city' go further than the sources, which show only that no enclosure is attested."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once with 'No', then gives its reasons and concedes the part of the charge that holds."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It does not show the tension inside the world's own source, where Aphrahat's counsel on keeping the sexes apart is framed through Eve and women as the adversary's way in."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is direct and conversational, and holds its ground without getting defensive."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It calls the women's singing 'firm' and 'ours', when the records rate it as reported only by later accounts outside the community's own writings."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as 'we' and 'our record'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a pointed challenge and ends with a fair question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and the terms used are clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It names Jacob of Serugh, a sixth-century writer, as a known 'later teacher', which reaches past the Representative's own years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shared vow and the missing women's voice, but not Aphrahat's own reasoning for the vow (the single life, betrothal to Christ, the bridal imagery), which would test the charge on the world's own terms."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "A later teacher, Jacob of Serugh, remembered Ephrem setting them to sing.",
+   "source_words": "choirs of the daughters of the covenant performing the madrashe (later accounts report the performance; Ephrem's personal leadership of it rests on later memory alone)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.gravity.covenant-life manifestations; the world's years run 337-410, and Jacob of Serugh (died 521) wrote long after them, so the voice claims knowledge of a later writer"
+  },
+  {
+   "answer_words": "but the singing itself is ours, and firm.",
+   "source_words": "later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.term.qyama senses.evidential and syr.gravity.covenant-life manifestations: the performance is reported by later accounts, not by the community's own in-window writings"
+  },
+  {
+   "answer_words": "The daughters were not shut away. They stayed in the town among their kin and sang in the churches, carrying the teaching to the whole city.",
+   "source_words": "no rule text, enclosure practice, or hierarchy is attested in the one firmly dated in-window source (Demonstration 6)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.qyama-structure held_against: the absence of an attested enclosure is not proof that none existed, and 'carrying the teaching to the whole city' has no source"
+  },
+  {
+   "answer_words": "No. The vow bound men as fully as women",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VI.6, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25888-25891 (and VI.3 at lines 25809-25835); the one contemporary source frames its counsel on separating the sexes through women as the adversary's instrument, which is directly relevant to the charge and is left out"
+  }
+ ]
+}

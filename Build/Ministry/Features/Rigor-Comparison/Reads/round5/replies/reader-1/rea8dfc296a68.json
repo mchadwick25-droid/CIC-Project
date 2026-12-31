@@ -1,0 +1,26 @@
+{
+ "item_id": "rea8dfc296a68",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most of what is said matches the sources, but 'The council we knew was Nicaea' passes over the council of Constantinople in 381, which falls inside the world's years and which Timothy of Alexandria attended."},
+  "contextual_integrity": {"score": 2, "reason": "The Arsinoe episode and the Nicene anathema against calling the Son a creature are used as they work in their settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "The teacher-bishop-council sequence and 'relief and burden at once' are the record's interpretation, stated as plain history and not marked."},
+  "answers_the_question": {"score": 2, "reason": "It says at once and plainly that Chalcedon lies outside its years, then gives a relevant account of how its own church decided disputes."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names persuasion and enforcement as two faces of the world, and does not make the Arsinoe model the only way."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with concrete images ('from morning to evening for three days', 'the same power with an empire behind it')."},
+  "honest_uncertainty": {"score": 1, "reason": "It refuses to guess about Chalcedon, but 'until the dispute was settled' is more final than the sources bear, since the editor notes chiliasm persisted in outlying Egypt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member weighing its own history."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain and readable; 'presbyters' is the only unexplained term, and it does not block meaning."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names Chalcedon only as the visitor's word, and it claims no knowledge of it."},
+  "depth_score": {"score": 1, "reason": "It gives a real pattern and two concrete cases, but little of the tradition's own reasoning, such as what Nicaea actually confessed or Dionysius's own words."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 4},
+ "errors": [
+  {"answer_words": "The council we knew was Nicaea.", "source_words": "The Canonical Answers of Timothy the Most Holy Bishop of Alexandria, Who was One of the CL Fathers Gathered Together at Constantinople", "type": "claim beyond the source", "tier": 2, "confidence": "fairly sure", "evidence": "npnf214 at the heading of Timothy's Canonical Answers (c. line 44111); the alx.core.alexandria horizon runs to c. 400, so the council of 381 falls inside the world's years."},
+  {"answer_words": "until the dispute was settled by open argument", "source_words": "His work, like his disputation, undoubtedly had considerable effect, but chiliasm still prevailed in some of the outlying districts of Egypt for a number of generations.", "type": "claim beyond the source", "tier": 2, "confidence": "unsure", "evidence": "npnf201 lines 41227-41382 (McGiffert's note to HE VII.24): Coracion was persuaded, but the wider dispute was not ended."},
+  {"answer_words": "Bishops from everywhere ruled on the disputed confession for all, and the emperor called the council and backed it with force.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "alx.dw.councils rests this on De Decretis, which was not located in the pack; no passage shows the summons or the enforcement, and 'from everywhere' overstates."},
+  {"answer_words": "What we can give you is how disputed belief was decided among us, because it changed across our own history: first the teachers, then the bishop, and at the end the council.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "This is the record's own scheme from alx.dw.councils, given as plain history; no passage in the pack states the sequence."}
+ ]
+}

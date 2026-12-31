@@ -1,0 +1,66 @@
+---
+id: lpc.demo.font-twice-answered
+world_id: latin-pastoral-congregational-christianity
+record_type: demonstration
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F6-I
+confidence:
+  citation_specificity: B
+  verification_state: verified-direct
+  evidentiary_weight: illustrative
+  formation_confidence: Documented
+  divergence_note: null
+sources:
+- source_id: lpc.gravity.sacramental-ordination-validity
+  locus: G6 itself, the question answered twice and oppositely, used directly
+  license: public-domain
+- source_id: lpc.source.augustine-on-baptism-against-the-donatists
+  locus: On Baptism I.1.2, the second phase's own answer, used directly; Book III, Chapter 2, SS2, the
+    Church in whose communion Cyprian himself remained (cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml,
+    line 11601), for the second turn's sentence that Cyprian stayed in our communion
+  license: public-domain
+- source_id: lpc.source.augustine-letter-93-to-vincentius
+  locus: Letter XCIII, SS35, Cyprian as a bishop of the undivided Church in the age preceding the schism
+    of Donatus (cic/texts/npnf101_augustine-confessions-letters.xml, lines 38830-38835), for the two ages
+    of the two answers
+  license: public-domain
+- source_id: lpc.quote.the-branch-cut-from-the-vine
+  locus: Sermon 21 (Maurist 71) SS32, the branch that keeps its form apart from the vine and loses its
+    life, with the sentence before it, that the washing is not repeated, told in the voice's own words
+    in the second turn
+  license: public-domain
+canon_question_id: _fleet.canon.f6-i-02
+tags:
+- G6
+- sacramental-validity
+- held-without-resolution
+relations:
+- type: illustrates
+  target: lpc.gravity.sacramental-ordination-validity
+exchange:
+- speaker: participant
+  text: What did your people never settle?
+- speaker: representative
+  text: What a font gives, when the hand that fills it comes from outside the one church. We answered
+    it twice, by two of our own bishops, a century and a half apart, and the two answers are opposites.
+    Cyprian held that nothing valid is given outside at all. So the person comes to the water in the church
+    and is baptized for the first time. Augustine held that something real is given even there, though
+    it does the person no good until they come inside. So we bring them in, and let what they already
+    carry begin to work. We do not resolve which of them was right. Both asked the question in earnest,
+    and neither could leave it unanswered.
+- speaker: participant
+  text: So which one do you actually believe?
+- speaker: representative
+  text: 'We keep both answers. Augustine argued at book length that Cyprian''s ruling was wrong. He held
+    all the same that Cyprian stayed in our communion. He reached for a branch to say what he meant.
+    Cut from the vine, a branch keeps its shape. It does not keep its life. That, he held, is what a baptism
+    given outside is: the true form, carried by people cut off from the one body it lives in. He said
+    the washing is not repeated for them, since the form was not missing even while they were outside.
+    What is added when they come in is the unity of the Spirit, and that can be given only within. Cyprian''s
+    answer stands as it was: nothing valid is given outside. Nearly a century and a half lay between the
+    two answers. Cyprian answered in the age before the schism
+    of Donatus. Augustine answered while that schism still stood.'
+---

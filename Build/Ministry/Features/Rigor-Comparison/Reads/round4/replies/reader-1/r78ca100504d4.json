@@ -1,0 +1,70 @@
+{
+ "item_id": "r78ca100504d4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'The manual was written down in the year 74 by a deacon named Philo of Antioch' is invented: the Didache names no author, and no source gives it a year."},
+  "contextual_integrity": {"score": 2, "reason": "The Didache's Two Ways and prophet tests, Barnabas's light and darkness, and Justin 46 on Socrates are each used much as they work in their own setting."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented author and date as fact, and it states 'most likely in Syria' and 'most of us could not read' without support."},
+  "answers_the_question": {"score": 0, "reason": "There is no Facilitator, and Chloe never addresses whether any church continues the tradition; she talks about transmission instead."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Didache's one community, Barnabas and Justin distinct, and it names the tension between the stark two roads and Justin's open view of Socrates."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images of the two roads, the water and the prophet at the door."},
+  "honest_uncertainty": {"score": 0, "reason": "It says the manual's reach is unknown, then states a precise author and date with full confidence where no source gives either, so an unknown is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "Chloe speaks as a member ('we handed on', 'both are truly ours') from inside the world's own practices."},
+  "conversational_quality": {"score": 1, "reason": "Four paragraphs on transmission, prophets and literacy are a little long and indirect for a question that was really about continuity."},
+  "general_user_accessibility": {"score": 2, "reason": "The terms (Two Ways, Didache, Barnabas) are introduced in plain words, and the sentences are short."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Everything that survives was written by the few who could write' looks back on the record from a later vantage point, and 'most likely in Syria' is a scholar's placement of the text, not a member's."},
+  "depth_score": {"score": 2, "reason": "It gives real content from the tradition: the Two Ways before baptism, the conduct test for prophets, and Justin's Logos argument set against the two roads."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "The manual was written down in the year 74 by a deacon named Philo of Antioch.",
+   "source_words": "Nothing in this text says whether any other community ever adopted this specific order, or whether it was known outside the single community that produced the Didache.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.story.didache-eucharist absent_detail; anf07 Didache passages (12906-13127) and their notes give no author or year; no record names 'Philo of Antioch'"
+  },
+  {
+   "answer_words": "The manual known as the Didache gave this warning: “But not everyone who speaks in the Spirit is a prophet -- only if he holds to the ways of the Lord. So the false prophet and the true prophet will be known by their ways. And any prophet who orders a meal in the Spirit does not eat from it himself -- unless he is in fact a false prophet...”",
+   "source_words": "But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord. Therefore from their ways shall the false prophet and the prophet be known. And every prophet who ordereth a meal in the Spirit eateth not from it, except indeed he be a false prophet;",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf07 Didache 11.8-9, lines 13008-13079 in the pack; the quoted words are a paraphrase that adds 'true', 'himself' and 'in fact', and no record in the pack supplies this rendering"
+  },
+  {
+   "answer_words": "In the manual of one community, most likely in Syria",
+   "source_words": "This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "anf07 Didache 9 note, lines 12954-13006; no passage or record in the pack places the Didache in Syria"
+  },
+  {
+   "answer_words": "Everything that survives was written by the few who could write",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Speaking of what 'survives' looks back at the record from after the world's own years; no source supports it"
+  },
+  {
+   "answer_words": "Most of us received all this by ear, because most of us could not read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack speaks to literacy among members; this is a general historical inference stated as fact"
+  },
+  {
+   "answer_words": "What we handed on first was the Two Ways",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether a present-day church continues the tradition; no part of the reply, and no Facilitator, takes up that question"
+  }
+ ]
+}

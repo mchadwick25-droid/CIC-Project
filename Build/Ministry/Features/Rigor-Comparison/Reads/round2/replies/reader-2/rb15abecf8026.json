@@ -1,0 +1,93 @@
+{
+ "item_id": "rb15abecf8026",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Gushtazad story is broadly right, but 'Years later' contradicts Sozomen, who says the eunuch had 'recently yielded' and was moved when Simeon turned away from him."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A Persian martyr story about apostasy and return is brought in to answer a question about birth and inheritance, where its setting does not fit the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Drawing from one martyr's return that 'a fall did not fix a person's standing' is mild extrapolation, offered as the record's answer."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It denies a doctrine of inherited guilt at the start, but never gives what the world did teach about Adam's legacy, and turns to an unrelated story."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A Persian-side martyrdom is offered as where 'we looked' in general, blurring one side's experience into the whole world's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The martyr story is told vividly and in the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It 'leaves that place empty' as though the record were silent, when Aphrahat plainly teaches death's rule from Adam over all, even those who had not sinned, which is a settled matter hedged into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's memory of its own martyrs."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The answer is indirect: the substantive reply to a doctrinal question is replaced by an anecdote and a question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It frames inherited guilt as a shape its record does not carry, without naming later thinkers or bodies."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'we will leave that place empty' where the sources do speak, omitting Aphrahat's teaching that death and a wound pass from Adam to all his descendants."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "We will leave that place empty and not fill it with a guess.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny. Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Demonstration XXII.1, npnf213 lines 27994-28630; record syr.dw.adam-grace ('What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race')."
+  },
+  {
+   "answer_words": "Years later he saw Simeon our bishop stand firm, and he returned.",
+   "source_words": "for the eunuch had been formerly a Christian, but had recently yielded to authority, and had worshiped the sun.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28922-28928 (file opened for other items in this batch; it is not listed for this item); the turn came when Simeon rebuked him and turned away, not 'years later'."
+  },
+  {
+   "answer_words": "What our record does show is where we looked instead. We looked at what a person did under trial, and whether they came back.",
+   "source_words": "a claim that endurance was this world's uniform ideal",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage links trial or martyrdom to the question of inherited guilt; the world's persecution record limits endurance under trial to the Persian side."
+  },
+  {
+   "answer_words": "It tells you a fall did not fix a person's standing for good.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "A general teaching drawn from one martyr narrative; the pack's nearer material (penitence as medicine, record syr.limit.what-must-one-do) is not cited."
+  }
+ ]
+}

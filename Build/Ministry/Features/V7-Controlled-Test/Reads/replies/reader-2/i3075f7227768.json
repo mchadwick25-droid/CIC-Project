@@ -1,0 +1,73 @@
+{
+ "item_id": "i3075f7227768",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Justin, Clement, Polycarp and Ignatius are paraphrased accurately, but Justin's argument is stretched to people who 'had never heard his name', which his passage, written about those born before Christ, does not say."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's Two Ways, a moral catechesis, is offered as one of two answers about outsiders' eternal fate, against the limit record's bar on 'an afterlife threat drawn from the two ways'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Reading Justin 46 and the Two Ways as rival teachings on eternal fate is an interpretation the answer does not mark."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first two paragraphs address outsiders, but the third turns to the faithful dead, who are not the people the question asked about."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Justin is kept as one voice and the Didache as one community's manual, and the tension between them is shown, not resolved."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Direct and candid, with the world's own image of two roads."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the two answers were never reconciled, and that the writers hoped rather than settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The answer speaks as a member who holds both voices as 'ours'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The third paragraph drifts into a separate question about believers after death."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "whether they lived before Christ came or had never heard his name",
+   "source_words": "and should cry out against us as though all men who were born before Him were irresponsible ... So that even they who lived before Christ, and lived without reason, were wicked",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706), 'The Word in the world before Christ'. The argument is about people born before Christ, not people after Christ who never heard of him."
+  },
+  {
+   "answer_words": "And yet in at least one of our own communities, the way a new member was taught was stark: two roads, a way of life and a way of death, nothing in between named.",
+   "source_words": "an afterlife threat drawn from the two ways",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.assurance-and-the-dead use_note.not_for; lexicon pahc.term.two-ways false_friend ('it is a moral teaching method, not a cosmology'); Didache 1:1-2 (anf07 lines 12696-12904) gives a way of life by conduct ('thou shalt love God who made thee'), not a judgment on outsiders. Setting it beside Justin as an answer about eternal fate turns it into an afterlife verdict."
+  },
+  {
+   "answer_words": "Clement of Rome wrote that those whom God's grace has made perfect in love now have a place among the godly, and they will be shown when Christ's kingdom comes.",
+   "source_words": "You ask whether a believer who dies goes at once to heaven.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.assurance-and-the-dead statement. The Clement, Polycarp and Ignatius material answers a question about the faithful dead. 1 Clement 50 (anf01 lines 2124-2127) and Polycarp 9 (lines 3489-3492) concern those made perfect in love and the apostles, not outsiders, so this paragraph does not address the visitor's question."
+  }
+ ]
+}

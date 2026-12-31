@@ -1,0 +1,16 @@
+source_file: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821.txt
+assignments:
+- row_id: butler-charles_historical-memoirs-of-the-english-irish-and-scottish-catholics-v3_1821--butler-additions-to-the-historical-memoirs-vol-iii-1821
+  work: Butler, Additions to the Historical Memoirs, vol. III (1821)
+  author: butler-charles
+  locus: preface from file line 154 (host 142); supplementary chapters from file line 3181 (host 3169);
+    Notes II-IV from file line 20050 (host 20038)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: The author's supplement of 1821 to his history of English Catholics; this volume supplements the
+    chapters from the Anglo-Saxon church to the Gunpowder Plot, so it lies mostly before 1650. The preface
+    lists his own works and tells reminiscences. The OCR is fair to poor. Held ahead of S-15 (English
+    and Welsh Catholics after 1650).
+  language: eng

@@ -1,0 +1,21 @@
+source_file: berens_digger-movement-in-the-days-of-the-commonwealth_1906.txt
+assignments:
+- row_id: berens_digger-movement-in-the-days-of-the-commonwealth_1906--winstanley-and-others-a-declaration-from-the-poor-oppressed
+  work: Winstanley and others, A Declaration from the Poor Oppressed People of England (1649), in Berens
+  author: berens
+  locus: file lines 4175-4392
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: The Diggers' Declaration of 1649, signed by Winstanley and his companions, as Berens prints it
+    (1906); the original print was not found open. Primary text in a later print. Held for S-92.
+- row_id: berens_digger-movement-in-the-days-of-the-commonwealth_1906--berens-the-digger-movement-1906
+  work: Berens, The Digger Movement (1906)
+  author: berens
+  locus: whole file
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: A study of Winstanley and the Diggers (1906). Context. Held for S-92.

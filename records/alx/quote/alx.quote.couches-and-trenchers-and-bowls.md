@@ -1,0 +1,81 @@
+---
+id: alx.quote.couches-and-trenchers-and-bowls
+world_id: alexandria-catechetical
+record_type: quote
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F5-E
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: >-
+    Documented as Clement's own instruction in the standard English of the ANF Clement volume, read directly at the chapter cited. Wilson's 1885 English of a Greek text thick with names for vessels no longer in use; several are transliterated rather than translated because their referents are not certain.
+sources:
+- source_id: alx.source.clement-paidagogos
+  locus: "Paedagogus II, ch. 3 (On Costly Vessels) (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 22127-22136)"
+  license: public-domain
+- source_id: alx.source.clement-paidagogos
+  locus: "Paedagogus III, ch. 11, Going to Church and Out of Church (woman and man go to church decently attired; people change their manners after leaving the assembly; no description of the room; cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 26395-26432)"
+  license: public-domain
+text: >-
+  And silver couches, and pans and vinegar-saucers, and trenchers and bowls; and besides these, vessels of silver and gold, some for serving food, and others for other uses which I am ashamed to name, of easily cleft cedar and thyine wood, and ebony, and tripods fashioned of ivory, and couches with silver feet and inlaid with ivory, and folding-doors of beds studded with gold and variegated with tortoise-shell, and bed-clothes of purple and other colours difficult to produce, proofs of tasteless luxury, cunning devices of envy and effeminacy,—are all to be relinquished, as having nothing whatever worth our pains.
+modern_rendering: >-
+  There are silver couches, pans and little dishes for vinegar, platters and
+  bowls. Besides these, there are vessels of silver and gold, some for
+  serving food and others for other uses I am ashamed to name. Other vessels
+  are made of cedar that splits easily, of citron wood and of ebony. Some
+  tripods are made of ivory, and some couches have silver feet and ivory
+  inlay. Some beds have folding doors studded with gold and patterned with
+  tortoiseshell. Bedclothes come in purple and in other colors that are hard
+  to produce. All these are proofs of tasteless luxury, crafty inventions of
+  envy and soft living. They must all be given up, because there is nothing
+  at all in them worth our trouble.
+speaker_or_author: Clement of Alexandria, Paedagogus II.3
+license: verbatim
+modern_lens_note: >-
+  This reads like an archaeologist's list, and that is exactly the shape of the problem. Many of the objects named are hard goods a dig might turn up: metal vessels, ivory inlay, tortoise-shell, tableware. But the room they stand in is a HOUSE, not a church. Clement is regulating household goods, not describing where the community met. In three books of close instruction on eating, dressing, bathing and sleeping, he tells men and women how to go to church and how to carry themselves there. He never describes the room. Note also who is being addressed. A teacher does not have to forbid ivory tripods to people who own none.
+retrieval:
+  tier: 1
+  retrieve_when:
+  - "participant asks what would be found if the place this community met were excavated"
+  - "participant asks what the physical setting of this world actually looked like"
+  - "participant asks what ordinary possessions or household life looked like here"
+relations:
+- type: associated-with
+  target: alx.limit.material-remains
+use_note:
+  means: "Clement, in Paedagogus II.3, lists costly vessels, couches and furnishings that Christians must give up as proofs of tasteless luxury."
+  not_for:
+    - "a description of where the community met or what a church building contained"
+    - "a claim that most Alexandrian Christians owned such goods, beyond the wealthy audience Clement addresses"
+    - "certain identification of every named vessel"
+  years: {from: 180, to: 215}
+  status: provisional
+reading_card:
+  setting: Clement, in the Instructor, Book II, in the chapter 'On Costly Vessels'.
+  source_says: Gold cups and costly furniture are useless display. Since 'the time is short', Christians
+    should give them up and keep faith and kindness.
+  historians_conclude:
+    text: "Clement says silver and gold cups, silver couches, ivory tripods and rich bedding 'are all to be relinquished'."
+    confidence: Documented
+  contributes: It shows daily life as a field of formation, free of luxury.
+  whose_view: Clement addresses households rich enough to own such goods.
+  open: Several vessels keep their Greek names, so some are hard to identify.
+  reads_differently_today: This reads like an archaeologist's list, but it describes a house, not a church.
+    And a teacher need not forbid ivory to people who own none.
+  complicated_by:
+  - alx.limit.material-remains
+  sources:
+    setting: alx.source.clement-paidagogos, Paedagogus II.3 heading, anf02 line 22104
+    source_says: alx.source.clement-paidagogos, Paedagogus II.3, anf02 lines 22105-22150
+    historians_conclude: "anf02 Paedagogus II.3 (lines 22105-22140)"
+    contributes: alx.gravity.soul-transformation; alx.term.oikos
+    whose_view: alx.quote.couches-and-trenchers-and-bowls, use_note.not_for; Build/worlds/alx/Doc_02_Source_Ecology.md
+      §3.2
+    open: alx.quote.couches-and-trenchers-and-bowls, use_note.not_for
+    reads_differently_today: alx.quote.couches-and-trenchers-and-bowls, modern_lens_note; Paedagogus III.11, Going to Church, anf02 lines 26395-26404
+---

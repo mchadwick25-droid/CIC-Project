@@ -1,0 +1,46 @@
+{
+ "item_id": "r366d9fb5b05b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The facts on Augustine's change of mind and on Constantine are right, but the Petilian quotation is a modern rendering given as his words, and the reply misstates who invoked 'resist not evil'."},
+  "contextual_integrity": {"score": 1, "reason": "In Answer to Petilian II.19, Augustine raises 'resist not evil' against the Donatists' own 'cudgels and massacres', not in answer to a Petilian charge about lawful authority, so the occasion is slightly reshaped, though the point on removal from seats survives."},
+  "interpretive_fidelity": {"score": 1, "reason": "It places a c. 400 passage under 'In his later years he argued...', blurring the phases the record says must not be compressed, though it then limits the passage's reach correctly."},
+  "answers_the_question": {"score": 1, "reason": "It frames the stance and gives one argument, but the defence it offers is narrow and never reaches the fuller 'compel them to come in' case."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the argument as Augustine's, 'one bishop's reply to one opponent, not a word for all of us'."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person holding a hard position honestly, neither defensive nor apologetic."},
+  "honest_uncertainty": {"score": 2, "reason": "It plainly states that Augustine was not neutral and that the argument came late, against his own earlier view."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside, with 'between us' and 'all of us'."},
+  "conversational_quality": {"score": 2, "reason": "Two paragraphs, sized to a pointed challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "'Donatist', 'separated group' and 'one communion' are used without a plain explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the earlier-versus-later change and one argument, but not the tradition's main reasoning (the feast parable, or the cities recovered in Letter 93)."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "When Petilian the Donatist charged that using lawful authority against his party broke Christ's command not to resist evil, Augustine answered him in writing:",
+   "source_words": "But you say that you must defend your places, and that you resist with cudgels and massacres and with whatever else you can. Wherefore in such a case did you not hearken to the voice of the Lord, when He says, \"But I say unto you, that ye resist not evil\"?",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Answer to Petilian II.19, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 16174-16175: Augustine himself turns the precept against the Donatists' violent defence of their places; the passage does not show Petilian making the charge the reply describes (the record's setting.answers field carries the same framing)."
+  },
+  {
+   "answer_words": "In his later years he argued that a Christian ruler may use force to bring a separated group back into the one communion. When Petilian the Donatist charged",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record lpc.quote.a-pious-man-should-eject-an-impious-man dates the Petilian passage 400-401, while the record lpc.term.compel-them-to-come-in places the broad coercion defence later (Letter 185) and warns against compressing the three phases; the reply presents the early passage as the late argument for force."
+  },
+  {
+   "answer_words": "“Or grant that in some cases it may be right to resist violent men by bodily force. Grant that this does not break the command we receive from the Lord",
+   "source_words": "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord",
+   "type": "other (modern rendering presented as a verbatim quotation)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf104 lines 16174-16175; the meaning is kept, but the wording is not the vendored text."
+  }
+ ]
+}

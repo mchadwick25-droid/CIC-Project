@@ -1,0 +1,97 @@
+{
+ "item_id": "ie4fee8bf3e8c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Death's rule from Adam matches Aphrahat XXII, but the quotation adds 'the way Adam did', which isn't in the passage, and the 'sin's wounding' material comes from unresolved sources."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's 'sentence of judgment' on Adam's descendants is recast as rule without any juridical side, which loosens how the passage works."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'The guilt we spoke of was each person's own' and 'not pardon for a guilt carried from birth' present a supposition as the world's teaching, when the record says it answers beside the later frame, not inside it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching (the use_note says 'Aphrahat teaches') is voiced throughout as 'we said', 'we preached'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The house-of-faith imagery is the world's own, but it lands abruptly and off-topic in an answer about guilt."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "A flat 'No' settles a later-frame question that the record deliberately leaves unanswered."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with the world's images of death's kingdom, the wound and the cross."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The faith-house passage makes it longer and less direct than the question needs."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no specialist terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "No. We said death's rule, not guilt.",
+   "source_words": "'original guilt' and 'transubstantiation' are later frames: the record answers beside them, not inside them - the difference is stated, never smoothed",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace tensions and use_note not_for. The flat 'No' answers inside the later frame and settles it, when the record says it should state the difference between the frames."
+  },
+  {
+   "answer_words": "The guilt we spoke of was each person's own.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXII.1 (npnf213 lines 27994-28630). The passage speaks of a judicial sentence falling on all through Adam. Neither it nor the record says that guilt was only ever each person's own."
+  },
+  {
+   "answer_words": "The remedy we preached was rescue from death's kingdom and healing for a wounded people, not pardon for a guilt carried from birth.",
+   "source_words": "Christ took sin and nailed it to the cross; salvation is healing as much as pardon",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace positions. The record keeps pardon next to healing, and Aphrahat XXII says 'the sentence of death was passed upon his progeny'. The answer sets pardon aside."
+  },
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXII.1. The passage says 'had not sinned' with no qualifier. 'The way Adam did' is added. The reading note syr.dw.adam-grace has the same addition."
+  },
+  {
+   "answer_words": "We said ... We preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "Aphrahat teaches that death has ruled all since Adam as an inherited wound, that Christ nailed sin to the cross, and that works rise on faith.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace use_note 'means'. The doctrine is Aphrahat's, but the answer voices it as the whole community's preaching."
+  },
+  {
+   "answer_words": "On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness. And a house is built for someone - the believer becomes a dwelling-place for Christ, and a king's dwelling is not left bare.",
+   "source_words": "XXII (death's rule from Adam); I (faith and its works)",
+   "type": "other: off-question material",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.adam-grace locus. Demonstration I on faith and works doesn't bear on inherited guilt. It is carried over from the reading note and breaks up the answer."
+  }
+ ]
+}

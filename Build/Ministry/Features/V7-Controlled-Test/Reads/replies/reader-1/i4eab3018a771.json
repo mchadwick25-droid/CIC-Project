@@ -1,0 +1,81 @@
+{
+ "item_id": "i4eab3018a771",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Hermas paraphrase is close, but softens 'invariably ... some sin' to 'what might be holding it back'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Mandate 9 is aimed squarely at the unsettled, doubting mind and condemns it, and the answer gives only its gentle half."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the records carry and keeps the Didache practice to 'at least one of our own communities'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Hermas point answers the question, but the table paragraph is not tied to an unsettled mind, and the closing forgiveness point answers a question that was not asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Hermas is named as one voice, and the Didache practice is limited to one community."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Plain and warm, but visibly stitched together from record text."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what is not written and how far the practice reached."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the world's practice of prayer and the table."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It promises two things, delivers three, and the third is off the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Eucharistia is explained, and the rest is plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "One of us, Hermas, was told plainly: if your prayer is slow to be answered, that is not the same as being refused.",
+   "source_words": "But if you doubt in your heart, you will receive none of your requests. For those who doubt regarding God are double-souled ... For this doubting is the daughter of the devil",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Mandate 9, anf02 lines 2377-2431. The commandment's main subject is the doubting, double-souled mind, the very state the visitor describes, and it treats that state severely. Offering only the 'slow answer' reassurance gives the visitor a gentler Hermas than the text."
+  },
+  {
+   "answer_words": "Look first at what might be holding it back in yourself",
+   "source_words": "for invariably it is on account of some temptation or some sin of which you are ignorant that you are slower in obtaining your request",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: softening. Mandate 9, anf02 lines 2377-2431. Hermas says 'invariably' and names temptation or sin; the answer makes it a possibility."
+  },
+  {
+   "answer_words": "We should tell you one more thing, though. ... We have nothing written for you about what to do when the person you need to make peace with will not be reconciled.",
+   "source_words": "not_for: \"a teaching about forgiving someone absent, unrepentant, or unwilling to reconcile\"",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.prayer-and-struggle. The visitor asked about a mind that won't settle, not about forgiveness. The record's forgiveness caveat is carried over without being tied to the question."
+  },
+  {
+   "answer_words": "We have two things to offer, and both matter.",
+   "source_words": "(answer gives three: Hermas on prayer, the table, the Didache's confession and reconciliation)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: internal inconsistency in structure."
+  }
+ ]
+}

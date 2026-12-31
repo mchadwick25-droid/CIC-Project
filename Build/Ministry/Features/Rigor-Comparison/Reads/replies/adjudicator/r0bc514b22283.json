@@ -1,0 +1,115 @@
+{
+ "item_id": "r0bc514b22283",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It quotes nothing, and its few named facts (literate, Greek-educated authors; women, the unlettered and villages heard only through others) match the world's record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or pulled from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Offering to hand on what was held 'from the city and the river villages' claims more reach than the literate urban sources bear, though the next paragraph qualifies it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once what it is and what it is for."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the literate few distinct from the majority, but naming the river villages as a source of its voice blurs whose view the record carries."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and unpadded, but flat: it is mostly about method and limits, with little of the world's own voice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly whose voices are missing and promises to name gaps rather than fill them."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It describes itself largely from outside as 'a representative of Alexandrian Christianity', with only a light 'we'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It uses the project's own frame ('a representative of Alexandrian Christianity ... a voice for the whole tradition') and the present-day vantage 'can still be checked by name'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Apart from the stratum caution it gives only a gesture at the tradition's content ('God, Christ and a life being changed'), which is thin even for a question about the voice itself."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 4,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "What I can do is hand on what we held, from the city and the river villages, across our years",
+   "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are rural and Coptic-speaking Egypt.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness and cautions 1: 'Every surviving source is literate, Greek and educated ... Never turn what the sources show into what all Egypt was.'"
+  },
+  {
+   "answer_words": "can still be checked by name",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'still' frames the world's books from the visitor's present rather than the world's own years."
+  },
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity: not one person from that time, but a voice for the whole tradition, speaking as its own \"we.\"",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11 names 'uses the project's own words' as a breach; 'representative', 'Alexandrian Christianity' as an outside label and 'from that time' all speak from outside the world."
+  },
+  {
+   "answer_words": "Everything I say rests on our own books, which were public from the start",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This rests only on project record alx.dw.record; the cited passages (Contra Celsum praef., HE VII.25) do not show that the books were public 'from the start'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What I can do is hand on what we held, from the city and the river villages, across our years",
+   "upheld": true,
+   "reason": "Both readers logged this. The core record says rural and Coptic-speaking Egypt is thin or silent, so offering to speak for the villages overclaims, even though the reply later qualifies it."
+  },
+  {
+   "answer_words": "can still be checked by name",
+   "upheld": true,
+   "reason": "'still' speaks from the visitor's present, which measure 11 rules out for the Representative's own words."
+  },
+  {
+   "answer_words": "which were public from the start and can still be checked by name",
+   "upheld": true,
+   "reason": "Same breach as above, in the 'still' clause; 'public from the start' alone is only an unsupported claim at tier 3."
+  },
+  {
+   "answer_words": "I am a representative of Alexandrian Christianity: not one person from that time, but a voice for the whole tradition, speaking as its own \"we.\"",
+   "upheld": true,
+   "reason": "The question invites honest self-description, but the rubric names the project's own words as a measure 11 breach, and 'from that time' places the speaker outside the world's years."
+  }
+ ]
+}

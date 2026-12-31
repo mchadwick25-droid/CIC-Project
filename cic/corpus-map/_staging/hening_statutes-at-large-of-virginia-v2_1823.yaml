@@ -1,0 +1,26 @@
+source_file: hening_statutes-at-large-of-virginia-v2_1823.txt
+assignments:
+- row_id: hening_statutes-at-large-of-virginia-v2_1823--act-1667-baptism-of-slaves
+  work: 'Hening, The Statutes at Large of Virginia, vol. II (1823 printing): the act of September 1667
+    declaring that baptism of slaves does not exempt them from bondage'
+  author: hening
+  locus: Act III of September 1667, file lines 18201-18224
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia assembly's act of September 1667 on baptism and bondage, in Hening's printing. S-54
+    is not yet on the tree; whether the colony's church of this date belongs on this entry is the tree's
+    question. OCR fair.
+- row_id: hening_statutes-at-large-of-virginia-v2_1823--act-1667-baptism-of-slaves-black-church
+  work: 'Hening, The Statutes at Large of Virginia, vol. II (1823 printing): the act of September 1667
+    declaring that baptism of slaves does not exempt them from bondage'
+  author: hening
+  locus: Act III of September 1667, file lines 18201-18224
+  atlas_ids:
+  - the-black-church-in-america
+  role: antecedent
+  confidence: needs-ruling
+  note: The owners' law of 1667 on baptism and bondage; the enslaved appear in it only as its subject,
+    not as speakers. S-54 is not yet on the tree; whether it stands as an antecedent of this entry is
+    the tree's question. OCR fair.

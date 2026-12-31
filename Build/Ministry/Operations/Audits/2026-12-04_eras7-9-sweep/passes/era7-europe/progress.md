@@ -1,0 +1,8 @@
+- 1. Brief, CLAUDE.md, roster (era 7 Europe rows), 62 gap stories (era 7 Europe: Anne Askew, Little Gidding, Bohme) read.
+- 2. Roster check for Europe era 7 done: Pilgrims/Plymouth/Scrooby not named in any row (Puritanism row names Shepard, Baptists row names Smyth 1609 only). Bradford 1912 ed opened raw (archive historyofplymout01brad). Library holdings surveyed.
+- 3. Primary and study items opened raw (archive.org, Avalon, Library files): Bradford 1912 ed., Browne 1582 treatise (1903 reprint), Fahie 1903 (Galileo sentence), Treaty of Munster (Avalon), Vitoria De Indis (Bate 1917), Four Masters v5 (1538 entry), Schaff Creeds III (Irish Articles 1615), Benefit of Christ's Death (1855 ed.), McCrie Spain, Chambers Mary Ward, Erasmus Praise of Folly epistle, Library: Welsh Bible 1588 dedication, Heidelberg Catechism, Bohmer (Twelve Articles intro), Capuchin constitutions 1638, Smyth works v2, Book of Concord/Arndt headers.
+- 4. Candidate list fixed at 21 (6 traditions, 5 Who, 3 gap stories, 3 stories inside, 1 label, 3 holds). Writing candidates.md next.
+- 5. candidates.md written (21 candidates, river table, ranked list).
+- 6. names.md written (78 rows).
+- 7. candidates.json written (21).
+- 8. summary.md written. Pass complete.

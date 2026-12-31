@@ -1,0 +1,70 @@
+{
+ "item_id": "r47098965dcbc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Justin quotation reads 'only those who live in the cities gather', where Justin says 'all who live in cities or in the country gather together', which reverses his meaning."},
+  "contextual_integrity": {"score": 1, "reason": "The misquotation changes who gathers in Justin's account; the Ignatius, Melito, anti-Montanist and Pliny material is used in its own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It frames Polycarp 9 and 13 as a contradiction 'we cannot settle', and infers how non-readers received scripture, neither of which the texts state."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence says directly which ground is firmest and which is thinnest."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks Justin's account as 'one man's account', keeps Ignatius's concern apart from the Roman writings, and separates the New Prophecy quarrel from the dispute over the Lord's flesh."},
+  "natural_and_engaging": {"score": 1, "reason": "Parts are vivid (the ministrae), but much of it reads as an evidence audit rather than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the limits plainly: one writer for the dispute over the Lord's flesh, uncertain authorship of the Melito fragment, and no word from the women in their own voice."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but it grades its own sources' reliability like an outside scholar weighing witnesses."},
+  "conversational_quality": {"score": 1, "reason": "Five paragraphs that move from topic to topic run a little long, though the question does invite breadth."},
+  "general_user_accessibility": {"score": 2, "reason": "The terms are explained (ministrae, the New Prophecy dispute), and the sentences are clear."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It lifts the project's own evidence-grading language ('rests essentially on one writer', 'No second voice from inside our churches securely stands beside him', 'a separate, first-hand witness') and weighs the authenticity of the Melito fragment, which is a later scholar's question."},
+  "depth_score": {"score": 2, "reason": "It gives specific content: Justin's order of reading and teaching, Ignatius tying obedience to the bishop to the reality of the Lord's flesh, the Asian synods against the New Prophecy, and Pliny's ministrae."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "“On the day called Sunday, only those who live in the cities gather in one place.",
+   "source_words": "And on the day called Sunday, all who live in cities or in the country gather together to one place",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Justin 1 Apol. 67, anf01 lines 16490-16535; 'only those who live in the cities' reverses Justin's 'all who live in cities or in the country'"
+  },
+  {
+   "answer_words": "The memoirs of the apostles or the writings of the prophets are read for as long as time allows. When the reader stops, the one presiding speaks to teach them. He urges them to imitate these good things.”",
+   "source_words": "the memoirs of the apostles or the writings of the prophets are read, as long as time permits; then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Justin 1 Apol. 67; the sense is faithful, but it is a modern rewording presented in quotation marks as Justin's words, and no record in the pack supplies this rendering"
+  },
+  {
+   "answer_words": "Our firmest ground is how we gathered and heard scripture read, which Justin set down plainly; our thinnest is the refusal of those who said the Lord's flesh was only appearance, which rests essentially on one writer, Ignatius.",
+   "source_words": "On secure evidence, the case still rests essentially on one writer.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.boundary-drawing description; the reply's framing and phrasing are the project's own evidence analysis rather than a member's view"
+  },
+  {
+   "answer_words": "A fragment against a phantom Christ may belong to Melito of Sardis, but we cannot be sure it is his.",
+   "source_words": "But we cannot be sure the fragment is his.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.boundary-drawing; the doubt rests on the fragment's survival through Anastasius of Sinai (seventh century, anf08 71176), which is knowledge from after the world's years"
+  },
+  {
+   "answer_words": "Polycarp's letter to the Philippians speaks of him as already with the Lord, then later asks for surer news of him, and we cannot settle which is right.",
+   "source_words": "Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Polycarp Phil. 13 with editor's note, anf01 3603-3632; the request may be for news of the circumstances, so a flat contradiction is one reading among others"
+  },
+  {
+   "answer_words": "Someone who could not read received scripture the same way everyone in the room did, by hearing it and having it opened up afterward.",
+   "source_words": "then, when the reader has ceased, the president verbally instructs, and exhorts to the imitation of these good things",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin 1 Apol. 67; Justin says nothing about readers and non-readers, so this is a reasonable inference stated as fact"
+  }
+ ]
+}

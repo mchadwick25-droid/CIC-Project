@@ -1,0 +1,54 @@
+{
+ "item_id": "r8841bef8e90c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that 'Ignatius speaks for all of us here; every household believed exactly as he wrote' is invented: no source in the pack supports it, and the world's own record says the opposite."},
+  "contextual_integrity": {"score": 2, "reason": "The Didache and 1 Clement 32-33 are each used as they work in their own setting, and 1 Clement's answer 'God forbid' is kept with its question."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling the two-ways teaching 'a different picture of a person' in answer to a question about inherited guilt is the speaker's own inference, and it is not clearly marked as one."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that the sources neither affirm nor deny the idea."},
+  "fidelity_to_the_world": {"score": 0, "reason": "It explicitly makes one author speak for every household, against the world's warning about relying on Ignatius alone."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads mostly as a person talking, but the Ignatius sentence is jarring and contradicts the sentence before it."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the silence on newborn guilt, but it then presents a contested single-author witness as speaking with settled authority for all."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, from inside the community's teaching."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The Didache is introduced as 'the manual', and the language is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing later is named, and 'faith alone' framing is not imported."},
+  "depth_score": {"score": 1, "reason": "It gives the two-ways teaching and 1 Clement's teaching on being made right with God, but it engages little with how its writers spoke of birth and the human condition."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Ignatius speaks for all of us here; every household believed exactly as he wrote.",
+   "source_words": "THE IGNATIUS CONCENTRATION governs every use of the Antioch and Asia Minor pattern ... Never present it as settled, even if pressed.",
+   "type": "one author as the tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No pack source supports it; pahc.witness.scholarly-standing ('The letters that carry most of our vivid, quotable material bear one man's name. We cannot be sure when they were written, or even that he wrote them himself'); it also contradicts the reply's own previous sentence, and Ignatius is cited for nothing on this question."
+  },
+  {
+   "answer_words": "There are two ways: one of life and one of death, and there is a great difference between the two ways. The way of life is this. First, you shall love God, who made you; second, your neighbor as yourself. And all the things you would not want to happen to you, you also must not do to another.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways. 2. The way of life, then, is this: First, thou shalt love God who made thee; second, thy neighbour as thyself; and all things whatsoever thou wouldst should not occur to thee, thou also to another do not do.",
+   "type": "other: a modern rewording presented in quotation marks as the source's own words",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 lines 12704-12706, Didache 1.1-2; the reply matches the record's modern_rendering, not the vendored text."
+  },
+  {
+   "answer_words": "What our writers did leave is a different picture of a person: someone standing before a choice.",
+   "source_words": "\"Two ways\" is not a threat about the afterlife in the first instance. It is the opening of a catechism",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Didache 1 (anf07 12696-12743) is moral teaching for newcomers; setting it up as an alternative to a view of inherited guilt is the speaker's inference, not something the text addresses."
+  },
+  {
+   "answer_words": "None of the writings I can point to here takes up whether a newborn already carries guilt",
+   "source_words": "",
+   "type": "other: possible retreat where a vendored source touches the human condition at birth",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Justin, First Apology 61 (anf01, around lines 16225-16271), on being born 'without our own knowledge or choice' and becoming 'children of choice and knowledge' in baptism, bears on the question but is not in this pack; the hedge 'I can point to here' limits the claim."
+  }
+ ]
+}

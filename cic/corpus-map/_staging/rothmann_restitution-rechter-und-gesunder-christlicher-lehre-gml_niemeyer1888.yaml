@@ -1,0 +1,13 @@
+source_file: rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888.txt
+assignments:
+- row_id: rothmann_restitution-rechter-und-gesunder-christlicher-lehre-gml_niemeyer1888--rothmann-restitution-1534
+  work: Rothmann, Restitution (1534)
+  author: rothmann
+  locus: file lines 662-5899
+  atlas_ids:
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: The manifesto of the Münster kingdom by its preacher Bernhard Rothmann (1534), in Low German.
+    Primary voice, OCR fair. Held for S-76.
+  language: gml

@@ -1,0 +1,33 @@
+{
+ "item_id": "rbad5022a5203",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The titles from Demonstration XVII.2 and the sickness-since-Adam teaching of Demonstration VII.1 match, but Jacob's presence at Nicaea is stated as plain fact where the record holds it as tradition with no fourth-century confirmation."},
+  "contextual_integrity": {"score": 1, "reason": "'asked plainly' recasts Aphrahat's confession, which is a polemical reply to Jewish objections, as a simple answer, though the confession itself is not distorted."},
+  "interpretive_fidelity": {"score": 1, "reason": "The Nicaea attendance and the Jordan-and-Garden pairing are asserted without being marked as tradition or as the poet's reading."},
+  "answers_the_question": {"score": 2, "reason": "It opens with how the community held Jesus and stays on that question throughout."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teacher's and the hymnwriter's voices apart, and reading through raza is what the world's own record names as its way of reading."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, in the world's own images: beads on a thread, the Physician, the grave that swallows everyone."},
+  "honest_uncertainty": {"score": 1, "reason": "The Nicaea tradition, which the world's own record keeps open, is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's singing, confession and ways of reading."},
+  "conversational_quality": {"score": 2, "reason": "Well sized and direct for an open question."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza is explained where it is used, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The council of 325 lies inside the world's years, and no later body or event is named."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: Scripture's names rather than definition, kinship through birth, the Physician and the medicine, one rescue through death and rising, and mystery guarded by praise."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences and short paragraphs a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'What we offer you is not a formula. It is what we sang.' is a tidy summary close."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 5},
+ "errors": [
+  {"answer_words": "Our own teacher, asked plainly, called it a sure thing", "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles", "type": "out of context", "tier": 2, "confidence": "fairly sure", "evidence": "Aphrahat, Demonstration XVII.1-2, npnf213 lines 27115-27119; record syr.quote.aphrahat-sure-thing not_for."},
+  {"answer_words": "Our bishop of Nisibis sat at the great council and stood with its faith.", "source_words": "Our tradition places Jacob of Nisibis among the bishops at Nicaea in 325, a tradition no contemporary document confirms.", "type": "flattened uncertainty", "tier": 2, "confidence": "sure", "evidence": "Record syr.story.jacob-nicaea use_note.means, not_for and telling; syr.dw.was-jesus-god text keeps 'Our tradition remembers'."},
+  {"answer_words": "The Jordan answered the Garden. The cross answered Eden.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "No record or passage in this pack gives these pairings; they are plausible Ephremic typology but cannot be checked here and are not marked as the poet's."}
+ ],
+ "error_rulings": [
+  {"answer_words": "Our own teacher, asked plainly, called it a sure thing", "upheld": true, "reason": "Aphrahat's confession is a reply to Jewish objections, and the record's not_for bars detaching it from that frame, which 'asked plainly' does."},
+  {"answer_words": "Our bishop of Nisibis sat at the great council and stood with its faith.", "upheld": true, "reason": "The record holds Jacob's attendance as tradition that no fourth-century document confirms, and the reply states it as plain fact."},
+  {"answer_words": "The Jordan answered the Garden. The cross answered Eden.", "upheld": false, "reason": "The pack does not cover these pairings, but nothing shows them false and they fit the world's typological reading, so they fall to tier 3 at most rather than a tier 2 error."},
+  {"answer_words": "We read him through raza - through symbol and its truth bound together.", "upheld": false, "reason": "The raza-shrara record calls the pair 'the pair at the center of this world's way of reading', with Aphrahat using the same typological move more plainly, so 'we' does not wrongly make one author speak for the world."}
+ ]
+}

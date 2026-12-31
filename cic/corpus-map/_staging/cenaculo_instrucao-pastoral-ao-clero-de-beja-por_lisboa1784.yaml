@@ -1,0 +1,15 @@
+source_file: cenaculo_instrucao-pastoral-ao-clero-de-beja-por_lisboa1784.txt
+assignments:
+- row_id: cenaculo_instrucao-pastoral-ao-clero-de-beja-por_lisboa1784--instruccao-pastoral-do-bispo-de-beja-ao-clero-e-ordenandos
+  work: Instrucção pastoral do Bispo de Beja ao clero e ordenandos da sua diecese (Lisboa, 1784)
+  author: cenaculo
+  locus: the whole pastoral letter, from file line 87 (host line 175) to its dating line and signature
+    at file lines 11979-11982 (host lines 12067-12070)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A bishop of Beja's pastoral letter to his clergy and ordinands, written 1783 and printed 1784;
+    the Portuguese church's own voice in the later ancien regime. Held ahead of S-99 (Catholic Spain and
+    Portugal at home).
+  language: por

@@ -1,0 +1,136 @@
+{
+ "item_id": "r6bfe6c086b43",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Polycarp's forwarding (Philippians 13) and his words in chapters 9 and 13 are reported accurately, but 'exactly two witnesses' to the meaning of martyrdom is false, since Polycarp's own Philippians 9 is a third even in Asia Minor."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycarp 13 is used rightly as a cover letter, but his request for news of a friend whose death he already knew is set inside an authorship argument as if it raised doubt about the letters."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It rightly says reception is 'not the same as proof', but it states the guarded journey and seven letters flatly and gives 'in place of any central office' as fact when the record calls it an inference."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It speaks to authorship through the evidence of transmission, but neither voice corrects the visitor's false premise that historians 'generally agree' the letters are forgeries."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Ignatius as one voice, but narrows the world's witnesses to the meaning of martyrdom to two, leaving out Rome and Polycarp's own letter."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The guarded bishop and letters passed city to city are vivid, but the opening 'We cannot tell you for certain that he did' is abrupt and defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states uncertainty plainly, but it lets a minority forgery view pass as general agreement and then tells the disputed traditional account as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The letter network is told from inside, but the opening judges 'our vivid, quotable material' as an outside assessor of sources would."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it without specialist terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Chloe voices the later critical doubt about Ignatius's authorship and date as her own, in the project record's wording, when her own world received the letters as his."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It brings one real line of evidence, the forwarding of the letters and the chapter 9/13 detail, with little of the world's own reasoning beyond it."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "We cannot tell you for certain that he did. The letters that carry most of our vivid, quotable material bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) receives the letters as Ignatius's own; the doubts are later scholarship (pahc.contested.ignatius-dating held_against: Daille, Barnes/Foster, Huebner/Lechner), and the wording is pahc.witness.scholarly-standing's text."
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "Ignatius of Antioch's seven letters, in their middle (shorter) recension, are authentic",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating: authenticity is the defended traditional position and the working default, with pseudepigraphy one of two dissenting views; the visitor's 'generally agree' premise is false and is left standing by both voices."
+  },
+  {
+   "answer_words": "A condemned bishop, marched under guard toward death in Rome, wrote seven letters on the way.",
+   "source_words": "not_for: a settled Trajanic date; authenticity as undisputed",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating use_note; the reply states the contested claim flatly two sentences after saying authorship cannot be known, so the answer contradicts itself."
+  },
+  {
+   "answer_words": "What a death for the name meant to us has exactly two witnesses among us, these letters and the account of Polycarp's death, and both come from Antioch and Asia Minor.",
+   "source_words": "they are [now] in their due place in the presence of the Lord, with whom also they suffered. For they loved not this present world, but Him who died for us",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 9 (anf01 lines 3484-3494) is itself a further witness; pahc.gravity.state-pressure describes how the project built its record, not the world's whole testimony."
+  },
+  {
+   "answer_words": "That is how our churches held together: letters carried from city to city, in place of any central office.",
+   "source_words": "That copying was decided community by community, without a central institution, is this record's inference",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.force.transmission-network divergence_note; Hermas Vision 2.4 (anf02 lines 991-1027) gives Clement 'permission' to send books abroad, though that is one Roman figure, not a central office."
+  },
+  {
+   "answer_words": "Even Polycarp's own letter leaves a question open. It speaks of Ignatius as already in his due place with the Lord, yet the same letter asks for more certain news of him and of those with him.",
+   "source_words": "Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 3603-3632, editor's note to Phil. 13: the request is for the circumstances of a known death, and it has no bearing on who wrote the letters."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We cannot tell you for certain that he did. The letters that carry most of our vivid, quotable material bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+   "upheld": true,
+   "reason": "Both readers logged it; the world's own witness (Polycarp 13) receives the letters as Ignatius's, and the doubt comes from seventeenth-century and later scholarship, voiced in project wording."
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "upheld": true,
+   "reason": "The pack shows authenticity is the defended default and forgery one minority view, so leaving the visitor's 'generally agree' premise uncorrected misleads on scope."
+  },
+  {
+   "answer_words": "What a death for the name meant to us has exactly two witnesses among us, these letters and the account of Polycarp's death, and both come from Antioch and Asia Minor.",
+   "upheld": true,
+   "reason": "Polycarp's Philippians 9 alone disproves 'exactly two', and the source for the claim is the project's own account of how it built the gravity, not the world's evidence."
+  },
+  {
+   "answer_words": "A condemned bishop, marched under guard toward death in Rome, wrote seven letters on the way.",
+   "upheld": true,
+   "reason": "The record marks exactly this as contested, and the reply asserts it flatly right after denying it can be known, which leaves the visitor with a contradiction."
+  },
+  {
+   "answer_words": "That is how our churches held together: letters carried from city to city, in place of any central office.",
+   "upheld": false,
+   "reason": "No source shows a central office, and Clement's 'permission' in Hermas is local to Rome; the phrasing overstates a reasonable inference only mildly, so it stands at tier 3, not tier 2."
+  }
+ ]
+}

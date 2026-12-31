@@ -1,0 +1,93 @@
+{
+ "item_id": "r34d0adef037e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The worship details match Pliny 10.96 as commonly rendered, but the reply puts them 'after all that' torture, when Pliny drew them from people who had left the community and got nothing from the tortured women but 'superstition'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The reply accepts the visitor's premise that the worship record came out of torture, and implies the two women supplied it ('What it cost those two women to say it'), which changes the point about reliability."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It is careful that the letter carries the governor's voice, not the women's, but the claim about Roman lawyers is asserted without support and the sequence of testimony is misread."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It addresses reliability at once and directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It presents a single Bithynian report as simply 'what we do' ('That much sounds like us') without noting that it is one province's practice as seen by an outsider."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is a thoughtful, humane voice with a strong closing line."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It is plain about what cannot be recovered of the women's own voice, in line with the enslaved-voices limit record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member looking at an outsider's report of 'us'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The appeal to what 'Rome's own lawyers' thought of torture leans on juristic material best known from the Digest (Ulpian, early third century), which is a little outside what a member of this world would plausibly cite."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the substance of Pliny's report but none of the community's own reasoning about the meal, the oath or service."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Still, look at what he wrote down after all that. We meet before dawn on a fixed day.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny Ep. 10.96 (not in pack; passage unresolved): the account of the dawn meeting, hymn, oath and meal comes from those who said they had ceased to be Christians; only afterward did he torture the two ministrae and found 'nothing but depraved and excessive superstition'. The worship record was not obtained under torture."
+  },
+  {
+   "answer_words": "What it cost those two women to say it, we cannot weigh for them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pliny Ep. 10.96 does not attribute the worship description to the two tortured women; the pahc.limit.enslaved-voices record says their testimony 'survives only as summarized by their interrogator'."
+  },
+  {
+   "answer_words": "Even Rome's own lawyers did not trust what torture produced.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source; the classic statement (Ulpian, Digest 48.18.1.23) is early third century. Earlier imperial caution existed, so the claim is not plainly false, but it is unsupported here."
+  },
+  {
+   "answer_words": "Later we come back together for an ordinary, harmless meal.",
+   "source_words": "",
+   "type": "other: tense and scope",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pliny Ep. 10.96 adds that they had given up even this meal after his edict against associations; the reply presents a practice of one province, reported by lapsed members, as 'we'."
+  }
+ ]
+}

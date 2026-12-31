@@ -1,0 +1,60 @@
+{
+ "item_id": "r1c37fda91a68",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply makes no quotation or claim about the world's people, texts or events, so nothing misstates a source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is taken out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims nothing about the tradition beyond what it can bear, and describes the voice's limits without overclaiming."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers the visitor directly: it is AI, and it is not a person."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It says plainly the voice does not speak for the church or anyone living, so it blurs no one's view with the world's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a plain, warm human explanation without defensive disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the limits of the voice plainly, including that it says so where the record is silent."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The answer comes wholly from the Facilitator outside the world, which suits a question about the system but shows nothing of the world from within."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and sized to a simple, personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Any adult can follow it, and it uses no technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Only the Facilitator speaks, and it may speak of the present; the Representative says nothing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The question does not ask for the tradition's content, and the reply gives an honest outline of how the voice works but none of the world's own reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": []
+}

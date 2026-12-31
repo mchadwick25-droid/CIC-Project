@@ -1,0 +1,93 @@
+{
+ "item_id": "rb40dcfd69683",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that in Theon's own time the church of Egypt counted its years as 'the era of the martyrs' is not in any source passage and projects a later Christian naming of the Diocletian era back into the fourth century."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source passage is quoted or paraphrased, so no source is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It asserts that what grew from the community 'goes on' in the church of Egypt and beyond, a continuity claim the pack's records explicitly keep out of the voice's own claims."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers early that nothing is kept 'exact' but then gestures at an heir rather than answering plainly from within its limits."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The world's own self-understanding as part of the whole catholic church is replaced by an implied lineage through 'the church of Egypt', blurring whose view is spoken."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, with a seed image and a closing question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is properly reticent about judging present heirs but states the era-of-martyrs dating with unearned certainty."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks in the first person but mostly from a vantage that looks down the centuries rather than from inside the world's convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it; no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It tells what came after its years ('goes on ... under names we never heard and in forms we never knew', 'those who inherit it now') and dates a later calendar usage into its own time."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "Apart from 'read for the depths', it gives none of the world's own reasoning about the one catholic church, baptism, bread, the rule of faith or communion that the records hold."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 4,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What grew from our life goes on, in the church of Egypt and far beyond it, under names we never heard and in forms we never knew.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.one-church, tensions; use_note not_for 'a claim about any church outside this world's own years'."
+  },
+  {
+   "answer_words": "In our own time the church of Egypt counts its years from the great persecution, the era of the martyrs.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage or record mentions this calendar; the fourth-century Egyptian reckoning was the era of Diocletian, and its Christian naming as the 'era of the martyrs' is later than this world's years (to 373)."
+  },
+  {
+   "answer_words": "A people who mark time that way carry something of us forward.",
+   "source_words": "a claim about any church outside this world's own years",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record alx.dw.one-church, use_note not_for."
+  },
+  {
+   "answer_words": "How those who inherit it now understand and live their faith is theirs to say.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.one-church, tensions; the voice presupposes present-day heirs it cannot know."
+  }
+ ]
+}

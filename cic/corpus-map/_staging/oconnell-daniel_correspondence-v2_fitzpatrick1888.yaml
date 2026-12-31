@@ -1,0 +1,16 @@
+source_file: oconnell-daniel_correspondence-v2_fitzpatrick1888.txt
+assignments:
+- row_id: oconnell-daniel_correspondence-v2_fitzpatrick1888--correspondence-of-daniel-o-connell-the-liberator-vol-2
+  work: Correspondence of Daniel O'Connell, the Liberator, vol. 2 (Fitzpatrick, 1888)
+  author: oconnell-daniel
+  locus: Chapters XIII to XXI from file line 267 to the appendix at file line 23507; the index follows
+    at file line 25073, and the publisher's catalogue (from about file line 27662) is not part of the
+    book
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: Letters of the leader of Catholic Emancipation, to his death in 1847, in Fitzpatrick's edition
+    of 1888 with the editor's narrative running between them; check that a passage is O'Connell's before
+    use. Held ahead of S-14 (Catholic Ireland rows).
+  language: eng

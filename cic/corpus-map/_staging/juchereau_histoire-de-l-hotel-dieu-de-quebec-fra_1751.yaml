@@ -1,0 +1,11 @@
+source_file: juchereau_histoire-de-l-hotel-dieu-de-quebec-fra_1751.txt
+assignments:
+- row_id: juchereau_histoire-de-l-hotel-dieu-de-quebec-fra_1751--histoire-hotel-dieu
+  work: 'Histoire de l''Hôtel-Dieu de Québec (1751)'
+  author: juchereau
+  locus: 'the history from the avant-propos, file line 137'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: 'The Hôtel-Dieu nuns'' history of their house, printed at Montauban in 1751; the title page gives no author, the host record names Juchereau de Saint-Ignace. OCR fair.'

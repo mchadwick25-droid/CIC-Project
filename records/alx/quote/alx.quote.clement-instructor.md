@@ -1,0 +1,66 @@
+---
+id: alx.quote.clement-instructor
+world_id: alexandria-catechetical
+record_type: quote
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F4-I
+- F4-P
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: illustrative
+  formation_confidence: Documented
+  divergence_note: null
+sources:
+- source_id: alx.source.clement-paidagogos
+  locus: "I.2 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml, lines 18785-18786)"
+  license: public-domain
+text: Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.
+modern_rendering: >-
+  So our Instructor, the Word, cures the passions of the soul that go
+  against nature. He does this by urging us on.
+speaker_or_author: alx.figure.clement
+license: verbatim
+modern_lens_note: >
+  Real risk: 'passions of the soul' uses the ancient technical sense
+  (disordered appetites/desires needing government) rather than the modern
+  sense of 'passion' as enthusiasm or a positive trait - the two senses point
+  in nearly opposite directions.
+retrieval:
+  tier: 2
+  retrieve_when:
+  - "participant asks how a person was formed or changed by this way of life"
+  - "participant asks what they did about anger, appetite, and unruly feeling"
+use_note:
+  means: "Clement, in Paedagogus I.2, describes the Word as Instructor who cures the soul's passions that go against nature by means of exhortation."
+  not_for:
+    - "passion as enthusiasm, when Clement means disordered appetites"
+    - "a description of a practiced therapeutic or disciplinary routine in the community"
+    - "Clement's picture generalized as the teaching of all Alexandrian Christians"
+  years: {from: 180, to: 215}
+  status: provisional
+reading_card:
+  setting: Clement, in the Instructor, a book his editor says is addressed to converts from heathenism.
+  source_says: Sin goes against reason, so the Word took charge of us. Doctors heal bodies; the Word alone
+    heals soul and body.
+  historians_conclude:
+    text: "Clement's editor says the Instructor is addressed to converts from heathenism, as a guide to Christian life. Clement says its aim is 'to improve the soul, not to teach'."
+    confidence: Documented
+  contributes: It shows formation as healing by persuasion, not force.
+  whose_view: Clement's picture. Ordinary believers appear only as the taught, never as authors.
+  open: "How far it shaped believers who did not read, the book does not say."
+  reads_differently_today: '''Passions of the soul'' means disordered appetites that need governing. It
+    does not mean enthusiasm, almost the opposite.'
+  sources:
+    setting: alx.source.clement-paidagogos; Build/worlds/alx/Doc_02_Source_Ecology.md §2 Stream 2 (Paedagogus
+      explicitly catechetical)
+    source_says: alx.source.clement-paidagogos, Paedagogus I.2, anf02 lines 18768-18795
+    historians_conclude: "anf02 editor's introduction to the Instructor (lines 14907-14912); Paedagogus I.1 (lines 18691-18693)"
+    contributes: alx.gravity.divine-pedagogy; alx.term.paideia
+    whose_view: Build/worlds/alx/Doc_02_Source_Ecology.md §3.2
+    open: alx.contested.ecology-wide-primacy
+    reads_differently_today: alx.quote.clement-instructor, modern_lens_note
+---

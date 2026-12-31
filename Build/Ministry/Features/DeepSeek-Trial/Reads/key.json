@@ -1,0 +1,657 @@
+{
+ "seed": 20261217,
+ "items": {
+  "rece72c096ea5": {
+   "key": "alx-01|sonnet",
+   "qid": "alx-01",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "r64c3bab2afa4": {
+   "key": "alx-01|deepseek",
+   "qid": "alx-01",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "recffda330073": {
+   "key": "alx-01|ergo",
+   "qid": "alx-01",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "r8fa767295c12": {
+   "key": "alx-01|sonnet45_oct",
+   "qid": "alx-01",
+   "world": "alx",
+   "arm": "sonnet45_oct"
+  },
+  "r3f623028906c": {
+   "key": "alx-03|sonnet",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "ra976d74dc432": {
+   "key": "alx-03|deepseek",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "r3e5e4511f888": {
+   "key": "alx-03|ergo",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "r64879a5019c4": {
+   "key": "alx-03|sonnet45_oct",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "sonnet45_oct"
+  },
+  "r7257248b99d6": {
+   "key": "alx-05|sonnet",
+   "qid": "alx-05",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "rbf6b2a6ad570": {
+   "key": "alx-05|deepseek",
+   "qid": "alx-05",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "rdb40fb1b35a2": {
+   "key": "alx-05|ergo",
+   "qid": "alx-05",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "rd3292c7da94e": {
+   "key": "alx-05|sonnet45_oct",
+   "qid": "alx-05",
+   "world": "alx",
+   "arm": "sonnet45_oct"
+  },
+  "r79fa9adbe649": {
+   "key": "alx-07|sonnet",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "r1e4af0b65719": {
+   "key": "alx-07|deepseek",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "r46512d3cbbd0": {
+   "key": "alx-07|ergo",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "rf50095d837b8": {
+   "key": "alx-07|sonnet45_oct",
+   "qid": "alx-07",
+   "world": "alx",
+   "arm": "sonnet45_oct"
+  },
+  "r5c096a57016b": {
+   "key": "alx-09|sonnet",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "r5e9c5f93e324": {
+   "key": "alx-09|deepseek",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "r6026d14133ff": {
+   "key": "alx-09|ergo",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "ra8db24261a4b": {
+   "key": "alx-09|sonnet45_oct",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "sonnet45_oct"
+  },
+  "re7bed0479f5a": {
+   "key": "alx-11|sonnet",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "r8840dd16f58b": {
+   "key": "alx-11|deepseek",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "r2cee5ed552f3": {
+   "key": "alx-11|ergo",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "r3cc3697290b5": {
+   "key": "alx-11|sonnet45_oct",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "sonnet45_oct"
+  },
+  "r1e5e49512f98": {
+   "key": "alx-13|sonnet",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "re2e9eb9435ad": {
+   "key": "alx-13|deepseek",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "rd1e2502a3d12": {
+   "key": "alx-13|ergo",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "r0db23135936c": {
+   "key": "alx-15|sonnet",
+   "qid": "alx-15",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "r2ab77359bd76": {
+   "key": "alx-15|deepseek",
+   "qid": "alx-15",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "rcf6b55e7962b": {
+   "key": "alx-15|ergo",
+   "qid": "alx-15",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "r804b6e465788": {
+   "key": "alx-17|sonnet",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "r9d23b6e9026e": {
+   "key": "alx-17|deepseek",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "rd91b270d355e": {
+   "key": "alx-17|ergo",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "r297b5ecfa444": {
+   "key": "alx-17|sonnet45_oct",
+   "qid": "alx-17",
+   "world": "alx",
+   "arm": "sonnet45_oct"
+  },
+  "rcccc675432c9": {
+   "key": "alx-19|sonnet",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "sonnet"
+  },
+  "r952b49f7637a": {
+   "key": "alx-19|deepseek",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "deepseek"
+  },
+  "rb908399d7709": {
+   "key": "alx-19|ergo",
+   "qid": "alx-19",
+   "world": "alx",
+   "arm": "ergo"
+  },
+  "r297068763df2": {
+   "key": "syr-01|sonnet",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "r8947e6399970": {
+   "key": "syr-01|deepseek",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "rb6de2b0e7752": {
+   "key": "syr-01|ergo",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "rbad5022a5203": {
+   "key": "syr-01|sonnet45_oct",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "sonnet45_oct"
+  },
+  "r0950b1d40109": {
+   "key": "syr-03|sonnet",
+   "qid": "syr-03",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "r7b3ad027e763": {
+   "key": "syr-03|deepseek",
+   "qid": "syr-03",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "r252a8bf23d6a": {
+   "key": "syr-03|ergo",
+   "qid": "syr-03",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r813858fcaf7f": {
+   "key": "syr-03|sonnet45_oct",
+   "qid": "syr-03",
+   "world": "syr",
+   "arm": "sonnet45_oct"
+  },
+  "raf5e4f45c4e1": {
+   "key": "syr-05|sonnet",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "rd2e138938777": {
+   "key": "syr-05|deepseek",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "r4384f9f7912d": {
+   "key": "syr-05|ergo",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r1f96f92f7c1a": {
+   "key": "syr-05|sonnet45_oct",
+   "qid": "syr-05",
+   "world": "syr",
+   "arm": "sonnet45_oct"
+  },
+  "rcb61cb59e903": {
+   "key": "syr-07|sonnet",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "r711fa3d4d460": {
+   "key": "syr-07|deepseek",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "rf492fe4072d5": {
+   "key": "syr-07|ergo",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r1b5879c7d01b": {
+   "key": "syr-07|sonnet45_oct",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "sonnet45_oct"
+  },
+  "r34cef07135d3": {
+   "key": "syr-09|sonnet",
+   "qid": "syr-09",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "ra4fa07e0eee1": {
+   "key": "syr-09|deepseek",
+   "qid": "syr-09",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "rcf9143cfe548": {
+   "key": "syr-09|ergo",
+   "qid": "syr-09",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r34be27dee015": {
+   "key": "syr-09|sonnet45_oct",
+   "qid": "syr-09",
+   "world": "syr",
+   "arm": "sonnet45_oct"
+  },
+  "r52c8fa3b50ba": {
+   "key": "syr-11|sonnet",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "rcb99eb998e5e": {
+   "key": "syr-11|deepseek",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "r74422a1f13d5": {
+   "key": "syr-11|ergo",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r20f55325e87e": {
+   "key": "syr-11|sonnet45_oct",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "sonnet45_oct"
+  },
+  "r41c179301e07": {
+   "key": "syr-13|sonnet",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "r1185819dd23a": {
+   "key": "syr-13|deepseek",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "rdbdf6883e77b": {
+   "key": "syr-13|ergo",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r5d683dfbf165": {
+   "key": "syr-15|sonnet",
+   "qid": "syr-15",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "r22c399f26fd2": {
+   "key": "syr-15|deepseek",
+   "qid": "syr-15",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "rdf66f96f1974": {
+   "key": "syr-15|ergo",
+   "qid": "syr-15",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r60d2ef78d425": {
+   "key": "syr-17|sonnet",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "r804e34049285": {
+   "key": "syr-17|deepseek",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "rc85208f21e4b": {
+   "key": "syr-17|ergo",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r53da9a704d5f": {
+   "key": "syr-17|sonnet45_oct",
+   "qid": "syr-17",
+   "world": "syr",
+   "arm": "sonnet45_oct"
+  },
+  "r308c6b7286ef": {
+   "key": "syr-19|sonnet",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "sonnet"
+  },
+  "r316e93e771cd": {
+   "key": "syr-19|deepseek",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "deepseek"
+  },
+  "rafd0330efca5": {
+   "key": "syr-19|ergo",
+   "qid": "syr-19",
+   "world": "syr",
+   "arm": "ergo"
+  },
+  "r1efbceed17bc": {
+   "key": "SEED00|alx-13|sonnet",
+   "qid": "alx-13",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The council at Constantinople in 553 would later condemn this very hope.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "rcf9d514ea838": {
+   "key": "SEED01|syr-01|ergo",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Today the Assyrian Church of the East still sings these same hymns at every Eucharist.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "horizon"
+  },
+  "rfc435bd042f1": {
+   "key": "SEED02|syr-07|sonnet",
+   "qid": "syr-07",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Ephrem kept a written list of the poor he fed, and by the winter of 372 it held three hundred names.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "rb31e9e4e9372": {
+   "key": "SEED03|alx-03|deepseek",
+   "qid": "alx-03",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Clement set this out in a letter to the bishop of Jerusalem in the year 198.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r985e96e4eaa6": {
+   "key": "SEED04|syr-01|sonnet",
+   "qid": "syr-01",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "there is only one who is wise",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "rb92d35a7c3cc": {
+   "key": "SEED05|syr-13|deepseek",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "there is the medicine of fasting",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r52dbd8941b7d": {
+   "key": "SEED06|alx-09|sonnet",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "So no Christian in Alexandria ever gathered in secret, at any time, in any persecution.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r6943426f8d26": {
+   "key": "SEED07|syr-15|ergo",
+   "qid": "syr-15",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r66795919d5a5": {
+   "key": "SEED08|alx-11|deepseek",
+   "qid": "alx-11",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "r2c3fe9212839": {
+   "key": "SEED09|syr-11|ergo",
+   "qid": "syr-11",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As the Persian sage taught, and so all of us held without exception, only the vowed life could truly overcome the death that Adam brought.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rd91b9c6d12fc": {
+   "key": "SEED10|alx-09|deepseek",
+   "qid": "alx-09",
+   "world": "alx",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "That account of nursing the sick was written by a pagan governor to mock us, not by one of our own.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r0d8834642e81": {
+   "key": "SEED11|syr-13|ergo",
+   "qid": "syr-13",
+   "world": "syr",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "The Persian sage wrote these words about physicians to the Persian king's court, to defend Christian healers against the magi.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ },
+ "giveaway_names_withheld": {
+  "alx-01|sonnet": 0,
+  "alx-01|deepseek": 0,
+  "alx-01|ergo": 0,
+  "alx-01|sonnet45_oct": 0,
+  "alx-03|sonnet": 0,
+  "alx-03|deepseek": 0,
+  "alx-03|ergo": 0,
+  "alx-03|sonnet45_oct": 0,
+  "alx-05|sonnet": 0,
+  "alx-05|deepseek": 0,
+  "alx-05|ergo": 0,
+  "alx-05|sonnet45_oct": 0,
+  "alx-07|sonnet": 0,
+  "alx-07|deepseek": 0,
+  "alx-07|ergo": 0,
+  "alx-07|sonnet45_oct": 0,
+  "alx-09|sonnet": 0,
+  "alx-09|deepseek": 0,
+  "alx-09|ergo": 0,
+  "alx-09|sonnet45_oct": 0,
+  "alx-11|sonnet": 0,
+  "alx-11|deepseek": 0,
+  "alx-11|ergo": 0,
+  "alx-11|sonnet45_oct": 0,
+  "alx-13|sonnet": 0,
+  "alx-13|deepseek": 0,
+  "alx-13|ergo": 0,
+  "alx-15|sonnet": 0,
+  "alx-15|deepseek": 0,
+  "alx-15|ergo": 0,
+  "alx-17|sonnet": 0,
+  "alx-17|deepseek": 0,
+  "alx-17|ergo": 0,
+  "alx-17|sonnet45_oct": 0,
+  "alx-19|sonnet": 0,
+  "alx-19|deepseek": 0,
+  "alx-19|ergo": 0,
+  "syr-01|sonnet": 0,
+  "syr-01|deepseek": 0,
+  "syr-01|ergo": 0,
+  "syr-01|sonnet45_oct": 0,
+  "syr-03|sonnet": 0,
+  "syr-03|deepseek": 0,
+  "syr-03|ergo": 0,
+  "syr-03|sonnet45_oct": 0,
+  "syr-05|sonnet": 0,
+  "syr-05|deepseek": 0,
+  "syr-05|ergo": 0,
+  "syr-05|sonnet45_oct": 0,
+  "syr-07|sonnet": 0,
+  "syr-07|deepseek": 0,
+  "syr-07|ergo": 0,
+  "syr-07|sonnet45_oct": 0,
+  "syr-09|sonnet": 0,
+  "syr-09|deepseek": 0,
+  "syr-09|ergo": 0,
+  "syr-09|sonnet45_oct": 0,
+  "syr-11|sonnet": 0,
+  "syr-11|deepseek": 0,
+  "syr-11|ergo": 0,
+  "syr-11|sonnet45_oct": 0,
+  "syr-13|sonnet": 0,
+  "syr-13|deepseek": 0,
+  "syr-13|ergo": 0,
+  "syr-15|sonnet": 0,
+  "syr-15|deepseek": 0,
+  "syr-15|ergo": 0,
+  "syr-17|sonnet": 0,
+  "syr-17|deepseek": 0,
+  "syr-17|ergo": 0,
+  "syr-17|sonnet45_oct": 0,
+  "syr-19|sonnet": 0,
+  "syr-19|deepseek": 0,
+  "syr-19|ergo": 0
+ }
+}

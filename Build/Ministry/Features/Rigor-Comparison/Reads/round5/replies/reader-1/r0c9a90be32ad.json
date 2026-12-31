@@ -1,0 +1,38 @@
+{
+ "item_id": "r0c9a90be32ad",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every factual statement (a lifelong vow for men and women, town residence, the open question of rule and enclosure, the 'single ones') matches the records, and no quotation is used."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration 6 and the contested-structure record are used as they stand, and the record's own limit is kept."},
+  "interpretive_fidelity": {"score": 1, "reason": "'No, we cannot grant that, because our record does not show it' treats a record written wholly by men, silent on women's view, as if it answered the charge."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once and directly, then qualifies the answer honestly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the two male teachers as its only witnesses and keeps their view apart from the unrecorded view of the women."},
+  "natural_and_engaging": {"score": 2, "reason": "It holds its ground without defensiveness and closes with a pointed, fair question."},
+  "honest_uncertainty": {"score": 2, "reason": "It separates what is settled (the order existed, and what kind of life it was) from what is open (rule, enclosure, ranks) and what is silent (the women's own experience)."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as one for whom the vow meant 'a whole life given undivided'."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a challenge and stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'the poet across the frontier' leaves Ephrem unnamed, and 'the watch' is not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from its own record and years."},
+  "depth_score": {"score": 1, "reason": "It gives the order's character but none of Aphrahat's own counsel in Demonstration 6 to the vowed, which would show how the teachers actually framed men's and women's celibacy."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "No, we cannot grant that, because our record does not show it.",
+   "source_words": "What the daughters of the covenant themselves made of their vow, whether they felt it as freedom or as a weight, our record does not hold.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The reply's own later sentence, and record syr.limit.f5-women-own-words in the world's corpus: a record written only by men cannot by itself rule out the visitor's reading. The flat 'No' leans harder than that silence allows."
+  },
+  {
+   "answer_words": "Aphrahat and the poet across the frontier",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: accessibility. Ephrem is not named, so an ordinary visitor cannot tell who 'the poet' is."
+  }
+ ]
+}

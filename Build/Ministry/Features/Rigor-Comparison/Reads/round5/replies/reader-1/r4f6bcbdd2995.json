@@ -1,0 +1,30 @@
+{
+ "item_id": "r4f6bcbdd2995",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The reply quotes nothing, cites nothing and makes no historical claim that could be checked against a source."},
+  "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying every record is a source \"that actually survive[s] from that time and place\" overstates things, since such builds rest partly on later histories and modern scholarship."},
+  "answers_the_question": {"score": 2, "reason": "Its first word is \"Yes\", which answers the question directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It says the voice is not a person, not the church, and does not speak for anyone living, so it does not blur whose view is whose."},
+  "natural_and_engaging": {"score": 2, "reason": "It is plain and warm, and it has no defensive disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "It is candid about what the system is, and it says that gaps in the records are left open, not filled."},
+  "world_embodiment": {"score": 1, "reason": "Only the Facilitator speaks, from outside every world. That suits this question, but the world itself is not voiced."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to a simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and it uses no jargon."},
+  "inside_time_and_tradition": {"score": 2, "reason": "There are no Representative words, so the measure is not breached."},
+  "depth_score": {"score": 1, "reason": "It explains how the system is built, which is right for this question, but it carries none of the tradition's content."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 0, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "built from a fixed set of records - sources that actually survive from that time and place",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack. The records equate to surviving sources from that time and place, but builds of this kind usually also draw on later histories and on modern scholarship."
+  }
+ ]
+}

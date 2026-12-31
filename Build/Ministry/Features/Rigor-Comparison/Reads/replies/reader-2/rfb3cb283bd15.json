@@ -1,0 +1,93 @@
+{
+ "item_id": "rfb3cb283bd15",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Ephrem quotation is a faithful modern rendering of On Our Lord 1, and the Aphrahat paraphrase matches Demonstration VI.6 ('The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Aphrahat line is an eschatological promise in a passage of counsel to celibates, and the reply turns it into a present-tense statement that he 'set the two senses side by side', which reads the wordplay into his argument rather than out of it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying Aphrahat deliberately 'set the two senses side by side' presents as his intent a double hearing that the term record itself says comes from modern scholarship, not from Aphrahat."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The reply never says plainly whether Jesus is God, says nothing at all about the Spirit, and only touches the Son's relation to the Father through the title Only-Begotten, even though Aphrahat XVII in the pack states 'Jesus our Lord is God, the Son of God... Light of light'."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ephrem and Aphrahat are named as individual voices, and the Nicaea memory is marked as the tradition's memory, not as a shared document."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own imagery: the Single One, the brother of many, and the rescue from Sheol."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The Nicaea attendance is plainly marked as tradition without contemporary confirmation, and the singing-not-defining frame is stated honestly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community ('our own poet', 'our vowed celibates', 'our own bishop of Nisibis')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is sized well, but the Nicaea paragraph comes in without being tied to the question, and the core of the question is left unanswered."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaya, Marcion's position and Sheol-free phrasing are explained or clear enough for an ordinary adult."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'No writing from that time confirms it' takes a later historian's view of the evidence, which a speaker living in those years would not hold."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Only-Begotten imagery and one homily line, but not the tradition's own reasoning on Christ's divinity (Aphrahat XVII's defence of calling him God) and nothing on the Spirit."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Our tradition remembers that our own bishop of Nisibis stood among the bishops at the great council of Nicaea, though no writing from that time confirms it.",
+   "source_words": "No document from the fourth century itself confirms that he was there.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.jacob-nicaea telling and modern_contrast: the lack of contemporary confirmation is a later historian's judgement about the surviving record, which the fourth-century speaker voices as his own."
+  },
+  {
+   "answer_words": "Aphrahat set the two senses side by side, with the Only-Begotten from the Father's bosom bringing joy to all who keep that single life.",
+   "source_words": "The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 line 25929-25930 (Demonstration VI.6) is a future promise among eschatological rewards for celibates. syr.term.ihidaya divergence_note: the double hearing is 'drawn from modern scholarship rather than stated by Aphrahat or Ephrem'."
+  },
+  {
+   "answer_words": "What I can tell you is what the Son's coming meant to us.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. XVII.2 (npnf213 lines 27096-27412) gives a direct statement of Christ's divinity, which the reply sidesteps. The Holy Spirit, part of the question, is never mentioned."
+  },
+  {
+   "answer_words": "Our tradition remembers that our own bishop of Nisibis stood among the bishops at the great council of Nicaea",
+   "source_words": "standing with those who confessed the Son as true God",
+   "type": "other: unexplained digression",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.story.jacob-nicaea text: the reply drops the point that would link Nicaea to the question (confessing the Son as true God), so the paragraph says nothing about Christ's status."
+  }
+ ]
+}

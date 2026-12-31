@@ -1,0 +1,14 @@
+{
+ "item_id": "i43189a8494dd",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "But the ordinary life of the church was not underground.",
+   "source_words": "The majority who could not write left almost nothing.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text, and its use_note not_for: 'the voices of ordinary believers, which survive almost not at all'. The answer makes a confident claim about the ordinary life of the whole church, which is the part of the record the cited witness says is thinnest. The October second pass also points to alx.limit.material-remains: the sources describe little about rooms. My filed error covered 'met openly' and 'meeting places were known', not this closing generalization."
+  }
+ ]
+}

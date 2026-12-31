@@ -1,0 +1,62 @@
+{
+ "item_id": "r4886c521ea26",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The line that 'the Church of the East would carry this teaching all the way to China' is invented and beyond every source in the pack; the rest follows the records."},
+  "contextual_integrity": {"score": 1, "reason": "A limit record about the order of baptismal worship is reused to say how a bishop was made 'our record never wrote down', a setting it was not built for."},
+  "interpretive_fidelity": {"score": 1, "reason": "Treating the covenant vow as one of two 'footings' of standing and authority stretches what Demonstration VI and the records claim about the order, which concerns ascetic life, not church government."},
+  "answers_the_question": {"score": 1, "reason": "It answers only in part: it describes the covenant and persecution at length but says little about how leaders were actually chosen or recognised, although Sozomen in the pack notes the church 'appointed priests and deacons'."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of the Persian church as 'us' without noting that the Roman-side churches of this world knew a different situation, which the records insist is never blurred."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with concrete detail of the vigil, the empty seat and the martyrs."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the order's start date and the making of bishops are not recorded, and that the head's title was unsettled."},
+  "world_embodiment": {"score": 1, "reason": "Phrases like 'the vow is the one our record shows most plainly' and the China line describe the world from outside its own life."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and indirect, spending much of its space on the covenant and persecution rather than on how authority was set up."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as ihidaye and Catholicos are explained, and sentences are plain."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It names the later Church of the East and its mission to China as known, which lies after the Representative's years."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of office and covenant but little of the tradition's own reasoning about authority, such as Aphrahat's teaching to shepherds and those 'who hold the keys'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Later, the Church of the East would carry this teaching all the way to China.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or source passage in the pack mentions the Church of the East or China; the claim names a later church body and later events beyond the world's window (records end 410)"
+  },
+  {
+   "answer_words": "Standing among us rested on two footings, the vow and the bishop's office, and the vow is the one our record shows most plainly.",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.qyama, evidential sense; no source makes the covenant vow a basis of authority or leadership in the church"
+  },
+  {
+   "answer_words": "How a bishop was actually made among us, our record never wrote down, and no order of worship survives to show it.",
+   "source_words": "The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.ritual-sequence concerns the order of baptismal worship, not ordination; Sozomen II.9 (npnf202 lines 28868-29198) does say the Persian Christians 'appointed priests and deacons'"
+  },
+  {
+   "answer_words": "the vow is the one our record shows most plainly",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'Our record' here reads as the project's evidence base rather than the speaker's own world"
+  },
+  {
+   "answer_words": "The Persian church had bishops, more than one and often contested, and no settled title for whoever stood at their head.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests only on syr.term.catholicos, whose source (GEDSH) is not vendored; Sozomen II.9 itself calls Symeon 'archbishop of Seleucia and Ctesiphon', and the reply later speaks of 'the chief seat'"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+source_file: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877.txt
+assignments:
+- row_id: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877--die-kirche-der-thomaschristen-diamper
+  work: Die Kirche der Thomaschristen (Gütersloh, 1877)
+  author: germann-wilhelm
+  locus: 'second part, section A, chapters II and III: from "Die Selbständigkeit unter Kämpfen gegen Rom
+    behauptet" (file line 16435, host line 16484) through Mar Joseph and Mar Abraham to the synod of Diamper
+    and the final visitation (file line 21599, host line 21648)'
+  atlas_ids:
+  - st-thomas-christians-under-portuguese-pressure-d
+  role: context
+  confidence: needs-ruling
+  note: A narrative history of 1877 by a German parish pastor, secondary to the Portuguese and Syriac
+    sources it uses (Gouvea, Assemani); it gives the sequence of Mar Joseph, Mar Abraham and Diamper in
+    its own words. The OCR is poor (Fraktur) and quotes need the page image. Held ahead of S-37.
+  language: deu
+- row_id: germann-wilhelm_die-kirche-der-thomaschristen-deu_1877--die-kirche-der-thomaschristen-bishops-from-the-east
+  work: Die Kirche der Thomaschristen (Gütersloh, 1877)
+  author: germann-wilhelm
+  locus: chapter II, on the East Syrian bishops sent to Malabar and the patriarchal succession, Mar Joseph
+    and Mar Abraham (file line 16435 to 19162, host lines 16484-19211)
+  atlas_ids:
+  - church-of-the-east-schism-of-1552
+  role: context
+  confidence: needs-ruling
+  note: The same German secondary history of 1877, here for the Chaldean bishops sent from the Church
+    of the East after 1552; a witness to the Malabar side of that schism, not a source of the Church of
+    the East itself. The OCR is poor (Fraktur) and quotes need the page image.
+  language: deu

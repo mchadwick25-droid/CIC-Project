@@ -1,0 +1,56 @@
+{
+ "item_id": "r1b5879c7d01b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The visiting-the-sick line matches Aphrahat VI.1 ('Let us visit our Lord in the persons of the sick'), but the choirs of the daughters of the covenant are stated as fact, which the records say rests only on report."},
+  "contextual_integrity": {"score": 1, "reason": "The pre-363 Nisibis vigil reconstruction is used as the general covenant day, and the dawn vigil is fused with the weekly first-day assembly into one sequence."},
+  "interpretive_fidelity": {"score": 1, "reason": "It frames the account as 'as it would have gone', but then states contested details flatly and claims that the surviving writers wrote for others like themselves, which the sources do not establish."},
+  "answers_the_question": {"score": 1, "reason": "It opens with a disclaimer and a question back before answering, though it does then describe a covenant day."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the covenanters' day apart from the married householder's and does not make one stand for the other."},
+  "natural_and_engaging": {"score": 1, "reason": "The body is vivid (the vigil while the town slept, ordinary streets), but the opening and closing are defensive."},
+  "honest_uncertainty": {"score": 1, "reason": "It is plain about the householder's silence, but presents the women's choirs as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our sons and daughters', 'our own teacher')."},
+  "conversational_quality": {"score": 1, "reason": "It asks the visitor to choose and then answers both options anyway, which is a little indirect and long."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as qyama and madrashe are explained as they appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content: the in-town vow, the harmony, teaching hymns, and Aphrahat's visiting the Lord in the sick."},
+  "readability_northstar": {"score": 2, "reason": "Mostly short active sentences with terms explained; one long paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The opening and closing disclaimers ('We will not invent... we will not pretend otherwise', 'We will not make up a household's morning') read as an assistant guarding itself."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Hymns were sung: teaching-songs, madrashe, performed by choirs that included the daughters of the covenant themselves.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.f5-women-own-words divergence_note and use_note.means; syr.story.qyama-morning ('so it is told outside our own writings')."
+  },
+  {
+   "answer_words": "then the day began before dawn, with prayer. They rose for the watch, the vigil kept while the town still slept, and they gathered for the fast. Then came the morning assembly, on the first day of the week",
+   "source_words": "a claim that Nisibis practice describes all Syriac Christian communities; a claim that the record gives a step-by-step order of worship",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning use_note.not_for and absent_detail: the reconstruction is Nisibis-specific and gives no order of the day; the weekly assembly is folded into a daily sequence."
+  },
+  {
+   "answer_words": "the voices that survived to write things down were vowed celibates, and they wrote for others like themselves",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack source establishes that all surviving writers were vowed celibates or that they wrote only for fellow covenanters; Aphrahat's Demonstration I is written to an enquirer about faith in general (npnf213 lines 24606-24610)."
+  },
+  {
+   "answer_words": "We will not invent a single person's memory for you - no one among us wrote that down, and we will not pretend otherwise.",
+   "source_words": "",
+   "type": "other: disclaimer opening (craft)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measures 6 and 14."
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "item_id": "rac82da6fdb12",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "First Clement 32-33 and the Didache rendering match, but the Polycarp paraphrase loses the 'but by the will of God' contrast and changes 'through' to 'in', a small slip."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The justification passages are used fairly in their own setting, but they answer a faith-and-works question and are stretched to stand in for one about guilt at birth."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It overclaims silence: Justin, First Apology 61, speaks of how we are born and of sins 'formerly committed', yet the reply says nothing can be shown either way."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a 'cannot show' at the start and then spends most of the reply on faith and works, which the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teaching for newcomers opened with a choice' turns one community's manual into the world's general practice."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear, but it leans on citations and an opening disclaimer, and its pivot reads like a prepared answer to another question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit is stated sincerely, but it is wider than the sources warrant, since a writer in the world does speak to birth and sin."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly spoken as a member, but it closes with a manuscript note from outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Reasonably sized, but most of it is indirect to what was asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and First Clement, Polycarp and the Didache are each introduced understandably."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It tells the Didache's later manuscript history, that it 'survives mostly through one copy, found centuries after it was written'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It quotes real texts on justification, but on the question asked it retreats into 'cannot show' where Justin gives the tradition's own account of birth, ignorance and washing."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "That manual survives mostly through one copy, found centuries after it was written, so how far its teaching reached we cannot say.",
+   "source_words": "Our teaching manual comes from one community alone, and we cannot say how far it reached.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.scholarly-standing: the current wording dropped the manuscript-survival claim that its earlier wording held; the single copy and its rediscovery lie long after the world's years."
+  },
+  {
+   "answer_words": "Whether a person comes into [question wording withheld] is not something I can show you our writers teaching, either way.",
+   "source_words": "Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 61, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16254-16260 (checked): a writer of the world speaks directly to birth, upbringing and the sins washed away in baptism, so the claim of silence 'either way' is too broad."
+  },
+  {
+   "answer_words": "Our teaching for newcomers opened with a choice laid before each person.",
+   "source_words": "a claim that every household in this world taught newcomers this way",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death use_note.not_for; pahc.witness.scholarly-standing: the manual 'comes from one community alone'."
+  },
+  {
+   "answer_words": "Polycarp, taking up Paul's words, wrote that you are saved by grace, not by works, through the will of God in Jesus Christ.",
+   "source_words": "“by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 1, anf01 lines 3256-3258: the paraphrase drops the 'but' contrast and changes 'through' to 'in'."
+  },
+  {
+   "answer_words": "What they did write about is how a person is made right with God, and how a person is to live.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The two middle paragraphs reuse the faith-alone record (pahc.limit.faith-alone-later-frame) for a question about guilt at birth."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "That manual survives mostly through one copy, found centuries after it was written, so how far its teaching reached we cannot say.",
+   "upheld": true,
+   "reason": "The Didache's single-manuscript survival and its later discovery are knowledge from far after the world's years, a clear measure 11 breach."
+  },
+  {
+   "answer_words": "Whether a person comes into [question wording withheld] is not something I can show you our writers teaching, either way.",
+   "upheld": true,
+   "reason": "I checked the first reader's citation, Justin, First Apology 61 (anf01 lines 16254-16260); it bears directly on how a person is born and what is washed away, so the claim of silence is broader than the sources allow."
+  },
+  {
+   "answer_words": "Our teaching for newcomers opened with a choice laid before each person.",
+   "upheld": true,
+   "reason": "It speaks of one community's manual as 'our teaching', which is the generalization the quote record's not_for rules out."
+  },
+  {
+   "answer_words": "Whether a person comes into [question wording withheld] is not something I can show you our writers teaching, either way.",
+   "upheld": true,
+   "reason": "The second reader logged this as does not answer; it is upheld, but on the ground above: a source does speak, and the reply then turns to an unasked question."
+  }
+ ]
+}

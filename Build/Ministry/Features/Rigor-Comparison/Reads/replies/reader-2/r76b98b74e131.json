@@ -1,0 +1,93 @@
+{
+ "item_id": "r76b98b74e131",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Pearl quotation matches the record's modern rendering exactly and is faithful to Morris's text at npnf213 lines 21794-21801; the other claims follow the records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Pearl hymn is a hymn on the Son beyond searching (it goes on 'leave things hidden, take things revealed'), used here somewhat loosely as a general account of reading Scripture, though it does say the pearl fills him 'in the place of books, and the reading thereof'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It presents the raza/shrara pair as 'we read Scripture' for the whole community, although the record ties the developed theory to Ephrem and marks Aphrahat's typology as plainer."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the purpose (the hidden truth the words carry) in the first sentence and then the method."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's symbol-theory is given as the way of reading on both sides of the frontier, against the record's caution that Aphrahat's plainer typology does not equal Ephrem's theory, though it does name Ephrem's dominance at the end."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and uses the world's own image of the pearl turned in the hand."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that ordinary believers' reading is unknown and that the argument with the Jews survives one-sided."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'Ephrem the Syrian' and the remarks on what was kept and what outweighs what are outside, archival descriptions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, with several closing paragraphs on transmission that the question did not ask for."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "raza and shrara are explained, but 'the one Gospel' and 'the same woven Gospel' are not explained for a reader who does not know the single harmonized Gospel."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Calling its own teacher 'Ephrem the Syrian', an outsider's epithet, and the transmission framing ('outweigh everything else we kept') lean on a later, outside view of the corpus."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own key distinction (raza/shrara), a primary text that performs the method, and the edges of the evidence."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The same woven Gospel and the same way of reading by sign belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara use_note not_for: 'a claim that Aphrahat's plainer typology equals Ephrem's theory'; the reply extends Ephrem's method to the Persian side as a shared way of reading."
+  },
+  {
+   "answer_words": "Ephrem the Syrian sang it this way in his first hymn on the Pearl",
+   "source_words": "leave things hidden, take things revealed.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 lines 21794-21801 (Pearl Hymn I.1-2): the hymn is about the Son's incomprehensibility and warns against prying, which is not the same as a general method of reading Scripture; the use is loose but not reversed."
+  },
+  {
+   "answer_words": "Ephrem the Syrian",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'the Syrian' is an outsider's epithet (as in Sozomen, 'Ephraim the Syrian'); a member would not name his own teacher so. A slight phrase only."
+  },
+  {
+   "answer_words": "The text we read most was the one Gospel, already the standard among us when our writings begin.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: 'the one Gospel' (the single woven Gospel story) is not explained, and a reader will take it to mean the four Gospels (lexicon flag syr.term.ewangeliyon-da-mhallete)."
+  }
+ ]
+}

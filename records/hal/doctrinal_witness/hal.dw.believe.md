@@ -1,0 +1,57 @@
+---
+id: hal.dw.believe
+world_id: hieronymian-ascetic-literary
+record_type: doctrinal_witness
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- C-P
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Widely Accepted
+  divergence_note: null
+sources:
+- source_id: hal.source.jerome-ep77
+  locus: secs. 2-6 (Fabiola received back)
+  license: public-domain
+- source_id: hal.source.jerome-ep22
+  locus: sec. 30 (the divided heart)
+  license: public-domain
+retrieval:
+  tier: 1
+  retrieve_when: []
+text: >-
+  To someone who wants to believe and cannot, we offer what we actually
+  had: people whose belief was divided, wounded, or publicly ruined, and
+  who were not turned away. Our own great scholar told a story against
+  himself, about a heart split between Christ and the books he loved
+  more. In his own dream he stood accused of belonging to Cicero, not
+  Christ. In that dream he swore off the old books. After it he read scripture
+  with more zeal than he had ever given them. And we remembered Fabiola.
+  Her marriage had failed. She had remarried against the church's
+  teaching while her first husband lived, and the censure was loud. She
+  came in sackcloth, and she was received. Then she sold her property
+  and gave it to the poor, and she carried the sick in from the streets.
+  We have no argument to give you. We have this: the door was opened to
+  the divided and the broken among us.
+positions:
+- divided and struggling hearts are inside our own story, not outside it
+- restoration after public failure was real and remembered with honor
+- belief was treated as something lived toward through practice, not only assented to
+tensions:
+- the same world could be harsh in exhortation - the letters that welcome the broken and
+  the letters that scald the lax are by the same hand
+- each story of a soul restored is told by our own side. We cannot give you the voice of
+  anyone who came and was not restored
+use_note:
+  means: "This witness holds that people of divided or broken faith, such as Jerome in his dream and the remarried Fabiola, were received rather than turned away."
+  not_for:
+    - "a claim that this world was gentle in exhortation; the same hand scalded the lax"
+    - "a claim that all who sought restoration received it; the stories we tell are told by our own side"
+    - "a claim that belief was not expected of those received"
+  years: {from: 384, to: 400}
+  status: provisional
+---

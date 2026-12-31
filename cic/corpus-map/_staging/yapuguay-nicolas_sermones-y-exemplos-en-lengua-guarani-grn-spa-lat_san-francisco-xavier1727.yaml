@@ -1,0 +1,17 @@
+source_file: yapuguay-nicolas_sermones-y-exemplos-en-lengua-guarani-grn-spa-lat_san-francisco-xavier1727.txt
+assignments:
+- row_id: yapuguay-nicolas_sermones-y-exemplos-en-lengua-guarani-grn-spa-lat_san-francisco-xavier1727--sermones-y-exemplos
+  work: Sermones y exemplos en lengua guaraní (San Francisco Xavier, 1727, the record's year)
+  author: yapuguay-nicolas
+  locus: the licences (host lines 46-88); the Christmas sermon (103); the sermon of San Francisco Xavier
+    (6067); the exempla for Lent (8326)
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: A book of Guaraní sermons printed at a reduction and attributed to a Guaraní author under Jesuit
+    direction, a primary source in its own language; the attribution to Yapuguay is the title page's and
+    the record notes that Restivo may have been the editor; the OCR is fair to poor and the Guaraní needs
+    the page image before it is quoted. Held ahead of S-28 (the Paraguay river missions to 1650) and the
+    Society of Jesus 1650-1814 world.
+  language: grn

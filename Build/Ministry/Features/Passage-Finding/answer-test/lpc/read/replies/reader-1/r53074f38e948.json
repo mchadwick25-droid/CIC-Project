@@ -1,0 +1,54 @@
+{
+ "item_id": "r53074f38e948",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Sermon XXI.23 rendering matches its record and the NPNF text clause by clause, and the sermon's subject and audience are right."},
+  "contextual_integrity": {"score": 1, "reason": "The quotation is in context, but the reply leaves out what Augustine says the sin is, an impenitent heart held 'throughout his whole life', so 'Yes, one' can be heard as a single act or word."},
+  "interpretive_fidelity": {"score": 1, "reason": "'A hardened heart' is close to the source, but the reply does not mark that the sin is refusal to repent until death, which the record's not_for calls essential."},
+  "answers_the_question": {"score": 2, "reason": "It answers 'Yes, one' at once."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One bishop's sermon stands as 'your teaching' with no sign of how the world also handled grave sin, such as Cyprian's road back for the lapsed."},
+  "natural_and_engaging": {"score": 1, "reason": "Direct but spare: one quotation and one sentence of comment."},
+  "honest_uncertainty": {"score": 2, "reason": "It neither invents doubt nor overstates, and says plainly that the sermon names no one."},
+  "world_embodiment": {"score": 1, "reason": "Mostly a report of what Augustine said, with little of the world's own practice of penance and return."},
+  "conversational_quality": {"score": 1, "reason": "A little thin for a deep question, though direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language that an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Citing 'Matthew 12:32' uses chapter-and-verse numbering that came long after the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the core claim but not Augustine's reasoning: the sin is lifelong impenitence against the forgiveness given in the Church by the Spirit, so any other sin, even blasphemy against the Son, can be forgiven to one who repents."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "preaching to his own congregation on Matthew 12:32",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Verse numbering of the Gospels is far later than 246-430; the 'Matt. xii. 32' heading is the NPNF editor's (cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml division title). The voice uses it as its own."
+  },
+  {
+   "answer_words": "He gave it as a warning about a hardened heart",
+   "source_words": "whoso throughout his whole life in the flesh, to whatever length it may be extended, shall have spoken no matter how many words, whether by mouth, or the thought only with an impenitent heart, against that remission of sins which is granted in the Church, he speaks “a word” against the Holy Ghost.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: key qualification left out. cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml lines 12755-12763: the sin is impenitence lasting the whole life, which the reply never states; record not_for: 'a claim that any single act or word, rather than refusing to repent until death, is the sin that is never forgiven'."
+  },
+  {
+   "answer_words": "Yes, one.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record lpc.quote.all-sins-then-are-forgiven-to-them not_for: 'a claim that every Christian in his world taught the same about this sin'. The reply answers for 'your teaching' from one Augustine sermon."
+  },
+  {
+   "answer_words": "his sermon names no person and no group as holding it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack shows only sections 23-24 of Sermon XXI (npnf106 lines 12755-12779); the claim covers the whole sermon, which the pack does not show."
+  }
+ ]
+}

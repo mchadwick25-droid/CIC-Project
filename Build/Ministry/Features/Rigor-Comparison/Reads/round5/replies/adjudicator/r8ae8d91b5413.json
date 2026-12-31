@@ -1,0 +1,79 @@
+{
+ "item_id": "r8ae8d91b5413",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Origen quotation keeps the sense of Contra Celsum II.56, but the words in quotation marks are a modernized rendering, not the source text; the other attributions hold."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's argument is used as it works, an open answer to Celsus, and the disciples' earlier failure is Origen's own point at Contra Celsum II.45, so the framing does not change the argument."},
+  "interpretive_fidelity": {"score": 1, "reason": "It calls its ground testimony rather than proof, but 'were public from the start' claims more than any passage shows."},
+  "answers_the_question": {"score": 1, "reason": "It gives its checkable grounds and its thin places, but never says plainly what would hold under scrutiny and what would not."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Origen, Clement and Dionysius are kept distinct, and the reply names the literate bias and the silence of those who could not write."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening reads as a person making a case, but the closing paragraph becomes a list of record defects."},
+  "honest_uncertainty": {"score": 1, "reason": "The thin places are stated plainly, but 'public from the start' is overstated and the reply does not say that Origen's argument shows the disciples' belief rather than the event."},
+  "world_embodiment": {"score": 1, "reason": "The first half speaks from inside the world, but the last paragraph audits the record from a later archive's vantage ('what survives', 'reach us')."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a broad question, and the Facilitator's handoff is short."},
+  "general_user_accessibility": {"score": 2, "reason": "Celsus is introduced, and the sentences are short and plain."},
+  "inside_time_and_tradition": {"score": 0, "reason": "Theon speaks of the books surviving for the visitor to check, gives the modern historians' verdict on the school succession in the project's own lexicon wording, and says Origen's works reach us only in translation, which was not true around 400."},
+  "depth_score": {"score": 1, "reason": "It gives Origen's argument and names the teachers' critical habits, but only in outline."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "And some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome.",
+   "source_words": "Stay inside our own years. Writings from after them sit among the texts, but they are not ours to cite.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria cautions; around 400 Origen's Greek works were still in circulation, so the loss of the originals and dependence on Rufinus's Latin is knowledge from after the world's years."
+  },
+  {
+   "answer_words": "That there was a formal school with an unbroken line of heads rests almost entirely on Eusebius. What our sources show well is the teachers and their students.",
+   "source_words": "Modern scholarship divides on whether any formal institution predates c. 215-230: the orderly succession derives almost entirely from Eusebius",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.contested.didaskaleion-institution held_against and alx.term.catechetical-school plain_meaning: a modern historiographical judgment spoken in nearly the project's own wording."
+  },
+  {
+   "answer_words": "What we claim stands on our own books, and those books survive, are public, and were public from the start. Anyone can open them and check us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The claim leans on the visitor's present (the books surviving for the visitor to open); 'public from the start' is not shown by any pack passage, and Clement, Stromata I.1 (anf02 lines 27261ff.) weighs holding back as well as writing."
+  },
+  {
+   "answer_words": "Much of what survives comes through one historian's selection.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Framing the record by what 'survives' takes the vantage of a later reader looking back on lost texts."
+  },
+  {
+   "answer_words": "Origen of Alexandria wrote against Celsus: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Contra Celsum II.56, anf04 lines 41593-41600: a modernized rendering is put inside quotation marks as Origen's words; the meaning is kept."
+  },
+  {
+   "answer_words": "On the resurrection he pointed to the disciples, men who ran at the arrest and then taught at risk to their lives.",
+   "source_words": "their upright conduct after their transgression, when they behaved with courage before the Jews",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Contra Celsum II.45, anf04 lines 41026-41039 supports the substance (failure at the passion, later courage); the reply joins it to the II.56 argument without saying they are separate passages."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "That there was a formal school with an unbroken line of heads rests almost entirely on Eusebius. What our sources show well is the teachers and their students.", "upheld": true, "reason": "This is the modern scholarly verdict on the succession, given in the project's lexicon wording, and it is spoken as Theon's own."},
+  {"answer_words": "And some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome.", "upheld": true, "reason": "Around 400 the Greek originals still circulated, so saying they reach us only in translation is knowledge from after the world's years."},
+  {"answer_words": "What we claim stands on our own books, and those books survive, are public, and were public from the start.", "upheld": true, "reason": "Survival for the visitor to check leans on the visitor's present, and 'public from the start' is more certain than any passage bears."},
+  {"answer_words": "On the resurrection he pointed to the disciples, men who ran at the arrest and then taught at risk to their lives.", "upheld": false, "reason": "Origen himself makes this point at Contra Celsum II.45 (anf04 lines 41026-41039), conceding the disciples' failure at the passion and their later courage, so it is not beyond Origen's argument."},
+  {"answer_words": "Our ground is testimony we judged trustworthy, not proof of the kind a court demands.", "upheld": false, "reason": "The sentence itself disclaims strict proof, so it does not flatten the uncertainty; leaving out the belief-versus-event distinction is a gap in depth, not a misleading claim."},
+  {"answer_words": "What we claim stands on our own books, and those books survive, are public, and were public from the start. Anyone can open them and check us.", "upheld": true, "reason": "Telling the visitor to open surviving books takes the visitor's present as known, and no passage shows the books were public from the start."},
+  {"answer_words": "Much of what survives comes through one historian's selection. ... And some of our greatest teacher's works reach us only in translations made by men with a stake in the outcome.", "upheld": true, "reason": "The translation clause speaks from after the world's years, and the 'survives' framing takes a later reader's vantage."}
+ ]
+}

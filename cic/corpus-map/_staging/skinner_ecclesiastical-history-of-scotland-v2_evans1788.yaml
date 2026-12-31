@@ -1,0 +1,18 @@
+source_file: skinner_ecclesiastical-history-of-scotland-v2_evans1788.txt
+assignments:
+- row_id: skinner_ecclesiastical-history-of-scotland-v2_evans1788--an-ecclesiastical-history-of-scotland-volume-ii-london-1788
+  work: An Ecclesiastical History of Scotland, volume II (London, 1788)
+  author: skinner
+  locus: from file line 31095 (Letter LX, host line 31129, whose contents summary names the application
+    of the Connecticut clergy and the consecration of Dr Seabury) and file lines 31382-31526 (host lines
+    31416-31560, the account of the application and the consecration at Aberdeen)
+  atlas_ids:
+  - restoration-georgian-church-of-england
+  role: context
+  confidence: needs-ruling
+  note: A history of the Scottish church of 1788 by a presbyter of the Episcopal Church in Scotland at
+    Longside (as the title page names him), whose volume II carries the consecration of Seabury at Aberdeen
+    in 1784; the OCR is fair to poor, so this is a second witness to the same event beside Beardsley and
+    Dowden. Mark ruled (S-30, a) that the consecration is told as a named line in the Scottish rows (S-02),
+    which do not exist yet. Held ahead of S-02 and S-30.
+  language: eng

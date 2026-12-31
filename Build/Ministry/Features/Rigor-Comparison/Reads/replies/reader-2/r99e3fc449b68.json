@@ -1,0 +1,77 @@
+{
+ "item_id": "r99e3fc449b68",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The one named fact, that Corinth removed elders who had served blamelessly and Rome wrote about it, matches 1 Clement 44 in the vendored text."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "1 Clement is used as what it is, a letter from one church to another over the Corinthian removals."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying Rome 'did not command' Corinth overreaches, since the letter issues direct imperatives such as 'submit yourselves to the presbyters'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that Nicaea is unknown to this world, which is the right answer for a world closing around 200."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks of how churches in this world relate through letters, without making one author speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete images of letters read aloud at the table."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly says it can make nothing of an unknown event, and invents nothing about it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from inside the world's practice of church writing to church."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct, and ends by inviting the visitor to say what was decided."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words and short sentences, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not claim any knowledge of Nicaea or anything after its own time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real example of how authority worked between churches, but only in outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Rome did not command them. Rome argued, long and patiently, as a sister writes to a sister.",
+   "source_words": "Ye therefore, who laid the foundation of this sedition, submit yourselves to the presbyters, and receive correction so as to repent, bending the knees of your hearts.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 2335-2337 (1 Clement 57): the letter argues at length but also gives direct commands, so 'did not command' understates its tone."
+  },
+  {
+   "answer_words": "Then each household weighs such a letter at its own table.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack describes how receiving churches weighed letters; the picture of each household deciding for itself is plausible but unsupported."
+  }
+ ]
+}

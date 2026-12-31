@@ -1,0 +1,101 @@
+{
+ "item_id": "r1ea0413679d1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No misquotation, but 'condemned by his own bishop' drops that what Demetrius condemned was Origen's irregular ordination, a detail the record specifically guards."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The bishop's fast-and-Pascha role comes from Athanasius's fourth-century Festal Letters and is presented as the office's standing shape, which the record warns against projecting backward."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'In this season the bishop's governance rightly comes first' is a verdict no source or record makes, and 'not on his gifts' sits awkwardly with Clement's 'enrolled in the presbyterate because righteous'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the two grounds of authority at once, but says nothing of how bishops were chosen or ordained or how disputes were actually decided (Demetrius, Dionysius at Arsinoe, Nicaea)."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The teacher-bishop tension is shown, but the reply resolves it in the bishop's favor where the record says the world never resolved which was its true face."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a member speaking with conviction and some feeling about the cost."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about not knowing the charges, but states 'rightly comes first' as settled where the tension stayed open."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the household, with its own sense of the wound of the Origen rupture."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Concise and direct for the question asked."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our most gifted reader' is never named as Origen, and 'Pascha' is used without explanation, so an ordinary visitor cannot follow the key example."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on knowledge after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the two-grounds distinction but none of the world's own texts or episodes in substance, such as Clement on presbyters or Dionysius's three days at Arsinoe."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Our most gifted reader was condemned by his own bishop",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.councils use_note not_for and locus for Eusebius HE VI.8 ('Demetrius... wrote of his deed as most foolish'); record alx.force.origen-demetrius-conflict: 'Demetrius condemned the irregular ordination.'"
+  },
+  {
+   "answer_words": "In this season the bishop's governance rightly comes first.",
+   "source_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.councils tensions; record alx.force.teacher-bishop-ongoing: 'Two things were true at once and could not be made one.'"
+  },
+  {
+   "answer_words": "His authority rests on what the office carries, not on his gifts.",
+   "source_words": "not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromata VI.13, anf02 lines 47836-47903; Clement ties church office to the holder's righteousness, so the flat statement does not hold for every voice in the world."
+  },
+  {
+   "answer_words": "and sets the year's fasts and Pascha",
+   "source_words": "projecting Athanasius's fourth-century episcopal role back onto Clement's time",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.episkopos use_note not_for; the Festal Letters source is listed as unresolved in the pack."
+  },
+  {
+   "answer_words": "The bishop's authority comes through his office, handed down from the apostles.",
+   "source_words": "The bishop held the office handed down.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.force.teacher-bishop-ongoing; no passage in the pack states apostolic origin of the Alexandrian bishop's office."
+  }
+ ]
+}

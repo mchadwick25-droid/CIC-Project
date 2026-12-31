@@ -1,0 +1,109 @@
+{
+ "item_id": "r0413456f3f8b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is wrong, but 'the emperor sent for Jesus' own family' recasts Hegesippus, where the grandsons 'were informed against' and Evocatus 'brought them before Domitian'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin 67 and Clement 42 are used in their own setting, but the Hegesippus notice, a late and partly legendary report, is offered as an unpolished memory that would hold up under scrutiny."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claims that the memories were ones 'no one polished' and that nothing can be said of the countryside go beyond the sources, and Justin 67 even speaks of those 'in the country'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator turns the question aside, and Chloe answers only indirectly, by listing where the witness is strong or thin rather than saying how much would hold."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's anti-docetic argument separate from the Roman material and does not make one author speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with phrases like 'the silence is often one man wide' and the calloused hands."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Real uncertainty about Ignatius and Melito is stated plainly, but a silence about the countryside is invented where Justin and Hegesippus do speak."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The first half speaks from inside the world, but the second half is an outside audit of evidence: hostile witnesses, uncertain attribution, a 'city record'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fair length for a broad question and stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; 'appearance' is glossed by context and the names are introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Chloe weighs evidence the way a later historian would: doubts about Melito's authorship (which arise only from seventh-century transmission), a tally of 'hostile outsiders' such as Tacitus and Pliny whom no member could have read, and the project's own phrasing ('essentially one writer')."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names real texts and the chain of handing on, but gives little of the tradition's own reasoning about why the received witness is trustworthy."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "A fragment under Melito's name argues much the same, but we cannot be sure it is his.",
+   "source_words": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206: the doubt about attribution comes from the fragment surviving only in a seventh-century compiler, which is knowledge from after the Representative's years; the record's earlier wording makes this explicit."
+  },
+  {
+   "answer_words": "The danger we lived under is better witnessed, by several hostile outsiders as well as Ignatius's own letters.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.state-pressure record: the 'outsiders' are Tacitus, Pliny, Suetonius and Lucian; a member could not have read Pliny's letter to Trajan or Tacitus's Annals. This is the historian's view of the sources, voiced as Chloe's."
+  },
+  {
+   "answer_words": "Our argument that the Lord's flesh was real, and not only an appearance, is developed by essentially one writer among us, Ignatius.",
+   "source_words": "Among the sources from inside this world, essentially one writer develops this: Ignatius.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.boundary-drawing record description: the Representative reuses the project's own source-audit wording, not a member's view."
+  },
+  {
+   "answer_words": "And our record is a city record: how faith was held in the countryside in our years, we cannot tell you.",
+   "source_words": "all who live in cities or in the country gather together to one place",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16490-16535) speaks directly of country members; the Hegesippus notice (anf08 line 71558), told in this same reply, is about two smallholders who 'supported themselves by their own labour' on land."
+  },
+  {
+   "answer_words": "Our writings also keep small, plain memories that no one polished.",
+   "source_words": "Hegesippus wrote perhaps eighty years after the events and the notice survives only because Eusebius quoted it ... but it is not eyewitness.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.grandsons-before-domitian divergence_note; the source itself has shaped elements (Domitian 'put a stop to the persecution', the grandsons called 'martyrs'), anf08 line 71558."
+  },
+  {
+   "answer_words": "One tells of the day the emperor sent for Jesus' own family",
+   "source_words": "These were informed against, as belonging to the family of David, and Evocatus brought them before Domitian Cæsar",
+   "type": "other: detail altered",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf08 line 71558."
+  }
+ ]
+}

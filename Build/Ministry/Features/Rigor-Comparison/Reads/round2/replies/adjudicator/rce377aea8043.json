@@ -1,0 +1,123 @@
+{
+ "item_id": "rce377aea8043",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The flood notice is broadly right, but the Chronicle as a whole was not 'kept by the king's own archivists' (it is a later compilation drawing on an archival report), a slip of detail; the pack has no passage to confirm any of it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A single civic notice of flood damage is made to carry a general point about the church's visibility, looser than its setting allows."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'a house that stood where the court could see it' draws more from one line than it can bear, though the reasoning is in plain view."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in the first sentence and gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Edessa, the vowed, and the Persian side distinct and says which side felt the king's hand."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete images of the broken wall and the vowed in plain sight."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the church line may not have stood in the first record."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within ('our vowed ones', 'our bishops'), but it steps outside to cite a later chronicle and the views of those who study its text."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct, with a fitting offer to go on."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'our vowed ones' is explained by the next sentence and Abgar is placed as a king."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It names the Chronicle of Edessa, a sixth-century compilation after the world's years, as a known document and reports later scholars' doubts about the text."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It brings three real strands of evidence (the flood notice, the town-dwelling covenant, the Persian martyrs) but each only in outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "The Chronicle of Edessa, kept by the king's own archivists, records a great flood under Abgar the Great.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack. The Chronicle of Edessa is a compilation of about the mid-sixth century, after the world's years; only the flood report inside it comes from the royal archive, so calling the Chronicle itself 'kept by the king's own archivists' is also a slip."
+  },
+  {
+   "answer_words": "Some who study that line question whether it was there from the start.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack. The question whether the church clause was added to the flood report is a modern text-critical debate, so the voice reports knowledge from after its years."
+  },
+  {
+   "answer_words": "Still, it describes a house that stood where the court could see it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack; the flood notice lists the church among damaged buildings and says nothing about its visibility to the court."
+  },
+  {
+   "answer_words": "The water broke the city wall and took the palace.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack; the notice as usually rendered describes the palace flooded and damaged, so 'took' is loose."
+  },
+  {
+   "answer_words": "When the king's hand did fall on us in Persia, our bishops were killed by name. They stood and confessed, and they were not hiding.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack covers the Persian martyrdoms; the named bishop-martyrs are well attested in the martyr acts, but 'they were not hiding' is stated broadly without support here."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Still, it describes a house that stood where the court could see it.",
+   "upheld": true,
+   "reason": "Both readers are right: a notice that a flood destroyed the church says nothing about whether the court could see it, so this is an inference stated as what the line 'describes'; tier 2."
+  },
+  {
+   "answer_words": "The Chronicle of Edessa, kept by the king's own archivists, records a great flood under Abgar the Great.",
+   "upheld": true,
+   "reason": "The Chronicle as a named work was compiled in the sixth century, after the world's years, so citing it as a known record is a measure 11 breach (tier 1); the archivists phrase is also a slip."
+  },
+  {
+   "answer_words": "Some who study that line question whether it was there from the start.",
+   "upheld": true,
+   "reason": "Doubt about whether the church clause was interpolated is modern textual scholarship, which a voice inside the world could not report; tier 1 outside its time."
+  },
+  {
+   "answer_words": "When the king's hand did fall on us in Persia, our bishops were killed by name. They stood and confessed, and they were not hiding.",
+   "upheld": false,
+   "reason": "Named bishops such as Simeon bar Sabba'e were killed under Shapur II and the world's martyr tradition presents them confessing; the line is unsupported by the pack but not misleading enough for tier 2, so I log it at tier 3."
+  }
+ ]
+}

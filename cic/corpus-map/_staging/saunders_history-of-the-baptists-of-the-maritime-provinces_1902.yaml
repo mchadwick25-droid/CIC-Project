@@ -1,0 +1,11 @@
+source_file: saunders_history-of-the-baptists-of-the-maritime-provinces_1902.txt
+assignments:
+- row_id: saunders_history-of-the-baptists-of-the-maritime-provinces_1902--history-of-the-baptists
+  work: 'Saunders, History of the Baptists of the Maritime Provinces (1902)'
+  author: saunders
+  locus: 'the text from file line 1238; chapter II, on Alline, at 1599'
+  atlas_ids:
+  - the-baptists
+  role: context
+  confidence: needs-ruling
+  note: 'A Baptist history of the Maritimes written in 1902, with the awakening under Henry Alline in chapter II. S-56 is not yet on the tree. OCR good.'

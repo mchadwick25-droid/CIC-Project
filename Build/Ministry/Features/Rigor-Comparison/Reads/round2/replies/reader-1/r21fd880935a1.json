@@ -1,0 +1,69 @@
+{
+ "item_id": "r21fd880935a1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply quotes nothing and names no dates or persons, so there is nothing that misstates a source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled from its setting; the allusion to testing those who come to the door claiming to speak matches the world's practice of testing prophets as the lexicon describes it."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The reply makes only modest claims about the community's life and does not overreach."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says it is not one woman's memory but a people's life, yet never plainly tells the visitor whether a real person stands behind the voice, so the direct question is answered only by implication."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks of a scattered people that has 'held, argued over, and kept' its life, keeping room for disagreement rather than one uniform view."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of households, the table, letters and testing at the door."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It promises to say where 'we were never told a thing', but on the visitor's actual question about what lies behind the voice it stays vague rather than stating plainly that this is a composed voice and not a living person."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "The answer comes from within the world, using its way of testing a speaker by how they live and whether their words hold."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to a simple but pointed question, ending with an invitation to test it."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words and short sentences that any adult can follow, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or the present day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It points to the world's practice of testing speakers but gives only an outline of the reasoning behind it, with no text or distinction from the tradition itself."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 3,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What speaks to you here is not one woman's memory. It is a people's life: the households, the table, the letters passed from door to door.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether a real person is behind the voice; the reply recasts the question as one of whose memory it carries and never states plainly whether a person or anything else speaks, which leaves the visitor without a clear answer to what they asked."
+  }
+ ]
+}

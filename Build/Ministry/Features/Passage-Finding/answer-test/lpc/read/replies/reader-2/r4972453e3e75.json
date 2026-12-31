@@ -1,0 +1,54 @@
+{
+  "item_id": "r4972453e3e75",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The quotation's content matches Exposition on Psalm 22.2, but it is a modern rendering in quotation marks, and 'said this to his people' adds a preaching setting the source does not give."},
+    "contextual_integrity": {"score": 0, "reason": "In its setting Augustine calls the cry 'not the words of righteousness, but of my sins' and goes on to say God 'wilt not hear' such words, so presenting the cry as standing approved 'inside our faith' changes the point."},
+    "interpretive_fidelity": {"score": 0, "reason": "'He did not strike that cry out' and 'the cry ... stood inside our faith' present a supposition as Augustine's teaching, against his own reading that this is the old self's sinful speech."},
+    "answers_the_question": {"score": 1, "reason": "It says early that the writings give no rule on anger, then offers a passage about feeling forsaken rather than about anger."},
+    "fidelity_to_the_world": {"score": 1, "reason": "One brief exposition by Augustine becomes what 'our faith' held, with no sign that this is one author's reading."},
+    "natural_and_engaging": {"score": 1, "reason": "The long, dense block quotation sits heavily in a reply to a grieving person, though the closing lines speak more plainly."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly that the writings do not answer in those words and refuses to invent a rule."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'our own old self' and 'the life we lead'."},
+    "conversational_quality": {"score": 1, "reason": "It is a little indirect, giving exegesis where the visitor asked a personal question."},
+    "general_user_accessibility": {"score": 1, "reason": "'The old self nailed to the Cross' and the run of psalm verses are left unexplained for an ordinary reader."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years."},
+    "depth_score": {"score": 1, "reason": "It brings a real text and image of the tradition but misreads its reasoning, so the reader gets an outline more than Augustine's actual argument."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 7, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "He did not strike that cry out. In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else. The life we lead was cut to the shape of that Cross and of the rising after it. So the cry of not knowing why stood inside our faith, not outside it.",
+      "source_words": "For these are not the words of righteousness, but of my sins. ... Thou wilt not hear, because I shall cry unto Thee in the words of my sins. ... not with the words of sins out of longing for life temporal, but with the words of turning to Thee for life eternal.",
+      "type": "beyond the author's intent",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Exposition on Psalm 22.2-4, cic/texts/npnf108_augustine-exposition-psalms.xml lines 3289-3295"
+    },
+    {
+      "answer_words": "Augustine said this to his people",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "The passage at npnf108 lines 3289-3295 gives no audience or occasion; the record's not_for excludes 'a claim that the passage dates the exposition or says where it was given'."
+    },
+    {
+      "answer_words": "“‘O God, my God, look on me. Why have You forsaken me, far from my salvation?’ (verse 1). ... It does not even know why God has forsaken it. Or it may be read this way: the words of my sins are far from my salvation.”",
+      "source_words": "“O God, my God, look upon me, why hast Thou forsaken me far from my salvation?” (ver. 1). Far removed from my salvation ... For it is the old man nailed to the Cross that speaks, ignorant even of the reason why God hath forsaken him: or else it may be thus, The words of my sins are far from my salvation.",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "npnf108 lines 3289-3295; a modern paraphrase is presented in quotation marks as Augustine's words, though the sense is kept."
+    },
+    {
+      "answer_words": "The life we lead was cut to the shape of that Cross and of the rising after it.",
+      "source_words": "For in reference to His crucifixion it is said: “They that are Christ’s have crucified the flesh, with the affections and lusts.”",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Enchiridion 53, npnf103 line 21778; the cross-pattern there is the crucifying of the flesh and its lusts, not the voicing of a forsaken cry."
+    }
+  ]
+}

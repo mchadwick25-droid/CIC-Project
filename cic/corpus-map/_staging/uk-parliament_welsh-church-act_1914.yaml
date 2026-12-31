@@ -1,0 +1,16 @@
+source_file: uk-parliament_welsh-church-act_1914.txt
+assignments:
+- row_id: uk-parliament_welsh-church-act_1914--welsh-church-act-1914-4-5-geo-5-c-91-as-originally-enacted
+  work: Welsh Church Act 1914 (4 & 5 Geo. 5, c. 91), as originally enacted
+  author: uk-parliament
+  locus: whole
+  atlas_ids:
+  - the-anglican-communion-twentieth-century
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (WE-28): the text as first printed, vendored whole.'
+authors_ruled:
+  uk-parliament:
+    kind: anonymous
+    evidence: An Act of Parliament, issued by the legislature as a body.
+    from_file: uk-parliament_welsh-church-act_1914.txt

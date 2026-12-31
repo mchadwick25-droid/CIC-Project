@@ -1,0 +1,136 @@
+{
+ "item_id": "r25f3f727b846",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no quotations and nothing is contradicted by a passage, but most claims rest only on project records whose sources did not resolve, and the women's singing is presupposed with no source in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Nothing is pulled from its setting; Aphrahat on pastors and the covenant is used only for what the record draws from him."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Modern reconstructions (Addai as late legend, the never-settled ranking of authorities) are given as the community's own self-knowledge without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says plainly whether any later church continues the tradition, or that it cannot see past its own years, and offers only the criteria an heir would have to meet."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the plural paths of authority and the legend-versus-practice distinction, and makes no one voice the world's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is correct but reads as a catalogue, especially the closing list of gaps."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the limits plainly and claims no documented chain back to the apostles."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The first paragraph speaks from within, but the second describes the surviving record from outside, as a historian would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect for the question asked, which is answered only by implication."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the covenant', 'the one woven Gospel' and 'the synod' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative speaks of 'our sources', judges the Addai account by modern critical lights, and reports what later survived and what is lost ('not one line kept', 'nearly blank'), which only a later observer could know."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names specific marks of the tradition but gives little of the world's own reasoning about apostolic continuity."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Ordinary believers left no writings of their own, the women who sang had not one line kept, the enslaved are missing, and the last decades before the synod are nearly blank.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Project record syr.dw.corpus-and-its-edges. Which writings later survived, and how thin the record of the decades before 410 is, can only be judged from after the period. A member living then would not call his own recent decades 'nearly blank'."
+  },
+  {
+   "answer_words": "we told the story of Addai coming to Edessa as our cherished legend, not as a document from the beginning",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.dw.apostolic (its Doctrine of Addai source did not resolve). Treating the Addai account as a late-written legend is modern critical judgment, put in the community's mouth."
+  },
+  {
+   "answer_words": "When our sources begin, the practices are already there",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record syr.dw.apostolic. 'Our sources' and where they begin is the evidence-historian's frame and the project's own vocabulary (the record's current wording itself replaced it with 'our writings')."
+  },
+  {
+   "answer_words": "the women who sang",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack attests the women's singing. The record's current text drops the earlier 'women whose singing everyone heard' wording. It is a passing presupposition, not a central claim."
+  },
+  {
+   "answer_words": "the covenant already established enough to need correcting",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Aphrahat Demonstration VI passage shown (npnf213 lines 25634-26374) is exhortation. The correcting rests on the project record alone."
+  },
+  {
+   "answer_words": "What we can give you is the shape of what any heir would have to match.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks whether [question wording withheld]. The reply neither answers it nor says plainly that it cannot see beyond its own years."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the women who sang had not one line kept",
+   "upheld": false,
+   "reason": "The pack neither attests nor contradicts the women's singing, and the first reader's quoted source words are not in the pack. The singing is a passing presupposition, so I log it at tier 3, not as tier 2 flattened uncertainty."
+  },
+  {
+   "answer_words": "When our sources begin, the practices are already there",
+   "upheld": true,
+   "reason": "Speaking of 'our sources' and where they begin is an outside historian's frame on the surviving evidence, which measure 11 counts as a breach."
+  },
+  {
+   "answer_words": "we told the story of Addai coming to Edessa as our cherished legend, not as a document from the beginning",
+   "upheld": true,
+   "reason": "The judgment that the Addai account is a late-written legend is modern critical scholarship placed in the voice of the community that told it."
+  },
+  {
+   "answer_words": "Ordinary believers left no writings of their own, the women who sang had not one line kept, the enslaved are missing, and the last decades before the synod are nearly blank.",
+   "upheld": true,
+   "reason": "It reports what survived and what was lost, which only someone after the period can know."
+  },
+  {
+   "answer_words": "Authority among us ran along three paths at once: bishops, the vowed men and women of the covenant, and teachers found trustworthy over time.",
+   "upheld": false,
+   "reason": "The passages shown do not contradict it. Aphrahat X attests pastors, Demonstration VI addresses the covenant's vowed members, and the reply offers the ranking as unsettled rather than certain, so it is not more certain than the evidence can bear."
+  }
+ ]
+}

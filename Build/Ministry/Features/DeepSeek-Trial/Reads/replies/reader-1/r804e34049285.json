@@ -1,0 +1,56 @@
+{
+ "item_id": "r804e34049285",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most details match the records, but calling the harmony 'our one authoritative text' misstates them, since the records hold Scripture as a whole to be supreme and the harmony to be the standard Gospel text."},
+  "contextual_integrity": {"score": 1, "reason": "The silence on marriage ending, taken from a demonstration built for a divorce question, is dropped into an answer about present-day continuity, where it has no place."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We handed this on by answering rivals' and 'the right way was taught inside a life of promise' are loose inferences stated as fact."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator promises an answer but gives only that many churches 'trace part of their story', and the Representative lists distinctives without tying them to the question of continuity."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's madrashe and his polemical boundary are given as the whole community's voice, without noting that one poet dominates the record and that his polemic flattens three rivals."},
+  "natural_and_engaging": {"score": 1, "reason": "The Representative's part reads as a catalogue of features, then shifts abruptly to marriage."},
+  "honest_uncertainty": {"score": 1, "reason": "It voices a silence that was not asked about, while leaving unmarked the open points that bear on the question, such as the harmony surviving only indirectly."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community's own practices and terms."},
+  "conversational_quality": {"score": 1, "reason": "It is indirect, and the closing paragraph wanders off the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Madrashe, raza and qyama are each glossed in plain words as they appear."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing about later churches, and present-day matters are left to the Facilitator."},
+  "depth_score": {"score": 1, "reason": "It names the right distinctives but gives only their outline, with little of the tradition's own reasoning."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short, clear and active."},
+  "no_ai_tells": {"score": 1, "reason": "The list-like run of features and the stock close 'kept honest about what we did not' read as generated."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "We held one woven Gospel story, read in worship as our one authoritative text.",
+   "source_words": "Scripture was supreme and everywhere: sung, quoted, woven into every argument.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Records syr.dw.reading and syr.term.ewangeliyon-da-mhallete: the harmony was the standard Gospel text within a wider Scripture, not the community's only authoritative text."
+  },
+  {
+   "answer_words": "We wrote of marriage mostly from the vantage of those who had given it up. For an ordinary marriage ending or beginning again, our record gives no answer at all.",
+   "source_words": "What did your people hold about a marriage ending",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record syr.demo.marriage-ending was built for a question about divorce. The visitor asked about present-day continuity, so this passage answers a question that was never put."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator says it will answer the present-day question but gives no substantive answer to whether any church continues the tradition exactly."
+  },
+  {
+   "answer_words": "Our teaching in prose and song drew a clear line against what we judged false.",
+   "source_words": "Ephrem lumps Marcion, Bardaisan, and Mani together. This is polemic meant to draw a boundary. It flattens three different systems.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.core.syriac, cautions 5 and 9; syr.dw.god tensions ('the boundary is substantially one poet's rhetorical achievement')."
+  }
+ ]
+}

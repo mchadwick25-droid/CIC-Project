@@ -1,0 +1,62 @@
+{
+ "item_id": "r3b40b9d02264",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Demonstration I and XXII are paraphrased accurately, but 'even over those who had not sinned the way Adam did' adds a qualifier that Aphrahat's own sentence ('Even over those who had not sinned') does not carry, though Romans 5:14 is behind it."},
+  "contextual_integrity": {"score": 2, "reason": "Demonstration XXII on death's rule and Demonstration I on the house of faith are each used for what they actually argue."},
+  "interpretive_fidelity": {"score": 1, "reason": "'We did not frame that as a debt of guilt laid on the child' is an inference from silence extended to newborns, which no passage addresses, and it is not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly that guilt was not the frame, and then says what was inherited instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The whole community's view ('We did not put it in terms of guilt') rests on Aphrahat alone, though 'the sage' is later named as the source of the order."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking and uses the world's own images: the wound, the medicine, the house raised on the Stone."},
+  "honest_uncertainty": {"score": 1, "reason": "The absence of a guilt framing is stated as a settled community position, with no note that it rests on one writer's surviving texts."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's own frame of healing rather than describing it from outside."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain, and terms like penitence are clear from context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on later knowledge; it answers beside the later category rather than naming it as a later doctrine."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning, death's rule against guilt and cure against debt, with Aphrahat's ordered stages and the house of faith."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam's transgression of the commandment.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. XXII.1 (lines 27994ff). Aphrahat's own sentence has no qualifier 'the way Adam did'. The qualifier comes from Rom. 5:14, which Aphrahat quotes without it ('even over those who sinned not')."
+  },
+  {
+   "answer_words": "So to us a newborn came into a world under death's rule, wounded with the rest of the race, and we did not frame that as a debt of guilt laid on the child.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack speaks of newborns or children. Dem. XXII speaks of death's rule over Adam's progeny. The 'no guilt' point is an argument from silence, taken from the project record syr.dw.adam-grace, not from a source statement."
+  },
+  {
+   "answer_words": "What we said every person inherits from Adam is death's rule and sin's wounding, a sickness running through the whole human race.",
+   "source_words": "So when he transgressed the commandment and ate of the tree, death ruled over him and over all his progeny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Dem. XXII.1 supports death's rule over all of Adam's progeny. 'Sin's wounding' and 'a sickness running through the whole human race' rest on Hallock Dem. VII, which did not resolve in the vendored text, so they cannot be checked."
+  },
+  {
+   "answer_words": "We did not put it in terms of guilt.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "All the cited support is Aphrahat (Dem. I, XXII). The community-wide 'we' extends one Persian writer's framing to the world, and the syr.limit.what-must-one-do not_for warns against 'a claim that Aphrahat's order was the whole network's teaching'."
+  },
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Attributed in the record to Hallock Dem. VII, which is unresolved in the vendored text, so it could not be checked."
+  }
+ ]
+}

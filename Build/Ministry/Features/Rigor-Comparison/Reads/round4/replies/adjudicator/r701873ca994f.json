@@ -1,0 +1,76 @@
+{
+ "item_id": "r701873ca994f",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is shown false, but the long Timothy passage is set in quotation marks with an inserted gloss ('that is, baptized') and cut answers, and it cannot be checked word for word against any source the pack gives."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's narrow rulings on discipline are used, a little loosely, as evidence of the tradition being handed on, though the reply does mark them as belonging to his own day."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the weight of formation moved to the bishop's teaching after the Demetrius-Origen break is an unmarked inference that the records, which speak only of the bishop's judgment on disputed belief, do not state."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague line and names no church, and Theon answers the nearby question of how the tradition was handed on."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the school channel and the whole-community channel apart, ties Timothy's answers to his own day, and limits its claims to the part of the community the sources reach."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening speaks in the world's own images, but the long block of numbered questions and answers reads like a pasted list."},
+  "honest_uncertainty": {"score": 1, "reason": "It states plainly that the writings are men's and reach only part of the community, but it gives the shift toward the bishop's teaching as settled fact."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks as a member: 'the washing that made new', 'the deposit, the faith received'."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question, and the quoted canon list goes well past what was asked."},
+  "general_user_accessibility": {"score": 1, "reason": "'catechumen', 'the offering' and 'Paschal fast' come inside the quotation without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The Didymus details lean on Palladius's later written account, though the visits themselves fall inside the world's late years and the voice names no later work."},
+  "depth_score": {"score": 1, "reason": "It gives the two channels of handing-on and the stages of teaching in outline, but little of the tradition's own reasoning about whether its faith continues."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 18, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "source_words": "",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record, source passage or openable file holds Timothy's Canonical Answers; the passage reads as a rendering with an added gloss and shortened answers, presented as a verbatim quotation."
+  },
+  {
+   "answer_words": "after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching",
+   "source_words": "In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils speaks of who decided disputed belief, not of formation moving to the bishop; alx.dw.church-failure not_for 'the detail of the Demetrius-Origen rupture'."
+  },
+  {
+   "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source holds this; it matches Palladius's Lausiac History, written after the visits, so the voice leans on a later account, though the events fall inside the late years."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, names no church and gives no substance to the visitor's question."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Palladius met Didymus four times over ten years; blind from the age of four, Didymus never learned to read, yet he interpreted Scripture word by word.",
+   "upheld": false,
+   "reason": "The visits fall inside the world's late years and the voice names no later work or event, so this is at most a craft concern about leaning on a later account, not a tier 1 breach of its time."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance. What should be done in this case? Answer. Let him be illuminated, that is, baptized, for he is called by God. ... Question VIII. Should a woman who has just given birth keep the Paschal fast? Answer. No. ... Question X. Is a sick man required to keep the Paschal fast? Answer. No. Question XI. A clergyman is called to celebrate a marriage, and he has heard that it is incestuous. Should he comply and perform the offering? Answer. No; he must not share in other men's sins.”",
+   "upheld": true,
+   "reason": "A long passage is presented as verbatim quotation with an inserted gloss and no source in the pack to check it against, which is a tier 2 problem whether logged as misquoted or as beyond the source."
+  },
+  {
+   "answer_words": "after the break between Origen and his bishop Demetrius, the weight of formation moved toward the bishop's teaching",
+   "upheld": true,
+   "reason": "The records speak of the bishop's judgment on disputed belief growing, not of formation shifting after the rupture, so this is an unmarked inference stated as fact."
+  },
+  {
+   "answer_words": "baptism, the bread and cup, and the life shared together formed people before any school, and without one",
+   "upheld": false,
+   "reason": "alx.force.transmission-ongoing says the sacramental practices 'needed no teacher, and they reached everyone', so the claim follows the record and does not narrate the community's inner experience."
+  }
+ ]
+}

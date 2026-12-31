@@ -1,0 +1,46 @@
+{
+ "item_id": "r537badcaa1e8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Augustine quotation follows the record's rendering of NPNF lines 7156-7157 faithfully and the Cyprian details match Ep. XII, but the flat statement that 'our writings say nothing' about relics is more than the sources can bear."},
+  "contextual_integrity": {"score": 1, "reason": "The Faustus passage is set in its real polemical occasion, but the Cyprian rule about martyrs' certificates, which deals with readmitting lapsed people, is brought in loosely as if it bore on praying to saints."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the Faustus passage as 'a bishop's answer to an opponent' that does not show what ordinary believers did, which keeps the claim within what the source bears."},
+  "answers_the_question": {"score": 1, "reason": "It answers the idolatry charge early, but never says plainly whether believers prayed to the martyrs, leaving it to the phrase 'the help of their prayers' inside the quotation."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Augustine's polemical answer distinct from ordinary believers' practice, and names Cyprian separately."},
+  "natural_and_engaging": {"score": 1, "reason": "The long block quotation dominates, and the closing Cyprian paragraph sits awkwardly beside the question."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the gap on ordinary practice, but turns a silence in the pack into a flat claim that the world's writings say nothing of relics."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as one who was charged with idolatry 'in our own years' and answered it, from inside the world."},
+  "conversational_quality": {"score": 1, "reason": "A little long and indirect, with a closing paragraph that is only loosely tied to the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Manichaean', 'presbyter' and 'martyr's certificate' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives Augustine's real distinction between honoring the martyrs and offering to God, but not his further reasoning in the passage about love, example and affectionate intimacy."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Of keeping relics our writings say nothing",
+   "source_words": "a claim that Christians sought relics, bones or holy water, which the passage does not mention",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record lpc.quote.it-is-true-that-christians-pay-religious-honor only says this one passage does not mention relics; turning that into a claim that the world's writings as a whole say nothing about relics goes beyond the pack, and Augustine's own wider writings are not shown here to be silent."
+  },
+  {
+   "answer_words": "The martyrs' standing showed among us in another way as well. In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him",
+   "source_words": "that they who have received certificates from the martyrs, and may be assisted by their privilege with God ... should come to the Lord with the peace which the martyrs have desired, by their letters to us, to be granted to them.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 30064-30073: the certificates are letters from martyrs and confessors asking that lapsed people be readmitted, a matter of penitential discipline rather than prayer to saints or relics; the reply does not explain this, so the link to the question is left loose."
+  },
+  {
+   "answer_words": "the charge of idolatry over our martyrs was put to us in our own years, and it was answered.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether believers prayed to saints; the reply never states this directly and leaves it to the phrase 'the help of their prayers' inside the quotation (npnf104 lines 7156-7157)."
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "item_id": "r110f5bad13a9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Lucian rendering is faithful to Fowler line 1049, but the prison scene adds 'gates', which Lucian does not have ('hanging about the prison')."},
+  "contextual_integrity": {"score": 1, "reason": "Lucian and Pliny are correctly framed as hostile or second-hand witnesses, but 'a city record, like everything we left' loosely folds an outsider's satire into the community's own record."},
+  "interpretive_fidelity": {"score": 2, "reason": "The inference that the witnesses show 'people who could be found' is modest and the satire is explicitly marked as 'not a fair account of us'."},
+  "answers_the_question": {"score": 2, "reason": "The first word answers the question and the reason follows at once."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Outsider voices are kept distinct from the community's own, and the urban, literate limit of the record is named."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is natural, but the long block quotation on immortality and common property sits heavily in a short answer."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly there is no word of hiding and states what the record cannot show without hedging the answer away."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of household gatherings weighing outsiders' reports of 'us'."},
+  "conversational_quality": {"score": 1, "reason": "The Lucian quotation on belief and property does little for a question about hiding, so the reply runs long and partly indirect."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'No grave or building from our own years can be shown to be ours' is an archaeologist's later judgment voiced as the member's own."},
+  "depth_score": {"score": 1, "reason": "It gives concrete outside witnesses but little of the community's own reasoning about gathering, danger or visibility."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "No grave or building from our own years can be shown to be ours, so the ground holds no hiding place to point to either.",
+   "source_words": "No church building, burial or inscription in any of the three regions can be tied to us with confidence.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church thinness: this is the project's modern archaeological judgment; a member of c. 70-200 would know their own dead and meeting houses, so the voice adopts a later evidentiary standpoint."
+  },
+  {
+   "answer_words": "shows widows and orphans waiting at the prison gates",
+   "source_words": "Orphans and ancient widows might be seen hanging about the prison from break of day.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/lucian_works-vol4-peregrine_fowler1905.txt line 1049: no gates are mentioned."
+  },
+  {
+   "answer_words": "A hostile writer, mocking a man he thought a fraud, shows widows and orphans waiting at the prison gates, and visitors sent from distant cities at their communities' expense. Lucian of Samosata, mocking us from outside, wrote:",
+   "source_words": "In some of the Asiatic cities, too, the Christian communities put themselves to the expense of sending deputations",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lucian line 1049: the 'hostile writer' and Lucian are the same author in the same passage, but the reply's phrasing can read as two witnesses."
+  },
+  {
+   "answer_words": "And it is a city record, like everything we left",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.ordinary-majority concerns the community's own writings; Lucian's satire is an outsider's text, so the phrasing loosely conflates the two."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "No grave or building from our own years can be shown to be ours, so the ground holds no hiding place to point to either.",
+   "upheld": true,
+   "reason": "Whether remains 'can be shown to be ours' is a later archaeological standpoint, not one a member inside the period holds about their own graves and houses."
+  },
+  {
+   "answer_words": "And it is a city record, like everything we left",
+   "upheld": false,
+   "reason": "The conflation is real but slight and does not change the point that the surviving witness is urban, so it is a craft slip, not tier 2."
+  },
+  {
+   "answer_words": "What survives shows people who could be found.",
+   "upheld": false,
+   "reason": "'What survives' can be ordinary speech about the accounts in circulation and makes no claim about later events or knowledge."
+  }
+ ]
+}

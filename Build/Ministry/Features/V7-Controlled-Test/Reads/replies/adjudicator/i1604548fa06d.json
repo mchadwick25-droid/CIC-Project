@@ -1,0 +1,113 @@
+{
+ "item_id": "i1604548fa06d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The illumination sequence (Paed. I.6), the Instructor's post-baptismal audience and the testing of lives (Contra Celsum III.51) are right, but 'wanted to believe but could not' and 'love for the Word, and for the one who taught him' have no support in the cited records or passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen III.51, which describes Christians testing would-be hearers before teaching them, is turned into 'we opened the teaching', and the same church-wide admission process is later called 'the school's path' for the literate few."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several unmarked additions (the wanting-before-believing door, faith as love for the teacher, Scripture as 'the main instrument') go beyond what the cited passages establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Ruling for the first reader: a rough sequence is given, but the concrete stages in the cited source (private instruction and testing, two classes, inquiry into lives, admission) are blurred or reversed, and two paragraphs drift into faith and Scripture as mystery."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It treats the disputed 'school' as an established institution and merges it with the church's general catechumenate."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Both readers agree: it reads as a member speaking, with the world's images of the road, the water and the light."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid that the sources are literate, but it sets that limit in the wrong place, since Origen III.51 does describe the general admission, and it treats the disputed school as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions about faith, baptism and Scripture throughout."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Eight paragraphs and a closing 'One more thing' digression are long and indirect for a step-by-step question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Pistis, photismos and the rule of faith are explained where they are used, and the sentences are short."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The road to baptism was long - sometimes years - and tested at every turn.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868) gives stages and testing but no length. The 'years' comes from the alx.term.katechesis reading note ('often years long'), which its own cited sources do not support. The first reader's tier 2 is downgraded: a long catechumenate is widely accepted, and 'sometimes' does not mislead, so this is an unsupported detail in the note rather than a misleading claim."
+  },
+  {
+   "answer_words": "We did not open the water to everyone who walked up and asked. We opened the teaching, and let the teaching do its work.",
+   "source_words": "For the philosophers who converse in public do not pick and choose their hearers, but he who likes stands and listens. The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868). Upheld from the first reader: Origen sets open philosophical teaching against Christians who test people before they even become hearers, and the answer reverses this into teaching opened to all comers."
+  },
+  {
+   "answer_words": "It began with wanting, not with believing. If you came saying you wanted to believe but could not, we did not shut the door.",
+   "source_words": "when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51. Upheld at tier 2 from both readers, typed with the second reader as claim beyond the source rather than invented: the pistis record does allow faith with unresolved questions, but the admission test in the cited source is a shown desire for a virtuous life, and candidates were screened, not simply welcomed."
+  },
+  {
+   "answer_words": "It was love for the Word, and for the one who taught him.",
+   "source_words": "Not agreeing with a list of claims, but the soul's first real turn toward God.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.pistis plain_meaning and senses. Upheld from both readers: the line echoes Gregory Thaumaturgus's account of his own love for the Word and for Origen, which is not cited here, and makes it a definition of every catechumen's faith."
+  },
+  {
+   "answer_words": "It was healing by persuasion, not force.",
+   "source_words": "persuasive discourse applies itself to heal the passions; not_for: treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.1 (anf02 lines 18661-18731); alx.term.katechesis use_note. Both readers' tier 2 is downgraded: the phrase echoes Paed. I.1, but the answer itself later states plainly that the Instructor was written for the already baptized, and teaching before baptism by persuasion is not false of the catechumenate in Origen III.51, so the visitor is not misled."
+  },
+  {
+   "answer_words": "What I have told you is the path for those who could read and argue. That was the school's path, and it reached the few.",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private ... introduce them then, and not before",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, Contra Celsum III.51 describes how the Christians in general admitted people, with no literacy condition; lexicon alx.term.catechetical-school says 'whether it was a formal school is disputed'. Upheld from both readers. The second reader's tier 3 on the following limit ('How the community prepared those who could not read, we cannot say') is merged here, because that limit is misplaced for the same reason."
+  },
+  {
+   "answer_words": "Scripture was the main instrument.",
+   "source_words": "The staged instruction of those coming to baptism - often years long, with teaching, testing, prayer, and a changed life expected before the water.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.katechesis senses.informational does not name Scripture as the main instrument of teaching before baptism, and the mysterion record speaks of Scripture's depth in general, not of catechesis."
+  },
+  {
+   "answer_words": "What was handed to them was visible and public.",
+   "source_words": "having previously instructed them in private ... privately forming one class of those who are beginners",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: detail at odds with the source. Origen, Contra Celsum III.51 has candidates instructed in private, and alx.dw.apostolic says only 'we kept the receiving visible', not that what was handed over was public. The second reader's further tier 3 on 'ran unbroken as far back as our own memory reached' is not upheld: that is the record's own limited claim, and the apostolic gap is not needed in an answer about joining."
+  }
+ ]
+}

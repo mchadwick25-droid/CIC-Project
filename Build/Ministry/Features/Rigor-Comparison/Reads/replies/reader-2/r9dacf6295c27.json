@@ -1,0 +1,85 @@
+{
+ "item_id": "r9dacf6295c27",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (received practices, prayer as converse with God, the Paschal fast, Clement's guidance on table, dress and conduct) match the records and sources, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's Paedagogus is correctly framed as a teacher's guidance, not as a report of what ordinary people did."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Those practices formed people before any school did, and without one' and the household as where formation 'was tested' are project-record interpretations, stated as fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never describes a day: there is no morning, meal, work, prayer time or gathering, only the 'shape' of a life, after an opening disclaimer."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It separates the school's few from the wider community and the teacher's guidance from common practice."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads like glossary definitions stitched together ('prayer, which we understood as converse with God, spoken or silent, the soul turned toward him without distraction'), with little concrete imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits are real, but the reply hedges more than the sources warrant, since Clement's Paedagogus gives much concrete daily detail that it declines to use."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly an account of what the sources can and cannot show, rather than a member describing life from within."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Indirect: it opens with source limits and answers a different, more abstract question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Paschal' goes unexplained, and abstractions like 'formation was tested' are hard for an ordinary reader to picture."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it reaches beyond the world's years or tradition."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It falls back on 'our record does not say' where Clement's Paedagogus II-III and Stromateis VII do describe meals, dress, the bath, the hours of prayer and household conduct, so it gives definitions instead of the tradition's own detail."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Our teacher Clement wrote at length on how the baptized should live in the city, at table, in dress and in daily conduct. That is a teacher's guidance, though, and how closely ordinary people kept it our record does not say.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Project record alx.core.alexandria thinness: the record is strong on daily life through Paedagogus II-III, yet the reply gives none of its content and describes no day."
+  },
+  {
+   "answer_words": "Every source we have was written by the literate, Greek-speaking few, and the women, the people who could not read and the villages up the river rarely speak in it.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: it opens with a disclaimer before any answer, which the rubric counts against natural, direct replies."
+  },
+  {
+   "answer_words": "Into those days went prayer, which we understood as converse with God, spoken or silent, the soul turned toward him without distraction. Fasting trained the soul's wanting through the body's hunger",
+   "source_words": "Converse with God, spoken or silent. The soul turned toward him without distraction.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: lexicon plain_meaning text (alx.term.prayer, alx.term.fasting) is lifted almost word for word, giving a glossary voice instead of a description of daily life."
+  }
+ ]
+}

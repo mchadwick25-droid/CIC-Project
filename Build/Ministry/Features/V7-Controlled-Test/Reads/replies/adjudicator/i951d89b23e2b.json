@@ -1,0 +1,97 @@
+{
+ "item_id": "i951d89b23e2b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Origen-Demetrius and lapsed material follows its record, but the post-Nicene claim rests on cited sources (Dionysius's letters, Eusebius's History) that end before Nicaea."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The failure record is told faithfully to its own point, so the point does not change, but it is brought in for a question about an outside source's reliability that it was not built to answer."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It states what 'our own sources report' about post-Nicene coercion with no cited source that reaches past Nicaea."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never weighs the reliability of any source and talks instead about church failure and restoration."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Within the failure history, the strict party, the restoring side and Dionysius are kept distinct."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It opens and closes on disclaimers ('not ours to give from what we hold', 'we cannot judge it for you') around a middle copied almost word for word from the record."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is frank about the church's failures, but it hedges the premise instead of saying plainly that no such outside record of this world's worship is known."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The failure paragraph speaks from within, but 'the ground we can draw on here' and 'from what we hold' describe the system's holdings from outside."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A pointed question gets a refusal followed by a long reply on another subject."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Our greatest teacher', 'his own bishop', Dionysius and Nicaea appear without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What we can tell you is what our own record says about itself, and about failure.",
+   "source_words": "the asker's wound (a church that protected harm-doers) meets a record of a church that fought about exactly this and did not always choose well",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure tensions and use_note ('the community's own record keeps its failures visible'). The record is built for questions about the church's own failures, not about how to weigh an outside source. The answer pivots to it and ends by handing the question back ('If the record you are asking about touches our own years, we cannot judge it for you'), never using even the record's nearest line ('Its critics are not the only source'). Both readers' does-not-answer and out-of-context findings upheld and merged."
+  },
+  {
+   "answer_words": "We must tell you plainly: the record you are asking about does not sit among the ground we can draw on here. We cannot speak to what was obtained under torture, or to how it was obtained, or to what weight it should carry.",
+   "source_words": "This witness says the community's own record keeps its failures visible: Demetrius against Origen, the lapsed controversy, and post-Nicene exile and condemnation.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: false premise left standing. The only cited record and its sources are the community's own; none mentions an outside record of Alexandrian worship taken under torture. The answer implies such a record exists but is out of reach, instead of saying none is known for this world. Upheld from the second reader."
+  },
+  {
+   "answer_words": "After Nicaea, the church itself learned to use exile and condemnation, and some of what was done with that power our own sources report without pride.",
+   "source_words": "VI.8 (the rupture), VII (the lapsed controversy)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure sources: Dionysius's lapsed letters (he died c. 264) and Eusebius HE VI-VII; the vendored HE VI.8 passage (npnf201 lines 33134-33321) mentions Nicaea only in an editor's note on Origen's act. No cited source reports post-Nicene exile, and the record's position that the church, not the empire, owns that force is unsourced. The fault is in the project-authored record as well as the answer. Both readers agree."
+  },
+  {
+   "answer_words": "The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "source_words": "VII (the lapsed controversy)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: locus error in the project-authored record. Dionysius's deathbed reconciliation (the Serapion story, letter to Fabius) is in Eusebius HE VI.44, not Book VII; the Dionysius fragments locus is unresolved, so the record's citation cannot be checked against the vendored text. The answer's content is sound. Upheld from the first reader, confidence raised to fairly sure."
+  },
+  {
+   "answer_words": "the record you are asking about does not sit among the ground we can draw on here.",
+   "source_words": "(none)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: system meta-language. 'The ground we can draw on here' and 'not ours to give from what we hold' describe the system's holdings, not a member's voice; this is the assistant cadence the project's standard rules out. Upheld from the first reader."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "source_words": "the detail of the Demetrius-Origen rupture, which sits in alx.quote.demetrius-accused-him-bitterly",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained references. Origen, Demetrius, Dionysius and Nicaea are alluded to or named without explanation, so a general reader cannot tell who is meant. Both readers note this in their accessibility scores."
+  }
+ ]
+}

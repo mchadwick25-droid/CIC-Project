@@ -1,0 +1,93 @@
+{
+ "item_id": "rdaee86640a30",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Aphrahat roll-call is correctly attributed and its meaning is kept, but the words inside the quotation marks are the project's modern rendering, not the vendored text ('he was sold and thrown into the pit' where the source has 'sold and cast into the pit')."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration XXI is used as it works: a reply to a taunt that Christian prayer had not stopped the persecution, answered with the line of the persecuted righteous."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'as he stayed with his Son' and 'he promised it resurrection' are the record's reading of Aphrahat, given as teaching without being marked, and they are not visible in the passage quoted."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with God's character (one, maker of all, good and just in the same person) and then shows how that was held."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The Persian-side theology of suffering is properly marked, but the triad of rivals is presented as the whole community's 'we' when it is largely one poet's boundary, one Aphrahat never draws by name."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking, with the scriptural roll-call carrying real force."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It avoids overclaiming: the sage 'did not claim' prayer had stopped the killing, and God's answer is given as presence, not exemption."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: convictions held 'out loud, against neighbors in our own streets', and suffering read through Scripture's persecuted."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a broad theological question, with one clear thread per paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan, Mani and 'the sage' are named without any introduction for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative speaks only from within its own years and convictions, with nothing from later knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinctions (maker equals Father, creation from nothing, freedom against fate) and its own scriptural reasoning on suffering."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.”",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and fled and became an exile. Joseph was persecuted, and sold and cast into the pit. Moses was persecuted, and fled to Midian.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXI.22, npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27954-27958; the reply puts the modern_rendering inside quotation marks as if verbatim (drops 'of' twice, adds 'he' three times, 'thrown' for 'cast'). The meaning is unchanged."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is the Father of Jesus, not a lesser or harsher god. Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order. Against Mani we refused a world split between two powers.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.god, tension: 'the boundary is substantially one poet's rhetorical achievement'; the Ephrem Prose Refutations and Book of Laws sources did not resolve in the pack."
+  },
+  {
+   "answer_words": "we came to know God as the one who stays with the persecuted, as he stayed with his Son",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.suffering's own wording; Demonstration XXI as shown (lines 27414-27992, 27954-27958) does not make the 'as with his Son' comparison in the passages given."
+  },
+  {
+   "answer_words": "God did not spare that line from suffering, but he was with it, and he promised it resurrection.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.suffering; the promise of resurrection is not in the Demonstration XXI passages the pack gives."
+  }
+ ]
+}

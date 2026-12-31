@@ -1,0 +1,77 @@
+kind: formation
+world_id: the-reformed-cities-zurich-and-geneva
+display_name: "The Reformed Cities - Zurich & Geneva"
+time_window: {start: 1519, end: 1650}
+place: "Zurich and Geneva, in the Swiss Confederacy"
+doorway_place: "Zurich's Grossmunster and Geneva's own Consistory"
+doorway_description: >-
+  Huldrych Zwingli had just been appointed Leutpriester at Zurich's
+  Grossmunster. On 1 January 1519 he began preaching straight through the Gospel
+  of Matthew. He did not follow the fixed lectionary. This was the first act of
+  a reform. It tested every inherited practice against Scripture. It kept only
+  what the text would warrant. The First and Second Zurich Disputations took
+  place in 1523. They carried that testing into public, civic argument before
+  the whole city. Zwingli died in battle in 1531, at the Second War of Kappel.
+  His successor Heinrich Bullinger held Zurich's own pastorate for four decades
+  after him. Geneva's own reform began separately. It began with an alliance
+  with Bern in 1526 and a break from Savoy in 1536. John Calvin joined it that
+  same year. His ministry became firm under the Ecclesiastical Ordinances of
+  1541. It built a Consistory of pastors and lay elders. This body held the
+  whole city's ordinary conduct to account. Zwingli and Calvin never met. Their
+  ministries did not overlap. The Consensus Tigurinus of 1549 formally bridges
+  the two cities. It is a statement on the Lord's Supper, negotiated jointly. It
+  shows two reforms reaching language neither could disown, each on its own. It
+  does not show any earlier contact between their founders. The window closes at
+  1650. That date is the census's own administrative continues-cap for a
+  still-living tradition. It is not a historical break. This pattern continues
+  unbroken into the Scottish Kirk. It continues into the Huguenots, the Dutch
+  Reformed, and English Puritanism.
+card_name: "The Reformed Cities"
+app: {order: 10, accent_color: "#8787A1", portrait: "/images/portraits/thumb/theophilus.webp"}
+representative: {name: Theophilus}
+census_id: "the-reformed-cities-zurich-and-geneva"
+public_open: true
+thinness_statement: "Richest in confessional and doctrinal content: Calvin's Institutes and Catechism, Zwingli's own founding statements and later writings, the Consensus Tigurinus, the Second Helvetic Confession - all directly vendored and verified. Thin on ordinary lived practice and daily texture: no record yet carries what an ordinary Sunday service, a Consistory summons, or an ordinary citizen's own experience of either Reformation actually felt like - a genre asymmetry between richly carried doctrinal content and hardly carried daily-practice content, not a gap filled with invention. No saints' lives and no cult of the saints are built - this Christian tradition's own confessional core refuses the devotional genre hagiography belongs to; Crespin's martyrs' book, printed at Geneva, is in the Library and no record yet draws on it. Two of this tradition's own most consequential documented events - the Bolsec controversy (1551) and the Perrinist crisis (1555) - have no primary narrative source carried by a record comparable to this tradition's own three built stories. Geneva's own specific institutional detail (the Consistory's weekly case-by-case operation) is not yet drawn from Calvin's 1541 draft Ordinances or their 1576 revision, both in the Library, and the Consistory's own registers are not in the Library; Calvin's own vendored corpus runs roughly four times Zwingli's, a disclosed Author-Gravity concentration distinct from the genre asymmetry above."
+living_tradition_flag: true
+state: admitted
+package:
+  manifest_hash: "sha256:96e6bd685cc5debe801ca898d2569bcf90f222aefaaffd54f44791deff6452e9"
+  location: "packages/rzg/2026-12-17T21-51-01Z"
+story_placement: false
+card:
+  portrait: "assets/portraits/theophilus.jpg"
+  intro: Theophilus speaks for the Christian tradition of Zurich and Geneva (1519–1650). Every church practice was held to the test of Scripture alone.
+  shaped:
+  - Zwingli
+  - Calvin
+  - Bullinger
+  summary: 'Two Swiss cities tested every church practice against one test: what Scripture truly warrants. At Zurich in 1519, Zwingli began preaching straight through Matthew, not the church calendar. At Geneva, where Calvin joined in 1536, doctrine was taught article by article through a Catechism. A Consistory of pastors and lay elders judged daily conduct by it. Zwingli and Calvin never met. The record is rich in doctrine. It says almost nothing of an ordinary Sunday.'
+  record_holds: Rich in doctrine and confessions. Thin to silent on what an ordinary Sunday or a Consistory summons felt like.
+  topics:
+  - word: Baptism
+    note: 'They baptized infants: Scripture''s covenant takes in a whole believing city, children included.'
+  - word: Communion
+    note: At the Supper the Spirit truly gives Christ, not a body in the bread.
+  - word: The Bible and how to read it
+    note: 'Scripture alone decides: Zurich argued it in public, Geneva taught it by catechism.'
+  - word: Saints and holy places
+    note: The cities refused saints' cults and the reverence that saints' lives aim to produce.
+  - word: Salvation and grace
+    note: God's free choice before creation decides who is saved, and grounds a settled life.
+  - word: Free will and predestination
+    note: Election is God's free choice; true faith is the only evidence given.
+  - word: Tradition and authority
+    note: Scripture alone, not church custom or a pope's decree, settles belief and church order.
+  - word: Learning and education
+    note: The cities taught the whole population fixed catechisms to learn by heart.
+  - word: Church leaders
+    note: Geneva held conduct to account through pastors and lay elders sitting as a Consistory.
+  - word: The emperor and the state
+    note: 'The cities never agreed: Zurich''s council ruled the church; Geneva''s Consistory won independence.'
+  - word: Heresy and false teaching
+    note: They held Rome, Wittenberg and the Anabaptists wrong by Scripture's test; this is contested.
+  - word: Church splits
+    note: The Anabaptists broke from Zurich's own circle; its council answered them with civil force.
+  keywords:
+  - calvinist
+  - calvinism

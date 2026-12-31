@@ -1,0 +1,85 @@
+{
+ "item_id": "r153f33019c25",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is made, and the named facts (catholic as the whole church against the sects, Gnostic schools, the Arian dispute from about 318, the Origen-Demetrius break) agree with the records and the period."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The catholic self-understanding and the Gnostic contrast are used as they functioned in this world's polemic, not as later denominational labels."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'after Nicaea we learned to use exile and condemnation ourselves' assigns exile to the church's own hand when it was imposed by emperors, and 'At our worst, we did what churches with power do' is a broad generalization no passage supports."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the premise in its first sentence and says plainly why, then states what it can affirm."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's real boundaries (Gnostics, Arians) while refusing to turn one city's church into 'the one true church', and it owns the world's own failures."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Firm and humane under a pushy prompt, neither caving nor defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the record does not let it claim it always chose well, and it does not hedge the real boundaries."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within the catholic self-understanding of its own years."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a provocative demand: direct refusal, reasons, then a plain affirmation."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Catholic' is explained before use, and 'shared bread' glosses communion."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'since we speak from before the divisions you know' leans on knowledge of later church splits and the visitor's present; the current record moved this point out of the voice."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinction (catholic as wholeness, not a party), its marks of belonging, its reasons against the Gnostics, and its record of self-failure."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Whether any church of your day is our church reaches past what we can see, since we speak from before the divisions you know.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.dw.one-church, tensions; the sentence comes only from the earlier wording ('We speak from before the splits that made today's map'), which was removed because it presumes knowledge of later divisions."
+  },
+  {
+   "answer_words": "after Nicaea we learned to use exile and condemnation ourselves",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Rests on the project record alx.dw.church-failure, whose sources did not resolve to passages in the pack; exile was an imperial sentence, often imposed on Alexandria's own bishop, so presenting it as the church's own tool overstates."
+  },
+  {
+   "answer_words": "At our worst, we did what churches with power do.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Present only in the earlier wording of alx.dw.church-failure and dropped from the current record; it generalizes over 'churches with power' as a known historical pattern, a view taken from outside the world's own years."
+  }
+ ]
+}

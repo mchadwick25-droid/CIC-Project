@@ -1,0 +1,6020 @@
+Title: Kong Christian den Femtes Norske Lov af 15de April 1687: the title page, the editor's Forord, the King's Fortale, and the Anden Bog, "Om Religionen og Geistligheden", chapters 1 to 22 (title page as transcribed on Norwegian Wikisource, page 3 of the scan)
+Creator: King Christian V of Denmark-Norway (the law); "Udgiven af Otto Mejlænder" (title page), who signs the Forord
+Publisher: Christiania: P. T. Mallings Boghandels Forlag (title page)
+Publication Date: 1883 (title page as transcribed on Norwegian Wikisource, a page marked proofread by a person, pagequality 3; the Wikisource index gives 1883). The page image was not read: Wikimedia's image server refused this client. The law itself is dated 15 April 1687 on the title page
+Rights: Public Domain (pd-us-by-date: published 1883; the law of 1687). The Wikisource pages carry the site's public-domain statement ("Denne teksten er offentlig eiendom fordi forfatteren døde for over 70 år siden"), which is removed here as a site addition. The transcription adds no matter of its own that is kept here: the site's contents box and banner are removed (see Provenance note).
+Language: dan
+Source: Norwegian Wikisource, https://no.wikisource.org/wiki/Kong_Christian_den_Femtes_Norske_Lov, transcribed from the scan "Mejlænder - Kong Christian den Femtes Norske Lov.pdf" (index on no.wikisource.org). Pages fetched: the main page (the title page, scan page 3), /Forord (scan pages 5-8), /Fortale, and /2/1 to /2/22 (scan pages 102-184). Fetched 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3 follow-up).
+Provenance note: The text is the no.wikisource.org transcription as rendered by the site (MediaWiki action=render), fetched 2026-12-04 and turned into plain text by a fixed script: tags removed, block elements set on their own lines, runs of spaces and of blank lines reduced to one, non-breaking spaces made plain; the site's header box, page-number links and footnote markers are dropped. A second fetch of every page, converted by the same script, gave the same text byte for byte. No word of the transcription is changed. Removed from the main page after the title page: the site's contents box headed "Innhold (ikke i originalen)" and the site's public-domain banner (158 lines of the converted text). The proofreading state of the scan pages, read from each page's wikitext: the title page is proofread (pagequality 3); every other page fetched (scan pages 4-8 and 100-185) is pagequality 1, uncorrected OCR, as the bot left it. The text is therefore unproofread OCR of a clean roman-type print: read the scan before quoting. The language is the Dano-Norwegian of 1687 as printed in 1883. Rights basis: public domain by date; the edition is of 1883 and the law of 1687.
+Content note: An extract of the law: Book 2 only, with the front matter. Title page at file lines 13-28; Mejlænder's Forord from file line 30 (the 1688 Copenhagen quarto and the manuscript in the university library at Christiania are named as the basis of the edition; signed "Christiania i Mai 1883. Otto Mejlænder", file lines 139-141); the King's Fortale from file line 143 ("Vi Christian den Femte ...", given at Copenhagen on 15 April 1687, file lines 297-299); "Anden Bog. Om Religionen og Geistligheden" from file line 311 (1 Capitel "Om Religionen" at file line 317), to the end of chapter 22 at the end of the file. Books 1 and 3 to 6 are on the same site and not taken.
+
+______________________________________________________________________
+
+Kong Christian den Femtes
+
+Norske Lov
+
+af 15de April 1687.
+
+Udgiven
+
+af
+
+Otto Mejlænder.
+
+Christiania.
+
+P. T. Mallings Boghandels Forlag.
+
+1883.
+Den i Kjøbenhavn Aar 1688 paa Lovrevisionskommissæren
+Caspar Schøllers Forlag med kongeligt Privilegium
+paa 30 Aar udkomne Kvartudgave har i Forening
+med det i vort Universitetsbibliothek beroende og saavidt
+bekjendt eneste existerende Haandskrift af Christian den
+Femtes norske Lov dannet Grundlaget for nærværende
+Udgave. Haandskriftet er en i kaligrafisk og øvrige Henseender
+pragtfuldt udstyret Pergamentcodex, skrevet af kongelig
+Archivskriver Johannes Lauerentzen, om hvem det er
+oplyst, at han i 1683 blev bevilget en vis aarlig Løn i
+Anledning af at han var antagen „til at renskrive de
+Exemplarer af Lovene (det vil sige Christian den Femtes
+danske og norske Lov), som udi Vores Archiv og Danske
+Cancelli skulle henlægges og forvares.“ I Overensstemmelse
+hermed haves i Kjøbenhavn tvende af bemeldte
+Lauerentzen skrevne Exemplarer af Christian den Femtes
+danske Lov nemlig Geheimearchivets Haandskrift, der ligeledes
+er en prægtig udstyret Pergamentcodex, og Cancelliets,
+der er kaligrafisk skrevet paa Papir. Haandskriftet
+af norske Lov beroede i det danske Geheimearchiv indtil
+det i 1824 af Fredrik den Sjette skjænkedes til vort Universitetsbibliothek. Foran Lovens Fortale findes en med
+to af Lovkommissærernes egenhændige Underskrifter forsynet
+Skrivelse af følgende Indhold:
+
+Stormegtigste Allernaadigste Arve-Konge
+og Herre.
+
+Eftersom Vi have bekommet Eders Kongl. Mayts
+Allernaadigste Befaling af dato d. 23 Januarii 1683, at
+foretage og med fliid at overveie det os tilskikkede Project
+af dend Norske Lovbog, som de af Eders Kongl.
+Mayt dertil allernaadigst forordnede Commissarier hafde
+forferdiget, om noget derudinden kunde være at forandre
+eller forbedre; Item om noget, som kunde være fornøden
+at indføres, var udelukt, eller det, som var indført, ikke
+saa lige kunde være Norgis Lov, skik og Sædvane conform,
+eller og stride imod Eders Kongl. Mayts absolutum
+Dominium og Arve-Regiering; og ellers hvis saavel
+Materien, som Stiilen og ordenen kunde angaa, flittigst
+at i agt tage, paa det samme Verk kunde naae sin fuldkommenhed,
+med videre efter Eders Kongl. Mayts allernaadigste
+Befalings indhold; Da have Vi det, allerhøistbemelte
+Eders Kongl. Mayts Befaling gemeß, efter allerunderdanigste
+skyldighed hermed forrettet saaledis som vi
+retteligst og forsvarligst have kundet eragtet: Hvilket Vi
+allerunderdanigst ville formode i Høy Kongelig Naade at
+vorde optaget; forblivendis stedse efter allerunderdanigste
+pligt og skyldighed
+
+Eders Kongl. Mayts Allerunderdanigste Tropligtskyldigste
+Tienere
+
+M. Moth. C. Schøller.
+
+Den oprindelige Kvartudgaves Text maa vistnok
+ansees som den officielle, da det var med saadant Indhold
+Loven ved offentlig Foranstaltning første Gang offentliggjordes
+ligesom det ved Forordning af 14 April 1688
+paalagdes alle „saavel Over- som Underdommere og
+Rettens Betjentere i Norge fra førstk. St. Mikkelsdag i alle
+forekommende Sager og forefaldende Leiligheder efter bemeldte
+Lovbog at kjende og dømme og i alle Maader sig
+rette og forholde.“ Paa den anden Side synes det ikke
+uantageligt, at Hensigten med Istandbringelsen af et
+saa vidtløftigt og kostbart Arbeide som de ovennævnte
+Haandskrifter til Henlæggen i Geheimearchivet og Kancelliet
+maa have været at tilveiebringe Normaler for begge Love
+til bestandig Opbevarelse og Sammenhold i forekommende
+Tilfælde. Da imidlertid Haandskriftet af den norske Lov
+paa flere Steder lider af saa aabenbare Feil og navnlig
+Udeladelser, at nogen gjennemgaaende ordentlig Konference
+af samme ikke kan være foretaget, er det uskikket til at
+bruges som udelukkende Grundlag for en til praktisk Brug
+bestemt Lovudgave, hvorimod det altid vil have et stort
+Værd som kritisk Hjælpemiddel ved Lovtextens Revision.
+Heldigvis er den oprindelige Kvartudgave af norske Lov,
+bortseet fra den aldeles inkonsekvente og uensartede Retskrivning,
+et om end ikke feilfrit saa dog usædvanlig godt
+Trykningsarbeide, og dens Text er derfor af mig bleven
+bibeholdt overalt, hvor ikke ganske overveiende Grunde
+have forekommet mig at tale derimod. Uoverensstemmelserne
+ere paa ethvert Sted blevne angivne i Noter.
+Med Hensyn til Valget mellem de tvende ovennævnte Texters Varianter har jeg tildels fundet Veiledning i de
+Afskrifter af den norske Hovedkommissions Udkast og det
+danske reviderede Udkast til Loven, som vort Rigsarkiv
+besidder. I enkelte Artikler nemlig Lovens 1—22—14,
+5—2—4 og 6—4—14 har jeg troet at burde afvige fra
+begge Texters Ordlyd, hvorom selvfølgelig ligeledes fornøden
+Bemærkning er bleven gjort. Ved Lovens 3—12—16
+har jeg anmærket et i begge Udkastene værende
+Variantudtryk, der ved Lovens endelige Affattelse eller
+ved Trykningen i Danmark synes at være bleven misforstaaet.
+
+Med Hensyn til Citater og Henvisninger forøvrigt
+har jeg indskrænket mig til at betegne ved Klammer og
+Anførsel af vedkommende Lovbestemmelse de Artikler, som
+i senere Love ere blevne udtrykkeligen nævnte som
+ophævede. Herved har jeg dog til Forebyggelse af
+Citatets Hyppighed bibeholdt den i Udgaven af 1852
+brugte Betegnelse for Kriminallovens Forandring af Lovbogens
+Artikler, idet de Artikler, der aldeles ere hævede
+ved Kriminallovens Kap. 28 § 12 ere betegnede ved
+Stjerner foran og efter Artikeltallet, og de Artikler, hvis
+Straffebestemmelser alene ere hævede ved samme Lovs
+Kap. 28 § 13, ved een Stjerne efter Artikeltallet. Ved
+3 Lovsteder (3—12—14, 3—14—34 samt 6—12—3),
+hvor Ophævelsen kun er partiel, er Kriminallovens Kap.
+28 §§ 12 eller 13 ligefrem citeret.
+
+Christiania i Mai 1883.
+
+Otto Mejlænder.
+
+Vi Christian den Femte
+
+af Guds Naade, Konge til Danmark
+og Norge, de Venders og Gothers, Hertug
+udi Slesvig, Holsten, Stormarn og Dytmersken,
+Greve udi Oldenborg og Delmenhorst,
+giøre hermed for alle vitterligt, at saasom Guds Frygt
+og Retfærdighed ere de tvende fornemste Støtter og
+Hovedpillere, med hvilke Lande og Riger udi deris bestandige
+Flor og Velstand befæstis og opholdis, og derfor
+ligesom Gud allermægtigste til det første haver givet os
+en stor Anledning i disse Nordiske Lande, hvor hand saa
+naadeligen haver ladet antænde sit Ords og Evangelii
+klare Lys, som aabenbarligen over alt iblandt os skinner
+og lyser til den sande og rette Religions Bestyrkelse, som
+bestaar i en fornuftig og retsindig Guds Frygt og
+Dyrkelse: Saa er og til det andet, som er Ret og
+Retfærdighed i Lande og Riger at stadfæste højligen
+fornøden saadanne Love at beskikke og forordne, hvorved
+Retfærdighed fra al Vold og Indpas maa vorde
+beskærmet; Ti dersom et hvert Menniske var retsindigt og
+vilde nøjis med det ham med rette tilkom, og ikke søge
+sin Næstis Skade, men giøre hannem den samme Ret, hand ville sig selv skulle vederfaris da giordis ingen Lov
+fornøden, men derfor sættis Loven, at de Retvise og Fredsommelige
+maa nyde deris Ret og de Uretvise og Uretfærdige,
+som ikke ville giøre ret efter det, som i Loven
+skrevet er, kand vorde ved den Straf, som i Loven sat er,
+formeente at giøre uret. Dette have voris elskelige Forfædre,
+Højlovlige Konger i Danmark og Norge, meget vel
+og grundeligen overvejet og betænkt, som derfor, een efter
+anden, have til deris Undersaatters Tarv og Nytte sat
+Lov og Ret i Rigerne; Men eftersom Loverne i gamle
+Tider bestod mere i Undersaatternis Ihukommelse, end i
+nogen skriftlig forfattet Lovbog, da have de fordum høistberømmelige
+Konger udi Norge for nogle hundrede Aar siden
+først ladet forfærdige adskillige skrevne Lovbøger, hvorefter
+Dommerne skulde dømme, og Undersaatterne rettis.
+Men udi særdelished lod Kong Magnus Haagenssøn, som
+formedelst at hand mere end hans Forfædre Loven forbedrede,
+blev kaldet Lagebæter, med Flid samle alle
+skrevne Love, som da omstunder hver paa sit sær Retterting
+udi Norge brugelige vare, dog udi adskilligt uovereensstemmende,
+og paa det at Undersaatterne, som hafde
+een Gud, een Tro, een Konge udi eet Rige, ikke skulde
+være adskilte ved sære Lovbøger og Rettergang, tog deraf
+saa meget, som til Landets og Indbyggernis Tarv kunde
+tiene, og udi een sær Lovbog lod forfatte, hvilken og alle
+Norgis Indbyggere siden have fult, saa at det hele Rige
+derefter er bleven rettet og dømt. Endeligen, som ved
+Tidens Længde og Tungemaalets merkelig Forandring,
+Tid efter anden, meget derudi fantis, som bedre Oplysning
+behøvede, have efterfølgende Konger ofte været foraarsagede
+ved mange og adskillige Rettebøder og aabne
+Breve, samme Love at forandre og forklare, indtil at
+voris elskelige kiere Hr. Farfader, højloflig Ihukommelse, Kong Christian den Fierde, efter Norgis Rigis Indbyggeris
+allerunderdanigste Ansøgning og Begæring, sig
+allernaadigst forretog Norgis Lov, som for hans Kongelige
+Regærings Tid hafde været saa tvilagtig og mørk, saaledis
+at forklare, forbedre og udi god Orden sætte, at
+den baade af Dommerne og Parterne letteligen kunde
+forstaais og følgis, hvilket og i saa maader er bleven
+fuldbyrdet, at Norgis Lov med alle gamle og ny Rettebøder,
+saa mange som efter Tidernis Tilstand tienlige
+vare, hver paa sin Stæd ere blevne indførte, og udi een
+Bog Aar 1604 til Trykken forfattede. Men som Vi
+allernaadigst vare komne udi Erfaring, at endnu adskilligt
+ydermere kunde tiene, og højligen behøvedis til samme
+Lovbogs videre Forbedring, Vi og allerede allernaadigst
+hafde givet voris Danske Lov menige Undersaatter i vort
+Rige Danmark til Gavn og Beste; Da, paa det at alle
+og en hver skulle kiende og fornemme, at Vi lige Kongelig
+Omsorg drage for vore kiere og tro Undersaatter udi alle
+vore Riger og Lande, og til den Ende udi særdelished,
+at Ret og Retfærdighed over alt kunde have lige Gænge,
+og det gemene Beste mueligst befordris, have Vi for got
+befundet, og fornøden eragtet, at den hid til dags brugelige
+Norske Lovbog, med forrige Recesser, saavelsom andre
+Kongelige Ordinantzer og Forordninger, Norge vedkommende,
+som udi højstbemælte vor Sl. Hr. Farfaders, og
+udi vor elskelige kiere Hr. Faders Sl. og højværdigst
+Ihukommelse Kong Friderik den Trediis, saavelsom
+voris egen Kongelige Regerings Tid vare udgangne, paa
+ny bleve efterseete, paa det at alt hvis derudi endnu
+befantis vanskeligt at forstaa, med tydeligere Ord kunde
+forklaris, enhver Materie ordenlig til sit beqvem Stæd
+henføris, og udi visse Bøger og Capitler saaledis fordelis,
+at denne Norske med voris tilforne given Danske Lovbog udi Orden, Mening og Ord det meste mueligt var, og
+hvor Norgis Beskaffenhed det ej anderledis fornødenlig
+udkrævede, kunde overeensstemme. Ti have Vi allernaadigst
+anbefalet nogle af vore tro Undersaatter og Betiente, som
+udi Norgis Lov, og om Landets Tilstand kyndige vare,
+dette Verk strax at forretage og fuldfærdige; Og da det
+saaledis forfattet var, have Vi det end ydermere ved
+andre af vore Raad og Betiente udi begge vore Riger,
+Danmark og Norge med Flid ladet oversee og grundeligen
+overveje, saa og endelig selv givet vor allernaadigste
+Slutning paa alt hvis, som for billigt, eller fornøden,
+kand have været eragtet derudi enten at tilsætte, forandre
+eller fratage. Og er særdelis udelat: Først alt hvis som
+ikke kunde beqvemme sig med vor Kongl. Souveraine Arve-Regærings
+Ret: Dernæst er og udelat hvis som hidindtil
+er befundet at have foraarsaget baade formedelst Meeneederi
+stor Guds Fortørnelse, saovelsom formedelst vitløftige og
+langvarige Processer stor Bekostning og Armod hos Undersaatterne,
+og dog hverken Sandhed ved de Midler, eller
+slig Lovens Maade at være kommen for Lyset langt
+mindre den Nødlidende til sin Ret. For det tredie er
+ogsaa af denne Lovbog udelat alt hvis Politien egenlig
+vedkommer, hvorom ingen saa stadige Love, eller Anordninger,
+kand giøris, som jo efter Tidernis Lejlighed een,
+eller anden, Forandring kunde behøve; Hvorfore Vi slige
+foranderlige Love og Anordninger, som ubrødeligen dog
+alligevel skal holdis, indtil anderledis allernaadigst vorder
+anordnet, i en sær Bog, Politi-Ordning kaldet, ville lade
+forfatte, og ikke ville have dennem indførte, eller beblandede,
+med denne Lov, som i vort Rige Norge udi stædsvarende
+Brug herefter skal forblive. Endelig eftersom
+Loven bør at være skikket efter hver Mands Tarv, lige
+billig og lige taalig for alle, saa at ingen ved Loven enten nyder nogen Fordeel, eller tager Skade frem for
+andre, saa er og udelat alt hvis i saa maader nogen
+frem for andre sig enten til Fordeel, eller Skade, hvad
+heller det maatte bestaa i blotte Ord, eller Gierningen
+selv, kunde tilegne. Hvis ellers Privilegier og Friheder,
+som Loven, Recesserne og endeel Forordninger tilforn
+ikkun tilegnede dennem, hvis Forfædre i Begyndelsen med
+deris Dyd og Tieniste for Riget og Fædernelandet dislige
+Privilegier hafde forhvervet, derom have Vi, for at opmuntre
+alle til Dyd paa sine Tider og Stæder, giort
+saadan allernaadigst Anordning, at forbemælte Privilegier
+og Friheder skal strække sig til alle vore kiere og tro
+Undersaatter i Almindelighed saaledis, at alle de, som
+formedelst deris Dyd og Dygtighed af Os til noget
+Embede, eller Forretning, hvoraf de selv kand have nogen
+Ære og Berømmelse, vorde bestilte og antagne, alle foromrørte
+Privilegier, Friheder, Ære og Værdigheder nyde.
+Og er saaledis dette vigtige Verk ved Guds Naadis
+Bistand og efter lang Ynske nu fuldfærdiget og kommet
+til den Ende, at det efter vor allernaadigste Befaling er
+vorden trykt, hvorved Vi alle forrige Love, Ordinantzer,
+Recesser og Forordninger, saa vit de her ikke findis indførte,
+ville ganske have ophævede, og ej i nogen maade,
+tillade, at, saasom de til ævig Tid bør at være magtisløse,
+og uden nogen Brug, de da efter denne dag enten
+af Parterne i nogen Rettergang maa brugis, eller af
+Dommerne i forrefaldende Sager anseis; Ti byde Vi og
+alvorligen befale alle og enhver, ihvo de og ere, som
+bygge og boe udi vort Rige Norge, eller derudi noget
+Gods eje, eller sig der opholde, at de rette sig efter alt
+hvis her staar skrevet i denne Lovbog, saa fremt de ville
+undgaa den Straf, som i den sat er, og ikke have forbrut
+al Kongl. Hyldest og Naade. Særdelis strengeligen befalis Dommerne og alle, som dømme skulde, at de udi
+alle Sager, som dennem forrekomme, denne Lov som en
+Rettesnor følge, og derefter retsindeligen kiende og Dom
+afsige uden nogen Anseelse til Vold, Magt, Højhed,
+Frændskab, Venskab, Had, eller Avind, og hielpe hver
+mand til Rette, den Ringe og Fattige saavelsom den
+Høje og Rige, Indlændiske og Udlændiske, og med deris
+Domme frelse alle dennem, som med Vold tvingis, særdelis
+fattige Enker og faderløse Børn, paa det at Sandhed,
+Retfærdighed og Fred maa boe i Landet, og den
+retfærdige og højeste Dommeris Naade og Miskundhed
+maa styrkis og formeris over voris Kongl. Arve-Huus,
+vore Arve-Riger og Undersaatter til bestandig Velstand
+med timelig og ævig Velsignelse. Givet paa vort Slot
+Kiøbenhavn den Femtende Aprilis Aar efter Christi Fødsel
+Et Tusinde Sex Hundrede Firesindstyve og Syv, voris
+Regærings Attende.
+
+Anden Bog.
+
+Om Religionen og
+
+Geistligheden.
+
+1 Capitel.
+
+Om Religionen.
+
+Den Religion skal i Kongens
+Riger og Lande alleene tilstædis,
+som overeens kommer
+med den Hellige Bibelske
+Skrift, det Apostoliske, Nicæniske
+og Athanasii Symbolis,
+og den Uforandrede Aar et
+tusind fem hundrede og tredive
+overgiven Augsburgiske
+Bekiendelse, og Lutheri liden
+Catechismo.
+
+2 Capitel.
+
+Hvo der maa prædike og
+til Præste-Embedet kaldis
+og indviis.
+
+1 Art.
+
+En hver Indlændisk, eller
+Udlændisk, som er til sinds
+at lade sig bruge paa Prædikestoelen,
+om hand end
+skiønt er Magister Philosophiæ,
+skal først tage af Professoribus
+Theologiæ i Kongens
+Universitet en Attestation
+om sin Forfremmelse
+i Guds Ords Kundskab; Dernæst
+skal hand have af Theologis
+i fornævnte Universitet
+et skriftligt Vidnisbyrd om
+sine Gaver paa Prædikestoelen.
+Og naar hand saaledis
+Literas Attestationis
+og Dimissionis bekommet
+haver, og derhos ført et got
+stille Levnet, uden ny Noder
+og anden Letfærdighed, maa
+hand og ikke ellers, tilstædis
+at lade sig høre paa Prædikestoelen,
+og tage Kaldsbrev,
+hvor hand lovligen
+kand blive kaldet.
+
+2.
+
+Saa skal hand og have
+et Utvilagtigt Vidnisbyrd fra
+Universitetet om sin Lærdom,
+Levnet og Omgængelse, før
+end hand til Præste-Embedet
+indviis. Og hvis nogen Studiosus,
+som haver sit Testimonium Academicum fra
+Universitetet bekommet, ikke
+strax derefter bliver kaldet
+til noget Præste-Embede, da
+skal hand, naar hand siden
+bliver kaldet, og til Embedet
+skal indviis, ogsaa fremvise
+for Superintendenten utviflagtig
+Bevis fra de Stæder,
+som hand imidlertid har opholt
+sig paa, og i sær fra
+Provsten og Præsten, i hvis
+Provstie og Meenighed hand
+levet haver, at hand haver
+levet skikkelig, end og i Klædedragt,
+og sig paa Prædikestoelen
+øvet; Og skal Provsten
+og Præsten meddeele ham
+saadan Bevis uden Betalning.
+
+3.
+
+Men paa det den studerende
+Ungdom deris nødige
+Øvelser i Prædiken ikke skal
+betagis, da skal i alle Gymnasiis
+og største Skoler forordnis,
+at den, som sig i
+Prædiken vil øve, det in
+Gymnasiis for Professoribus,
+og i Skolerne for Rectore
+og hans Medtienere, giøre
+kunde, hvor een hver da om
+sin Feil med Frugt kand
+advaris.
+
+4.
+
+Ingen maa stædis til noget
+Præstekald, som ikke er
+sine fulde fem og tyve Aar.
+
+5.
+
+Ingen Student, som sig
+med Lejermaal forseer, maa
+efter første Forseelse, førend
+to Aar ere forløbne, bevilgis
+enten Skole, Dægne- eller
+Præstekald, at betiene; Siden
+skal hand pligtig være at
+føre med sig til Superintendenten
+rigtig Vidnisbyrd om
+sit Livs og Levnets Forhold
+og Forbedring, og
+derhos Kongens Bevilling,
+at hannem er tillat Kald at
+maa betiene, saa fremt hand
+ellers til noget skal stædis
+og forfremmis, hvilket dog
+ikke bør at skee i det Sogn,
+som Forseelsen er begangen;
+Men hvis saadan Forseelse
+anden gang begaais, da bør
+hand aldrig nogen Prædikestoel
+at betiene.
+
+3 Capitel.
+
+Hvorledis Præster skal
+
+kaldis.
+
+1 Art.
+
+Naar noget Kald ledigt
+vorder, da skal Provsten strax,
+eller det snariste skee kand,
+sig der hen begive, og af
+Prædikestolen med Menigheden
+giøre flittig Bøn til
+Gud, at hand Kirken med
+en god Præst og Tiener vil
+forsyne.
+
+2.
+
+Derefter kalder den, som
+Rettighed dertil haver, saadan
+een Person, som hand
+agter beqvem at være, og
+lader hannem høre af Menigheden,
+som hand er kaldet
+til, i Provstens Nærværelse,
+saa fremt Tiden og Stæden
+det i nogen Maade tilstæde.
+Og hvis Menigheden da
+imod hannem noget haver
+billigen at kunde sige, enten
+paa hans Liv og Levnet,
+eller paa hans Gaver, maa
+de det ved Supplication, eller
+Memorial, paa behørige Stæder
+med Superintendentens
+og Provstens Paaskrift andrage,
+og deris Bevislighed
+derpaa tillige lade følge; Og
+hvis befindis noget Uskikkeligt
+hannem at være overbevist,
+da bør hand uden videre
+Proces ej at nyde Kaldet,
+men en anden dertil at
+kaldis; Men haver Menigheden
+imod samme Person
+intet med Billighed at sige,
+da skal hand begive sig til
+Superintendenten som hannem
+skal overhøre, og hvis
+hand hannem i Lærdom og
+Levnet skikkelig befinder, da
+skal hand hannem til Præste-Embedet
+uden Ophold indvie
+med deforordnede Ceremonier.
+
+3.
+
+Og naar hand indviet er,
+skal Superintendenten med
+sit beseglet Brev forskikke hannem
+til Provsten, og skal saa
+Provsten om Søndagen, eller
+den næste Hellig Dag derefter,
+i Prædiken tale hans
+Beste for den gandske Menighed
+og Stædets Øvrighed,
+eller Patron, og oplæse Superintendentens Brev, at
+hand er rettelig kaldet, overhørt
+og til Embedet ordineret
+at være deris Prædiker
+i Ordet, meddele dennem
+Christi Sacramenter og dennem
+i deris Saligheds Sag
+betiene.
+
+4.
+
+Hvor tvende, eller trende
+Sogner, ere annexerede, og
+af Kongens Undersaatter een
+haver Ius Patronatus til det
+ene, og en anden til det
+andet Hovedsogn, eller Annex,
+da, paa det Sognene kand
+blive tilsammen, som de af
+Arrilds Tid været have, og
+Præsten af dem samtlige
+kand have sin tilbørlig Underholdning,
+da bør Patroni
+at skifte imellem sig, at den
+ene kalder Præst til samtlige
+Sogner den ene gang,
+og den anden den anden
+gang, og saa holder det altid,
+naar Præst kaldis skal; Dog
+hvis det ene Sogn, enten
+Hovedsogn, eller Annex, skulle
+befindis dobbelt saa got af
+Indkomst, som det andet, da
+skal Patronus dertil have
+Magt at kalde to gange til
+Sognene imod den, som er
+Patronus til det ringere Sogn,
+med mindre Patroni imellem
+sig selv, enten tilforn anderledis
+ere foreenede, eller herefter
+foreenis kunde. Iligemaade
+haver Kongen bevilget,
+at der maa holdis med
+de Sogne, som Kongen haver
+sig forbeholdne, enten de ere
+Hovedsogne eller Annexer.
+
+5.
+
+Forsømmer nogen af Kongens
+Undersaatter, som Rettigheden
+haver, at kalde inden
+sex Ugers Udgang, efter
+Kaldet er ledigt vorden, da
+haver hand sin Rettighed den
+gang forbrut; Men befindis
+den Person, som i rette Tid
+kaldet er, ikke skikkelig, tienlig,
+eller dygtig til saadant
+højt Embede at betiene, naar
+hand af Superintendenten
+overhøris, og Superintendenten
+derom sin skriftlig
+Erklæring fremskikker, da bør
+om saadant tilforn udgivet
+Kaldsbrev ikke videre Proces
+at drivis; Men den, som Rettigheden haver, fri stande
+til nyt Kald at træde.
+
+6.
+
+End hender det sig, at
+enten en Capellan kaldis til
+at vorde Sognepræst, eller
+en Sognepræst andenstæds
+fra bliver kaldet til at være
+Sognepræst i et andet Stigt,
+eller paa et andet Stæd, da
+skal hand og først forskrivis
+til Superintendenten og sig
+for hannem angive, før end
+hand af Provsten indsættis
+i samme Embede.
+
+7.
+
+Ingen, som noget Præste-Kald
+begærer, maa derfor
+nogen Gave byde, eller give;
+Dog maa hand give Skriverne,
+som Kaldsbrevet og
+Confirmatzen skrive, noget for
+deris Umage, hver et Lod
+Sølv eller to, i det højeste.
+
+8.*
+
+Befindis nogen enten ved
+sig selv, eller andre, Gave
+at have budet, eller givet,
+for Kald, miste ikke alleniste
+det Kald, men endog aldrig
+tilstædis til noget andet derefter,
+og den, som Gave for
+Kald haver annammet, give
+ikke alleniste dobbelt igien
+til næste Hospital, men endog
+miste sit Embede, om hand
+haver noget; Men haver hand
+selv Jus Patronatus til Kaldet,
+da bør hand at miste
+sit Jus; Og skal den Person,
+som til Præste-Embedet skal
+indviis, være forpligtet at
+giøre sin højeste Eed for
+Superintendenten, at hand
+hverken selv, eller ved andre,
+haver budet, givet, eller lovet,
+nogen Gave for at bekomme
+Kaldet. Befindis og nogen
+paa anden ulovlig Maade,
+enten at have udgivet Kaldsbrev,
+eller Kaldsbrev annammet,
+da bør den, der kaldet
+haver, at miste sit Jus, og
+den der kaldet er, at miste
+aldeelis Kaldet.
+
+9.
+
+Ingen maa til Præste-Embedet
+indviis, uden hand
+til noget vist Kald og Embede
+er kaldet: Og ellers
+skulle alle, som kaldis til
+noget Kald, i hvem og Jus
+Patronatus til Kaldet haver,
+før end de til Embedet indviis,
+indskikke i Kongens Cancellie
+deris skriftlig Troskabs
+Eed.
+
+10.
+
+En hver, som til Præste-Embedet
+indviis, skal give
+til det Kongelig Universitet
+i Kjøbenhavn to Lod Sølv,
+som af Superintendenten skal
+indkrævis, og til Rectorem
+Universitatis aarligen fremskikkis.
+
+↑ Ordet haver mangler i Haandskriftet.
+
+↑ I Kvartudgaven staar: Kaldet.
+
+4 Capitel.
+
+Om Præsternis Embede
+
+med Tienisten i Kirken og
+
+Prædiken.
+
+1 Art.
+
+Ingen Præst skal have
+flere Kirker, end hand til
+Gavns med Prædiken, Sacramenternis
+Uddeelelse, Ungdommens
+Undervisning i
+Børnelærdom, og de Sygis
+Besøgelse, vel kand forrestaa.
+
+2.
+
+Hvert Sogn i Kiøbstæderne
+skal i det mindste have to
+Prædikere; Men hvor der
+er stor Menighed i een Bye,
+og ikkun et Sogn, der maa
+de have flere.
+
+3.
+
+Sognepræsten prædiker selv
+til Højmesse, og Medtieneren
+til Froprædiken og Aftensang,
+saasom paa et hvert
+Stæd hidindtil brugeligt
+været haver.
+
+4.
+
+Præsterne skulle forrette
+Gudstieniste i Kirken med
+Læsning, Sang, Bøn, Prædiken
+og Sacramenternis Uddeelelse
+paa den Maade og
+med de Ceremonier, som i
+vor Frue-Kirke i Kongens
+Residentz Stad Kiøbenhavn
+forholdis og brugis efter det
+Forordnede Ritual.
+
+5.
+
+Præsterne skulle forrette
+Gudstieniste i Kirken paa
+efterskrevne Tider om Aaret:
+Først paa alle Søndage. For
+det andet paa efterfølgende
+Hellige Dage: Tre Christi
+Hoved- Højtider, hver i tre
+samsælde Dage, Juel, Paaske
+og Pintze. Nyt-Aars eller
+Christi Omskærelsis Dag.
+Hellig tre Kongers eller
+Christi Aabenbarelsis Dag.
+Mariæ Renselsis Dag. Mariæ
+Bebudelsis Dag, hvilken
+skal holdis paa Palme-Løverdag,
+dersom den indfalder
+paa Palme-Søndag, eller
+derefter. Christi Himmelfarts
+Dag. St. Hans Bapistæ
+Dag. Mariæ Besøgelsis Dag.
+St. Mikkels Dag. Alle Helgens
+Dag. Item Skærtorsdag
+og Langfredag. For det
+tredie paa ordinarie Bededage,
+som i Kiøbstæderne
+skulle holdis hver Fredag af
+hver Sognepræst i sit Sogn
+det heele Aar igiennem; Men
+paa Landet den første søgne
+Onsdag, eller Torsdag paa
+de Stæder, hvor det er saa
+anordnet, i hver Maaned i
+Hovedsognet, og den anden
+i Annexen; Dog til Fields
+og ved Søesiden om Løverdagen
+for Almuens Mageligheds
+Skyld. Og skal Tienisten
+begyndis det tiligste
+mueligt er, saa den kand
+være endet, førend noget
+Ting holdis. For det fierde:
+Paa alle Onsdagene, eller
+Torsdagene, hvor det saaledis
+er anordnet i Faste,
+indtil Dimmel-Uge, paa
+Landet; For det femte: Paa
+de Tider i Kiøbstæderne,
+som hidindtil brugeligt været
+haver.
+
+6.
+
+Præsterne skulle i deris
+Prædikener forklare de forordnede
+Texter, og dennem
+henføre til Troens Lærdom
+og Christelige Skikke og Sæder,
+og rettelig lære Loven
+og Evangelium efter Guds
+aabenbarede Ord, og den
+Helliges Kirkis Symbola og
+den Uforandrede Augsburgiske
+Bekiendelse, og baade i Kirken
+saa vel som andenstæds i
+ærlige Forsamlinger, i Omgængelse
+og Besøgelser forderis
+mane deris Tilhørere at
+frygte Gud og ære Kongen,
+og i deris Liv og Levnet
+lade see Troens Frugter: Og
+særdelis saa lempe deris Prædikener,
+eftersom Tilhørernis
+Forhold mest udkræver.
+
+7.
+
+De skulle i deris Prædikener
+og Forklaringer ej fremføre
+noget, som er mørkt og
+vanskeligt at forstaa: Ej heller
+bevise deris Visdom og Skarpsindighed
+paa det hellige
+Stæd; Men alting giøre til
+Christi Menigheds Opbyggelse.
+
+8.
+
+De skulle ej heller sige,
+hvad dennem selv lyster; Men
+hvad der hører til Sagen
+skulle de paaminde med klare
+og velforstandige Ord.
+
+9.
+
+De skulle holde sig fra
+allehaande Skjenden og Forhaanelse,
+saa at de ingen
+røre ved Navn: Alleniste
+skulle de straffe Synden i
+Almindelighed, og saadant,
+som de have hørt og vide
+for vist, hvad de ej have
+sandfærdeligen hørt tale om,
+det skulle de tie; Og i Særdelished
+skulle de vare sig,
+at de intet af deris privat
+Affecter, eller Had, paa det
+Hellige Stæd tale og fremføre,
+og saaledis sig selv
+hævne.
+
+10.
+
+De skulle ikke heller hadskeligen
+lade ilde paa andre,
+som have anden Trois Bekiendelse;
+Men naar fornøden
+giøris, og mand frygter
+for Forargelse, eller Forførelse,
+skulle de med Beskedenhed
+Menigheden derom advare
+og formane.
+
+11.
+
+De skulle ej giøre deris
+Prædikener alt for vitløftige,
+og ej dem over een Time
+forlænge den gemeene Mand
+til Kiedsommelighed og dis
+mindre Opbyggelse, som alt
+for meget paa een gang ikke
+fatte og beholde kand.
+
+12.
+
+De skulle altid slutte deris
+Prædikener med Bønner til
+Gud, for Guds Ords fri
+Fremgang, for Kongen og
+det Kongelige Arve-Huus, for
+Øvrighed og for den almindelig
+Nødtørft.
+
+13.
+
+De skulle tvende gange om
+Aaret, Palme-Søndag og
+fierde Søndag i Advent oplæse
+efter Prædiken i enhver
+Meenighed de Kongelige Love
+om dem, som sig fra Naderens
+Sacramente skulle entholde,
+om Sværen, om Helligbrøde
+og om Børnetugt.
+
+14.
+
+Præsterne paa Landet skulle
+uden nogen Forsømmelse endeligen
+anvende den sidste Deel
+af Prædiketimen til Børnelærdommens
+Forklaring med
+Lutheri Udleggelse, paa det
+de Gamle saa vel som de
+Unge ret til Grunde maa
+forstaa samme Lærdoms Mening
+og den vide at føre til
+Brug i Liv og Levnet, hvilket
+i Synderlighed af Præsterne
+drivis skal. Og naar Dagen
+er stakket om Vinteren, og
+Præsten haver flere Tienister
+skal hand dog i Enden
+af hver Prædiken oplæse een
+gang, eller to, Lutheri egen
+Forklarings Ord over den
+Deel, som hand ellers noget
+lidet ydermere forklare skulle.
+
+15.
+
+Iligemaade skulle Præsterne
+i Kiøbstæderne ogsaa
+anvende den siste Deel af
+Aftensangs Prædiken paa
+forskreven Maade med Børnelærdommens
+Forklaring.
+
+16.
+
+Til alle Tolvprædikener,
+hvor de i Brug ere, skal prædikis
+Catechismus, uden paa
+de store Højtider, eller naar
+nogle særdelis Texter paa
+særdelis Tider ere forordnede;
+Saa skal og Catechismus
+prædikis til alle Aftensange
+om Løverdagen, hvor
+de i Brug ere, førend Skriftemaal
+holdis, og skal det
+ordentlig forrettis, at hvor
+den ene Præst haver sluppet
+den siste Prædiken, der skal
+den næstfølgende tage sin
+Text efter.
+
+17.
+
+Præsterne paa Landet skulle
+uden nogen Forhaling og
+Forsømmelse begynde Kirketienisten
+udi hver af deris
+Kirker, saa tilig, som mueligt
+er, om Sommeren og om Vinteren. Og Prædiken skal skee
+udi Annexerne paa saadanne
+Dage og Tider, som hidindtil
+haver været sædvanligt.
+
+18.
+
+Præsten maa ej lyse paa
+Prædikestoelen for noget, som
+ikke billigen dertil henhører,
+og som den Christen Kirkis
+Bøn ikke udkræver; Men kand
+paa Landet skikkeligen efter
+Tienisten paa Kirkegaardene
+vel forrettis; Men i Kiøbstæderne
+bør det at skee til
+Tinge. Og om noget giøris
+fornøden af Prædikestoelen
+at givis tilkiende, da skal det
+før Tienisten Præsten angivis,
+at hand, som det Stæds
+Respect best bør at have i
+Agt, kand vide om der bør
+at lysis derom, eller ej.
+
+5 Capitel.
+
+Om Præsternis Embede
+
+med Sacramenterne og
+
+lønlig Skriftemaal.
+
+1 Art.
+
+Præsterne skulle i Kirken
+forrette og uddeele de Hellige
+Sacramenter, Daabens
+og Naderens, aldeelis efter
+Christi egen Indstiftelse med
+den Læsning og Ceremonier,
+som sædvanlige ere.
+
+2.
+
+Saa fremt nogen Præst
+enten døber Børn, eller Naderens
+Sacramente forretter, i
+nogens Huus, uden Fornødenhed
+det udkræver, skal
+hand give til Straf fyrretyve
+Lod Sølv, og den, som
+det lader giøre, et hundred
+Lod Sølv.
+
+3.
+
+Børn skulle døbis i Kirkens
+Funt eller Bekken, og
+maa der til ej brugis noget
+Kar, Fad, eller Bekken, som
+til anden Brug i Husene ere
+beskikkede.
+
+4.
+
+Egte-Folkis Børn døbis
+strax efter Prædike-Tienisten,
+men Hore- og Slegfred-Børn
+skulle i Kiøbstæderne døbis
+efter tolv Slet, og paa Landet,
+naar de have offret med
+de Egte Børn, eller naar al
+Tienisten er ude; Og med
+saadanne Hore- og Slegfred-Børn
+maa ej offris.
+
+5.
+
+De skal være Vidnisbyrd
+og Faddere til Daaben, som
+ere ærlige og uberygtede
+Folk; Dog maa dertil ej
+fleere bedis, end fem af
+Mands og Qvindis Personer
+tilsammen.
+
+6.
+
+Hvo som lader sine Børn
+ligge udøbte uden Kirken
+over otte Dage, efter at de
+ere føde, paa de Stæder det
+skee kand, skal have forbrut
+tyve Lod Sølv til næste
+Hospital, som af Kongens
+Befalingsmand, eller Stædets
+Øvrighed skal indkrævis,
+som de agte at forsvare.
+Dersom Børnene ere svage,
+have hver Christne Forældre
+saadant tilbørlig i Agt at
+tage, at ingen Saligheds
+Middel bliver ved nogen
+Forsømmelse efterlat.
+
+7.
+
+Forsømme Forældrene at
+lade Barn komme til Daaben,
+og det uden Daab bortdøer,
+da stande de aabenbarlig
+Skrifte, som derudi ere skyldige.
+
+8.
+
+Børn, som for deris Svagheds
+skyld ere hiemme døbte,
+skulle, saa snart de komme
+til Pas, føris til Kirken, og
+deris Daab af Præsten stadfæstis
+og forkyndis i Faddernis
+Nærværelse paa den
+sædvanlig Maade.
+
+9.
+
+Men ingenlunde skulle de
+døbis igien, uden saa er, at
+der er Tvifl paa, om de ere
+døbte, og ej med Vidner bevisis,
+at de rettelig døbte ere.
+
+10.
+
+Præsterne skulle ingen annamme
+til Naderens Sacramentis
+Deelagtighed, med
+mindre de sig tilforn for
+Præsten have beteet, skriftet
+og annammet Afløsning.
+
+11.
+
+De skulle ikke tilstæde de Unge at komme til Sacramentet,
+førend de have vel
+fattet deris Børnelærdom, at
+finde deraf den rette Mening
+i Hiertet, og derhos
+hvorledis de skulle bekiende
+sig for Præsten, og vide at
+svare til Lutheri smaa Spørsmaal
+om sligt, og saa forstaa,
+hvad Afløsning haver
+med at føre: Saasom og de
+Gamle skulle i det ringeste
+vide Børnelærdommens bare
+Ord at forstaa: Item hvorledis
+de skulle begære at
+skriftis og hvad Herrens Nadere
+er, og hvad Nytte den
+haver med sig, og til hvad
+Ende de begære at bruge
+den.
+
+12.
+
+Men paa det ingen skal
+komme som af en Vane til
+Herrens Nadere ubereed og
+uværdig, skulle de, som enten
+først ville gaa dertil, eller
+have noget synderligt billigen
+at tage i Agt, gaa til Præsten
+nogle Dage tilforn, at
+hand beqvemmeligen med dem
+derom kand handle.
+
+13.
+
+Præsten skal mod de Tider,
+som hand veed Sognefolket
+sig til Herrens Naderis Brug
+helst plejer at ville samle,
+dennem advare, at de hans
+og deris egne Vilkor ville
+betænke, og ikke komme fleere,
+end hand kand betiene, og
+tilbørligen høre og undervise.
+
+14.
+
+Og eftersom alle ikke kand
+være lige forstandige, og
+ingen dog, som søger sligt
+hierteligen og ydmygeligen,
+bør uden vigtige Aarsager
+letteligen at forvisis, skal der
+flitteligen givis Agt paa dem,
+som endda sig gierne undervise
+lade, og anlove at føre
+saa Bod der paa, at de ej
+meere skulle findis saa ubereede,
+søgende nu af Guds
+Naade den rette Værdighed
+dertil uden al Motvillighed.
+Dette skulle Præsterne flittig
+have i Agt, som de det for
+Gud med en god Samvittighed
+kunde være bekient,
+og for deris Christen Øvrighed
+forsvare.
+
+15
+
+Men dersom Præsten befinder
+nogen aldeelis ubereed
+og motvillig til at lade sig
+undervise, da skal hand hannem
+i Skriftestoelen advare,
+at hand holder sig fra Sacramentet,
+indtil hand retter
+sig, og lærer noget bedre.
+
+16.
+
+Ingen skal med Haands
+Paaleggelse af Præsten afløsis,
+uden hand af et angerfult
+Hierte begærer sine Synders
+Forladelse; Og skal den,
+som skrifter, i Almindelighed
+bekiende sine Synder for
+Præsten og om noget nager
+hannem i hans Samvittighed,
+skal hand ikke bluis ved
+at sige det frem; Men alle
+Synders Opregnelse, eller
+hvers i sær, udkrævis her
+ikke.
+
+17.
+
+Præster skulle ingen Bandsatte,
+eller som for Letfærdighed,
+Manddrab, Tyveri,
+Meneed, eller andre aabenbarlige
+Laster, ere skyldige
+til at staa aabenbare Skrift,
+annamme til lønlig Skriftemaal,
+førend de Kirkens
+Disciplin udstandet have, med
+mindre de komme at ligge
+paa deris Sotteseng, og alvorligen
+i deris Sygdom begære
+at være deelagtige i
+Herrens Legeme og Blod,
+førend de døe, og sig dertil
+Christeligen skikke; Dog skal
+de, om de blive til Pas igien,
+alligevel Menigheden aabenbarligen
+forbede, og da at
+givis tilkiende, hvorfor de
+tilforn til Naderens Sacramente
+ere tilstædte.
+
+18.
+
+Det skal og agtis, at de,
+som ville gaa til Skrifte,
+skulle holde sig saa vit fra
+Skriftestolen, at Præsten kand
+der særdelis handle med den,
+som giør sin Bekiendelse,
+som og siden med een hver
+af dennem, at ingen anden
+det høre kunde, enddog det
+ellers skeer i den gandske
+Menigheds Aasyn i Skriftestolen,
+enten oppe ved Alteret,
+eller ikke langt derfra,
+saa andre blive neden i Kirken
+saa længe, uden Trængsel imellem sig, til den forrige
+faar sin Afløsning. Hvormed
+Præsterne saa vel som
+Klokkerne, eller Degnene og
+Substituterne, skulle have
+flittig Indseende.
+
+19.*
+
+Præsten maa ikke uden sit
+Kalds Fortabelse aabenbare
+hvad nogen for hannem i
+lønlig Skriftemaal bekient
+haver, med mindre det kunde
+angaa noget Forræderj, eller
+Ulykke, som ved Præstens
+Aabenbarelse kunde forrekommis;
+Og dog bør dens Navn,
+som det bekient haver, saa
+vit mueligt er, at fortiis.
+
+20.
+
+Ingen Præst maa tage
+Penge, eller anden Foræring
+af dennem, som komme til
+Skrifte i Kirken, enten der
+skeer lønlig eller aabenbare
+Afløsning.
+
+21.
+
+Præsterne maa ingen Ubekiente
+annamme til Naderens
+Sacramente, med mindre de
+føre deris Bevis med sig om
+deris Liv og Levnet fra den
+Stæds Præst, som de ere
+komne fra.
+
+22.
+
+Præsterne skulle ingen tilstæde
+at bruge Naderens
+Sacramente til verdslige Sagers
+Vidnisbyrd, eller Uskyldigheds
+Bekræftelse, men alleniste
+til Indstiftelsens endelige
+Aarsager.
+
+23.
+
+Præsterne skulle vide Tallet
+paa dem, som skulle være
+deelagtige i Naderens Sacramente,
+paa det der ikke paa
+Alteret skulle fattis Brød og
+Vin, og de saa nødis til
+anden gang al igientage
+Læsningen, eftersom de hverken
+Brødet eller Kalken, maa
+uddeele, før end de med Ordet
+og Bønnen ere helligede.
+
+24.
+
+Præsterne skulle holde efterskrevne
+fra Naderens Sacramente
+1. Dem, som ere aabenbare
+bandsatte og ikke igien
+afløste. 2. Dem, som forhærdeligen
+hænge ved nogen vitterlig Kætterj. 3. Afsindige
+Mennisker og ufornumstige
+Børn. 4. Saa mange,
+som haardnakkeligen leve i
+nogle aabenbare Laster,
+som Hoerkarle, Skørlevnere,
+Aagerkarle, Slemmere, Skiendegieste,
+Voldsmænd og allermest
+Guds Ords Forhaanere
+og Foragtere, som aabenbare
+og foruden al Guds Frygt
+synde.
+
+25.
+
+Ellers skal ingen forholde
+sig forlænge fra Naderens
+Sacramente, som veed med
+god Forskiel, hvad det er at
+annamme og bruge Herrens
+Legem og Blod. Ikke skulle
+heller de Unge sig længe derfra
+forholde, som ere komne
+til den Alder og Forstand,
+at de kunde gjøre Skilsmis,
+og vide, hvad paa saadant
+Stæd Christeligen forhandlis.
+Og skulle baade de, som
+enten i Visitatzer, eller og
+foruden, for deris gode Forfremmelse
+derudi ved Præsten,
+Provsten, eller Superintendenten
+dertil annammis,
+saa ogsaa alle de, der vide
+at giøre Regnskab for Ordenis
+Mening i hver Deel eenfoldeligen
+efter Lutheri Fortale
+i hans liden Catechismo,
+være alvorligen paaminte, at
+de bruge Sacramentet nogle
+gange om Aaret, og jo saa
+tit, som de finde nogen
+Anstød, som dem til saadan
+Aandelig Lægedom at annamme
+skulle bevæge.
+
+26.
+
+Entholder sig nogen over
+et heelt Aar fra Naderens
+Sacramente, da skal hand
+udstaa Kirkens Disciplin, og
+hvis hand, alle Advarseler
+u-agtede, bliver i saadan
+Fraholdelse fremturendis, da
+skal saa med hannem handlis,
+som her efter i det 9 Capitel
+mældis.
+
+27.
+
+Hvo som i Drukkenskab befindis
+den Dag, hand haver
+faaet Afløsning, eller brugt
+Naderens Sacramente, skal
+staa aabenbare Skrifte.
+
+28.
+
+Begaais af nogen til Guds Navns Bespottelse større Forseelse,
+eller anden Forargelse,
+da skal det og billigen med
+højere Straf anseis, efter
+som det befindis grovt at
+have været.
+
+6 Capitel.
+
+Om Præsternis Embede
+
+med Ungdommens Undervisning.
+
+1 Art.
+
+Præsterne paa Landet
+skulle med Sogne-Degnene,
+eller deris Substituter, undervise
+Ungdommen i Børnelærdommen,
+og det saa forskaffe,
+at hvis om Søndagen
+ej kand forrettis, dertil en
+anden Dag i Ugen bestemmis,
+saa tit, som efter hvert
+Sogns, eller Annexis Lejlighed
+mueligst skee kand. Og
+skulle Præsterne see til, at
+hand, som lærer Børnene,
+giør det stædse med al Flid
+og Alvorlighed uden Forargelse
+og Forsømmelse, saasom
+de selv baade i Provstens
+og Superintendentens Visitatz
+vil svare dertil.
+
+2.
+
+Dersom Ungdommen bliver
+forsømmelig at lære Børnelærdommen,
+skulle de af Præsten
+straffis derfor, og Forældrene
+alvorligen paamindis
+og formanis, at de jo holde
+deris Børn dertil, og dem
+ingenlunde derfra forholde,
+ej heller nogen af hvis unge
+Tyende de kunde have i deris
+Huse; Men at de end heller
+Morgen og Aften foruden
+daglige Bønner, besynderlig
+paa de Hellige Dage, lære
+de Unge over alt, som de
+have hos sig, det de selv
+tilforn have lært, indtil de
+af Præsten og Degnen rettis
+i hvis tilforn ikke vel var
+fattet, og ydermere i Lutheri
+Forklaring kunde undervisis,
+uden de ville hvergang derpaa
+klagis, være skyldige
+for Hellig Brøde, eller omsider
+straffis med Kirkens
+Disciplin, som for Motvillighed
+og Ugudelighed.
+
+7 Capitel.
+
+Om Præsters Embede med
+
+Husbesøgelse, Omsorg for
+
+de Fattige, Sygis og Misdæderis
+
+Besøgelse.
+
+1 Art.
+
+Præsterne skulle have synderlig
+Indseende med, end
+og stundum Huus fra Huus,
+hvor mest fornøden er, og
+beqvemmeligst skee kand, at
+de, som ere i deris Menigheder,
+nære sig redeligen, og
+holde deris Børn til Lære,
+Haandverk og anden Tieniste,
+hvorom der og alvorligen
+bør at skee Formaning af
+Præsterne.
+
+2.
+
+Præsterne skulle have Omsorg
+for de Fattige, og ikke
+alleniste formane Sognefolket
+til at give Almisse, men og
+gaa dem for derudi med et
+got Exempel. De skulle flitteligen
+tilsee, at hvis de
+Fattige givet og Christeligen
+tillagt er, de det nyde og
+bekomme.
+
+3.
+
+Præsterne skulle ideligen
+besøge de Syge og Vanføre,
+og flitteligen, naar Aarsag
+givis, paaminde Folket, at
+de betimeligen, naar de blive
+syge, sende Bud efter dem,
+at de kunde siden dis ideligere
+komme til dem, og give
+dem Paamindelse og gode
+Raad, og ej bie indtil den
+alleryderste Nød, med mindre
+nogen bliver af en brat og
+uforseet Sygdom forrasket.
+Hvor Præsterne ere da een
+gang kallede, did skulle de
+siden omstunden komme igien,
+eftersom den Syge haver
+behov, uden hand haver andre
+hos sig, som hannem med
+Undervisning og Trøst nok
+fyldistgiøre kunde; Men dersom
+de ikke kaldis, da ere de
+undskylte, om de ikke komme.
+
+4.
+
+Det er og billigt, at, dersom
+Præsten, der begæris
+af den Syge, behøver Fordringskab
+der hen at komme,
+det da hannem med Budet
+tilskikkis.
+
+5.
+
+Begærer og den Syge med
+Christelig Attraa at være
+deelagtig i Naderens Sacramente,
+da skal Præsten hannem
+det efter forregaaende
+Skriftemaal og Afløsning
+meddeele med de sædvanlige
+Ceremonier.
+
+6.
+
+Præsterne maa ikke i deris
+Besøgelser anmode den Syge,
+som ligger paa sin SotteSeng,
+om noget Verdsligt,
+som kunde hindre hannem i
+hans Christelig Beredelse til
+Døden.
+
+7.
+
+Præsterne skulle ofte besøge
+Misdædere, som for deris
+Misgierninger paa deris Liv
+side i Fængsel, at de kunde
+undervise dennem til deris
+Synders Vederkiendelse og
+Guds Naadis Tilflugt, at de
+retteligen kunde bereedis til
+Naderens Sacramentis Annammelse,
+som dennem, om
+de det begære, een eller to
+Dage, førend de rettis, skal
+meddeelis.
+
+8.
+
+De skulle og følge dennem
+til Retterstædet, og intet efterlade
+af den Undervisning og
+Formaning, som dem til deris
+Salighed kand givis, og ej
+overgive dennem, før end de
+blive henrettede.
+
+8 Capitel.
+
+Om Præsternis Embede
+
+med Egtefolk, Jordemodere
+
+og Barselqvinder.
+
+1 Art.
+
+Præsterne have intet med
+egte Personer paa Egteskabs
+vegne at skaffe, uden at trolove
+og vie dem tilsammen
+og at undervise deris bekymrede
+Samvittigheder.
+
+2.
+
+Trolovelsen og Samvielsen
+skulle de forrette med de
+sædvanlige Ceremonier.
+
+3.
+
+De maa ingen i de forbudne
+Led, ej heller nogle
+ubekiente, som ej ere deris
+egne Sognefolk, trolove, eller
+vie tilsammen, førend de
+fremvise deris Skudsmaal fra
+den Stæd de komne ere, eller
+have trofaste Vidner og Forlovere,
+at de for anden Trolovelse
+og Egteskab ere fri;
+Ej heller naar der er giort
+lovlig Forbud, før end ved
+endelig Dom er kient udi
+Sagen.
+
+4.
+
+De maa og ingen vie sammen,
+før end der om deris
+Egteskab er tre Søndage
+forkyndet paa Prædikestolen;
+Ej heller nogen Enkemand,
+eller Enkeqvinde, før end de
+have holdet Skifte og giort
+Rigtighed med deris Medarvinger.
+
+5.
+
+Trolovelser og Vielser
+skulle ej oldis i andet Sogn,
+end Fæstemøen, eller Qvinden
+er, og sig opholder udi, uden
+det skeer med hendis Sognepræstis
+Samtykke.
+
+6.
+
+Præsterne skulle alvorligen
+forbyde de trolovede Personer
+at søge Seng sammen, før
+end de i Kirken i Egteskab
+retteligen bliver samlede.
+
+7.
+
+Hver Præst skal have en
+Bog at tegne ved Dag og
+Tid deris Navne udi, som
+hand trolover og vier tilsammen,
+saa ogsaa de Børns,
+som hand døber i sit Sogn,
+Egte og U-egte tillige med
+Faddernis Navne.
+
+8.
+
+Præsterne skulle undervise
+Jordemodere, hvorledis de
+sig skulle forholde baade med
+Barselqvinderne og Fosteret,
+og skulle samme Jordemodere
+være ærlige og gudfrygtige
+Qvinder, som sig paa deris
+Embede forstaa, og boe paa
+beqvemmelige Stæder, saa
+vel de Fattige, som de Rige
+til Hielv. Samme Jordemodere,
+hvis de befinde Fosteret
+dødt i Moderens Liv
+skulle de det Gud befale, og
+giøre deris Flid til, at Moderen,
+som er forrespent, maa
+blive reddet; Men finde de
+Fosteret levendis, eller noget
+fremkomme, dog nær dødt,
+da skulle de alligevel ikke
+døbe det, førend det aldelis
+er født. Er Barnet i Livs
+Fare, efter at det fuldkommeligen
+født er, da maa
+Jordemoderen det døbe med
+Vand, og ikke andet, om
+Præsten ikke er ved Haanden,
+eller nogen skikkelig
+Mands Person, som er kommen
+til Skiels Alder.
+
+9.
+
+Præsterne skulle formane
+Barselqvinderne til Bøn og
+Paakaldelse for deris Foster,
+saa og at de sig indeholde i
+fem, eller sex, Uger, efter
+deris Barnefødsel, efter hvilken
+Tid de skulle holde deris
+Kirkegang; Dog egte Qvinder
+allene ledis i Kirken af
+Præsten, hvor det hidindtil
+haver været brugeligt.
+
+10.
+
+Præsterne skulle flitteligen
+i deris Prædikener formane
+Forældrene og i Synderlighed
+Qvinderne, at de med
+deris Børn have god Varetægt,
+at de ej for deris Forsømmelsis,
+eller Uagtsomheds
+Skyld, komme til Skade.
+
+9 Capitel.
+
+Om Præsternis og deris
+
+Medhielperis Embede, og
+
+Kirkens Myndighed imod
+
+de Ubodfærdige.
+
+1 Art.
+
+I Kiøbstæderne skal en
+hver Sognepræst i sit Sogn
+nogle af de gudfrygtigste,
+oprigtigste, ivrigste og beste
+Sognemænd tilforordnis, som
+skulle til Christelig Skik og
+Myndighed at erholde være
+hans Medhielpere og Bistandere,
+og om saa mueligt og
+tienligt er, skulle Kirkevergerne
+og de Fattigis Forstandere
+for andre dertil af
+Stigtsamptmanden, Superintendenten,
+Præsten og
+Borgemester og Raad forordnis,
+eller ogsaa i deris
+Stæd, eller til dennem tvende,
+eller fire andre, af de gudfrygtigste
+og beste efter Sognets
+Størrelse og Vilkor,
+til forordnis og brugis. Og
+som det fornemste, som der
+bør at agtis, er, at de et got
+ærligt Røgte og Vidnisbyrd
+om deris Levnet og Christelig
+Omgængelse have, saa
+bør og det der hos, saa vit
+mueligt er, havis i Agt, at
+saadanne dertil bestillis, som
+ikke med vitløftig Rejsen og
+Seglats deris Næring søge.
+Ikke heller maa de, der een
+gang der til ere vel forordnede
+uden vigtig Aarsager,
+eller andre beqvemme igien
+ere at bekomme, letteligen
+forløvis: Hvorfor de og for
+andre Bestillinger, som Formynderskab,
+Kæmners, Tingmænds,
+og dislige Bestillinger
+skulle være forskaanede.
+
+2.
+
+Paa Landet skal Kirkens
+Forsvar med Provstens Raad
+tvende af de Gudfrygtigste,
+beste og vederhæftigste Sognemænd
+til Kirkeværgere bestille,
+som og skulle være
+Præstens Medhielpere, og
+dog, om de for Besværings
+Skyld det ikke udstaa kunde,
+maa de hver tredie, eller
+fierde, Aar forandris, og
+imidlertid forskaanis for Rettens
+Betiening og Skydsfærd.
+
+3.
+
+Fornævnte Medhielpere og
+Bistandere skulle Præsten derfor
+tilforordnis. 1. At naar
+hand det af dem begærer,
+skulle de sig med hannem
+forsamle. 2. Udi alt hvis
+hans betroede Tilhøreris skikkelig
+og Christelig Levnets
+Fremdragelse angaar, naar
+hand det begærer skulle de
+hannem troligen raadføre.
+3. Og naar Behof giøris,
+hielpe og bistande. 4. Saa
+vel som selv Agt give, og
+derforuden randsage, og sig
+flitteligen bespørge om alt
+hvis, som tviflraadigt kunde
+være, og til Guds Ære og
+hans Menigheds Opbyggelse
+kunde tiene. 5. Og det uden
+nogen Persons Anseelse uforsømmet
+give deris Siælesørger
+tilkiende: Og dersom befindis,
+at de med nogen, enten
+for Vild, eller Venskab, see
+igiennem Fingre, da skulle
+de være forfaldne til de Fattige at give sex Lod Sølv,
+hvilke Præsten og Fogden
+skulle forpligtede være at indfordre,
+saa fremt de selv der
+til ikke ville svare.
+
+[4].
+
+L. om Indskrænkning af Edsanvendelse
+
+af 22 Mai 1875 § 4.
+
+Eeden skal giøris af dem
+som der til udnævnis, for
+Præsten, i nogle af Sognemændenis
+Nærværelse paa
+fornævnte fem Artikler som
+efterfølger: Jeg N. N. udvalt
+til denne min Sognepræstis
+Medhielper lover og
+tilsiger, at jeg med ald Troskab
+vil forrestaa dette mit
+Christeligt Embede, og af
+min yderste Magt og Formue
+søge og fordre Guds
+Ære, samt Kirkens og de
+Fattigis Gavn og Beste, Præsten
+i Kirkens Disciplin at
+giøre tilbørlig Bistand, som
+her i forskrevne fem Artikler
+er sagt, saa som jeg vil svare
+for Gud og Christelig Øvrighed,
+saa sant hielpe mig Gud
+og hans hellige Evangelium.
+
+5.
+
+Ingen geistlig, eller verdslig
+Øvrighed, skal hermed
+betagis deris Jurisdiction,
+Bestilling, eller Christelig
+Forsorg, meget mindre skal
+Sognepræsten noget af sin
+pligtig Omhue og Bestillings
+Myndighed her ved være
+betagen, men skal langt mere
+tiene hannem til Hielp og
+og støre Myndighed.
+
+6.
+
+Præsten skal, før end hand
+noget for Medhielperne lader
+offentlig indkomme, altid med
+sin egen særdelis og hemmelig
+Advarsel og Paamindelse
+først forsøge, om den Skyldige
+sig vil raade og undervise
+lade; Men dersom saadan
+Christelig og venlig
+Paamindelse intet formaar,
+da skal hand siden i alle
+hans Medhielperis Nærværelse
+og Paahør hannem
+igien med Alvor formane at
+rette og bedre sig.
+
+7.
+
+Præsten skal med sine Medhielpere
+sig i det ringeste
+fire gange om Aaret i Sacristiet
+i Kirken forsamle, og dersom nogen efter betimelig
+Advarsel uden lovlig Undskylding
+da udebliver, skal
+hand give til de Fattige to
+Lod Sølv, hvortil Præsten
+skal have Indseende, at de
+udkomme, saa fremt hand ikke
+selv vil dem udgive; Og
+ellers ogsaa, saa tit, som en
+hver Sognepræst i sit Sogn
+noget vigtigt forrefalder, da
+skal hand om Søndagen efter
+Tienisten forsamle fornævnte
+Medhielpere, enten naar hand
+selv noget, som Raadførelse
+udkræver, haver formerket,
+eller hand af nogen af dennem,
+derom noget, som saadant
+kunde udkræve, er bleven
+advaret, og dersom noget tviflraadigt,
+eller vigtigt forrefalder,
+da skal Provsten og tvende
+næste Herrets Præster hosvære
+med Raad og Myndighed
+alting at forrette, naar
+Præsten det af dennem begærer.
+
+8.
+
+Hvad Synder og Laster og
+alt hvis Præsten i Guds Ord
+er befalet at straffe, det samme
+bør hans Medhielpere at
+staa hannem bi udi, om behov
+giøris; Men særdelis bør de
+at have Indseende med saadanne
+Laster, som ellers ved
+sædvanlig Rettergang ikke saa
+beqvemmeligt er at afskaffe,
+eller bevise, som Prædikens
+Forsømmelse, Hellige Dagis
+Misbrug til Gilde, Drik,
+Dobbel, Gøglen, Fikten, eller
+andet saadant, Fraholdelse fra
+Sacramentet over et fierding,
+halvt, eller heelt Aar, idelig
+Sværen og Banden, Guds
+Ords Skemt og Misbrug i
+Omgængelse, ond Forligelsemaal
+imellem Egtefolk, som
+uchristelig uden billige Aarsager
+sig imod hin anden forholde,
+saa og Forældre og
+Børn indbyrdis, Halstarrighed
+hos trolovede Folk, som
+ikke ville lade sig sammenvie
+til Egteskab, letfærdig Skanderen
+og Snak, letfærdig
+Selskabs Besøgelse og Omgængelse,
+Rufferi, Fylderi
+og idelig Drukkenskab, ubillig
+Fordeel i Kiøb og Sal, ulovlig
+Aager, Gierighed, i Synderlighed
+Ungdommens Forførelse
+til Drik, Dobbel, Letfærdighed, overflødig Bekostning
+og Ødselhed. Med dette
+og alt saadant bør en hver
+af Præstens Medhielpere, saa
+vel som Præsten selv, hver
+for sig, som det først spørger,
+at forrekomme og med hemmelig
+Formaning og ivrig
+Advarsel giøre deris Kald
+med Flid, at saadant maa
+afskaffis, saa vel som og saa
+siden sig samtlig raadføre,
+hvorledis det best skee kand;
+Og ligesom ingen dermed
+bør at beskæmmis, men alting
+det hemmeligste mueligt
+er, at forrettis, saa bør og
+ingen deris Advarsel ilde at
+optage, men for en Christelig
+Kierligheds Øvelse og broderlig
+Skyldighed at holde.
+
+9.
+
+Men dersom saadan hemmelig,
+Christelig, sagtmodig
+og broderlig Advarsel ingen
+Frugt vil skaffe, da maa
+Præsten ved Degnen, eller
+Klokeren, som een kunde til
+sig tage, om behov giøris,
+lade samme Person for sig
+kalde, og da i sine Medhielperis
+samtlig Paahør med
+Iver og Alvor hannem igien
+undervise og laste, og straffe
+saadan Guds Ords haarnakket
+og halstarrig Foragt.
+
+10.
+
+Dersom den Indkaldede
+ikke møder, og ikke haver
+uforbigængelig Forfald, hvorpaa
+af dennem strax kand
+kiendis, da skal hand saa
+meget mere vorde mistænkt,
+og strax findis til to Lod
+Sølvs Straf til Huus-Arme;
+Men skeer det tiere af Modvillie
+og Foragt, da skal hand
+advaris at holde sig fra Naderens
+Sacramente, indtil hand
+beviser det Hellige Kirke-Embede
+sin tilbørlig Lydighed
+og Ære, saa og truis med
+Band, og da skal hannem
+Aarsagen dertil udtrykkeligen
+formældis.
+
+11.
+
+Dersom endda alt saadan
+Paamindelse og Refselse intet
+vil frugte, men mere foragtis,
+da skal Sognepræsten,
+efter at hand sig med Provsten og Superintendenten der om
+raadført haver, trende Søndage
+lyse til Band, og ellers
+tit og ofte tilforn af Prædikestolen
+giøre Bøn og Formaning
+for samme Person.
+Men om dis imidlertid ingen
+kiendelig Forbedring bevisis,
+da skal Præsten siden ved
+Navn udelukke samme Person
+af Guds Menighed og Samqvem,
+og bruge den Maade,
+som i Ritualen findis.
+
+12.
+
+Den, som bandsat er, maa
+ikke stædis til Naderens Sacramente,
+ej heller være Vidne
+til Daaben, ej heller indbydis,
+eller komme til nogen
+hæderlig Samqvem, før end
+hand sig med Gud og hans
+hellige Menighed igien aabenbarlig
+forliger.
+
+13.
+
+Indbyder nogen videndis
+saadanne til Fadder, eller
+anden hæderlig Samqvem,
+da skal hand derfor efter
+Præstens og hans Medhielperis
+Betænkende være forfalden,
+enten til at staa aaben
+bare Skrifte, eller give noget
+til de Fattige. Indtrænger
+den Bandsatte sig til noget,
+som hannem her forbudet er,
+bøde derfor til Kongen efter
+Sagens Beskaffenhed og Dommerens
+Kiendelse.
+
+14.
+
+Den, som saaledes bandsat
+er, maa imidlertid tilstædis
+at høre Guds Ord i Kirken;
+Dog skal hand have særdelis
+et Stæd for sig, hvor det
+hannem forordnis, og skal
+Præsten derforuden tit og
+ofte saadant Menniske formane,
+og naar Lejligheden
+givis lære og undervise, at
+hand sig omvender, og med
+Gud og sin Øvrighed forliger.
+
+15.
+
+Men dersom hand inden
+Aar og Dag sig ikke ved
+aabenbarlig Bekiendelse og
+Afbøn i Guds Menighed
+igien indlemmer, da skal hand
+for Stigts Amptmanden og
+Superintendenten indstævnis
+og da ved Dom sin Øvrighed
+over antvordis og siden af Kongens Riger og Lande
+forvisis.
+
+16.
+
+Dersom da den Bandsatte
+formeener sig i een, eller
+anden Maade at være forurettet,
+da maa hand Sagen
+til Kongens Over-Hofret indstævne,
+og siden gaais der
+om hvis ret er; Dog skal
+hand strax tage Stævning,
+med mindre Exsecutionen
+skal have sin Gænge.
+
+17.
+
+Men dersom nogen enten
+fra Naderens Sacramente
+haver været udelukt, eller
+med Band truet, og vil sig
+dog omvende, og giøre en
+alvorlig og hiertelig Bekiendelse,
+eller andre, som bør at
+staa aabenbare Skrifte, eller
+de, som inden Tinge med oprakte
+Fingre befindis Meeneedige
+at være, eller de, som
+til Tinge have været sigtede
+og Tyveri overbevist og dog
+benaadede; Item de, som for
+Manddrab ere benaadede, og
+de, som bandsatte have været,
+og nu en ret alvorlig og
+Hiertens Omvendelse begære
+at bevise, de maa igien for
+deris aabenbarlige Forseelser
+og Forargelser aabenbarligen
+til Menigheden annammis,
+hvilket skee skal efter Prædiken
+til Højmæsse imens
+Menigheden er tilstæde, og
+ikke, enten til Froprædiken,
+eller førend Tienisten begyndis
+til Højmæsse. Afløsningen
+skal være efter den dertil
+i Ritualen forskreven Maade.
+
+18.*
+
+Naar den Bandsatte er
+saaledis igien i Guds Menighed
+indlemmet, og haver derpaa
+efter sin Christelig Omvendelse
+bekommet Afløsning,
+da maa ingen enten til Tinge,
+eller i anden Forsamling, eller
+nogen Stæds, hannem det
+bebrejde; Og saa fremt nogen
+det giør, da skal hand give
+tyve Lod Sølv til Straf til
+lige Deele imellem de Fattige
+og den, som det blev bebrejdet,
+og om hand ikke formaar
+dem at udgive, stande aabenbare
+Skrifte.
+
+19.
+
+Døer nogen Bandsat, som
+ikke enten aabenbare i Kirken,
+eller paa sin Sotteseng bliver
+afløst, da maa hand ikke begravis
+i Kirke eller Kirkegaard.
+
+20.
+
+Dersom nogen, der aabenbarlig
+haver syndet paa et
+Stæd, og kand ikke saa lettelig
+komme did igien, hvor Menigheden
+aabenbarlig skulle
+forbedis, for adskillige Aarsagers
+Skyld, begærer hiertelig
+Afløsning paa det Stæd,
+som hand da befindis paa,
+kand det hannem og aabenbarligen
+tilladis; Dog saaledis,
+at den Præst, som er
+paa det Stæd, hvor Synden
+er bedreven, beskedentlig tilkiendegiver
+den hele Sags
+Omstændigheder og Lejligheder,
+at samme Person maa
+uden Fare aabenbarligen afløsis,
+saa og beder den Sognepræst
+at giøre det i hvis
+Menighed hand da findis at
+være. Og naar samme Person
+der er afløst, skal Sognepræsten
+den forrige Præst
+tilskrive det hos sig at være
+forrettet, at hand det derefter
+kand forkynde, og saa aabenbarligen
+i sin Menighed, som
+til at afbede den begangen
+Forargelse paa samme Persons
+vegne, hvor paa hand
+paa det andet Stæd hafde
+bekommet Afløsning.
+
+21.
+
+Naar nogen for sin Forseelse
+bør at staa aabenbare
+Skrifte, og hand sig med et
+angerfult Hierte og gudelig
+Andagt dertil indstiller, da
+skal Præsten stæde hannem
+til Afløsning, om end skiønt
+Bøderne ikke endda ere betalte.
+
+22.
+
+Hender det sig, at nogen
+ubekient, som i Kongens Riger
+og Lande født er, og holdis
+fra Sacramentet, fordi hand
+ikke skaffer Bevis om sit Liv
+og Levnet, sig saaledis forseer,
+at hand Kirkens Disciplin bør
+at udstaa, da skal hand dog
+ikke til aabenbarlig Afløsning
+annammis, med mindre hand
+skaffer Bevis, og hvis hand
+den ikke skaffer inden en vis forrelagt Tid, da skal hand
+for Stigtsamptmanden og
+Superintendenten indstævnis
+og saaledis med hannem
+handlis, som her oven for
+om halstarrige Bandsatte er
+mældet.
+
+23.
+
+Ingen maa af den Christen
+Menighed udelukkis, eller
+bandsættis, ej heller maa
+lysis til Band for den, som
+ikke vidis, hvem hand er;
+Men dersom nogen Synd og
+utilbørlig Gierning af ubekient
+Menniske bedrivis, da
+skal Præsten af Prædikestolen
+bede og formane Gud, at,
+saa fremt samme Menniske
+lever, det maatte blive kient,
+aabenbaret og tilbørligen
+straffet, og komme til sine
+Synders Bekiendelse og Omvendelse.
+Derhos, at efterdi
+samme Menniskis Synder,
+som hand holder hemmelig,
+ere hannem i Himmelen forbeholdne,
+og hand derfor er hielpe,
+saa megit dislænger fra sin
+Omvendelse, som hand holder
+sig ubekient for Guds Ords
+Tienere og den Christen Menighed,
+da skal hand advaris,
+om hand saa er ved Haanden,
+at hand den Formaning
+hører, eller og derom spørge
+kand, at hand holder sig fra
+Christi Legems og Blods
+Sacramente, efterdi hand er
+i Guds Vrede, indtil hand
+sig bedrer, bekiender og omvender.
+
+24.
+
+Dersom nogen Husbond,
+eller Herskab, befindis at ligge
+og øve sig i nogle aabenbare
+Synder og Laster imod Gud
+og sin egen Samvittighed,
+eller og sine Tienere fra Guds
+Tieniste med Hoveri, eller anden
+Syssel, uden største Aarsag
+og Fornødenhed, om Bedeeller
+Hellig-Dage findis at
+holde, da skal Præsten i det
+Sogn, som samme Person er
+boesat, eller og sig opholder,
+først i Eenrum hannem advare
+og dersom det ikke vil
+give Provsten og
+Superintendenten det tilkiende,
+hvilke fornævnte Person
+skulle for sig indkalde og
+iligemaade med hannem med Band og andet sig forholde
+og procedere, saasom de for
+Gud og Kongen i sin Tid
+agte at forsvare, om de herudi
+af nogen Persons Anseelse
+sig lade betage og afholde
+fra at forrette det, som
+de Gud og Kongen pligtige ere
+i deris Bestilling at efterkomme.
+Dersom da saadan
+Person, enten med Trusel,
+Beskikkelse, eller anden Gevalt,
+sig paa nogen Guds Ords
+Tiener understaar sig at forgribe,
+da skal det ingenlunde
+blive ustraffet; Og saafremt
+Præsten sig ikke herefter retter,
+da skal hand af Kongens
+Stigtsbefalningsmand
+og Superintendenten tiltalis
+og dømmis fra sit Kald; Og
+dersom Kongens Befalingsmand,
+eller Superintendenten
+ikke Kongen det tilkiende giver,
+skulle de give fire hundrede
+Lod Sølv til næste Hospital.
+
+25.
+
+Dersom ellers nogen paa
+Præsten, eller hans Medhielpere,
+skielder, eller nogen af
+dem for deris velmeente hemmelig
+Advarsel og Refselse
+beskikker, da bør det deris
+Øvrighed at tilkiende givis,
+som der over skulle straffe;
+Og hvis de det efterlade, da
+skal det paa højere Stæder
+andragis.
+
+26.*
+
+Og eftersom Præsten med
+sine Medhielpere got og Christeligt
+Betænkende, Lemfældighed
+og Beskedenhed i tviflraadige
+Sager haver at bruge,
+saa skulle de Sager, som allene
+i Eenrum for dennem forrettis,
+med Paamindelse Formaning,
+Forspørgen og Advarsel
+om udspredt Røgte,
+ikke siden til nogen udvortis
+verdslig Forhør, eller Proces,
+drivis imod dennem, om endskiønt
+alting ikke befindis,
+som Røgtet gaar, eller for
+verdslig Ret komme nogen
+til Skade i nogen Maade,
+og paa det den Berøgtede,
+om hand uskyldig er, ikke
+skal komme i Vanrøgte, da
+skal intet skriftlig fattis om
+saadant; Men alting hemmelig
+i deris Møde holdis
+og forrettis, og om Præsten,
+eller hans Medhielpere, noget, som hemmeligt er, udfører,
+da skal hand miste sit Kald,
+og en hver af dem give til som vedbør.
+de Fattige trediesindstyve Lod
+Sølv.
+
+27.
+
+Præsterne skulle og alle
+dem som med Sværen og
+Banden sig dagligen forsee,
+udi Skriftemaal derom beskedentlig
+og med Betænkende
+advare, saa og en hver i
+Prædiken og Skriftemaal tilraade,
+at de i deris Huse
+dermed tilbørlig Indseende
+have; De skulle og i alle
+ærlige Samqvemme paaminde
+dem, som i saa Maade
+Gud fortørne, og der hos
+formane, at de noget til de
+Fattige udgive, de skulle og
+deris Navne, som sig herimod
+motvilligen anstille, antegne
+og til Øvrigheden overlevere,
+som tilbørligen dennem bør
+at straffe.
+
+28.
+
+Befindis Præsten eller hans
+Medhielpere, i deris Bestilling
+at see igiennem Fingre,
+eller være Forsømmelige, da
+skulle de efter Kongens Stigtsbefalingsmands
+og Superintendentens
+Sigelse straffis,
+
+29.
+
+Naar nogen Tvist, eller
+Ueenighed kunde indfalde
+imellem Forældre og Børn,
+Husbond eller Hustrue, Trolovede
+Folk, eller og andre
+Naboer og Venner, som Christeligt
+og best var at kunde
+uden Vitløftighed og anden Eftertale
+i Stilhed vorde bilagt,
+da bør og kand en hver, som
+mest Christeligt Hierte haver,
+og mest begærer at skye Forargelighed,
+Had og Avinds
+onde Begyndelse, enten beklage
+sig for sin Siælesørger
+allene, eller og, om det ikke
+vil hielpe, for hannem og
+hans Medttienere tilhaabe,
+og saaledis give Christeligen
+Aarsag til, at af en ringe
+Misforstand ikke skulle følge
+en Hednisk Uforligelighed,
+men meget Ont i Tide kunde
+forrekommis. Findis nogen
+forargelig i saadan Uforligelighed
+at fremture, da handlis
+med hannem saaledis, som tilforn
+om Halstarrige er mældet.
+
+10 Capitel.
+
+Om Præsters Embede
+
+med Lig.
+
+1 Art.
+
+Præsterne skulle kaste Jord
+paa de Døde, naar de ere
+hensatte, eller i Jorden nedsatte,
+og dersom de have
+stunder, og ere bedne derom,
+skulle de paa Prædikestolen
+holde en Prædiken og Formaning
+af Guds Ord til
+Folket, og maa Kiøbstæd-Præsterne
+annamme hvis
+dennem derfor godvilligen
+givis; Men ingenlunde maa
+de nogen forreskrive, hvad
+eller hvor meget de ville
+have, under deris Kalds Fortabelse;
+For Jorden allene
+at paakaste maa der intet
+tagis paa Landet; Men
+begæris der Prædiken, da
+nyder Præsten for en Bonde,
+eller hans Hustrue, fire Mark
+Danske, og af Unge Folk
+efter Proportion, som de ere
+gamle og have Middel til;
+Men begærer Bonden Præstens
+Tieniste udi sit Huus,
+da bør hand derfor efter
+Billighed fornøje hannem.
+
+2.
+
+Udi Ligprædikener skulle
+de holde Maade med de
+Dødis Livs og Levnets Opregnelse
+og Berømmelse og
+vogte sig, at de intet sige,
+som kand være imod deris
+egen Samvittighed, saa og
+at de intet usømmeligt om
+den Døde mælde.
+
+3.
+
+Udi Pest og smitsomme
+Sygers Tider skulle de i
+Kirken giøre kort og kun
+halv saa lang Ligprædiken,
+som ellers, og paa Kirkegaarden
+i Stædet for Ligprædiken
+allene giøre en kort
+Formaning, eller læse en
+Bøn og Herrens Bøn, og
+der udi med de Hosværende
+Gud om Sygdommens Formildelse
+og anden Nødtørft
+paakalde.
+
+4.
+
+De maa ej kaste Jord paa,
+eller holde Ligprædiken over
+nogen, som for sin Misgierning
+er bleven rettet, eller
+har myrt sig selv med Villie,
+eller er bandsat og ikke afløst,
+eller er dømt til Mindre
+Mand, førend Øvrigheden
+og Sagsøgeren er tilfreds
+stillet.
+
+↑ Haandskriftet har: maa de intet tage paa Landsbyerne.
+
+↑ Det Følgende af Artikelen mangler saa vel i Kvartudgaven som i de fleste ældre Udgaver af Loven; men er hidsat fra Haandskriftet.
+
+11 Capitel.
+
+Om Præsters Liv og Levnet,
+
+Forseelser og Bøder.
+
+1 Art.
+
+Præsterne skulle i al deris
+Liv og Levnet og Omgængelse
+sig saaledis anstille, som
+det Guds Ords Tienere bør,
+at deris Tilhørere kunde tage
+gode Exempler af dem, og
+deris Liv og Lærdom kand
+svare hin anden til Opbyggelse
+og uden Forargelse, saa
+at de ikke selv med deris
+Liv og Levnet deris Embede
+vanære, men sig saaledis altid
+forholde, som deris Kalds
+Værdighed udkræver.
+
+2.
+
+De skulle altid gaa i rette
+Præste-Klæder, som kand
+sømme en Guds Ords Tienere,
+ingen Vaaben, Kaarer,
+eller Bysser bære, eller med
+sig føre; Deris Hustruer og
+Børn skulle klæde sig tarveligen,
+som den Stand sømmer
+uden al Overdaadighed.
+
+3.
+
+Ingen Præst maa sig med
+andens Kald bevare, enten
+med Guds Tienistis Forrettelse,
+Ligprædiken, eller i
+andre Maader, uden det skeer
+efter den rette Sognepræstis
+Begæring, og med hans
+Villie, eller Superintendentens
+Befaling.
+
+4.
+
+Præsterne maa ingen
+Brandstød- eller Trøgle-Breve
+give nogen, men alleniste
+en Forskrivelse til Øvrigheden
+om deris Nød og
+Trang.
+
+5.
+
+De skulle ingen Sognevidner
+underskrive, eller forsegle;
+Men Skudsmaal skulle
+de give, som de agte at forsvare.
+
+6.
+
+Præsterne paa Landet skulle
+holde tilbørlig Lykkelse, Gierder,
+Hegnet og andet med
+deris Naboer, paa det de
+skulle ikke komme i Kiv og
+Trette med dem; Men holde
+sig fra deris Gade-Stævne;
+Ej heller komme til Tinge,
+uden de højligen nødis dertil,
+og have tilforn der om
+sig med deris Provst og
+Superintendent raadført.
+
+7.
+
+De skulle betimeligen udgive
+hvis dennem af deris
+Kald tilkommer til Kongen
+at betale.
+
+8.
+
+Ingen Præst maa reise
+langvejs hen i Stigtet, uden
+hand giver Provsten det tilkiende;
+Ej heller uden Stigtet
+uden Superintendentens Forlov;
+Og dog skal hand alting
+saaledis beskikke, at intet i
+hans Fraværelse bliver i
+Embedet forsømt.
+
+9.
+
+Præsterne skulle ingen
+Kiøbmandskab bruge, uden
+med hvis hiemme hos dem
+selv avlis, eller dennem aarligen
+udi Tiende, og efter
+Jordebogens Lydelse rettelig
+tilfalder, og maa de ingenlunde
+sig nogen Slags Vare
+af Bønderne, under hvad
+Navn og Skin det er, tilforhandle
+til at sælge igien
+til andre, meget mindre skulle
+de holde noget Drikkehuus,
+eller sælge, enten Øl eller
+Brændevin.
+
+10.
+
+De maa ingen Verdslige
+Bestillinger sig med bevare,
+som Fogeds, Skrivers, Procurators
+til Tinge, Kiøgemesters
+til Bryllupper eller
+andet Vertskab. Og hvilken
+Præst, som befindis at være
+tilbøjelig til Klammer og
+Trette, og understaar sig selv
+at skrive Stævninger, Prov
+og andre Breve udi verdslige
+Sager, som hand ikke bør at
+befatte sig med, hand skal
+derfor af Stigtamptmanden
+og Superintendenten sættis til Rette een og anden Sinde,
+eller og, naar ingen anden
+Gode vil hielpe, da som en
+Urolig, Ufredfærdig og
+Ulydig, aldelis afsættis, og
+fra sit Kald forvisis, og ej
+siden letteligen til noget andet
+igien betrois.
+
+11.
+
+Hvilken Præst sig i Naderens
+Sacramentis Forrettelse
+Uagtsom og utilbørlig forholder,
+og Vinen for Brødet
+uddeeler, skal strax Prædikestolen
+forbydis, og holde sig
+fra den, og efter offentlig
+Afbed af Provsten afløsis:
+Eller og, om den, som sig
+forseer, selv er Provst, af
+Superintendenten, eller om
+hand af Sygdom, eller anden
+lovlig Forfald, forhindris,
+af een dertil af hannem
+forordnet fornemme Provst;
+Siden skal hand, som sig
+forseet haver, for Stigtsbefalningsmanden
+og Superintendenten
+indstævnis, og
+efter at om hans Livs og
+Levnets Forhald flitteligen
+er vordet randsaget, da, saa
+fremt det befindis klarligen,
+at hand enten for uskikkeligt
+Levnet er berøgtet, eller af
+Drukkenskab samme Forseelse
+haver begaaet, bør hand
+baade Kald og Embede at
+have forbrut. End befindis
+hand ellers i Liv og Levnet
+i alle Maader skikkelig, og
+haver slig Forseelse af bar
+Uagtsomhed og dybe Tanker
+beganget, da maa hand sin
+Forseelse efter aabenbar Afløsning
+med Penge-Straf til
+fattige Præste-Enker afsone,
+efter Kongens Stigtbefalningsmands
+og Superintendentens
+Sigelse; Men befindis
+nogen af Sygdom og
+Uformodentlig Skrøbeligheds
+Tilfald at være overilet, da
+maa hand btive ved Kaldet
+og en Capellan underholde;
+Dog maa hand ikke selv
+noget for Alteret forrette.
+
+12.
+
+Provsten skal dennem, som
+saaledis have annammet Sacramentet,
+i Eenrum for sig
+tage, og dem undervise, hvor
+storlig de sig forseet have, i
+det de ikke selv agtede, hvad de giorde; Dog skal hand
+derhos trøste dem i dette,
+saavelsom andre syndige Tilfald,
+og siden offentlig alle
+Tilhørerne advare, at de sig
+vel skulle betænke, at dersom
+noget saadant Tilfald kunde
+forrekomme, de heller selv
+med sagtmodig Advarsel det
+hos Præsten forrekomme,
+end som sig i hans Ubetænksomhed
+giøre deelagtige.
+Derefter kunde de, som saadant
+er vederfaret, efter hemmelig
+Paamindelse og Skriftemaal
+igien annammis til
+Sacramentet.
+
+13.
+
+Hvilken Præst til egte
+tager noget Qvindfolk, som
+af anden tilforn besovet er,
+eller befindis at have søgt
+Seng med sin Hustrue, førend
+de til Egteskab ere sammenviede,
+miste sit Kald efter
+lovlig Proces.
+
+14.
+
+Befindis nogen Præst saa
+beskenket, at hand ikke kand
+giøre sit Embede uden Forargelse,
+om hand fordris til
+nogen, da skal hand strax
+uden videre Paamindelse
+dømmis fra sit Kald; Og
+derfor naar nogen Geistlig
+Mand bliver til noget ærligt
+Vertskab indbøden, skal hand
+ingenlunde sig til Drukkenskab
+lade bevæge, ej heller
+til nogen anden Overflødighed,
+Nattesæde, Letfærdighed
+i Snak, i Dantz, eller noget
+saadant; Ingen maa heller
+anmode hannem, meget mindre
+ville nøde hannem til
+nogen Drukkenskab.
+
+15.
+
+Præsterne skulle beflitte
+sig paa at have og bruge
+foruden Bibelen gode tienlige
+Bøger, som af vise og
+lærde Mænd ere vedtagne.
+Haver Præsten Middel og
+vil ikke forskaffe sig saadanne
+Bøger, naar hand af Provsten,
+eller Superintendenten, derom
+er bleven paamint, da
+bør hand at straffis derfor
+efter Superintendentens
+Sigelse.
+
+16.
+
+De Bøder, som Præster,
+eller andre Geistlige, blive
+tildømte at udgive for Forseelser,
+som til deris Afsættelse
+fra Kaldet ej strekke,
+skal givis til Fattige Præste-Enker,
+i hvo og Jus Patronatus
+til Kirkerne haver.
+Det samme skal og forstaais
+om de Lejermaals Bøder,
+eller andre dislige Bøder,
+som ej strekke sig til den
+gandske Boeslod og Formuis
+Fortabelse; Hvilke der kand
+falde paa Præstegaardenis
+Grund og skulle udgivis af deris
+Tieniste-Folk og Tyende.
+
+↑ Haandskriftet har: Utrolig.
+
+12 Capitel.
+
+Om Præsters Boliger
+
+og Indkomster.
+
+1 Art.
+
+Præsterne skulle boe i deris
+Sogne og hos deris betroede
+Menigheder og i deris
+rette Præstegaarde, hvilke de
+skulle beholde fri med al
+deris Rettighed og rette Tilliggelse,
+som der af Alders
+Tid tilligget haver, og hvor
+der ere tvende, eller flere
+Præstegaarde, da skal Præsten
+boe i den ene, og nyde
+af dens Skov efter Udvisning
+sit eget fornøden Bygningstimmer
+og Ildebrand, Gierde
+fang og Braadrødning efter
+Loven, og af de andre Gaarde,
+saavelsom af Bøndergaardene,
+der til hans Bord tillagde
+ere, skal hand opbære og
+nyde al Frugt og Landskyld,
+saa og Herligheden, saa vit
+hand haver haft i rolig Hævd
+i tyve Aar, eller og hand
+beviser sig med Rette at tilhøre.
+
+2.
+
+Om saa er, at der ikke er
+Skov til den Gaard, som
+Præsten iboer, da skal hand
+nyde saa meget, som forbemælt,
+af de Skove, som
+ligge til den anden Præste-
+eller Annex-Gaard, om der
+er Skov til.
+
+3.
+
+Af Annexgaardene nyde
+Præsterne selv alle Tiendens
+Dele.
+
+4.
+
+Med Præstegaardenis
+
+ninger, som Præsterne udiboe,
+forholdis som efterfølger;
+1. Hvor som heldst det
+haver været af Alders Tid
+sædvanligt, skulle Sognemændene
+for deris Sognepræst
+bygge og ved Magt holde
+trende Hunse, som ere een
+Borgestue, et Herrekammer,
+og een Stald. De øvrige
+Huuse skal Præsten selv, og
+Enken udi sit Naadsens Aar,
+vedligeholde, saasom forsvarligt
+under Aabodsfald, naar
+det enten udi Præstens LivsTid,
+eller efter hans Død
+ved Stigtamptmanden, eller
+Amptmandens Anordning, af
+Fogden, Skriveren, og tilnævnte
+Mænd bliver besigtet.
+2. Dersom nogen Præstegaards
+Bygning ved ulykkelig
+Hendelse afbrændis, da
+skal til dens Opbyggelse givis
+af hver Kirke i samme Stigt,
+hvor Ulykken skeet er, som
+nogen Middel haver, en Rix
+Daler.
+
+5.
+
+Alle Inventaria, som bør
+at være hos Præstegaarde,
+de skulle dertil blive, og ikke
+for Pendinge, eller anden
+Vare, forvexlis naar Forandring
+skeer.
+
+6.
+
+Præsterne i Kiøbstæderne
+skulle til deris Ophold nyde
+hvis Gods Sognene er her
+til Dags tillagt og det, som
+af en gammel Rettighed dertil
+hører.
+
+7.
+
+Præsterne skulle nyde deris
+Tiende in natura, om desdet
+begære, saasom i det efterfølgende
+22 Capitel ommældis,
+og derforuden Offer paa
+de tre store Højtider af alle,
+som med Alterens Sacramente
+betienis, saa og til
+Brudevielse, Børnedaab, og
+Barselqvinders Kirkegang;
+Dog at de ikke forreskrive
+nogen, hvad de dennem give
+skal. Disligeste en Høstdag
+af Huusmænd og Huusqvinder,
+som dennem ingen Tiende
+give; Og i Kiøbstæderne deris
+Præstepenge, saa som hid
+indtil sædvanligt haver været.
+Foræring for Brudevielse, Qvinders Indledelse, eller
+andet, som sædvanligt er, at
+noget for bekommis, maa
+Kiøbstædpræsterne annamme
+hvis en hver dennem af en
+god Villie give vil, hvormed
+de bør at lade sig nøje, og
+derover intet videre fordre;
+Men paa Landet skal Præsterne
+givis sexten Skilling
+Danske for et par Folkis
+Trolovelse i Præstens Huus,
+for Brudevielse dobbelt, for
+Børnedaab sexten Skilling
+Danske, og for Kirkegang
+lige saa meget; End begærer
+Bonden Præstens Tieniste i
+sit Huus udi de Tilfælde, som
+udi Ritualet tilladis, da bør
+hand derfor efter Billighed
+fornøje hannem.
+
+8.
+
+Og, som fornemmis, at
+Bønderne lidet, eller intet
+offre, paa de højtidelige Fester,
+saa bør de at give en gang
+om Aaret til Offer-Meele
+een Skeppe, eller ottende
+Deelen af en Tønde Korn,
+hvor imod alt Puse-Fæ og
+Jordefærds Kiør skulle være
+afskaffede.
+
+9.
+
+Og enddog her i Loven er
+forreskrevet, hvad Præsterne
+paa Landet for deris Tieniste
+skal givis, saa ville vi dog
+ikke betage nogen sin fri
+Villie at betænke videre sin
+Siælesørger efter sin Formue;
+Hvorimod Præsterne og bør
+at overveje de Fattigis Vilkor,
+og ej over deris Evne at
+fordre det Yderste.
+
+10.
+
+Ingen af den geistlig Orden
+maa understaa sig at fordre
+Foræringer paa deris Rejse
+den fattige Almue til Tyngsel;
+Dog maa Præsterne, eller
+Capellanerne, ej heller negtis
+af Bønderne for deris egne
+og Dægnenis Personer den
+sædvanlig Fløtning og Nattehold,
+naar de rejse til de
+langt fraliggende Kirker at
+forrette Guds Tieniste; Men
+Almuen i samme Præstegield
+bør at skiftis til at føre dennem
+med Dægnene frem og
+tilbage, og underholde dennem
+der ved Stæden; Dog
+at de strax efter Tienisten
+rejse lige hiem, med mindre
+de af Guds strenge Vejr
+skulle forhindris; Men vil
+Præsterne andenstæds hen,
+end hiem, dog hermed ikke
+meent, om hand vil til een af
+sine andre Kirker, saa skaffe
+sig selv Fløtning, Føring og
+Tæring.
+
+11.
+
+Dersom Præsterne noget er
+frakommet med Uret, enten
+Gaarde, Huse, Agre, Eng,
+Skov, Fiskevand, eller noget
+saadant, da skulle Kirkens
+Patroner, eller Kongens Befalingsmænd
+indtale samme
+Ejendom dertil igien med
+Rette; I lige Maade skulle
+de dennem tilhielpe, at de
+af Sognefolket deris Rettighed
+til gode Rede bekomme,
+og i alle Maader dennem
+mod Uret forsvare.
+
+↑ Tallet 2 mangler i Haandskriftet.
+
+13 Capitel.
+
+Om Præste-Enkers og Arvingers
+
+Vederlag, som kaldis
+
+Naadens Aar
+
+1 Art.
+
+Naar nogen Sognepræst
+døer, da skal hans efterlatte
+Enke, Børn, eller Arvinger,
+fremdelis nyde et heelt Naadens
+Aar med al vis og uvis
+Rente inden og uden Kirken,
+uberegnet hvis den Døde har
+tient for, hvorimod de lønne
+og til Kost holde den nykommen
+Præst et Aar omkring,
+eftersom Provsten med tvende
+Præster dennem kand foreene.
+
+2.
+
+Døer Sognepræsten imellem
+første Vinter-Nat den
+14 Octobris, og første Sommer-Dag
+14 Aprilis, da nyder
+Præste-Enken og Børnene
+al den Indkomst, Høsten næst
+efter falder, og Offer og smaa
+Rente indtil Aarsdagen efter
+Sognepræstens Død. Døer
+Sognepræsten imellem første
+Sommer-Dag den 14 Aprilis
+og Mitsommers Dag 14 Julij,
+da maa Enke og Børn, eller
+Arvinger, beholde al den
+Indkomst, som falder i samme
+Aar, foruden og i det
+næstfølgende Aar have tredie
+Parten i Præstegaardens
+Avling, sampt tredie Parten
+i Tiende og Landskyld; Men dersom Sognepræsten døer
+imellem Mitsommers Tid den
+14 Julij og den første Vinter-Nat
+14 Octobris, da beholde
+Enke og Børn al den Rettighed
+i samme Aar falder,
+og derforuden i det efterfølgende
+Aar halvparten i Præstegaardens
+Avling, Tiende
+og Landskyld.
+
+3.
+
+Døer en Sognepræst ved
+Søesiden, eller i Nordlandene,
+hvor Fisketiende, eller
+Fiske-Landskyld bekommis,
+imellem St: Hans og St:
+Mikkels Dag, da nyder Enke,
+Børn eller Arvinger, al Fiskerente
+i efterfølgende Aar, og
+derforuden i det andet Aar
+den Rente, som Præsten fra
+Juel til efterfølgende St:
+Hans Dag fortient haver.
+Og døer hand imellem St:
+Mikkels Dag og Juel, da
+nyde de i næstfølgende Aar
+al Fiskerente, og i det andet
+Aar den tredie Deel af den
+samme Rettighed. Og døer
+hand imellem Juel og 1
+Aprilis, nyde de foruden det
+Aars Fiskerente, ogsaa halv
+Fiskerente i det andet Aar;
+Men døer hand imellem første
+Aprilis og St: Hans Dag,
+da nyde Enken og Børnene
+al Fiske-Rettighed i det Aar
+falder, og i det følgende
+Aar de trende Deele af saadan
+Tiende og Landskyld;
+Men med anden Landskyld,
+sampt Korn og Oste-Tiende,
+saa og med Præstegaardens
+Avling forholdis ligesom med
+de Præstegield der ligge til
+Lands.
+
+4.
+
+Præste-Enken beholder Præstegaarden
+et gandske Aar omkring,
+dog saa, at hun den
+forsvarligen ved lige holder:
+Imidlertid skal hun forskaffe
+Efterkommeren nogen beqvem
+Værelse derudi med Seng,
+Ild og Lys, og som før er
+sagt holde hannem til Kost
+indtil et andet Aar hand
+tager Renten af Kaldet.
+
+6.
+
+Hvis Efterkommeren her
+udi afgaar, det skal hand, om hand i levende Live kommer
+fra Kaldet, eller efter
+hans Død hans Efterleverske
+og Arvinger, have Vederlag
+for paa den Maade, som
+sagt er; Ligesaa forholdis
+med Lectoribus og Skolemesterne
+i de store Skoler,
+om de noget have udgivet.
+
+6.
+
+Hender det sig, at Efterkommeren
+strax efter sin Formands
+Død træder til den
+fulde og hele Indkomst, da
+kand hans Efterleverske og
+Arvinger ikke holde sig til
+noget Vederlag for det, som
+hand ikke haver mist.
+
+7.
+
+Dersom Enken paa Landet
+ikke bliver i Kaldet efter Præstens
+Død forsynet, da nyder
+hun den næst Præstegaarden
+beste og belejligste Gaard af
+Præstebolets Gods paa et
+Skippund Tynge Søndenfields,
+og halv anden Løb,
+eller Spand, Nordenfields;
+Dog om Gaarden skylder
+mere, da korte hun Landskylden
+i den Aarlig Pension,
+og skal Efterkommeren Aarligen
+af Kaldet give hende
+noget til Underholdning, som
+Provsten og tvende Præster
+i Herredet efter Kaldets Lejlighed
+og hendis Vilkor kunde
+billigt eragte, dog at det ikke
+overgaar den ottende Part
+af Kaldets visse Indkomme,
+hvilket hun skal nyde saa
+længe hun sider i et ærligt
+og uberygtet Enkesæde, og
+hende af Præsten leveris,
+dersom hun sig opholder inden
+Herredet, hvis ikke, da
+skal det leveris i næste Kiøbstæd
+paa det Stæd, som
+Enken det er begærendis:
+Men hvis i Kaldet findis
+flere, end een Enke, da bør
+samme Pension at lignis
+imellem dennem efter deris
+Vilkor og Tilstand af Provsten
+og tvende Præster med Superintendentens
+Raad.
+
+8.
+
+Naar nogen Kiøbstædpræst
+døer, da skal iligemaade hans
+Enke beholde Præstegaarden
+et Aar omkring, med mindre
+hun af Kirkeværgerne imidlertid
+bliver forseet med en beqvem Bolig, hvilken hun
+fri skal nyde, saa længe hun
+sider i et ærligt og uberøgtet
+Enkesæde; Og ellers skal hun
+efter sin Mands Død, og
+hans Børn, eller Arvinger,
+een sinde have halvdeelen af
+den Aarlige visse og uvisse
+Præsterente, undtagen Trolovelse-
+og Begravelse-Penge,
+at regne fra Præstens Død
+indtil Aarsdagen derefter.
+Siden skal Øvrigheden foruden
+fri Boelig forsee hende
+og hendis Børn, om hun
+selv ingen Middel haver,
+med nogen Ophold af de
+Fattigis Penge; Men hvis
+ingen Middel dertil findis
+hos Øvrigheden, da skal Efterkommeren
+give hende noget
+aarligen til Underholdning
+efter Kaldets Lejlighed og
+Provstens og tvende Præsters
+Sigelse.
+
+9.
+
+Præsters og andre Geistlighedens
+Enker, som nødis
+til i Kiøbstæderne sig at
+nedsætte, skulle saa længe de
+i deris Enkesæde sidde og
+føre et christeligt og ærligt
+Levnet, være fri for al Borgerlig
+og Byens Skat og
+Tynge, om de endskiønt drive
+nogen ringe Handel; Men
+dersom de bruge nogen stor
+Handel, da give de af Handelen
+allene; Men de, som
+befindis gandske fattige at
+være, skulle herforuden ogsaa
+være fri for al Indqvartering,
+Vagthold og deslige.
+
+10.
+
+Hvor i Kiøbstæderne, eller
+paa Landet er Capellan i
+Kaldet, som lønnis af Sognepræsten,
+og ikke haver sin
+visse Rente i andre Maader,
+der skal efter Sognepræstens
+Død Arvingerne og Efterkommeren
+begge lige eens
+Aaret omkring hannem underholde,
+eftersom de lige
+udi Renten og Fordeelen
+opbære.
+
+11.
+
+Hvad Kongelige Skatter
+eller Paaleg paabydis af
+Kaldets Indkomst, skal en
+hver udgive, som hand deraf
+opbærer og nyder.
+
+↑ I Haandskriftet staar: Præsten.
+
+↑ I Haandskriftet staar: efterfølgende.
+
+14 Capitel.
+
+Om Capellaner, eller Præsternis
+
+Medtienere.
+
+1 Art.
+
+Hvilken Sognepræst, som
+for Alderdoms, Skrøbeligheds
+eller Sognenis Vitløftigheds
+skyld, behøver en
+Medtiener, hand maa med
+Superintendentens og Provstens
+Raad sig en skikkelig
+Person, end og sin egen
+Søn, om hand dertil duelig
+befindis, udvelge dertil, og
+hannem til Superintendenten
+forskrive, at hand hannem
+til Embedet indvier; Dog at
+den, som haver Rettighed til
+at kalde Sognepræst, beholder
+sin Ret ubeskaaren, naar
+Sognepræsten enten døer, eller
+Kaldet afstaar. Vil og Sognepræsten
+af forberørte Aarsager
+med dens Villie, som
+har Rettighed til at kalde,
+oplade sit Kald, da skal hand
+af Kaldets Indkomme nyde
+sin Underholdning sin Livstid
+efter Provstens og tvende
+Præsters Sigelse.
+
+2.
+
+Ellers maa ingen Sognepræst,
+saa længe hand er
+ung og karsk, tage Capellan,
+hvilken hand kand give en
+ringe Ting for al Tienisten
+og Umagen, og selv leve i
+Ørkisløshed og Vellyst, og
+optage dog al Retten.
+
+3.
+
+Hvis Contract imellem
+Sognepræsten og Capellanen
+oprettis, skal af Provsten
+med underskrivis og forseglis,
+at det kand gaa lidelig til
+paa begge Sider; Og skal
+det i Kaldsbrevet indføris,
+hvad Capellanen Aarligen
+skal have til Løn, og at
+Sognepræsten vil
+hannem hos sig saa længe
+hand skikker sig ærligen og
+vel, og indtil hand med
+andre bedre Vilkor bliver
+forsynet.
+
+4.
+
+Hvad Omkostning Capellanen
+giør paa Rejsen til
+Superintendenten at lade sig
+overhøre og indvie, det bør
+Sognepræsten at betale.
+
+5.
+
+Ingen Sognepræst maa
+forskyde nogen Capellan af
+sin Tieniste, som begærer der
+i at blive, uden hand tilforn
+faar hannem overbevist nogen
+saa stor Brøst, at hand uden
+Forargelse ikke kand blive,
+og lovlig Dom imellem dem
+bliver given, indeholdendis
+billig Aarsag til saadan
+Skilsmis.
+
+6.
+
+Naar saa hender sig, at
+en Capellan, som af en gammel,
+eller svag, Sognepræst
+er kaldet til at betiene Menigheden,
+som ikke er støre,
+end at den jo af en ung og
+karsk Præst allene vel kand
+betienis, og hand ikke efter
+den gamle, eller svage, Sognepræstis
+Afgang nyder Kaldet,
+men en anden dertil befordris,
+da skal den Capellan
+have sit Ophold hos den ny
+Sognepræst, indtil hand nyder
+bedre Befordring, og bør
+hand imidlertid stundum at
+forrette Kirketienisten, paa
+det hand ikke skal henfalde i
+Ørkisløshed.
+
+7.
+
+Dersom nogen Capellan
+uden skiellig Aarsag letsindeligen,
+Provsten og Superintendenten
+uvitterlig, overgiver
+sit Kald, da have hand
+sig selv det at tilregne, om
+hand ej til andet stæd forhielpis,
+om hand endskiønt
+baade Præstens og Sognemændenis
+gode Vidnisbyrd
+haver.
+
+8.
+
+Superintendenten maa ej
+Sognepræsten nogen Capellan
+paatrænge, uden det var
+for hannem beklaget og bevist,
+at hand forsømmede sit
+Sognefolk, og ikke kunde giøre
+dem den Tieniste, som hand
+burde, og Superintendenten
+hafde hannem tilforn derom
+paamint, at hand skulle skaffe
+Tienisten ret forsørget, enten
+ved sig selv eller ved en
+Capellan, og hand det ikke
+haver villet giøre; Ti da
+bør hand enten at holde en
+skikkelig Mand til Capellan,
+eller og miste Kaldet.
+
+9.
+
+Sognepræsten skal holde
+sin Capellan, som en Guds
+Tiener og Medbroder i Guds
+Ord at ære og forfremme,
+og derfor at forskaffe hannem
+uden Knur, Skiendsord og
+anden Ulempe, en nødtørftig
+og lidelig Underholdning,
+med Mad, Øl, Stue, Seng,
+Varme, Lys, Klædetvet og
+andet, saa og god Fordringskab,
+naar hand paa Sognepræstens
+og sit Embedis vegne
+nogenstæds skal forrejse.
+
+10.
+
+Capellanen skal sig imod
+Sognepræsten, som imod sin
+Fader og Husbond, tilbørligen
+med al Lydighed, Ydmyghed,
+Flittighed, Tugtighed
+og Troskab forholde foruden
+al Motvillighed imod
+hannem, hans Hustru, eller
+Folk; Befindis anderledis hos
+Sognepræsten, eller Capellanen,
+slulle de derom paamindis,
+sættis til Rette, og
+straffis efter Sagens Lejlighed.
+
+11.
+
+Capellanen maa ikke gifte
+sig ind i Sognepræstens Huus
+imod hans Videnskab og
+villie, som kunde foraarsage
+største Besværing og ond
+Forligelse.
+
+12.
+
+Capellanen skal intet i
+Embedet forrette uden Sognepræstens
+Minde og efter
+hans Befalning.
+
+13.
+
+Paa de stæder paa Landet,
+hvor stædse er vant at
+være residerende Capellaner,
+eller Vice-Pastores, der maa
+de beholde den Gaard, som
+deris Embede er tillagt, med
+lige Frihed, som den af deris
+Formand har været beboet;
+Sognepræsterne skulle og lade
+dem følge af deris egen visse
+og uvisse Indkomst alt hvis
+sædvanligt haver været tilforn.
+
+15 Capitel.
+
+Om Dægne og Substituter.
+
+1 Art.
+
+Til Dægne skal herefter
+allene forordnis Studentere,
+om de dertil findis, som skulle
+tage deris Kaldsbrev paa
+Embedet af den, som Rettighed
+haver at kalde, og saa
+overhøris af Superintendenten,
+om de dertil dygtige ere;
+Men dersom det er langt fra
+det Stæd, hvor Superintendenten
+boer, maa Provsten
+hannem overhøre og annamme,
+og naar Superintendentens
+Visitation falder, da
+præsentere samme antagne
+for hannem.
+
+2.
+
+Dægnene paa Landet skulle
+foruden den Undervisning,
+som skeer om Søndagen,
+ogsaa een gang om Ugen,
+hvor det skee kand, undervise
+Ungdommen i Børnelærdommen,
+saa at udi hver
+Uge udi Sognet det heele
+Sogns Ungdom een gang
+bliver af Dægnen undervist
+paa det Stæd, som Dægnen
+dem henstævner med Præstens
+Villie og Raad.
+
+3.
+
+De skulle forrestaa Sangen
+i Kirken, naar Guds Tieniste
+der forrettis, efter den sædvanlig
+Maade.
+
+4.
+
+De maa ej være Tingskrivere,
+eller betiene andre
+verdslige Bestillinger.
+
+5.
+
+De skulle være deris Sognepræster
+hørige og lydige
+i hvis de dennem paa deris
+Embedis vegne befale.
+
+6.
+
+Dægnene maa ej uden
+Provstiet forrejse uden Præstens
+Videnskab og Forlov.
+
+7.
+
+Dægnene paa Landet skulle
+over alt være boesiddende
+hos Sognene, og nyde de
+Dægneboliger, som af Alders
+Tid have været Dægnene
+tillagte, med al deris rette
+Tillæg: Hvor Sognedægnene
+ikke have nogen visse Dægneboliger,
+der skal Kongens
+Lænsmand forskaffe dennem
+een af Kirkens Jorder, naar
+nogen ledig vorder, at besidde
+og bruge for billig
+Bøxel og aarlig Landskyld;
+Men findis der ikke nogen
+Platz paa Kirkens Gods, som
+hand kand hielpis med, da
+maa hannem undis noget af
+Kongens Gods for Bøxel og
+Landskyld; Hvor de ikke have
+Livs Middel, der skal Stigtsbefalningsmanden
+og Superintendenten
+drage Omsorg
+for, paa hvad Maade de
+kand faa deris Underholdning.
+
+8.
+
+De skulle nyde af Almuen
+saasom dennem paa hvert
+Stæd af Alders Tid fuldt
+haver, i hvem Gaardene og
+Ejendommene bruge.
+
+9.
+
+Af Kirkerne bekomme Dægnene
+intet til Løn.
+
+10.
+
+Der skal ingen Substituter
+være paa Landet, uden de,
+som boesiddende Dægne for
+deris Alderdoms, Svagheds,
+eller anden lovlig Aarsags
+skyld, med Præstens og Provstens
+Samtykke tage for dem
+selv, og selv lønne.
+
+11.
+
+Dægnene i Kiøbstæderne
+skulle nyde den Indkomst,
+som de af Alders Tid nydt
+have.
+
+16 Capitel.
+
+Om Provster.
+
+1 Art.
+
+Der skal være een Provst
+i hvert Herret, som skal være
+Superintendentens Medhielper
+at tilholde Kirke- og
+Skoletienere at giøre deris
+Embede og see til, at
+alting gaar allevegne skikkelig
+og ret til.
+
+2.
+
+Præsterne i hvert Herret
+med deris Superintendent
+maa udvælge sig een Provst
+iblant sig selv, hvilken de
+agte duelig dertil, enten hand
+boer i Kiøbstæden, eller paa
+Landet.
+
+3.
+
+Provsterne skulle een Gang
+i det ringeste, eller oftere,
+om Aaret, om Superintendenten
+det nødigt eragter,
+besøge alle Sognene i deris
+Provstier, i hvo de og tilhøre,
+og Jus Patronatus til
+dennem have, og forfare
+hvorledis Præsten prædiker,
+udlegger Børnelærdommen,
+uddeeler Sacramenterne, og
+om de i alle Maade sømmelig
+staa deris Embede for og
+pryde det med et got Levnet.
+
+4.
+
+Dernæst skulle de flittelig
+forfare om Ungdommens
+Undervisning i deris Børnelærdom,
+Børnene overhøre,
+om Dægnenis og Substituternis
+Flittighed i deris Kald
+randsage, dennem til Vindskibelighed
+derudi formane,
+saa vel som og Præsterne
+tilholde dermed at have Indseende,
+som deris Kald udkræver.
+
+5.
+
+Dersom de befinde nogen
+Brøst, eller Forsømmelse, hos
+Præsterne, eller andre deris
+Underhavende Geistlige, i
+deris Embede, Forhold og
+Levnet, da skulle de flittelig
+paaminde dennem hvad de
+bør at giøre, og hvilke sig
+da ikke ville rette, dennem
+skulle de indføre for Superintendenten,
+og hvilke han
+da ikke kand sætte til rette,
+dennem skulle de stævne for
+Kongens Stigtsbefalningsmand
+og Superintendenten,
+og aldelis intet uskikkeligt
+dølge, eller underslaa, men
+tilbørligen lade det paatale
+og straffe, saa fremt de ikke
+selv derfor ville stande til
+Rette.
+
+6.
+
+De skulle og give Agt paa
+Sognefolket, at de kunde vide
+hvad de sig i den Chrtstelig
+Tro have forbedret, og hvorledis
+de skikke sig efter Evangelii
+Lærdom med deris
+Levnet.
+
+7.
+
+Hvo som i Provstens Visitatz
+ikke lader sin Ungdom og
+Tyende fremkomme, paa de ris Navne skal Provsten en
+hvers Øvrighed Fortegnelse
+forskaffe, som af dennem som
+for anden hellig Brøde bør
+at straffis.
+
+8.
+
+Provsterne skulle”udspørge,
+om Sognepræsterne og Sognedægnene
+faa deris vanlig
+Løn, som de bør at have,
+og hvor de befinde, at Sognefolket
+ikke holder sig efter
+hvis her dem befalis, skulle
+de dem paaminde, og hvis
+de ikke vil rette sig, da skal
+de give Kongens Befalningsmand,
+eller Øvrigheden, det
+tilkiende.
+
+9.
+
+De skulle og forfare om
+Kirkernis Indkomster, saa og
+hvorledis Kirkerne og Kirkegaardene
+ved lige holdis,
+hvorom herefter videre mældis
+i det 22 Capitel.
+
+10.
+
+Naar Provstorne for nogen
+særdelis Sags skyld besøge
+nogen Kirke, da skal Kirken
+give dennem een Rix Daler,
+og maa hand ikke komme
+sterkere, end med tre Heste,
+eller en god Baad, med sig
+og sine Folk: Naar hand
+giør sin aarlig Visitation,
+skal hand have frj sornøden
+Skyds og Fordringskab, og
+af hver Hoved-Kirke een Rix
+Daler og af hver Annex-Kirke
+een halv Rix-Daler.
+
+11.
+
+Provsterne skulle have Forstand
+i Lands Loven, og naar
+nogen Præst, eller Skole-Betiente
+i Kiøbstæderne ved
+Døden afgaar, da skal Provsten
+med en Præst i samme
+Herret, eller om hand er forhindret,
+eller selv ved Døden
+afgangen, i hans Stæd den
+næstboendis Præst i samme
+Herret, strax forføje sig til
+Sterfboeu, og den forsegle;
+Siden skal den som til Provst
+forordnet bliver, med tvende
+Præster være over Skifte,
+og efter Lands Lov det forhandle.
+
+↑ I Kvartudgaven staar her: en.
+
+17 Capitel.
+
+Om Superintendenterne,
+
+som ere de rette Bisper i
+
+Kirkerne.
+
+1 Art.
+
+I hver Stigt skal være en
+Superintendent, som Kongen
+der til beskikker og stadfæster,
+som skal have alle Provster,
+Præster, Skole-Tienere, Dægne
+og Substituter under sig,
+og holde dem til at giøre
+deris Embede, og see til, at
+alting gaar skikkeligen og ret
+til, som her befalis.
+
+2.
+
+Hand skal til Embedet indviis
+af Superintendenten i
+Sædland i Kongens Residentz
+Stad Kiøbenhavn i vor Frue
+Kirke udi Provstens og fem
+eller sex Præsters Overværelse,
+paa en Søndag, eller
+anden Højtids Dag, før end
+Prædiken begyndis, for Alteret,
+med sædvanlige Ceremonier.
+
+3.
+
+Naar Superintendenten
+indviet er, da skal hand strax
+annamme samme Stigt, og
+forrette sit Embede.
+
+4.
+
+Ingen Superintendent maa
+annamme nogen Foræring af
+Stigts Provsterne og Præsterne,
+naar hand indtræder
+i sit Embede; Ej heller maa
+Provsterne og Præsterne hannem
+noget byde; Tagis, eller
+givis nogen Foræring, da
+skal den til fattige Præste-Enker
+der i Stigtet være
+forbrut, og derforuden baade
+den, som tager, og de, som
+give, være pligtige til at
+give lige saa meget til samme
+Enker, som Foræringen
+er værd.
+
+5.
+
+Superintendenterne skulle
+lære andre den Hellige Skrift,
+prædike Guds Ord for Folket
+ikke alleniste i Byen, der som
+de boe, men ogsaa over det
+hele Stigt, hvor som helst
+de komme.
+
+6.
+
+De skulle holde Kongens Undersaatter til at være fredsommelige
+og lydagtige med
+den Undervisning, som de
+skulle giøre i deris Prædiken
+om Herskab, og den Lydighed
+mand dem pligtig er.
+
+7.
+
+De skulle legge Vind paa,
+at alle Præsterne retsindeligen
+og eendrægteligen lære
+Christi hellige Evangelium,
+og andet, der bør at følge
+med, og at Præsterne med
+deris Huussinde føre et skikkeligt
+Levnet, saasom saadanne
+Christi Tienere vel
+anstaar.
+
+8.
+
+Men hvilke, som der imod
+giøre, og ikke tage vare paa
+deris Embede, eller leve uskikkeligen,
+dennem skulle de give
+Paamindelse og Advarsel, og
+straffe dem, saa at de enten
+bedre sig, eller lade dem for
+Kongens Stigtsbefalningsmand
+og sig indkomme, og
+sætte dennem af deris Embede.
+
+9.
+
+De skulle besøge deris
+Stigts Kirker aarligen, saa
+mange de kunde af Stæd
+komme, saaledis, at ingen
+Kirke inden tre Aar bliver
+ubesøgt, og flitteligen randsage
+om alt det, som her
+oven for om Provsternis
+Visitatz mældet er, og intet
+af alt det forsømme, eller
+efterlade, som der sagt er,
+med mindre de selv derfor
+vilde stande til Rette.
+
+10.
+
+De skulle og besøge alle
+Børne-Skoler baade smaa og
+store, naar de komme til
+Kiøbstæderne, saa og Hospitalerne,
+at forfare, hvorledis
+Skole-Tienerne, og de Fattigis
+Forstandere staa deris
+Embede for, og hvorledis de
+Fattige forsørgis.
+
+11.
+
+I Skolerne skulle de flittig
+overhøre ikke alleniste Disciplerne,
+men ogsaa Skolemesterne
+og Hørerne, saa og
+flittelig have i Agt, at ingen deris Tid i Skolen unyttig
+forspilder.
+
+12.
+
+I Hospitalerne skulle de
+have Opsyn med, at de, som
+ikke ere ret Hospitals Lemmer,
+ej i Hospitalerne underholdis,
+men henvisis med
+Arbejden, Spinden og Haandverker
+sig at nære.
+
+13.
+
+I deris Visitatzer, saa og
+naar de for nogen nødig
+Sags skyld eskis af nogen
+Kirke, eller have behov did
+at henrejse, skulle de med
+deris Folk have fornøden
+Fordringskab og fri Fortæring
+hos Præsterne paa Landet,
+og Kirkeværgerne i Kiøbstæderne.
+
+14.
+
+De skulle aarligen i Kongens
+Cancelli Beretning indskikke,
+om noget af det, som
+her befalis, i Sognene bliver
+forsømt, eller seet igiennem
+Fingre med, som de selv ikke
+kunde raade Bod paa.
+
+15.
+
+Superintendenterne maa
+ingen til noget Præste-Kald
+forskrive, eller sig dermed
+befatte, førend Personen af
+den som Rettighed haver at
+kalde, bliver hannem tilsent
+at overhøris; Ej heller maa
+de nogen til Embedet indvie,
+uden hand Kalds-Brev, fra
+den der Rettigheden haver,
+og sit lovlig Testimonium
+fra Universitetet fremviser.
+
+16.
+
+De maa ej tage Foræring
+ved sig selv, eller andre, naar
+de Præster indvie, eller for
+Confirmatz, meget mindre for
+Gunst eller Gave, Vild eller
+Venskab, Had eller Vrede,
+forhindre nogen at blive
+Præst, som dertil lovligen
+kaldet er, og lærd og duelig
+dertil befunden.
+
+17.
+
+Superintendenterne skulle
+tage for sig alle de Sager, som
+Samvittighederne ere anrørende,
+om hvilke mand spørger
+Raad af Guds Ord, naar enten Kongen befaler det,
+eller hans Raad og Befalningsmænd
+skrive dem til,
+eller og noget saadant bliver
+dem ellers forrelagt i Stigtet,
+saa skulle de, paa det flittigste
+de kunde, af Skriften
+svare dertil af den Naade
+dennem er given, og bespørge
+sig med andre Superintendenter,
+Professoribus Theologiæ
+og de forstandigste
+Præster, at de kunde svare
+det, som vist og fast er.
+
+18.
+
+Egteskabs Sager skulle de
+forvise til deris rette Stæd
+og Rettergang, saa fremt der
+skal offentlig Dom imellem
+Parterne afsigis, eller om
+der er nogen skammelig Last
+overlyst vitterlig, eller om
+mand frygter for nogen Forargelse
+blant Almuen; Ellers
+maa de befri Samvittighederne
+af Guds Ord i disse,
+saa vel som i andre Sager,
+og efter Ordets Lydelse give
+gode bestandige Raad.
+
+19.
+
+De skulle ikke holde sig til
+at dømme i nogle verdslige
+Sager, uden de dertil af
+Kongen befalis.
+
+20.
+
+Superintendenterne skulle
+nyde deris Indkomster, som
+dennem tillagte ere, Tiender,
+Landskyld, Cathedraticum og
+andet, som de med Rette bør
+at have.
+
+21.
+
+Superintendenterne skulle
+selv holde deris Residentzer
+ved lige af de Midler, som
+der tillagte ere, eller herefter
+tillagte vorde, og skal enhver
+Superintendents Arvinger
+svare til hvis hand af samme
+Middeler i sin Tid oppebaaret,
+og ikke paa Residentzen
+til fornøden Reparation
+anvent haver.
+
+22.*
+
+Alle Geistlige Personer,
+som Superintendenterne have
+under sig, skulle ære deris
+Superintendent, og lyde hannem
+i de Ærinder, som en Superintendent befalede ere,
+under deris Embedis Forbrydelse;
+Men finde de med
+hannem nogen merkelig Last,
+eller hand fører nogen vrang
+Lærdom, eller forsømmer sit
+Embede, saa at hans Brøst
+er saa stor, at hand ikke
+enten kand, eller vil, raade
+Bod derpaa, da skulle hverken
+Præsterne, eller de andre
+Superintendenter tie med
+hannem, men give Kongens
+Stigtsbefalningsmand det tilkiende,
+som det for Kongen
+bør at andrage; Ellers maa
+Kongens Befalningsmand ingen
+Superintendent for Kongen
+beføre, naar hand ikke
+er aabenbare berøgtet; Men
+de skulle Snperintendenterne
+beskærme og forsvare, om
+behov giøris.
+
+23.
+
+Superintendenterne skulle
+være ulastelige, ikke alleniste,
+naar de til Embedet forordnis;
+Men og siden, naar de
+dertil ere beskikkede. Dersom
+nogen Superintendent bliver
+befunden ikke at staa sit Embede
+saa trolig for, som det
+sig burde, men lader sig
+forkrænke af Præsterne med
+Gaver, eller og tager nogen
+anden Forsømmelse derfor,
+at hand jo ikke er aarvaagen
+til at giøre det, som hannem
+befalet er, eller og lader sig
+befinde i nogen lastelig Slemmeri,
+Gierrighed, eller Hofmod,
+eller falder i nogen
+anden aabenbarlig syndig
+Last, eller Kætteri, da skal
+mand klage hannem for Kongen,
+saa skal hand stædis til
+Ords i to, eller tre, andre
+Superintendenters, eller andris,
+som Kongen dertil forordner,
+Nærværelse, og dersom
+hand da derudi bliver
+aabenbare overvunden, og
+ikke raader Bod paa den
+Brøst, eller Last, der hand
+kand rette sig udi, da skal
+hand sættis af sit Embede
+og være lige Ret undergiven,
+som nogen anden, der saadant
+giør.
+
+24.
+
+Naar nogen Superintendent
+ved Døden afgaar, da
+skal hans efterlevende Hustrue
+blive boendis i Superintendentens Residents et halvt
+Aar derefter i det ringeste,
+dog ikke flytte førend om
+Paaske, eller St. Mikkelsdags
+Tider; Døer, eller bortkommer,
+hand imellem den
+første April og den første
+Julii, da skal hand, eller
+hans Efterleverske, Børn og
+Arvinger nyde tre fierde
+Deele af det nærværendis
+Aars Biskoppelige Indkomst;
+Døer, eller bortkommer hand
+imellem den første Julii og
+den første Octobris, da skal
+de nyde det hele nærværendis
+Aars Indkomst; Døer
+eller bortkommer hand imelvlem
+den første Octobris og
+den første Januarii, da skal
+de nyde det hele nærværendis
+Aars Indkomst, og en
+fierde Deel af det tilkommendis;
+Men døer, eller
+bortkommer, hand imellem
+den første Januarii, og den
+første April, da skal de nyde
+det nærværendis Aars hele
+Indkomst, og halvdeelen af
+det tilkommendis: Og skal
+Aaret regnis fra den første
+April til det andet Aars
+første April: Og skal Superintendentens
+Enke og Arvinger
+være forpligtede til strax
+at levere til Efterkommeren
+Stigts-Kisten med alle Breve
+og Documenter, som Stigtet
+og Embedet vedkomme; Og
+hvis den Afdøde Superintendents
+Enke selv ingen Midler
+haver, og hun ikke benaadis
+med nogen aarlig Indkomst,
+enten af Kirkerne, eller i
+andre Maader, da skal Efterkommeren
+give hende noget
+aarligen til Underholdning,
+saa længe hun sidder i et
+ærligt og uberøgtet Enkesæde,
+efter Superintendentens Indkomstis
+Lejlighed, efter Stigts­befalningsmandens
+og fire
+de ældste Provsters Sigelse;
+Dog at det ikke overgaar
+hundrede Rix Daler. Paa
+de Stæder, hvor Superintendenten
+nyder Præsterente til
+Løn, der forholdis med Terminerue
+i det hans Enke tillagte
+halve Naadsens Aar,
+som tilforn om Præste-Enkers
+Naadsens Aar mælt er.
+
+↑ Haandskriftet har meningsløst: Prædikener m
+
+↑ I Haandskriftet staar: Samvittighed.
+
+↑ Ordet Dom mangler i Haandskriftet.
+
+18 Capitel.
+
+Om Skolerne og Gymnasiis.
+
+1 Art.
+
+I alle de Kiøbstæder og
+paa de Stæder, hvor der bør
+at være Latinske Skoler, der
+skal beskikkis lærde og skikkelige
+Personer, som dennem
+kunde forrestaa, tre, eller to
+i det mindste: Til dennem
+skal Ungdommen sættis til
+at lære Guds Frygt og anden
+Lærdom, hvormed de i
+Fremtiden kunde tiene Gud
+i Kirker, Skoler og Academier,
+eller i verdslige Bestillinger
+til menige Mands
+Behov; Og maa til saadanne
+Skoler forsendis Børn
+baade af Landet, saavelsom
+af Kiøbstæderne, naar de
+noget hiemme lært have.
+
+2.
+
+Skolemesterne sættis af Superintendenten,
+hvilke hand
+med Sognepræsten haver
+overhørt og dertil dygtige
+befundet; Men Skolemesteren
+skal selv forsørge Skolen med
+Hørere, og tage dennem, som
+Sognepræsten kiender og holder
+gode derfor.
+
+3.
+
+De som i de store Kiøbstædskoler
+for Rectores skulle
+tiene, skulle enten være Magistri,
+eller Candidati Magisterii.
+Over alt maa ingen
+betrois enten Kectoris, eller
+Hørers Platz i store, eller
+smaa, Skoler, førend de in
+Examine Philosophico ere
+kiente dygtige at nyde primam
+in Philosophia Lauream og
+tage Graden, det første den
+bliver holden.
+
+4.
+
+Skolemesterne og Hørerne
+skulle og have god Opsyn
+med Børnene, og holde dem
+til Tugtighed, Høviskhed, gode
+Sæder, og til Reenlighed.
+
+5.
+
+I Skolerne skulle de Bøger
+Ungdommen forrelæsis, og
+den Skik brugis, som efter
+Kongens Befaling af Professoribus
+i det Kongelige Universitet
+i Kiøbenhavn er for
+fattet, eller herefter forfattet
+vorder.
+
+6.
+
+Med Chorsang og Bøn
+skal forholdis, som Skolemesteren
+med Superintendentens
+og Sognepræstens Raad det
+gudeligst og best anordner,
+og saasom Skik og Brug
+haver været siden Reformatzen.
+
+7.
+
+Skolemesterne skulle med
+Flid agte deris Disciplers
+Nemme, og altid, naar Børnene
+ere over deris tolvte
+Aar, give Forældrene, eller
+Formynderne i rette Troemaal
+tilkiende, hvilke af deris
+Studering intet synis at blive
+forbedrede, at de maa i Tide
+sættis andenstæds hen til et
+ærligt Haandverk, eller Handtering,
+efter en hvers Lejlighed;
+Men hvilke de fornemme
+at have got Nemme, dennem
+skulle de holde i Skolen til
+sextende Aar; Men fra det
+Aar skulle de see grandgiveligen
+til, hvilke der kunde til
+Gavns lære andre hvad de
+selv af deris Studering have
+lært, og de, som synis det
+at kunde giøre, og have naaet
+det Maal i deris Lærdom,
+som dem i Skolerne forreskrevet
+er, dennem maa de
+forskikke til Kongens Universitet
+med et kort og sandfærdigt
+Testimonio om deris
+Forhold i Skolen; Men de,
+som det ikke kunde giøre til
+Gavns, de maa tagis fra
+Skolen og sættis til ærlige
+verdslige Embeder.
+
+8.
+
+Skole-Tienere skulle beholde
+den Løn og Rente,
+som dennem tillagt er.
+
+9.
+
+Skolemesteren maa ej forrejse
+nogenstæds langvejs fra
+Skolen uden Superintendentens,
+eller Sognepræstens i
+de smaa Kiøbstæder, Forlov,
+under hans Embeds Forbrydelse.
+
+10.
+
+Hørerne maa ingenstæds
+forrejse uden Skolemesterens
+Forlov; Men langvejs fra Skolen at forrejse, maa Skolemesterne
+ej stæde dennem
+uden Superintendentens Villie
+og Videnskab, eller Sognepræstens
+i de smaa Kiøbstæder.
+
+11.
+
+Befindis Skolemesterne,
+eller Hørerne at være forsømmelige,
+saa de ikke vare
+deris Timer at læse for
+Børnene, eller og slaa sig
+til Drukkenskab, Løsagtighed,
+eller andre slige Laster, eller
+og utilbørligen straffe deris
+Disciple, og ikke derudi holde
+tilbørlig Maade, eller med
+Børnenis Indkomsters Forvaltning
+urigtigen omgaais,
+da skulle de af Superintendenten
+og Sognepræsten advaris;
+Raade de ikke Bod
+derpaa, da maa Superintendenten
+forvise dennem Skolen,
+og andre beqvemme
+Personer i deris Stæd igien
+sætte. [De paabudne Dægne-Penge
+skulle herefter givis
+ligesom tilforn, og af Fogderne
+indkrævis, og til Superintendenten,
+eller Rectorem
+Scholæ, leveris, som
+dem aarlig til fattige Skole-Børn
+skulle udbytte.]
+
+12.
+
+Færler maa de ej bruge i
+Skolerne at læmlæste Børn
+med; Dog maa de vel have
+Færler, om nogle store Rebeller
+sætte sig op imod
+dennem.
+
+13.
+
+Alle Puge-Skoler skulle
+aldelis være afskaffede.
+
+14.
+
+Skrive- og Regne-Skoler
+skal Øvrigheden i Kiøbstæderne
+forordne og forsørge:
+Og skal Forstanderne for
+samme Skoler og Sognepræsten
+have Indseende med,
+at Børnene i Guds sande
+Frygt oplæris, Skolemesterne
+skulle af Sognepræsten overhøris,
+førend dem saadanne
+Skoler betrois. De skulle
+og lade deris Discipler fremkomme
+for Provsten i Kirken,
+og af hannem overhøris,
+naar den aarlig Visitatz skeer.
+
+[15].
+
+Dissenterlov 16 Juli 1845 § 19.
+
+Ingen maa udskikke nogen
+uden Riget med sine Børn,
+som dem skal informere, med
+mindre saadan Person først
+af Superintendenten i det
+Stigt, udaf hvilket Børnene
+udskikkis, er overhørt og befunden
+at være af den her
+i Riget vedtagen Religion.
+Giør nogen herimod, straffis
+derfor, som den der Kongens
+Lov ikke haver villet agte.
+
+16.
+
+Ingen maa antage nogen
+i sit Huus til sine Børn,
+eller anden Ungdom i Latine
+og boglige Konster at undervise,
+som ikke er i Kongens
+Universitets Studenters Tal
+indskreven og sig hos sin
+Præceptorem Academicum,
+om hans Tieniste begæris
+der som Universitetet er, eller
+hos Superintendenten eller
+i det ringeste Sognepræsten
+paa andre Stæder, angivet
+haver, at hand til saadan
+Tieniste fordris, paa det den,
+som saadan Tieniste begærer,
+kand vide, om den Person
+til Tienisten tienlig er.
+
+17.
+
+Der skal en Lector Theologiæ
+holdis hos en hver
+Dom-Kirke, som paa Latine
+skal læse overlyst den hellige
+Skrift for Skole-Dægne og
+andre, som did ville søge;
+Hand skal stundum Prædike
+paa nogen forskikket Tid, dog
+saa at ingen vanlig Prædiken
+dermed forhindris.
+
+18.
+
+Lectores Theologiæ, saa
+vel som andre Professores
+in Gymnasiis skulle for Professoribus
+i Kongens Universitet
+i Kiøbenhavn give
+og giøre en Prøve om deris
+Lærdom og Duelighed, førend
+de i deris Bestilling indtræde.
+
+↑ Det Følgende af Art. fra Ordet „og“ mangler i Haandskriftet.
+
+↑ Se L. 23 April 1839 § 1.
+
+19 Capitel.
+
+Om Hospitaler og Fattige.
+
+1 Art.
+
+I hvert almindeligt Hospital
+skal af Hospitalets Inspecteurer
+(dog at Kongens
+Confirmation der paa tagis)
+tilskikkis en god Gudfrygtig
+og vederhæftig Mand, som
+enten er ugift, og fører et
+got kyskt Levnet, eller, som
+er gift, og haver ingen Børn,
+og skal hand imod tilbørlig
+Løn forrestaa Hospitalet, og
+opbære og anvende al den
+Rente og Indkomst, visse og
+uvisse, som Hospitalet haver
+til de Fattigis Ophold og
+Behof, og i alle Maader
+tiene de Fattige med Tro,
+videndis og rammendis deris
+Gavn og Beste, og naar
+samme Forstander døer, da
+skal hvis hand sig efterlader
+blive hos samme Hospital,
+og skulle de Fattige være
+hans Arvinger.
+
+2.
+
+Hand skal have fornøden
+Tienere under sig, saa at de
+Fattige kand uden billig Klage
+blive betiente.
+
+3.
+
+Hand skal have Tilsyn, at
+de, som med smitsomme Syger
+ere beladne, ikke besmitte
+de andre, saa og giøre sin
+Flid, at de, som have lægelige
+Syger kunde blive hiulpne
+til deris Førlighed igien.
+Skulle og nogle Spedalske
+findis, da skulle de indleggis
+i et beqvemt Huus opbygt
+hos Hospitalet, hvor de skulle
+have deris Nødtørftige Ophold
+og fornøden Røgt.
+
+4.
+
+Hand skal hvert Aar giøre
+rigtig Regnskab for alle Hospitalets
+Indtægter og Udgifter
+i Kongens Befalningsmands,
+Superintendentens og andris,
+som Tilsyn er befalet, Overværelse.
+
+5.
+
+Hand skal med Lov og Ret
+forsvare Hospitalets Gods,
+og med Lov og Ret igienkalde
+hvis med Uret derfra
+kand være kommet.
+
+6.
+
+Ingen maa i Hospitalerne
+indtagis for Gunst, eller
+Gave, Vild eller Venskab;
+Men allene de, som det storligen
+behøve; Ej heller maa
+der nogen indleggis, enten
+ene, eller selv anden, for en
+Genant, og vis Sum Penge,
+uden det befindis at kunde
+skee med Hospitalets store
+Fordeel.
+
+7.
+
+Det skal ej tilstædis dem,
+som i Hospitalerne ere indtagne,
+at gaa ofte i Byen,
+uden alleniste til Kirken, uden
+Forstanderens Forlov, ej heller
+gaa om at betle, eller
+tage sig anden Idræt for,
+enten med Drik, Rettergang,
+eller andet saadant, som rette
+Hospitals Lemmer ikke sømmer.
+
+8.
+
+Alle Hospitals Lemmer,
+som noget med Hænderne
+kunde arbejde, eller forrette
+noget de andre til Gode,
+skulle tilholdis det godvilligen
+og gierne at giøre;
+Dersom de det benegte, som
+de til Gavns kunde giøre,
+bor de at forvisis Hospitalet.
+
+9.
+
+Ingen maa længer nyde
+sit Ophold i Hospitalerne,
+end til hand faar sin Førlighed
+igien, og kand paa
+andre Maader forhverve sit
+Brød; Men saadanne, som
+ikke for ret Hospitals Lemmer
+kunde agtis, bør at udvisis,
+og andre Syge, Vanføre
+og rette Hospitals Lemmer
+i deris Stæd indtagis.
+
+10.
+
+Findis nogen at være
+utaknemmelig, knuragtig, til
+Drukkenskab eller anden Uskikkelighed,
+tilgiven, da skal den
+først nogle Gange paamindis;
+Dersom saadan Paamindelse
+ikke hielper, da skal den udvisis,
+og en anden i det
+Stæd indtagis.
+
+11.
+
+Sognepræsten skal een og
+anden Sinde om Ugen besøge
+de indlagte Fattige, og
+dersom hand finder i nogen
+Maade Forsømmelse paa den
+Røgt og Underholding, som
+de Fattige skulle have, da
+skal hand paaminde Forstanderen;
+Dersom hand ikke vil
+raade Bod derpaa, da skal hand lade dennem det vide,
+som Hospitals Tilsyn er betroet,
+Kongens Befalingsmand,
+Superintendenten, eller
+andre, at der maa retteligen
+raadis Bod derpaa. Hand
+skal og i det mindste een
+gang om Ugen trøste samme
+Fattige og Syge.
+
+12.
+
+Store Hospitaler maa have
+og selv underholde deris Præster,
+at de Fattige ej lide
+nogen Skade, om nogen om
+Natte-Tide i Døds Angist
+begærede Trøst, eller at være
+Deelagtig i Christi Legem og
+Blod.
+
+13.
+
+Naar de Fattige hendøe,
+da skal dennem forskaffis en
+ærlig Christen Begravelse i
+Hospitals Kirkegaard paa
+Hospitals Bekostning, uden
+de have Venner, som dertil
+noget ville hielpe, og skal
+alt hvis de Bortdøde sig
+efterlade, komme Hospitalet
+til gode, og Forstanderen at
+føre det til Regnskab: Have
+de Venner, som dennem ville
+lade begrave til andre Byens
+Kirker, da bør det dem ej at
+formeenis; Men de Afdødis
+efterlatte Midler skulle dog
+følge Hospitalet, som sagt er.
+
+14.
+
+Ellers skal saaledis i Hospitalerne
+forholdis, som en
+hvers Kongelige Stiftninger,
+eller andre gudfrygtige Folkis
+Fundatzer, medføre.
+
+15.
+
+For andre Fattige og Husarme
+skal og forordnis Forstandere,
+som med ret Troskab
+skulle opbære Renten af
+hvis, som de Fattige er tillagt,
+saa og hvis der foruden
+af gudfrygtige Folk velvilligen
+givis eller i Kirkerne
+om Prædike-Dagene i Tavlerne
+samlis eller i andre
+Maader dem tilleggis, hvilket
+de skulle uddeele iblant de
+Fattige troligen og rundeligen,
+eftersom hver haver
+behov; De skulle og giøre
+rigtig Regnskab paa alt det
+de have indtaget og udgivet
+i Øvrighedens og Sognepræstens
+Overværelse.
+
+16.
+
+Paa Landet skulle Kirkens
+Patroner, hvor de ere, eller
+Kirkeværgerne med Sognepræsten
+uddeele til de Fattige
+i Sognet, efter som en
+hvers Nødtørftighed mest udkræver,
+hvis Penge, som
+enten i Tavlerne, eller i
+Blokkene, eller i andre Maader
+givis til Fattige.
+
+↑ I Haandskriftet mangler Ordene: eller i Kirkerne om Prædike-Dagene Tavlerne samlis.
+
+20 Capitel.
+
+Om Bøger og Almanaker.
+
+1 Art.
+
+Ingen, i hvo det og være
+kand, maa noget lade trykke,
+førend det tilforn i Kongens
+Universitet i Kiøbenhavn er
+igiennemseet og paakient af
+Decano i den Facultet, som
+Materien hører hen til, eller
+af en anden Professore, som
+Decanus formedelst andet
+lovligt Forfald det tilskikker;
+Og skal den, som det at
+igiennem see tilkommer, med
+sin Paaskrift og Haands
+Undertegnelse sit Betænkende
+paa det, som til Trykken forfærdigis
+skal, saaledis give,
+som hand selv der til agter
+at svare, hvilket Betænkende
+for udi de Bøger, Tractater,
+eller al anden Materie, som
+i Trykken udkommer, skal
+trykkis; Dog skal Theologiske
+Materier, som nogen paa
+Landet vil have trykt, først
+Superintendenten i Stigtet
+at igiennemsee tilstillis, og
+med hans Betænkende til
+Kongens Universitet der videre
+at paakiendis, fremskikkis;
+Hvo der imod giør baade
+den som trykker, og den som
+trykke lader, straffis ikke alleniste
+for saadan Ulydighed;
+Men ogsaa for Skriftets Indhold,
+om der udi noget forargeligt
+findis.
+
+2.
+
+Ingen maa lade trykke i
+Riget, eller andenstæds noget
+Skrift, Kongens Højhed, Regæringen,
+eller Politien angaaende,
+med mindre det af
+dennem bliver igiennem seet,
+som Kongen dertil forordner;
+Hvo derimod giør, straffis
+efter Sagens Beskaffenhed.
+
+3.
+
+Ingen Danske Bøger, som
+uden Kongens Riger ere
+srykte, maa af nogen Ind-
+eller Udlændisk i Riget indføris,
+eller forhandlis; Ej
+heller maa nogle Bøger i
+Tysk Sprog, som handle om
+fremmet Religion, eller andet,
+som nogen Tvistighed,
+eller Skrupel i den uforandrede
+Augsburgiske Confessions
+Tro og Religion kunde
+eragtis at foraarsage, uden
+Kongens sær Tilladelse, i
+Kongens Riger og Lande
+indføris, sælgis eller fal holdis,
+hvo herimod giør have
+forbrut samme Bøger, saa
+vel som hvis hand haver
+med at fare, og derforuden
+straffis, som den, der Kongens
+Lov ikke tilbørligen
+haver villet have i Agt.
+
+*4.*
+
+Skulle og nogle Bøger i
+Kongens Riger og Lande
+trykkis, eller der trykte indføris,
+som kunde have udseende
+til noget Oprør, eller
+imod Kongens Højhed, eller
+anden Ulempe foraarsage, da
+bør ikke alleniste Personerne,
+som saadanne trykke, eller
+indføre, i højeste Maader at
+straffis, men og Bøgerne ved
+Bødelen offentlig paa Ilden
+kastis og opbrændis.
+
+5.
+
+Ingen, enten Ind- eller
+Udlændisk maa trykke, eller
+i Riget indføre, eller sælge,
+andre Almanaker, eller Skrive-Calender,
+end dem, som af
+den Person, der af Rectore
+og menige Professoribus i
+Kiøbenhavn der til er forordnet,
+ere sammensatte og
+forfattede, under samme Almanakers,
+saa vel som andet
+deris medhavendis Forbrydelse,
+og der foruden videre
+Straf, som Kongens Lovs
+Overtrædere bør; Dog skal
+ikke være formeent, at mand
+jo til sin egen Brug maa
+forskrive fremmede Almanaker
+og Calender.
+
+6.
+
+Ingen Spaa-Calender maa
+her i Riget sammenskrivis og
+trykkis, ej heller nogen Spaadom
+om Krig, dyr Tid, Pestilentze,
+eller andre saadanne
+Tilfælde, derudi indføris;
+Hvorfor og ingen Bogtrykker
+maa nogle saadanne Calender
+under et hundred Lod Sølvs
+Straf trykke, eller oplegge.
+
+21 Capitel.
+
+Om Kirkernis Tilsyn, Indkomster,
+Udgifter, Bygning.
+
+1 Art.
+
+De, som Kongen haver
+forordnet til at have Tilsyn
+med Kirkerne, og være deris
+Forsvar, skulle aarligen, saa
+vit mueligt er, Kirkerne besøge,
+og ramme deris Gavn,
+og see til, at de holdis ved
+Hævd og Bygning, og at
+med deris Indtægter sparsom
+og rigtig omgaais; De
+skulle og handthæve og forsvare
+Kirkernis Jorder og
+Indkomme, og dersom noget
+er frakommet, skulle de det
+ved Dom igienkalde.
+
+2.
+
+De skulle aarligen i Kiøbstæderne
+og paa Landet i det
+ringeste hvert tredie Aar i
+egen Person høre Kirkernis
+Regnskaber, og dem tillige
+med Herrets Provsten underskrive,
+som de tilsammen agte
+at forsvare, om urigtigen
+med Kirkens Regnskaber omgaais:
+Forsømme de dem
+paa bemælte Tider at høre,
+og enten Kirkerne, eller Kirkeværgerne
+derover tager Skade,
+stande dem til Rette derfor.
+Udi et hvert Provsti skal
+Aaremaalene til alle Kirkerne
+paa et Aar endis og begyndis,
+paa det Kirke-Regnskaberne
+paa een Tid kunde
+høris.
+
+3.
+
+De saaledis, som før er
+mælt, udi hvert Provsti forhørte
+Regnskaber skulle siden
+strax til Stigtsamptmændene
+forskikkis; Og hvis Kirkeværgerne
+derpaa skyldig blive,
+derfor tager Kirkens Forsvar
+nøjagtig Forsikkring; Og hvis
+kunde befindis, at Kirkerne
+inden Aaremaalets Udgang
+kunde have noget i Behold,
+da bør Kirkeværgerne derfor
+i lige maade stille Forsikkring.
+
+4.
+
+Stigtsamptmændene med Superintendenterne
+skulle uden
+Forhal (saa fremt de ikke
+ville svare til den Skade,
+som Kirkerne, eller Kirkeværgerne,
+ved Ophold foraarsagis)
+Regnskaberne eftersee og
+forklare, og hvis der af got
+giøris med Fortegnelse paa
+Kirkernis Beholdninger og
+Penge, hvor de udestaa, hver
+Provst strax udi samme Maaned
+tilskikke; Og skulle Provsterne
+strax i hver Kirkis
+Kirkestoel samme forklarede
+Regnskaber indføre, og med
+Præsten i Kirkeværgernis
+Nærværelse underskrive, saa
+og i Kirkens Kiste det af
+Stigtsamptmanden underskreven
+Regnskab forsvarligen
+der hos indlegge. Gienparter
+af Regnskaberne skulle
+udi Stigts-Kisten forvarligen
+indleggis; Skal og samme
+Stigts-Bog og Regnskaber
+den efterkommende Stigtsamptmand
+til Underretning,
+særdelis om Kirkernis Beholdning,
+naar nogen Forandring
+paa Stigtet skeer,
+leveris og ved Stigtet forblive.
+
+5.
+
+De skulle hvert tredie Aar
+indlevere i Kongens Rentekammer
+en Gienpart af Kirke-Regnskaberne
+med rigtig Fortegnelse
+paa Kirkernis Beholdninger,
+saa ogsaa hos
+hvem Kirkernis Penge ere
+udsatte.
+
+6.
+
+De, som nyde Ius Patronatus,
+og Kirkernis Indkomme
+opbære og nyde, maa ej
+lade Kirkerne forfalde, saa
+fremt de saadant Ius, eller
+Benaading fremdelis beholde
+ville; Lader Patronus og
+den, som til Kirkens Indkomst
+er berettiget, Kirken
+forfalde, og ikke raader Bod
+paa hvis Mangel, som hand
+af Superintendenten advaris om, da bør hand, eller hans
+Arvinger, at erstate Kirken
+Opbørselen til dens Reparation,
+og Kirken selv siden
+sine Indkomme beholde til
+got Regnskab under den Tilsyn,
+som Kongen dertil forordner.
+
+7.
+
+Superintendenten skal i sin
+Visitatz forfare om Kirkernis
+Tilstand; Angivis nogen
+Mangel, da skal hand ved
+sin Skrivelse give det Kirkens
+Forsvar, eller Patron,
+tilkiende, at der kand raadis
+Bod paa.
+
+8.
+
+Herrets-Provsten skal aarligen,
+naar hand visiterer
+Kirkerne, forfare Kirkernis,
+saa vel deris, som under
+Jure Patronatus, ere, som andris,
+Indkomsters Tilstand;
+Dernæst hvis Mangel, eller
+Brøst paa Bygning, eller
+Ornamenter, findis, og det
+ved Syn, som Præsten med
+fire vederhæftige Sognemænd
+skal giøre, og give fra sig
+beskrevet, som af Provsten
+selv og skal underskrivis, og
+aarlig af hannem, før Regnskab
+giøris, Kirkens Forsvar,
+eller Patron tilstillis, paa
+det hand kand raade Bod
+paa hvis fornøden er.
+
+9.
+
+Forfarer Provsten nogen
+Jord, Rettighed, eller Indkomme,
+at være Kirken frakommen,
+da skal hand og
+give Kirkens Forsvar det
+tilkiende, at hand det med
+Retten indtaler.
+
+10.
+
+Præsten skal raadføre Kirkeværgerne,
+og ramme Kirkens
+Gavn; Hand skal og
+med egen Haand skrive og
+klarere Kirkens Regnskab med
+sit eget Blek og Papir, saa
+og overvære, naar Regnskabet
+høris, og da om Kirkens
+Lejlighed, Indtægt og
+Udgift giøre god og sandfærdig
+Underretning.
+
+11.
+
+Kirkernis Forsvar skulle
+sætte til Kirkeværgere vederhæftige Dannemænd, som
+vide Kirkens Beste, og ej
+søge egen Nytte i Indtægt,
+Udgift, Kiøb og Sal, Hæsteleje,
+Bygning eller andet.
+Kirkeværgernis Navne, som
+fremdelis blive, skulle aarligen
+i Kiøbstæderne, og hvert
+Aaremaal paa Landet sidst
+i Regnskabet indføris. Haver
+nogen tre Aar været Kirkeværger,
+og anden vederhæftig
+er at bekomme, da maa
+een anden i hans Stæd
+tilsættis. Tilskikker Kirkens
+Forsvar nogen Sognemand
+at være Kirkeværger, da skal
+hand rette sig efter samme
+Befaling; Dog hvad Bøjden
+angaar, saa længe Kirkens
+Forsvar, eller Patron, selv
+haver vederhæftige Bønder i
+Sognet, da bruge sig først
+dennem, og siden andris.
+
+12.
+
+Døer, forløvis, eller afsættis
+nogen Kirkeværger,
+da skal hand, eller hans
+Arvinger, strax fra sig til
+Efterkommeren levere Beholdningen
+med Kirkens Bøger
+og Breve og andet Kirken
+tilhørende, som hand hos
+sig haft haver.
+
+13.
+
+I hvert Stigt skal være
+tvende Bøger paa alle samme
+Stigtis Kirkers Indkomme,
+Tiender, Landskyld, Gaarde,
+Huse, Jorder, Skove og al
+anden Rettighed. Den ene
+skal være i Kongens Stigts­befalingsmands
+Giemme, og
+den anden hos Superintendenten
+i Stigts-Kisten, hvor
+og ellers alle andre Geistligheden
+angaaende Original-Breve
+og Documenter forvaris;
+Begærer nogen Vedkommende
+Copie af dennem,
+da skal Superintendenten give
+hannem den. I samme Bøger
+skal og være indført Præsternis
+Ejendomme, Gaarde
+og Huse, dog til Efterretning
+allene.
+
+14.
+
+Hver Kirke skal have en
+numereret igiennemdraget og
+af Kirkens Forsvar forseglet
+Regnskabs Bog, som skal
+være i Præstens og Kirkeværgernis
+Giemme; I samme Bog skal først indføris Kirkestolen
+underskreven af Kirkens
+Forsvar, Provsten og
+Præsten, hvorudi er indført
+Kirkens visse Indkomst, Ejendom
+og Rettighed, være sig
+Gaarde, Huse, Jorder, Enge,
+Skove, samt deraf gaaende
+Landskyld, eller Afgift. Dernæst
+alle slags Tiende, Hovedstol
+og Rente; Item Fæ og
+alt andet, som Kirken haver
+Indkomme af, eller den tilhører,
+hvad Navn det og
+have kand, nok Kirkens Inventarium,
+Ornamenter, Kalk
+og Disk, Klæder, Bøger og
+dislige: Derefter skal indføris
+de sluttede forhørte og
+underskrevne Regnskaber.
+
+15.
+
+I Regnskaberne skal først
+indføris Kirkens Inventarium,
+at det er beholdet, og derhos
+hvormed det enten er forbedret,
+eller forringet; Dernæst
+forrige Aars Beholdning
+i Penge, Vare og Materialier,
+derefter al Kirkens
+visse og uvisse Indkomst, ved
+hvad Navn det være kand,
+siden Udgifterne stykkevis ved
+Dag og Dato og deris
+Beviser, og omsider Kirkens
+Beholdning, Rente og Restantz,
+alt Stykkevis, hvor
+meget, og hos hvem det findis,
+saa og hvem Brevene
+paa Kirkens Penge, som ere
+udsatte paa Rente, haver i
+Forvaring.
+
+16.
+
+Landskyldspenge skulle opbæris
+i Rix Skillinger, Marker
+og Daler, Daleren regnet
+til to Lod Sølv, og Marken
+til et halvt.
+
+17.
+
+Kongens Stigtsbefalingsmænd
+og Superintendenter,
+hver paa sin Stæd, og andre
+forfarne Mænd, som de til
+sig tage, skulle hvert Aar
+den 20 Novembris, eller
+næste Søgne derefter, om
+da helligt indfalder, sætte en
+vis Taxt paa Kirkernis Korn,
+Smør og anden Landskyld,
+dog udi hvert Fogderi og
+Lands Ort, efter sin Beskaffenhed,
+og det Aars Lejlighed,
+saaledis, at baade Kirkernis
+Beste rammis, og Varerne ej saa dyre sættis,
+at ingen vil dem kiøbe, saa
+at de blive hos Kirkeværgerne
+beliggende dennem og
+Kirkerne til Skade.
+
+18.
+
+De, som Tienden pro officio
+nyde, eller dermed forlænis,
+maa fæste den bort
+til hvem de ville; Dog allene
+paa deris Livs Tid, som
+dermed ere forlænte.
+
+19.
+
+Jorder, som ere givne fra
+Bøndergaarde til Kirkerne,
+skulle de Bønder, fra hvis
+Gaarde samme Jorder ere
+givne, beholde for Landskyld,
+som deraf plejer at gange af
+gammel Tid; Dog skulle de
+være pligtige, Mand efter
+Mand at fæste samme Jorder
+af Kirkens Forsvar, eller
+Patron paa Kirkens vegne
+for en skiellig Fæste til Kiendelse,
+naar den afdøer, eller
+naar Kirkens Forsvar, eller
+bortkommer, som fæst haver.
+Haver nogen derudover taget
+Jord og Ejendom fra Kirken,
+hand bøde derfor efter Loven,
+Patron, Ejendommen til Kirken
+igien med Dom vundet
+haver.
+
+20.
+
+Findis Sognepræster og
+Dægne at være brøstholdne
+og haver ringe Jord at
+bruge, da skulle de, naar
+nogle Kirke-Jorder, som ikke
+fra Bøndergaarde komne ere,
+blive ledige, dennem for andre
+bekomme for billig Fæste;
+Dog at de deraf aarligen
+til gode Rede udgive til Kirkerne
+hvis Landskyld og Afgift,
+som af dennem plejer,
+og med rette bør at gange.
+
+[21].
+
+L. 3 Marts 1866.
+
+Kirkens Fæ og Qvæg, som
+aarlig Indkomme havis af,
+maa ej forandris, hvor det
+er, og det, som er forkommet,
+skal igien indtalis.
+
+22.
+
+Alle Kirker skulle beholde
+deris Skove og Fordeel deraf,
+hvor andre ikke have sær
+Adkomst, og gamle Jordbøger
+paa samme Skovis
+Herlighed; Og maa i Kirkens Skove intet huggis,
+uden til Kirkens egen Fornødenhed,
+som af Kirkens
+Forsvar skal udvisis.
+
+23.
+
+Første Bøxel og tredie
+Aars Tage, og andet uvisse
+af alle Kirker, som giøris
+Regnskab for, Tiender og
+Ejendom, forblive Kirkerne
+allene, og ingen at tilholde
+sig noget deraf, med mindre
+de have lovlig Adkomst derpaa,
+Ejendoms Breve og
+gamle Jordebøger, som det
+udvise; Og fæster Kirkens
+Forsvar Gaarden, eller Jorden,
+bort Kirken til Beste.
+Ejer Præsten og Kirken lige
+meget i Gaard og Jord, da
+tage en hver af dennem halv
+Parten i Bøxelen, med mindre
+anderledis af Alders Tid
+findis at have været i Brug
+uden Tvilsmaal og Modsigelse.
+Befindis og nogen
+Bøxel optagen, som ikke er
+ført Kirken til Regnskab, den
+skal Kirkens Forsvar her efter
+strax indtale.
+
+24.
+
+Naar Navnene forandris
+paa dennem, som Kirkens
+Tiende, eller Ejendomme,
+have i Fæste, og andre bekomme
+dem igien, da skulle
+deris Navne i Regnskabet
+indføris tillige med Stædsmaalet,
+som deraf ganget er.
+
+25.
+
+For Grave udi Kirkerne i
+Kiøbstæderne, eller paa Landet,
+skal betalis efter Platzens
+Lejlighed, i Choret, eller uden,
+oppe, eller nedre, i Kirken;
+Hvo og Kirkens Gulv aabner
+til Lig at nedsætte, om
+end Graven hannem tilhører,
+give noget til Kirken,
+eftersom billigt og sædvanligt
+er.
+
+26.
+
+Der maa ej giøris Forskiel
+paa Kister, men givis lige
+meget for Fyr- og Ege-Kister
+at nedsættis.
+
+27.
+
+Ingen maa nyde mere end
+et Lejerstæd.
+
+28.
+
+Ingen maa sælge nogen
+Begravelse i Kirken, enten i
+Kiøbstæderne, eller paa Landet,
+uden Kirkens Forsvars
+Samtykke; Der maa ej heller
+i Kirken, eller paa Kirkegaarden
+nogen Grav gravis,
+muris eller aabnis, eller Ligstene
+paalæggis, eller Epitaphia
+opsættis, eller Stole
+opsættis eller forandris, uden
+Kirkeværgernis og Kirkens
+Forsvars Videnskab og Tilladelse.
+
+29.
+
+Kirkerne skulle ej besværis
+med de Begravelser, som
+findis hos Kirlerne uden
+Kirkens Bygning at holde
+ved lige, med mindre Kirkerne
+dennem til Stolestade
+nyde, eller der er saa meget
+derfor til Kirken givet, at
+Capellet der af med god
+Forraad kand holdis ved
+lige.
+
+30.
+
+Præsten og Kirkeværgerne
+nyde fri Begravelse i Kirken,
+om de i Bestillingen bortkaldis.
+
+31.
+
+For Kiøbstæd-Kirkegaards
+Grave givis efter Kirkernis
+Nødtørft og Arvingernis Formue;
+Men de Fattige nyde
+Gravene fri uden Betaling.
+
+32.
+
+Ville de, som Formue have
+paa Landet, give noget godvilligen
+for Kirkegaards Begravelse,
+da føris det og til
+Regnskab; Dog maa ingen
+besværis paa sit Yderste om
+noget saadant under otte Lod
+Sølvs Straf; Men hvis de
+ville legge Steen, eller andet
+Monument paa Gravene, da
+bør de at give noget derfor
+til Kirken efter Billighed.
+
+33.
+
+For Klokkerne at ringe til
+Begravelser i Kiøbstæderne
+betalis, saasom hidindtil Brug
+haver været, eller som herefter
+af Kirkens Forsvar med
+de beste Sognemænds Samtykke
+forordnet vorder. Paa
+Landet givis af Klokkerne, som Formuen kand være, een,
+to, tre, eller fire Mark.
+
+34.
+
+Klokkerne maa ej ringis,
+naar nogen døer, førend Liget
+skal begravis, og da ej heller
+længre, end een Time i det
+højeste.
+
+35.
+
+Kirkens Forsvar skal sætte
+en vis Taxt paa hvis baade
+Klokker og Graver skulle have
+for deris Umage, saa og tilsee,
+at Gravene, særdelis i
+Pest-Tid, blive kaste vel dybe,
+tre Alne i det ringeste.
+
+36.
+
+Klokkeren maa ej stille Klokken
+nogen til Villie, enten for
+Brylluppers, Begravelsers,
+eller anden Aarsags skyld anderledis,
+end Solen og Dagens
+Tid det udkræver, under
+tyve Lod Sølvs Straf til
+Kirken.
+
+37.
+
+For Stoelestader i Kiøbstæderne
+skal givis foruden
+første Kiøb efter deris Vel
+belejlighed aarligen, som Kirkernis
+Forsvar med Sognemændenis
+Samtykke forordner.
+
+38.
+
+Ingen Stoelestader kand
+arvis; Dog ville Arvingerne,
+om de boe i Sognet, give
+derfor, som andre, da ere
+de dem næst.
+
+39.
+
+Kirkeværgerne skulle have
+en Bog, hvorudi de ordentlig
+skulle antegne alle deris
+Navne, som Stoelestade nyde,
+enten de dennem kiøbt, eller
+i Leje have, og hvad hver
+aarligen giver deraf, og naar
+de betale.
+
+40.
+
+De, som Stoelestader bevilgede
+ere, skulle ej formeene
+andre got Folk Platz hos sig
+i Stoelene, imens der er
+Rum, som Kirken ikke Fyldist
+for haver bekommet.
+
+41.
+
+Naar nogen af en Stoel
+uddøer, eller udkommer, og en anden i det Stæd indkommer,
+da skal altid den
+ælste staa næst Gangen, og
+siden de andre, som de ere
+gamle til, dog en hvers Stand
+herudi u-præjudiceret.
+
+42.
+
+Paa Landet følger Stoelestadet
+Gaarden og dennem,
+som derudi boe uden Betaling;
+Dog saa, at de Unge
+ydmyge sig for de Gamle.
+
+43.
+
+Hvor tvende boe paa een
+Gaard, hvor ikkun et Stoelestade
+tilligger, da nyder den,
+som først er kommen i Gaarden
+at boe, Stoelestadet, og
+den anden nyder sit Stade,
+hvor Kirkens Forsvar det
+forordner.
+
+44.
+
+Huusmændene og Inderster
+skulle nøjis med de Platzer,
+som blive til overs, naar
+Gaardmændene med Stoelestader
+ere forsynede.
+
+45.
+
+Studiiskat, Cathedraticum,
+Kirkeskat, Skoleskat, som Kirkerne
+udgivet have, eller og
+med Rette bør at give, skal
+fremdelis udgivis, som af
+Alders Tid, og Provsterne
+tilstillis, som hver paa sine
+forordnede Stæder skulle levere.
+De, som Jus Patronatus
+ved Benaading, Mageskifte,
+eller i andre Maader
+af Kongen, eller fra Geistligheden
+bekommet have siden
+Reformatzen, skulle dog udgive
+saadanne Penge, efter
+som Kirkerne af Alders Tid
+udgivet have, med mindre
+de kunde bevise, at derfor
+tilforn er skeet Fyldist og
+Udlæg, saa at de Vedkommende
+intet afgaar.
+
+46.
+
+Naar Regnskabs-Provster
+selv høre Kirkeregnskaberne,
+og de Kirkerne forsvarligen
+besøge, da skulle de have af
+hver Kirke, som Formue
+haver, een Rix Daler Provstepenge,
+og een Orts Daler
+Kaastehold, og een Orts Daler
+Skriverpenge, og aldelis
+intet videre, Penge, Korn,
+eller andet, enten til For
+dringskab, Fortæring til Regnskabs
+Forhør, Provstepenge,
+Giesteri, Skriverpenge til sig
+selv, eller deris Tienere, eller
+andet; Ej heller Pension,
+med mindre det er nogen
+vis Pension, som findis for
+hver Kirke udtrykkelig indført
+baade i de gamle og
+nye Kirkeregnskabs Bøger.
+Hvor Kirkerne forarmede ere,
+eller mindre tilforn givet
+have, end fornævnte sex Orts
+Daler, der skal og herefter
+med dem omdragis.
+
+47.
+
+Præsten givis sor hvert
+Regnskab at skrive een Mark
+Danske, og intet videre til
+Papir, eller andet.
+
+48.
+
+Kirkeværgerne skulle have
+for deris Umage een Rix-Daler,
+eller to, hvor og naar
+stor Bygning falder, af formuende
+Kirker; Siden maa
+de ingen videre Omkostning
+paa Rejser, eller andet, Kirken
+tilskrive: Af vedtørftige
+Kirker have de intet.
+
+49.
+
+Hvor noget vist er lagt til
+Vin og Brød at holde, skal
+Sognepræsten det for nogen
+anden nyde, om hand det
+begærer; Befindis det, som
+dertil er farordnet, videre,
+end vel behøvis, at kunde
+forslaa, da skal Kirkens Forsvar
+og Superintendenten
+der udi ramme Kirkens Gavn,
+saa Kirken kand nyde hvis
+til saadan Brug ikke fornøden
+giøris. Hvor intet vist dertil
+haver været beskikket, der
+skal Kirkens Forsvar med
+Superintendenten noget vist
+efter Sognets Størelse forordne,
+og iligemaade Præsterne,
+om de det begære,
+forunde, som og da allene
+skulle pligtige være at svare
+dertil, om nogen Mangel,
+eller Klage, derpaa befindis.
+
+50.
+
+Kirkelys giøris ej flere got,
+end et Par om Aaret til otte,
+ti, tolv Skaalepund, efter
+Kirkens Formue.
+
+51.
+
+Maj til Kirken gotgiøris
+for en halv, eller heel Mark
+efter Kirkens Formue og Størelse.
+
+52.
+
+Naar Bygning forrettis,
+som noget paa sig haver, da
+skal Kirkens Forsvar ved
+Syn, i Præstens og nogle
+beste Sognemænds Overværelse
+Bygningens Fornødenhed
+i egen Person, om mueligt
+er, lade besee og taxere.
+
+53.
+
+Hvis Flikkeri, som paa
+Kirkerne skal forretagis, det
+skal i Kirkeregnskabs Forhør
+i Kirkebogen af Kirkens Forsvar
+indføris, underskrivis,
+og siden ej gotgiøris, uden
+det tilforn er bevilget.
+
+54.
+
+Paa Kirkens vegne maa
+ingen Bekostning anvendis
+før Tag, Hvælning, Vegge,
+eller Mure, Vinduer, Loft
+og Døre ere forfærdigede,
+hvilket altsammen skal uforsømmeligen
+flyis og forfærdigis.
+
+55.
+
+Tager Kirken Skade paa
+noget deraf, for nogens Forsømmelse,
+at det ej ved lige
+holdis, eller i Tide forfærdigis,
+da svare de dertil, som
+med Kirken Indseende bør
+at have saa og de, som det
+forsømme, saa fremt Kirken
+haver Middel dertil; Kommer
+uformodelig Fald paa
+noget, da advare Præsten
+Provsten, og Provsten Kirkens
+Forsvar, siden rette sig
+hver, som hand agter at forsvare.
+
+56.
+
+Kand Kirken med sin egen
+Indkomst ej hielpis, da skal
+Kirkens Forsvar overveje og
+betænke, ved hvad Middel
+den hielpis kand, om de
+andre Kirker, som ere under
+hans Tilsyn, og ere ved Evne
+og Forraad, kunde komme
+den til Hielp med Laan og
+Forstrekning, eller og, om
+den kand hielpis med Sognemændenis Tilskud, eller i
+andre Maader.
+
+57.
+
+Skal Kirken indbyggis,
+eller prydis med Taarn, Hvælning,
+extraordinarie Klokker,
+eller dislige, da kand Sognefolket
+efter deris egen Andagt
+det lade giøre, hvor Kirkerne
+dertil ikke have Formue.
+
+58.
+
+Alle Materialier og andet
+til Kirkens Bygning, Flikkeri
+og Fornødenhed, skulle i rette
+Tide for beste Kiøb kiøbis,
+og deris Bevis tagis, som
+det sælge, ved Tal, Vægt og
+Maal, hvor meget og hvor
+dyre; Og skal det staa Kirkeværgerne
+frit for at søge
+best Kiøb, hvor dennem lyster,
+og ej være forpligtede at
+kiøbe dem hos een allene;
+Dog dersom Kirkens Forsvar
+for got anseer at handle med
+en Dannemand i en Kiøbstæd
+paa gandske Provstiets
+vegne, det være hannem frit
+for; Dog at gode Vare leveris,
+og for saa billigt Kiøb,
+som andenstæds best havis
+kand; Ti af hvad Aarsag
+nogen leverer noget til Kirken,
+da skal det dog i Regnskabet
+ej videre gotgiøris, end
+for det billig Kiøb, som
+andenstæds havis kand.
+
+59.
+
+Store Bygningers Fortingninger
+skulle skee med og
+efter Kirkens Forsvars Raad,
+og skal al Arbejds og Varers
+Fortingning skee i Provstens
+Præstens og nogle beste Sognemænds
+Overværelse. Flikkeriet
+fortingis i Præstens
+Overværelse, naar Dagen
+længst er, paa Arbejdernis
+egen Kaast, nøjeste Kiøb mueligt
+er, og for en vis Penge,
+og ej Drikkepenge, Øl eller
+andet tilsigis; Og skal saa
+fortingis, at saa fremt arbejdet
+ej er giort til Gavns,
+da Embeds Folket paa deris
+egen Bekostning skulle det
+reparere. Naar de betalis,
+da tagis deris Bevis derpaa,
+som arbejdet have, eller
+og Præstens med deris Segl,
+eller Merke, om de selv ej
+skrive kunde.
+
+60.
+
+Kirkens Bønder skulle, saa
+vit de pligtige ere, giøre
+Rejser for Kirken: De andre
+Rejser skulle indføris ved
+Dag og Datum, og hvad
+Materialier og Bygningsmænd
+de have ført til og
+fra Arbejdet; Men dersom
+Bygningsmændene for deris
+eget Ærindis skyld drage
+hiem, imidlertid de arbejde,
+da bør Kirken det ej at betale;
+Ellers om nogen stor
+Keparæation behøvis paa Kirkerne,
+da skal menige Almne
+uden Forskiel hielpe dertil
+udi hvis Maade de bør, med
+Arbejde, Kiørsel og andet
+efter gammel Sædvane.
+
+61.
+
+Hvis over Bygningen til
+overs bliver, skal, saa vit
+Kirken ikke med første behøver,
+sælgis, eller om det
+ikke skee kand, sættis i god
+Forvaring og føris i Kirkens
+Beholdning og Inventarium
+ved Vægt, Maal og Maade,
+være sig Materialier, som
+til Bygning tiene, Baller,
+Bytter, Tru, Stiger, Spader,
+Skovle, Stillings-Tømmer,
+og alt saadant hvis
+nævnis kand.
+
+62.
+
+Kirkeværgerne i Kiøbstæderne
+skulle holde deris Kirker
+af Kirkernis egne Indkomme
+ved lige uden andre
+Kirkers Tillæg og Besværing,
+saa og forsørge deris
+Sognepræster, Capellaner og
+andre Kirketienere med beqvemme
+og skikkelige Boliger,
+og af Kirkernis Middel holde
+dem ved lige og bygge derpaa
+hvad der fattis til Fornødenhed.
+
+[63].
+
+L. 23 April 1839 § 2.
+
+De skulle holde Skolen og
+Skoletienernis Boliger ved
+Magt, og hvorsom i en Kiøbstæd
+ere flere Sogne, der
+skulle alle Kirkeværgerne holde
+Skolen og Skoletienernis Boliger
+ved Magt; Dog saa at
+den Kirke, som meest formaar,
+skal meest lade til efter Kongens Befalingsmands, Superintendentens,
+Provstens
+og Øvrighedens Sigelse.
+
+64.
+
+Tiendeboden paa Landet
+skal for Kirkens Penge af Kirkeværgerne
+ved lige holdis.
+
+65.
+
+I Kirken maa ej indleggis
+nogen Lading, eller Vare,
+men Kirkerne blive til den
+Brug, de ere forordnede, saa
+at Præsterne kunde have
+Platz at forrette deris Embede,
+og Sognefolket maa
+have Rum at høre Prædiken;
+Giør nogen herimod,
+have Varene forbrut til
+Kirken.
+
+66.
+
+Kirkens Fortog maa ingen
+bruge, indhægne, eller Bygning
+paasætte uden Kirkens
+Forsvars Bevilling, og Kirken
+faar sin Rettighed der af.
+
+67.
+
+Kirkens Beholdning og
+indkrævet Restantz skal sættis
+paa Rente, om den hos visse
+Folk kand blive udsat, og
+naar Summen beløber sig
+til tyve Daler, da skal tagis
+af hver tyve Daler een, og
+af hver hundrede fem; Hvis
+Beholdningen er ringere, end
+tyve Daler, eller og den ikke
+til visse Folk kand blive udsat,
+kand Kirkens Forsvar
+betro Kirkeværgerne dem, om
+de ere vederhæftige, eller og
+indlegge dem paa et sikkert
+Stæd, til Kirken dem behøver,
+eller de kunde blive vis
+udsatte, og ellers maa Kirkeværgerne
+ikke have Kirkens
+Penge uden Rente.
+
+68.
+
+Sætte adskillige Kirker en
+samlet Sum Penge paa
+Rente, da tager hver Kirke
+sin Part af Renten, og
+Haandskriften bliver hos den
+Kirke, som største Part haver
+i Hovedstolen, eller hvor
+Kirkernis Forsvar eragter den
+sikkerst at kunde giemmis.
+
+69.
+
+Naar Kirkens Regnskab
+høris, da skulle de, som det
+høre, vel tage i Agt, om
+Kirkens Penge staa hos visse
+Folk, hvad Forvaring mand
+derfor haver, om Renten er
+udkommen, eller resterer, om
+nogen uvis Gield der iblant
+findis, om Renten, eller
+Hovedstolen, eller anden Indkomme,
+over rette Tid forholdis,
+at det Kirken til
+beste kand indkrævis, og i
+Tide opskrivis, hvor Uvederhæftighed
+ventis; Og skulle
+Kirkeværgerne saadan Beholdning
+og Restantz med
+lovlig Proces og Dom, det
+første mueligt er, indkræve,
+og derudi af Kongens Befalingsmænd
+og Fogderne forhielpis.
+
+70.
+
+Kirker, som have laant
+Penge af andre Kirker til deris
+Fornødenhed, skulle give Rente
+deraf, dersom de selv ere formuende,
+eller have Penge paa
+Rente.
+
+71.
+
+Naar Kirkens Regnskabs
+Bog er fuldskreven, da bestillis
+en ny paa Kirkens
+Bekostning, og den gamle
+henleggis i Stigts Kisten
+forvarligen at giemmis; Dog
+skal den tilstillis den, som
+Kirken haver i Forsvar og
+under Tilsyn, naar hand den
+begærer, som og siden den
+igien i Stigts-Kisten skal
+indlevere.
+
+72.
+
+Præsterne skulle i Superintendentens
+og Provstens
+Vifitaß give tilkiende, om
+noget af alt det, som her
+befalet er, forsømmis.
+
+↑ Kvartudgaven har: under.
+
+↑ Kvartudgaven har: end om.
+
+↑ Kvartudgaven har: eller.
+
+↑ Haandskriftet har: noget.
+
+↑ Haandskriftet har: Bygningen.
+
+22 Capitel.
+
+Om Tiende.
+
+1 Art.
+
+Bønder og menige Almue,
+Huusmænd, Pebersvenne og
+Tienistefolk, som bruge Kornsæd,
+og alle andre, Geistlige,
+Civil og Militar, som nogen
+Bonde-Jord besaae, skulle
+til gode Rede tiende hver
+tiende Næg, eller Kærv, af
+alle slags Korn, Rug, Byg,
+Hvede, Boghvede, Toere-Byg,
+Havre, Erter og af alt hvad,
+som saais, saasom Afgrøden
+falder paa hvert Stykke Jord,
+eller Ager; Men af hvis ikke
+saais, deraf givis intet til
+Tiende: Og skal Tienden
+rigtig angivis inden den
+14. Octobris, og endelig
+paa Kasteboden ydis og delis
+inden Jul: Iligemaade forholdis
+med Tienden af Hamp
+og Lin, men Oste-Tienden
+leveris til sædvanlig Tid.
+
+2.
+
+Udi de Egner og Stæder,
+som ikke saa rundelig saais
+Korn, som andenstæds, der
+skulle de give Smør, Fisk og
+andet, som de pleje at tiende
+efter Sædvane. Udi Christiansands
+Stigt nyde Kirkerne
+uden Forhindring den
+Tiende-Rettighed af Laxe-Fiskende
+og andet Fiskende,
+som sædvanligt.
+
+3.
+
+Men paa de Stæder, hvor
+almindelig Fiskevær ere, bør
+alle de, som Fisk fange, deris
+Tiende at aflegge og yde,
+førend de drage derfra; Og
+skal det ingen Borger, eller
+Kiøbmand være tillat sig
+noget af den, der fanget Fisk
+at tilforhandle, førend Tienden
+deraf er betalt, hvormed
+Fogden og Bonde-Lænsmanden
+bør at have flittig
+Indseende: Og skal Bonden
+Præsterne i Tide advare, at
+de kunde, dersom de ville
+være overværendis, møde tilstæde,
+naar Tiende tagis.
+
+4.
+
+Tienden skal delis i tre
+lige Dele til Kongen, Kirken
+og Præsten.
+
+5.
+
+Kirkens og Præstens Parter
+af Fiske-Tienden, som de
+uden for det Stæds Præstegield
+Boende have tiendet,
+skal delis igien i tvende Parter,
+halv til det Stæds Kirke
+og Sognepræst, hvor Fisken
+er falden, og halv til den
+Kirke og Sognepræst, hvor
+de, som fisket og tiendet have,
+hiemmehøre.
+
+6.
+
+Hvis Bøndergaarders Jorder siden Aar et tusind sex
+hundred et og trediesindstyve
+ere til Avls- og Ladegaarders
+Brug henlagte, eller
+herefter henlagte vorde, af
+dennem skal lige saa vel
+tiendis, og anden Rettighed
+givis, som de af Bønderne
+selv bleve brugte.
+
+7.
+
+Klager Tiendetageren paa
+nogen Mand, at hand ikke
+retfærdeligen tiendet haver,
+og begærer derfor hans Korn
+at kastis, da skal den beskyldtis
+Husbond pligtig være
+at lade det kaste; Findis
+hans Brøst, da betale hand
+til Anklageren tre dobbelt
+saa meget, som forsveget er,
+med hans Bekostning, og
+der foruden have forbrut sin
+Gaard til sit Herskab: Vil
+Husbonden ej hielpe den
+Klagendis til Rette, da klagis
+det for Kongens Befalingsmand,
+hand hielpe hannem
+til Rette, som sagt er.
+
+8.
+
+End befindis den Beskylte
+uskyldig, da skal Anklageren
+betale hannem for hans Skadis
+Lidelse efter Dannemænds
+Sigelse.
+
+9.
+
+Foruretter Tiendetageren
+nogen i Tiendens Opbørsel
+i nogen Maade, og fordrer,
+eller tager mere, eller af
+andet, end som her sagt er,
+da give hand den, som saaledis
+forurettis tre dobbelt
+igien.
+
+10.
+
+Kiøbstæder, som Avl bruge,
+bør og billigen, med mindre
+de sær Benaading derpaa
+have, eller og andre Midler
+have deris Kirker at holde
+ved lige med, at give Tiende,
+hvilken skal delis ikkun i
+tvende Parter, den ene til
+Kirkens, og den anden til
+Præstens Behov.
+
+11.
+
+De Sædegaarde, som hidindtil
+have været fri for
+Tiende at give, skulle herefter
+nyde samme Frihed, i
+hvo dem og eje og besidde,
+paa det Ejermændene skulle
+holde deris Tienere til at
+tiende retfærdeligen; Dog
+skulle de deris Sognepræster
+fyldistgiøre for deris Umage
+og Tieniste; Ti Sognepræsterne
+ere deris Løn værde,
+og ikke mere pligtige at tiene
+dem til forgævis, end andre
+deris Sognefolk; Og maa
+ingen Præst, Foged, Officerer,
+eller andre, holde nogen
+Bondegaard fri for Tiende,
+eller tage noget forlods ud
+af Tienden.
+
+12.
+
+Huusmænd, Inderster og
+Pebersvenne, som ikke tiende
+til Kirken, skulle aarligen i
+fire Qvartaler give til Kirken
+en halv Mark Danske.

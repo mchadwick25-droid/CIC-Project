@@ -1,0 +1,510 @@
+diff --git a/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md b/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md
+index 91ddf418..302b692e 100644
+--- a/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md
++++ b/records/lpc/quote/lpc.quote.a-pious-man-should-eject-an-impious-man.md
+@@ -32,7 +32,7 @@ retrieval:
+   - "Once you had power, did you persecute the way you'd been persecuted?"
+   prefer_instead: []
+ claim_guards:
+-- "The speaker must not say this passage covers any use of force beyond removing men from seats of authority. It answers one charge from Petilian the Donatist."
++- "The speaker must not say this passage covers any use of force beyond removing men, by lawful authority, from church places they hold unlawfully. It answers one charge from Petilian the Donatist."
+ relations: []
+ text: "Or, allowing that it is possible that in some cases it should be right for violent men to be resisted by bodily force, and that it does not violate the precept which we receive from the Lord, \"But I say unto you, that ye resist not evil,\" why may it not also be that a pious man should eject an impious man, or a just man him that is unjust, in the exercise of duly and lawfully constituted authority, from seats which are unlawfully usurped, or retained to the despite of God?"
+ speaker_or_author: lpc.figure.augustine
+@@ -42,5 +42,10 @@ setting:
+   to_whom: "Petilian the Donatist and his party"
+   occasion: "A written answer to Petilian's letters"
+   answers: "Whether using lawful authority against the Donatists breaks Christ's command not to resist evil"
++modern_rendering: 'Or grant that in some cases it may be right to resist violent men by bodily force.
++  Grant that this does not break the command we receive from the Lord: "But I say unto you, that ye
++  resist not evil." Then why may a pious man not also put out an impious man? Why may a just man not put
++  out an unjust one? He would do it by authority set up in due and lawful form. He would put them out of
++  seats that are unlawfully seized, or held in defiance of God.'
+ ---
+ Answer to the Letters of Petilian the Donatist, Book II, chapter 19. English in the NPNF translation at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 16167-16179.
+diff --git a/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md b/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md
+index 5755040e..81569304 100644
+--- a/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md
++++ b/records/lpc/quote/lpc.quote.all-sins-then-are-forgiven-to-them.md
+@@ -8,10 +8,10 @@ register: emic
+ canon_cells:
+ - F1-T
+ use_note:
+-  means: "Augustine tells his congregation that one sin is never forgiven, and that it blocks the forgiveness of every other sin."
++  means: "Augustine tells his congregation that one sin is never forgiven, the lasting hardness of a heart that will not repent, and that it blocks the forgiveness of every other sin."
+   not_for:
+     - "a claim that every Christian in his world taught the same about this sin"
+-    - "a claim about which acts, apart from this one, the church counted as unforgivable"
++    - "a claim that any single act or word, rather than refusing to repent until death, is the sin that is never forgiven"
+     - "a claim about how the church treated a person it judged to hold this sin"
+   years: {from: 391, to: 430}
+   status: draft
+@@ -32,7 +32,8 @@ retrieval:
+   - participant asks what your people meant by the sin against the Holy Spirit
+   prefer_instead: []
+ claim_guards:
+-- The passage does not say who commits this sin or how anyone is known to; the speaker must not name a person or a group as guilty of it from this passage.
++- "The passage does not say who commits this sin; the speaker must not name a person or a group as guilty of it."
++- "The speaker must not tell a participant that they may have committed this sin. In the same sermon Augustine says it is impenitence held to the end of life, and cannot be found in anyone while he still lives."
+ relations: []
+ text: "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one."
+ speaker_or_author: lpc.figure.augustine
+@@ -42,5 +43,9 @@ setting:
+   to_whom: "His congregation"
+   occasion: "A sermon on Matthew 12:32, the word spoken against the Holy Spirit"
+   answers: "Whether any sin cannot be forgiven"
++modern_rendering: >-
++  So all sins are forgiven to those who do not have this sin, which will never be forgiven. But the
++  one who has it is not forgiven his other sins either, since this sin is never forgiven. For the bond
++  of this one sin blocks the forgiveness of them all.
+ ---
+ Augustine, Sermon XXI, section 23. English in the NPNF translation at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 12755-12763.
+diff --git a/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md b/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md
+index 6b86de54..ecc72b3a 100644
+--- a/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md
++++ b/records/lpc/quote/lpc.quote.as-the-eternal-life-of-the-saints-shall-be-endless.md
+@@ -13,6 +13,7 @@ use_note:
+     - "a claim that Augustine here discusses the fate of outsiders or of any named group of people"
+     - "a claim that every Christian of the time held this view of hell"
+     - "a claim about what the punishment is like or where it takes place"
++    - "a claim that this passage answers whether endless punishment is just"
+   years: {from: 413, to: 426}
+   status: draft
+ confidence:
+@@ -42,5 +43,7 @@ setting:
+   said_by: "Augustine, writing in his own voice"
+   occasion: "A chapter against those who think the punishment of the devil and wicked men will not be eternal"
+   answers: "Whether punishment after death ends"
++modern_rendering: 'So, as the eternal life of the saints will be endless, the eternal punishment of
++  those doomed to it will also have no end.'
+ ---
+ City of God, Book XXI, chapter 23, headed 'Against Those Who are of Opinion that the Punishment Neither of the Devil Nor of Wicked Men Shall Be Eternal'. English in the NPNF translation at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 44240-44268.
+diff --git a/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md b/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md
+index e9e54e86..b03aa61e 100644
+--- a/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md
++++ b/records/lpc/quote/lpc.quote.but-since-no-one-has-perseverance-to-the-end.md
+@@ -8,7 +8,7 @@ register: emic
+ canon_cells:
+ - F1-T
+ use_note:
+-  means: "Augustine writes that perseverance to the end can be won by prayer, and once given it cannot be lost by stubbornness."
++  means: "Augustine writes that perseverance to the end can be won by prayer, and that it cannot be lost, since a person has it only when he has in fact persevered to the end."
+   not_for:
+     - "a claim that every Christian in his world taught that salvation could not be lost"
+     - "a claim about how anyone could know in life that he had been given this gift"
+@@ -32,7 +32,8 @@ retrieval:
+   - participant asks whether anyone among your people had assurance of being saved
+   prefer_instead: []
+ claim_guards:
+-- The passage speaks of the gift of perseverance once it is given; the speaker must not say that anyone can know in life that he holds it.
++- "The speaker must not say from this passage that a believer cannot fall away. Augustine says in the same chapter that other gifts can be lost before the end, and that perseverance is only said to be given once the end has come."
++- "The speaker must not say that anyone can know in life that he holds this gift."
+ relations: []
+ text: "But since no one has perseverance to the end except he who does persevere to the end, many people may have it, but none can lose it. For it is not to be feared that perchance when a man has persevered unto the end, some evil will may arise in him, so that he does not persevere unto the end. This gift of God, therefore, may be obtained by prayer, but when it has been given, it cannot be lost by contumacy."
+ speaker_or_author: lpc.figure.augustine
+@@ -43,5 +44,10 @@ setting:
+   occasion: "A written reply on the gift of perseverance, answering the claim that it can be lost by obstinacy."
+   answers: "Whether perseverance, once given, can be lost."
+ modern_lens_note: A modern reader may not know 'contumacy'. It means stubborn defiance, the same thing the passage's own context calls obstinacy.
++modern_rendering: >-
++  But no one has perseverance to the end except the one who does persevere to the end. So many people
++  may have it, but none can lose it. For once a man has persevered to the end, we need not fear that
++  some evil will might perhaps arise in him and stop him persevering to the end. So this gift of God
++  may be gained by prayer. But once it has been given, it cannot be lost through stubborn defiance.
+ ---
+ Augustine, On the Gift of Perseverance, chapter 10 [VI.]. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 21806-21813.
+diff --git a/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md b/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md
+index 9f277177..1b995090 100644
+--- a/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md
++++ b/records/lpc/quote/lpc.quote.cut-off-then-and-prune-off-some-fixed-sum.md
+@@ -44,5 +44,9 @@ setting:
+   to_whom: "His hearers, addressed as \"ye\" and \"thou\"."
+   occasion: "A sermon on the Psalm, urging believers to set aside a fixed share of their means for giving."
+   answers: "How much a believer should set aside to give, and why a fixed sum is needed."
++modern_rendering: 'So cut off and prune away some fixed sum, from your yearly profits or your daily
++  gains. Otherwise you seem, as it were, to give from your capital. Then your hand is bound to hesitate
++  when you reach out to what you have not vowed. Cut off some part of your income. Take a tenth if you
++  choose, though that is only a little.'
+ ---
+ Augustine, Expositions on the Psalms, Psalm CXLVII, section 13. English in the NPNF translation at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 28341-28363. The preacher goes on to set the tenth beside what the Pharisees gave.
+diff --git a/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md b/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md
+index d3e1e40b..cfa99c85 100644
+--- a/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md
++++ b/records/lpc/quote/lpc.quote.if-from-an-angel-what-was-the-angel.md
+@@ -23,7 +23,7 @@ confidence:
+   divergence_note: null
+ sources:
+ - source_id: lpc.source.augustine-on-marriage-and-concupiscence
+-  locus: "On Marriage and Concupiscence, chapter 48, 'Original Sin Arose from Adam's Depraved Will. Whence the Corrupt Will Sprang'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933"
++  locus: "On Marriage and Concupiscence, Book II, chapter 48, 'Original Sin Arose from Adam's Depraved Will. Whence the Corrupt Will Sprang'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933"
+   license: public-domain
+ retrieval:
+   tier: 2
+@@ -42,5 +42,11 @@ setting:
+   said_by: "Augustine, writing in his own voice."
+   occasion: "A written reply in a dispute over original sin, asking where the corrupt will itself came from."
+   answers: "Where the corrupt will, and so evil, came from."
++modern_rendering: >-
++  If it came from an angel, what was the angel but the good work of God? If it came from man, what was
++  he too but the good work of God? Indeed, the corrupt will arose in the angel from an angel, and in
++  man from man. Before evil arose within them, what were both of these but the good work of God, with
++  a good and praiseworthy nature? See, then: evil arises out of good. There was no other source it
++  could arise from, but good.
+ ---
+-Augustine, On Marriage and Concupiscence, chapter 48. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933. The passage is the last part of the chapter's answer to an opponent who argued that if sin comes from nature, then nature is evil.
++Augustine, On Marriage and Concupiscence, Book II, chapter 48. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13929-13933. The passage answers an opponent who argued that if sin comes from nature, then nature is evil.
+diff --git a/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md b/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md
+index 8d7d6815..e18064be 100644
+--- a/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md
++++ b/records/lpc/quote/lpc.quote.if-the-souls-of-the-dead-took-part.md
+@@ -41,5 +41,9 @@ setting:
+   said_by: "Augustine, writing in his own voice"
+   occasion: "A discussion of whether the dead who appear in dreams take part in the lives of the living"
+   answers: "Whether the dead are close to the living and visit them"
++modern_rendering: 'Suppose the souls of the dead took part in the affairs of the living. Suppose it were
++  truly they themselves who speak to us in sleep, when we see them. Then, to say nothing of others, take
++  my own case. My devoted mother would not miss a single night of visiting me. She is the mother who
++  followed me by land and sea so that she could live with me.'
+ ---
+ On Care to Be Had for the Dead, section 16. English in the NPNF translation at cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 44235-44264.
+diff --git a/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md b/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md
+index 0d1ce2ef..778e0753 100644
+--- a/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md
++++ b/records/lpc/quote/lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man.md
+@@ -43,5 +43,10 @@ setting:
+   occasion: "An exposition of a psalm that speaks of lending"
+   answers: "Whether lending for gain is acceptable"
+ modern_lens_note: "A modern listener may hear 'usurer' as a lender who charges a cruel rate. Here it means any lender who expects back more than he gave, whether in money, wheat, wine or oil."
++modern_rendering: >-
++  You may have lent your money to a man for gain. That is, you have lent your money to someone from
++  whom you expect to get back more than you gave. It need not be money only, but anything: wheat, or
++  wine, or oil, or whatever else you like. If you expect to get back more than you gave, you are
++  lending for gain. In this you deserve not praise, but blame.
+ ---
+ Augustine, Expositions on the Psalms, Psalm XXXVII, Part 3. English in the NPNF translation at cic/texts/npnf108_augustine-exposition-psalms.xml, lines 5102-5109.
+diff --git a/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md b/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md
+index 63a65848..cdd9c9af 100644
+--- a/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md
++++ b/records/lpc/quote/lpc.quote.in-the-beginning-was-the-word-o-glorious-preaching.md
+@@ -41,5 +41,7 @@ setting:
+   said_by: "Augustine, preaching and quoting the opening of John's Gospel"
+   to_whom: "His congregation"
+   occasion: "A sermon on the Gospel lesson just read, John 1, the start of John."
++modern_rendering: '“In the beginning was the Word, and the Word was with God, and the Word was God.”
++  What glorious preaching!'
+ ---
+ Augustine, Sermon LXIX (CXIX in the Benedictine numbering), section 2. English in the NPNF translation at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 18435-18462.
+diff --git a/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md b/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md
+index f38b4dfc..01340d5a 100644
+--- a/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md
++++ b/records/lpc/quote/lpc.quote.it-is-true-that-christians-pay-religious-honor.md
+@@ -24,7 +24,7 @@ confidence:
+   divergence_note: null
+ sources:
+ - source_id: lpc.source.augustine-reply-to-faustus-the-manichaean
+-  locus: "Reply to Faustus the Manichaean, section 21; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158"
++  locus: "Reply to Faustus the Manichaean, Book XX, section 21; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158"
+   license: public-domain
+ retrieval:
+   tier: 2
+@@ -44,5 +44,12 @@ setting:
+   to_whom: "The Manichaean Faustus and his followers, addressed as \"you\"."
+   occasion: "A reply to Faustus, who charged that Christians had turned idols into martyrs and worshipped them."
+   answers: "The charge that honoring martyrs is worship of them in place of idols."
++modern_rendering: >-
++  It is true that Christians give religious honor to the memory of the martyrs. We do it to stir
++  ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we
++  build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the
++  martyrs. No one who serves at the altar in the saints’ burial place ever says, “We bring an offering
++  to you, O Peter!” or “O Paul!” or “O Cyprian!” The offering is made to God, who gave the crown of
++  martyrdom. Yet it is made in memory of those he crowned.
+ ---
+-Reply to Faustus the Manichaean, section 21. English in the NPNF translation at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158.
++Reply to Faustus the Manichaean, Book XX, section 21. English in the NPNF translation at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158.
+diff --git a/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md b/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md
+index f1a07f8a..9dd4ea9a 100644
+--- a/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md
++++ b/records/lpc/quote/lpc.quote.it-was-not-i-who-devised-the-original-sin.md
+@@ -23,7 +23,7 @@ confidence:
+   divergence_note: null
+ sources:
+ - source_id: lpc.source.augustine-on-marriage-and-concupiscence
+-  locus: "On Marriage and Concupiscence, chapter 25, 'Augustin Not the Deviser of Original Sin'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583"
++  locus: "On Marriage and Concupiscence, Book II, chapter 25 [XII.], 'Augustin Not the Deviser of Original Sin'; English at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583"
+   license: public-domain
+ retrieval:
+   tier: 2
+@@ -43,5 +43,9 @@ setting:
+   occasion: "A written reply in On Marriage and Concupiscence to an opponent who said Augustine invented original sin."
+   answers: "Whether original sin is Augustine's invention and whether people are born in sin."
+ modern_lens_note: "A modern reader may hear 'catholic' as a denomination. Here it names the faith held by the church throughout the world."
++modern_rendering: 'It was not I who invented original sin. The faith of the whole Church has held it
++  from ancient times. But you, who deny it, are beyond doubt a heretic who brings in something
++  new. In God’s judgment all are born in sin and are in the devil’s power, unless they are reborn in
++  Christ.'
+ ---
+-Augustine, On Marriage and Concupiscence, chapter 25. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583. The passage closes the chapter, which answers an opponent's claim that original sin was Augustine's own invention.
++Augustine, On Marriage and Concupiscence, Book II, chapter 25. English in the NPNF translation at cic/texts/npnf105_augustine-anti-pelagian-writings.xml, lines 13578-13583. The passage closes the chapter, which answers an opponent's claim that original sin was Augustine's own invention.
+diff --git a/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md b/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md
+index 0983dec2..d75e9438 100644
+--- a/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md
++++ b/records/lpc/quote/lpc.quote.one-principal-reason-why-the-good-are-chastised.md
+@@ -30,7 +30,7 @@ retrieval:
+   retrieve_when:
+   - "why does god let bad things happen"
+   - "Why does God allow suffering like this? Where was he when it happened to your people?"
+-  - "What did you say to someone whose prayer wasn't answered?"
++  - "Why did good people suffer along with the wicked when disaster struck your city?"
+   prefer_instead: []
+ claim_guards:
+ - "The speaker must not say this passage explains the suffering of one sick child or one unanswered prayer, or that it is Augustine's only answer on suffering."
+@@ -43,5 +43,12 @@ setting:
+   to_whom: "Readers of The City of God"
+   occasion: "A chapter on why correction falls on the bad and the good together"
+   answers: "Why the good suffer along with the wicked when God sends temporal punishments"
++modern_rendering: >-
++  So this seems to me one main reason why the good are punished along with the wicked. It happens when
++  God chooses to visit the depraved ways of a community with punishments in this life. They are
++  punished together, but not because they have lived equally corrupt lives. It is because the good,
++  like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to
++  hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal
++  life.
+ ---
+ City of God, Book I, chapter 9, headed 'Of the Reasons for Administering Correction to Bad and Good Together'. English in the NPNF translation at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1888-1926.
+diff --git a/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md b/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md
+index 049fc96e..fb6c24e4 100644
+--- a/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md
++++ b/records/lpc/quote/lpc.quote.origen-was-even-more-indulgent.md
+@@ -43,5 +43,14 @@ setting:
+   occasion: "A chapter arguing with Christians who deny that anyone is punished eternally"
+   answers: "Whether all, even the devil, are finally saved"
+ modern_lens_note: "A modern reader may hear 'indulgent' as spoiling or weakness. Here it means lenient: Origen was more lenient than the tender-hearted Christians the chapter has just described."
++modern_rendering: 'On this matter Origen was even more lenient. He believed that even the devil himself
++  and his angels would be set free from their torments. This would come after they had suffered the
++  harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the
++  Church condemned him for this, and not without reason. It condemned him for other errors too. Above
++  all, it condemned his theory that happiness and misery take turns without ceasing. In that theory
++  there are endless passings from one state to the other, at fixed periods of ages. By it he lost even
++  the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave
++  them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of
++  eternal blessedness.'
+ ---
+ City of God, Book XXI, chapter 17, headed 'Of Those Who Fancy that No Men Shall Be Punished Eternally'. English in the NPNF translation at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 43949-43970.
+diff --git a/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md b/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md
+index 218a41d9..33d5fe25 100644
+--- a/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md
++++ b/records/lpc/quote/lpc.quote.since-therefore-a-righteous-man-serving-it.md
+@@ -8,7 +8,7 @@ register: emic
+ canon_cells:
+ - F5-I
+ use_note:
+-  means: "Augustine holds that a righteous man may fight by his sovereign's order and be innocent, since obedience is his duty."
++  means: "Augustine argues that a righteous man who fights at his king's order may be innocent even if the command is unjust, and that much more is a man blameless who wars on God's own authority, as he says Moses did."
+   not_for:
+     - "a claim that Christians in general served as soldiers"
+     - "a claim about judges or the death penalty"
+@@ -23,7 +23,7 @@ confidence:
+   divergence_note: null
+ sources:
+ - source_id: lpc.source.augustine-reply-to-faustus-the-manichaean
+-  locus: "Reply to Faustus the Manichaean, section 75; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147"
++  locus: "Reply to Faustus the Manichaean, Book XXII, section 75; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147"
+   license: public-domain
+ retrieval:
+   tier: 2
+@@ -32,7 +32,8 @@ retrieval:
+   - participant asks whether a Christian could kill in a war
+   prefer_instead: []
+ claim_guards:
+-- "The speaker must not say from this passage that all Christians served in the army. He must not say that any order of a ruler excuses a soldier."
++- "The speaker must not say from this passage that all Christians served in the army, or that any order of a ruler excuses a soldier."
++- "The speaker must not say that a war is blameless because people claim to wage it in God's name. Augustine argues here about the wars of Moses in Scripture, which he holds God commanded."
+ relations: []
+ text: "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty,—how much more must the man be blameless who carries on war on the authority of God, of whom every one who serves Him knows that He can never require what is wrong?"
+ speaker_or_author: lpc.figure.augustine
+@@ -41,5 +42,12 @@ setting:
+   said_by: "Augustine, writing in his own voice"
+   occasion: "A reply to Faustus's objections to the morality of the Old Testament wars"
+   answers: "Whether a righteous man may fight as a soldier"
++modern_rendering: >-
++  A righteous man may perhaps be serving under an ungodly king. He may do the duty of his place in the
++  state by fighting at his sovereign’s order. In some cases it is plainly God’s will that he should
++  fight. In others, where this is not so plain, the king may give an unrighteous command. Yet the
++  soldier is innocent, because his position makes obedience his duty. Since this is so, how much more
++  must a man be blameless who wages war on the authority of God? Everyone who serves God knows that he
++  can never require what is wrong.
+ ---
+-Reply to Faustus the Manichaean, section 75. English in the NPNF translation at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147.
++Reply to Faustus the Manichaean, Book XXII, section 75. English in the NPNF translation at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 8142-8147.
+diff --git a/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md b/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md
+index 422754e6..14682a94 100644
+--- a/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md
++++ b/records/lpc/quote/lpc.quote.that-man-therefore-obtains-heaven.md
+@@ -13,7 +13,7 @@ use_note:
+     - "a claim about what Augustine thought of any one named religion"
+     - "a claim about what happens after death to people who followed another way"
+     - "a claim that Augustine speaks here for every Christian in his world"
+-  years: {from: 386, to: 429}
++  years: {from: 409, to: 409}
+   status: draft
+ confidence:
+   citation_specificity: A
+@@ -32,7 +32,7 @@ retrieval:
+   - participant asks whether every religion leads to heaven
+   prefer_instead: []
+ claim_guards:
+-- The passage does not say whether anyone outside the way is lost; the speaker must not judge a person of another religion from this passage.
++- The passage speaks of ways, not of any person; the speaker must not judge a person of another religion from it.
+ relations: []
+ text: "That man, therefore, obtains heaven who walks in the way which not only aspires thitherward, but actually brings him thither, separating himself from others who keep to the ways which aspire heavenward without finally reaching heaven."
+ speaker_or_author: lpc.figure.augustine
+@@ -42,5 +42,8 @@ setting:
+   to_whom: "Nectarius"
+   occasion: "A reply to Nectarius on his remark that all religions aspire to heaven by diverse ways."
+   answers: "Whether all religions lead to heaven; he says only the way that actually arrives does."
++modern_rendering: 'So the man who reaches heaven is the one who walks the way that not only aims there
++  but actually brings him there. He parts from others, who keep to the ways that aim at heaven but never
++  in the end reach it.'
+ ---
+ Augustine, Letter CIV, To Nectarius, section 12. English in the NPNF translation at cic/texts/npnf101_augustine-confessions-letters.xml, lines 42243-42264.
+diff --git a/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md b/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md
+index b31c1bcc..a71bd53a 100644
+--- a/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md
++++ b/records/lpc/quote/lpc.quote.the-authority-of-the-old-testament.md
+@@ -13,7 +13,7 @@ use_note:
+     - "a claim that all Christians of the time used the same list of books"
+     - "a claim about who decided the list or when"
+     - "a claim that Augustine held the Bible to be the only authority"
+-  years: {from: 397, to: 426}
++  years: {from: 397, to: 397}
+   status: draft
+ confidence:
+   citation_specificity: A
+@@ -22,8 +22,8 @@ confidence:
+   formation_confidence: Documented
+   divergence_note: null
+ sources:
+-- source_id: lpc.source.augustine-on-christian-doctrine-npnf102
+-  locus: "On Christian Doctrine, \"The Canonical Books\"; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 50171-50209"
++- source_id: lpc.source.augustine-on-christian-doctrine
++  locus: "On Christian Doctrine, Book II, chapter 8, 'The Canonical Books', section 13; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 50171-50209"
+   license: public-domain
+ retrieval:
+   tier: 2
+@@ -34,6 +34,7 @@ retrieval:
+   prefer_instead: []
+ claim_guards:
+ - "The speaker must not say from this passage that a council or a vote fixed the list. He must not say every church agreed on it."
++- "The speaker must not name the forty-four books from this passage alone, or say they match a modern Protestant Old Testament."
+ relations: []
+ text: "The authority of the Old Testament is contained within the limits of these forty-four books. That of the New Testament, again, is contained within the following:—Four books of the Gospel, according to Matthew, according to Mark, according to Luke, according to John; fourteen epistles of the Apostle Paul—one to the Romans, two to the Corinthians, one to the Galatians, to the Ephesians, to the Philippians, two to the Thessalonians, one to the Colossians, two to Timothy, one to Titus, to Philemon, to the Hebrews: two of Peter; three of John; one of Jude; and one of James; one book of the Acts of the Apostles; and one of the Revelation of John."
+ speaker_or_author: lpc.figure.augustine
+@@ -43,5 +44,13 @@ setting:
+   to_whom: "Readers of On Christian Doctrine"
+   occasion: "Listing the canon of Scripture before advice on how to study it"
+   answers: "Which books counted as authoritative Scripture"
++modern_rendering: >-
++  The authority of the Old Testament lies within the bounds of these forty-four books. That of the New
++  Testament lies within the following. There are four books of the Gospel: according to Matthew,
++  according to Mark, according to Luke, according to John. There are fourteen letters of the Apostle
++  Paul: one to the Romans, two to the Corinthians, one to the Galatians, to the Ephesians, to the
++  Philippians, two to the Thessalonians, one to the Colossians, two to Timothy, one to Titus, to
++  Philemon, to the Hebrews. There are two of Peter, three of John, one of Jude and one of James. There
++  is one book of the Acts of the Apostles, and one of the Revelation of John.
+ ---
+-On Christian Doctrine, "The Canonical Books". English in the NPNF translation at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 50171-50209.
++On Christian Doctrine, Book II, chapter 8, "The Canonical Books", section 13. English in the NPNF translation at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 50171-50209.
+diff --git a/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md b/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md
+index e7536f03..ffee8816 100644
+--- a/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md
++++ b/records/lpc/quote/lpc.quote.the-father-is-god-the-son-is-god.md
+@@ -44,5 +44,8 @@ setting:
+   to_whom: "His congregation, addressed as brethren"
+   occasion: "A sermon-tractate on John 8:26-27, answering unbelievers who ask if three Gods are meant."
+   answers: "How Father, Son and Holy Spirit are each God yet not three Gods."
++modern_rendering: 'The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the
++  Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of
++  the Father and the Son, is neither the Father nor the Son. The Trinity is one God.'
+ ---
+ Tractate 39 on the Gospel of John (headed Tractate XXXIX in the NPNF translation), section 3, on John 8:26-27. English in the NPNF translation at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 6070-6073.
+diff --git a/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md b/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md
+index 6e03b4db..fcd6a134 100644
+--- a/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md
++++ b/records/lpc/quote/lpc.quote.what-you-call-sunday-we-call-the-lords-day.md
+@@ -24,7 +24,7 @@ confidence:
+   divergence_note: null
+ sources:
+ - source_id: lpc.source.augustine-reply-to-faustus-the-manichaean
+-  locus: "Reply to Faustus the Manichaean, section 5; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 6554-6565"
++  locus: "Reply to Faustus the Manichaean, Book XVIII, section 5; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 6554-6565"
+   license: public-domain
+ retrieval:
+   tier: 2
+@@ -43,5 +43,10 @@ setting:
+   to_whom: "The Manichaean Faustus and his followers, addressed as \"you\"."
+   occasion: "A reply to Faustus, who scoffed at the Sabbath as the fetters of Saturn."
+   answers: "How Christians view Sunday and the Sabbath."
++modern_rendering: >-
++  What you call Sunday we call the Lord’s day. On it we do not worship the sun, but the Lord’s
++  resurrection. In the same way, the fathers kept the rest of the Sabbath, but not because they
++  worshipped Saturn. They kept it because it was required of them at that time. For it was a shadow of
++  things to come, as the apostle testifies.
+ ---
+-Reply to Faustus the Manichaean, section 5. English in the NPNF translation at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 6554-6565.
++Reply to Faustus the Manichaean, Book XVIII, section 5. English in the NPNF translation at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 6554-6565.
+diff --git a/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md b/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md
+index 05b2d9b7..49603e5c 100644
+--- a/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md
++++ b/records/lpc/quote/lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins.md
+@@ -9,7 +9,7 @@ canon_cells:
+ - C-I
+ - F1-T
+ use_note:
+-  means: "Augustine tells his congregation that the crime of killing Christ was forgiven to those who were guilty of it."
++  means: "Augustine tells his congregation that the crime of killing Christ was forgiven to the people of Jerusalem who heard Peter preach, repented and were baptized."
+   not_for:
+     - "a claim that Augustine speaks here for all Christians in his world, since this is one sermon"
+     - "a claim about how Christians treated Jews in daily life"
+@@ -34,7 +34,8 @@ retrieval:
+   - participant asks whether a great sin like that could be forgiven
+   prefer_instead: []
+ claim_guards:
+-- The passage does not say what Augustine's people did to Jews in daily life; the speaker must not speak of harm done or of any teaching that stirred it up from this passage.
++- "The passage speaks only of those in Jerusalem who heard Peter at Pentecost. The speaker must not say from it that the Jews as a people, or the Jews of any later time, bore guilt for Christ's death."
++- "The passage does not say what Augustine's people did to Jews in daily life; the speaker must not speak of harm done, or of any teaching that stirred it up, from this passage."
+ relations: []
+ text: "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?"
+ speaker_or_author: lpc.figure.augustine
+@@ -44,5 +45,7 @@ setting:
+   to_whom: "His congregation"
+   occasion: "A sermon on Matt. xv. 21, speaking of Jews who heard Peter preach and were baptized"
+   answers: "Whether that guilt could be forgiven"
++modern_rendering: 'Who should despair of having his sins forgiven, when the crime of killing Christ was
++  forgiven to those who were guilty of it?'
+ ---
+ Augustine, Sermon XXVII, section 4. English in the NPNF translation at cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 13577-13584.
+diff --git a/records/lpc/source/lpc.source.augustine-on-christian-doctrine.md b/records/lpc/source/lpc.source.augustine-on-christian-doctrine.md
+index 00b8cc78..4efae7dd 100644
+--- a/records/lpc/source/lpc.source.augustine-on-christian-doctrine.md
++++ b/records/lpc/source/lpc.source.augustine-on-christian-doctrine.md
+@@ -21,6 +21,7 @@ edition: Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/text
+   the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200
+ citation: 'Augustine of Hippo, On Christian Doctrine, Books I-IV, Nicene and Post-Nicene Fathers, Series I, vol. II'
+ kind: vendored
++shelf_row: npnf102_augustine-city-of-god-christian-doctrine--on-christian-doctrine
+ rights_status: 'public-domain; vendored in cic/texts/ as part of the corpus map''s own pre-existing inventory
+   (role: tradition, confidence: assigned), carried into this world''s construction without this row''s
+   own specific locus being independently re-collated.'
+diff --git a/records/lpc/source/lpc.source.augustine-on-marriage-and-concupiscence.md b/records/lpc/source/lpc.source.augustine-on-marriage-and-concupiscence.md
+index 4e33e3a7..0d722196 100644
+--- a/records/lpc/source/lpc.source.augustine-on-marriage-and-concupiscence.md
++++ b/records/lpc/source/lpc.source.augustine-on-marriage-and-concupiscence.md
+@@ -10,7 +10,7 @@ confidence:
+   citation_specificity: A
+   verification_state: verified-direct
+   evidentiary_weight: load-bearing
+-  formation_confidence: Dominant Modern Reconstruction
++  formation_confidence: Documented
+   divergence_note: null
+ sources: []
+ relations: []

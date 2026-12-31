@@ -1,0 +1,89 @@
+{
+ "item_id": "i6f592b88fefa",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The taunt that Aphrahat answers is pinned on 'Marcion's followers', when Demonstration XXI gives it to the heathen and to 'a man, who is called wise amongst the Jews'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Moving Aphrahat's reply from a Jewish challenger to Marcionites replaces its occasion and audience, and a roll-call of Israel's persecuted righteous loses its force against people who rejected that Scripture, so the setting is changed, not loosely used."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Aphrahat's meaning is marked as his ('he meant'), but the Physician, whom the record names as Jesus, becomes a title of God the Maker, and the rivals' polemical portraits are given as plain fact."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with who God was for this world, one Maker, good and just, and then shows that character in suffering and in healing."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly places the persecution on the Persian side, but gives one poet's polemical boundary as the whole community's stance and drops the record's 'Among ourselves we argued about exactly these things'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images: 'blood in our mouths', the roll-call of the persecuted, a physician not scandalized by wounds."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly refuses to claim that prayer stopped the killing, but never says that its rivals' views reach us through hostile polemic and conflicting reports, a limit the record and the Eusebius note both name."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's convictions and memory throughout."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three focused paragraphs are a fair size for a broad question, and each adds a different side of the picture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The rivals are each defined by the view rejected and the prose is plain, but 'our sage' is never identified, which is the rubric's one unexplained term."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Taunted by Marcion's followers that our prayers had not stopped the killing, our sage did not claim they had.",
+   "source_words": "The unclean (the heathen) say, that this people, which is gathered together out of all nations, has no God. ... It happened one day, that a man, who is called wise amongst the Jews, questioned me ... So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration XXI.1 (npnf213 lines 27414-27992). The reproach comes from the heathen and from a Jewish sage, and Marcionites appear nowhere in the passage. syr.dw.suffering names no taunter ('The sage, taunted that our prayers had not stopped the killing'). The swap also breaks the argument: a roll-call of Israel's persecuted righteous answers someone who shares that Scripture, and Marcion's followers rejected it. It also erases the one-sided dispute with Jews that the lexicon flags as high-risk ('Only our side of it was kept'). Both readers agree: tier 1."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "syr.dw.god, tensions: 'the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems - the record's own construction is named, not treated as neutral description'. Eusebius HE IV.30, editor's note: 'Our reports in regard to him are very conflicting.' ... 'he apparently maintained always the supremacy of the one Christian God.'",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god (tensions; use_note.not_for 'a neutral description of Marcion's, Bardaisan's, or Mani's own teachings'); npnf201 lines 26519-26666. The answer gives one poet's polemical boundary against all three rivals as the community's settled stance and as a plain account of them. It never names the poet, and it drops the record's own line 'Among ourselves we argued about exactly these things'. 'Drifted into order' is the polemic's picture, not a neutral one. Both readers agree: tier 2."
+  },
+  {
+   "answer_words": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "source_words": "In passing over to the new faith Bardaisan could not shake off the ancient glamour of the stars",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE IV.30, editor's note quoting Hort (npnf201 lines 26519-26666). Bardaisan's Book of the Laws of Countries (unresolved here) gives fate, worked through the heavenly bodies, real power over bodily circumstance while denying that it compels the will. The shared ground was free will, as syr.dw.god's position puts it: 'neither nature nor fate compels the soul'. 'The stars do not rule us' states the agreement more broadly than Bardaisan held it, and it hides the place he kept for the stars, which the cited note names. The second clause narrows the claim, which keeps this at tier 2. Upheld from the first reader; the second reader did not flag it."
+  },
+  {
+   "answer_words": "We also knew God as the Physician. A physician is not scandalized by wounds. He exists for them.",
+   "source_words": "syr.dw.physician, use_note.means: 'This world's voice names Jesus the Physician who does not reject the penitent'; text: 'or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician.'",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the answer gives God the Maker a title the record gives Jesus. syr.dw.physician's position reads 'Jesus is the Physician; wounds are the reason for his coming, not an obstacle to it'. The answer has just named the Maker as 'the Father of Jesus', so a reader takes 'the Physician' as a title of the Father. 'He exists for them' then turns the record's point about the coming of Jesus into a claim about God's very being, which the record does not make. Both readers agree: tier 2."
+  },
+  {
+   "answer_words": "our sage",
+   "source_words": "the Demonstrations of Aphrahat the Persian Sage",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unexplained reference. The heading of the cited passage (npnf213, division path for Demonstration XXI) identifies the sage as Aphrahat, but the answer never names him or says when he wrote, so a general reader cannot tell who is answering. Upheld from the first reader."
+  }
+ ]
+}

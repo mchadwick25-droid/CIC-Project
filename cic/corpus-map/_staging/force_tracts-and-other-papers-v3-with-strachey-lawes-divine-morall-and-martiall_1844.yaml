@@ -1,0 +1,14 @@
+source_file: force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844.txt
+assignments:
+- row_id: force_tracts-and-other-papers-v3-with-strachey-lawes-divine-morall-and-martiall_1844--lawes-divine-morall-and-martiall
+  work: Strachey, For the Colony in Virginea Britannia. Lawes Diuine, Morall and Martiall (1612), in Force,
+    Tracts, vol. III (1844)
+  author: force
+  locus: file lines 1643-5102
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The Virginia colony's laws of 1610-1611 on worship and conduct, printed in 1612, here
+    in Force's reprint of 1844. The entry covers the Church of England at their date; S-47 is not yet
+    on the tree, and whether the colony's church belongs on this entry is the tree's question. OCR good.

@@ -1,0 +1,101 @@
+{
+ "item_id": "r6bfe6c086b43",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Polycarp's forwarding of the letters (Philippians 13) and his words on Ignatius (chapters 9 and 13) are reported accurately, but 'exactly two witnesses' to the meaning of martyrdom is a slip that overstates the record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Polycarp's letter is used as it works in its own setting, as a cover letter forwarding a collection at the Philippians' request."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It rightly says forwarding is 'not the same as proof', but it then states the traditional story of the guarded journey and seven letters flatly, and it presents 'in place of any central office' as fact when it is an inference."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It addresses the authorship doubt and what the world's own witnesses show, but neither voice says whether the visitor's 'generally agree' premise is accurate."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It flags how much rests on one writer, but 'exactly two witnesses' narrows the world's voices more firmly than the sources bear."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, built around the concrete image of letters carried from city to city."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the uncertainty plainly, but it then narrates the disputed traditional account as plain fact and leaves the visitor's overstated premise of scholarly agreement uncorrected."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The account of the letter network comes from inside the world, but the opening judges 'our vivid, quotable material' as an outside assessor of sources would."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and moves directly from the doubt to what the world's own witnesses show."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it without specialist terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative voices the later scholarly doubt about authorship and dating as its own ('we cannot be sure when they were written, or even that he wrote them himself') in the project record's own wording ('vivid, quotable material')."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It brings the real forwarding episode and the chapter 9/13 detail, but little of the tradition's own reasoning beyond that."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "The letters that carry most of our vivid, quotable material bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us, we have sent to you, as you requested.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 13 (anf01 lines 3603-3632) receives the letters as Ignatius's own; doubts about authorship are a later scholarly dispute (pahc.contested.ignatius-dating held_against), and the phrasing is the project record's (pahc.witness.scholarly-standing text)"
+  },
+  {
+   "answer_words": "A condemned bishop, marched under guard toward death in Rome, wrote seven letters on the way.",
+   "source_words": "Ignatius of Antioch's seven letters, in their middle (shorter) recension, are authentic - written by a bishop of Antioch under armed guard en route to execution in Rome",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating marks exactly this as the disputed claim; the reply states it flatly right after saying authorship is uncertain"
+  },
+  {
+   "answer_words": "That is how our churches held together: letters carried from city to city, in place of any central office.",
+   "source_words": "That copying was decided community by community, without a central institution, is this record's inference",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.force.transmission-network divergence_note; Hermas Vision 2.4 (anf02 lines 991-1027) shows Clement with 'permission' to send books abroad"
+  },
+  {
+   "answer_words": "What a death for the name meant to us has exactly two witnesses among us, these letters and the account of Polycarp's death, and both come from Antioch and Asia Minor.",
+   "source_words": "Nor does it drive the meaning of martyrdom, which is built entirely from Ignatius and Polycarp, not from Pliny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.state-pressure description describes the project's construction, not every witness in the world; Polycarp's own Philippians 9 (anf01 lines 3484-3494) also speaks of those who 'suffered' with the Lord, so 'exactly two' is more certain than the sources bear"
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "even the traditional position is a defended scholarly consensus, not an unbroken inheritance",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating claim and held_against: authenticity is the working default, with redating and pseudepigraphy as minority positions; the Facilitator leaves the visitor's claim that historians 'generally agree' the letters are forgeries uncorrected"
+  }
+ ]
+}

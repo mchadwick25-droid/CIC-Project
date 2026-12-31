@@ -1,0 +1,14 @@
+source_file: orlers_beschrijvinge-der-stad-leyden-nld_1614.txt
+assignments:
+- row_id: orlers_beschrijvinge-der-stad-leyden-nld_1614--beschrijvinge-der-stad-leyden
+  work: Orlers, Beschrijvinge der stad Leyden (1614)
+  author: orlers
+  locus: the chapters on the churches (about file line 5598) and the university (about 9165)
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: 'A Dutch city history of 1614 by a Leyden burgher; it is the host city''s own voice in the years
+    just before and after the English congregation arrived. The pass found no passage on that congregation
+    in the readable parts. Second witness: the Gothic body is unreadable in the OCR. Held ahead of S-01.'
+  language: nld

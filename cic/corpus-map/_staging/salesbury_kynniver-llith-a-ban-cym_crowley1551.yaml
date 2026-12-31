@@ -1,0 +1,13 @@
+source_file: salesbury_kynniver-llith-a-ban-cym_crowley1551.txt
+assignments:
+- row_id: salesbury_kynniver-llith-a-ban-cym_crowley1551--salesbury-kynniver-llith-a-ban-1551
+  work: Salesbury, Kynniver llith a ban (1551)
+  author: salesbury
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: The Epistles and Gospels of the 1549 Prayer Book in Welsh (1551), Salesbury's first Scripture
+    in Welsh. Second witness, OCR poor. Held for S-44.
+  language: cym

@@ -1,0 +1,13 @@
+source_file: chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887.txt
+assignments:
+- row_id: chauchetiere_vie-de-la-b-catherine-tegakouita-fra_shea1887--chauchetiere-la-vie-de-la-b-catherine-tegakouita-1887
+  work: Chauchetière, La vie de la B. Catherine Tegakouita (1887)
+  author: chauchetiere
+  locus: whole file
+  atlas_ids:
+  - society-of-jesus-1650-1814
+  role: tradition
+  confidence: needs-ruling
+  note: The Jesuit Claude Chauchetière's life of Kateri Tekakwitha in seventeenth-century French,
+    printed in 1887 from the autograph. It sits on the nearest entry society-of-jesus-1650-1814
+    because S-119 is not on the tree. OCR fair. Held for S-119.

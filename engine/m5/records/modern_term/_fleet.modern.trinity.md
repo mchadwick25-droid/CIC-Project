@@ -1,0 +1,20 @@
+---
+id: _fleet.modern.trinity
+world_id: _fleet
+record_type: modern_term
+schema_version: 2
+display_terms: ["Trinity", "Trinitarian"]
+origin_year: 325
+modern_sense: "The developed doctrine that God is three persons in one being, all three equal and all three without beginning or end. This doctrine took formal shape at Nicaea and after."
+underlying_subject: "how this world's people understood the relation of the Father, the Son, and the Spirit, in their own words"
+distinguishing_claim: "The word \"Trinity\" is older than the doctrine it now names. Theophilus of Antioch was already using it around 169 to 181 CE, though some say he lived until 188. He seems to use it as a word his readers already knew. He used it to describe a triad: God, His Word, and His Wisdom. Tertullian also used the word \"Trinity,\" in a work written no earlier than 208. The doctrine it now names took shape much later: three co-equal, co-eternal persons in one being, formalized at Nicaea in 325 and afterward. Scholars still disagree about whether Theophilus meant the same thing that doctrine later named."
+native_subject_map:
+  fix: fix.term.the-three
+sources:
+- source_id: _fleet.source.theophilus-to-autolycus
+  locus: "Book II.15 - main text \"are types of the Trinity, ... of God, and His Word, and His wisdom\" (Τριάδος is the footnote's own Greek gloss on \"Trinity,\" not a word inside that sentence); editor's note: \"The earliest use of this word 'Trinity'\""
+  license: public-domain
+- source_id: _fleet.source.tertullian-against-praxeas
+  locus: "chapter 2 - \"which distributes the Unity into a Trinity\"; editor's note: \"Probable date not earlier than a.d. 208\""
+  license: public-domain
+---

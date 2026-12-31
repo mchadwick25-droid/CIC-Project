@@ -1,0 +1,16 @@
+source_file: national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939.txt
+assignments:
+- row_id: national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939--bishops-program-of-social-reconstruction
+  work: Bishops' Program of Social Reconstruction
+  author: national-catholic-welfare-conference
+  locus: whole
+  atlas_ids:
+  - the-catholic-church-pius-x-to-the-council
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (NA-01): the text as first printed, vendored whole.'
+authors_ruled:
+  national-catholic-welfare-conference:
+    kind: anonymous
+    evidence: The Program was issued by the Administrative Committee of the National Catholic War Council as a body, and the 1939 edition by the National Catholic Welfare Conference; no one person is named as its author on the cover.
+    from_file: national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939.txt

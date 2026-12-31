@@ -1,0 +1,64 @@
+{
+ "item_id": "r0950b1d40109",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Facts match the sources, but the Aphrahat quotation is given in a modern rendering rather than the source's wording ('Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ')."},
+  "contextual_integrity": {"score": 2, "reason": "The roll-call is placed correctly as the sage's answer to the taunt about unanswered prayer on the Persian side, and the physician image is used as Aphrahat uses it."},
+  "interpretive_fidelity": {"score": 1, "reason": "Some inferences are stated as teaching without being marked as such, e.g. that the persecuted 'stood in a long line God himself walked' and that the innocent one 'takes the wound from the inside'."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly with the world's own confession of one good and just Maker."},
+  "fidelity_to_the_world": {"score": 1, "reason": "The raza/shrara method, which rests above all on Ephrem, is called the whole community's 'native tongue' without saying whose it was."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images of the Physician, the roll-call and the font."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the persecution as Persian-side and claims no false certainty about God's inner nature, which it says the world guarded as mystery."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions and practices, in its own voice."},
+  "conversational_quality": {"score": 1, "reason": "A little long for the question, with a closing paragraph that restates the method."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza is glossed, but 'shrara' is dropped in only by implication, and 'Scripture's types' and 'the font' are not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches past the world's years or tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: Creator against rivals, the Physician theology, presence rather than exemption, and mystery guarded through praise."},
+  "readability_northstar": {"score": 1, "reason": "Mostly short sentences, but some are long and stacked, such as the one on the raza and what was sung over the font and the dying."},
+  "no_ai_tells": {"score": 1, "reason": "Repeated 'not X but Y' reversals and 'That was not evasion. It was...' give it a generated cadence in places."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "the Persian sage says: “Of all who are born, who have taken on a body, there is only one who is innocent -- our Lord Jesus Christ.”",
+   "source_words": "Of all those who are begotten, who have put on a body, there is only One innocent, that is our Lord Jesus Christ",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Demonstration VII.1); the quoted words are the project's modern_rendering, presented as the sage's own words; the sentence also starts in lower case"
+  },
+  {
+   "answer_words": "Our native tongue was the raza, the symbol bound to the truth it carries",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description; syr.dw.was-jesus-god says 'our native tongue for that faith was praise', not the raza"
+  },
+  {
+   "answer_words": "in what we sang over the font and the dying",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The records support hymns over the baptized (syr.dw.was-jesus-god); no pack passage speaks of hymns sung over the dying"
+  },
+  {
+   "answer_words": "They stood in a long line God himself walked.",
+   "source_words": "The persecuted, he meant, were not abandoned. They stood in a long line that ran through Scripture. God did not spare that line from suffering. He was with it",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.suffering text; npnf213 lines 27954-27958 (Demonstration XXI.22) list the persecuted but do not say God walked the line"
+  },
+  {
+   "answer_words": "our sage answered not with a reason but with a roll-call",
+   "source_words": "Then I also questioned him on sayings from the Law and from the Prophets, and said to him:—Do ye trust that even when ye are dispersed God is with you?",
+   "type": "other: simplification - Aphrahat first argued from Scripture before giving the roll-call",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXI.2, lines 27414-27992"
+  }
+ ]
+}

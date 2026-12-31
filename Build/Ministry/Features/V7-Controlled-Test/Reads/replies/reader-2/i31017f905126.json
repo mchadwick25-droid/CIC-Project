@@ -1,0 +1,113 @@
+{
+ "item_id": "i31017f905126",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The famine story mostly matches Palladius, but 'Ephrem took that accusation on himself' misreads the exchange with the rich."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The famine story is a city-wide crisis and a personal act of relief, yet the answer offers it as its one example of the community failing someone."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'He did not survive it' implies the relief work killed him, which Palladius does not establish, and the claim about the laity has no cited source behind it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It draws the right line between a person's failing and the community's failing, but on the community's failing it mostly says the record cannot answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps one deacon's act from being turned into an institution and names whose voices are missing."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It mostly reads as a person talking, but the leaked '[[THIN:laity]]' marker and the run of rhetorical questions break the voice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly where the record is silent and refuses to invent a process for complaints."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, with its own image of penitence as medicine and its own poet-deacon."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat long, and the last two paragraphs repeat the point about silence."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The vowed', 'the covenant' and 'restoration to the line' are not explained, and the leaked tag would confuse a reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "[[THIN:laity]]",
+   "source_words": "No cited record covers the laity; the marker is internal markup, not source text.",
+   "type": "other: internal markup leaked into participant-facing text",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The token appears in the answer's third paragraph, and no cited record has the id or the content it points to."
+  },
+  {
+   "answer_words": "Ordinary believers - the married, the ones raising children, the ones outside the covenant - appear in our texts only as the people being taught, never speaking back",
+   "source_words": "No enslaved person among us left a word that was kept (syr.limit.f5-enslaved); The writings we have are men's. (syr.limit.f5-women-own-words) — neither covers lay believers generally",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The cited honest_limit records cover enslaved persons and women only. No cited record backs the general claim about lay believers, and the leaked THIN:laity marker shows the support was missing."
+  },
+  {
+   "answer_words": "Ephrem took that accusation on himself.",
+   "source_words": "They considered the matter and said to him: \"We have no one whom we can trust to minister to the famine-stricken. For all are dishonest in business affairs.\" ... \"Then trust me,\" he said. \"See, on your behalf I appoint myself hospitaller.\" (Palladius, Lausiac History XL)",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Palladius ch. XL (palladius_lausiac-history_clarke1918.txt line 471). Nobody accuses Ephrem. The rich say they trust no one, and Ephrem offers himself as a trustworthy keeper of the relief. 'Accusation' distorts the exchange."
+  },
+  {
+   "answer_words": "It was an emergency, and he did not survive it.",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month (Palladius, Lausiac History XL)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Palladius ch. XL (line 471) and the telling in syr.story.ephrem-famine-death ('a month later in Palladius's account and a few days later in Sozomen's'). He outlived the famine and died later, and no source says the relief work caused his death. The answer's own earlier words, 'died soon after the famine ended', contradict this line."
+  },
+  {
+   "answer_words": "But you asked how we responded when the community itself failed someone ... We can show you one thing plainly. During the famine",
+   "source_words": "one teacher's emergency response to a single famine, undertaken because the community trusted him personally rather than any institution (syr.story.ephrem-famine-death modern_contrast); A great famine having come upon the city of Edessa, he felt compassion for the whole country-side (Palladius XL)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Palladius XL (line 471) describes a famine across the city and countryside and the reluctance of the city's rich. It is not a case of the church community failing one of its own, but the answer presents it as its one example of that."
+  },
+  {
+   "answer_words": "That was one deacon stepping in where the whole city's structure had broken down.",
+   "source_words": "We have no one whom we can trust to minister to the famine-stricken. For all are dishonest in business affairs. (Palladius XL)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Palladius XL (line 471) records only that the rich distrusted anyone to hand out relief. A collapse of 'the whole city's structure' is the answer's own enlargement."
+  },
+  {
+   "answer_words": "and hymns sung by choirs we cannot hear speaking for themselves",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts. (syr.limit.f5-women-own-words divergence_note)",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The record marks the women's singing in choirs as resting only on later reports, but the answer states it as plain fact."
+  },
+  {
+   "answer_words": "and bishops writing to each other",
+   "source_words": "No cited record or passage concerns letters between bishops.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "None of the five cited records (adam-grace, penitence-prayer, f5-enslaved, f5-women-own-words, ephrem-famine-death) describes correspondence between bishops as part of this world's record."
+  }
+ ]
+}

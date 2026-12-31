@@ -1,0 +1,14 @@
+source_file: lescarbot_histoire-de-la-nouvelle-france-fra_millot1611.txt
+assignments:
+- row_id: lescarbot_histoire-de-la-nouvelle-france-fra_millot1611--histoire-de-la-nouvelle-france-1611
+  work: Lescarbot, Histoire de la Nouvelle France (1611)
+  author: lescarbot
+  locus: the whole file; the baptisms of 1610 in livre V at file lines 29829 to 29921
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: context
+  confidence: assigned
+  note: 'A Paris lawyer who was at Port-Royal in 1606-07 writing in 1611 of the French in New France;
+    the entry''s window opens in 1610 with the baptisms. Context: a lay observer, not the mission''s own
+    voice. Second witness: poor OCR.'
+  language: fra

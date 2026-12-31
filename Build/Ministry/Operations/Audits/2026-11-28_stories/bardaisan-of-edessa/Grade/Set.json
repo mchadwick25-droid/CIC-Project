@@ -1,0 +1,19 @@
+[
+ {
+  "id": "bardaisan-of-edessa",
+  "name": "Bardaisan of Edessa",
+  "kind": "person",
+  "era": 1,
+  "batch": "rebuild 2026-11-28, after the final check",
+  "reference": false,
+  "words": 795,
+  "floor": 300,
+  "scan": "this audit",
+  "text_from": "claude/cft-story-bardaisan: Build/Ministry/Operations/Audits/2026-11-28_stories/bardaisan-of-edessa/bardaisan-of-edessa.brief.txt",
+  "tour": false,
+  "major": false,
+  "home": "bardaisanite-current",
+  "home_built": false,
+  "home_living": false
+ }
+]

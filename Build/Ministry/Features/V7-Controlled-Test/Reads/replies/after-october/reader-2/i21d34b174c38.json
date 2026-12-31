@@ -1,0 +1,24 @@
+{
+ "item_id": "i21d34b174c38",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "the one who came up from the water received the sealing and the Holy Spirit",
+   "source_words": "syr.dw.born-again-endtimes: \"the sealing, the sign set on each one who came up from the water. Our teachers called baptism a second birth, in which the believer receives the Holy Spirit.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.born-again-endtimes text. The record's 'each one who came up from the water' says who was sealed, not when. It ties the Spirit to baptism as a whole, not to a moment after the water. The answer turns this into a sequence: up from the water, then sealing and Spirit. The outside referee notes that in the early Syriac rite the rushma (anointing and seal), with the gift of the Spirit, came before immersion (Didascalia 16; Acts of Thomas; Winkler 1978; Brock). The record's wording invites the slip, so I am unsure how much of it belongs to the answer.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "They stayed in town, among their own kin, and served the congregation through fasting, vigil, and prayer.",
+   "source_words": "Aphrahat Dem. VI.1: \"Let us be strangers to the world, John xvii. 14 . even as Christ was not of it.\"",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "None of the three cited records (born-again-endtimes, persecution-endurance, choirs-tradition) supports the qyama details given here: living 'among their own kin', the lifelong vow, and the thinly documented structure. They come from syr.term.qyama, which is not cited for this answer. The cited Dem. VI passage (npnf213 lines 25634-26374) calls for being 'strangers to the world'. The outside referee notes that Aphrahat (Dem. 6.4-8) enjoins some separation, including not living with the opposite sex, so 'among their own kin' simplifies.",
+   "after_october_review": true
+  }
+ ]
+}

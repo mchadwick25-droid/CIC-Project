@@ -1,0 +1,54 @@
+{
+ "item_id": "r9863d3c1823e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The Origen quotation is falsified at its core: the source says the doctrine \"was attended with danger to human life\", and the reply's quotation says it \"brought them wealth and honour\"."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's argument is placed in its true setting (an answer to Celsus), but the altered wording empties the argument from danger and courage that is its whole point in Contra Celsum II.56."},
+  "interpretive_fidelity": {"score": 1, "reason": "It marks the argument as inference rather than eyewitness proof, but over-reaches in claiming that \"no one among us objected\" and that practice ran unbroken."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly (testimony stands, strict proof was never claimed), and the rest weighs what would and would not survive."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It mostly keeps whose view is whose, but presents practice as universal (\"no one among us objected to them\") against the world's caution about the literate few."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the world's own images (blood-sealed witness, the martyrs' contempt for death as Christ's signature)."},
+  "honest_uncertainty": {"score": 1, "reason": "It names real gaps plainly (no eyewitness account, the gap after the apostles, voices known only through Dionysius), but it overstates agreement inside the world."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within (\"our ground\", \"our word for martyr\", \"our rule of faith\"), weighing the world's own testimony on its own terms."},
+  "conversational_quality": {"score": 1, "reason": "Well aimed, but a little long, with six paragraphs and an extended quotation."},
+  "general_user_accessibility": {"score": 2, "reason": "Martys, Celsus and the rule of faith are each explained when introduced, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It avoids naming modern scholarship and speaks of \"a hard tester\" rather than claiming later knowledge."},
+  "depth_score": {"score": 1, "reason": "It offers the tradition's own arguments (Athanasius's present-power argument, martys, the rule of faith), but its central argument, Origen's appeal to the disciples' danger, is garbled, so the reasoning does not hold together."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "They gave themselves to teaching a doctrine that brought them wealth and honour.",
+   "source_words": "who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41597 (Contra Celsum II.56). The quotation reverses the source's meaning and makes the next sentence (\"would not have taught it with such courage\") incoherent; the alx.dw.resurrection record also says \"a doctrine that put their lives in danger\"."
+  },
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. ... They were themselves the first to show their disregard for its terrors.”",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, ... but were themselves the first to manifest their disregard for its terrors.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf04 lines 41593-41600. Apart from the falsified clause, the rest is a reworded rendering presented in quotation marks as Origen's words."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup, and the scriptures read aloud were the tradition's general practice, and no one among us objected to them.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack shows the absence of any objection, and the alx.core.alexandria cautions limit claims to the literate stratum."
+  },
+  {
+   "answer_words": "Our practice ran unbroken as far back as our own memory reached, we agreed with the churches we were in communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack speaks to these claims; they are plausible as the world's own self-understanding, but unsupported here."
+  }
+ ]
+}

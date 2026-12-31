@@ -1,0 +1,23 @@
+source_file: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691.txt
+assignments:
+- row_id: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691--premier-etablissement-t1
+  work: Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome I (1691)
+  author: le-clercq-chrestien
+  locus: the whole volume
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A Récollet missionary's history of his order's mission in New France, written within the entry's
+    window. S-13 is not yet on the tree; whether the entry takes the text is the tree's question. French.
+    OCR poor.
+- row_id: le-clercq-chrestien_premier-etablissement-de-la-foy-dans-la-nouvelle-france-t1-fra_1691--premier-etablissement-t1-new-france
+  work: Le Clercq, Premier établissement de la foy dans la Nouvelle France, tome I (1691)
+  author: le-clercq-chrestien
+  locus: the mission from 1615 to 1650
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: context
+  confidence: needs-ruling
+  note: Written in 1691, after the entry's window, about the Récollet mission of 1615 and after. Whether
+    the entry takes it is the tree's question. French. OCR poor.

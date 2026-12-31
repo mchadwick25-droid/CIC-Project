@@ -1,0 +1,97 @@
+{
+ "item_id": "i27b2cea1ccd7",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The raza and shrara gloss, the typologies, the pearl, the madrashe and the later accounts of the choirs all match the records, but 'Our people did not read Genesis silently at home' asserts a practice no cited record states (the first reader's 2 is not upheld)."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The choirs story is kept as later accounts, and the reading witness and madrasha record are used as they are meant, as the world's answer to a modern frame."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The way we never did, by yourself and for facts' hardens the record's 'reached us through others' into an absolute and blurs its point that the world did not doubt the text."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names what the modern reader is missing in the first sentence and builds the rest around three clear points."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza and shrara method and his pearl contemplation become 'what reading was for us' without naming him, though the term record ties the method to Ephrem and keeps it apart from Aphrahat's plainer typology."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images: the pearl, the refrain, the woven Gospel."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The contested choirs story is marked 'Later accounts say' and never turned into Ephrem's own act, and nothing settled is hedged away."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks fully from within the world's sung, communal, symbolic reading ('our people', 'we sang it until it changed us')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct, with three clear points at a length that suits a reflective question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza, shrara and madrashe are glossed, but 'one pearl' and 'the daughters of the covenant' are left unexplained."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "That is what reading was for us: staying with one thing until it showed what you had not seen.",
+   "source_words": "A raza is a symbol in Scripture or creation bound to the truth (shrara) it discloses, the pair at the center of Ephrem's method of reading.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note.means and not_for ('a claim that Aphrahat's plainer typology equals Ephrem's theory'). Its evidential sense reads: 'Ephrem's securely genuine hymns perform this method ... Aphrahat uses the same typological move more plainly'. The answer never names Ephrem. It presents his raza and shrara theory, from its opening 'we read for hidden truth', and his pearl contemplation as the whole world's way of reading. The typological pairs (Eden and the cross, Adam and Christ) are shared and are not at fault. syr.dw.reading frames the method in the world's voice too, which softens but does not cure the blur. Both readers' tier 2 upheld and merged."
+  },
+  {
+   "answer_words": "You are trying to read it the way we never did, by yourself and for facts.",
+   "source_words": "That was not because we doubted the text, but because we read for something else.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text, and use_note.not_for ('a claim that this world read Genesis as natural science or doubted its truth'). The record's 'never as a bare book alone' (positions) means Scripture was never cut off from the church. It does not say no one ever read alone. Setting 'for facts' against 'the truth a symbol carries' implies the world set aside what the text reports, which is the misreading the record guards against. The second reader's tier 2 is upheld over the first reader's tier 3 because the sentence touches that explicit guard."
+  },
+  {
+   "answer_words": "Our people did not read Genesis silently at home the way you do.",
+   "source_words": "Scripture was supreme and everywhere: sung, quoted, woven into every argument. But it always reached us through others",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.reading text. No cited record or passage speaks of private or silent reading. The claim is plausible for most members, but it is a sweeping negative with no source behind it, and it presumes how the visitor reads. Both readers' tier 3 upheld."
+  },
+  {
+   "answer_words": "What feels dull on a page was alive in a voice, with a melody you kept all week.",
+   "source_words": "this world taught its deepest convictions as songs you could keep - the refrain does the remembering for you.",
+   "type": "invented",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.madrasha senses.personal. 'All week' adds a specific that no cited record carries. It is a small embellishment of the record's 'songs you could keep'. First reader's tier 3 upheld."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning lives in one pearl.",
+   "source_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: an unexplained allusion. syr.dw.reading (locus 'the pearl read as mystery') and syr.term.raza-shrara (locus 'The Pearl I-VII') point to Ephrem's hymns on the pearl. The answer gives no hint of this, so an ordinary reader cannot tell what 'one pearl' means. The content matches the record. Second reader's tier 3 upheld."
+  },
+  {
+   "answer_words": "Later accounts say the daughters of the covenant sang those hymns, teaching the congregation what we believed.",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: an unexplained term. syr.term.qyama (lexicon_risk_flags) explains 'the covenant' as a vowed order and lists 'covenant (a legal contract between parties)' as a false friend. The answer uses 'the daughters of the covenant', and later 'the covenant's practice', without saying who they were. The attribution to later accounts is itself correct (syr.story.choirs-tradition). Second reader's tier 3 upheld."
+  }
+ ]
+}

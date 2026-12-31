@@ -1,0 +1,97 @@
+{
+ "item_id": "ib49082f1f7a9",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Several named facts (flight, hiding and arrest, 'three centuries of danger', property seized, teachers driven out, catacombs as Rome's) rest on no cited record or passage, and 'Our record shows' points at nothing cited."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record line that scriptures were read aloud to anyone serves an argument that the books were public and checkable, and the answer reuses it as evidence that worship was open."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The central claim, that the oikos was 'where we gathered', is one the source does not establish: the oikos record makes the household a place of formation and sets it apart from the weekly Eucharist."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a direct 'No' and gives the alternative picture at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps Alexandria apart from Rome, but it states patterns of meeting and persecution as the whole world's experience with no cited evidence."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads clearly, but 'we will not invent one' and 'we will not borrow another city's memory' sound a little defensive, like a disclaimer."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is careful about the absence of an underground refuge, but it states the unsourced persecution claims as settled and hedges the Rome remark vaguely."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly a member's voice, but 'the popular image' of catacombs is a modern outsider's framing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, which suits a yes-or-no question with some context."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain, and 'oikos' is glossed as 'the household'."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "The household - the oikos - was where we gathered, and it was where formation was put to the test in ordinary life.",
+   "source_words": "For most believers, this was where formation actually happened, far more than the school or even the weekly Eucharist.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.oikos senses.informational and senses.evidential ('treating the household itself as where formation is tested and lived out'). The record presents the oikos as a unit of formation and distinguishes it from the weekly Eucharist; it never makes it the community's meeting place. The cited Paedagogus passage is unresolved. Both readers agree; upheld."
+  },
+  {
+   "answer_words": "When persecution came, some of us fled, some hid, and some were arrested. Our record shows both the cost and the fear plainly.",
+   "source_words": "This witness argues its claims rest on public, checkable books and its teachers' own critical habits, while naming the thin places in what survives.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record use_note.means. Neither cited record nor any supplied passage (Origen, Contra Celsum praef., anf04 lines 35870ff.; Eusebius HE VII.25, npnf201 lines 41384ff.) speaks of flight, hiding or arrest. 'Our record shows' therefore points at nothing cited. Both readers agree on tier 2; upheld."
+  },
+  {
+   "answer_words": "What we do have is three centuries of danger that came and went, property seized, teachers driven out, and some killed.",
+   "source_words": "\"years\": {\"from\": 180, \"to\": 264}",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record use_note.years (180-264); alx.term.oikos years (180-215). No cited source mentions seized property, expelled teachers or killings, and 'three centuries' stretches beyond the cited span. Readers split (first: tier 1 invented; second: tier 2 invented). Ruled tier 2, claim beyond the source. The events (Severan, Decian, Valerianic and Diocletianic persecution, confiscation, teachers leaving the city) are standard history and lie within the wider world, so they are not fabricated. They are uncited here, and the span is inflated."
+  },
+  {
+   "answer_words": "The worship itself was open enough that the scriptures were read aloud to anyone who came.",
+   "source_words": "Our account stands on our own books. They survive, they are public, and they were public from the start. Origen answered Celsus by name, point by point, in the open. The scriptures were read aloud to anyone who came.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text. The line supports the claim that the community's books could be checked publicly, not a claim about how open worship was during persecution. Neither supplied passage attests it. In an answer about hiding, 'the worship itself was open' also smooths over periods when assemblies were forbidden. Both readers agree on tier 2; upheld."
+  },
+  {
+   "answer_words": "The picture of Christians hiding in catacombs belongs to Rome, not to us, and even there the story is more complicated than the popular image suggests.",
+   "source_words": "What is claimed is claimed from named books a person can check.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text. No cited record or passage mentions Rome, catacombs or Alexandria's burial grounds. 'Not to us' can be read as saying that Alexandria had no Christian catacombs, which no cited source settles and which the second reader doubts (Alexandria had Christian burial catacombs of its own). 'The popular image' is a modern outsider's framing, and the hedge never says what the complication is. Readers split (tier 3 other, and tier 2 modern projection); ruled tier 2, claim beyond the source."
+  },
+  {
+   "answer_words": "But we have no record of a permanent underground refuge, and we will not invent one.",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: disclaimer as crutch. alx.dw.record tensions. Stating the gap is right, but 'we will not invent one', and later 'We will not borrow another city's memory', speak about the answer's own honesty rather than about the world. That reads as defensive. Neither reader logged it as an error; the second reader noted it under natural and engaging."
+  }
+ ]
+}

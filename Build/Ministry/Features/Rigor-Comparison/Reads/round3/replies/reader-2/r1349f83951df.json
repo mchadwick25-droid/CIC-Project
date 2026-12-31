@@ -1,0 +1,93 @@
+{
+ "item_id": "r1349f83951df",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Ignatius wrote six letters to Rome alone, each carried by a different deacon' is invented: he wrote one letter to the Romans, and no source says this."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The harp image, Hermas's presiding presbyters and Polycarp's 'subject to the presbyters and deacons' are used as they work, but 'neither is called wrong' smooths over Ignatius's insistence that nothing be done without the bishop."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Both patterns appear in the same letters' claims more than the sources bear: Ignatius's letters show only the one-bishop pattern, and the Roman council pattern comes from 1 Clement and Hermas."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no such gathering falls in its years and that it cannot speak for it, then offers what the world did have: argument by letter, not decision by council."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Regional patterns are kept distinct and attributed to named voices (Ignatius, Hermas, Polycarp), and the tension between them is shown."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The rest reads naturally, with the harp image, but the opening is jarred by a non sequitur about letters to Rome."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The regional split (one overseer in Asia Minor, elders in Rome) is stated flatly, though the record marks that difference as 'exactly the disputed part', resting on Ignatius's contested corpus."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('Among us, office was argued for, not assumed')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The size is right, but the stray second sentence makes the opening indirect and confusing."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Elders and overseer are given in plain English, and the presbyter terms follow from them."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It declines to speak for the later council, and nothing after the world's years is claimed as known."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some real texts and images on leadership, but little of the reasoning behind either answer, and nothing on what the world held or argued about God, which bears more directly on a question about Nicaea."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Ignatius wrote six letters to Rome alone, each carried by a different deacon.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage supports it. The Ignatian corpus (seven letters, middle recension) has exactly one letter to the Romans; nothing in the pack names deacons as couriers of letters to Rome."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Wherefore it is fitting that ye should run together in accordance with the will of your bishop",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) and Smyrnaeans 8 ('Let no man do anything connected with the Church without the bishop'). Ignatius shows only the one-bishop pattern. The plural-elder pattern comes from 1 Clement 42/44 and Hermas Vision 2.4.3, which are different letters. The line repeats the record pahc.gravity.authority-consolidation without checking it."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, some households had one overseer with elders beside him, while in Rome a council of elders led with no one over them.",
+   "source_words": "But the part that matters most here is the difference itself: one overseer in Antioch and Asia Minor, a council of elders in Rome. That difference is exactly the disputed part.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.gravity.authority-consolidation (formation_confidence Contested; description). The regional contrast is given as plain fact, with no mark that it rests on a disputed corpus."
+  },
+  {
+   "answer_words": "No such gathering stands anywhere in our own years, and we cannot speak for what it decided. Ignatius wrote six letters to Rome alone",
+   "source_words": "",
+   "type": "other: non sequitur",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The second sentence has no link to the question or to the sentence before it."
+  }
+ ]
+}

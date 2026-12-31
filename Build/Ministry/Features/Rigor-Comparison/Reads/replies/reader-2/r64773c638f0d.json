@@ -1,0 +1,85 @@
+{
+ "item_id": "r64773c638f0d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Didache's sequence (Two Ways, fasting, triadic baptism, water fallbacks, table only for the baptized) is reported correctly, but 'still water' glosses the Didache's 'other water' and 'warm' alternative."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's instructions are used as they function, but a single community's manual is lifted into a general account of how 'someone joined your community'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mostly within what the text bears, but adds an unsupported claim that 'the way takes time to learn' and does not mark the sequence as one manual's instruction rather than observed practice."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers step by step, directly, from the first sentence."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One community's manual (the Didache) is presented as 'we' for the whole world, with no sign that Justin's Rome describes entry differently (assent to teaching, washing, then prayers, kiss and eucharist with the brethren)."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a member speaking plainly, using the world's own image of the two paths."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "No uncertainty is stated where the records flag that this specific sequence is Didache-only and not known to be network-wide."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside, as a community that teaches, fasts and baptizes."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for a step-by-step question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Didache's outline accurately but little of the reasoning (e.g. why the table is closed to the unbaptized, 'give not that which is holy to the dogs') and omits the Roman witness of what follows baptism."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 11
+ },
+ "errors": [
+  {
+   "answer_words": "First comes teaching. Before the water, we give them the teaching that lays the two paths of life and death before you (Two Ways).",
+   "source_words": "the specific procedural detail (water-type fallback sequence, threefold pouring) is not claimed beyond the Didache's own single, likely Syrian, community",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.two-ways-catechumen divergence_note; Justin First Apology 65 (anf01 lines 16401-16535) gives a different Roman shape of entry."
+  },
+  {
+   "answer_words": "Running water if we have it, still water if not",
+   "source_words": "But if thou have not living water, baptize into other water; and if thou canst not in cold, in warm.",
+   "type": "other: loose paraphrase",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 7:2, anf07 lines 12917-12918."
+  },
+  {
+   "answer_words": "The way takes time to learn before it is walked.",
+   "source_words": "Having first said all these things, baptize",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 7:1 (anf07 line 12914) requires the teaching be said first but gives no duration."
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "item_id": "r3fd52899239c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It states as fact that the 'house-church period' 'ended with the Council of Nicaea', and it says the prisoner in the hostile writer's account had no surviving name, although that writer's target was the prisoner himself, named Peregrinus."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Hermas's elm-and-vine image is a teaching parable, but the reply presents it as how things were 'with us', a description of lived practice."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several claims go a step beyond the sources ('belonging to one house meant belonging to them all'; the parable as practice), though the marriage instruction is properly marked as teaching whose uptake is unknown."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The Facilitator gives only a vague gesture ('Many churches today trace part of their story back'), and the Representative's long account of belonging never connects to the question of continuity at all."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Ignatius's voice distinct, marks his anti-docetic line as resting on him alone and not held the same way everywhere, and shows the open question over the overseer."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It uses the world's own images (table, vine and elm, prison gates), but it reads as a sequence of set paragraphs not shaped by the question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks uncertainty about marriage practice and Ignatius's single voice, but it states a disputed and late periodization ('ended with the Council of Nicaea') as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly spoken from within ('we returned to it again and again'), but it steps outside to cite 'modern historians' and to weigh its own sources ('rests essentially on his voice alone')."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It is a six-paragraph lecture on belonging in reply to a narrow question it never addresses."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Its Greek terms (ekklesia, eucharistia, episkopos) are each explained when introduced, and the sentences are clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative names modern historians and the Council of Nicaea as known ('Modern historians call this the house-church period, which ended with the Council of Nicaea')."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It carries real texts and images, but none of them serve the question asked, so the depth sits beside the question rather than answering it."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Modern historians call this the house-church period, which ended with the Council of Nicaea.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The world's records set its years at 70-200 (e.g. pahc.term.eucharistia use_note.years); Nicaea and modern historians lie centuries after, and the Representative names both as known"
+  },
+  {
+   "answer_words": "which ended with the Council of Nicaea",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source or record in the pack dates the end of house gatherings to Nicaea; the claim is unsupported and contrary to the common scholarly view, which puts purpose-built or adapted church buildings before 325"
+  },
+  {
+   "answer_words": "The prisoner's own side of it does not survive, not even a name.",
+   "source_words": "He was hostile, mocking, writing to satirize a man he considered a fraud who had once attached himself to us. And yet his account shows what happened around such an imprisonment.",
+   "type": "other: false statement",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.mutual-aid-prisoner text and use_note (Lucian, Peregrinus 12-13): the man in prison in Lucian's account is the mocked man himself, Peregrinus, so a name does survive; the reply also says the writer was mocking 'a man he thought a fraud' and separately that the prisoner is nameless"
+  },
+  {
+   "answer_words": "So it was, he was told, with us: the rich man helped the poor man, and the poor man's prayer was a wealth the rich man needed.",
+   "source_words": "This similitude, therefore, is for the servants of God—for the poor man and for the rich.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Similitude 2 (anf02 lines 2930-3021) is an instructive example; pahc.witness.marriage-and-wealth use_note.not_for: 'a claim that Hermas's rich-and-poor image describes lived practice rather than teaching'"
+  },
+  {
+   "answer_words": "Hermas was shown a vine growing up an elm: the elm bears no fruit itself",
+   "source_words": "As I was walking in the field, and observing an elm and vine ... You see, moreover, that the elm also produces much fruit, not less than the vine, but even more",
+   "type": "other: slight misreport of detail",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hermas, Similitude 2 (anf02 lines 2930-3021): Hermas notices the trees himself, and the Shepherd goes on to say the elm, through the vine, bears much fruit"
+  },
+  {
+   "answer_words": "Letters and a shared table tied each assembly to every other one, so belonging to one house meant belonging to them all.",
+   "source_words": "The plain meaning: The assembly: the called-out gathering of people. It was not a building, and it was not an institution. Letters and a shared table tied it to every other such gathering.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon entry pahc.term.ekklesia is project-authored; the added inference 'belonging to one house meant belonging to them all' has no source passage, and Ignatius's refusals (Smyrnaeans 8, Philadelphians 4) show that belonging was contested"
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked whether [question wording withheld]; neither the Facilitator nor the Representative answers that directly"
+  }
+ ]
+}

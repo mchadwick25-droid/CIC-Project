@@ -1,0 +1,12 @@
+source_file: dexter_england-and-holland-of-the-pilgrims_1905.txt
+assignments:
+- row_id: dexter_england-and-holland-of-the-pilgrims_1905--england-and-holland
+  work: Dexter, The England and Holland of the Pilgrims (1905)
+  author: dexter
+  locus: the whole book; the Leyden documents are in the chapters on Amsterdam and Leyden
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: needs-ruling
+  note: A study written after the entry's window, about its Separatist line. Context only; the documents
+    it prints are taken from Dutch records the Library does not hold in the original.

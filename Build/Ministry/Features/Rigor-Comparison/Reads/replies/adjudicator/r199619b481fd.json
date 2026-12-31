@@ -1,0 +1,120 @@
+{
+ "item_id": "r199619b481fd",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the named teaching (two ways of life and death before baptism, loving the God who made you and your neighbor, thanks over bread and cup) matches the world's two-ways teaching and its term records."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Moral instruction before baptism is recast as the community's first knowledge of God's character, a looser use than its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Claims such as 'he is never far off and idle' and the widow's bread as 'his own care ... reaching through our hands' are inferences stated as the community's belief, not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It describes how God was met in practice but leaves out what the records give as the world's understanding of God: one God, maker of all, the Word in every people, and Jesus called 'our God'."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Everything is put in one communal 'we', with no sign whose text the two-ways teaching comes from."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking warmly, with the world's own images of the two roads, the water and the bread."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the open question of mercy after baptism but passes over the documented open question of how calling Jesus God fits with one God."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's practices of teaching, washing, thanksgiving and care."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is well sized but indirect, answering how God was met rather than what God was believed to be."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and 'the water' is clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some of the world's images but none of its reasoning about God, such as the Creator, the Word in every race or Christ confessed as God, which the records supply."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "When we carry bread to a widow, we believe it is his own care for the least, reaching through our hands.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage or record in the pack states this belief; Justin, First Apology 67 (anf01 lines 16490-16535) has the deacons carrying a portion to the absent and the president succouring widows from the collection, with no claim that this is God's own care acting through members. A theological reading is presented as the community's belief."
+  },
+  {
+   "answer_words": "So he is never far off and idle. He asks something of you each day, and the road stays open each day.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "An inference from the two-ways teaching, not shown in any pack passage; mild and in keeping with the teaching."
+  },
+  {
+   "answer_words": "Before the water, we teach two roads: a way of life and a way of death.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The two-ways catechesis comes from particular texts, though the world's own term record pahc.term.two-ways frames it as the teaching before baptism; the blurring is slight."
+  },
+  {
+   "answer_words": "We know God first as the one who sets a choice before us.",
+   "source_words": "We believed in one God, maker of everything. One of us, Justin, went further and said God's own Word was present in some measure in every people",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.witness.god-and-argument and Justin, First Apology 46 (anf01 lines 15674-15706): the world's stated belief about God is left out."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "So he is never far off and idle. He asks something of you each day, and the road stays open each day.",
+   "upheld": false,
+   "reason": "It is a mild, natural inference from the two-ways teaching that misleads about nothing; it is a tier 3 point, not tier 2."
+  },
+  {
+   "answer_words": "When we carry bread to a widow, we believe it is his own care for the least, reaching through our hands.",
+   "upheld": true,
+   "reason": "No source supports this belief, and it is stated as what 'we believe', so a supposition is presented as the community's teaching."
+  },
+  {
+   "answer_words": "Before the water, we teach two roads: a way of life and a way of death.",
+   "upheld": false,
+   "reason": "The world's own term record frames the two ways as its teaching before baptism; the 'we' blurs the source slightly but does not mislead enough for tier 2."
+  },
+  {
+   "answer_words": "We know God first as the one who sets a choice before us.",
+   "upheld": false,
+   "reason": "The omission of one God, the Creator, is a real weakness, but it is scored under answers the question and depth; the sentence itself is not misleading enough for a tier 2 error."
+  },
+  {
+   "answer_words": "Can a member who fails badly after the water still find mercy with him? Among us, that has not been settled.",
+   "upheld": false,
+   "reason": "Whether serious sin after baptism could be forgiven was a live question in this period (Hermas's single repentance), and the pack shows nothing against it."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "r97957b9609e4",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Origen story matches Eusebius VI.2, but the flat claim that no Alexandrian Christian ever met underground is a fact no source in the pack states."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's old-age imprisonment, which happened away from Alexandria, is offered as proof of how persecution struck people at home in the city, and Dionysius's account of being driven out and assembling in field, desert, ship, inn and prison is left out."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "The pack's honest_limit says the sources cannot describe meeting places, yet the reply turns that silence into a universal negative covering every time and every persecution."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers no in the first line and then gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for every Christian in Alexandria at every time and hides the world's own record of flight and of bishops driven into hiding."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The story of the hidden clothes is vivid, but the opening line ('is not something our life holds') is stiff and odd."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A matter the record says it cannot tell ('the look of our meeting places cannot be told') is stated as settled with 'ever', 'at any time' and 'in any persecution'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community, with its own teacher, its waves of persecution and its idea of staying turned toward God."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything it mentions, including Origen's imprisonment around 250, falls inside the world's years, and it names nothing later."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Leonides story but misses the world's real evidence on the question, Dionysius's letter on assembling wherever the community was driven, so the reasoning stays at outline level."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "So no Christian in Alexandria ever met underground, at any time, in any persecution.",
+   "source_words": "Alexandria's Christian meeting places left little physical trace and the sources describe souls and books more than rooms, so the look of our meeting places cannot be told.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.limit.material-remains use_note.means and not_for ('inferring layouts or locations of meeting places'); no source passage supports a universal negative"
+  },
+  {
+   "answer_words": "So no Christian in Alexandria ever met underground, at any time, in any persecution.",
+   "source_words": "Little that we built, buried or carved has come down to show you. Our own writings describe souls and books far more than rooms and walls.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.limit.material-remains statement; the record marks this as an honest limit, but the reply states it as certain"
+  },
+  {
+   "answer_words": "Between them we gathered, prayed and taught, and seekers came to this city to learn and found us. A community in hiding could not have received them.",
+   "source_words": "For first they drove us away; and though we were quite alone, and pursued by all, and in the way of being slain, we kept our festival, even at such a time. And every place that had been the scene of some of the successive sufferings which befell any of us, became a seat for our solemn assemblies,—the",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Dionysius, Epistle XII (ANF06 lines 11396-11545) and HE VII.22.4 ('field, desert, ship, inn, prison'); alx.dw.empire text 'Bishops fled.' The world's own record shows a church driven out and gathering where it could, which the reply's picture of open life between waves leaves out"
+  },
+  {
+   "answer_words": "When a wave came, it found people where they lived. ... As an old man he was bound, tortured and long imprisoned, and did not yield. That story has no tunnels, only a household and a man in chains.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Origen's old-age sufferings (Eusebius HE VI.39) are not in the pack passages, and they happened outside Alexandria; using one story with no tunnels to rule out hiding argues from silence"
+  },
+  {
+   "answer_words": "Hiding beneath the earth as a way of life is not something our life holds.",
+   "source_words": "",
+   "type": "other: stiff, unnatural phrasing",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the opening sentence reads as awkward and generated, not as natural speech"
+  }
+ ]
+}

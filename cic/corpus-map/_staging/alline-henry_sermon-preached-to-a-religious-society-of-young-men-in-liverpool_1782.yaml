@@ -1,0 +1,12 @@
+source_file: alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782.txt
+assignments:
+- row_id: alline-henry_sermon-preached-to-a-religious-society-of-young-men-in-liverpool_1782--sermon-to-young-men-liverpool-1782
+  work: Alline, A Sermon preached to a Religious Society of Young Men in Liverpool, 19 November 1782
+  author: alline-henry
+  locus: the address and sermon from file line 44
+  atlas_ids:
+  - the-baptists
+  role: tradition
+  confidence: needs-ruling
+  note: 'A sermon by Alline, a New Light preacher who was not himself a Baptist; many of his followers
+    became Baptists. S-56 is not yet on the tree. OCR poor: second witness.'

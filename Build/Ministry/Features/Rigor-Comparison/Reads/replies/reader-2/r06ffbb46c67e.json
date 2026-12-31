@@ -1,0 +1,101 @@
+{
+ "item_id": "r06ffbb46c67e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The facts from Demonstrations I and XXII hold, but the quotation is a modernized rendering in quotation marks rather than the translator's words, and 'the way Adam did' adds a qualifier that Aphrahat's own sentence ('even over those who had not sinned') does not carry."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration I on faith as a building is brought into an answer about inherited guilt, where it does not belong; the reply also passes over Demonstration XXII's own juridical setting ('by the sentence of judgment')."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The contrast 'a wound to be healed, more than a debt' is interpretation that is not marked as such, and it sits uneasily with the source's language of a 'sentence of death... passed upon his progeny'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The opening sentence answers directly, but the second half moves off to faith as a building and the order of virtues, which the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching becomes 'what we said', with no sign of whether others in the world, such as Ephrem, framed it the same way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of wound, medicine, Stone and dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the 'not guilt' framing with confidence, although the source's 'sentence of judgment' language leaves more room than the reply admits."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as a member citing 'our sage' and 'the Persian sage'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last two paragraphs pad a yes/no question with material on building and order that is off the point."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences that an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the Representative's years; 'guilt' is treated as the visitor's term."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core distinction of death's rule against guilt, but uses little of Demonstration XXII's own reasoning (the sentence, Moses, the resurrection) and fills the space with unrelated faith material."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "even over those who had not sinned the way Adam did",
+   "source_words": "Even over those who had not sinned, even over them did death rule through Adam’s transgression of the commandment.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXII.1 (lines ~27994ff): Aphrahat's own sentence carries no 'the way Adam did' qualifier, so the reply softens his claim."
+  },
+  {
+   "answer_words": "So we spoke of a wound to be healed, more than a debt each newborn already owed.",
+   "source_words": "They know that by the sentence of judgment death has held sway, because Adam transgressed the commandment ... the sentence of death was passed upon his progeny",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Demonstration XXII.1-2: the passage the pack gives frames inherited death as a judicial sentence, and the wound or sickness wording is not found in any passage the pack resolves."
+  },
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Demonstration I.2, lines 24606-24610: the quotation marks hold a modern rendering ('In the same way', 'laid', 'complete'), not the source text; the meaning is preserved."
+  },
+  {
+   "answer_words": "We preached that our Lord took sin and nailed it to his cross.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Hallock Demonstration VII source is unresolved in the pack, so this cannot be checked against a passage."
+  },
+  {
+   "answer_words": "On that faith rose fasting, prayer, love, almsgiving and meekness, and the believer became a dwelling-place for Christ.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 I.3-4 (lines 24618-24660) supports the content, but it does not answer a question about inherited guilt."
+  }
+ ]
+}

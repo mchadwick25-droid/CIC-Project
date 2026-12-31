@@ -1,0 +1,105 @@
+{
+ "item_id": "i5f6d70e9e61b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The 1 Clement quotation matches the approved modern_rendering word for word, but the line on prophets names 'overseer and elder' where Didache 15:1 names bishops and deacons."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Ruling for the first reader: setting 'the argument Clement made' against 'the shape Rome actually held' changes the point of 1 Clement 42, whose plural 'bishops' are the same plural college that led Rome, so the letter is made to argue for something it does not."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several claims reach past the records: one document's shift from prophet to office is stretched across the whole period, and the regional patterns are stated more firmly than the sources bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Ruling for the second reader: it says at once that the pattern was never settled and describes who led, but how leaders were established gets only Clement's apostolic appointment, and the community choosing its own leaders in Didache 15:1 is left out."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The single-overseer pattern in Antioch and Asia Minor, which rests almost wholly on the disputed Ignatius, is given as the region's practice without naming him."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking, with the world's own concerns and its honest silences."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps the general question open, but it states the Antioch pattern flatly and never says the Ignatian evidence is disputed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community throughout."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs long: the Clement paraphrase is repeated in the quotation straight after it, and the paragraph on enslaved and women's voices drifts from how leadership was established."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Episkopos, presbyteroi and ministrae are each explained when they first appear."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "The argument Clement made about succession was real. The shape Rome actually held was different.",
+   "source_words": "a plural college of presbyters, interchangeable with episkopos in the same letter (1 Clement 42, 44)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.authority-consolidation manifestations; pahc.term.episkopos senses.evidential; pahc.quote.they-appointed-the-first-fruits use_note.not_for ('a claim that each church was led by a single bishop'). 1 Clement XLII (anf01 lines 1840-1870) speaks of plural 'bishops and deacons'. Clement's argument and Rome's shape are the same plural arrangement, so the contrast the answer draws is not in the source. Both readers agree on tier 2."
+  },
+  {
+   "answer_words": "And in some places, the settled offices of overseer and elder were already taking the prophet's place.",
+   "source_words": "Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved; for they also render to you the service of prophets and teachers.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: wrong office named. Didache XV.1 (anf07 lines 13106-13127) names bishops and deacons, and the editor notes 'The distinction between bishops and elders does not appear'. Both readers agree on tier 2. They type it 'misquoted', but it is a paraphrase, not a quotation. The slip comes from the project record pahc.term.prophetes (plain_meaning 'the settled offices of overseer and elder'), which the answer copies and which needs correcting too."
+  },
+  {
+   "answer_words": "That shift was happening, slowly, across our own time.",
+   "source_words": "The transition from wandering charism to settled office is caught mid-motion in a single document; how it ran elsewhere, no source of this world says.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.prophetes senses.evidential and divergence_note ('single-source; not established as universal practice across this world's other communities'). The answer turns one manual's moment into a slow change across the whole period. Both readers agree on tier 2."
+  },
+  {
+   "answer_words": "There, one overseer watched over a community's table and its unity. The council of elders gathered around him.",
+   "source_words": "The monarchical picture rests almost entirely on Ignatius's letters, whose dating and authenticity are a genuine three-way scholarly split ... Whether Ignatius describes a secured reality or argues for one not yet won is the term's own live contest.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.episkopos senses.evidential; pahc.gravity.authority-consolidation divergence_note (the secured office in Antioch and Asia Minor is Contested and rests on Ignatius). The general sentence after it ('Whether every church should have one such man... was still being argued') does not mark that the regional fact itself rests on one disputed witness. Both readers agree on tier 2."
+  },
+  {
+   "answer_words": "But Rome itself was led by a council of presbyters, not by one bishop.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Both readers gave tier 2, and I rule tier 3. The Roman side is attested by two independent witnesses in the supplied passages: Hermas Vision 2.4 (anf02 lines 991-1027) and 1 Clement's plural college. The project records state it plainly too: pahc.gravity description 'Others had a council of elders with no one over them (Rome)', and pahc.term.presbyteros 'in Rome the presbyters ARE the government'. What the gravity record rates Contested is the regional difference, which rests on the Ignatian side. The flat wording drops a little of that framing but does not mislead about Rome."
+  },
+  {
+   "answer_words": "It was only settled afterward, by people who came after us.",
+   "source_words": "The question stays visible in both regions across the whole period.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.gravity.authority-consolidation description. The records support 'unresolved for as long as our own story runs', but no cited record says when or by whom it was settled. The readers split between tier 2 and tier 3, and I rule tier 3. It is a brief look past the horizon that does not change the account inside the window."
+  },
+  {
+   "answer_words": "For Scripture says in one place: 'I will appoint their bishops in righteousness, and their deacons in faith.'",
+   "source_words": "Isa. lx. 17 , Sept.; but the text is here altered by Clement. The LXX. have “I will give thy rulers in peace, and thy overseers in righteousness.”",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: leaves out the record's key caution. 1 Clement XLII (anf01 lines 1856-1862); pahc.quote.they-appointed-the-first-fruits modern_lens_note. The readers split between tier 3 and tier 2, and I rule tier 3. The answer reports Clement's words as Clement's, and it marks the letter as advocacy ('That was Rome's answer to Corinth, when Corinth removed some of its own elders'). So it does not claim the Septuagint reads this way. It only misses the chance to say the citation was reshaped."
+  }
+ ]
+}

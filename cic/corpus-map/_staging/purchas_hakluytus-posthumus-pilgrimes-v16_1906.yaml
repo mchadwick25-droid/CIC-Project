@@ -1,0 +1,15 @@
+source_file: purchas_hakluytus-posthumus-pilgrimes-v16_1906.txt
+assignments:
+- row_id: purchas_hakluytus-posthumus-pilgrimes-v16_1906--treatise-of-brasill
+  work: A Treatise of Brasill, written by a Portugall which had long lived there (Purchas his Pilgrimes, XVI,
+    1906)
+  author: purchas
+  locus: Chap. I, the treatise, from file line 25339 (host line 25328), running head A TREATISE OF BRAZIL
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: The English of 1625, made for Purchas, of the Jesuit Fernão Cardim's treatise on the Indians of Brazil;
+    the Portuguese is held as Cardim 1881 and 1925. A translation, quoted in our modern English with that disclosed.
+    OCR good. Held ahead of S-82.
+  language: eng

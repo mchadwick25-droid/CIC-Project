@@ -1,0 +1,15 @@
+source_file: ward-bernard_sequel-to-catholic-emancipation-v2_1915.txt
+assignments:
+- row_id: ward-bernard_sequel-to-catholic-emancipation-v2_1915--ward-the-sequel-to-catholic-emancipation-vol-ii-1915
+  work: Ward, The Sequel to Catholic Emancipation, vol. II (1915)
+  author: ward-bernard
+  locus: Chapters XIII-XXXI from file line 300 (host 288); appendix from file line 14227 (host 14215)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: context
+  confidence: needs-ruling
+  note: 'A secondary history of 1915 by a Catholic priest and college president, covering 1840-1850: the
+    Oxford Movement and the converts, Frederick Lucas, the Irish Famine, the hierarchy negotiations and
+    Wiseman''s pastoral of 1850. Context, not the community''s own voice. Held ahead of S-15 (English
+    and Welsh Catholics after 1650).'
+  language: eng

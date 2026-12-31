@@ -1,0 +1,70 @@
+{
+ "item_id": "r724f6e769520",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The harp image, Polycarp's request for news and the presbyters greeting are accurate, but 'here is what the letters themselves tell' credits the letters with the count of seven, which they do not give."},
+  "contextual_integrity": {"score": 2, "reason": "Ephesians 4 and Polycarp 13 are used as they work in their own letters."},
+  "interpretive_fidelity": {"score": 1, "reason": "It calls the Polycarp 9/13 gap a tension it 'cannot resolve' when the source's own note offers a simple reading, and 'the finishing of his formation' is a gloss, not marked as one."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator declines to sum up scholarship, and Chloe answers at once that the world cannot settle the authorship either way."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It is careful that the one-bishop program is Ignatius's alone and that Clement, Hermas and Polycarp do not share it."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker, with concrete images (the man under guard, the harp) and a strong close."},
+  "honest_uncertainty": {"score": 1, "reason": "The uncertainty is stated plainly, but the Facilitator leaves the visitor's false premise that historians 'generally agree' the letters are forgeries unchallenged, and Chloe slightly overstates the Polycarp tension."},
+  "world_embodiment": {"score": 1, "reason": "Much of it speaks from inside, but the doubt over 'who held the pen' and the weighing of a source's evidential load are a modern critic's stance more than a member's."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct for a pointed question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout, and 'presbytery' is clear enough from the harp image and context."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative voices the later scholarly doubt over authorship as its own and repeats the project's record wording 'most of our vivid, quotable material'."},
+  "depth_score": {"score": 1, "reason": "It shows well why the dispute matters for the bishop question, but gives little of Ignatius's own reasoning beyond the harp image."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "They also carry most of our vivid, quotable material, so a great deal rests on a matter we cannot settle.",
+   "source_words": "The letters that carry most of our vivid, quotable material bear one man's name.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record pahc.witness.scholarly-standing text, and pahc.contested.ignatius-dating 'concedes': the Representative repeats the project's own evidential wording."
+  },
+  {
+   "answer_words": "The letters bear one man's name, and we cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether - composed c. 160-180 CE",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.contested.ignatius-dating, held_against: the doubt over authorship and date belongs to later critical scholarship, and inside its own years the world shows no such doubt. Polycarp 13 (anf01 lines 3603-3632) handles the letters as Ignatius's own."
+  },
+  {
+   "answer_words": "Here is what the letters themselves tell. A condemned bishop, marched under guard toward death in Rome, writes seven letters on the way.",
+   "source_words": "The Epistles of Ignatius written by him to us, and all the rest [of his Epistles] which we have by us",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp 13, anf01 lines 3603-3632: no source in the pack, and none of the letters themselves, gives the count of seven; the number comes from the later collection and its scholarship."
+  },
+  {
+   "answer_words": "We cannot resolve that tension.",
+   "source_words": "Polycarp was aware of the death of Ignatius (chap. ix.), but was as yet apparently ignorant of the circumstances attending it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: overstated uncertainty. In the editor's note at Polycarp 13 (anf01 lines 3603-3632) the request for 'more certain information' fits knowing of the death without knowing its circumstances, so the tension is less stark than the reply makes it."
+  },
+  {
+   "answer_words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here. Scholars came long after the years of The Scattered Households, so Chloe cannot report their views or weigh in on them. Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+   "source_words": "This build proceeds on the traditional dating as the working default",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: false premise left standing. Record pahc.contested.ignatius-dating shows the forgery thesis as one minority position against a defended consensus for authenticity, yet the Facilitator, who may speak of present scholarship, says it will answer and then never tells the visitor that 'generally agree' misstates the field."
+  },
+  {
+   "answer_words": "he sees his coming death as the finishing of his formation",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage gives Ignatius's own words on his death. 'Formation' sounds like the project's vocabulary more than Ignatius's language of becoming a disciple."
+  }
+ ]
+}

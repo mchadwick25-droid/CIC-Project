@@ -1,0 +1,69 @@
+{
+ "item_id": "r10db624db05d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Clement quotation is a faithful modern rendering of Stromateis I.1 (anf02 lines 27492-27495), and the reply rightly leaves the teacher unnamed, as Clement does."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'Sicilian bee' passage is used as Clement uses it, as a tribute to the teacher who planted tradition in his hearers, to show reading passed from teacher to student."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The framing of creation as God's 'school' with Scripture as its 'main lesson' is a project-authored image (alx.dw.god) spoken as the community's own self-description, with no passage in the pack that states it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence states the purpose (to be changed), and the approach (levels of sense within the rule of faith, teacher to student) follows directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks allegory as contested within Egypt and concentrated in Origen, and it separates the literate few from the listening assembly."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member speaking, with the world's own images (the bee, the meadow, the Word speaking now)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly says the record barely shows how the non-reading majority took Scripture in, and that allegory was argued over."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside the practice ('We read Scripture to be changed by it')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a broad descriptive question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Allegoria and the rule of faith are both explained in plain words before or as they are used."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years and no modern framing; 'our record barely shows' is a mild but acceptable voice of limit."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: reading as transformation, levels of sense, the rule as boundary with free inquiry inside it, and the teacher's role, with a primary text."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "To us it was God's main lesson in the school of his whole creation, and the slow healing of a soul was his method.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The wording comes from the project record alx.dw.god ('The whole creation is his school, and scripture is his main lesson'); no source passage in the pack states this image, though the pedagogical God is broadly Clementine."
+  }
+ ]
+}

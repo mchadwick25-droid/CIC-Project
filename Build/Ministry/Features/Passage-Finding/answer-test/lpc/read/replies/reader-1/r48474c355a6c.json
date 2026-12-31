@@ -1,0 +1,54 @@
+{
+ "item_id": "r48474c355a6c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The claim that Chalcedon fixed how the dead are named at the altar, and that 'we keep their rule', is invented and appears in no source in the pack, though the Monica quotation matches the record's rendering of Confessions IX.11.27."},
+  "contextual_integrity": {"score": 2, "reason": "Monica's request is used as it stands in Confessions IX.11.27, a dying wish told by her son, and the Enchiridion offerings for the dead are used as Augustine teaches them."},
+  "interpretive_fidelity": {"score": 1, "reason": "It rightly marks Monica's words as her son's report, but the closing 'Beyond that one request' claims more silence than the source shows, since the same passage carries other words of hers."},
+  "answers_the_question": {"score": 1, "reason": "It gives one woman's words and admits the limit, but says almost nothing about what life was like for the women, turning instead to prayer for the dead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It properly frames the record as a bishop's view, but presents a council rule as the world's own practice."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, plainly and with feeling, and the image of 'what she wanted kept when everything else could go' is the reply's own."},
+  "honest_uncertainty": {"score": 1, "reason": "The limit on women's own voices is stated plainly, but it is a little overstated in 'Beyond that one request', and the invented Chalcedon rule is given as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community who kept its dead at the altar."},
+  "conversational_quality": {"score": 1, "reason": "It is short and direct, but the opening sentence about Chalcedon is a non sequitur for a question about women's lives."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain, and 'Chalcedon' is the only unexplained name."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative names the Council of Chalcedon (451), which falls after the world's years (246-430), as a known council whose rule 'we keep'."},
+  "depth_score": {"score": 1, "reason": "It gives one real voice and the practice of offering for the dead, but none of the tradition's reasoning about women's lives, and it stops at 'I cannot tell you' while the Confessions offer more of Monica's own speech."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Later councils, beginning with Chalcedon, fixed how the dead are to be named at the altar, and we keep their rule.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The world's records give years 246-430; Chalcedon met in 451. No passage in the pack mentions any council rule on naming the dead at the altar."
+  },
+  {
+   "answer_words": "Later councils, beginning with Chalcedon, fixed how the dead are to be named at the altar, and we keep their rule.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source in the pack (Confessions IX.11.27, Enchiridion 110, Confessions IX.6.14) speaks of any conciliar rule on naming the dead; the claim is unsupported and not drawn from the world."
+  },
+  {
+   "answer_words": "Beyond that one request, I cannot tell you how the women among us spoke of their own days.",
+   "source_words": "she said to us inquiringly, “Where was I?” ... “Here,” saith she, “shall you bury your mother.” ... when she said, “What do I here any longer?”",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf101_augustine-confessions-letters.xml, lines 14192-14195: the same chapter records other speech of Monica's, so 'that one request' is not the only reported speech of a woman."
+  },
+  {
+   "answer_words": "What we have is mostly what a bishop saw and decided, not what the person in front of him felt.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks about women's lives; the reply rests on a general limit record (lpc.limit.ordinary-interior-life) and turns to prayer for the dead without describing women's lives at all."
+  }
+ ]
+}

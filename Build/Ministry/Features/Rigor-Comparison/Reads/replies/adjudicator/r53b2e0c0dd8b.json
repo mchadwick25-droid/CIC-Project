@@ -1,0 +1,102 @@
+{
+ "item_id": "r53b2e0c0dd8b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Aphrahat quotation keeps the meaning of Demonstration XXI.22, but the words in quotation marks are a modern rendering ('he was sold and thrown into the pit') given as his words without being marked as a rendering."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The roll-call is used as Aphrahat uses it in Demonstration XXI, as his answer to the taunt that Christian prayer had not stopped the persecutors, and it is kept on the Persian side."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Its reading of the roll-call is marked as interpretation ('he meant'), and it declines the reasoned theodicy the record says the world did not offer."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers through God's presence in suffering, the Physician and the method of signs, but it leaves out the world's core confession on God's nature: one God, maker of all from nothing, both good and just."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the persecution to the Persian side, but it gives the raza/shrara method, which rests above all on Ephrem, as everyone's speech without naming whose it chiefly was."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking from experience, with the roll-call and the Physician as the world's own images."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly refuses to claim that prayer stopped the killing and does not invent doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the persecuted community and its own teacher and texts."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Five paragraphs on three loosely joined themes come at God's nature a little indirectly."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "raza and shrara are explained, but 'the Persian sage' and 'the reading of types' go unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real texts and images for God in suffering but misses the tradition's central reasoning about the one good and just Creator, which it set against Marcion, Bardaisan and Mani."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "“Hear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.”",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and fled and became an exile. Joseph was persecuted, and sold and cast into the pit. Moses was persecuted, and fled to Midian.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 27954-27958 (Demonstration XXI.22): the quoted words are the record's modern rendering, not the source text, and they are not marked as a rendering; the meaning is kept."
+  },
+  {
+   "answer_words": "So the natural home of our speech about God was the sung hymn and the reading of types, not formal logic.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method: the record treats this as the world's primary method but anchors it on Ephrem, whom the reply never names."
+  },
+  {
+   "answer_words": "We knew God as the one who stays with his own in suffering, as he was with his Son.",
+   "source_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god text and positions: the reply leaves out the world's central teaching on God's oneness, goodness and justice, and creation from nothing."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We spoke of God in signs more than in definitions. A thing in Scripture or in nature shows a hidden truth and is bound to it: the sign we call a raza, the truth a shrara. So the natural home of our speech about God was the sung hymn and the reading of types, not formal logic.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: syr.gravity.raza-shrara-method classes this as the world's primary method ('Teaching was done in symbol and type'), and its caution is only against equating Aphrahat's typology with Ephrem's theory, which the reply does not do; it is kept at tier 3 because Ephrem goes unnamed."
+  },
+  {
+   "answer_words": "We did not reason out why he permits suffering; what we held to was his presence in it.",
+   "upheld": false,
+   "reason": "Demonstration V's 'times were disposed beforehand by God' is about wars and the arrogant, not an account of why the righteous suffer; Demonstration XXI answers with presence, and syr.dw.suffering not_for rules out 'a reasoned theodicy'."
+  },
+  {
+   "answer_words": "only the shame that hides a wound keeps it from healing",
+   "upheld": false,
+   "reason": "It follows the syr.dw.physician position ('concealment, not sin, is what blocks healing') drawn from Aphrahat Demonstration VII; the passage did not resolve in the pack, but nothing shows it is false, and the 'unsure' logging does not reach tier 2."
+  }
+ ]
+}

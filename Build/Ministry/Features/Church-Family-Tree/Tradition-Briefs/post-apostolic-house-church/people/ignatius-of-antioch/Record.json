@@ -1,0 +1,55 @@
+{
+  "kind": "person",
+  "parts": 2,
+  "rounds": [
+    {
+      "stage": "plan",
+      "result": "PASS"
+    },
+    {
+      "stage": "brief",
+      "result": "MEND"
+    }
+  ],
+  "outcome": "released",
+  "usage": {
+    "research": 375751,
+    "research-check": 217259,
+    "research-mend": 196637,
+    "author-plan": 187242,
+    "seat-plan-seeker": 81350,
+    "seat-plan-skeptic": 80197,
+    "author-write": 274470,
+    "claims-check": 105686,
+    "source-check": 180268,
+    "seats-six": 548512,
+    "ai-skeptic": 84684,
+    "recheck": 108123,
+    "author-outside-mend": 308600,
+    "outside-check": 108472,
+    "card": 327371,
+    "card-check": 220467,
+    "card-fix": 89558,
+    "card-recheck": 91685
+  },
+  "reported": {
+    "research": 375751,
+    "research-check": 217259,
+    "research-mend": 196637,
+    "author-plan": 187242,
+    "seat-plan-seeker": 81350,
+    "seat-plan-skeptic": 80197,
+    "author-write": 274470,
+    "claims-check": 105686,
+    "source-check": 180268,
+    "seats-six": 548512,
+    "ai-skeptic": 84684,
+    "recheck": 108123,
+    "author-outside-mend": 17065,
+    "outside-check": 108472,
+    "card": 327371,
+    "card-check": 220467,
+    "card-fix": 89558,
+    "card-recheck": 91685
+  }
+}

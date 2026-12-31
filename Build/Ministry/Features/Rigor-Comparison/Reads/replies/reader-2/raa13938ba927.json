@@ -1,0 +1,77 @@
+{
+ "item_id": "raa13938ba927",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Clement points (Paedagogus I.6, Quis Dives 27) and Origen's thief on the cross 'sine operibus sola fide' all match the passages."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Quis Dives warning is rightly placed as addressed to the rich, but 'faith lacks nothing' (Paedagogus I.6) answers those who said the baptized still lacked the perfect gift, not a faith-versus-works question, and the reply does not say so."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It limits its conclusion to 'in what we can read of them' and does not claim more than the texts bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: both, held together."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Clement's and Origen's views distinct and attributes each to its own work."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person explaining, with the concrete figures of the rich man and the thief."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the Romans commentary is not Origen's exact wording, and it bounds its claim to the writings that can be read."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing 'our teachers' and their convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos is glossed as 'God's own Word', and the rest is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'What we have of that commentary is not his own exact wording' relies on knowing the later Latin abridgement, which the voice could not know."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own texts and distinctions (faith complete, presumption does not save, love and the Father's will, the thief) and ties them to healing by the Logos."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "What we have of that commentary is not his own exact wording.",
+   "source_words": "Rufinus abridged the work and the Greek is not vendored, so the Latin is Origen as Rufinus gave him, not Origen verbatim.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.faith-alone-later-frame why_sources_cannot_answer: the point depends on Rufinus's Latin abridgement, made after Origen's time and the world's years (to 254), so the voice leans on later knowledge."
+  },
+  {
+   "answer_words": "Clement held that those who have believed already have life, and that faith lacks nothing.",
+   "source_words": "But he has not yet received, say they, the perfect gift. I also assent to this; but he is in the light ... Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Paedagogus I.6, anf02 19356-19368: the passage answers those who said the baptized lack the perfect gift (knowledge); it is not about whether works are needed, and set beside the faith-or-works question it can read as more than Clement argues."
+  }
+ ]
+}

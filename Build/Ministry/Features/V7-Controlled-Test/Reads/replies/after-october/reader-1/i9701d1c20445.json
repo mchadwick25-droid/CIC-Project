@@ -1,0 +1,22 @@
+{
+ "item_id": "i9701d1c20445",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We said it plainly, and often: what we do goes back to the apostles. Our own teaching manual carried the apostles' name right in its title.",
+   "source_words": "Christ therefore was sent forth by God, and the apostles by Christ. ... they appointed the first-fruits [of their labours], having first proved them by the Spirit, ... to be bishops and deacons of those who should afterwards believe.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement XLII (anf01 lines 1840-1870); pahc.witness.apostolic-practice text, 'One of us traced it as a straight line - Christ sent the apostles, the apostles appointed others after them, and so it continued.' The visitor asked for evidence. The answer copies the record but drops this one sentence, which is the clearest documentary witness in the cited passages. Only a title claim is left."
+  },
+  {
+   "answer_words": "How far back the proof for any particular practice reaches is something we held with confidence but cannot demonstrate to you the way a preserved scroll from an apostle's own hand would.",
+   "source_words": "Long sentences (avg 19.2, longest 33) but clear.",
+   "type": "other: overlong sentence (32 words) past the ~25-word readability limit",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "October second-pass craft_note. This 32-word sentence is the answer's own. The 33-word sentence ('Whether it holds up ...') is copied from the record text."
+  }
+ ]
+}

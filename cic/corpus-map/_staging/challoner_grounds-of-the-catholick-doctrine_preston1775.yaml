@@ -1,0 +1,15 @@
+source_file: challoner_grounds-of-the-catholick-doctrine_preston1775.txt
+assignments:
+- row_id: challoner_grounds-of-the-catholick-doctrine_preston1775--the-grounds-of-the-catholick-doctrine-8th-ed-preston-1775
+  work: The Grounds of the Catholick Doctrine (8th ed., Preston, 1775)
+  author: challoner
+  locus: Profession of Faith from file line 63 (host 51); Chapters I-XI from file line 201 (host 189)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: An English Catholic catechism of the faith of the Council of Trent in question and answer, in
+    the eighth edition printed at Preston in 1775. The print names no author; the attribution to Richard
+    Challoner is the host record's and needs a ruling. Held ahead of S-15 (English and Welsh Catholics
+    after 1650).
+  language: eng

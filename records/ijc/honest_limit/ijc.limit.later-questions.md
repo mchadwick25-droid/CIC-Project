@@ -1,0 +1,42 @@
+---
+id: ijc.limit.later-questions
+world_id: imperial-juridical
+record_type: honest_limit
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F1-T
+confidence:
+  citation_specificity: B
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: null
+sources:
+- source_id: ijc.source.leo-sermons
+  locus: Sermon LXXIV.I
+  license: public-domain
+- source_id: ijc.source.chrysostom-homilies-romans
+  locus: Homily V on Rom. i. 28 (npnf111 lines 40366-40368, not right to trust in faith only; deeds also into which that tribunal will enquire)
+  license: public-domain
+statement: "You ask whether we thought people were saved by faith alone, apart from works. Our teachers did not set faith and works against each other as two sides of a dispute, so we have no fight to report on those lines. The nearest word is Chrysostom's, preaching on Romans. It is not right to trust in faith only, he said. Deeds are also what that tribunal will inquire into. That is one preacher's answer to his own hearers, not an answer to your question put in your terms. Ask us instead about original sin, or about what the bread and cup are. Our own teaching engages both directly."
+why_sources_cannot_answer: 'The faith-alone/works question is a Reformation-era formulation (Pauline
+  grace-versus-law material exists in the record''s own quotations of Paul, but never framed as a
+  contest between "faith alone" and "works" the way later controversy states it); this world''s window
+  closes before that framing exists to be argued. The record does directly engage original sin (Leo, Ep. LIX.4, transmission of guilt from
+  Adam) and the nature of the eucharistic elements (Ambrose, De Mysteriis IX, a real change of nature by
+  consecration); this honest_limit is narrowed here to the one question the world''s teachers did not frame in these terms; Chrysostom''s nearest word, on Romans, is quoted in the statement.'
+nearest_material:
+- ijc.term.homoousios
+- ijc.dw.baptism-threshold
+- ijc.dw.jesus
+- ijc.dw.original-sin-transmitted
+- ijc.dw.bread-made-body
+use_note:
+  means: "Faith alone versus works is not a question we set up as a dispute, though we engaged original sin and the eucharist."
+  not_for:
+    - "a claim that this world took a side in a faith-versus-works dispute"
+  years: {from: 312, to: 451}
+  status: provisional
+---

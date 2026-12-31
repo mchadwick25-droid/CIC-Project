@@ -1,0 +1,69 @@
+{
+ "item_id": "r2ffee520e83b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Every named fact (men and women both vowed, staying in town, the fast, watch, vigil and singing, ihidaye tied to the Only-Begotten, Aphrahat's sixth Demonstration) matches the records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's Demonstration VI is cited for what it is, the teaching source on the covenant, and it is not stretched to speak for the women."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It refuses to claim how women experienced the vow and marks the order's structure as contested, which is what the sources can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and gives its reason directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names whose texts carry the picture (our teachers', Aphrahat first) and declines to speak for the women."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It holds its ground without becoming defensive, and ends on a vivid line of its own ('as freedom or as a fence')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the structure is contested and that the women's own view is unrecoverable, without hedging the order's existence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('To us the covenant was the heart of our life given wholly to God')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a sized, direct reply to a pointed challenge."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Aphrahat's sixth Demonstration' is named with no word on who Aphrahat was, though qyama and ihidaye are explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Whether the order had a settled rule ... in our years is disputed' leans on a later scholarly dispute about the period, rather than speaking from inside it."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It brings the tradition's own reasoning: the shared vow of men and women, life inside the congregation, and the ihidaya link to the Only-Begotten."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Whether the order had a settled rule, an enclosure and ranks of its own in our years is disputed.",
+   "source_words": "the most recent scholarly treatment (Malki Malki 2024) reads fourth- through eighth-century material as one stratum",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.contested.qyama-structure, held_against: the dispute is among later scholars, so the present-tense 'is disputed' speaks from after the Representative's years. A world voice would say rather that its own writings do not show a rule or ranks."
+  }
+ ]
+}

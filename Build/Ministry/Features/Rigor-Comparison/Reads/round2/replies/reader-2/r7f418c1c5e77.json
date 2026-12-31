@@ -1,0 +1,93 @@
+{
+ "item_id": "r7f418c1c5e77",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a setting for Aphrahat's teaching on penitence (written to the Persian king's court to defend Christian healers), which the text itself contradicts."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Demonstration VII speaks to penitents and to the church's own 'physicians' who 'hold the keys of the gates of heaven', and the reply turns that metaphor into literal healers at a royal court."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Letting one martyr's return stand for the whole answer is offered as the community's lesson, but the reply never marks it as its own reading."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The direct answer ('Our record names no sin past all forgiving') comes only at the end, after a story that never quite addresses forgiveness."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It leaves out Aphrahat's actual teaching on the question, so the world's view rests on one martyr story rather than on its own teacher."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is told as a living memory, with a warm and fitting turn back to the visitor."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the martyr-record as 'in its own dress', but states an invented setting for Aphrahat as fact and passes over Aphrahat's own warning about wounds that cannot be healed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as 'our bishop' and 'our kept memory'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect: a story stands where a direct answer was asked for."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Gushtazad, Simeon and the magi are named without introduction, and a newcomer may not follow who they are."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Simeon's martyrdom falls inside the world's years, and nothing reaches past them."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It says 'our record names no sin past all forgiving' where Aphrahat's Demonstration VII speaks at length to exactly this: God does not reject the penitent, but the hidden wound turns gangrenous and cannot be healed."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote his words about penitence to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-48 (Dem. VII.2-11): the 'physicians' are the church's own ministers ('ye who hold the keys of the gates of heaven and open the gates to the penitent', line 48), addressed alongside the penitents; nothing about the king's court, the magi or defending healers"
+  },
+  {
+   "answer_words": "Our record names no sin past all forgiving.",
+   "source_words": "And he who becomes gangrenous is not able to be healed, and may not put on again the arms which he laid aside.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 40 (Dem. VII.3), also line 42 (VII.5) and line 45 (VII.8, Cain refused the 'place of repentance'): Aphrahat says God 'does not reject the penitent' (line 39) but warns that the wound hidden out of shame cannot be healed, which is the world's own answer and is left out"
+  },
+  {
+   "answer_words": "Then he was brought before the king with Simeon our bishop, saw Simeon stand firm, and returned. He was put to death first, before Simeon's own eyes",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack covers Gushtazad. The account as usually told (Sozomen, Ecclesiastical History II.9-10) has him repent after Simeon refused to greet him on the way to prison, and executed before Simeon's own death, not brought before the king together with Simeon; the details as given could not be checked here"
+  },
+  {
+   "answer_words": "Among us the fall we feared most was denial: setting down the faith when the king demanded it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack ranks apostasy as the most feared fall; the records cited speak of penitence for wounds in general"
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "rcf45a15db3e1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The quotation matches the record's modern rendering of Demonstration I.2 word for word, but the reply says Aphrahat 'opened' the Demonstration with it, when the Demonstration opens by acknowledging a letter."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Stone, the order of believing to perfection, and the king's dwelling are used as they work in Demonstration I, as teaching on what faith is built into."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than Aphrahat states and explicitly declines to name a single saving act."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "'Both, held in one order rather than set against each other' answers at once and directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's order is named as his, but 'faith without the life built on it was not our teaching' widens one author's teaching to the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, with the world's own images of Stone, house and king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no single act is named and that the reckoning is left to the judge, without hedging the teaching that does exist."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member drawing on 'our sage' from inside the tradition."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a deep question, with no padding."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it; Aphrahat and the house image are introduced as they come."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays within Aphrahat's own years and terms, and 'the writings I can speak from' marks its limit without leaning on later knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives Aphrahat's own sequence, image, list of works, the medicine of penitence and the judgment, which is the tradition's real reasoning."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The Persian sage opened that same Demonstration this way:",
+   "source_words": "1. I have received thy letter, my beloved, and when I read it, it greatly gladdened me that thou hast turned thy thoughts to these investigations.",
+   "type": "other: wrong placement of a quotation within its source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 24606-24610: Demonstration I opens with section 1 acknowledging the letter; the Stone sentence comes in section 2."
+  },
+  {
+   "answer_words": "So faith without the life built on it was not our teaching, and neither was a life without the faith beneath it.",
+   "source_words": "a claim that Aphrahat's order was the whole network's teaching",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do use_note not_for. The evidence is Aphrahat's Demonstration I only (npnf213 lines 24606-24624), yet the reply presents it as 'our teaching'."
+  },
+  {
+   "answer_words": "a person believes, and believing, loves; loving, hopes; hoping, is justified, and then is made perfect.",
+   "source_words": "When he is justified, he is perfected. When he is perfected, he is consummated.",
+   "type": "other: sequence shortened",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 24618-24624 (Demonstration I.3): the reply drops the last stage, 'consummated', after which the person becomes 'a house and a temple for a dwelling-place of Christ'."
+  }
+ ]
+}

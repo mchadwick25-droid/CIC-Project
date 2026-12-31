@@ -1,0 +1,81 @@
+{
+ "item_id": "ic1d86ad83e22",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Trallians 9 rendering matches the record exactly and is faithful to the source, but 'He did it when he opened his letters' has lost its antecedent and reads as if the 'truly' formula opened and closed Ignatius's letters."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's prayer is brought in as 'that prayer' without ever being named, which detaches it from its single-community setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It rightly marks 'our God' as worship rather than worked-out doctrine, but it turns Ignatius's usage into 'we called him God'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once: a real man, truly born, died and raised, called God, met at the table."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ignatius's 'truly' is correctly kept as his, but his 'our God' and the Didache's order are each made into the world's own without attribution."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The first half is strong, but the last two paragraphs read as spliced record fragments with missing antecedents."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no surviving writer worked out how Jesus could be God when God is one."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('Ignatius, one of us', 'that table formed us')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A reasonable size, but abrupt jumps between paragraphs make it hard to follow."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Plain words, but 'He did it' and 'that prayer' have no referents a general reader can recover."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He did it when he opened his letters and when he closed them. It was not one passing phrase; he reached for it often.",
+   "source_words": "Ignatius called Jesus Christ our God again and again, in how he opened his letters and in how he closed them.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: missing antecedent that changes the meaning. pahc.witness.jesus-as-god text. The sentence naming 'our God' was dropped, so 'it' now points back to the repeated word 'truly', which is not what opened and closed his letters."
+  },
+  {
+   "answer_words": "We can tell you plainly that we called him God.",
+   "source_words": "Documented that Ignatius's letters repeatedly call Jesus Christ 'our God,' in salutations and closings across several letters; Contested on how far this can be pressed",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.jesus-as-god divergence_note and use_note.means (Ignatius repeatedly calls...). Because the attribution to Ignatius was dropped, one author's documented usage is presented as the world's. The record's own text also uses 'we'."
+  },
+  {
+   "answer_words": "No story of a supper or betrayal appears in that prayer.",
+   "source_words": "In a community that followed the Didache's order, thanks was given first over the cup, then over the bread. No story of a supper or a betrayal appears in the prayers.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: unintroduced reference. The Didache and its thanksgiving are never named, so 'that prayer' has no referent (pahc.story.didache-eucharist tellable_as)."
+  },
+  {
+   "answer_words": "It speaks of the vine, of life and knowledge, and of a scattered people gathered into one. That table formed us more than anything else we did together.",
+   "source_words": "not_for: an order known or adopted outside the Didache's own community; its order genuinely varies from house to house. The table is what is constant, not any one shape of it.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.didache-eucharist use_note and pahc.gravity.liturgical-practice description. One community's cup-first prayer, given without attribution, stands in for 'our' table. Ignatius's bishop-led eucharist and Justin's Roman order go unmentioned."
+  }
+ ]
+}

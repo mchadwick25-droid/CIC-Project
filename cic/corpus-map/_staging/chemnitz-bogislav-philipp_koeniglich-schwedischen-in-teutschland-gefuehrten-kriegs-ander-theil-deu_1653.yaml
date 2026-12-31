@@ -1,0 +1,13 @@
+source_file: chemnitz-bogislav-philipp_koeniglich-schwedischen-in-teutschland-gefuehrten-kriegs-ander-theil-deu_1653.txt
+assignments:
+- row_id: chemnitz-bogislav-philipp_koeniglich-schwedischen-in-teutschland-gefuehrten-kriegs-ander-theil-deu_1653--b-p-von-chemnitz-koniglich-schwedischer-in-teutschland
+  work: B. P. von Chemnitz, Königlich Schwedischer in Teutschland geführter Krieg, part II (1653)
+  author: chemnitz-bogislav-philipp
+  locus: whole file
+  atlas_ids:
+  - scandinavian-reformation-kingdoms
+  role: context
+  confidence: needs-ruling
+  note: The Swedish court historian's account of the war in Germany, 1633-1636, from the archives (printed
+    1653). Context. Held for S-03.
+  language: deu

@@ -1,0 +1,77 @@
+{
+ "item_id": "ra3eb4a2287c6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Pliny rendering follows the vendored note text at npnf201 lines 19502-19507, and the facts about the two enslaved women and the torture are correct."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny's report is presented as a hostile governor's findings under torture, as it is in its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It refuses to make ministrae a settled office or evidence of suppression, which matches what the source can bear."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the leading premise at once and says why."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Pliny's word apart from the community's own and does not generalize one episode."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Calm and direct under pressure, with no defensiveness."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly says the record is silent on the reach of women's service and on any later suppression."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but 'In today's English' and 'Pliny the Younger' frame the evidence from outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and ministrae is explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'In today's English' frames the Representative's speech by the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Correct but narrow: it leaves out Grapte, whom Hermas (in the pack) names as charged to admonish the widows and orphans, so women's recognized roles get only one outside witness."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "In today's English, Pliny the Younger says:",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The Representative frames its quotation by 'today', which is the visitor's present, not the world's own years."
+  },
+  {
+   "answer_words": "Women do appear in service. A Roman governor used the Latin word ministrae for two enslaved Christian women in some recognized service",
+   "source_words": "You will write therefore two books, and you will send the one to Clemens and the other to Grapte. ... And Grapte will admonish the widows and the orphans.",
+   "type": "other: thin use of available evidence",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf02 lines 991-1027 (Hermas, Vision 2.4): an in-world witness to a named woman with a recognized charge in Rome is in the pack but goes unused, so the reply relies only on a hostile outsider."
+  }
+ ]
+}

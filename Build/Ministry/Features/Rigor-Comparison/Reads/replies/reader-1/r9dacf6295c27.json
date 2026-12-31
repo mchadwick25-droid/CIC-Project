@@ -1,0 +1,85 @@
+{
+ "item_id": "r9dacf6295c27",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is made, and the named facts (Clement's guidance on table, dress and conduct in the city, the Paschal fast, the received rites) agree with the records and their cited works."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's Paedagogus is rightly framed as a teacher's guidance, not as proof of ordinary practice."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Clement's account of prayer as converse with God, which the record says rests on Clement alone, is given as what 'we understood' without marking it as one teacher's view."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never describes a day: it opens with a source disclaimer and then gives the general shape of formation instead of a daily rhythm."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It is careful about the school's few and the unrecorded majority, but folds Clement's view of prayer into the community's view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It opens with a disclaimer, and the middle reads like a run of glossary definitions (prayer, fasting, Spirit, household) rather than a person describing life."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly who the sources leave out and that how far people kept Clement's guidance is unknown."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' but describes the community largely from outside, through the state of its sources."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat indirect for a concrete question, moving to abstractions instead of the day asked about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as the household and the Paschal fast are explained in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Every source we have' and 'our record does not say' lean on the project's view of surviving evidence rather than a member's own knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's definitions of its practices, but little concrete content or reasoning about how a day was actually lived, even where Clement's guidance on table and dress could supply it."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Into those days went prayer, which we understood as converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "source_words": "so this claim rests on Clement alone.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.prayer, evidential sense (Clement, Strom. VII.7, 12); the reply presents one teacher's account of the advanced believer's prayer as the community's common understanding"
+  },
+  {
+   "answer_words": "What we can show you is the shape that ran through a life.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks for a typical day; the reply gives no daily rhythm, although Clement's Paedagogus II-III (cited by alx.term.oikos) gives concrete guidance on meals, dress and conduct"
+  },
+  {
+   "answer_words": "Those practices formed people before any school did, and without one.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken from project record alx.force.apostolic-tradition; no source passage in the pack shows it"
+  }
+ ]
+}

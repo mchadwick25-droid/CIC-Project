@@ -1,0 +1,101 @@
+{
+ "item_id": "refc51bcb557e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no misquotations, but 'born before all ages' is creedal wording from after Nicaea, and several claims about the Spirit's work have no support in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source passage is quoted or pulled out of its setting; the problems are of interpretation rather than context."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents the Nicene settlement and the Spirit's full divinity as the community's plain teaching, which the records explicitly say was not stated with clarity before Nicaea."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with the Son's status and then covers [question wording withheld]."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It names the Arian dispute but treats the Nicene position as the whole world's view across its years, and it erases the earlier teachers' subordinationist-sounding language."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a believer speaking, with concrete images of light and prayer, and it ends with a natural question back."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A teaching the records describe as developing over the world's years, especially on the Spirit, is presented as settled with no sign of that development."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's worship and convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos is glossed, and the sentences are short and clear."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Born before all ages' and the triadic 'in the Spirit' prayer formula lean on later creedal wording."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real reason (only God can give a share in God's life), but none of the world's own texts, such as Clement's 'God the Word' or Athanasius's 'made God'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "The Son is truly God, of one being with the Father, born before all ages and never made.",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.was-jesus-god use_note not_for and tensions ('pre-Nicene subordinationist-sounding language vs the Nicene settlement - the world's own development, told as development'); the reply gives no development."
+  },
+  {
+   "answer_words": "The Spirit too is truly God, never a creature",
+   "source_words": "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.god use_note not_for; alx.dw.was-jesus-god positions: 'Clearer teaching about the Spirit only begins late in our years.' The only passage, Athanasius Ad Afros 11 (npnf204 60954), is a late fourth-century statement."
+  },
+  {
+   "answer_words": "born before all ages",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This creedal phrase is not in any passage in the pack, and it belongs to creedal wording after Nicaea, spoken as the community's own confession."
+  },
+  {
+   "answer_words": "He breathed the depths into Scripture and opens the reader's eye to see them. In baptism he lets the light in, and in prayer he prays through us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack attributes these works to the Spirit; Clement's Paedagogus I.6 on illumination at baptism is not in this pack and does not credit the Spirit in the way the reply does."
+  },
+  {
+   "answer_words": "We pray to the Father, through the Son, in the Spirit",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack gives this formula as the community's prayer practice."
+  }
+ ]
+}

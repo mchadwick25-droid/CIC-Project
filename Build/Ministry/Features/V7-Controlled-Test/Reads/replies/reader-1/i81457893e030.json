@@ -1,0 +1,89 @@
+{
+ "item_id": "i81457893e030",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The baptistery and the Edessa points follow the record, but 'the only place ... that still stands' overstates 'the only building ... that can be dated securely', and the 'three centuries later' copyist is not in the cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The flood-line caveat from another record is spliced in with no antecedent, so it reads as a statement about Edessa itself."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It turns 'lie out of reach beneath the living city' into 'almost nothing ... survives', and dresses the flood line up as a 'city clerk's damage report'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence names the physical evidence: the dated baptistery at Nisibis."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Nisibis and Edessa distinct and does not generalize from one to the other."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The paragraphs are out of order, with an 'It' that has no referent and a copied 'it' with none either, so it reads as stitched rather than spoken."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the flood line as possibly a later addition, then calls it a clerk's damage report, and it omits the record's caution that the wider cathedral plan is a scholar's reconstruction."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we', about our bishop, our letters and our hymns."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short and fitted to the question, but disjointed, and the second and third paragraphs are hard to follow."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Baptistery' is not explained, and 'It is the oldest dated line about us' cannot be understood where it stands."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "That is the only place from our own time that still stands.",
+   "source_words": "It is the only building of ours from those years that can be dated securely.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.remains, text and positions ('the world's one securely dated standing structure'). The record limits the claim to secure dating. The answer turns it into a claim that nothing else stands, and leaves out the tension that the wider cathedral plan is reconstructed from partial remains."
+  },
+  {
+   "answer_words": "At Edessa the answer is harder. It is the oldest dated line about us. But we cannot be certain it stood in the first record, or was added later.",
+   "source_words": "At Edessa, almost nothing: the modern city sits directly on the ancient one, and the church the flood destroyed lives only in a chronicler's line.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: incoherent splice with no antecedent. The 'oldest dated line ... added later' wording is not in the cited syr.dw.remains at all. It is lifted from a different record, and its 'It' refers to nothing before it, so it reads as if Edessa itself were a dated line."
+  },
+  {
+   "answer_words": "So almost nothing from Edessa survives for an excavation to turn up.",
+   "source_words": "Edessa's remains from our years lie out of reach beneath the living city",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains, positions. The record says the remains are inaccessible, not that they have perished. The answer turns inaccessibility into non-survival."
+  },
+  {
+   "answer_words": "A chronicler three centuries later copied it out, and his copy is what remains.",
+   "source_words": "the church the flood destroyed lives only in a chronicler's line",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains, text. No cited record gives the chronicler's date or says he copied an earlier document, and the Chronicle of Edessa passage was not located. The 'it' again has no clear referent."
+  },
+  {
+   "answer_words": "The church building enters our record as a line in a city clerk's damage report - not as a believer's memory, but as a structure listed plainly among what the flood destroyed.",
+   "source_words": "the church the flood destroyed lives only in a chronicler's line",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains, text. The record says only 'a chronicler's line'. Calling it a clerk's damage report asserts archival origin for the line, and that contradicts the answer's own earlier admission that the line may have been added later."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "r02bea46c2f54",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that Origen's judgement was the whole church's and 'no one among us held otherwise' is invented and contradicted by the Origen-Demetrius conflict, and the Gregory images cannot be verified in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The school question is handled in line with the contested-claim record, but Gregory's farewell is used without its setting and cannot be checked."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the institutional question as open, but 'No one appointed it' overrides Eusebius's report that the bishop entrusted the teaching, without marking that as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why a loose circle would not undercut the tradition."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It makes one teacher speak for the whole church ('simply the judgement of the whole church of Alexandria'), against the world's recorded unease over Origen."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own image of seeing passed from teacher to student."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the school question as open, but asserts unanimity about Origen where the record shows conflict."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the teaching tradition ('We keep the remembered line with gratitude')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to the challenge and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and the names are given enough context to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not name the modern scholar as known and speaks of the 'later teller' within its own horizon."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the teacher-authority idea, but none of the world's own texts (Clement's tribute to his teacher, the tradition 'derived directly from the holy apostles') that would show the reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria; no one among us held otherwise.",
+   "source_words": "Demetrius turned that youthful act against him. He wrote to bishops everywhere calling it foolish. He also attacked Origen's ordination",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.story.origen-daring-deed telling; alx.force.origen-demetrius-conflict ('Teacher and office came into open conflict'); alx.quote.ecclesiastical-and-apostolical-tradition reading card ('This world held Origen as inheritance and as unease at once')."
+  },
+  {
+   "answer_words": "Origen's judgement here was simply the judgement of the whole church of Alexandria",
+   "source_words": "Never turn what the sources show into what all Egypt was.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria cautions 1-2 (stratum bias; Origen dominates the record as one voice)."
+  },
+  {
+   "answer_words": "No one appointed it.",
+   "source_words": "while Origen was conducting catechetical instruction at Alexandria",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.3/VI.8 (npnf201 33140ff.) presents Origen's catechetical teaching as under the bishop Demetrius, who 'urged him to keep teaching'; the absolute denial of any appointment goes beyond the didaskalos record, which speaks of where authority rested, not of an absence of any commission."
+  },
+  {
+   "answer_words": "Gregory, Origen's student, called him a guide a little further up the same road, near enough for the student to see what he saw. Parting from him, Gregory grieved as a soul grieves losing its own sun.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Gregory's Address to Origen is listed as unresolved in the pack and is not among the files that may be opened; neither image can be verified and both are offered as Gregory's own words."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "r773b9b61da52",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the Antony account matches the known story of his hearing the Gospel call and giving away his goods; nothing stated is false."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The sources it leans on (faith as the soul's turn, salvation as healing, Antony's response to the Gospel) are used as they work in their own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"among us they were one\" is a synthesis the record does not state; the record says only that the teachers spoke of both and never set them against each other."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first word answers the question, and the explanation follows at once."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It leaves out the range inside the world: Clement's \"Nothing is wanting to faith\" on one side and his warning that the rich man is not \"saved by trusting and believing\" on the other, and Origen's thief justified 'sola fide'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and direct, with the world's image of the soul facing a direction, and it closes with a pastoral question."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing disputed within the world is overstated, and no false hedging is added."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions on turning, healing and the Word."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "\"Our bishop\" is never named, and Antony appears without introduction, so a general reader cannot place either."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Athanasius's account of Antony falls within the world's horizon, and nothing leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's view of faith as a turn and salvation as healing, but uses none of the teachers' own texts on this exact question, which the pack supplies."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Both, and among us they were one.",
+   "source_words": "Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19356-19368; Origen, Comm. Romans III (Rufinus), lines 13333-13338: 'quis sine operibus sola fide justificatus sit... illum latronem'. The world's teachers held faith-alone language next to the call to love and obey; 'they were one' smooths this over."
+  },
+  {
+   "answer_words": "Our bishop wrote of Antony, who heard the Gospel's call to sell all and give to the poor as spoken to him. He gave his goods away and went into the desert",
+   "source_words": "",
+   "type": "other: craft, an unnamed and uncited source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The pack does not cover this; the account (Athanasius, Life of Antony) is broadly right, but 'Our bishop' is not named, and the move to the desert compresses a staged withdrawal."
+  },
+  {
+   "answer_words": "It is a direction, not a verdict in your favor.",
+   "source_words": "Not only a not-guilty verdict, but healing",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.salvation says 'not only' a verdict; the reply's flat 'not a verdict' slightly overstates the record."
+  }
+ ]
+}

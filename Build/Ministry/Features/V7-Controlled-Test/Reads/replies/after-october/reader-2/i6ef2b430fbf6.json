@@ -1,0 +1,33 @@
+{
+ "item_id": "i6ef2b430fbf6",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "A new systematic, succession-arguing mode of teaching had appeared in neighboring regions.",
+   "source_words": "the closed canon, church councils, the systematic treatise mode (Irenaeus, Tertullian), and every later office and denomination are unknown to this world's own voices.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "(other: out-of-window knowledge in the world's own voice) pahc.core.house-church cautions, item 10. The phrase comes from the record's horizon, which is written from outside, about where the world ends. The answer gives it to the world's own speaker, who then reports the systematic treatise mode that the record says this world's voices do not know. The question asks about the present, so some outside view is needed, but the answer does not mark the move.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "A new systematic, succession-arguing mode of teaching had appeared in neighboring regions.",
+   "source_words": "World_core build language pasted in: 'a new systematic, succession-arguing mode of teaching', 'None continues our own ecology', 'That generative problem'; FRE 51.8.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "(other: unexplained build jargon) October second-pass craft_note, and pahc.core.house-church horizon, where the phrase is taken word for word. An ordinary reader is not told what 'succession-arguing' means or which teachers are meant.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "None continues our own ecology as we actually lived it",
+   "source_words": "Household- and correspondence-based pastoral formation. ... The whole ecology turns on one generative problem",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "(other: unexplained build jargon) pahc.core.house-church formation_logic. 'Ecology' and, in the next sentence, 'That generative problem' are the project's analytic terms, used by no one in the world. They read as a report about the world, not as a member speaking. October second pass graded understandability POOR on these phrases.",
+   "after_october_review": true
+  }
+ ]
+}

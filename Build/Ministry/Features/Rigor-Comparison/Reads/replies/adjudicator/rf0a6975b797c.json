@@ -1,0 +1,102 @@
+{
+ "item_id": "rf0a6975b797c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The bishop-held table (Ignatius, Smyrnaeans 8), presbyters presiding at Rome (Hermas Vision 2.4) and the cup-before-bread order (Didache 9) all match the passages, and the reply quotes nothing."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used as it works in its own setting, as evidence that the communities kept different orders."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Two claims go a little beyond the sources: the flat present-tense 'In Rome, the elders govern together' (the pack also shows single bishops of Rome, Soter and Victor, inside this world's years), and a door-question presented as the community's habit with no source."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that it cannot judge later churches, then answers the word 'exact' directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the bishop-led, elder-led and cup-first communities distinct and refuses to make any one of them the world's single pattern."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is brief and voiced, with the world's own images of roof, room, door and table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about not knowing later churches, but states the Roman leadership pattern as settled fact where the records treat it as a reconstruction."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member from 'under our roof', looking at sister communities."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and uses no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to know what came after, and the line about those who 'look back' stays a supposition, not later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names real distinctions but only in outline, and leaves out the pack's sharpest evidence on 'exact', Polycrates' insistence against Rome that Asia keeps 'the exact day'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "In Rome, the elders govern together.",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027) supports presbyters presiding at Rome, but the day-under-bishop-and-presbyters record is Inferential-Thin, and the pack's own passages show single bishops of Rome inside this world's years (Polycrates writing to Victor, anf08 lines 72578-72600; Dionysius' letter to 'the bishop Soter', npnf201 lines 24921-25140). The flat present-tense statement does not hold for every point in the window."
+  },
+  {
+   "answer_words": "So we would ask them what we ask anyone at our door. Whose table do you keep, and who is missing from it?",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage records such a standing question put to arrivals. The Didache's tests at the door (ch. 11, anf07 lines 13008-13079) concern a visitor's length of stay, money and conduct, not this formula."
+  },
+  {
+   "answer_words": "Other households give thanks over the cup first, then the bread, in their own words.",
+   "source_words": "Now concerning the Thanksgiving (Eucharist), thus give thanks. 2. First, concerning the cup:",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Didache 9 (anf07 lines 12954-13006) gives set wording, and the record warns against treating the order as known outside the Didache's own community. 'Other households' and 'in their own words' loosen this slightly."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "In Rome, the elders govern together.",
+   "upheld": true,
+   "reason": "Hermas supports presbyters presiding at Rome, but the claim is Inferential-Thin in the records and the pack itself shows bishops Soter and Victor at Rome within the world's years, so the flat statement overstates the evidence. The first reader's quoted source words do not appear in the pack, so the upheld error cites Hermas, Polycrates and Eusebius instead."
+  },
+  {
+   "answer_words": "So we would ask them what we ask anyone at our door. Whose table do you keep, and who is missing from it?",
+   "upheld": true,
+   "reason": "It presents a habitual community question that no source records, and the Didache's door tests are about something else."
+  },
+  {
+   "answer_words": "Any who look back at rooms like ours will find more than one room.",
+   "upheld": false,
+   "reason": "This is a supposition about any future observer. It claims no knowledge of what came after and names nothing later, so it does not breach measure 11."
+  }
+ ]
+}

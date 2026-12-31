@@ -1,0 +1,85 @@
+{
+ "item_id": "rbba73a6a4f36",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the Polycarp details (he wished to stay at first, withdrew at his people's urging, and was betrayed from his own household) match the Martyrdom of Polycarp, though that text is not in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Polycarp episode is credited as his church's own memory and used for what it shows."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'So we do not live in hiding' is stated flatly, even though the reply's own example has Polycarp withdrawing and hiding, and no pack passage speaks to concealment either way."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and then explains."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Meeting 'in a house, under an ordinary roof' and living on the same streets is given as everyone's pattern, with no sign that practice varied by place or time."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid, plain speech, with the open door and the name brought before a magistrate."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The local, intermittent danger is stated well, but the flat denial of hiding leaves out the partial concealment its own example shows."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from inside the community's daily life and memory."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words; 'magistrate' is the only formal term and it is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; Polycarp's martyrdom (c. 155-160) falls within them."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a sound outline and one well-chosen episode but little of the community's own reasoning, for example on whether to flee or how persecution was understood."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "So we do not live in hiding.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage addresses concealment; the reply's own Polycarp episode (Martyrdom of Polycarp 5-6) involves withdrawing to farms to avoid arrest, so the flat denial is stronger than the evidence."
+  },
+  {
+   "answer_words": "We meet in a house, under an ordinary roof. Someone opens their door, and we gather in the room behind it. We live on the same streets as our neighbors, and we work beside them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not supported by any pack passage (Didache 1, Barnabas 18-19, Lucian line 1049); plausible, but given as the uniform pattern across the world."
+  },
+  {
+   "answer_words": "Only when his own people begged him did he step away for a short while.",
+   "source_words": "",
+   "type": "other: detail simplified",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Martyrdom of Polycarp 5-6 (anf01, not in pack): he withdrew to one farm and then a second before arrest; 'for a short while' slightly compresses this."
+  }
+ ]
+}

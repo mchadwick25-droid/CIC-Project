@@ -1,0 +1,12 @@
+source_file: rothes_relation-of-proceedings-concerning-the-affairs-of-the-kirk_bannatyne1830.txt
+assignments:
+- row_id: rothes_relation-of-proceedings-concerning-the-affairs-of-the-kirk_bannatyne1830--rothes-relation-of-proceedings-1830
+  work: Rothes, Relation of Proceedings (1830)
+  author: rothes
+  locus: whole file
+  atlas_ids:
+  - the-scottish-reformation-and-kirk
+  role: tradition
+  confidence: needs-ruling
+  note: Rothes's own relation of the Kirk's proceedings in 1637-38. It sits on the nearest entry
+    because S-109 is not on the tree. OCR good, long s read as f. Held for S-109.

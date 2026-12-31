@@ -1,0 +1,65 @@
+{
+ "item_id": "i015b39f6b197",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The harmony, madrashe, qyama and plural-authority details match their records, but 'given a settled head' is a detail the core record does not state, since it speaks only of 'a structured church with metropolitan provinces'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each record is used for what it says about the world's own life, and the 410 boundary is used as the core record's horizon intends."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mild overreach: the speculation about present-day Syriac churches and descended hymns has no basis in any cited record and runs against the answer's own stated limit, and 'settled head' slightly sharpens the record."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that the world cannot say, gives the reason (its window closed in 410), and the second paragraph supplies the marks a visitor would need to judge continuity, so it does not talk around the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Bishops, covenant and teachers are kept as parallel, unranked paths as the authority record says, and no single author speaks for the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The second paragraph has the world's texture, but the first stacks refusals ('not ours to say', 'we will not weigh', 'never to us') and the close adds 'we will not invent an answer', which reads as defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that it cannot trace itself forward and that the ranking of authority was never settled, without hedging what the records do establish."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member bounded by its own years, describing its woven Gospel, sung doctrine and in-town covenant from within."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two paragraphs suit a continuity question, and the self-description is the material the visitor needs to compare any modern church against."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Madrashe and qyama are glossed, but 'the synod of Seleucia-Ctesiphon' and 'the Persian side' are dropped in without explanation for an ordinary reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our own years closed in 410, when the Persian side was given a settled head at the synod of Seleucia-Ctesiphon.",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac horizon. Ruling: both readers' finding is upheld as a claim beyond the cited record, but downgraded from tier 2 to tier 3. The cited record speaks of metropolitan provinces, not one head. The phrasing does not trip the syr.dw.authority-lived not_for ('a settled hierarchy under one head throughout'), because the answer places the head only at the window's close, not throughout. Nor does it trip the Catholicos caution (core caution 7: 'too late a title for before the fifth century'), because no title is used and 410 is in the fifth century. A structured church with metropolitan provinces implies a ranked order, so the wording sharpens the record without misleading on scope."
+  },
+  {
+   "answer_words": "After that, communities that carried our name went different directions, and we are not the ones to trace them forward into your own time. What happened after our window is not ours to say. Churches that call themselves Syriac today may claim us as ancestors. They may sing hymns descended from what we sang.",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410 ... the institutional change that ends this world's own formation logic",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.core.syriac horizon. None of the five cited records says anything after 410. 'Went different directions' is stated flatly, the 'may' sentences guess about modern churches and hymn descent, and both run against the answer's own 'not ours to say'. Both readers are upheld at tier 3: the guesses are hedged and vague enough that they do not mislead about the world itself."
+  }
+ ]
+}

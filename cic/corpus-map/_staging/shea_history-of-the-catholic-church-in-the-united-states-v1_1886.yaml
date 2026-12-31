@@ -1,0 +1,15 @@
+source_file: shea_history-of-the-catholic-church-in-the-united-states-v1_1886.txt
+assignments:
+- row_id: shea_history-of-the-catholic-church-in-the-united-states-v1_1886--history-v1-colonial-days
+  work: Shea, The Catholic Church in Colonial Days, 1521-1763 (History of the Catholic Church in the
+    United States, vol. I), 1886
+  author: shea
+  locus: the chapters on the years 1650-1763
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: 'Shea''s account of the Catholic Church in the English colonies, the Ottawa and Illinois country,
+    Louisiana, Florida, Texas and New Mexico to 1763, printed in 1886, after the entry''s window; its
+    part from 1650 falls inside the window. The candidate is not yet on the tree: whether this entry carries
+    the colonial American church is the tree''s question. OCR good.'

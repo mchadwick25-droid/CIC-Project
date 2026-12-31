@@ -1,0 +1,31 @@
+{
+ "item_id": "G075",
+ "reader": "R3",
+ "work": "Sermon 6 (NPNF numbering",
+ "section_heading": "On the Lord’s Prayer in St. Matthew’s Gospel, Chap. vi. 9, etc. to the Competentes.",
+ "text_before": "generations Thou art become our refuge. Thou wast our refuge, that we might be born, who before were not. Thou wast our refuge, that we might be born anew, who were evil. Thou wast a refuge to feed those that forsake Thee. Thou art a refuge to raise up and direct Thy children. “Thou art become our refuge.” We will not go back from Thee, when Thou hast delivered us from all our evils, and filled us with Thine own good things. Thou givest good things now, Thou dealest softly with us, that we be not wearied in the way; Thou dost correct, and chastise, and smite, and direct us, that we may not wander from the way. Whether therefore Thou dealest softly with us, that we be not wearied in the way, or chastisest us, that we wander not from the way, “Thou art become our refuge, O Lord.”",
+ "passage": "Sermon VI. [LVI. Ben.] On the Lord’s Prayer in St. Matthew’s Gospel, Chap. vi. 9, etc. to the Competentes. 1. The blessed Apostle, to show that those times when it should come to pass that all the nations should believe in Christ had been foretold by the Prophets, produced this testimony where it is written, “And it shall be, that whosoever shall call on the name of the Lord, shall be saved.” For before time the name of the Lord who made heaven and earth was called upon amongst the Israelites only; the rest of the nations called upon dumb and deaf idols, by whom they were not heard, or by devils, by whom they were heard to their harm. “But when the fulness of time came,” that was fulfilled which had been foretold, “And it shall be, that whosoever shall call upon the name of the Lord, shall be saved.” Moreover, because the Jews, even those who believed in Christ, grudged the Gospel to the Gentiles, and said that the Gospel ought not to be preached to them who were not circumcised; because against these the Apostle Paul alleged this testimony, “And it shall be, that whosoever shall call upon the Name of the Lord, shall be saved;” he immediately subjoined, to convince those who were unwilling that the Gospel should be preached to the Gentiles, the words, “But how shall they call upon Him, in whom they have not believed? or how shall they believe in Him of whom they have not heard? or how shall they hear without a preacher? or how shall they preach except they be sent?” Because then he said, “how shall they call upon Him in whom they have not believed?” ye have not first learnt the Lord’s Prayer, and after that the Creed; but first the Creed, where ye might know what to believe, and afterwards the Prayer, where ye might know whom to call upon. The Creed then has respect to the faith, the Lord’s Prayer to prayer; because it is he who believeth, that is heard when he calleth.",
+ "text_after": "2. But many ask for what they ought not to ask, not knowing what is expedient for them. Two things therefore must he that prays beware of; that he ask not what he ought not; and that he ask not from whom he ought not. From the devil, from idols, from evil spirits, must nothing be asked. From the Lord our God Jesus Christ, God the Father of Prophets, and Apostles, and Martyrs, from the Father of our Lord Jesus Christ, from God who made heaven and earth, the sea, and all things in them, from Him must we ask whatsoever we have to ask. But we must beware that we ask not of Him that which we ought not to ask. If because we ought to ask for life, thou ask it of dumb and deaf idols, what doth it profit thee? So if from God the Father, who",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "the competentes, those preparing for baptism",
+   "occasion": "a sermon on the Lord's Prayer in Matthew 6",
+   "answers": "Paul's question 'how shall they call upon him in whom they have not believed?'"
+  },
+  "claim": "The passage shows that Augustine tells those to be baptized that they learned the Creed first, to know what to believe, and then the Lord's Prayer, to know whom to ask."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

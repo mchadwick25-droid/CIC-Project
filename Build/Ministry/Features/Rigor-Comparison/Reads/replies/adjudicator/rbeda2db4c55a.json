@@ -1,0 +1,128 @@
+{
+ "item_id": "rbeda2db4c55a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp details (eighty-six years, the sail-shaped fire, the dove) are real, but the saying in quotation marks is not the vendored wording of Martyrdom 9, though its meaning is kept."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Martyrdom presents the sail of fire as a miracle its writers say they saw (ch. 15), and the reply recasts it as how 'his people chose to honor' him, which changes the point of the passage."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It states as the community's own view a critical split (the saying is fact, the fire is honor) that neither the letter nor any record establishes."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says how much would survive scrutiny; one example stands in for an answer to a broad question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We do not treat the sail and the answer as the same kind of thing' gives the whole world a critical stance the Smyrnaean letter itself does not take."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and spoken, built around the world's own image of the fire like a sail."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the dove as uncertain, but invents doubt about the fire and treats the saying, which comes through the same disputed letter, as plainly what he said."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as a member remembering Polycarp, but sorting miracle from saying is a modern critic's stance in a member's mouth."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Well sized but indirect: one extended example rather than an answer."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'proconsul' is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Some copies add a dove, and not every copy keeps it' leans on later textual knowledge (Eusebius's fourth-century text omits it)."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "One real text and one distinction, but none of the world's own grounds for its knowing, such as the chain from the apostles or the memoirs read aloud, which the pack offers."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "is another kind of telling. That is how his people chose to honor what his life had become.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle, and have been preserved that we might report to others what then took place. For the fire, shaping itself into the form of an arch, like the sail of a ship when filled with the wind, encompassed as by a circle the body of the martyr.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 15, anf01 lines 4136-4149."
+  },
+  {
+   "answer_words": "One is what he said, the other what his death meant to those who gathered his bones.",
+   "source_words": "Not a few, however, deem it interpolated in several passages, and some refer it to a much later date than the middle of the second century",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Introductory notice to the Martyrdom, anf01 lines 3705-3713; the saying and the miracle reach us through the same letter, so certainty about 'what he said' over the miracle is not borne by the source."
+  },
+  {
+   "answer_words": "Some copies add a dove, and not every copy keeps it.",
+   "source_words": "Eusebius omits all mention of the dove, and many have thought the text to be here corrupt.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 4160-4164; the known witness to copies without the dove is Eusebius (HE iv.15), after the world's years."
+  },
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "source_words": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 9, anf01 lines 3990-3992; a rendering given in quotation marks as if verbatim, meaning kept."
+  },
+  {
+   "answer_words": "We do not know what another age will make of us, but we weigh our own telling ourselves.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how much would survive scrutiny; the reply gives one example and no overall weighing."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: the wording differs from anf01 lines 3990-3992 but the meaning is fully kept, so it is a craft fault (tier 3), not a misleading one."
+  },
+  {
+   "answer_words": "The fire that arched around him like a sail, and would not touch him, is another kind of telling. That is how his people chose to honor what his life had become.",
+   "upheld": true,
+   "reason": "Martyrdom 15 (anf01 lines 4140-4145) frames the arch of fire as a miracle the writers witnessed and report, not as a chosen way of honoring him."
+  },
+  {
+   "answer_words": "Some copies add a dove, and not every copy keeps it.",
+   "upheld": true,
+   "reason": "The variant is known from Eusebius's fourth-century text and later manuscript study (anf01 note at lines 4160-4164), knowledge after the world's years."
+  },
+  {
+   "answer_words": "is another kind of telling. That is how his people chose to honor what his life had become.",
+   "upheld": true,
+   "reason": "Same finding as the first reader's: the source presents the fire as witnessed, so recasting it as honor goes beyond the authors' intent."
+  },
+  {
+   "answer_words": "One is what he said, the other what his death meant to those who gathered his bones.",
+   "upheld": true,
+   "reason": "The saying comes through the same letter whose integrity is disputed (anf01 lines 3705-3713), so presenting it as plainly what he said while demoting the miracle flattens that uncertainty."
+  }
+ ]
+}

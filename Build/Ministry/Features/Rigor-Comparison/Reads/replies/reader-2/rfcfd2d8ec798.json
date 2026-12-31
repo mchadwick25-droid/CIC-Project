@@ -1,0 +1,93 @@
+{
+ "item_id": "rfcfd2d8ec798",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Chronicle of Edessa flood entry (the flood under Abgar the Great, the western wall, the church of the Christians) matches the known text, but the pack holds no source passage for any of it, and the bishops claim is a broad generalization."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Chronicle entry is used for what it shows (a known church building in the city), and the reply notes the question over whether the line is original."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Reading one flood notice and one arrest pattern as 'the opposite of a people hiding' is a fair inference, but it is stated a little more firmly than the scattered evidence can carry."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'For us, no' at once and then gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for the Roman-side city and the Persian side together without marking how different their conditions were, and 'our bishops were found at their posts' is presented as universal."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with concrete pictures (the river through the western wall, the vowed ones in the open streets)."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that some question whether the church line belongs to the first writing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, of 'our city', 'our vowed ones' and 'our bishops'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question, with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'vowed ones' is clear enough in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Some who study these things question whether it belongs to the first writing' leans on later textual scholarship about the Chronicle, a sixth-century compilation the Representative could not have known in this form."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives concrete evidence but only an outline, with little of the tradition's own reasoning about open witness or martyrdom."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "The earliest line our city's record gives about a church comes from the Chronicle of Edessa.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack. The Chronicle of Edessa as a named work was compiled in the sixth century, after the Representative's years; the Representative can know the city's archive notice, not the later Chronicle."
+  },
+  {
+   "answer_words": "Some who study these things question whether it belongs to the first writing.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack; this refers to later scholarly debate over whether the church line is an interpolation."
+  },
+  {
+   "answer_words": "When the king's hand fell on us on the Persian side, our bishops were found at their posts, not in hiding.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack supports this as a general rule for all Persian bishops under persecution."
+  },
+  {
+   "answer_words": "The king's own scribes, not of us, set that line down.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack; the flood notice is widely held to come from a royal archive report, but if the church line is a later addition, as the reply itself allows, the scribes did not write it. The reply asserts both at once."
+  }
+ ]
+}

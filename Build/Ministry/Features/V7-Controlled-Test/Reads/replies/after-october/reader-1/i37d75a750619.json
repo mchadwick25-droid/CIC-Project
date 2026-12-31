@@ -1,0 +1,22 @@
+{
+ "item_id": "i37d75a750619",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "That rests substantially on Roger Bagnall's papyrological argument from silence - Egyptian Christian evidence essentially silent before c. 189-231. A scholar could challenge that inference. Bagnall's survey is careful, but it is one scholar's reading of what absence means. If later papyrological finds or alternate readings weaken his argument, our geographic boundary weakens with it.",
+   "source_words": "Egypt and Alexandria are excluded from this world's own geographic scope ... substantially on the strength of Roger Bagnall's papyrological survey (Early Christian Books in Egypt, Princeton, 2009)",
+   "type": "other: build reasoning spoken in the world's own voice",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.contested.egypt-exclusion claim. The 2009 survey and the scoping of 'our geographic boundary' are the build's own scoping reasoning, not anything a member of a c. 70-200 community could know or say. The October second pass flags the same thing ('build reasoning, not period knowledge'). It breaks world embodiment, and I scored that dimension without logging it as an error."
+  },
+  {
+   "answer_words": "The words are there. A scholar checking our quotes against the Greek or Latin would find them.",
+   "source_words": "passage not located: the locus and the record's words did not resolve in the vendored text",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "source_passages_unresolved: pahc.source.pliny-letters (for pahc.limit.enslaved-voices, pahc.limit.material-remains, pahc.limit.womens-own-words and pahc.story.pliny-interrogation) and pahc.source.ignatius-letters (for pahc.witness.jesus-as-god) were not located. The passages that did resolve come from the ANF English translation (cic/texts/anf01_...xml), not from Greek or Latin. So the answer's flat assurance that its quotes would hold up against the originals is self-certification that the cited material cannot support. The October second pass notes the same boast is undercut elsewhere in this set."
+  }
+ ]
+}

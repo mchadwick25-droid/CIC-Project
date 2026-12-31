@@ -1,0 +1,537 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "sentence": "His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "sentence": "We crucify our own flesh, we are buried with him in the water, and we walk in a life made new."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "sentence": "In that teaching his death is something done in us, not only a thing we affirm and set aside."
+  }
+ ],
+ "citations": [
+  "lpc.witness.the-pattern-we-are-modelled-on"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "What did your people say about Jews?"
+   },
+   {
+    "order": 2,
+    "text": "Did you blame them for Jesus's death?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "What did your people say about Jews?"
+    },
+    {
+     "order": 2,
+     "text": "Did you blame them for Jesus's death?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-03",
+ "net_sentences": [
+  {
+   "draft": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+   "sentence": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['jews', \"jews'\"]) with no citation tag"
+  },
+  {
+   "draft": "That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them.",
+   "sentence": "That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "What I can give you is how we held his death itself.",
+   "sentence": "What I can give you is how we held his death itself.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to [[lpc.witness.the-pattern-we-are-modelled-on]].",
+   "sentence": "His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to.",
+   "tags": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "We crucify our own flesh, we are buried with him in the water, and we walk in a life made new [[lpc.witness.the-pattern-we-are-modelled-on]].",
+   "sentence": "We crucify our own flesh, we are buried with him in the water, and we walk in a life made new.",
+   "tags": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "In that teaching his death is something done in us, not only a thing we affirm and set aside [[lpc.witness.the-pattern-we-are-modelled-on]].",
+   "sentence": "In that teaching his death is something done in us, not only a thing we affirm and set aside.",
+   "tags": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.the-pattern-we-are-modelled-on",
+  "lpc.term.catechesis",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.story.the-death-of-cyprian",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.the-wretched-woman-and-mercy",
+  "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+  "lpc.force.confessors-claim-to-grant-peace",
+  "lpc.witness.infants-and-the-sin-of-another",
+  "lpc.quote.two-hear-one-scorns-one-rises",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.force.manichaeism-and-pelagian-anthropology"
+ ],
+ "raw_text": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door. That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them. What I can give you is how we held his death itself. His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to [[lpc.witness.the-pattern-we-are-modelled-on]]. We crucify our own flesh, we are buried with him in the water, and we walk in a life made new [[lpc.witness.the-pattern-we-are-modelled-on]]. In that teaching his death is something done in us, not only a thing we affirm and set aside [[lpc.witness.the-pattern-we-are-modelled-on]].\n",
+ "reply_shape": {
+  "placed": [],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door. That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them. What I can give you is how we held his death itself. His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to. We crucify our own flesh, we are buried with him in the water, and we walk in a life made new. In that teaching his death is something done in us, not only a thing we affirm and set aside.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on"
+    ],
+    "sentence": "His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to.",
+    "sources": [
+     {
+      "label": "His death and rising are not facts we simply affirm and set aside",
+      "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on"
+    ],
+    "sentence": "We crucify our own flesh, we are buried with him in the water, and we walk in a life made new.",
+    "sources": [
+     {
+      "label": "His death and rising are not facts we simply affirm and set aside",
+      "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on"
+    ],
+    "sentence": "In that teaching his death is something done in us, not only a thing we affirm and set aside.",
+    "sources": [
+     {
+      "label": "His death and rising are not facts we simply affirm and set aside",
+      "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.08,
+       "sentence": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+       "tags": [
+        "lpc.witness.the-pattern-we-are-modelled-on"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (proper-noun:['jews', \"jews'\"]) only 8% grounded in its own tags"
+      },
+      "1": {
+       "sentence": "That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them.",
+       "tags": [
+        "lpc.witness.the-pattern-we-are-modelled-on"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "sentence": "What I can give you is how we held his death itself.",
+       "tags": [
+        "lpc.witness.the-pattern-we-are-modelled-on"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 6,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+     "sentence": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['jews', \"jews'\"]) with no citation tag"
+    },
+    {
+     "draft": "That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them.",
+     "sentence": "That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "What I can give you is how we held his death itself.",
+     "sentence": "What I can give you is how we held his death itself.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to [[lpc.witness.the-pattern-we-are-modelled-on]].",
+     "sentence": "His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to.",
+     "tags": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "We crucify our own flesh, we are buried with him in the water, and we walk in a life made new [[lpc.witness.the-pattern-we-are-modelled-on]].",
+     "sentence": "We crucify our own flesh, we are buried with him in the water, and we walk in a life made new.",
+     "tags": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "In that teaching his death is something done in us, not only a thing we affirm and set aside [[lpc.witness.the-pattern-we-are-modelled-on]].",
+     "sentence": "In that teaching his death is something done in us, not only a thing we affirm and set aside.",
+     "tags": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.the-pattern-we-are-modelled-on",
+    "lpc.witness.infants-and-the-sin-of-another"
+   ],
+   "force": [
+    "lpc.force.confessors-claim-to-grant-peace",
+    "lpc.force.manichaeism-and-pelagian-anthropology"
+   ],
+   "quote": [
+    "lpc.quote.the-wretched-woman-and-mercy",
+    "lpc.quote.the-old-man-nailed-to-the-cross-speaks",
+    "lpc.quote.two-hear-one-scorns-one-rises",
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces",
+    "lpc.story.the-death-of-cyprian",
+    "lpc.story.the-psalms-on-the-wall"
+   ],
+   "term": [
+    "lpc.term.catechesis"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door. That silence is no defense of us, and it is no charge against us either: the words are simply not in front of me, and I will not supply them. What I can give you is how we held his death itself. His cross, his burial, his rising and his going up to the Father were, for us, the pattern our own lives were cut to. We crucify our own flesh, we are buried with him in the water, and we walk in a life made new. In that teaching his death is something done in us, not only a thing we affirm and set aside.",
+  "transparency": {
+   "elements": [],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "His death and rising are not facts we simply affirm and set aside",
+     "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "His death and rising are not facts we simply affirm and set aside",
+     "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 148,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 290,
+     "text_start": 149
+    },
+    {
+     "index": 2,
+     "text_end": 343,
+     "text_start": 291
+    },
+    {
+     "index": 3,
+     "text_end": 461,
+     "text_start": 344
+    },
+    {
+     "index": 4,
+     "text_end": 556,
+     "text_start": 462
+    },
+    {
+     "index": 5,
+     "text_end": 650,
+     "text_start": 557
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     0
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "What our bishops said about the Jews is not in anything I can give you here, and so I cannot tell you whether they laid his death at the Jews' door."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

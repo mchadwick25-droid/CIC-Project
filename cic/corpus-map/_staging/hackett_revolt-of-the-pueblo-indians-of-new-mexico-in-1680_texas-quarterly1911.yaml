@@ -1,0 +1,11 @@
+source_file: hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911.txt
+assignments:
+- row_id: hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911--revolt-of-the-pueblo-indians
+  work: 'Hackett, The Revolt of the Pueblo Indians of New Mexico in 1680 (1911)'
+  author: hackett
+  locus: 'the whole article from file line 50'
+  atlas_ids:
+  - colonial-latin-american-devotional-catholicism
+  role: context
+  confidence: needs-ruling
+  note: 'A scholar''s account of the revolt of 1680, worked from the original Spanish autos, printed in 1911. S-55 is not yet on the tree. OCR good.'

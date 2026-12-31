@@ -1,0 +1,62 @@
+{
+ "item_id": "r952b49f7637a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoe details match Eusebius HE VII.24 (three days, sitting with them), but 'our own last great council was Nicaea' ignores the council of 381 inside the world's years, and the Dionysius quotation is a modern rendering ('must' for 'should', 'many psalms' for 'extensive psalmody') given as his words."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's words are used as they work in his refutation of Nepos's book: love for the man, with truth set above him."},
+  "interpretive_fidelity": {"score": 1, "reason": "The neat teacher-then-bishop-then-council scheme and 'last great council' are interpretation stated as fact."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence says directly that Chalcedon lies beyond its years, then turns to what it can speak to."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It sets patient argument at Arsinoe beside imperially backed conciliar ruling, showing a real tension inside the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person reflecting, and the Arsinoe scene with Dionysius's own words brings it to life."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the limit of its years plainly and does not hedge what it can speak to."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member: 'we watched', 'We had earlier ways'."},
+  "conversational_quality": {"score": 1, "reason": "The long closing quotation is more than an answer that is mostly 'after our time' needs."},
+  "general_user_accessibility": {"score": 1, "reason": "Homoousios is glossed, but Nepos and what his book taught are left unexplained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'belongs to worlds we cannot speak for' uses the project's own framing word 'worlds', and 'was held after our time' claims knowledge of a later event."},
+  "depth_score": {"score": 1, "reason": "It gives one real example of how belief was settled and the world's own words, but only an outline of its reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are clear, but the Nicaea and Arsinoe sentences run long with embedded and trailing clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy 'first... then... and at the end' summary and the stock 'relief and burden at once' are slightly generic."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Chalcedon was held after our time, and so belongs to worlds we cannot speak for.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'Worlds' is the project's own construction term, and stating that Chalcedon 'was held after our time' claims knowledge of a later event; the voice may name it only as the visitor's word."
+  },
+  {
+   "answer_words": "Our own last great council was Nicaea",
+   "source_words": "The Arian Controversy, c. 318-381",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.arian-controversy runs to 381 and the world's horizon to c. 400 (alx.core.alexandria), so the council of 381 falls inside the years."
+  },
+  {
+   "answer_words": "“In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 41312-41318 (HE VII.24.4): a faithful modern rendering, but not the translation's words, set inside quotation marks."
+  },
+  {
+   "answer_words": "and at the end councils ruled, backed by imperial force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.councils speaks of Nicaea; the plural generalization is not shown in any pack passage."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Chalcedon was held after our time, and so belongs to worlds we cannot speak for.", "upheld": true, "reason": "'Worlds' is the project's own construction term in the Representative's mouth, which measure 11 names as a breach."},
+  {"answer_words": "Our own last great council was Nicaea", "upheld": true, "reason": "The council of 381 falls inside the world's stated years (to c. 400) and inside the Arian controversy the records date to 318-381, so 'last' is not supported and is likely false."},
+  {"answer_words": "set a line that would change our whole life afterward", "upheld": false, "reason": "The records show the post-Nicene line reshaping Alexandrian church life for the rest of the window (the drawn line, exiles, the church's own coercion), so this is emphasis, not a misleading claim."},
+  {"answer_words": "and so belongs to worlds we cannot speak for", "upheld": true, "reason": "Same breach as the fuller entry: 'worlds' is the project's framing word, not one Theon would use."}
+ ]
+}

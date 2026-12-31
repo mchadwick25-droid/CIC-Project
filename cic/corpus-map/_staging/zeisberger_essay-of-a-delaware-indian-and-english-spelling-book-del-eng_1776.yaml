@@ -1,0 +1,12 @@
+source_file: zeisberger_essay-of-a-delaware-indian-and-english-spelling-book-del-eng_1776.txt
+assignments:
+- row_id: zeisberger_essay-of-a-delaware-indian-and-english-spelling-book-del-eng_1776--delaware-spelling-book
+  work: Zeisberger, Essay of a Delaware-Indian and English Spelling-Book (1776)
+  author: zeisberger
+  locus: the whole book, from file line 97
+  atlas_ids:
+  - the-moravian-church-at-herrnhut
+  role: tradition
+  confidence: provisional
+  note: The Moravian mission's school book in Delaware and English, made for the Christian Indian towns
+    on the Muskingum, within the entry's window. S-23 is not yet on the tree. OCR poor in the Delaware.

@@ -1,0 +1,56 @@
+{
+ "item_id": "r7b3ad027e763",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It names God the Father as 'the Physician whose only Son came among the wounded', whereas Aphrahat's 'wise Physician' and the world's record name Jesus himself the Physician."},
+  "contextual_integrity": {"score": 1, "reason": "Aphrahat's Persian-side persecution teaching is presented as the setting of the whole community's faith, and the Abgar legend is used for a point the record does not draw from it."},
+  "interpretive_fidelity": {"score": 1, "reason": "It reads the founding legend as showing that God 'answers those who seek him', which goes beyond the record's own reading (a conviction of apostolic origin)."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: one good and just Maker who stays with the suffering."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Lived out under a hostile crown' blurs the Persian and Roman sides, which the world's record says must never be blurred."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a compressed summary of points rather than a person talking, with allusions (roll-call, hostile crown) left unopened."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly marks the founding story as a legend but flattens the Persian-side limit of the persecution answer."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, with 'the Persian sage', 'our own story of our founding' and the world's convictions."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably but jumps between topics as a list of compressed claims."},
+  "general_user_accessibility": {"score": 1, "reason": "'Symbols bound to truth', 'a roll-call' and 'a hostile crown' assume knowledge the visitor does not have."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches past the world's years or tradition."},
+  "depth_score": {"score": 1, "reason": "It names the right themes but gives only the outline, with none of the reasoning against Marcion, Bardaisan or Mani about creation, freedom or the body."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are dense and stacked with clauses, such as the opening sentence of about 35 words."},
+  "no_ai_tells": {"score": 1, "reason": "It ends on a stock, tidy close ('woven into how we lived, not sealed in a system')."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "He was also the Physician whose only Son came among the wounded",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "type": "other: misattribution - the Physician title belongs to Jesus, not to God the Father",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 38 (Demonstration VII.1-2); syr.dw.physician positions: 'Jesus is the Physician'"
+  },
+  {
+   "answer_words": "That nature was lived out under a hostile crown, where trust meant endurance",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.gravity.persecution-endurance description and use_note.not_for"
+  },
+  {
+   "answer_words": "Our own story of our founding, though a legend, showed our conviction that he answers those who seek him.",
+   "source_words": "a cherished founding legend carrying the community's own conviction of legitimate apostolic origin",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.abgar-addai-legend use_note.means and modern_contrast; the record draws apostolic origin from the legend, not a teaching about God's character"
+  },
+  {
+   "answer_words": "We sang his nature more than we defined it, through symbols bound to truth.",
+   "source_words": "This rests above all on Ephrem.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.gravity.raza-shrara-method description"
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+ "item_id": "r5cb89ef14d9a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most details match (1 Clement 44, Didache 11, Ignatius on marriage), but Hermas's image is slightly altered: the source says the vine's fruit is rotten when it lies on the ground, not that the vine 'lies on the ground and rots'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The prison scene comes from Lucian's hostile satire about one charlatan, Peregrinus, and it is retold as an ordinary 'one of us' without its source or setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Hermas's teaching image is turned into a report of practice ('So the rich helped the poor, and the poor prayed for the rich'), and the 'crisis' over the last witnesses is the project's inference, not anything the sources state."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator answers the present-day question only vaguely ('Many churches today trace part of their story...') and never says plainly that no church continues the tradition exactly, and Chloe's part drifts to what belonging meant."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names Ignatius, Hermas and Rome's letter as particular voices, hedges whether every household followed Ignatius on marriage, and shows the open dispute over bishop versus elders."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and concrete, with the world's own images: the table, the vine on the elm, widows at the gate."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It hedges marriage practice well, but it states the Hermas practice and the general prison solidarity flatly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Chloe speaks as a member, from inside the community's practices and arguments."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Chloe's part is long and wanders across several topics the visitor did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It explains 'eucharistia' when first used and stays plain throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Chloe stays within her years, and the present-day matter is left to the Facilitator."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names real texts and images, but it lists them more than it gives the tradition's own reasoning, and it does not tie them to the question of continuity."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "the elm bears no fruit, but without it the vine lies on the ground and rots",
+   "source_words": "unless the vine be trained upon the elm, it cannot bear much fruit when extended at length upon the ground; and the fruit which it does bear is rotten",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "anf02 Hermas, Similitude 2 (lines 2930-3021)"
+  },
+  {
+   "answer_words": "So the rich helped the poor, and the poor prayed for the rich, and neither stood alone.",
+   "source_words": "This similitude ... is for the servants of God—for the poor man and for the rich.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Similitude 2 gives this as teaching; pahc.witness.marriage-and-wealth not_for: 'a claim that Hermas's rich-and-poor image describes lived practice rather than teaching'"
+  },
+  {
+   "answer_words": "When one of us was held in prison, widows and orphans waited at the gates, and visitors came from distant cities at their own communities' expense.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.mutual-aid-prisoner: the source is Lucian's hostile satire about Peregrinus, a man Lucian treats as a fraud, and the record is Inferential-Thin; the Lucian passage is not in this pack, and the reply presents the scene as a general practice"
+  },
+  {
+   "answer_words": "That is why losing the last direct witnesses felt like a crisis to us, and why we hurried to pass things on.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.apostolic-testimony-inheritance FORMATION IMPACT is the project's own inference; neither 1 Clement 42/44 nor Trallians 2 speaks of a felt crisis or a hurry"
+  },
+  {
+   "answer_words": "We disagreed, letter after letter, over whether one bishop or a council of elders should lead us.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Magnesians 6 and 1 Clement 44 show two different patterns, but neither letter argues against the other, so 'letter after letter' overstates an explicit debate"
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator never says plainly whether [question wording withheld]'s exact tradition"
+  }
+ ]
+}

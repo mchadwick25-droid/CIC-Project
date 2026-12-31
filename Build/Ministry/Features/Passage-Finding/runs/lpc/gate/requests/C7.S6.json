@@ -1,0 +1,34 @@
+{
+ "item_id": "C7.S6",
+ "reader": "R1",
+ "work": {
+  "title": "Reply to Faustus the Manichaean (Contra Faustum)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "The relation of Christ to prophecy, continued.",
+ "text_before": "so much because they were good, as because they suited the people. Still, in all these things the future was foretold and prefigured, although the people did not understand the meaning of their own observances. After the manifest appearance of the things thus signified, we are not required to observe the types; but we read them to see their meaning. So, again, it is foretold in the prophets, \"I will take away their stony heart, and will give them a heart of flesh,\"—that is, a sensible heart, instead of an insensible one. To this the apostle alludes in the words: \"Not in tables of stone, but in the fleshy tables of the heart.\" The fleshy tables of the heart are the same as the heart of flesh. Since, then, the removal of these observances is foretold, the law and the prophets could not have been fulfilled but by this removal.",
+ "passage": "Now, however, the prediction is accomplished, and the fulfillment of the law and the prophets is found in what at first sight seems the very opposite. 5. We are not afraid to meet your scoff at the Sabbath, when you call it the fetters of Saturn. It is a silly and unmeaning expression, which occurred to you only because you are in the habit of worshipping the sun on what you call Sunday. What you call Sunday we call the Lord’s day, and on it we do not worship the sun, but the Lord’s resurrection. And in the same way, the fathers observed the rest of the Sabbath, not because they worshipped Saturn, but because it was incumbent at that time, for it was a shadow of things to come, as the apostle testifies. The Gentiles, of whom the apostle says that they \"worshipped and served the creature rather than the Creator,\" gave the names of their gods to the days of the week. And so far you do the same, except that you worship only the two brightest luminaries, and not the rest of the stars, as the Gentiles did. Besides, the Gentiles gave the names of their gods to the months. In honor of Romulus, whom they believed to be the son of Mars, they dedicated the first month to Mars, and called it March. The next month, April, is named not from any god, but from the word for opening, because the buds generally open in this month. The third month is called May, in honor of Maia the mother of Mercury. The fourth is called June, from Juno. The rest to December used to be named according to their number. The fifth and sixth, however, got the names of July and August from men to whom divine honors were decreed; while the others, from September to December, continued to be named from their number. January, again, is named from Janus, and February from the rites of the Luperci called Februæ. Must we say that you worship the god Mars in the month of March?",
+ "text_after": "But that is the month in which you hold the feast you call Bema with great pomp. But if you think it allowable to observe the month of March without thinking of Mars, why do you try to bring in the name of Saturn in connection with the rest of the seventh day enjoined in Scripture, merely because the Gentiles call the day Saturday? The Scripture name for the day is Sabbath, which means rest. Your scoff is as unreasonable as it is profane. 6. As regards animal sacrifices, every Christian knows that they were enjoined as suitable to a perverse people, and not because God had any pleasure in them. Still, even in these sacrifices there were types of what we enjoy; for we cannot obtain purification or the propitiation of God without blood. The fulfillment of these types is in Christ, by whose blood we are purified and",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, writing in his own voice.",
+   "to_whom": "The Manichaean Faustus and his followers, addressed as \"you\".",
+   "occasion": "A reply to Faustus, who scoffed at the Sabbath as the fetters of Saturn.",
+   "answers": "How Christians view Sunday and the Sabbath."
+  },
+  "claim": "The passage shows that Christians keep the Lord's day to honor the Lord's resurrection, and that the fathers' Sabbath rest was a shadow of things to come."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

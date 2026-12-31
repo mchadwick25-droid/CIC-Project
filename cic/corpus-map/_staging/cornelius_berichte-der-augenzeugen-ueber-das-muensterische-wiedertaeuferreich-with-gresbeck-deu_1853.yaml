@@ -1,0 +1,23 @@
+source_file: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853.txt
+assignments:
+- row_id: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853--heinrich-gresbeck-bericht-von-der-wiedertaufe-in-munster
+  work: Heinrich Gresbeck, Bericht von der Wiedertaufe in Münster
+  author: cornelius
+  locus: file lines 5112-15302
+  atlas_ids:
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: An eyewitness's account from inside Münster under John of Leiden, by a joiner who escaped in 1535,
+    in Low German. Primary voice, OCR fair. Held for S-76.
+  language: deu
+- row_id: cornelius_berichte-der-augenzeugen-ueber-das-muensterische-wiedertaeuferreich-with-gresbeck-deu_1853--documents-and-confessions-of-the-munster-anabaptists-1534
+  work: Documents and confessions of the Münster Anabaptists (1534-1535)
+  author: cornelius
+  locus: from file line 15312
+  atlas_ids:
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: Letters and the confessions of captured Anabaptists. Primary records. Held for S-76.
+  language: deu

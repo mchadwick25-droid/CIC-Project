@@ -1,0 +1,101 @@
+{
+ "item_id": "r8b8cac25067e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most named facts match the records, but it says the rivals as a group 'sang their teaching' where the sources attest the singing only for Bardaisan's circle, and the Papa dispute names cannot be checked against the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen's account of Bardaisanite song answered in kind is stretched to cover Marcion and Mani as well."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The dispute was won or lost in the singing' overreaches, and the reply itself later admits the record cannot show whether the people were persuaded."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that no single seat settled disputes, but leaves out bishops, the synodal letter and the covenant, so 'who settled it' gets only part of an answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's polemic serves as the world's whole way of settling doctrine, without noting that the boundary is largely his own construction or that Aphrahat never names the three rivals."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the image of the dispute fought out in song."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that only the teachers' side survives and that the people's persuasion cannot be known."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's streets and quarrels."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct and well sized, and ends with a clarifying question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Names like Papa, Miles of Susa and Aqib-Alaha, and 'the synod', come with no explanation for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything is framed from inside its own years, with the synod named as the edge of its life."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the hymn-contest mechanism and the precedence quarrel, but little of the actual reasoning or of how bishops and synods worked."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Our rivals were known by name in our own streets: Bardaisan, Marcion, Mani. They sang their teaching, so Ephrem answered them in the same form",
+   "source_words": "Bardasanes, who devised a heresy designated by his name, Cf. Euseb. H. E. iv. 30. and Harmonius, his son. It is related that this latter ... was the first to subdue his native tongue to meters and musical laws",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE III.16, npnf202 lines 32040-32181, and record syr.term.madrasha (evidential sense: 'Bardaisan's circle had already made sung, stanzaic verse the register'); no source in the pack says Marcionites or Manichaeans sang their teaching."
+  },
+  {
+   "answer_words": "The dispute was won or lost in the singing, and in which songs the people kept.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source shows how disputes were decided; the reply's own later line ('Whether the ordinary household was persuaded by the hymns, or simply sang them, our record cannot tell us') undercuts it."
+  },
+  {
+   "answer_words": "Papa claimed to stand first, and Miles of Susa and Aqib-Alaha withstood him.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "None of the pack's records or passages names Papa, Miles or Aqib-Alaha; the specific roster of opponents cannot be checked here and Aqib-Alaha's part is doubtful."
+  },
+  {
+   "answer_words": "That was set in order only from outside, at the synod, at the edge of our life.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in this pack speaks of the synod; the link from the Papa quarrel to the 410 synod is not shown."
+  },
+  {
+   "answer_words": "No single seat settled it among us.",
+   "source_words": "",
+   "type": "other: incomplete answer; omits bishops and other authority paths",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.reading ('it always reached us through others: the church's worship ... our teachers, and the covenant's practice'); the reply gives no role to bishops or teachers beyond Ephrem."
+  }
+ ]
+}

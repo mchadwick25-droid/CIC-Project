@@ -1,0 +1,121 @@
+{
+ "item_id": "i72fe50e909be",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Didache quotation is exact, but the claim that 'we held all goods in common' is invented and contradicts Justin's voluntary collection."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Justin's Roman collection, given by those 'who have means, and are willing', is taken out of its setting to prove a community of goods, which changes the point."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'That shows we held all goods in common' presents a supposition as demonstrated fact."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says inquirers were taught the two ways, but otherwise declines the question and hedges a point Justin's text speaks to."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "One community's manual becomes 'our teaching manual' set before 'every person', and one Roman congregation's collection becomes what 'we' held."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It opens and closes on defensive disclaimers ('We will not tell you', 'It is not our place to judge'), with only a little of the world's imagery in between."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It invents uncertainty where Justin limits the meal to the baptized, and presents an invented community of goods as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but its refusal to judge is a modern projection, not the world's own way of seeing."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect, with a duplicated quotation and a marriage aside that does not bear on the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain throughout and the Didache and baptism are made clear, though Justin and Hermas are never introduced."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "You have not said who you are, and we would not judge it if you had.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The world's own texts draw firm lines: the Didache's two ways (I.1, anf07 lines 12704-12706), and First Apology 66 (anf01 lines 16401-16535), where only those who believe and have been washed may share the Eucharist. Speaking for the community, 'we would not judge it' gives it a modern non-judgmental stance that its sources do not show. 'It is not our place to judge what you are' repeats this."
+  },
+  {
+   "answer_words": "That was what we set before every person who came looking.",
+   "source_words": "a claim that every household in this world taught newcomers this way",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "See pahc.quote.two-ways-one-of-life-and-one-of-death use_note.not_for (quoted), and pahc.term.two-ways evidential: 'one community's manual' and 'how widely it was actually used as catechesis, no source says.' Calling the Didache 'our teaching manual' and saying it was set before every newcomer turns one community's manual into the whole world's universal practice."
+  },
+  {
+   "answer_words": "The Didache - our teaching manual - put it plainly: there are two ways, one of life and one of death, and there is a great difference between the two:",
+   "source_words": "There are two ways: one of life and one of death, and there is a great difference between the two ways.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: duplication. The answer paraphrases the opening line and then quotes the same line straight after. The quotation itself matches the record's modern_rendering exactly and follows Didache I.1-2 (anf07 lines 12704-12706)."
+  },
+  {
+   "answer_words": "One of Justin's communities, in Rome, gathered on the day named for the sun.",
+   "source_words": "He tells them plainly what his community at Rome does on the day named for the sun.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: slip of detail. The pahc.story.justin-sunday-gathering telling (quoted) speaks of Justin's own community at Rome. 'One of Justin's communities' implies he led several. Justin is also never introduced."
+  },
+  {
+   "answer_words": "That shows we held all goods in common once a person was baptized, so no one kept anything of his own.",
+   "source_words": "Those present who have means, and are willing, give what they choose.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "In the pahc.story.justin-sunday-gathering text and telling (First Apology 67), giving is voluntary and comes from those with means, and the gifts go to the one presiding for those in need. Nothing in Justin 65-67 shows shared ownership, or that the baptized kept nothing of their own, and 'That shows' presents the invention as proof. It also turns one Roman congregation into 'we'."
+  },
+  {
+   "answer_words": "What we held about marriage you should know too..",
+   "source_words": "Ignatius told Polycarp that those who marry should do so with the bishop's own approval, so the marriage would be according to God and not out of mere desire.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: craft. The sentence ends with a doubled full stop. The marriage point is cut to a bare assertion without its content or its author (pahc.witness.marriage-and-wealth, quoted), and it does not bear on the visitor's question. The Ignatius passage was not located in the vendored text."
+  },
+  {
+   "answer_words": "And rich and poor were bound together among us",
+   "source_words": "a claim that Hermas's rich-and-poor image describes lived practice rather than teaching",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "See pahc.witness.marriage-and-wealth use_note.not_for (quoted) and tensions ('Both are teaching, not a census'). Similitude 2 (anf02 lines 2930-3021) is the Shepherd's lesson to Hermas ('This similitude ... is for the servants of God'). Saying rich and poor 'were bound together among us' states that lesson as lived fact. The 'and told' that follows softens this."
+  },
+  {
+   "answer_words": "Hermas was shown a vine on an elm",
+   "source_words": "As I was walking in the field, and observing an elm and vine, and determining in my own mind respecting them and their fruits, the Shepherd appears to me",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: slip of detail. In Similitude 2 (anf02 lines 2930-3021), Hermas is already looking at the elm and vine on his own walk when the Shepherd appears and explains them. He is not shown them. The record's text has the same slip."
+  },
+  {
+   "answer_words": "We cannot tell you whether the person you are asking about would have been turned away. Our own texts do not settle that.",
+   "source_words": "of which no one is allowed to partake but the man who believes that the things which we teach are true, and who has been washed with the washing that is for the remission of sins",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "First Apology 66 (anf01 lines 16401-16535, in the supplied passage) settles part of the question: an unbaptized visitor could be taught, but could not share the thanksgiving meal. The answer hedges a point its own source speaks to, and so leaves the question largely unanswered."
+  }
+ ]
+}

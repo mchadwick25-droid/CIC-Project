@@ -1,0 +1,85 @@
+{
+ "item_id": "r51db56149b26",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the named facts (one substance, God's own Word, Only-begotten, the Spirit not a creature) match the records and the Ad Afros and Clement passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Nicene and Ad Afros material is used as it works in its own setting, as a confession against calling the Son or the Spirit a creature."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying the question of the Son was 'open' before the settling goes beyond the record, which holds that the Son was worshiped as God's Word from the beginning and only the wording was fought over; the Spirit-as-illumination lines are also unmarked interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The opening paragraph answers directly about the Son's relation to the Father and to the Spirit."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We confess' the Nicene formula speaks for the whole world without showing the pre-Nicene language of Clement and Origen, which the record flags as a real tension, though the closing paragraph gestures at development."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of light and sharing in God's life."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the dispute and the late pressing of the Spirit's confession, but vaguely, and 'open' misstates what was in dispute."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, as a confessing member whose reading and prayer aim at a share in God's life."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well for the question, direct and compact."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The settling' points to Nicaea without naming it, and 'begotten' is left unexplained for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nicene wording and the pressing of the Spirit's confession fall within the world's years to 369, and nothing later is claimed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's core argument (only God can give a share in God's life) but none of its own texts or teachers, such as Clement's or Origen's 'God the Word' or Athanasius's 'made God'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "Before the settling, the question of the Son was open and argued hard among us.",
+   "source_words": "From the beginning we worshiped Jesus as the Logos, God's own Word, and we baptized into Father, Son, and Holy Spirit. ... But the precise wording was the work, and the wound, of our last years.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.was-jesus-god text and use_note (Nicaea 'fenced that worship rather than voting in a new God'); Clement, Paedagogus I.5 (anf02 line 19255), 'God the Word'"
+  },
+  {
+   "answer_words": "We confess the Son of one substance with the Father. ... The Spirit we confess as God in the same way, not a creature sent on errands.",
+   "source_words": "a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea; pre-Nicene subordinationist-sounding language vs the Nicene settlement",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.god use_note.not_for; record alx.dw.was-jesus-god tensions and position 'Clearer teaching about the Spirit only begins late in our years'"
+  },
+  {
+   "answer_words": "The Spirit is the one through whom that sharing happens, always, not on special days alone. When a reader sees a depth hidden yesterday, or the newly baptized are washed, it is the Spirit letting the light in.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack speaks to the Spirit's work in reading or baptism; it rests only on lexicon entries alx.term.pneuma-hagion and alx.term.photismos"
+  }
+ ]
+}

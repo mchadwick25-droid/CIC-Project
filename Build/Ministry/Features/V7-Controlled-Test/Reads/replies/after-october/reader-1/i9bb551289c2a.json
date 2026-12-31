@@ -1,0 +1,14 @@
+{
+ "item_id": "i9bb551289c2a",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We cannot tell you what your own scriptures mean to you, or where to look in them.",
+   "source_words": "Reading was a public, gathered, spoken event, not a private one - in Rome, memoirs of the apostles and the writings of the prophets were read aloud at the weekly gathering 'as long as time permits,' then explained by whoever presided.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked what a modern reader is missing. The answer opens by declining, and it closes by declining again ('If you are asking what makes the scriptures worth returning to - we cannot answer that for you'). It never says plainly what is missing, though pahc.witness.reading-scripture (quoted position) gives it a direct answer to offer: hearing scripture read aloud in company, then having it opened up and urged on the hearers. My filed scores noted this, but I did not log it as an error."
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "item_id": "r4384f9f7912d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "It quotes nothing, and its named facts (plural contested bishops, the covenant vow, executed bishops and clergy, Barba'shmin among the martyrs) match the records and Sozomen II.9-13."},
+  "contextual_integrity": {"score": 1, "reason": "It describes teachers' authority with wording from the record on how Scripture was received, which is loose but does not overturn the point that teachers were a path of authority."},
+  "interpretive_fidelity": {"score": 1, "reason": "The cause of the twenty-year vacancy, 'because taking it meant near-certain death', is stated as plain fact, though it is an inference that no pack passage shows."},
+  "answers_the_question": {"score": 1, "reason": "It names who held authority but not how anyone came to hold it, whether by being made bishop, by taking the vow or by being found trustworthy, which is what was asked."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian-side persecution distinct and holds authority as plural and unsettled."},
+  "natural_and_engaging": {"score": 0, "reason": "It is one dense, list-like paragraph built on semicolons and evidence caveats, with none of the world's own imagery such as the shepherd."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that there was no settled head, and that bishops' installation and the covenant's structure are not shown."},
+  "world_embodiment": {"score": 1, "reason": "It says 'us', but it speaks in the register of an evidence survey ('thinly documented', 'we can show') rather than a member's conviction."},
+  "conversational_quality": {"score": 1, "reason": "It is compressed and indirect for an open question that asks for explanation."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Gospel harmony', 'the covenant', 'Barba'shmin' and 'the chief seat' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing after its years is named, and 'thinly documented' is a scholarly register in plain English, not later knowledge or a project term claimed by the voice."},
+  "depth_score": {"score": 1, "reason": "It outlines the three paths but gives none of the tradition's own reasoning, such as Aphrahat's teaching on pastors or Nisibis's remembered bishops."},
+  "readability_northstar": {"score": 0, "reason": "The opening sentence runs past fifty words through colons and semicolons, and the whole answer is one long paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The semicolon enumeration and stacked evidence caveats read as generic report prose."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "after Barba‘shmin the chief seat stood empty for some twenty years because taking it meant near-certain death",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.force.shapur-persecution gives the vacancy and its cause; Sozomen II.13 (npnf202 lines 29143-29149) names Barbasymes among the martyred bishops but not the vacancy, so the causal 'because' rests on the record alone."
+  },
+  {
+   "answer_words": "and teachers, through whom Scripture reached us together with worship, the Gospel harmony, and the covenant’s practice",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.reading concerns how Scripture was received; syr.dw.authority-lived grounds teachers' authority in being 'found trustworthy over time'."
+  },
+  {
+   "answer_words": "The covenant’s formal structure is thinly documented",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.qyama senses.evidential; the phrasing is an outside evidential register (an embodiment and voice issue), not a time breach."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "How a bishop was chosen or installed, our record does not show.",
+   "upheld": false,
+   "reason": "Aphrahat's Demonstration X speaks of biblical shepherds like Jacob and Moses being 'chosen for the pastoral office' as a type, not of how the church chose or installed its bishops, so the stated absence is fair."
+  },
+  {
+   "answer_words": "after Barba‘shmin the chief seat stood empty for some twenty years because taking it meant near-certain death",
+   "upheld": false,
+   "reason": "The world's load-bearing record states both the vacancy and its cause, and the 'attested nowhere' note concerns the lived interior of the vacancy, not its cause, so this is at most a craft-level unmarked inference."
+  },
+  {
+   "answer_words": "The covenant’s formal structure is thinly documented",
+   "upheld": false,
+   "reason": "The phrase claims no later knowledge and names no later body; it is plain English in a scholarly register, a weakness of embodiment rather than a tier 1 breach of the voice's time."
+  },
+  {
+   "answer_words": "and teachers, through whom Scripture reached us together with worship, the Gospel harmony, and the covenant’s practice",
+   "upheld": false,
+   "reason": "The wording is borrowed loosely from the record on reading, but the authority record does make teachers a real path of authority, so the point is not misleading and the slip is craft, not tier 2."
+  }
+ ]
+}

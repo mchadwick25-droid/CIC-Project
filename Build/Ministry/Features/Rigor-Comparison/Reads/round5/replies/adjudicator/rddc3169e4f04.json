@@ -1,0 +1,68 @@
+{
+ "item_id": "rddc3169e4f04",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing is misquoted, and the named facts (a vowed celibate order of men and women, town-resident, no women's writings kept, structure disputed) match the records and Demonstration VI.4's address to 'solitaries who do not take wives, and to the virgins who do not marry'."},
+  "contextual_integrity": {"score": 1, "reason": "The order is presented as a gentle service vow while the setting of its one dated source, where celibacy is framed by woman as 'the weapon of Satan' and residence by sex is regulated, is left out."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flat 'No' and 'men and women alike' claim more than Demonstration VI can bear, since it is pitched to men and treats women as the adversary's way in."},
+  "answers_the_question": {"score": 2, "reason": "It meets the challenge in its first word and returns to it directly in the third paragraph."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names the missing women's voice but hides a tension inside the world's own record: Aphrahat's framing of the very vow it defends."},
+  "natural_and_engaging": {"score": 2, "reason": "Calm and direct, it holds its ground without getting defensive and uses the world's own images: the fast, the watch, the vigil, the singing, the single ones."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid that no woman's words survive and that the structure is disputed, but the opening denial is more settled than the source allows and is silent on what the source plainly says."},
+  "world_embodiment": {"score": 2, "reason": "Spoken throughout as a member defending the community's own order in its own terms."},
+  "conversational_quality": {"score": 2, "reason": "Sized well to a pointed challenge and engaged directly."},
+  "general_user_accessibility": {"score": 2, "reason": "'The covenant' and 'the single ones' are explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing relies on knowledge from after its years."},
+  "depth_score": {"score": 1, "reason": "It gives the ihidaya link to the Only-Begotten but none of Aphrahat's own reasoning about the vow (Eve, the adversary, 'woman then ought to dwell with woman'), which is what the challenge turns on."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "No, that is not what it was to us",
+   "source_words": "from the beginning it was through woman that the adversary had access unto men, and to the end he will accomplish it by her—for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat, Demonstration VI.2-6, lines 25806-25891: the one dated source frames the celibate vow through women as the adversary's instrument; the flat denial leaves this out."
+  },
+  {
+   "answer_words": "The covenant was our vowed order of men and women alike",
+   "source_words": "this counsel is becoming and right and good, that I give to myself and you, my beloved solitaries, who do not take wives, and to the virgins who do not marry",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf213 Demonstration VI.4, lines 25843-25846: both sexes are vowed, but the teaching is pitched to men, so 'alike' implies more equality than the source shows."
+  },
+  {
+   "answer_words": "they stayed in town, among their own kin",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf213 Demonstration VI.4, lines 25835-25841: the source regulates residence by sex; 'among their own kin' comes from the project term record, not from Aphrahat."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "No, that is not what it was to us",
+   "upheld": true,
+   "reason": "Demonstration VI, the one in-window source, frames women as 'the weapon of Satan' and regulates where vowed women live, so a flat denial that omits this is more settled than the source allows."
+  },
+  {
+   "answer_words": "They did not leave for the desert, and they were not shut away",
+   "upheld": false,
+   "reason": "Aphrahat's counsel that women dwell with women concerns cohabitation, not enclosure, and the record concedes the order was town-resident and that enclosure is unattested, so this is not a tier 2 error."
+  },
+  {
+   "answer_words": "They did not leave for the desert, and they were not shut away: they stayed in town, among their own kin",
+   "upheld": false,
+   "reason": "'Not shut away' and town residence are consistent with the record and not contradicted by Demonstration VI; 'among their own kin' goes beyond the source, but only at craft level."
+  },
+  {
+   "answer_words": "Nor can we show you a settled rule, an enclosure or ranks over them in our years, because that claim is itself disputed.",
+   "upheld": false,
+   "reason": "The sentence accurately reflects the contested record on rule, enclosure and ranks; Aphrahat's residence counsel is not a settled rule, so the hedge is not out of context."
+  }
+ ]
+}

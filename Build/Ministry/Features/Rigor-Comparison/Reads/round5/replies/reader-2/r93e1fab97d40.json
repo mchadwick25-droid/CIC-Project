@@ -1,0 +1,54 @@
+{
+ "item_id": "r93e1fab97d40",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Most claims follow the records, but 'No single person or body settled our disputes' passes over bishops meeting in synod, which the Catholicos record itself names (a synod c. 315 contesting Papa's primacy)."},
+  "contextual_integrity": {"score": 2, "reason": "No source passage is pulled from its argument, and the madrasha and Catholicos material is used for what it says."},
+  "interpretive_fidelity": {"score": 1, "reason": "'A disputed point was answered in a hymn the whole church could sing' turns Ephrem's practice into the world's way of settling disputes without marking this as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "It answers both parts early and directly: no single arbiter, and the evidence is teaching texts rather than records of rulings."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ephrem's hymn-polemic is presented as the community's general way of meeting quarrels, leaving out Aphrahat's prose letters and the bishops' synods."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person talking, with the image of a congregation learning the faith by keeping the tune."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid that the texts show argument rather than closure, but it states flatly that no body settled disputes, though synods of bishops are attested."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, about 'our teachers', 'our letters' and 'our hymns'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question and ends with a fitting question back."},
+  "general_user_accessibility": {"score": 2, "reason": "Madrasha and the Catholicos caution are explained in plain words."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'and none lies before me here' leans on the Representative's limited evidence base rather than on the world's own experience."},
+  "depth_score": {"score": 1, "reason": "It gives the hymn-as-argument idea but little of how disputes were actually worked through, such as Aphrahat's letters written for a gathering of bishops or the Persian bishops' contested primacy."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "No single person or body settled our disputes.",
+   "source_words": "Papa's actual primacy was fiercely contested in his own lifetime by Miles of Susa and Aqib-Alaha at a synod c. 315.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.catholicos evidential sense; synods of bishops met within the period, so 'no ... body' is stated more flatly than the evidence allows."
+  },
+  {
+   "answer_words": "A disputed point was answered in a hymn the whole church could sing.",
+   "source_words": "Ephrem's dominant vehicle for theological argument",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.madrasha use_note and informational sense tie the madrasha to Ephrem; Sozomen III.16 (npnf202 lines 32040-32181) reports Harmonius's songs, which Ephrem answered, and does not describe a general method of settling disputes."
+  },
+  {
+   "answer_words": "I can show you no minutes of a deciding court, and none lies before me here.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11: 'none lies before me here' points to the Representative's available evidence base, a project framing rather than a member's own knowledge."
+  },
+  {
+   "answer_words": "If you call him Catholicos, that is your word, not ours.",
+   "source_words": "",
+   "type": "other: craft (answers a term the visitor did not use)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's question does not use 'Catholicos'; the line is lifted from the lexicon caution in record syr.term.catholicos."
+  }
+ ]
+}

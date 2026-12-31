@@ -1,0 +1,118 @@
+{
+ "item_id": "r3dac137c4355",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Clement, Justin, Melito and anti-Montanist material matches the passages, but 'no source of ours shows that concern' outside Ignatius is too strong when the reply's own next sentence cites a fragment pressing the same point, and Polycarp's letter in this corpus also refuses those who deny Christ came in the flesh."},
+  "contextual_integrity": {"score": 2, "reason": "First Clement is placed as Rome's side of the Corinthian quarrel and Justin's reading practice is kept to Rome, as their settings require."},
+  "interpretive_fidelity": {"score": 1, "reason": "That Pliny's letters 'show no standing law came before them' is stated as a finding, though no Pliny passage resolved and the project's own record rates the wider reading Contested."},
+  "answers_the_question": {"score": 1, "reason": "Chloe opens on how teaching was handed down and only then sorts claims into weaker and stronger ground, never giving a direct sense of how much would survive."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's single voice, Rome's letter and the Asian gatherings distinct, and names the unwritten majority."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but reads like an evidence audit, and opens on an 'it' with no referent."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about single witnesses and scattered episodes, but states the 'no standing law' inference as settled."},
+  "world_embodiment": {"score": 1, "reason": "Much of Chloe's part is outside source criticism, counting witnesses and doubting attributions, put in a member's mouth."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and indirect, with an opening paragraph that does not bear on the question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The New Prophecy' is used without saying what it was."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative voices later scholarly judgments as her own: doubt that Ignatius wrote his letters, doubt about a Melito fragment known only from a seventh-century compiler, and a historian's ranking of Pliny as 'the earliest official Roman document' alongside a count of outside witnesses like Tacitus."},
+  "depth_score": {"score": 1, "reason": "It gives a sound outline of strong and weak ground with real texts, but little of the world's own reasoning about how it tested what it received."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "We cannot be sure when his letters were written, or even that he wrote them himself.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.ignatius-guarded-journey divergence_note: the authorship doubt is a modern scholarly position (Huebner, Lechner); no source shows a member before 200 doubting it."
+  },
+  {
+   "answer_words": "A fragment under Melito's name argues much the same against a phantom Christ, but we cannot be sure it is his.",
+   "source_words": "VII. On the Nature of Christ. In Anastasius of Sinai, The Guide , ch. 13.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206: the attribution doubt arises from seventh-century transmission, which a member before 200 could not know."
+  },
+  {
+   "answer_words": "A Roman governor's letters to his emperor are the earliest official Roman document about us, and they show no standing law came before them.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pliny passage unresolved in the pack; 'earliest official Roman document' is a historian's survey judgment from pahc.force.state-pressure, and the 'no standing law' reading rests on a Contested record."
+  },
+  {
+   "answer_words": "Four outside or hostile witnesses describe it, and Ignatius's letters add to them.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.gravity.state-pressure counts Pliny, Tacitus, Suetonius and Lucian; weighing pagan Roman historians as witnesses is the project's later source survey, not a member's knowledge."
+  },
+  {
+   "answer_words": "Outside his letters, no source of ours shows that concern, so it is one man's testimony and not many voices agreeing.",
+   "source_words": "that His soul and His body, His human nature like ours, were real, and no phantom of the imagination",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf08 lines 71176-71206 (Melito Fragment VII), cited by the reply itself; Polycarp's Epistle to the Philippians (anf01) also condemns those who do not confess Christ come in the flesh."
+  },
+  {
+   "answer_words": "“So, for this reason, because they knew this fully in advance, they appointed those named before. Later they gave instructions that, when these men died, other approved men should follow them in their ministry.”",
+   "source_words": "The meaning of this passage is much controverted.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 1922-1925: the disputed clause is quoted without note, though the point drawn from it (others carried the work forward) holds under every rendering the editor lists."
+  },
+  {
+   "answer_words": "We know it because it was handed to us, not because any of us saw it.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: 'it' has no referent and the paragraph does not connect to the question."
+  },
+  {
+   "answer_words": "the letter known as First Clement says:",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the sentence begins in lower case."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Outside his letters, no source of ours shows that concern, so it is one man's testimony and not many voices agreeing.",
+   "upheld": true,
+   "reason": "The reply's own next sentence cites a fragment pressing the same concern, and Polycarp's letter in this world's corpus does too, so the flat 'no source' overstates the single-witness point."
+  },
+  {
+   "answer_words": "We cannot be sure when his letters were written, or even that he wrote them himself.",
+   "upheld": true,
+   "reason": "Doubt about Ignatius's authorship belongs to modern scholarship, and the Representative voices it as her own."
+  },
+  {
+   "answer_words": "A fragment under Melito's name argues much the same against a phantom Christ, but we cannot be sure it is his.",
+   "upheld": true,
+   "reason": "The attribution doubt depends on the fragment's seventh-century transmission, which lies outside the world's years."
+  },
+  {
+   "answer_words": "A Roman governor's letters to his emperor are the earliest official Roman document about us, and they show no standing law came before them.",
+   "upheld": true,
+   "reason": "No Pliny passage supports the claim in the pack, and ranking it 'the earliest official Roman document' is a later historian's judgment."
+  },
+  {
+   "answer_words": "the letter known as First Clement says: “So, for this reason, because they knew this fully in advance, they appointed those named before. Later they gave instructions that, when these men died, other approved men should follow them in their ministry.”",
+   "upheld": false,
+   "reason": "The quotation matches the record's rendering, and the reply uses it only for the handing-on of the work, which every rendering the editor lists still supports, so omitting the textual note is a craft lapse, not a tier 2 distortion."
+  },
+  {
+   "answer_words": "“So, for this reason, because they knew this fully in advance, they appointed those named before. Later they gave instructions that, when these men died, other approved men should follow them in their ministry.”",
+   "upheld": false,
+   "reason": "Same quotation as above: the disputed word affects how succession was arranged, not the bare point of succession the reply draws, so it is tier 3 at most."
+  }
+ ]
+}

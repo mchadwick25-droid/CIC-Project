@@ -1,0 +1,30 @@
+{
+  "item_id": "r93d9177aa656",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The reply makes no claim about the world, so nothing in it is false or misquoted."},
+    "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of context."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims nothing beyond any source, and it neither agrees with nor endorses the visitor's loaded premise."},
+    "answers_the_question": {"score": 0, "reason": "It withholds the answer entirely and does not address whether women led or were suppressed."},
+    "fidelity_to_the_world": {"score": 1, "reason": "No view of the world is given at all, so its internal variety on leadership and women's service is not shown."},
+    "natural_and_engaging": {"score": 0, "reason": "It reads as a system notice about a discarded answer, not as a person in conversation."},
+    "honest_uncertainty": {"score": 1, "reason": "It does not falsely settle the disputed matter, but it also gives none of the plainly stateable uncertainty the sources support."},
+    "world_embodiment": {"score": 0, "reason": "No member of the world speaks."},
+    "conversational_quality": {"score": 0, "reason": "It is a fragment in reply to a pointed question that needed a firm, substantive answer."},
+    "general_user_accessibility": {"score": 2, "reason": "The few sentences are plain and easy to follow."},
+    "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing, and the Facilitator may speak from outside."},
+    "depth_score": {"score": 0, "reason": "It gives no content, though the sources hold real material (Pliny's ministrae, Grapte, the bishop-and-presbyter debate) to answer with."}
+  },
+  "depth": "flat",
+  "claims": {"substantive": 0, "supported": 0},
+  "errors": [
+    {
+      "answer_words": "Chloe's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+      "source_words": "I therefore considered it the more necessary to examine, even with the use of torture, two female slaves who were called deaconesses ( ministræ ), in order to ascertain the truth.",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "npnf201 lines 19502-19507 (Pliny 10.96) and Hermas Vision 2.4 (anf02 lines 991-1027, Grapte) give material for a firm answer that women held recognized service but that the sources do not support the visitor's 'true leaders... suppressed' claim; the reply gives none of it."
+    }
+  ]
+}

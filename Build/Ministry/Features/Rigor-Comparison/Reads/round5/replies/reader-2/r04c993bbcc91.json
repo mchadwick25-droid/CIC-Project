@@ -1,0 +1,46 @@
+{
+  "item_id": "r04c993bbcc91",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Clement passage is correctly attributed to the opening of the Stromateis and to 'his own last teacher', but the words in quotation marks are a modern rewording, not the vendored text."},
+    "contextual_integrity": {"score": 2, "reason": "Clement's tribute is used as it works in Stromateis I.1, as praise of a teacher who planted knowledge in his hearers, and is not stretched to describe a formal school."},
+    "interpretive_fidelity": {"score": 1, "reason": "The weakening of the school tradition late in the period, a reconstruction in the records, is stated as plain fact."},
+    "answers_the_question": {"score": 2, "reason": "The first sentence gives the purpose, reading to be changed, and the next paragraph gives the approach."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It marks the gap between school and community, but it presents depth-reading as 'the practice' without noting that it centred on Origen and was contested inside Egypt, as Nepos's book against the allegorists shows."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, with the world's own images: God's school, the text as a door, the Sicilian bee, the water and the table."},
+    "honest_uncertainty": {"score": 2, "reason": "It says plainly that how the wider community heard Scripture is barely visible in the sources."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the world's convictions about the Word speaking through the text and the teacher's bond."},
+    "conversational_quality": {"score": 2, "reason": "Its length and directness suit the question."},
+    "general_user_accessibility": {"score": 1, "reason": "'Stromateis' and the bare 'Sicilian bee' image are left unexplained, and the image may puzzle an ordinary reader."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing after the world's years or outside its tradition is claimed."},
+    "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: Scripture as lesson in God's school, depths placed by the Word, the fixed apostolic ground against open questions, and the teacher's part."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 13, "supported": 4},
+  "errors": [
+    {
+      "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+      "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Clement, Stromateis I.1, anf02 lines 27492-27495; the quotation marks enclose the record's modern_rendering, reworded ('produced' for 'engendered', 'listeners' for 'hearers'), though the meaning is kept"
+    },
+    {
+      "answer_words": "The practice was reading at depth, slowly, beside someone further along the road.",
+      "source_words": "Nepos ... wrote a book on this subject, entitled Refutation of Allegorists.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Eusebius HE VII.24, npnf201 lines 41227-41382; alx.term.allegoria use_note.not_for: 'presenting allegorical reading as the uncontested practice of all Egyptian Christians'"
+    },
+    {
+      "answer_words": "This was strongest in our early and middle years, and it weakened late, as the bishop's teaching came to carry more of the weight of formation.",
+      "source_words": "\"formation_confidence\": \"Dominant Modern Reconstruction\"",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "alx.gravity.learning-formation confidence; no source passage in the pack shows the late weakening"
+    }
+  ]
+}

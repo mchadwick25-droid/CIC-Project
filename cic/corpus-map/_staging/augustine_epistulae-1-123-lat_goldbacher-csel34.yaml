@@ -1,0 +1,18 @@
+source_file: augustine_epistulae-1-123-lat_goldbacher-csel34.txt
+
+assignments:
+  - row_id: augustine_epistulae-1-123-lat_goldbacher-csel34--augustine-s-epistulae-1-123-goldbacher-s-critical-edition
+    work: "Augustine's Epistulae 1-123 (Goldbacher's critical edition)"
+    author: augustine
+    locus: "whole file, Ep. I-CXXIII"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: tradition
+    confidence: assigned
+    locus_ids: [whole-file]
+    language: lat
+    date: {formation_confidence: unknown, checked: "P1 dates only the whole letter collection (386-429); the npnf101 headings cover 168 of about 270 letters; no repo text dates this volume's range of letters"}
+    note: >
+      Latin critical-text original standing behind the already-vendored
+      NPNF1-01 English translation of Augustine's Letters (Registry rows 10-11).
+      Partially closes Source_Acquisition_Manifest G4.

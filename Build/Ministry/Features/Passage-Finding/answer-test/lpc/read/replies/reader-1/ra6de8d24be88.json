@@ -1,0 +1,46 @@
+{
+ "item_id": "ra6de8d24be88",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation and the Cyprian material match the sources, but 'He preached it on the feast of Saint Lawrence in the year 412, to about two thousand people' appears in neither the pack nor the text of Psalm 37, Part 3, whose only note on occasion is 'On another day'."},
+  "contextual_integrity": {"score": 2, "reason": "Augustine's censure of lending for gain and Cyprian's teaching on alms are each used as they work in their own texts."},
+  "interpretive_fidelity": {"score": 2, "reason": "It says 'censured', not 'forbidden by law', which stays within the source's 'not deserving of praise, but of censure'."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once, and directly, that lending for gain was censured."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Augustine's preaching and Cyprian's treatise are kept distinct and attributed to each man."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking, with the concrete wheat, wine and oil and the image of water quenching fire."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly says that what lenders charged is unknown, but it invents a precise date, feast and crowd size where the record is silent."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('our bishop at Hippo', 'Money had a different work among us')."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to a short question."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain throughout, and 'lending for gain' is explained within the quotation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'in the year 412' dates the sermon by a reckoning the speaker's own world did not use."},
+  "depth_score": {"score": 1, "reason": "It leaves out the turn in the same sermon, 'our God Himself bids thee be an usurer ... Lend unto God' by giving to the poor, which is the tradition's own reasoning on lending."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "He preached it on the feast of Saint Lawrence in the year 412, to about two thousand people.",
+   "source_words": "On another day.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf108 lines 5052-5103 (Exposition on Psalm XXXVII, Part 3, with endnote 899 'On another day'). Neither the text nor the record lpc.quote.if-thou-hast-lent-thy-money-on-usury-to-man gives a feast, a year or an audience size."
+  },
+  {
+   "answer_words": "in the year 412",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Dating by years from Christ's birth was not how Augustine's Africa reckoned years. The figure is also unsupported by any source in the pack."
+  },
+  {
+   "answer_words": "our bishop at Hippo censured from the pulpit",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The exposition is preached ('my brethren', 'standing in church', npnf108 lines 5073-5086), but nothing in the pack places this sermon at Hippo."
+  }
+ ]
+}

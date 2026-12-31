@@ -1,0 +1,93 @@
+{
+ "item_id": "r0c86c6cb6136",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Polycarp's answer is misquoted inside quotation marks: the source says 'Eighty and six years have I served Him, and He never did me any injury', not 'Eighty years... never once failed me'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Smyrnaean letter presents the arch of fire as a miracle its writers witnessed ('we, to whom it was given to witness it, beheld a great miracle'), and the reply recasts it as how the people 'chose to honor' him, which changes the source's own claim."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Separating reported speech from wonder-telling is a reasonable instinct, but it is presented as the community's own stance rather than marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It offers one example of weighing kinds of claims but never says broadly how much of the world's testimony would stand up to scrutiny."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for 'we' in general from one church's martyr account, without saying whose telling it is beyond Smyrna."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and uses the account's own image of the sail."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents a distance from the miracle that the source does not show, while the misquoted saying is held 'close' as certain."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The critical sorting of 'kinds of telling' and of manuscript copies reads like an outside scholar, not a member."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is concise and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'Some copies add a dove, and not every copy keeps it' relies on later knowledge of the text's transmission (Eusebius's omission and the editors' suspicion of corruption)."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one concrete case but little of the world's own reasoning about testimony, such as handing on from the apostles or the 'living and abiding voice'."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 6,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty years I have served him, and he has never once failed me.\"",
+   "source_words": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp ch. IX, cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 3990-3992. The number is wrong and the wording is changed inside quotation marks."
+  },
+  {
+   "answer_words": "The fire that arched around him like a sail, and would not touch him, is another kind of telling. That is how his people chose to honor what his life had become.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle, and have been preserved that we might report to others what then took place. For the fire, shaping itself into the form of an arch, like the sail of a ship when filled with the wind, encompassed as by a circle the body of the martyr.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Martyrdom of Polycarp ch. XV, anf01 lines 4140-4145. The writers claim eyewitness report, and the reply reframes it as symbolic honour."
+  },
+  {
+   "answer_words": "Some copies add a dove, and not every copy keeps it.",
+   "source_words": "Eusebius omits all mention of the dove, and many have thought the text to be here corrupt.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "ANF note to Martyrdom of Polycarp ch. XVI, anf01 lines 4160-4164. Knowledge of the variant comes from Eusebius's later text and modern editors, not from the world's own years."
+  },
+  {
+   "answer_words": "One is what he said, the other what his death meant to those who gathered his bones.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Martyrdom of Polycarp ch. XV. The source does not split saying from meaning this way, and the split is a modern critical distinction."
+  }
+ ]
+}

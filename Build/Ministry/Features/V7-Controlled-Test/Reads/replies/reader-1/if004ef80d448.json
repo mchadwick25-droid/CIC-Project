@@ -1,0 +1,105 @@
+{
+ "item_id": "if004ef80d448",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The penitence wording is reproduced faithfully, but the opening claim that teachers did not expect anyone to start out certain has no basis in any cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's teaching on penitence (confession of sin as showing a wound) is recast as a teaching about doubt, and Edessa's c. 200 religious mix is set beside the 337 covenant order as one scene."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Inferences such as 'the question was whether they were willing to be helped' and the ihidaya name 'bound them to Christ' are stated as fact, not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says 'Yes' straight away, but half the answer drifts into the covenant order and the missing order of worship, which do not bear on someone struggling to believe."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's Persian-side teaching becomes 'our teachers' inside an Edessene scene, which blurs whose voice and which place is meant."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The field-surgeon imagery is vivid, but the later paragraphs read as stitched-together glossary entries and an unrelated disclaimer."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It sets out the ritual-sequence limit that nobody asked about, yet flattens the record's own doubt over whether the ihidaya double sense was intended."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in-world voice, but the Edessa paragraph ('No single orthodox identity had formed yet') is outside, scholarly description."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Too long and indirect for the question, with two of four paragraphs off-topic."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama and ihidaye are glossed, but Marcion and Bardaisan are named without explanation."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Our teachers did not expect anyone to start out certain.",
+   "source_words": "For the one who cannot quiet their own head, who prays into silence, who cannot forgive - our pastoral craft was the medicine of penitence.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer text and positions; no cited record says anything about teachers' expectations of initial certainty."
+  },
+  {
+   "answer_words": "They talked about belief the way field surgeons talked about wounds",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.penitence-prayer use_note.means and text ('Our teachers talked like field surgeons. Everyone in this war gets wounded.'): the wound imagery is about sin and penitence (Aphrahat Dem. VII), not about belief or doubt. The record's actual material on near-doubt (unanswered prayer endured, Dem. XXI.1) goes unused."
+  },
+  {
+   "answer_words": "So the one who struggled to believe was not alone in the city. The question was whether they were willing to be helped.",
+   "source_words": "Its religious life was truly mixed. There were pagans and a large Jewish community. There were followers of Marcion, and Bardaisan's circle at the royal court. No single 'orthodox' identity had formed yet.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.frontier-plural-milieu describes Edessa's religious mix; it says nothing about believers who struggled or about their willingness to be helped."
+  },
+  {
+   "answer_words": "The covenant order - our vowed celibates, the sons and daughters of the qyama - lived right in the middle of that city.",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "other: chronological and geographic conflation",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama senses.evidential and syr.gravity.covenant-life (years 337-373, Aphrahat's Dem. VI) against syr.force.frontier-plural-milieu (Edessa c. 200-214). 'That city' joins Edessa's pre-orthodox milieu to an order first attested in 337 in Aphrahat's Persian-side teaching."
+  },
+  {
+   "answer_words": "We called them the ihidaye, the Single Ones, and that name bound them to Christ the Only-Begotten.",
+   "source_words": "Whether our teachers meant both senses on purpose, they do not say.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya senses.informational and divergence_note ('a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem'). The gravity record's wording is taken over without the term record's caveat."
+  },
+  {
+   "answer_words": "That was the life they were called to.",
+   "source_words": "The community's ascetic core is the covenant: men and women vowed to lifelong celibacy and service inside the town congregation",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.gravity.covenant-life; the covenant paragraph never connects the vowed order to anyone struggling to believe."
+  },
+  {
+   "answer_words": "What we cannot tell you is exactly how a typical morning among us went, step by step.",
+   "source_words": "The record keeps the pieces of baptismal formation (the font, the sealing, the covenant vow) but no order of worship survives, so the sequence on an actual morning is unknown.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence; an honest limit about liturgical sequence is pasted into an answer about doubt, to which it is irrelevant."
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+source_file: vonsoden_prosopographie-afrikanischer-episkopat-deu_1909.txt
+
+assignments:
+  - row_id: vonsoden_prosopographie-afrikanischer-episkopat-deu_1909--die-prosopographie-des-afrikanischen-episkopats-zur-zeit
+    work: "Die Prosopographie des afrikanischen Episkopats zur Zeit Cyprians"
+    author: vonsoden
+    locus: "whole file (pp. 247-270 of Quellen und Forschungen aus italienischen Archiven und Bibliotheken, Band XII)"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: context
+    confidence: assigned
+    locus_ids: [whole-file]
+    language: deu
+    date: {formation_confidence: unknown, checked: "vonsoden_prosopographie-afrikanischer-episkopat-deu_1909.txt: header gives Publication Date 1909; pp. 247-270 of Quellen und Forschungen 12; the text calls itself the second, main part of a work held back (OCR), but gives no preface dateline; the file states neither the work's first publication year nor a dated preface or approval, so no window is set"}
+    note: >
+      Modern (1909) German scholarship -- role context, not tradition.
+      A prosopography of the African episcopate in Cyprian's own decade, closing a
+      gap Registry rows 4 and 42 name and Mandouze's Prosopographie (row 62)
+      cannot reach. Closes Source_Acquisition_Manifest G8. Consultation-only per
+      cic/texts/INTAKE.md.

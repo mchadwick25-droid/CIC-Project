@@ -1,0 +1,73 @@
+{
+ "item_id": "ib758f1243132",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The answer invents a motive for Pliny ('He meant it as mockery') that neither cited record supports; the records treat his report as an official, informant-based description."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's administrative report to the emperor is recast as mockery and then used as evidence of visibility, although the record says it is 'silent on the physical place'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We met in houses' and 'not hidden underground' are drawn as conclusions that the cited records explicitly decline to establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the governor's outsider view distinct from the community's own."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is short, plain and vivid."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the catacombs, but it states house meetings as settled when the world's own limit record calls that missing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, using the world's own word ekklesia."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a simple factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and ekklesia is glossed."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "He meant it as mockery. It still shows we were visible enough to be mocked, not hidden underground.",
+   "source_words": "Pliny's report is the nearest thing this world has to an outsider's honest description, but it records what his own informants told him",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view tensions and use_note (Pliny Ep. 10.96, passage unresolved). No cited record describes the report as mockery; the 'common yet harmless' meal is the informants' exculpatory claim."
+  },
+  {
+   "answer_words": "It still shows we were visible enough to be mocked, not hidden underground.",
+   "source_words": "this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains source locus. A report gathered by interrogation and torture cannot show where the community met, or that it was not hidden."
+  },
+  {
+   "answer_words": "We met in houses.",
+   "source_words": "Beyond that - an ordinary day, an ordinary meal, what our houses really looked like - none of that has come down to us.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains statement and why_sources_cannot_answer: the household/oikos candidate 'was found to rest almost entirely on secondary scholarly reconstruction... not primary-voice attestation'; use_note not_for 'a claim that archaeology shows where or how these communities met'."
+  }
+ ]
+}

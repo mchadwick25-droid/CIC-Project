@@ -1,0 +1,15 @@
+source_file: fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666.txt
+assignments:
+- row_id: fernandez-jose_apostolica-y-penitente-vida-de-pedro-claver-spa_zaragoza1666--apostolica-y-penitente-vida-de-pedro-claver
+  work: Apostolica, y penitente vida de el V. P. Pedro Claver (Zaragoza, 1666)
+  author: fernandez-jose
+  locus: 'the whole volume: title page from file line 123; the life from the dedication at file line 155;
+    index of chapters at the end'
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: The Jesuit life of Pedro Claver (d. 1654), written from the juridical informations taken at Cartagena
+    and printed in 1666, after the entry's window; Spanish in its own language, OCR fair with long s,
+    quotes need the page image. Held ahead of S-84 (Black Catholics of Cartagena).
+  language: spa

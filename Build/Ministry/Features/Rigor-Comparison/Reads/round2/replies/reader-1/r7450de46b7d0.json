@@ -1,0 +1,109 @@
+{
+ "item_id": "r7450de46b7d0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a source, a letter by Clement to the bishop of Antioch in 202 setting out the stages, and it states 'no examination at the door', which the world's own evidence contradicts."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It gives an outline of the catechumenate that no single text describes, and it does not use Origen's account (Contra Celsum III.51), the passage that actually describes entry."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents invented details (no examination, being 'awake to the poor', prayer at set times, the great fast) as the community's settled practice."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives a step-by-step sequence, as the visitor asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It credits one framework to Clement, and it does not say that this picture holds only for the literate stratum."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads warmly, with the world's images of the road, the water and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "'This is the road's shape' gestures at generality, but a fabricated dated source gives false precision where the record is thin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, of 'our full life' and 'among us'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized for a step-by-step request."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The stray '(Catechesis)' label and 'the table' and 'the great fast' are not explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it leans on later knowledge or modern framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a generic outline and leaves out the world's own documented mechanics: testing before admission, the two classes and the appointed inquirers."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Clement set out these stages in a letter to the bishop of Antioch in the year 202.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No pack record or passage mentions such a letter. alx.term.katechesis says Clement's Paedagogus addresses the already baptized and is not a description of the catechumenate. No known Clement letter to Antioch sets out catechumenal stages."
+  },
+  {
+   "answer_words": "a seeker who wants to know God is received as a catechumen, a hearer, with no examination at the door",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868"
+  },
+  {
+   "answer_words": "honest, patient, generous, awake to the poor",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage lists these virtues as catechumenal formation. Contra Celsum III.51 speaks only of 'desire towards a virtuous life' and of inquiries into 'lives and behaviour'."
+  },
+  {
+   "answer_words": "prays at set times, and shares in worship, though not yet at the table",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage supports this for Alexandrian catechumens. It is plausible but stated as documented practice."
+  },
+  {
+   "answer_words": "The year carries them too, through the great fast and its feast.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.core.alexandria mentions the Paschal calendar, but no pack passage ties a 'great fast' to the catechumenate. A long pre-Easter fast is mainly a fourth-century (Festal Letters) development, so this risks reading later practice back."
+  },
+  {
+   "answer_words": "Then comes a long, staged formation before baptism (Catechesis).",
+   "source_words": "privately forming one class of those who are beginners, and are receiving admission, but who have not yet obtained the mark of complete purification; and another",
+   "type": "other: craft (stray parenthetical label; omits the attested two-class structure)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Contra Celsum III.51, anf04 lines 44833-44868"
+  }
+ ]
+}

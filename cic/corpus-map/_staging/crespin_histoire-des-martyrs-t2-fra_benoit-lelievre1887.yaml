@@ -1,0 +1,47 @@
+source_file: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887.txt
+assignments:
+- row_id: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-the-brazil-mission-and-the-three-martyrs
+  work: 'Histoire des martyrs (1619 edition), Tome 2: the church in Brazil and the martyrdom of Jean du
+    Bordel, Matthieu Vermeil and Pierre Bourdon (1556-58)'
+  author: crespin
+  locus: '''Dieu recueille une eglise au pays du Bresil'' (file lines 67236-70018); the section ''Iean
+    du Bordel, Matthieu Vermeil et Pierre Bourdon'' (running head at file line 76302, the section from
+    about file line 76219 to 78129, the signed confession at 77324-77339)'
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Genevan martyrologist''s own record of the mission to Guanabara Bay and of the three men
+    Villegagnon had drowned, drawn from the anonymous account of 1561; Crespin is the tradition''s own
+    memory of it. SECOND WITNESS for exact wording (f for long s in the OCR of the reprinted 1619 text):
+    verify against the page images before quoting. Needs a ruling on whether Crespin is the world''s own
+    voice or context, as in the held tome 1.'
+  language: fra
+- row_id: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-piedmont-vaudois
+  work: 'Histoire des martyrs (1619 edition), Tome 2: the Vaudois of Piedmont, ''Touchant quelques eglises
+    des fideles en certains endroits de Piedmont'''
+  author: crespin
+  locus: the section from file line 73229 (Crespin 1564 p. 870, drawn from the Histoire des persecutions
+    et guerres faites depuis l'an 1555 contre le peuple appele Vaudois)
+  atlas_ids:
+  - the-waldensian-reformed-union
+  role: tradition
+  confidence: provisional
+  note: Crespin's account of the Piedmont Vaudois valleys in the years of French rule after 1555, the
+    continuation of the Provencal Vaudois of the held tome 1; copied from that tome's staging, with the
+    same open question whether a Genevan martyrologist is this world's own voice. SECOND WITNESS for exact
+    wording.
+  language: fra
+- row_id: crespin_histoire-des-martyrs-t2-fra_benoit-lelievre1887--histoire-des-martyrs-1619-edition-tome-2-livres-v-vii
+  work: 'Histoire des martyrs (1619 edition), Tome 2: Livres V-VII, the French and other martyrs of 1553-1559'
+  author: crespin
+  locus: LIVRE CINQUIEME from file line 190, LIVRE SIXIEME from 30413, LIVRE SEPTIEME from 60722; the
+    Avertissement from 71
+  atlas_ids:
+  - the-huguenots
+  role: antecedent
+  confidence: provisional
+  note: The martyrs of the French churches in the six years before the first national synod of 1559, where
+    this world's window opens; copied from the held tome 1 staging, placed as antecedent on the window
+    alone. Second witness for exact wording.
+  language: fra

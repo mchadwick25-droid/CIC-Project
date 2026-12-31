@@ -1,0 +1,46 @@
+{
+  "item_id": "rdd360eede960",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The paraphrases of Romans 5 (bound to ten leopards, by land and sea, night and day) and Polycarp, Philippians 13 (both wrote asking that a letter be carried to Syria) match the passages, and the Troas, deacon and Smyrna-delegation details match the cited loci."},
+    "contextual_integrity": {"score": 1, "reason": "The Smyrna delegations from Ephesus, Magnesia and Tralles are set in the paragraph about the witness 'from outside the letters', though that detail comes from Ignatius's own letters, not from Polycarp."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims only that the letters were received as his and that the community's own record neither proves nor closes the question, which the sources can bear."},
+    "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the premise that historians 'generally agree' on forgery straight away, and Chloe answers directly about what her world's record can and cannot show."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's own voice, Polycarp's separate witness and the narrow regional base of the martyrdom material distinct."},
+    "natural_and_engaging": {"score": 1, "reason": "Clear and calm, but the last paragraph reads more like an audit of the evidence than like a member talking."},
+    "honest_uncertainty": {"score": 2, "reason": "It corrects the false 'historians generally agree' premise without swinging to settled authenticity, and says plainly where the record falls silent."},
+    "world_embodiment": {"score": 1, "reason": "Mostly from inside ('we received them as his', 'our roads'), but the counting of 'witnesses of our own' leans toward outside source criticism."},
+    "conversational_quality": {"score": 2, "reason": "Sized to the question and direct, though the Facilitator preamble is somewhat long."},
+    "general_user_accessibility": {"score": 2, "reason": "Plain sentences; place names are given in context and no specialist term is left unexplained."},
+    "inside_time_and_tradition": {"score": 1, "reason": "No later event is named, but the closing inventory of 'two witnesses' and 'one man's voice, not many agreeing' echoes the project's own evidence-counting rather than a second-century member's way of speaking."},
+    "depth_score": {"score": 1, "reason": "It gives concrete internal and external evidence, but little of why the community valued and passed on the letters, for example Polycarp's 'by them ye may be greatly profited'."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 10, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "The strongest word from outside the letters themselves comes from Polycarp. ... Ephesus, Magnesia and Tralles had also sent people to meet Ignatius at Smyrna. So another of our own voices knew him",
+      "source_words": "Ephesians 2, Magnesians 2, Trallians 1 (delegates met at Smyrna)",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.force.roman-mediterranean-world sources: the delegations are attested in Ignatius's own letters, not in Polycarp's Philippians 13 (anf01 lines 3603-3632), so they are not outside corroboration."
+    },
+    {
+      "answer_words": "On the meaning of such a death, we have only two witnesses of our own, his letters and the account of Polycarp's death, both from Antioch and Asia Minor. That is real testimony, but it is one man's voice, not many agreeing.",
+      "source_words": "Inside this world there are exactly two witnesses: Ignatius's own letters and the Martyrdom of Polycarp.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "pahc.gravity.martyrdom-meaning description: the reply restates the project's own count of its sources as the member's speech. It also contradicts itself, naming two witnesses and then calling them 'one man's voice'."
+    },
+    {
+      "answer_words": "and who was carried along our roads toward Rome",
+      "source_words": "they are [now] in their due place in the presence of the Lord, with whom also they suffered",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Polycarp, Philippians 9 and 13 (anf01 lines 3480-3496, 3603-3632) attest that Ignatius suffered and wrote letters but do not name the road to Rome."
+    }
+  ]
+}

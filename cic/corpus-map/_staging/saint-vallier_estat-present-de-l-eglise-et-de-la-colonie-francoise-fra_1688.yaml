@@ -1,0 +1,11 @@
+source_file: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688.txt
+assignments:
+- row_id: saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688--estat-present-1688
+  work: 'Saint-Vallier, Estat present de l''Eglise et de la colonie françoise dans la Nouvelle France (1688)'
+  author: saint-vallier
+  locus: 'the bishop''s letter from host line 156 (this file''s line 168); add 12 to host line numbers for this file''s own'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: provisional
+  note: 'The second bishop of Quebec''s own printed report of his diocese and the colony, 1688. The Paris printing; its OCR reads the long s as f, so the 1856 Quebec reprint is held beside it.'

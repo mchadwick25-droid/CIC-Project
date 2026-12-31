@@ -1,0 +1,48 @@
+{
+ "item_id": "r4384f9f7912d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Its named facts match the records, including the vacancy after Barba'shmin."},
+  "contextual_integrity": {"score": 1, "reason": "It describes teachers' authority using the record about how Scripture reached the community, which answers a different question from where authority came from."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims no more than the records bear and marks what the record does not show."},
+  "answers_the_question": {"score": 1, "reason": "It names who held authority but not how anyone came to hold it (made bishop, vowed, or found trustworthy), and it says the record cannot show how bishops were installed."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian side's persecution distinct and holds the plural, contested character of authority."},
+  "natural_and_engaging": {"score": 0, "reason": "It is one dense, list-like paragraph built on semicolons and evidence disclaimers, with little of the world's own imagery."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what is not documented: how bishops were installed and the covenant's formal structure."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly outside description ('our record does not show', 'thinly documented') rather than a member's view."},
+  "conversational_quality": {"score": 1, "reason": "It is compressed and indirect for an open question that asks for explanation."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Gospel harmony', 'Barba'shmin' and 'the chief seat' are used without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'The covenant's formal structure is thinly documented' repeats the project's own evidential wording instead of the world's voice."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the three paths but none of the tradition's own reasoning, such as the shepherd teaching or the meaning of ihidaya."},
+  "readability_northstar": {"score": 0, "reason": "The opening sentence runs past fifty words with three semicolon-joined clauses, and the whole answer is a single paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The semicolon list and the stacked evidence caveats read as generic report prose."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "and teachers, through whom Scripture reached us together with worship, the Gospel harmony, and the covenant’s practice",
+   "source_words": "But it always reached us through others: the church's worship, the harmony that gave the Gospel its shape, our teachers, and the covenant's practice.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.reading is about how Scripture was received, not about authority; the authority record syr.dw.authority-lived grounds a teacher's authority in being 'found trustworthy over time'."
+  },
+  {
+   "answer_words": "The covenant’s formal structure is thinly documented",
+   "source_words": "The order's formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.qyama senses.evidential: the voice takes over the project's own evidential phrasing."
+  },
+  {
+   "answer_words": "How a bishop was chosen or installed, our record does not show.",
+   "source_words": "a detailed account of how decisions were made, since what we have is teaching texts and a chronicle",
+   "type": "other: absence asserted beyond the records",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.decides not_for covers decision-making, not episcopal selection specifically; no pack record states that installation is unattested, though none describes it."
+  }
+ ]
+}

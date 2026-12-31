@@ -1,0 +1,93 @@
+{
+ "item_id": "rbeda2db4c55a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp details (eighty-six years, the sail-like fire, the dove, the gathered bones) are real, but the quotation does not match the vendored ANF wording of Martyrdom of Polycarp 9."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Martyrdom gives the sail of fire as a wonder 'we saw', yet the reply recasts it as a chosen way of honoring him, which shifts how the source works."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Sorting the account into 'what he said' and 'what his death meant' is the speaker's own critical reading, and it is presented as the community's settled practice."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It sidesteps the scholar framing with 'we do not know what another age will make of us' and answers only by one example, not by any wider weighing of its claims."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We do not treat the sail and the answer as the same kind of thing' makes one reader's distinction the world's view, though the Smyrnaean writers present both as witnessed."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is vivid and spoken, built around the world's own image of the fire like a sail."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the dove as uncertain, but it creates an uncertainty about the sail that the source itself does not express."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member remembering Polycarp and the church at Smyrna."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fitting length, and its one concrete example is well chosen."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'proconsul' is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Knowing that some copies of the Martyrdom lack the dove leans on the later textual history (Eusebius's fourth-century version) rather than on anything inside the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one well-chosen case but none of the world's own reasoning about testimony, such as the apostolic chain or the memoirs read aloud, which the pack offers."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "source_words": "",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Martyrdom of Polycarp 9, in the vendored ANF vol. 1 text (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml), reads 'Eighty and six years have I served Him, and He never did me any injury'. The reply's wording is a different rendering presented in quotation marks. The meaning is kept. The passage is not in the pack; this rests on the ANF wording as I recall it."
+  },
+  {
+   "answer_words": "The fire that arched around him like a sail, and would not touch him, is another kind of telling. That is how his people chose to honor what his life had become.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Martyrdom of Polycarp 15 presents the arch of fire as a great wonder seen by 'us, to whom it was given to see it'. The text frames it as witnessed, not as a chosen way to honor him. Splitting it off from his spoken answer is a modern critical reading, voiced as the community's own."
+  },
+  {
+   "answer_words": "Some copies add a dove, and not every copy keeps it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The dove of Martyrdom of Polycarp 16 is missing from Eusebius's fourth-century version (HE 4.15), and the doubt about it is later textual criticism. A speaker inside c. 70-200 would not know which copies keep it."
+  },
+  {
+   "answer_words": "We do not know what another age will make of us",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked how much would survive scrutiny. The reply declines the frame and offers one example, not an overall weighing."
+  }
+ ]
+}

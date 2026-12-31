@@ -1,0 +1,16 @@
+source_file: garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918.txt
+assignments:
+- row_id: garcilaso-de-la-vega_comentarios-reales-de-los-incas-t1-spa_lima1918--comentarios-reales-primera-parte-libros-i-iii
+  work: Garcilaso, Comentarios reales de los Incas, Primera parte, Libros I-III (Lima, 1918 edition)
+  author: garcilaso-de-la-vega
+  locus: Libro segundo, Inca religion, from file line 5078 (host line 5071); Libro tercero from file line
+    8577; the Elogio and the Inca's baptism and upbringing at file lines 640 to 866
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary in its own language: the Primera parte of 1609 as printed in the Lima 1918 edition (with
+    Urteaga''s notes and Riva Agüero''s Elogio, both of 1918). The passages on Christianity and conversion
+    beyond the Elogio and the Inca''s own baptism are in the later volumes of the set (Libros IV-IX and
+    the Segunda parte), not in this file. OCR good, so ready to quote once checked against the scan.'
+  language: spa

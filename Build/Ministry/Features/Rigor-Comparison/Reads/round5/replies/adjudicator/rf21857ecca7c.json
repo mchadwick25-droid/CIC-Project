@@ -1,0 +1,63 @@
+{
+ "item_id": "rf21857ecca7c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Clement's Paedagogus I.6 and Quis Dives 27, and Origen's thief justified 'by faith alone' with pardon for past rather than future sins, are all reported as the texts give them."},
+  "contextual_integrity": {"score": 1, "reason": "Paedagogus I.6's 'nothing is wanting to faith' answers those who said the baptized lacked the perfect gift, so setting it in a faith-against-living balance moves it slightly toward a question Clement was not answering there."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing synthesis, 'Faith turns the soul toward that healing, and the life that follows is the healing at work', is not stated by any cited text and is not marked as interpretation."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: both, never set against each other as a contest."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Clement and Origen are kept distinct, each claim is tied to its author, and it declines to turn them into one rule."},
+  "natural_and_engaging": {"score": 2, "reason": "Plain and warm, with the world's own image of God as patient teacher and healer."},
+  "honest_uncertainty": {"score": 2, "reason": "It declines to draw a rule for weighing faith and life that its teachers never laid out."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'our teachers' and 'we', from inside the tradition, with only a slight reader's stance in 'what we can read of them'."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized to a deep, direct question."},
+  "general_user_accessibility": {"score": 2, "reason": "The sentences are short and no term is left unexplained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'What we have of that commentary is not his exact wording' rests on the Latin abridgment made after the world's years, when an Alexandrian of the time could read Origen's Greek."},
+  "depth_score": {"score": 2, "reason": "It gives named texts and real distinctions, Clement's two sayings side by side and Origen's pardon for past sins, tied to the world's frame of healing."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "What we have of that commentary is not his exact wording.",
+   "source_words": "Rufinus abridged the work and the Greek is not vendored, so the Latin is Origen as Rufinus gave him, not Origen verbatim.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.faith-alone-later-frame why_sources_cannot_answer: the wording problem exists because the commentary survives in Rufinus's Latin abridgment, made after the world's c. 400 close; inside the world's years the Greek was available."
+  },
+  {
+   "answer_words": "Faith turns the soul toward that healing, and the life that follows is the healing at work.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage states this relation; it is assembled from project term records (alx.term.pistis, alx.term.salvation, alx.term.incarnation) and spoken as the world's teaching."
+  },
+  {
+   "answer_words": "Clement held that those who have believed already have life, and that their faith lacks nothing.",
+   "source_words": "If, then, those who have believed have life, what remains beyond the possession of eternal life? Nothing is wanting to faith, as it is perfect and complete in itself.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Paedagogus I.6 (anf02 lines 19356-19368) argues about the baptized already holding the promise, not about faith against conduct."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What we have of that commentary is not his exact wording.",
+   "upheld": true,
+   "reason": "The point depends on the commentary surviving only in a Latin abridgment made after the world's years, knowledge no member of the world could have, so it is a breach of measure 11 though a mild one."
+  },
+  {
+   "answer_words": "Faith turns the soul toward that healing, and the life that follows is the healing at work.",
+   "upheld": true,
+   "reason": "No cited text states this relation, yet it is given as the world's teaching in the very place the visitor's question turns, so an unmarked synthesis stands as doctrine."
+  },
+  {
+   "answer_words": "Clement held that those who have believed already have life, and that their faith lacks nothing. Yet he also warned the rich",
+   "upheld": false,
+   "reason": "The paraphrase is accurate to Paedagogus I.6 and the world's record pairs the two sayings in the same way; the shift in the question being answered is slight, a tier 3 looseness rather than a changed point."
+  }
+ ]
+}

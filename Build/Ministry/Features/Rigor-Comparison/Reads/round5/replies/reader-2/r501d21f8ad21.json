@@ -1,0 +1,46 @@
+{
+  "item_id": "r501d21f8ad21",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The opening claim that the record names no sin God will never forgive is false: the Didache names one ('this sin shall not be forgiven'), and Hermas's Similitudes close repentance to apostates and blasphemers."},
+    "contextual_integrity": {"score": 1, "reason": "Mandate 9 concerns hesitation in prayer and is used reasonably, but it stands in for the passages that actually speak to unforgivable sin."},
+    "interpretive_fidelity": {"score": 1, "reason": "The Hermas paraphrases are faithful, but 'we were taught to do the same' turns one visionary's instruction into the community's teaching."},
+    "answers_the_question": {"score": 1, "reason": "It answers at once, but the answer it gives is wrong, and the rest is about doubt in prayer rather than unforgivable sin."},
+    "fidelity_to_the_world": {"score": 1, "reason": "Hermas alone carries the whole answer, and his teaching is extended to 'we'."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the world's own images of the old woman who is the Church and the closing door."},
+    "honest_uncertainty": {"score": 0, "reason": "It states as settled an absence the sources contradict, while hedging only on how widely the work was read."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, through its own visionary and its own terms such as the double soul."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+    "general_user_accessibility": {"score": 2, "reason": "'Double soul' is explained by its context and the prose is plain."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it reaches beyond the world's own years."},
+    "depth_score": {"score": 1, "reason": "It gives Hermas's second repentance and his teaching on doubt, but it misses the world's own explicit teaching on an unforgivable sin and so loses the real substance of the question."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 8, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "Our record does not name one sin that God will never forgive.",
+      "source_words": "And every prophet that speaketh in the Spirit ye shall not try or judge; for every sin shall be forgiven, but this sin shall not be forgiven.",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Didache 11:7 (cic/texts/anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, Teaching of the Twelve Apostles, Chapter XI), a core source of this world"
+    },
+    {
+      "answer_words": "Our record does not name one sin that God will never forgive. What it holds is a warning about time instead.",
+      "source_words": "apostates and blasphemers against the Lord, and betrayers of the servants of God. To these repentance is not open; but death lies before them",
+      "type": "flattened uncertainty",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "Hermas, Similitude 9.19 (cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml), from the same work the reply relies on: Hermas names kinds of sinner for whom repentance is closed, not only a deadline"
+    },
+    {
+      "answer_words": "Even then, the charge was to master doubt through faith, and we were taught to do the same.",
+      "source_words": "This teaching comes from one Roman visionary text... it does not claim to speak for how every member in every household handled doubt, only for how this one figure was taught to answer it.",
+      "type": "one author as the tradition",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.witness.doubt-and-asking tensions; Mandate 9 (anf02 lines 2377-2431) is addressed to Hermas alone"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+ "item_id": "ic34a79cffbd1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Nepos, whom the cited Eusebius note calls a bishop, becomes 'a teacher' in a way that changes the story, and orphaned sentences ('He did not call it false') make claims that no cited record supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's John story is set beside the Decian lapsi and offered as evidence that deciding 'worked', and Contra Celsum is offered as evidence of internal decision-making, but Clement's own point (the fallen can be restored) survives, so the stretch is to relevance rather than an overturned meaning (first reader 1, second reader 0; I side with 1)."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-stage outline follows the council record, but the persuaded 'teacher', the love-as-mechanism line and the closing 'whether deciding worked' claim go past what the cited passages establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Who decided and on what evidence are both answered, but only after an opening paragraph on Scripture-reading and formation that does not bear on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Persuasion and enforcement are both shown and the evidence is scoped to the literate, but the school circle's 'learning as formation' is first voiced as 'among us', and an unnamed 'he' is given a view."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Arsinoe and John on horseback are vivid, but dangling references ('That rule', 'He did not call it false', 'That love') and build jargon ('learning-as-formation gravity') break the voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limit to literate, one-sided evidence is stated plainly, but it adds a scholarly authorship dispute no cited record carries and states the persuaded outcome at Arsinoe more firmly than the cited passage does."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly a member speaking ('among us', 'our best picture'), with slips into the build's classification language ('gravity', 'significantly attenuated', 'conciliar orthodoxy')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The question is deep and two-part, but six long paragraphs, a padded opening and a coda on the lapsed run long for it."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The main outline is followable, but Logos, 'the apostolic rule', 'conciliar orthodoxy', 'the Origen rupture' and 'gravity' go unexplained and several sentences point back to nothing."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That rule bounded how Scripture was read. He did not call it false. And his arguing was not unusual.",
+   "source_words": "Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: orphaned sentences with no antecedent and no cited support. alx.dw.councils text, the record this paragraph follows, names no rule and no 'he'. 'He did not call it false' gives a view to an unidentifiable person and rests on no cited record or passage. Ruling: tier 2 upheld (first reader) over tier 1 'invented' (second reader), because the sentences carry over from material outside this item (most likely Dionysius on a disputed book) and the reader cannot extract a definite false fact from them; the fault is misleading, unsupported attribution."
+  },
+  {
+   "answer_words": "when churches in the villages near Arsinoe split over a teacher's book about the end",
+   "source_words": "Chapter XXIV.— Nepos and his Schism. Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "other: wrong office given for the book's author. Eusebius, HE VII.24 note (npnf201 lines 41227-41382): Nepos was a bishop. In an answer built on 'teachers argued' then 'the bishop's judgment grew', calling him 'a teacher' recasts a bishop answering another bishop's book as a bishop judging a teacher. Ruling: tier 2 (second reader) upheld over tier 1 'misquoted' (first reader): no quotation is involved, and 'teacher' is a misleading label for someone who did teach, not an invented fact."
+  },
+  {
+   "answer_words": "and argued it through for three days, from morning to evening, until the teacher who had followed the book was persuaded",
+   "source_words": "The best spirit was exhibited by both parties in the discussion, and the result was a decided victory for Dionysius.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius, HE VII.24 note (npnf201 lines 41227-41382, trimmed) and alx.dw.councils text ('settled the Arsinoite dispute'). Neither the cited passage nor the record names a persuaded follower; the council record's use_note places the Nepos exchange in Dionysius's own words in alx.quote.dionysius-nepos, which is not cited. Ruling: lowered from tier 2 (both readers) to tier 3, because the claim matches Dionysius's own account later in the same chapter (the leader of the movement, Coracion, was persuaded), so it does not mislead; the fault is that it rests on material the cited passage does not reach."
+  },
+  {
+   "answer_words": "Among us, learning was itself formation - study, inquiry, and the teacher-student bond as the very path of the soul's transformation.",
+   "source_words": "not_for: 'presenting it as operative across the whole ecology beyond the literate stratum' / 'In the school tradition, learning IS formation'",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation use_note and description. 'Among us' widens a school-tradition pattern to the whole community. Ruling: lowered from tier 2 (second reader) to tier 3, because the very next sentence narrows it back to 'in the school tradition', so the overreach is momentary."
+  },
+  {
+   "answer_words": "That love, kindled through a teacher, is how the transformation of the whole person toward a share in divine life actually happened in the school tradition.",
+   "source_words": "In the school tradition, learning IS formation - study, inquiry, and the teacher-student relationship as the very path of the soul's transformation, not preparation for it.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-formation description; alx.gravity.soul-transformation. 'That love' has no antecedent, and no cited record names love kindled through a teacher as the mechanism. Ruling: tier 3 (second reader) upheld over tier 2 (first reader): the claim is scoped to the school tradition, echoes Gregory's Address (cited at VI-IX in the soul-transformation record, though that passage did not resolve), and is off the question rather than misleading on it."
+  },
+  {
+   "answer_words": "In the middle years, the bishop's judgment grew. Demetrius condemned Origen's ordination.",
+   "source_words": "not_for: 'a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination'",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils use_note. The sentence is accurate and follows the reviewed record's own text in the same place, but in an answer about settling doctrine it is offered (later as the 'swift' kind of judgment) without saying the case was about ordination, not doctrine. Ruling: tier 3 (first reader) upheld over tier 2 (second reader), since the answer states the matter correctly as an ordination."
+  },
+  {
+   "answer_words": "The learning-as-formation gravity that had been strong early was significantly attenuated after the Origen rupture and under this post-Nicene shift.",
+   "source_words": "Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late (the persistence test's partial failure is the classification's own basis): after the Origen rupture and under the post-Nicene authority shift",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: build classification jargon in a participant-facing voice. alx.gravity.learning-formation description; 'gravity' and 'the Origen rupture' are never explained."
+  },
+  {
+   "answer_words": "Origen's answer to Celsus survives.",
+   "source_words": "(no cited record or source passage concerns Contra Celsum)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Contra Celsum is not among the cited records' sources, and it answers a pagan critic rather than showing how disputes inside the church were settled. Ruling: tier 3 (second reader) upheld over tier 2 (first reader): the statement is true and only loosely relevant, not misleading."
+  },
+  {
+   "answer_words": "Gregory's farewell to Origen survives, though scholars dispute its authorship and date.",
+   "source_words": "alx.gravity.soul-transformation manifestations: 'Gregory's first-person account of being re-formed by teaching (Address, Arguments VI-IX)'",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Neither alx.gravity.learning-formation nor alx.gravity.soul-transformation tags any dispute over the Address; the 'contested' tag in learning-formation belongs to the Eusebian succession line. 'Scholars dispute' is also etic hedge phrasing in a Representative's mouth. Ruling: lowered from tier 2 (both readers) to tier 3, because a minority modern challenge to the Address's attribution does exist, so the hedge is unsupported by the records and out of voice rather than false or misleading."
+  },
+  {
+   "answer_words": "The restoring side brought them back, even at the deathbed, at real cost to those who restored them. Clement told as true tradition the story of the apostle John riding out to restore a young man who had turned robber chief, after the bishop's own relaxed watch had caused the fall. That is also part of the answer to whether deciding worked: when it failed, we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "reading card: 'He tells it so the truly repentant may trust in hope of salvation.' / alx.story.john-young-robber use_note years 180-215; alx.term.lapsi use_note years 248-264",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.story.john-young-robber reading card (Quis Dives Salvetur 41-42) and alx.term.lapsi. Clement's story, told c. 200 as hope for the repentant, is about a young man who fell into banditry, not under persecution, yet it is placed inside the Decian lapsi crisis, and 'at real cost to those who restored them' is lifted from the story's reading card onto the lapsi. Both are then offered as evidence about whether doctrinal decision-making worked, which neither source addresses. The story itself is retold accurately, and the reading card checks against what Quis Dives 42 is known to say. Ruling: both readers' tier 2 findings upheld and merged. The second reader's separate tier 2 'flattened uncertainty' on 'we did not make the failed unforgivable' is not upheld on its own: the answer names 'the strict party' two sentences earlier, and the lapsi record itself says 'The church said no, though its rigorists disagreed'."
+  }
+ ]
+}

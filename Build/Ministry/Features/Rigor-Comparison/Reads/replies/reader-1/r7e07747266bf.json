@@ -1,0 +1,77 @@
+{
+ "item_id": "r7e07747266bf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It credits the governor ('He also tells of') with common prayer, thanksgiving over bread and wine, and a collection, which come from Justin's Roman account and not from Pliny."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman description is brought in to weigh Pliny, but the misattribution blurs whose account belongs to which setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The core judgment (strong on the governor's own acts, weak on the women's own words) is fair, but 'can show one meeting's shape and no more' understates a report that covers what many questioned Christians said."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers in its first sentence and then explains why."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the governor's outside word, the Roman account and the Didache's order distinct as kinds of witness, and it shows the variation between houses."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member weighing an outsider's report, with the world's image of the table."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what cannot be known about the women and about whether the questioned churches kept the same order."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community about 'our own accounts' and 'the table'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is the right size, but the third paragraph is confusing about who 'he' is."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The pronoun 'He' in the third paragraph points to the governor while describing Justin's account, so an ordinary reader is likely to be misled."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing names later events, scholars or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It weighs the source with real reasoning, but it never says what Pliny actually reported of the worship (the dawn hymn, the oath, the shared ordinary food), so the comparison it asks for is not carried out."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "To weigh him, set him beside our own accounts. He also tells of common prayer, thanksgiving over bread and wine, and a collection for those in need. That is Rome, though",
+   "source_words": "Then we all rise together and pray, and, as we before said, when our prayer is ended, bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings... And they who are well to do, and willing, give what each thinks fit",
+   "type": "other: misattribution",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 67 (anf01 lines 16502-16507) is the source of the prayer, thanksgiving and collection. Pliny (Ep. 10.96) reports a hymn before dawn, an oath, and a later ordinary meal. The reply's 'He' grammatically refers to the governor, so Justin's Roman details are given to Pliny."
+  },
+  {
+   "answer_words": "An outsider's report, however it was obtained, can show one meeting's shape and no more.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pliny's letter summarizes what many accused and lapsed Christians told him, not a single meeting. The limit stated is narrower than the source."
+  }
+ ]
+}

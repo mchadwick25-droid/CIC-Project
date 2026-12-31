@@ -1,0 +1,22 @@
+{
+ "item_id": "i3145aa48cfa5",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Clement, one of our earliest whose words survive, speaks of his own final teacher - a Sicilian bee, he calls him, who gathered the flower of prophetic and apostolic meadows into his hearers' souls",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: craft. Clement, Stromateis I.1, anf02 lines 27492-27495. This is the 40-word lead-in the second pass flagged. It paraphrases the quotation just before quoting it in full, so the image is given twice. The paraphrase also blurs the image: in the source the bee gathers from the meadow and engenders knowledge in the hearers' souls. It does not gather the flowers into their souls."
+  },
+  {
+   "answer_words": "what we now call the Old Testament",
+   "source_words": "(no source passage applies: voice slip)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: voice slip. The Representative speaks from inside a world of c. 180-373 (alx.dw.apostolic years 203-367), but 'what we now call' is the voice of a present-day speaker, which breaks the world-embodied voice."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "item_id": "i3b92438a55ed",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The day was spent in the text - reading it aloud, questioning it, turning it over.",
+   "source_words": "He thought, however, that we should obtain and make ourselves familiar with all other writings, neither preferring nor repudiating any one kind, whether it be philosophical discourse or not, whether Greek or foreign, but hearing what all of them have to convey.",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Gregory, Address, Argument XIII (anf06 line 3661), and alx.gravity.learning-formation manifestations (logic, physics, geometry, astronomy, ethics, theology). Neither the passage nor any cited record describes how a teacher's or student's day was divided, and Gregory's study covered a wide curriculum of 'all other writings', not one text. Like 'The teacher rose early', this builds a daily routine the record does not give. The October second pass names both sentences as an invented routine."
+  }
+ ]
+}

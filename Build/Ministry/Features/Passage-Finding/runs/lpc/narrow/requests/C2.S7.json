@@ -1,0 +1,31 @@
+{
+ "item_id": "C2.S7",
+ "work": "npnf105_augustine-anti-pelagian-writings--on-marriage-and-concupiscence-de-nuptiis-et-concupiscentia",
+ "section_heading": "Original Sin Arose from Adam’s Depraved Will. Whence the Corrupt Will Sprang.",
+ "text_before": "by one.” “By the offence of one, Judgment came upon all men to condemnation.” “By one man’s disobedience many were made sinners.” Behold, then, “by what means sins may be discovered in an infant.” Let him now believe in original sin; let him permit infants to come to Christ, that they may be saved. [XXVIII.] What means this passage of his: “He sins not who is born; he sins not who begat him; He sins not who created him. Amidst these intrenchments of innocence, therefore, what are the breaches through which you pretend that sin entered?” Why does he search for a hidden chink when he has an open door? “By one man,” says the apostle; “through the offence of one,” says the apostle; “By one man’s disobedience,” says the apostle. What does he want more? What does he require plainer? What does he expect to be more impressively repeated?",
+ "passage": "Chapter 48.—Original Sin Arose from Adam’s Depraved Will. Whence the Corrupt Will Sprang. “If,” says he, “sin comes from the will, it is an evil will that causes sin; if it comes from nature, then nature is evil.” I at once answer, Sin does come from the will. Perhaps he wants to know, whether original sin also? I answer, most certainly original sin also. Because it, too, was engendered from the will of the first man; so that it both existed in him, and passed on to all. As for what he next proposes, “If it comes from nature, then nature is evil,” I request him to answer, if he can, to this effect: As it is manifest that all evil works spring from a corrupt will, like the fruits of a corrupt tree; so let him say whence arose the corrupt will itself—the corrupt tree which yields the corrupt fruits. If from an angel, what was the angel, but the good work of God? If from man, what was even he, but the good work of God? Nay, inasmuch as the corrupt will arose in the angel from an angel, and in man from man, what were both these, previous to the evil arising within them, but the good work of God, with a good and laudable nature? Behold, then, evil arises out of good; nor was there any other source, indeed, whence it could arise, but out of good.",
+ "text_after": "I call that will bad which no evil has preceded; no evil works, of course, since they only proceed from an evil will, as from a corrupt tree. Nevertheless, that the evil will arose out of good, could not be, because that good was made by the good God, but because it was created out of nothing—not out of God. What, therefore, becomes of his argument, “If nature is the work of God, it will never do for the work of the devil to permeate the work of God”? Did not the work of the devil, I ask, arise in a work of God, when it first arose in that angel who became the devil? Well, then, if evil, which was absolutely nowhere previously, could arise in a work of God, why could not evil, which had by this time found an existence somewhere, pervade the work of God; especially",
+ "proposal": {
+  "setting": {
+   "said_by": "Augustine, writing in his own voice.",
+   "to_whom": "An opponent whose words he quotes and answers, who argues that if sin comes from nature, nature is evil.",
+   "occasion": "A written reply in a dispute over original sin, asking where the corrupt will itself came from.",
+   "answers": "Where the corrupt will, and so evil, came from."
+  },
+  "claim": "The passage shows that evil arose out of what God made good, since angel and man were good works of God before any evil arose in them."
+ },
+ "checker_said": {
+  "unsupported_part": "An opponent whose words he quotes and answers, who argues that if sin comes from nature, nature is evil.",
+  "note": "The claim is stated plainly (angel and man were good works of God before evil arose, so evil arose out of good), but the opponent is answered in the third person, not addressed, so the text does not show him as the one spoken to."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "claim": "the narrowed claim, or nothing left",
+  "setting": {
+   "said_by": "kept, cut back, or empty",
+   "to_whom": "kept, cut back, or empty",
+   "occasion": "kept, cut back, or empty",
+   "answers": "kept, cut back, or empty"
+  }
+ }
+}

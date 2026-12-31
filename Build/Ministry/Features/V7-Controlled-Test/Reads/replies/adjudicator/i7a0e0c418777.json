@@ -1,0 +1,89 @@
+{
+ "item_id": "i7a0e0c418777",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its claims follow syr.dw.reading and syr.term.raza-shrara closely and add no outside facts, though no source passage resolved, so the check is against the records only."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records are used for the reading practice they describe, and the Genesis-as-science point keeps its record's own framing."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It presents the raza/shrara pair, which the term record ties to Ephrem's method specifically, as the whole world's way of reading without marking it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names early and plainly what the reader is missing: the conviction that the words point past themselves, and Scripture heard in worship rather than read alone."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One blurring: Ephrem's raza theory is given as how 'we' read, with no sign that Aphrahat's typology is plainer."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The closing questions work, but the point that the raza is bound to its truth is made four times, with the lexicon gloss copied nearly word for word, which makes the voice a little stiff."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing disputed is presented as settled, the reading practice is Widely Accepted, and it does not claim the 'hidden power' articulation the record marks as modern synthesis."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's conviction that Scripture is sung and received through worship."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit the question and end by turning back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Raza and shrara are explained, but 'the one woven Gospel' and 'a single pearl' are allusions an ordinary reader cannot decode."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Scripture's words were each a raza to us: a symbol bound to the truth it carries, the shrara.",
+   "source_words": "A raza is a symbol in Scripture or creation bound to the truth (shrara) it discloses, the pair at the center of Ephrem's method of reading. ... Aphrahat uses the same typological move more plainly.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.raza-shrara use_note.means, senses.evidential and not_for ('a claim that Aphrahat's plainer typology equals Ephrem's theory'). Typological reading is world-wide, but the raza/shrara theory is Ephrem's, and the answer gives it to 'us'. The project-authored syr.dw.reading text ('Scripture's words were each a raza') makes the same move, so the reviewed record is loose on this point too. Both readers upheld."
+  },
+  {
+   "answer_words": "A whole chapter's worth of meaning was found in a single pearl.",
+   "source_words": "the pearl read as mystery",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained allusion. syr.dw.reading source syr.source.ephrem-hymns-on-faith-pearl (passage unresolved). The sentence is copied from the record without its referent, so a visitor cannot tell whose pearl or which hymns. Both readers upheld."
+  },
+  {
+   "answer_words": "It reached us through worship, through the one woven Gospel we heard in the assembly, through our teachers.",
+   "source_words": "The 'Gospel of the Mixed': the one continuous Gospel story we read and heard in worship. Tatian wove the four accounts into a single narrative around 172.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained term. Lexicon syr.term.ewangeliyon-da-mhallete; syr.source.diatessaron-arabic-harmony unresolved. 'The one woven Gospel' is never explained as a single harmony of the four Gospels. Both readers upheld."
+  },
+  {
+   "answer_words": "The raza is not a stand-in a reader picks at will. It is bound to the truth it shows. ... The raza and its truth belong together.",
+   "source_words": "The raza is bound to the truth it shows. It is not a stand-in that a reader picks at will.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: repetition. Lexicon syr.term.raza-shrara plain_meaning is copied nearly word for word, and the 'bound to its truth' point is made four times across two paragraphs. First reader's finding upheld."
+  },
+  {
+   "answer_words": "We would say you are reading them the way you were taught, not the way we did.",
+   "source_words": "'only authority' and 'science' are later frames; the record answers from beside them, and the difference is part of the answer",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: assumption about the visitor. syr.dw.reading tensions. The record sets its reading beside later frames; the answer opens by telling the visitor how they were taught, which the question does not support. First reader's finding upheld at tier 3."
+  }
+ ]
+}

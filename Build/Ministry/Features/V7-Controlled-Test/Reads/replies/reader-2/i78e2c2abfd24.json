@@ -1,0 +1,89 @@
+{
+ "item_id": "i78e2c2abfd24",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Nisibis baptistery and the documentary channel match the record, but 'no remains identified' at Edessa goes beyond the record's 'almost nothing'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The flood chronicle's church line is invoked without its setting (a later archival compilation, an addition whose originality is disputed), so it reads as a plain fact."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It mostly claims what the records bear, but it hardens the Edessa absence and the 'earliest hard trace' beyond what the records allow."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens directly with the one standing structure and then says what does and does not survive."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Nisibis and Edessa distinct and does not overgeneralize from either city."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear and plain but somewhat flat, and the unexplained 'archived sentence' breaks the flow."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It drops the record's 'if it is original' condition on the church-destruction line and leaves out the caution that legend must be sorted from record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('our bishop', 'our letters', 'our hymns') rather than as an outside description."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The answer is sized well to a concrete question and is direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'our bishop and the siege' and 'that one archived sentence' point to things a general reader has not been told about."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "That one archived sentence is our earliest hard trace.",
+   "source_words": "Whether the line is original, or was added later by another hand, is not settled. If it is original, a church building stood in Edessa to be destroyed, and that line is our earliest hard trace.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.story.edessa-flood-201 telling, paragraph 3; use_note not_for: 'a claim that the church-destruction line is certainly original, since Bauer disputes it'."
+  },
+  {
+   "answer_words": "That one archived sentence is our earliest hard trace.",
+   "source_words": "the church the flood destroyed lives only in a chronicler's line",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: dangling reference. The answer never mentions the flood of 201, the chronicle, or the church line before it refers to 'that one archived sentence', so the reader cannot tell what it means (syr.dw.remains text)."
+  },
+  {
+   "answer_words": "No foundation of it has been excavated, and no remains identified.",
+   "source_words": "At Edessa, almost nothing: the modern city sits directly on the ancient one, and the church the flood destroyed lives only in a chronicler's line.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.remains text says 'almost nothing', not that no remains have been identified, and the answer's own previous sentence says 'almost nothing survives'. The use_note not_for supports only the narrower point that the flood-destroyed church has not been excavated. The source passages did not resolve, so this can be checked against the record only."
+  },
+  {
+   "answer_words": "dated by its own words to the years of our bishop and the siege",
+   "source_words": "Its own inscription dates it securely to the years of our bishop and the siege.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: unexplained reference. The bishop and the siege are never named or dated, so a general reader cannot place the date (syr.dw.remains text)."
+  },
+  {
+   "answer_words": "What is known of us comes not from buildings but from texts.",
+   "source_words": "And legend has to be sorted carefully from record.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: omission. The record's list of what survives ends with this caution about legend, and the answer leaves it out, so the textual channel looks cleaner than the record presents it (syr.dw.remains text, final sentence)."
+  }
+ ]
+}

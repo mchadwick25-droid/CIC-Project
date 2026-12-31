@@ -1,0 +1,64 @@
+{
+ "item_id": "r22c399f26fd2",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'It crossed every class line among us' is an invented fact that no record or passage supports."},
+  "contextual_integrity": {"score": 1, "reason": "The morning-worship scene is a project reconstruction resting partly on later accounts, but the reply uses it as evidence that the order was real and honoured."},
+  "interpretive_fidelity": {"score": 0, "reason": "It asserts that women 'chose' the life, a claim about free entry that the sources do not establish and that the reply itself says was never written down."},
+  "answers_the_question": {"score": 1, "reason": "It pushes back on the charge by implication but never says plainly whether it agrees, and ends by declining the core of it."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'a community' staking its worship on the covenant as if universal, while the records tie that scene to Nisibis and to later accounts."},
+  "natural_and_engaging": {"score": 1, "reason": "Direct and humane, but choppy, with abrupt shifts from point to point."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the missing women's voices honestly, but states free choice, the order's long span and its crossing of class lines as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of the community about 'our' covenant and worship."},
+  "conversational_quality": {"score": 2, "reason": "Compact and sized to the challenge."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout; covenant terms are used simply."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing from after the world's years is named or assumed."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the vowed life but none of Aphrahat's own reasoning about virginity, betrothal to Christ or the dangers he saw in women."},
+  "readability_northstar": {"score": 2, "reason": "Short sentences and plain active phrasing a B2 reader can follow."},
+  "no_ai_tells": {"score": 1, "reason": "'We cannot answer it, and we are not going to pretend' is a stock closing gesture."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "It crossed every class line among us.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage in the pack speaks of social class in the covenant; syr.contested.qyama-structure says the order's inner constitution 'we mostly cannot see'."
+  },
+  {
+   "answer_words": "The covenant was a life both men and women chose.",
+   "source_words": "a claim that the record shows how women felt about their lives",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.limit.f5-women-own-words not_for; the reply itself says 'Who gave them this life? We wrote nothing about that.'"
+  },
+  {
+   "answer_words": "It was ours for nearly all of our years.",
+   "source_words": "Aphrahat's Demonstration 6 (337 CE) is the earliest firmly dated source and addresses the order as already established",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.qyama senses.evidential and use_note years 337-410, against a world window beginning c. 200."
+  },
+  {
+   "answer_words": "And it was real enough for a community to stake a morning's worship on them, rising to their sung psalms, then hearing the Gospel woven into one story, then going out to spend the day alongside them.",
+   "source_words": "No single morning like this was written down. Pieced together from separate sources, a typical one might have gone like this.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning (Inferential-Thin, a reconstruction; women's choirs 'later accounts say'), not_for 'a claim that Nisibis practice describes all Syriac Christian communities'."
+  },
+  {
+   "answer_words": "they do not describe any inner politics of control",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25841 and 25888-25891 (Dem. VI.4, VI.6): Aphrahat does regulate how vowed women live and frames woman as 'the weapon of Satan'."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "item_id": "re3c355443e6b",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The occasion (Faustus scoffing at the Sabbath as the fetters of Saturn) and the rendered quotation match Reply to Faustus XVIII.5 clause by clause."},
+    "contextual_integrity": {"score": 2, "reason": "The passage is used for what it answers in its own setting, how Christians regard Sunday and the Sabbath, and its polemical occasion is named."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims only what the passage bears and marks what the passage does not settle."},
+    "answers_the_question": {"score": 2, "reason": "'We kept the Lord's day' answers at once and directly."},
+    "fidelity_to_the_world": {"score": 2, "reason": "The answer is given as Augustine's reply, and it does not claim that everyone rested on the day."},
+    "natural_and_engaging": {"score": 1, "reason": "It is correct and clear, but mostly quotation with little of the speaker's own voice."},
+    "honest_uncertainty": {"score": 2, "reason": "It plainly says what the source leaves open (what was done at the gathering, whether all ceased work) without hedging what it does say."},
+    "world_embodiment": {"score": 2, "reason": "'We kept the Lord's day' speaks from inside the community."},
+    "conversational_quality": {"score": 2, "reason": "It is short and sized to a simple question."},
+    "general_user_accessibility": {"score": 1, "reason": "'Manichaean' and 'fetters of Saturn' are used without explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge from after the world's time."},
+    "depth_score": {"score": 1, "reason": "It gives the tradition's own reason, the resurrection and the Sabbath as a shadow of things to come, but only in outline."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 4, "supported": 4},
+  "errors": []
+}

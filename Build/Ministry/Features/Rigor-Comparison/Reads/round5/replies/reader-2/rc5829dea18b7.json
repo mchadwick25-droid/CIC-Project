@@ -1,0 +1,38 @@
+{
+ "item_id": "rc5829dea18b7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius line is given in quotation marks as 'For he was made man, so that we might be made God', which is the project's modern rendering, not the source's 'For He was made man that we might be made God'; the meaning is unchanged."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's 'God the Word', Origen's 'God the Word', the Ad Afros baptismal confession and On the Incarnation 54 are each used as they work in their own settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "It gives the pre-Nicene teachers a flat confession that Word and Spirit are 'not lesser gods and not created things', with no sign of the subordinationist-sounding language the record warns about."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once on the Son and the Spirit and their relation to the Father."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows the Nicene struggle, but merges Clement and Origen into the later Nicene position without noting where their language differs."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member telling the story of his church's fight, with the image of a word that 'fenced in' worship."},
+  "honest_uncertainty": {"score": 1, "reason": "It admits there was no fully worked-out account, but presents the pre-Nicene confession of the Spirit as not created as more settled than Origen's own hesitations allow."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's worship, baptism and controversy."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a deep doctrinal question, and it stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "Homoousios is glossed, but 'Logos', 'Arius' and 'Nicaea' arrive with little help for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything it says lies inside the world's years up to Athanasius."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own reasoning: worship before wording, the scriptural phrases captured by the other side, and only God joining us to God."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "In his book on the Incarnation, Athanasius wrote: “For he was made man, so that we might be made God...”",
+   "source_words": "3. For He was made man that we might be made God",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf204_athanasius-select-works-letters.xml, On the Incarnation §54, lines 18743-18744: the reply puts the project's modern_rendering inside quotation marks as Athanasius's words, adding a comma and 'so that'."
+  },
+  {
+   "answer_words": "his Word and his Spirit are his own, not lesser gods and not created things. Clement and Origen speak of God the Word without embarrassment.",
+   "source_words": "a claim that all pre-Nicene language was already Nicene, when some sounds subordinationist",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.was-jesus-god use_note.not_for and tensions ('pre-Nicene subordinationist-sounding language vs the Nicene settlement'); alx.dw.god not_for ('a claim that the Word's and Spirit's full divinity was stated with clarity before Nicaea'). The reply gives no sign of this tension."
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+source_file: allen-william_admonition-to-the-nobility-and-people-of-england_1588.txt
+assignments:
+- row_id: allen-william_admonition-to-the-nobility-and-people-of-england_1588--allen-admonition-to-the-nobility-and-people-of-england-1588
+  work: Allen, Admonition to the Nobility and People of England (1588)
+  author: allen-william
+  locus: whole file
+  atlas_ids:
+  - recusant-english-catholicism
+  role: tradition
+  confidence: needs-ruling
+  note: Allen's Admonition of 1588 in support of the Spanish invasion, an EEBO microfilm copy. It
+    sits on the nearest entry because S-112 is not on the tree. OCR poor, so it is a second witness
+    only. Held for S-112.

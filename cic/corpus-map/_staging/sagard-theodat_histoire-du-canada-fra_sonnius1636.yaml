@@ -1,0 +1,13 @@
+source_file: sagard-theodat_histoire-du-canada-fra_sonnius1636.txt
+assignments:
+- row_id: sagard-theodat_histoire-du-canada-fra_sonnius1636--histoire-du-canada
+  work: Sagard-Théodat, Histoire du Canada (1636)
+  author: sagard-theodat
+  locus: the whole file; livre II from file line 5156
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: tradition
+  confidence: assigned
+  note: 'The Recollets'' history of their Canadian mission from 1615 to the English capture of Quebec,
+    written in the entry''s window (1610-1650). Second witness: OCR poor.'
+  language: fra

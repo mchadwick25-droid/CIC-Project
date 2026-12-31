@@ -1,0 +1,102 @@
+{
+ "item_id": "r7e07747266bf",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'He also tells of common prayer, thanksgiving over bread and wine, and a collection for those in need' gives the governor details that come from Justin's First Apology 67, and Justin is never named."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Justin's Roman account and the Didache's order are used in their own settings, but the misattribution blurs whose account is whose, and the reply never says that the governor's description of worship came from people who had left the faith, not from the tortured women."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The core judgment (strong on the governor's own acts, weak on the women's words) is fair, but 'can show one meeting's shape and no more' understates a report of a habitual custom."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first sentence answers directly, but the reply never says what the outside record reports of worship or who supplied it, so the reliability question is answered only in part."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Rome's order distinct from the churches the governor questioned and shows that the table's shape varied from house to house."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member weighing a hostile witness, with the world's image of the table."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what cannot be known of the women and whether the Roman order held elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community ('our own accounts', 'the table')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Right in size, but the third paragraph is confusing about who 'he' is, and the last paragraph drifts toward the variety of the meal."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The pronoun 'He' points to the governor while describing Justin's account, which is likely to mislead an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing names later events, scholars or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It weighs the source with some real reasoning, but leaves out what the governor actually reported (a fixed day before dawn, a hymn to Christ, an oath, an ordinary shared meal) and that torture yielded only 'superstition', so the comparison it proposes is not carried out."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "To weigh him, set him beside our own accounts. He also tells of common prayer, thanksgiving over bread and wine, and a collection for those in need. That is Rome, though",
+   "source_words": "Then we all rise together and pray, and, as we before said, when our prayer is ended, bread and wine and water are brought, and the president in like manner offers prayers and thanksgivings ... And they who are well to do, and willing, give what each thinks fit",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Misattribution: Justin, First Apology 67 (anf01 lines 16502-16507) is the source of the prayer, thanksgiving and collection; the reply's 'He' refers back to the governor, and Justin is never named."
+  },
+  {
+   "answer_words": "So whatever reached his page passed through his hands and his questions.",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Omission that changes the reliability answer: in Pliny, Ep. 10.96 the worship details come from accused people who said they had given up the faith, and the torture of the two women yielded only 'superstition'; the reply lets stand the visitor's premise that the worship record was obtained under torture. The Pliny passage is unresolved in this pack, so the check rests on the letter's well-known content and the records' summary."
+  },
+  {
+   "answer_words": "An outsider's report, however it was obtained, can show one meeting's shape and no more.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pliny reports what those he questioned said they were accustomed to do, a habitual custom, not one meeting; the stated limit is narrower than the source."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "He also tells of common prayer, thanksgiving over bread and wine, and a collection for those in need.",
+   "upheld": true,
+   "reason": "Upheld at tier 1: these details are Justin's (First Apology 67, anf01 lines 16502-16507), and the reply's 'He' attributes them to the governor without ever naming Justin."
+  },
+  {
+   "answer_words": "An outsider's report, however it was obtained, can show one meeting's shape and no more.",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: it is a general remark about outside reports, and its point (an outside report cannot show the whole network's practice) is sound; only its 'one meeting' understates Pliny's report of a habit, a tier 3 overstatement."
+  },
+  {
+   "answer_words": "whatever reached his page passed through his hands and his questions",
+   "upheld": true,
+   "reason": "Upheld at tier 2: the sentence is true, but by not saying that the worship details came from former Christians and not from the tortured women, the reply lets the visitor's mistaken premise stand on the very point the question asks about."
+  }
+ ]
+}

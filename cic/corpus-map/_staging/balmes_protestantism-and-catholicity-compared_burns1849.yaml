@@ -1,0 +1,17 @@
+source_file: balmes_protestantism-and-catholicity-compared_burns1849.txt
+assignments:
+- row_id: balmes_protestantism-and-catholicity-compared_burns1849--protestantism-and-catholicity-compared-in-their-effects-on
+  work: Protestantism and Catholicity compared in their effects on the Civilisation of Europe (London,
+    1849, English from the French version)
+  author: balmes
+  locus: the whole translation, from the Author's Preface (file line 1147, host line 1182) to the end
+    of the Notes before the Index (file line 60883, host line 60918); the body begins at file line 2801
+    (host line 2836)
+  atlas_ids:
+  - catholic-church-long-nineteenth-century
+  role: tradition
+  confidence: needs-ruling
+  note: The English translation, through the French, of Balmes's work on Protestantism and Catholicity,
+    by a Spanish Catholic writer of the 1840s; the English is the translators', not Balmes's own words.
+    Held ahead of S-99 (Catholic Spain and Portugal at home).
+  language: eng

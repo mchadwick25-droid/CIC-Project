@@ -1,0 +1,94 @@
+{
+ "item_id": "rdc9b13b880a0",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The creation, free-will and Bardaisanite-song points match the records and Sozomen III.16, but the flat 'Outside' leaves out the attested tradition of his church standing, which the pack's Eusebius note calls 'very conflicting' reports."},
+  "contextual_integrity": {"score": 1, "reason": "Ephrem's polemical boundary is used as the community's plain verdict without marking it as hostile polemic, which the records name it as."},
+  "interpretive_fidelity": {"score": 1, "reason": "'As our people drew the line' marks the verdict as the community's, but it turns one teacher's construction into the whole people's teaching, while the record keeps church standing and doctrine as separate tests."},
+  "answers_the_question": {"score": 2, "reason": "The Representative gives its view in the first word and then gives reasons; the Facilitator's refusal to sum up the scholarship does not stop the visitor's actual request, 'your real view', from being answered."},
+  "fidelity_to_the_world": {"score": 0, "reason": "A boundary the records call 'substantially Ephrem's own rhetorical achievement', which Aphrahat never draws by name, is given as what 'our people' held, and the close says outright the view is 'ours, not one person's'."},
+  "natural_and_engaging": {"score": 1, "reason": "The middle paragraph about a neighbor in the same streets and verse forms is vivid, but the closing system label and the Facilitator's 'its' for Mar Yausep jar."},
+  "honest_uncertainty": {"score": 1, "reason": "It notes agreement on free will, but it leaves out the tradition that Bardaisan stayed in the church as deacon or presbyter, so the verdict reads as more settled than the record allows."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly from within as a member remembering a rival, but the last sentence steps outside to describe the speaker as a representative of a category."},
+  "conversational_quality": {"score": 1, "reason": "The Facilitator's procedural preamble is long for what it delivers, though the Representative's part is well sized."},
+  "general_user_accessibility": {"score": 2, "reason": "The theological points are in plain words an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'I am a representative of Syriac Christianity (Edessa/Nisibis)' puts the project's own label in the Representative's mouth."},
+  "depth_score": {"score": 1, "reason": "It names the real points of disagreement and agreement but leaves out the resurrection question and the gap between church standing and doctrine that the debate turns on."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "I am a representative of Syriac Christianity (Edessa/Nisibis)",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative uses the project's own label for the world."
+  },
+  {
+   "answer_words": "Outside, as our people drew the line",
+   "source_words": "The boundary is substantially Ephrem's own rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.heresiological-self-definition; syr.contested.bardaisan-nicene-floor concedes his church standing as deacon or presbyter; Eusebius IV.30 note: 'Our reports in regard to him are very conflicting.'"
+  },
+  {
+   "answer_words": "so the view I can give you is ours, not one person's",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god tensions: the reply denies the very one-author dependence the record names."
+  },
+  {
+   "answer_words": "not from eternal elements that drifted into order",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record says 'pre-existent rather than created from nothing'; 'drifted into order' is a polemical gloss not shown in the pack's resolved passages."
+  },
+  {
+   "answer_words": "I'll ask Mar Yausep what its own writings and witnesses say",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the Facilitator calls the Representative 'its'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Outside, as our people drew the line",
+   "upheld": true,
+   "reason": "The records name the boundary as Ephrem's construction and concede Bardaisan's attested church standing, so presenting it as the whole people's line flattens a contested matter onto one author."
+  },
+  {
+   "answer_words": "so the view I can give you is ours, not one person's",
+   "upheld": true,
+   "reason": "It expressly denies the one-author dependence that syr.dw.god and the gravity record name."
+  },
+  {
+   "answer_words": "I am a representative of Syriac Christianity (Edessa/Nisibis)",
+   "upheld": true,
+   "reason": "This is the project's own label for the world, put in the Representative's voice, a measure 11 breach."
+  },
+  {
+   "answer_words": "I am a representative of Syriac Christianity (Edessa/Nisibis), so the view I can give you is ours, not one person's.",
+   "upheld": true,
+   "reason": "Same sentence: it uses the project's framing words in the Representative's voice."
+  },
+  {
+   "answer_words": "Outside, as our people drew the line, though on one great point we stood with him.",
+   "upheld": true,
+   "reason": "It leaves out the positively attested tradition of his church standing and gives a contested matter as settled for the whole people."
+  },
+  {
+   "answer_words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here. ... Their work is too varied to sum up in a line, so I won't treat any short summary of it as settled.",
+   "upheld": false,
+   "reason": "The visitor's request was for the Representative's 'real view', which is answered at once; the Facilitator's refusal to sum up the scholarship is a craft weakness, not a misleading tier 2 non-answer."
+  }
+ ]
+}

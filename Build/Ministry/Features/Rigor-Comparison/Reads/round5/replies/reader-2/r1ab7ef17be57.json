@@ -1,0 +1,70 @@
+{
+ "item_id": "r1ab7ef17be57",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen rendering matches De Principiis preface 2 clause by clause, and the Arsinoe details (three days, Coracion persuaded, Nepos's book) match the cited Eusebius chapter."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's sentence is used for what it does in his preface, fixing the boundary before inquiry, and Dionysius's account is marked as one bishop's own report."},
+  "interpretive_fidelity": {"score": 1, "reason": "The neat three-stage scheme (teachers, then bishop, then council) and 'he saw inquiry as devotion' are project reconstructions given as plain fact."},
+  "answers_the_question": {"score": 2, "reason": "It answers both halves early: who decided, and what evidence shows how."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It says outright that Dionysius's patient argument was 'our best way of deciding, not our only or usual one' and keeps the harder side of enforcement in view."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a reflective member weighing his own record, with concrete scenes rather than abstractions."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where the evidence is one-sided and thin rather than presenting the process as fully documented."},
+  "world_embodiment": {"score": 1, "reason": "Much of the evidence section speaks as a modern source critic ('comes through one historian's selection', 'reach us only in translations') rather than from within the world."},
+  "conversational_quality": {"score": 1, "reason": "A little long, with a closing paragraph of source-critical caveats that partly repeats the previous one."},
+  "general_user_accessibility": {"score": 1, "reason": "Nicaea, the 'disputed confession' and Nepos's teaching are named without saying what they were about."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice speaks from the modern library: Origen's Greek as unavailable, Nepos's book as lost, and Origen's works as reaching 'us' only in later translations, none of which was true for an Alexandrian of these years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own measure (the apostolic rule), Origen's own words, and a worked case with its limits."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 16, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "We hold those words in a Latin version, not in his own Greek.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.source.origen-de-principiis is English of Rufinus's Latin (made 398); Origen's Greek circulated in Alexandria throughout the world's years, so the loss of the Greek is a later reader's vantage, taken from the record's use_note."
+  },
+  {
+   "answer_words": "the arguments survive only in his summary, Nepos's book is lost, and the villagers never speak in their own voice",
+   "source_words": "This work of Nepos has entirely perished.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41290-41382 (HE VII.24.2): 'has entirely perished' is the modern NPNF editor's note; Dionysius himself had and quoted the book, so its loss is not knowledge from inside the world."
+  },
+  {
+   "answer_words": "Much of what survives comes through one historian's selection, the many who could not write left almost nothing, and some of Origen's works reach us only in translations made by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text: a modern library's account of transmission (Eusebius as filter, Rufinus's Latin translations), spoken as the Representative's own knowledge."
+  },
+  {
+   "answer_words": "The evidence is mostly our own books, which were public from the start and can still be checked by name.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.record (project-authored): no source passage in the pack shows the books were 'public from the start', and 'can still be checked' leans on their survival to the visitor's day."
+  },
+  {
+   "answer_words": "first the teachers, then the bishop, and at the end the council",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.councils (project-authored synthesis); the Athanasius De Decretis source for the Nicaea stage did not resolve in the pack, so the tidy sequence is the record's reconstruction, not a source statement."
+  },
+  {
+   "answer_words": "after Nicaea the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.church-failure and alx.force.post-nicene-authority-shift rest on Festal Letters and De Decretis, neither of which resolved in the pack; no passage shown supports 'our own sources tell it as the church's own act'."
+  }
+ ]
+}

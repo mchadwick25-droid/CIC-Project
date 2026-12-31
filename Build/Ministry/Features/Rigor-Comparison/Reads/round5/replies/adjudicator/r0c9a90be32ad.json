@@ -1,0 +1,50 @@
+{
+ "item_id": "r0c9a90be32ad",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (a lifelong vow for men and women, town life, the open question of rule and enclosure, the 'single ones' tied to the Only-Begotten) match the records, and no quotation is made."},
+  "contextual_integrity": {"score": 1, "reason": "Demonstration VI is drawn on for the order's character while its own frame on women ('she is the weapon of Satan', VI.6) goes unmentioned, though it bears on the visitor's charge."},
+  "interpretive_fidelity": {"score": 1, "reason": "'our record does not show it' claims more than a men-only record can bear, since Aphrahat's text does show a strongly gendered frame, even if not one of control."},
+  "answers_the_question": {"score": 2, "reason": "It answers the challenge in its first words and then explains why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names that what is known rests on two men's texts and keeps their view apart from the unrecorded view of the women."},
+  "natural_and_engaging": {"score": 2, "reason": "It holds its ground calmly, without defensiveness, and closes with a fair, pointed question."},
+  "honest_uncertainty": {"score": 1, "reason": "It separates settled, open and silent matters well, but the flat 'No' hides material in Aphrahat that partly supports the visitor's concern."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as one for whom the vow meant a whole life given undivided."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a pointed challenge and stays direct."},
+  "general_user_accessibility": {"score": 1, "reason": "'the poet across the frontier' leaves Ephrem unnamed and 'the watch' unexplained, though the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only from its own record and years, with no later body, event or present-day framing."},
+  "depth_score": {"score": 1, "reason": "It gives the order's character but none of Aphrahat's own reasoning in Demonstration VI, such as his counsel on how vowed men and women should live, which would meet the charge head-on."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No, we cannot grant that, because our record does not show it.",
+   "source_words": "for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Demonstration VI.6, lines 25888-25891; VI.3, lines 25809-25835, lists women as the adversary's means against men. The record is not silent on gender, so the flat denial overstates."
+  },
+  {
+   "answer_words": "the poet across the frontier",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: accessibility. Ephrem is not named, so an ordinary visitor cannot tell who 'the poet' is."
+  },
+  {
+   "answer_words": "They stayed in town among their own kin",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "npnf213 Demonstration VI.4, lines 25835-25843; 'among their own kin' rests on the term record and unvendored studies, and sits a little uneasily beside Aphrahat's counsel on separate dwelling."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "No, we cannot grant that, because our record does not show it.", "upheld": true, "reason": "Demonstration VI calls woman 'the weapon of Satan' and frames the vowed life around avoiding the 'daughters of Eve', so the record bears on the charge and the flat denial leaves that out."},
+  {"answer_words": "They stayed in town among their own kin and served the congregation through the fast, the watch, the vigil and the singing.", "upheld": false, "reason": "Aphrahat's counsel forbids vowed men and women living together, not living in town, and the term record carries town residence and service as the order's attested character, so this is at most a craft-level stretch on 'kin'."}
+ ]
+}

@@ -1,0 +1,11 @@
+source_file: acta-sanctae-sedis_v41-lat_1908.txt
+assignments:
+- row_id: acta-sanctae-sedis_v41-lat_1908--acta-sanctae-sedis-volume-41
+  work: Acta Sanctae Sedis; volume 41
+  author: acta-sanctae-sedis
+  locus: whole
+  atlas_ids:
+  - the-catholic-church-pius-x-to-the-council
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (NA-08): the text as first printed, vendored whole.'

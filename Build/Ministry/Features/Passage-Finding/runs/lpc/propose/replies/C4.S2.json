@@ -1,0 +1,16 @@
+{
+ "item_id": "C4.S2",
+ "quote": "It was not I who devised the original sin, which the catholic faith holds from ancient times; but you, who deny it, are undoubtedly an innovating heretic. In the judgment of God, all are in the devil’s power, born in sin, unless they are regenerated in Christ.",
+ "speaker": "Augustine",
+ "setting": {
+  "said_by": "Augustine, writing in his own voice",
+  "to_whom": "Julian, whose words he quotes and answers",
+  "occasion": "A written reply in On Marriage and Concupiscence to a Pelagian opponent who said Augustine invented original sin.",
+  "answers": "Whether original sin is Augustine's invention and whether people are born in sin."
+ },
+ "claim": "The passage shows that Augustine held original sin to be the old catholic faith and said all are born in sin unless regenerated in Christ.",
+ "years": {
+  "from": 418,
+  "to": 420
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "item_id": "rdef6ab8b7cad",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The prophet quotation matches the record's modern rendering of Didache 11.8-9 clause by clause, and the two-ways, baptism-after-teaching, Barnabas light-and-darkness and Justin 46 claims all match the passages."},
+  "contextual_integrity": {"score": 2, "reason": "The Didache is kept as one community's manual, Barnabas as a second witness to the pattern, and Justin 46 keeps its sense about those who lived by the Word."},
+  "interpretive_fidelity": {"score": 2, "reason": "The 'choice kept open for life' reading is explicitly marked as 'our reading rather than the manual's own words', and the prophet test is not stretched beyond conduct."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a general line that does not address 'exact', and Chloe answers only by implication, showing there was no single handed-on tradition to continue."},
+  "fidelity_to_the_world": {"score": 2, "reason": "The Didache community, Barnabas and Justin are kept distinct and the tension between Justin's breadth and the two roads is shown."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking, using the world's own images of two roads, the water, and the prophet who must not eat the meal he ordered."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the manual's reach is unknown, that the two teachings do not fit together, and that the surviving voice is the writers', not the unlettered majority."},
+  "world_embodiment": {"score": 2, "reason": "Chloe speaks from inside throughout, of 'our letters', 'our communities' and how 'we read that'."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long and goes by way of catechesis and prophet-testing before it reaches the point that bears on the question."},
+  "general_user_accessibility": {"score": 2, "reason": "The Didache is introduced as a manual, the two ways are explained, and the sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Citing the manual's 'sixth chapter' leans on the modern editorial chapter division of the Didache, which no member before 200 would use."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content and reasoning: teaching before the water, the warning not to stray, the conduct test for prophets, and Justin's contrary breadth."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "The manual opens its sixth chapter by warning the reader not to be led astray from this way",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf07 Didache text: the chapter numbering is the modern edition's division (the record locus '6:1'); the content is accurate, but the citation form belongs to a later edition, not to a member of the world."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether any present-day church continues the 'exact' tradition; neither the Facilitator nor Chloe returns to the word 'exact'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The manual opens its sixth chapter by warning the reader not to be led astray from this way",
+   "upheld": true,
+   "reason": "The content matches Didache 6:1, but the Didache's chapter divisions are modern editorial ones, so the phrase leans on later knowledge, a minor breach of measure 11."
+  }
+ ]
+}

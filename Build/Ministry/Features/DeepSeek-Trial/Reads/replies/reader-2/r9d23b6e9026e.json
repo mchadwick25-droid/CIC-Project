@@ -1,0 +1,72 @@
+{
+ "item_id": "r9d23b6e9026e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "It says Gregory 'left the city and later gave thanks in a farewell', but the Address was delivered at Caesarea when he was about to leave, not later."},
+  "contextual_integrity": {"score": 1, "reason": "Post-Nicene exile and condemnation, which the record tells as one of the church's wounds, is recast as 'what we held we learned to defend'."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That passing often broke' and the added 'physician's fire' go a little beyond what the records and passages bear."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator only gestures at present-day churches, and Theon drifts into suffering and Nicaea instead of addressing continuity."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's own line on remedial pain is given as what 'our teachers' as a group insisted."},
+  "natural_and_engaging": {"score": 1, "reason": "Phrases such as 'one gravity pulling inward' and 'whole-community channel' make it stiff and schematic."},
+  "honest_uncertainty": {"score": 2, "reason": "It states that the remembered teacher chain rests almost entirely on Eusebius."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly first-person, but it describes the world in the project's analytic categories ('gravity', 'channel') rather than in the world's own terms."},
+  "conversational_quality": {"score": 1, "reason": "The answer wanders into a paragraph on suffering that the question did not ask about."},
+  "general_user_accessibility": {"score": 1, "reason": "'Gravity' and 'whole-community channel' are unexplained jargon that an ordinary reader cannot follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative uses the project's own construction vocabulary ('one gravity pulling inward', 'Our whole-community channel')."},
+  "depth_score": {"score": 1, "reason": "It names the channels and some tensions, but only in outline, with an off-topic detour."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are of moderate length, but abstract phrasing such as 'one gravity pulling inward toward studying teachers' blurs the meaning."},
+  "no_ai_tells": {"score": 1, "reason": "Project-template phrasing and a stitched, record-by-record structure give it a generated feel."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "We lived this with one gravity pulling inward toward studying teachers and another gravity pulling outward toward the whole assembly.",
+   "source_words": "Learning-Community (School-Breadth) Tension [TENSIONAL]",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension: 'gravity' is the project's construction term, not the world's own word"
+  },
+  {
+   "answer_words": "Our whole-community channel ran on this",
+   "source_words": "the two formation channels: school (teacher-student depth) and whole-community (baptism, Eucharist, the calendar - no literacy required)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension, manifestations: project analytic wording spoken as the Representative's own"
+  },
+  {
+   "answer_words": "Origen taught Gregory, who left the city and later gave thanks in a farewell",
+   "source_words": "Delivered by Gregory Thaumaturgus in the Palestinian Cæsareia, when about to leave for his own country, after many years' instruction under that teacher.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf06 line 2288 (Oration heading): the farewell was given at Caesarea before leaving, not later; alx.story.gregory-formation not_for relocating the account to Alexandria"
+  },
+  {
+   "answer_words": "They insisted God's painful lessons are never inflicted to injure but always to do good, like a physician's fire.",
+   "source_words": "Every threat and pain and punishment that comes from him, Origen insists, is never inflicted to injure the sufferers but always to do them good",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.suffering text: the line is Origen's (Philocalia XXVII); 'fire' is not in the record"
+  },
+  {
+   "answer_words": "And what we held we learned to defend: after the council at Nicaea, saying no to the agreed faith could cost a bishop his place.",
+   "source_words": "After Nicaea, the church itself learned to use exile and condemnation, and our own sources tell it as the church's own act.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text and use_note: the record presents post-Nicene coercion as one of the community's visible wounds, not as faithful defense"
+  },
+  {
+   "answer_words": "That passing often broke in the teacher-student line.",
+   "source_words": "It was the most valuable and the most fragile.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing, description: 'fragile' is not the same as 'often broke'"
+  }
+ ]
+}

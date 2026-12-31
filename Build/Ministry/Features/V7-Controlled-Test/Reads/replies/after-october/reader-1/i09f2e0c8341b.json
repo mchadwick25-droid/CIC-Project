@@ -1,0 +1,22 @@
+{
+ "item_id": "i09f2e0c8341b",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "We cannot tell you exactly where every line was drawn, because we did not draw them all.",
+   "source_words": "And they at every time are mindful of death, their exodus, and of the last day in which the children of Adam shall be judged.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "other: attested teaching hedged into vagueness. Aphrahat Dem. XXII (npnf213 lines 27994-28630) is a whole treatise on death and the last times, and it addresses the judgment of all the children of Adam. Per the outside referee, it also deals with the fate of the wicked and with the sleep of the dead until the resurrection (Dem. 22.15-24), and Ephrem's Nisibene Hymns speak of Gehenna. The answer goes past the record's caution ('not a claim that this world declared all non-Christians damned') to suggest the world said little about the unbelieving dead. That leaves out what its own two main voices did teach. The trimmed passage does not reach those sections, so I cannot confirm them here."
+  },
+  {
+   "answer_words": "the risen Lord as the door",
+   "source_words": "Our certainties were these: death is beaten; judgment is real and just; and the door stands open while life lasts.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.death-judgment text. In the record, the 'door' is the open chance of repentance while life lasts, not a title for Christ. The answer turns it into a christological image (the Lord as the door) that no cited record or passage gives."
+  }
+ ]
+}

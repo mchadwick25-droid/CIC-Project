@@ -1,0 +1,50 @@
+{
+ "item_id": "r95a8acea7924",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The New Song and Logos claims match Clement and the records, but Athanasius's 'made man that we might be made God' is reported as 'drawn into God's life, while staying creatures', which adds a qualifier that is not in his sentence."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's New Song is used as it works in the Exhortation, as the Word remaking people, and Athanasius's line is used as his account of why the Word became man."},
+  "interpretive_fidelity": {"score": 1, "reason": "The images 'the doctor walking into the sickness' and 'unbreakable life let loose' come from project records and are given as the world's own without a text behind them in the pack."},
+  "answers_the_question": {"score": 2, "reason": "It says in the first sentence who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Clement and Athanasius for their own images and says the unlettered majority's own words are not kept."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own imagery of the New Song and stones made into people."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the exact wording of the Son's relation to the Father as late work and names the silence of those who could not read."},
+  "world_embodiment": {"score": 2, "reason": "Theon speaks as a member: 'to us', 'our teachers', 'we baptized'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to a deep but simple question."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos and Christ are explained before they are used."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nicaea falls inside the world's years, and nothing reaches past them; the 'one movement' line restates a conviction the world's records give in its own voice."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own images and reasoning: the Logos as maker and healer, the New Song, and sharing in God's life."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Athanasius taught that the Word became human so that we might be drawn into God's life, while staying creatures.",
+   "source_words": "For He was made man that we might be made God",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Athanasius, On the Incarnation 54 (npnf204); the qualifier 'while staying creatures' comes from alx.term.theosis, not from his sentence, and it softens 'made God'."
+  },
+  {
+   "answer_words": "So his death is the doctor walking into the sickness, and his resurrection is unbreakable life let loose in human flesh.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "These images come from alx.dw.jesus; the On the Incarnation passages behind them did not resolve in the pack, so they cannot be checked as the world's own wording."
+  },
+  {
+   "answer_words": "From the beginning we worshiped him as God's Word, and we baptized into Father, Son and Holy Spirit.",
+   "source_words": "the pre-Nicene writers speak of the Logos with subordinationist-sounding language later ruled out",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.jesus tensions: the reply marks the Nicene wording as late but does not say earlier teachers sometimes spoke of the Son in ways later ruled out."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "he is the centre that makes our reading, learning, worship and changing one movement", "upheld": false, "reason": "The phrase is plain language with no project jargon or later knowledge, and the world's own gravity record gives the same conviction in the world's voice, so it is not a breach of time or tradition."},
+  {"answer_words": "How the many who could not read named him in their own words, our record does not keep.", "upheld": false, "reason": "A member around 400 could truly say the unlettered left no writings of their own, so this does not require a later vantage."}
+ ]
+}

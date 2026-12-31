@@ -1,0 +1,93 @@
+{
+ "item_id": "reeed377499bf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No source passages resolved, but the named facts (Tatian's harmony around 172, Aphrahat's use of it, Ephrem's commentary, the uncertain date of the name) match the records and are not false as far as can be checked."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or lifted out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'For all our years, the Gospel was one continuous woven story' and 'never the Gospel in our churches' state more than the evidence can bear, since separated Syriac gospels were also known in this period and the records cite no primary passage."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and directly that the decision lies outside its years, then gives what it can."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The symbol-and-type method, which the record says rests 'above all on Ephrem', is presented as 'our teaching' in general."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own terms and the image of the woven story."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the uncertain date of the name well, but it presents the harmony's exclusive use as settled when that is less certain."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world, as 'our churches' and 'we'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The raza/shrara paragraph is a little beyond what the question needs."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the raza bound to its shrara' is glossed only loosely, and 'type' is used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Whatever came to replace the harmony after us' leans on knowledge that the harmony was replaced, though it is framed by the visitor's premise."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the harmony's place in worship and a gesture at the reading method, but little of the world's own reasoning about the one story."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "For all our years, the Gospel was one continuous woven story, read aloud in worship.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage resolved (Petersen not vendored; the Arabic harmony and Aphrahat loci unresolved); 'for all our years' leaves no room for the separated gospel text that also circulated in Syriac in this period."
+  },
+  {
+   "answer_words": "The Peshitta, as you are calling it, was never the Gospel in our churches.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.contested.rabbula-peshitta concedes Vööbus's argument that the Peshitta's composition predates Rabbula; no source in the pack supports 'never'."
+  },
+  {
+   "answer_words": "Our teaching moved by symbol and type more than by formal logic, and the sung hymn was its natural home.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method: 'This rests above all on Ephrem. Aphrahat's use of types is real but plainer'; the reply generalizes it to 'our teaching'."
+  },
+  {
+   "answer_words": "Whatever came to replace the harmony after us",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The Representative's window ends around 410; the phrase grants that the harmony was replaced, which is knowledge from after its years, although it rests on the visitor's premise."
+  }
+ ]
+}

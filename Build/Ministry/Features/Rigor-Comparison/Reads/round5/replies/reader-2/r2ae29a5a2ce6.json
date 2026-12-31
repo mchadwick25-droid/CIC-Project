@@ -1,0 +1,86 @@
+{
+  "item_id": "r2ae29a5a2ce6",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The Ephrem lines are a modern rendering presented in quotation marks as his words rather than the Morris text, though the content matches Pearl Hymn I.1, and the other attributions hold."},
+    "contextual_integrity": {"score": 2, "reason": "The Pearl hymn and Aphrahat's Demonstration XXI reply to the taunt are each used in keeping with their own setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "'We asked no deeper questions' about the bread and cup overclaims, since Ephrem's own Pearl hymn in the pack dwells on 'the Body of our Lord which is well-refined'."},
+    "answers_the_question": {"score": 0, "reason": "The Facilitator gives only a vague gesture ('Many churches today trace part of their story...') without naming or weighing any continuity, and the Representative then talks about doctrine and teaching method, which is not the question."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Persian side and Roman-side Edessa carefully apart, but it presents Aphrahat's house image as what 'our teachers' taught."},
+    "natural_and_engaging": {"score": 1, "reason": "The Representative's opening sentence about Adam's transgression is an abrupt jump unconnected to the visitor's question, though the later imagery is vivid."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest about the women's singing and the silences, but the Facilitator hedges a question with a knowable answer into near-nothing."},
+    "world_embodiment": {"score": 2, "reason": "The Representative speaks as a member throughout, using the community's own practices and images."},
+    "conversational_quality": {"score": 0, "reason": "It is a long lecture on doctrine, hymnody, persecution and Edessa's milieu in reply to a simple question about present-day continuity."},
+    "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and the 'daughters of the covenant' appear without explanation."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'It is told' leans on later accounts (the record says the singing is 'reported only by later men's accounts'), and 'Shapur II' and 'Ephrem the Syrian' are outside naming conventions."},
+    "depth_score": {"score": 2, "reason": "The Representative gives real tradition content: Aphrahat's house of faith, the madrasha, the pearl, and the roll-call of the persecuted."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 23, "supported": 5},
+  "errors": [
+    {
+      "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+      "source_words": "",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "sure",
+      "evidence": "The question asks whether any present-day church continues the tradition exactly. The Facilitator, who may speak of the present, gives no actual answer: no church named, and no plain statement that none continues it unchanged."
+    },
+    {
+      "answer_words": "We held that since Adam's transgression death has ruled over everyone, as a wound and a sickness in the whole human race",
+      "source_words": "",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "The Representative's whole contribution (doctrine of Adam, the house of faith, the madrasha, persecution, the Edessa milieu) does not address continuity with any later church."
+    },
+    {
+      "answer_words": "The bread and cup we received with reverence as the Lord's own gift, and we asked no deeper questions about how they were his.",
+      "source_words": "in its pureness a great mystery, even the Body of our Lord which is well-refined",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Ephrem, Pearl Hymn I.1 (npnf213 lines 21794-21801) reflects on the Body of the Lord. The flat claim that the community 'asked no deeper questions' rests only on the project record and is not supported by the sources."
+    },
+    {
+      "answer_words": "Ephrem the Syrian began one such hymn with a pearl in his hand: “One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty. It became a fountain, and from it I drank mysteries of the Son. I set it, my brothers, on the palm of my hand so I could examine it. I went to look at it from one side, and it showed faces on every side.”",
+      "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son. I put it, my brethren, upon the palm of my hand, that I might examine it: I went to look at it on one side, and it proved faces on all sides.",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "npnf213 lines 21794-21800. A modern paraphrase is given in quotation marks as Ephrem's words. The meaning is preserved."
+    },
+    {
+      "answer_words": "Our teachers built faith the way you build a house.",
+      "source_words": "",
+      "type": "one author as the tradition",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "syr.dw.adam-grace attributes the house image to 'the sage' (Aphrahat, Dem. I) alone. The reply widens it to 'our teachers'."
+    },
+    {
+      "answer_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches.",
+      "source_words": "Their singing in the churches is reported only by later men's accounts.",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "syr.limit.f5-women-own-words, why_sources_cannot_answer. 'It is told' has the in-window voice relying on accounts the record places later than the world's own writings."
+    },
+    {
+      "answer_words": "Its streets held pagans, a large Jewish community, Marcion's followers and Bardaisan's circle, and no single settled identity had yet formed.",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "syr.force.frontier-plural-milieu describes Edessa where the community 'took shape' (early third century, Bardaisan at Abgar VIII's court). The reply applies 'no single settled identity had yet formed' to Roman-side Edessa 'in our years' generally, including Ephrem's day."
+    },
+    {
+      "answer_words": "Aphrahat wrote his later Demonstrations while Shapur II persecuted the church",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "The regnal numeral 'Shapur II' (and 'Ephrem the Syrian' elsewhere) is a later historians' naming convention, not the in-world voice's own way of naming the king or the poet."
+    }
+  ]
+}

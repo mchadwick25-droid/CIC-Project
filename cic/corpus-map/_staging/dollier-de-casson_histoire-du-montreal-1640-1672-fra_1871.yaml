@@ -1,0 +1,22 @@
+source_file: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871.txt
+assignments:
+- row_id: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871--histoire-du-montreal
+  work: Dollier de Casson, Histoire du Montréal, 1640-1672 (printed 1871)
+  author: dollier-de-casson
+  locus: the whole text, from file line 22
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A Sulpician's own history of Montreal, written about 1672 within the entry's window. S-13 is not
+    yet on the tree; whether the entry takes the text is the tree's question. French. OCR good.
+- row_id: dollier-de-casson_histoire-du-montreal-1640-1672-fra_1871--histoire-du-montreal-new-france
+  work: Dollier de Casson, Histoire du Montréal, 1640-1672 (printed 1871)
+  author: dollier-de-casson
+  locus: the years 1640-1650
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: context
+  confidence: needs-ruling
+  note: Written about 1672, after the entry's window, about the founding of Montreal from 1640. Whether
+    the entry takes it is the tree's question. French. OCR good.

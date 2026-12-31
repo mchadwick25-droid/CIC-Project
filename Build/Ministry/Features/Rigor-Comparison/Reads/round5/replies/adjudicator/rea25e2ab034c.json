@@ -1,0 +1,81 @@
+{
+ "item_id": "rea25e2ab034c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Timothy rendering follows the record's modern rendering and the Didymus facts match Palladius, but 'Palladius does not record what his days were like' overstates an absence, since Palladius records a day of fasting, a prayer request and a vision in Didymus's cell."},
+  "contextual_integrity": {"score": 1, "reason": "Timothy's answers, headed as questions 'concerning Bishops and Clerics', are offered as 'ordinary people's questions', and Clement's urban household teaching is set around a rural farmer."},
+  "interpretive_fidelity": {"score": 1, "reason": "The household-as-formation claim is extended to an illiterate farmer without marking it, though the record says its reach to those who could not read is not attested."},
+  "answers_the_question": {"score": 1, "reason": "It says early and honestly that no farmer's account of prayer survives, but then gives rulings that say nothing about prayer and never offers what prayer itself meant in this world."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Timothy, Dionysius's disputation and Palladius's memory are each kept to their own author and none is made to speak for all Egypt."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct in tone but stiff, built around a long block quotation of canonical rulings with little of the world's own imagery of prayer."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that a farmer's inner experience is not recorded and does not invent one."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but phrases like 'what literate sources reach' and 'seen from the outside' describe the world as a historian would."},
+  "conversational_quality": {"score": 1, "reason": "A long quotation on catechumens, new mothers and incestuous marriages is not sized to a question about prayer."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechumen', 'the offering' and 'Paschal fast' are used without explanation, though 'illuminated' is glossed."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Everything cited falls inside its years, including Timothy in the 380s, and nothing leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It names the gap honestly but leaves out what the world does say about prayer, such as Clement's converse with God and 'we cultivate our fields, praising'."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "But he was a teacher of the city, not a farmer, and Palladius does not record what his days were like.",
+   "source_words": "by reason of my thoughts I had not tasted bread even up to late evening----it happened that as I sat in my seat I was overcome by sleep",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "palladius_lausiac-history_clarke1918.txt line 211 (Lausiac History IV.3-4): Palladius records Didymus asking him to pray, the story of Antony praying in the cell, and a day of fasting; only his lessons go unrecorded."
+  },
+  {
+   "answer_words": "The nearest we come to ordinary people's questions is a bishop answering them, late in our years.",
+   "source_words": "to the Questions Proposed to Him concerning Bishops and Clerics.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf214 lines 44111-44129 heading; record reading_card whose_view: 'A bishop's rulings from the 380s, not lay voices.'"
+  },
+  {
+   "answer_words": "What we can tell you is the practice around such a man, seen from the outside. The household was not a private family but a place of formation.",
+   "source_words": "How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.oikos senses.translational; the record rests on Clement's Paedagogus II-III addressed to city householders, unresolved in the pack."
+  },
+  {
+   "answer_words": "Timothy answered such questions put to him:",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 lines 44111-44129: none of Questions I, VIII, X, XI concerns prayer or a farmer's day."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "But he was a teacher of the city, not a farmer, and Palladius does not record what his days were like.",
+   "upheld": true,
+   "reason": "Palladius does record scenes of Didymus's prayer and fasting in his cell, which bear directly on the question, so the stated absence is overstated; only his lessons are unrecorded."
+  },
+  {
+   "answer_words": "The nearest we come to ordinary people's questions is a bishop answering them, late in our years.",
+   "upheld": true,
+   "reason": "The series is framed as questions on bishops and clerics, and the record says these are a bishop's rulings, not lay voices, so calling them ordinary people's questions shifts their setting."
+  },
+  {
+   "answer_words": "What we can tell you is the practice around such a man, seen from the outside. The household was not a private family but a place of formation.",
+   "upheld": true,
+   "reason": "The oikos teaching comes from Clement's urban households and the record says its reach to those who could not read is not attested, yet the reply offers it as what can be told about the farmer."
+  },
+  {
+   "answer_words": "Fasting was the body's hunger training the soul's wanting",
+   "upheld": false,
+   "reason": "The world's own fasting term record states this meaning, Clement's Paedagogus does tie the discipline of food to purging the eye of the soul, and nothing shows it false, so it is at most an unmarked gloss, not a tier 2 misreading."
+  },
+  {
+   "answer_words": "What we can show of a soul being formed reaches only the part of our community that literate sources reach, and whether it held for everyone else is left open.",
+   "upheld": false,
+   "reason": "The sentence claims no later knowledge, names no later body, and uses no project jargon; it is a member naming the limits of what was written down, a matter of embodiment rather than a breach of the world's time."
+  }
+ ]
+}

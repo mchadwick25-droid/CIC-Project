@@ -1,0 +1,19 @@
+source_file: moran_memoirs-of-oliver-plunket_duffy1861.txt
+assignments:
+- row_id: moran_memoirs-of-oliver-plunket_duffy1861--memoirs-of-the-most-rev-oliver-plunket-moran-dublin-1861
+  work: 'Memoirs of the Most Rev. Oliver Plunket (Moran, Dublin 1861): Plunket''s letters of 1670-1681'
+  author: moran
+  locus: 'Plunket''s own letters, printed inside Moran''s narrative: file lines 14587 (30 December 1670,
+    to Dr. Brennan), 12776 (29 September 1671, to the Internuncio), 14780 (sent to Rome in October 1672),
+    14264 (close of 1673, on the revenues of the sees), 15416 (23 September 1674, to the Archbishop of
+    Tuam, in the original English), 13481 (4 August 1677, to the Secretary of the Sacred Congregation)
+    and 20162 and 21206 (extracts of his last letters, 22 June and 2 July 1681); the correspondence chapter
+    (Chapter XXII) begins at file line 18796'
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: The frame, the narrative and the translations are Moran's of 1861; the voice of the 1669-1681
+    Archbishop of Armagh is in the letters printed within it (the earliest I located is of 30 December
+    1670, the latest of 2 July 1681). Held ahead of S-14 (Catholic Ireland rows).
+  language: eng

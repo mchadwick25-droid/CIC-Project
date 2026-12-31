@@ -1,0 +1,89 @@
+{
+ "item_id": "i43189a8494dd",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The persecution details follow alx.dw.empire and nothing is misquoted, but 'The church met openly' and 'Our meeting places were known' are stated as fact and appear in no cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "alx.dw.record's point that the world's books were public and checkable, and Origen's written reply to Celsus made at Ambrosius's request, are pressed into service as evidence that the community assembled openly, a looser use than their setting supports."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Calling a list that includes 'Bishops fled' 'courage in the open, not concealment' goes past the record and contradicts the answer's own later concession that bishops fled."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Both readers agree, and rightly: it answers no in the first line and then gives its reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ruling for the second reader: no single author is made to speak for the world, and the answer itself allows variation ('some did flee - bishops among them. Others stayed and were killed'); the overstatement about open assembly is scored under honest uncertainty, not here."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Short, plain and spoken, in the world's own memory of danger."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Open assembly and known meeting places are given as settled though the cited records never discuss where or how the church met, and episodes of flight are smoothed into 'courage in the open'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks as a member of a visible community under intermittent threat."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a simple factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and Celsus is introduced as a pagan critic before the point is made."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The church met openly.",
+   "source_words": "Our account stands on our own books. They survive, they are public, and they were public from the start.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). alx.dw.record text and use_note ('its claims rest on public, checkable books'): 'public' refers to the books, not to gatherings. alx.dw.empire speaks only of danger, seizure, beheadings and flight before 325. Neither record nor the Contra Celsum I praef. passage (anf04 lines 35870-39086) or Eusebius VII.25 passage (npnf201 lines 41384-41644) says anything about where or how openly the community assembled. The flat opening 'No, that is not accurate' rests on this unsupported claim."
+  },
+  {
+   "answer_words": "Our meeting places were known.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld at tier 2. No cited record or passage mentions meeting places. The first reader typed this 'invented'; ruled 'claim beyond the source' at tier 2, because it is unsupported by the cited material rather than shown false by it. alx.dw.empire describes danger, not open assembly."
+  },
+  {
+   "answer_words": "Our teachers taught in the open - Origen answered the pagan critic Celsus by name, point by point, in published books.",
+   "source_words": "And I know not, my pious Ambrosius, ... why you wished me to write a reply to the false charges brought by Celsus against the Christians",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). Origen, Contra Celsum I praef. 1 (anf04 lines 35870-39086) is a written reply made at a patron's request. alx.dw.record uses 'Origen answered Celsus by name, point by point, in the open' to show that the record is public and checkable. The answer uses it as evidence that believers did not conceal themselves, a claim neither the passage nor the record addresses."
+  },
+  {
+   "answer_words": "Bishops fled. Property was seized. That was courage in the open, not concealment.",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). alx.dw.empire lists flight among the experiences of persecution. Calling the list 'courage in the open, not concealment' mischaracterizes flight and contradicts the answer's own later 'some did flee - bishops among them'. alx.dw.empire use_note also points to the year Athanasius was hunted (alx.quote.no-festal-letter-was-written), an episode of hiding."
+  },
+  {
+   "answer_words": "Teachers' fathers were beheaded.",
+   "source_words": "Teachers' fathers were beheaded.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Kept at tier 3, unsure (first reader only). The answer repeats alx.dw.empire's project-authored wording exactly. The Eusebius source is unresolved, so it cannot be checked against a passage. The plural appears to generalize from a single known case (Origen's father)."
+  }
+ ]
+}

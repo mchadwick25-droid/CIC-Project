@@ -1,0 +1,46 @@
+{
+  "item_id": "r3cc564df672b",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The 1 Clement chain of appointment and Ignatius's call to submit to the presbytery as to the apostles match 1 Clement 42/44 and Trallians 2."},
+    "contextual_integrity": {"score": 2, "reason": "1 Clement is placed in the Corinthian dispute, and Ignatius is marked as one voice."},
+    "interpretive_fidelity": {"score": 1, "reason": "Two project inferences are stated as fact: that losing the eyewitness generation was a crisis that set the world's urgency, and that seizable records were felt as a danger."},
+    "answers_the_question": {"score": 1, "reason": "The Facilitator declines to sum up scholarship, and Chloe answers only obliquely ('much less sure of how far our own record can prove it') before turning to the apostolic-testimony test."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It says plainly that the chain rests on 'two voices, not a whole chorus' and that churches still argued over it."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful member, with the world's own image of standing on inherited ground."},
+    "honest_uncertainty": {"score": 1, "reason": "It names the literacy gap and the thinness of the witnesses, but leaves out the clearest weak points the question invites: Ignatius's letters are of uncertain date and authorship, and the Didache is one community's text."},
+    "world_embodiment": {"score": 2, "reason": "Chloe speaks from inside, as 'we' and 'our test'."},
+    "conversational_quality": {"score": 1, "reason": "It is somewhat long and indirect for the question asked."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain and the sentences are clear."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Chloe does not speak of modern scholars, and leaves that framing to the Facilitator."},
+    "depth_score": {"score": 1, "reason": "There is real content on the apostolic chain, but little on the world's own grounds for confidence or doubt about its texts."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 14, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "Ignatius told the churches to submit to their elders as they would to the apostles of Jesus Christ, and to their bishop as the apostles submitted to Christ. Those are two voices, not a whole chorus.",
+      "source_words": "The letters that carry most of our vivid, quotable material bear one man's name. We cannot be sure when they were written, or even that he wrote them himself.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.witness.scholarly-standing text; pahc.story.ignatius-guarded-journey divergence_note. In a reply about what would survive scrutiny, Ignatius is cited without the authorship and dating caveat the world's own records carry."
+    },
+    {
+      "answer_words": "Writing things down had its own danger too, since a record that could be seized was a risk to the people named in it.",
+      "source_words": "It may explain why almost no records of the community's own organization survive. Written records that could be seized carried their own risk.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "pahc.force.state-pressure description (earlier wording marks it 'may explain'); no source passage in the pack attests that members feared seizure of written records. This is a project inference stated as experience."
+    },
+    {
+      "answer_words": "The last people who had heard the apostles were dying, and because their witness was our test, losing them was a crisis for us, not a passing fact. Our urgency was to hand things on before those witnesses were gone.",
+      "source_words": "the precise mechanism of transmission from the apostolic generation itself is less securely documented than the commitment's own presence in this world's texts",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "pahc.force.apostolic-testimony-inheritance divergence_note and FORMATION IMPACT; the 'crisis' and 'urgency' framing is the record's own analytical layer, not a statement in 1 Clement 42/44 or Trallians 2."
+    }
+  ]
+}

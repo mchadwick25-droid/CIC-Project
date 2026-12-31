@@ -1,0 +1,46 @@
+{
+ "item_id": "r5114716681e3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The quotation faithfully renders On the Gift of Perseverance ch. 10, but the reply makes the correspondent the claimant, when he was only reporting what 'these brethren' objected to."},
+  "contextual_integrity": {"score": 1, "reason": "The passage is quoted without its framing argument: only perseverance to the end cannot be lost, while other gifts 'which he could lose before the end' can be, and without that the quotation can be misread as saying salvation, once received, cannot be lost."},
+  "interpretive_fidelity": {"score": 1, "reason": "Opening with 'Our answer' presents one late treatise of Augustine's as the world's answer, and the reply never draws out plainly what the passage implies for the visitor's question."},
+  "answers_the_question": {"score": 0, "reason": "It never says plainly whether a person could lose salvation; it gives a near-tautological quotation and a note on grace, and leaves the visitor to work out the answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks the Pelagian writings as Augustine's years and not Cyprian's, but still frames Augustine's argument as 'our answer', and leaves out the world's own practice of the lapsed losing communion and being restored."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but stiff, and rests on a long, abstract quotation."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the phase boundary, but does not say that the world held more than one view, or that whether one can know one has this gift is left open."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, giving the world's own sense of grace in its own words."},
+  "conversational_quality": {"score": 1, "reason": "It is a fair length, but indirect for a plain yes-or-no question."},
+  "general_user_accessibility": {"score": 1, "reason": "The quotation's circular reasoning is hard for an ordinary reader to follow, and 'Pelagians' is not explained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks only of Augustine and Cyprian within their own years."},
+  "depth_score": {"score": 1, "reason": "It gives a real text and the grace principle, but not the distinction the source draws between gifts that can be lost before the end and the gift of perseverance."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Augustine, replying in writing to a man who claimed that this gift could be lost through obstinacy",
+   "source_words": "But you write that “these brethren will not have this perseverance so preached as that it cannot be obtained by prayer or lost by obstinacy.”",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml lines 21812-21813: the correspondent (Hilary) reports the brethren's objection; he does not make the claim himself."
+  },
+  {
+   "answer_words": "Our answer turned on one gift, perseverance to the end",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.quote.but-since-no-one-has-perseverance-to-the-end, not_for: 'a claim that every Christian in his world taught that salvation could not be lost'; the treatise dates 428-429 and is Augustine's alone."
+  },
+  {
+   "answer_words": "But once it has been given, it cannot be lost through stubborn defiance.",
+   "source_words": "For when any one has persevered unto the end, he neither can lose this gift, nor others which he could lose before the end.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf105_augustine-anti-pelagian-writings.xml lines 21812-21813: in the same passage Augustine grants that gifts can be lost before the end, and the reply leaves this out, so the visitor's question is left misleadingly unanswered."
+  }
+ ]
+}

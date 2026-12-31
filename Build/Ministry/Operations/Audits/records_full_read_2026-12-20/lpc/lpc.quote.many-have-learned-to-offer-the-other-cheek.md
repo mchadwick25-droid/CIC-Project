@@ -1,0 +1,2 @@
+Sentences read: 17 | supported+fair: 17 | stretch: 0 | unsupported: 0 | contradicted: 0 | false limit: 0 | rests on unvendored/editor: 0 | changed: 0 | held: 0
+Read and found sound, no change. text matches De sermone Domini I.19.58 (npnf106, lines 1666-1672, 'hear witness' as printed); 'readiness of heart, not a show' stands on the same section ('not to boast of such things in a hypocritical way, but to be prepared in the heart itself', line 1666); guard on correction out of love stands on section 63 (lines 1711-1714); lawsuits come in section 59 (line 1674).

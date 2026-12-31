@@ -1,0 +1,105 @@
+{
+ "item_id": "i2e7027b4f421",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no misquotations, but the record's title for Jesus, the Physician, is moved onto God in general and called the place where God's character showed 'most clearly'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Material about Jesus the Physician is used to describe God's character in general, and Aphrahat's reply to one questioner in Demonstration XXI becomes the community's reply with its roll-call cut out, a loosening that does not overturn the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Unmarked additions ('came most clearly', 'we sang what God is more than we defined it', the arguments being only for boundaries) go beyond the cited records."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Both readers agree: it opens directly with one God, good and just, maker of all, and stays on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The boundary against Marcion, Bardaisan and Mani is given as 'we held' without the record's warning that it is largely one poet's polemic, which flattens three systems."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The Physician image is vivid, but the double periods and the dangling 'we meant', where text was cut, show breaks."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly says the community and Bardaisan agreed on free will, but it drops the record's named tension about how polemic shapes the boundary."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, in the world's own images of the Physician and the long line of the persecuted."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "The length is right for a deep question, and it ends with a clear summary."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Marcion, Bardaisan and Mani are named without saying who they were, beyond 'neighbors who taught otherwise'."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our sense of what God is like came most clearly in what we called him when we most needed him. We called him the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician (syr.dw.physician text); This world's voice names Jesus the Physician who does not reject the penitent (use_note)",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text and use_note.means; position 'Jesus is the Physician'. Upheld at tier 2 from both readers: the title belongs to Jesus in the record and in its sources, the answer gives it to God in general, and it adds the unsupported claim that this is where God's character showed 'most clearly'."
+  },
+  {
+   "answer_words": "And God does not reject the one who is sorry.",
+   "source_words": "And he does not reject the one who repents - the only thing that keeps a wound from healing is the shame that hides it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: slight softening. syr.dw.physician text and use_note not_for ('an unconditional acceptance that bypasses repentance'). Ruling for the second reader's tier 3 over the first reader's tier 2: 'sorry' is weaker than 'repents', but the next sentence keeps concealment as the obstacle, so the answer does not offer acceptance that bypasses repentance."
+  },
+  {
+   "answer_words": "He exists for them..",
+   "source_words": "He exists for them. The sage taught that of all who ever put on a body, only One was without wound.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: truncated text. syr.dw.physician text: the next sentence was dropped and a double period left behind."
+  },
+  {
+   "answer_words": "When people taunted us that our prayers had not stopped the killing, we did not claim they had.. The persecuted, we meant, were not abandoned.",
+   "source_words": "The sage, taunted that our prayers had not stopped the killing, did not claim they had. He answered with a roll-call: Abel was murdered, and his blood cried out. ... The persecuted, he meant, were not abandoned.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: truncated text with a changed speaker. syr.dw.suffering text; Aphrahat, Demonstration XXI.1 (npnf213 lines 27414-27992). The roll-call was cut, so 'we meant' points back to nothing said. The first reader's tier 2 'one author as the tradition' is downgraded and merged here: the record's own use_note frames this as 'We answered why God allows suffering with Aphrahat's roll-call', so the 'we' is licensed by the record, and the fault left is the broken text."
+  },
+  {
+   "answer_words": "Against Bardaisan we held that God made all things from nothing, not from eternal elements that drifted into order.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems (syr.dw.god tensions); Our reports in regard to him are very conflicting. ... he apparently maintained always the supremacy of the one Christian God. (Eusebius IV.30 note)",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god tensions and not_for ('a neutral description of Marcion's, Bardaisan's, or Mani's own teachings'); Eusebius HE IV.30 note, npnf201 lines 26519-26666. Upheld at tier 2 from both readers. The doctrine of creation from nothing is the world's, but the rivals' positions come from Ephrem's polemic and are stated without the tension the record names. The Ephrem refutations and Book of Laws passages did not resolve."
+  },
+  {
+   "answer_words": "What we would not do is take God apart like a puzzle to be solved. We sang what God is more than we defined it.",
+   "source_words": "Among ourselves we argued about exactly these things: creation, freedom, the body's worth, the resurrection.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god text; no record cited for this answer makes this point. Ruling for the second reader's tier 3: it is consistent with the world's warnings against prying scrutiny in other records, so it is unsupported here rather than misleading."
+  },
+  {
+   "answer_words": "But the arguments were to keep the boundaries clear, not to dissect what lay inside them.",
+   "source_words": "Among ourselves we argued about exactly these things: creation, freedom, the body's worth, the resurrection. The arguments happened in the same streets, often in the same verse forms, against teachers everyone knew by name.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.god text: the record says the arguments were about the substance of creation, freedom, the body and resurrection. Ruling for the first reader's tier 2 over the second reader's tier 3: the claim that they did not 'dissect what lay inside' turns the record's substantive disputes into mere boundary-keeping and states it as the world's own aim, unmarked."
+  }
+ ]
+}

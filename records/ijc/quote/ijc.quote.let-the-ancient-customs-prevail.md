@@ -1,0 +1,48 @@
+---
+id: ijc.quote.let-the-ancient-customs-prevail
+world_id: imperial-juridical
+record_type: quote
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F2-I
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: >-
+    Documented as the canon's own text in the standard English of the NPNF conciliar volume. What a canon says and what it was later taken to mean are different questions, and this one was argued over for centuries - the note apparatus in the vendored edition is longer than the canon.
+sources:
+- source_id: ijc.source.canons-nicaea
+  locus: "Council of Nicaea, Canon VI (cic/texts/npnf214_seven-ecumenical-councils.xml, lines 3405-3409)"
+  license: public-domain
+text: >-
+  Let the ancient customs in Egypt, Libya and Pentapolis prevail, that the Bishop of Alexandria have jurisdiction in all these, since the like is customary for the Bishop of Rome also. Likewise in Antioch and the other provinces, let the Churches retain their privileges.
+modern_rendering: >-
+  Let the old customs in Egypt, Libya and Pentapolis prevail. Let the Bishop of Alexandria have
+  authority in all these, since the same is the custom for the Bishop of Rome also. Likewise in
+  Antioch and the other provinces, let the Churches keep their rights.
+speaker_or_author: the Council of Nicaea, Canon VI
+license: verbatim
+modern_lens_note: >-
+  The authority appealed to is CUSTOM, not scripture and not an apostolic grant. What has been done is what should go on being done. That is how this world read a precedent: as law. The clause about Rome is a comparison. It is offered to explain Alexandria, not to found anything, and that is just what later centuries argued about.
+retrieval:
+  tier: 1
+  retrieve_when:
+  - "participant asks what this world treated as authoritative and how it read it"
+  - "participant asks how church authority was decided or justified here"
+  - "participant asks whether the bishop of Rome was in charge"
+relations:
+- type: associated-with
+  target: ijc.dw.how-we-read
+use_note:
+  means: "Nicaea's Canon 6 confirms Alexandria's regional jurisdiction by appeal to ancient custom, citing Rome's similar custom as a parallel."
+  not_for:
+    - "a claim that this canon founds or grants Rome's primacy"
+    - "a claim that the authority appealed to is scripture or an apostolic grant"
+    - "a claim that the canon's meaning was settled rather than argued over for centuries"
+  years: {from: 325, to: 325}
+  status: provisional
+---

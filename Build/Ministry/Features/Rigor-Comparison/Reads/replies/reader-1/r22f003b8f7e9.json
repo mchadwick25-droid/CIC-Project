@@ -1,0 +1,109 @@
+{
+ "item_id": "r22f003b8f7e9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No misquotation, but 'sometimes lodgers' adds a household member no record or passage gives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "'Prayer at set times' takes the fixed-hours practice without Clement's own point in Stromata VII.7 that prayer belongs 'not on special days... but continually in our whole life'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Most believers were formed there, not in a school' is stated as fact, though the record itself says how far the household reached those who could not read is not attested."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives fixed points and the household setting but declines the shape of the day, the very thing asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Claims drawn from Clement's teaching to literate householders are presented as the community's general pattern, against the world's own stratum caution."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and direct, with a closing question that invites the visitor in."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about the silence on slaves, wives and children, but overstates how little the sources say about daily life and states the household's formative primacy too firmly."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the parenthetical label '(Divine Pedagogy)' reads as an outside gloss."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, well-sized, and conversational."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; the bread and cup are explained by context."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The capitalized label 'Divine Pedagogy' is a modern category name rather than the world's own word."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It retreats from the daily round where Clement's Paedagogus II-III gives much on meals, plain food, sleep and conduct, leaving only an outline."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The hour-by-hour shape of that day, and what it felt like for the slave, the wife, or the child, our life did not dwell on, and we will not invent it.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: retreats where the sources speak. Record alx.core.alexandria thinness; Clement, Paedagogus II.1 'On Eating', anf02 lines 21205-21670, 'we must now compendiously describe what the man who is called a Christian ought to be during the whole of his life'."
+  },
+  {
+   "answer_words": "Most believers were formed there, not in a school.",
+   "source_words": "How far it reached those who could not read is not attested.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.oikos translational sense; record alx.core.alexandria cautions 1 (stratum bias)."
+  },
+  {
+   "answer_words": "sometimes lodgers",
+   "source_words": "the householder, spouse, children, enslaved and freed persons, dependents",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.term.oikos informational sense; no passage in the pack names lodgers."
+  },
+  {
+   "answer_words": "prayer at set times",
+   "source_words": "not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.7, anf02 lines 50695-51139; record alx.term.prayer evidential sense."
+  },
+  {
+   "answer_words": "God's ongoing teaching (Divine Pedagogy)",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Not a term in any passage or record shown; the world's word is paideia (record lexicon alx.term.paideia), and the capitalized gloss reads as a modern or project category label."
+  },
+  {
+   "answer_words": "one day in seven, the whole community gathered at the table for the bread and the cup",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Only record alx.term.oikos mentions 'the weekly Eucharist'; no source passage in the pack attests it, and 'the whole community' overstates for a large city church."
+  }
+ ]
+}

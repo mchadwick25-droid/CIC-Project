@@ -1,0 +1,77 @@
+{
+ "item_id": "rab0dd85575b8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The set quotation changes Aphrahat's 'the foundation of all our faith' to 'the foundation of all our works', a misquotation that shifts the meaning on the very question asked."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Demonstration I's order and house image and XXII.18's judgment passage are used as they work in Aphrahat's own argument."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reading of works rising on faith is fair, but the misquotation makes the source appear to call Christ the foundation of works, which it does not say."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "'Both, held together, and in an order' answers at once and directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names Aphrahat as the source throughout and does not present his order as every teacher's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It uses the world's own imagery (the Stone, the house built for a king, penitence as medicine) in a natural voice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no single securing act is named and leaves the reckoning to the judge, as Aphrahat does."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as one who received Aphrahat's teaching: 'and so do we'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized to a deep question, without lecturing."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'justified' and 'made perfect' come from the source and are clear enough in the order given."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years or tradition."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own sequence, its building image, its list of works, penitence and the judgment passage."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 9,
+  "supported": 8
+ },
+ "errors": [
+  {
+   "answer_words": "In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our works.",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 24606-24610 (Dem. I.2); record syr.quote.aphrahat-stone-foundation modern_rendering also reads 'the foundation of all our faith'."
+  },
+  {
+   "answer_words": "a person believes, and when he believes he loves, then hopes, then is justified, and then is made perfect.",
+   "source_words": "When he is justified, he is perfected. When he is perfected, he is consummated.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Dem. I.3 (npnf213 lines 24618-24624): the order runs on to 'consummated' and to becoming a dwelling-place for Christ; the reply's paraphrase stops one step short without marking it. A minor truncation that does not change the meaning."
+  }
+ ]
+}

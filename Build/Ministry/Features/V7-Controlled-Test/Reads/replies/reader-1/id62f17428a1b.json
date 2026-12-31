@@ -1,0 +1,81 @@
+{
+ "item_id": "id62f17428a1b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The legend summary and the Gospel harmony match the records and lexicon, but the claim about correcting 'the covenant' has no cited support, and a sixth-century chronicle is listed as something the community had."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "A record about what survives of the community for later study is turned into a list of the sources that linked it to Jesus, which changes its point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Legend and record are kept apart, but 'The covenant was already established enough to need correcting' and 'practice older than proof' are claims the cited sources do not carry."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The first line answers directly, but the 'by what path' part gets only the legend and a broken paragraph, without the legend's own route (the envoys' report, Palut's ordination at Antioch) or what is actually known."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It presents the Abgar story as the community's own legend, as the record does, and marks the Persian side as distinct."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural, but the fourth paragraph breaks off mid-sentence and several lines read as clipped notes."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the founding story is a cherished legend written down late, and keeps it apart from what the record shows."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but 'What the record actually shows' and the flat 'It is not history' speak in a modern historian's voice."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Its length is right and it is direct, but the broken fourth paragraph leaves its central point unclear."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Plain overall, but 'the covenant' is used without explaining that it means the community's own vowed order."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our hymns were copied by later hands into books that still exist. Our letters date themselves to the year. A short city chronicle was drawn out of real archives.",
+   "source_words": "What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist. A short city chronicle was drawn out of real archives.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.remains text and use_note ('its texts are what survive'). The record lists what survives of this community for later readers, not sources that linked it to Jesus. The answer puts these items under 'What we actually had'. The chronicle meant is the Chronicle of Edessa, compiled in the sixth century (about 540), after this world closed, so 'we' could not have had it."
+  },
+  {
+   "answer_words": "What the record actually shows is practice older than proof. - the practices are already there.",
+   "source_words": "None: the fault is in the answer's own wording.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: a broken sentence. Something has dropped out before '- the practices are already there', so the paragraph's key claim does not make sense as written."
+  },
+  {
+   "answer_words": "The covenant was already established enough to need correcting.",
+   "source_words": "The covenant: our own vowed order.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon entry syr.term.qyama. None of the three cited records (syr.dw.jesus, syr.dw.remains, syr.story.abgar-addai-legend) mentions the covenant or any correction of it. 'The covenant' is not explained, so a reader will take it for a biblical covenant. The sentence also has no bearing on how sources reached the community."
+  },
+  {
+   "answer_words": "A century and more stood between us and the events.",
+   "source_words": "syr.dw.jesus use_note years: from 337 to 373; syr.dw.remains use_note years: from 201",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the time gap is understated. The cited records date this world's voices to 337-373 (syr.dw.jesus) and its window from 201 (syr.dw.remains). That is about three centuries after the events for Aphrahat and Ephrem, and some 170 years even at the window's start. 'A century and more' is literally true, but it leads a reader to picture a much shorter gap."
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "item_id": "r51f86f3871d3",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply makes no claim about the world, so it states nothing that misquotes or contradicts a source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Nothing is claimed beyond what any source bears."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The Facilitator withdraws the answer, and nothing is said about who settled doctrinal disputes or what evidence shows it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "No view is blurred, but the world is not represented at all."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The notice is plain and courteous, but it has no content and none of the world's imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that an answer was withdrawn but does not state the real uncertainty the question raises, which the world's records could have voiced."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "No one speaks from within the world; only the outside Facilitator's notice appears."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A content-free fragment for a deep two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The notice is easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative says nothing, so there is nothing outside its time."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "No content of the tradition's reasoning, authorities or evidence is given."
+  }
+ },
+ "depth": "flat",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks who settled doctrine and what evidence shows it; the visible reply contains no answer, though the pack's records (e.g. syr.dw.reading, syr.dw.corpus-and-its-edges themes, syr.term.madrasha, Sozomen III.16) offered material to speak from."
+  }
+ ]
+}

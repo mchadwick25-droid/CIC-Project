@@ -1,0 +1,101 @@
+{
+ "item_id": "r238cdf2e5037",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents teaching no source gives: the Son 'never split from' the Father, 'one with the one who begot him', and a vow 'renewed' each day."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It treats the ihidaya term, which is about the vowed life, as the main answer to a question about the Godhead, and leaves aside Aphrahat XVII, which is written on exactly that subject."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents the double hearing of ihidaya as the community's own teaching, though the record says that reading comes from modern scholarship and is not stated by Aphrahat or Ephrem, and it turns Christ's divinity into 'something we live toward'."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never says plainly what the community held about Jesus's divinity, defers the Spirit to a 'next stage', and ends with a question back."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks as 'we' throughout and does not separate Aphrahat's or Ephrem's voices from the community's."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The staged 'Now the second stage' and 'belongs to the next stage' read as a tutor's script, not as a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states as settled a link between the two senses that the record marks as a scholarly reading, and it does not say how little the sources say directly about the Spirit."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, through its own word and its own vowed life."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A deep question gets a fragment that withholds most of the answer and hands a question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "The terms are glossed, but 'his divine standing is something we live toward' is hard to follow and misleading."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing is framed by later knowledge or by the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It ignores the tradition's own rich material in the pack (Aphrahat XVII's 'Jesus our Lord is God, the Son of God ... Light of light', and Ephrem's descent from Deity into the Virgin) for a word study."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "It is our word for the Only-Begotten, the Son who comes from the Father and is never split from him. He is one with the one who begot him.",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack says the Son is 'never split' from or 'one with' the Father; the record's tension forbids recasting the sung confession as a formula (syr.dw.jesus tensions; Ephrem, On Our Lord, lines 22306-22309)."
+  },
+  {
+   "answer_words": "We call him the undivided one (Iḥidaya).",
+   "source_words": "The Single One: our word for the vowed celibate - and, at the same time, our title for Christ the Only-Begotten.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya gives 'Single One' and 'Only-Begotten'; 'undivided one', as a title for Christ, leans the word toward a claim about his relation to the Father that the record does not make."
+  },
+  {
+   "answer_words": "Calling them by his name says something about him as much as about them. His undividedness from the Father is the pattern, and their single-hearted life is a small share in it.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.ihidaya divergence_note, and its informational sense: 'Whether our teachers meant both senses on purpose, they do not say.'"
+  },
+  {
+   "answer_words": "So his divine standing is something we live toward, each day the vow is renewed.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source says Christ's divinity is something believers 'live toward', and no source attests a daily renewal of the vow; syr.term.qyama describes a vow 'for good', for life."
+  },
+  {
+   "answer_words": "The Spirit belongs to the next stage, and it rests on this one. When you set the Father, the Son and the Spirit side by side, what word of Scripture are you standing on?",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. XVII.2 (npnf213 lines 27096ff.) gives a direct statement of Christ's divine status that the reply never uses; the question's Father-Spirit part is deferred and not answered."
+  }
+ ]
+}

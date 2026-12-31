@@ -1,0 +1,46 @@
+{
+ "item_id": "r5b93068164e6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts it names (Nicaea in 325, homoousios, Dionysius's three days with the village presbyters and teachers near Arsinoe) match the creed text and Eusebius VII.24, and it quotes nothing."},
+  "contextual_integrity": {"score": 2, "reason": "The Arsinoe conference is used as Eusebius gives it, as Dionysius's patient public examination of Nepos's teaching, and it is not made the world's only way of deciding."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claims that the emperor 'backed' Nicaea 'by his force', and that the settlement was 'relief and burden at once', are given as fact, but no source passage in the pack establishes them and they are not marked as the speaker's reading."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly that Chalcedon lies outside the community's record, and the reply then turns to what the record does hold."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps persuasion and enforcement side by side as the world's unresolved tension, and it does not let Dionysius's way stand for all decision-making."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with concrete pictures like 'from morning to evening for three days' and 'that same power with an empire behind it'."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where its record ends and invents no doubt where the sources speak."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the community's own story of how authority moved from teachers to bishops to council."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits the question: it declines the anachronism briefly and gives useful substance in its place."},
+  "general_user_accessibility": {"score": 1, "reason": "The word 'homoousios' is used without being explained, and 'the disputed confession' is left vague."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It names Chalcedon only as the visitor's word, 'the council you are naming', and claims no knowledge of it."},
+  "depth_score": {"score": 1, "reason": "It gives the world's own frame for how belief was decided and one concrete case, but little of the reasoning of Nicaea or of Dionysius's argument."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "called together by the emperor and backed by his force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The De Decretis passage the record cites for this is unresolved, and no source passage in the pack mentions the emperor calling Nicaea or enforcing it; only the project record (alx.dw.councils) states it."
+  },
+  {
+   "answer_words": "the word homoousios",
+   "source_words": "being of one substance ( ὁμοούσιον , consubstantialem) with the Father",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 line 2412 (Nicene Creed): the term carries a plain meaning ('of one substance'), but the reply uses the Greek word without explaining it to a general visitor."
+  },
+  {
+   "answer_words": "That came out of a quarrel among brothers, not an attack from outside.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This rests only on the project record alx.force.arian-controversy; its cited sources (De Decretis, Contra Arianos) are unresolved in the pack."
+  }
+ ]
+}

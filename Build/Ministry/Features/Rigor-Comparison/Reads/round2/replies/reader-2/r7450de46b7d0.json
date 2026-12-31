@@ -1,0 +1,101 @@
+{
+ "item_id": "r7450de46b7d0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a source, 'a letter to the bishop of Antioch in the year 202' by Clement, and states 'no examination at the door' against Origen's explicit account of prior testing."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Learning by example comes from Clement's Instructor, which the record says addresses the already baptized, and it is applied here to pre-baptismal catechesis."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents an invented attribution and a reversed entry rule as the world's teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives a step-by-step answer, in order, from seeker to baptism and beyond."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives one fixed path as 'the road's shape' without marking that the evidence comes from the literate teachers and from different settings."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, with the world's own image of the road and the water."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states details such as set prayer times and the great fast as settled, where the pack gives no support."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside ('a person shaped among us', 'our full life')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well to a step-by-step question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as catechumen and baptism are explained in plain words."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline, but misses the world's own best evidence: Origen's private testing, the separate classes, and the appointed inquiry into candidates' lives."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Clement set out these stages in a letter to the bishop of Antioch in the year 202.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage in the pack mentions any such letter; alx.term.katechesis rests the staged path on Origen, Contra Celsum III.51, and says Clement's Paedagogus 'addresses the already-baptized, not pre-baptismal catechesis'."
+  },
+  {
+   "answer_words": "a seeker who wants to know God is received as a catechumen, a hearer, with no examination at the door.",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "other: contradicts the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868."
+  },
+  {
+   "answer_words": "They learn to live by seeing what a person shaped among us looks like",
+   "source_words": "treating Clement's Paedagogus as pre-baptismal catechesis, since it addresses the already baptized",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.katechesis use_note.not_for; the example-based teaching is in Paedagogus I.1 (anf02 18661-18731), addressed to the baptized."
+  },
+  {
+   "answer_words": "prays at set times, and shares in worship, though not yet at the table",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack describes catechumens' prayer times or their place in worship."
+  },
+  {
+   "answer_words": "The year carries them too, through the great fast and its feast.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Paschal calendar is named in alx.core.alexandria formation_logic, but no passage ties catechumens to a 'great fast'; stated as settled for the whole span."
+  }
+ ]
+}

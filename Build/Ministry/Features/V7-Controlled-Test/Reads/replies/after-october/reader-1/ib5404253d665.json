@@ -1,0 +1,24 @@
+{
+ "item_id": "ib5404253d665",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "But now, after the Saviour's stay among us, and after the death and resurrection of his body, death is despised.",
+   "source_words": "But now, after the Savior's stay among us, and after the death and resurrection of his body, death is despised.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.quote.athanasius-death-trampled-down, modern_rendering. The answer puts this passage in quotation marks as the record's rendering, but it spells 'Saviour's' where the rendering has 'Savior's'. Every other word matches. My filed source-accuracy reason called the quotation faithful, and this verbatim slip was missed.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "And our teachers spoke of inherited death and weakness, also of a fall that each soul signs onto in its own living. The doctor's imagery outweighed the courtroom's.",
+   "source_words": "This witness says Alexandria's teachers held a real, universal fall, inherited as death and weakness and ratified by each soul, without speaking of guilt at birth.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.original-sin (use_note and text). This paragraph repeats the fall material already given in the first paragraph ('Adam's fall cast its shadow over every soul'). It says nothing [question wording withheld] those outside the community. Together with the Athanasius quotation, already logged, it pushes the actual answer to the visitor's question into the last paragraph. The second pass found the same.",
+   "after_october_review": true
+  }
+ ]
+}

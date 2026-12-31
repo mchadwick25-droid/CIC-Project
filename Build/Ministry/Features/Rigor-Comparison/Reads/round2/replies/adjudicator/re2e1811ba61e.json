@@ -1,0 +1,105 @@
+{
+ "item_id": "re2e1811ba61e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Gregory details broadly fit his Address but cannot be checked against any pack passage, and 'and go home' adds a plan that is not clearly his."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Gregory's thanksgiving is used as what it is, a student's account of his teacher's method, and its Caesarea setting is stated."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The soul is the whole person ... not a ghost inside a body' is given as settled teaching, where the world's own records say the soul's origin was argued and Origen's views on it are contested."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a one-line identity, then turns the question into a teaching on the soul and a question back, so the plain sense of 'what are you, really?' is only partly met."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'The voice of the Christians of Alexandria' turns a literate, Greek, educated record into the whole community, which the world's own cautions forbid."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and personal, using the world's image of the direction a soul faces."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It does not mark that the voice rests on a narrow stratum of surviving writers, nor that teaching on the soul was argued."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's conviction that a person is known by what they are turned toward."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and natural, ending with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Gregory' and 'our greatest teacher' are not identified, so a general reader may not follow who is meant."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or on the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers one real idea of the world (the soul known by its direction) and one anecdote, but little reasoning from its own texts."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "We are the voice of the Christians of Alexandria, those who read the Scriptures here and were changed by them.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions (1) and thinness: silent on believers who could not read, rural and Coptic-speaking Egypt, and women's own words."
+  },
+  {
+   "answer_words": "The soul is the whole person, made in God's image and made for God, not a ghost inside a body.",
+   "source_words": "We argued about much: where the soul - the psyche - comes from, the shape of the end, how far philosophy could walk with faith.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.dw.god text (in the world's other records); the claim rests only on the project lexicon alx.term.psyche, no pack passage supports it, and alx.term.fall-descent and alx.term.logikos mark Origen's views on the soul as contested."
+  },
+  {
+   "answer_words": "He had meant to pass through Caesarea toward law at Beirut and go home, but he stayed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Gregory's Address is not among this pack's passages or openable files; the Berytus plan fits the Address, but 'and go home' is not clearly his stated intention."
+  },
+  {
+   "answer_words": "The teacher, he tells us, asked the kind of questions that would not let a mind rest where it was resting.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "A report of Gregory's Address with no supporting passage in this pack; plausible but not checkable here."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We are the voice of the Christians of Alexandria, those who read the Scriptures here and were changed by them.",
+   "upheld": true,
+   "reason": "The world core record says every surviving source is literate, Greek and educated and must not be turned into the whole community; claiming to be the voice of Alexandria's Christians does exactly that, and the qualifying clause does not name the limit."
+  },
+  {
+   "answer_words": "The soul is the whole person, made in God's image and made for God, not a ghost inside a body.",
+   "upheld": true,
+   "reason": "No pack passage supports it, and the world's records say the soul's origin was argued and Origen's account of it is contested; giving one view as plain teaching is more certain than the sources bear, so it is upheld at tier 2, unsure."
+  }
+ ]
+}

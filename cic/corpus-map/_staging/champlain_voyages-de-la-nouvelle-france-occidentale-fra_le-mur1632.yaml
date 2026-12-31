@@ -1,0 +1,14 @@
+source_file: champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632.txt
+assignments:
+- row_id: champlain_voyages-de-la-nouvelle-france-occidentale-fra_le-mur1632--voyages-1632
+  work: Champlain, Les Voyages de la Nouvelle France occidentale (1632)
+  author: champlain
+  locus: the whole file; the first part from file line 858, the second part from 20064
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: context
+  confidence: assigned
+  note: 'The founder of Quebec''s own French account, 1603-1629, naming the Recollets and Jesuits who
+    came to the first mission: inside the entry''s window (1610-1650). A colonial governor, not the mission''s
+    own voice. Second witness: a poor microfilm OCR.'
+  language: fra

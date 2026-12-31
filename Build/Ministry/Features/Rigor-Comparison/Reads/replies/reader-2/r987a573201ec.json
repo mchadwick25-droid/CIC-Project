@@ -1,0 +1,93 @@
+{
+ "item_id": "r987a573201ec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It states no false named fact, quotation or date."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The picture of prayer growing into 'the way a soul stands' comes from Clement's portrait of the advanced 'Gnostic' (Stromateis VII.7), and the reply applies it to anyone without saying whose ideal it was."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We know he was formed truly' and 'The Spirit prays in one who cannot read as surely as in one who can' claim more about the farmer than any source can bear, right after admitting his heart cannot be told."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that the farmer's inner hour-by-hour experience cannot be told, then offers what can be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A literate teacher's ideal of prayer is offered as the general shape of prayer, which blurs Clement's view with the whole community's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, with the world's own picture of prayer as turning to listen."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It refuses to invent the farmer's heart but then asserts that 'we know he was formed truly', which cuts against its own honest limit."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about the Word, the assembly and the fast."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, and sized to a question that has to be partly declined."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks only from inside the world's own frame."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers a general account of prayer and misses the nearest material the world has, such as Clement's 'we cultivate our fields, praising' and the blind Didymus formed without reading."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We know he was formed truly.",
+   "source_words": "the voices of ordinary believers, which survive almost not at all",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record use_note.not_for; alx.core.alexandria thinness ('everyday believers who could not read' are thin or silent); nothing can show that any particular unlettered farmer was 'formed truly'"
+  },
+  {
+   "answer_words": "It begins with words borrowed from the community, the Psalms said until they become one's own.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack describes prayer beginning with Psalms learned from the community; Stromateis VII.7 quotes a psalm ('Seven times a day have I praised Thee') but does not describe how ordinary believers learned to pray"
+  },
+  {
+   "answer_words": "In time the turning grows steady, until prayer is the way a soul stands rather than an act at an hour.",
+   "source_words": "not in a specified place, or selected temple, or at certain festivals and on appointed days, but during his whole life, the Gnostic in every place",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis VII.7, anf02 lines 50695-51139: this is Clement's portrait of the advanced Gnostic, not a description of every believer's prayer"
+  },
+  {
+   "answer_words": "The Spirit prays in one who cannot read as surely as in one who can.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack says this; the nearest support (Palladius on Didymus, who 'had never learned to read nor gone to school') is about one exceptional teacher, and the reply does not cite it"
+  }
+ ]
+}

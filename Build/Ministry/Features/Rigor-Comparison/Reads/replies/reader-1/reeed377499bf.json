@@ -1,0 +1,93 @@
+{
+ "item_id": "reeed377499bf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotations are made and the harmony facts match the records, but saying Rabbula's choice lies wholly outside our years conflicts with the record's 'at the close of our years or just after'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The records are used in line with their own use notes, and no source is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It speaks of Rabbula's 'choice' as though his personal role were settled, and it presents Ephrem's raza/shrara method as the whole world's teaching without marking that it rests on Ephrem."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to judge the decision and then gives the harmony's place as context, so it answers only part of the question, by sidestepping it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The raza/shrara method, which the record anchors 'above all in Ephrem', is presented as 'our teaching' without that distinction."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own image of the woven Gospel."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the uncertain date of the name da-Mhallete, but says nothing of the contested claim that Rabbula personally caused the displacement, and treats it as 'his choice'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world about how the Gospel was heard in worship."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits the question and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Its terms (harmony, raza, shrara) are glossed in plain words, and its sentences are short."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Whatever came to replace the harmony after us' leans on knowledge of what followed the world's years, and 'we speak only from inside them' is framing from the project rather than the voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the harmony's place and the raza/shrara reading, but only in outline, and it does not engage the displacement itself."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "the Bishop Rabbula you name and his choice lie outside our years",
+   "source_words": "Bishop Rabbula of Edessa, at the close of our years or just after, was the one who set the harmony aside.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta, claim and concedes ('at or just past this world's own boundary')"
+  },
+  {
+   "answer_words": "the Bishop Rabbula you name and his choice",
+   "source_words": "The claim that Rabbula of Edessa personally caused the harmony's displacement by the Peshitta is contested",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.rabbula-peshitta, use_note.means and held_against"
+  },
+  {
+   "answer_words": "Whatever came to replace the harmony after us, you would have to weigh it against that, without us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Rubric measure 11: the voice presumes it knows that the harmony was replaced after its years"
+  },
+  {
+   "answer_words": "Our teaching moved by symbol and type more than by formal logic, and the sung hymn was its natural home.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.raza-shrara-method, description; years 337-373"
+  }
+ ]
+}

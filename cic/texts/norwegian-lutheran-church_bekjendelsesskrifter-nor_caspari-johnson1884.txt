@@ -1,0 +1,4188 @@
+Title: Den norsk-lutherske Kirkes Bekjendelsesskrifter, i norsk Oversættelse, 3die Oplag (title page, host lines 1-13: "Den norsk-lutherske Kirkes Bekjendelsesskrifter. I norsk Oversættelse udgivne af C. P. Caspari og Gisle Johnson. 3die Oplag")
+Creator: The Norwegian Lutheran Church's confessions (the Apostles', Nicene and Athanasian creeds, the Augsburg Confession and Luther's Small Catechism), "udgivne af C. P. Caspari og Gisle Johnson" (title page, host lines 4-6): the editors and translators into Norwegian, not authors of the confessions
+Publisher: Christiania: Paa den norske Lutherstiftelses Forlag, trykt i det Steenske Bogtrykkeri (title page, host lines 10-12)
+Publication Date: 1884 (title page, host line 13: "1884"; the Runeberg record also gives 1884). It is the third impression ("3die Oplag"); the Indledning at host lines 395-397 names the second impression of the full Konkordiebog as "2det Oplag 1881".
+Rights: Public Domain (pd-us-by-date: published 1884). The scan prints no copyright line (searched for "copyright", "reproduction", "rights reserved", "Eiendomsret"; none found) and no year from 1931 on appears in the text.
+Language: dan
+Source: Project Runeberg work bekjen84 (Den Norsk-lutherske Kirkes Bekjendelsesskrifter, 1884; digitized in November 2012 by the Norwegian National Library, with the OCR replaced in March 2019 by Runeberg's own Tesseract 4.0 dan_frak text, as the work page says), full OCR text from https://runeberg.org/download.pl?mode=ocrtext&work=bekjen84. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the downloaded file is 157,142 bytes; Runeberg lists no size for the text, so it was fetched twice and the two copies are identical byte for byte. The server labels the file ISO-8859-1 but its bytes are valid UTF-8, so it is read as UTF-8.
+Provenance note: The OCR text of the Runeberg work is reproduced after this header unaltered; nothing is removed. Runeberg's own markup is left in place (<h1>, <big>, <h2>, <b>, <table>, <td>, for example the title page at host lines 1-13 and the contents at host lines 14-28). Language: the text is Dano-Norwegian, the written language Norway used in 1884 (the Danish-based riksmål, with forms such as "Bekjendelse", "Prester" and "Aarhundrede"); the title page itself calls it "norsk Oversættelse". It is tagged dan here because that is the language of the orthography; the Runeberg record gives Norwegian (no), and the file name carries nor. The final part of the file (host lines 4110-4176) is the publisher's list of books for sale with prices in Kr. and Øre, a notice "For Menigheden" and stray OCR; these are the book's own back matter and are left in place. The file has CRLF and LF line ends as Runeberg delivers it. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year on the title page is 1884.
+Content note: The confessional books of the Norwegian state church in Norwegian, 1884. Contents table (host line 14): Indledning (page V), I. the Apostolic Creed, II. the Nicene, III. the Athanasian, IV. the Augsburg Confession, V. Luther's Small Catechism. The Indledning (host line 34) opens by saying that the priests of the Norwegian Lutheran Church swear at ordination to preach the doctrine of the prophetic and apostolic writings and of the church's symbolic books, and that these are, by "Christian den Femtes Norske Lov 1-2", the five named (host lines 36-44); it then gives an introduction to each of the five (the apostolic, host line 46; the Nicene, 175; the Athanasian, 220; the Augsburg Confession, 278; Luther's catechism, 335; the further confessional writings, 386-395). The texts: the Apostles' Creed (host line 402), the Nicene (432), the Athanasian (467), the Augsburg Confession (553; Articles 1 to 28 from host line 716, the first, to 2566, the twenty-eighth), and Luther's Small Catechism (host line 3029, with Luther's Fortale, then the Ten Commandments from 3269, the Creed from 3390, and the Lord's Supper at about 3829), morning and evening prayers (3850, 3872) and the Hustavle (3945). OCR is good for the 1884 Antiqua-Fraktur mix: running text is mostly clean, with some letters garbled ("Bekjendelze", "Shmbol") and a few page heads damaged.
+
+______________________________________________________________________
+
+<h1>Den norsk-lutherske Kirkes
+<big>Bekjendelsesskrifter.</big></h1>
+
+I norsk Oversættelse
+udgivne af
+<b>C. P. Caspari</b> og <b>Gisle Johnson.</b>
+
+3die Oplag.
+
+<b>Christiania.</b>
+Paa den norske Lutherstiftelses Forlag,
+trykt i det Steenske Bogtrykkeri.
+1884.
+<h2>Indhold.</h2>
+
+<table o>
+<td>Indledning <td r>Side V.
+
+<td>I. Den apostoliske Bekjendelfe <td r>— 1.
+
+<td>II. Den nicænske Bekjendelse <td r>— 2.
+
+<td>III. Den athanasianske Bekjendelse <td r>— 3.
+
+<td>IV. Den augsburgske Konfession <td r>— 5.
+
+<td>V. Luthers lille Katechismus <td r>— 54.
+</table>
+     
+
+ 
+ 
+
+Judledning.
+
+Den norsk-lutherske Kirkes Prester have ifølge den ved
+deres Ordination anordnede Ed at forkynde »den guddom-
+melige Lære, som indeholdes i de profetiske og apostoliske
+Skrifter og i den norsk-lutherske Kirkes symbolske Bøger.«
+Disse vor Kirkes symbolske Bøger eller Bekjendelsesskrtf-
+ter ere ifølge Christian den Femtes Norske Lov 1—2
+følgende: Den apostoliske Bekjendelse, den niccenske Be-
+kjendelse, den athanasianske Bekjendelse, den uforandrede
+augsburgske Bekjendelse og Luthers lille Katechismus.
+
+J. Ben apostuljzkr Bekjendelze
+
+Denne Bekjendelse er ogsaa bleven kaldt »Apostle-
+nes Shmbol«, »Troesregelen«, »Troen«, «0red0» (d. e.
+.,jeg tror«), »de tre Troesartiklerfh »Troesbekjendelsen«,
+»Daabsbekjendelsen·«
+
+An aaende dens Oprindelse har der indenfor
+den chritsztne Kirke været forskjellige Meninger. Fra de
+tre første Aarhundreder kjende vi ingen Udtalelse derom.
+J det f·erde Aarhundrede finde vi indenfor den øster-
+lands e Kirke den Mening, at Daabsbekjendelsen var
+sammensat af de hellige Skrifter o· paa Grund af sit
+apostoliske Indhold blev betegnet from »apostolisk.« J
+den vesterlandskeKirke møder os fra samme Tid af
+den Mening, at den var forfattet af Apostlene, enten
+straks før de skiltes ad for at drage ud til alle Folk med
+Evangeliets Forkyndelse, eller paa Pintsefesten straks efter
+den Hellig-Aands Udgydelse. Den navnkundige Kirkefader
+Augus tin ansaa den derimod som sammensat afSkrif-
+Vl
+
+"terne, og andre vesterlandske Kirkelærere, som antoge, at
+den hidrørte fra Apostlene, mente dog, at de havde stillet
+den sammen af det gamle Testamente og af sine e ne
+Skrifter. For den nyere romersk-katholske Kirke
+staar dens apostoliske Oprindelse som en Troessag, medens
+derimod de reformerte Kirker i den kun se et kort
+Begreb af den Lære, som indeholdes iden hellige Skrift-
+Luther udtaler sig ikke altid ganske paa samme Maade
+om Sagen; snart betegner han Bekjendelsen som et Ud-
+drag af Skriften, snart som forfattet af Apostlene, snart
+som et Verk enten af Apostlene selv eller dog af deres
+bedste Disciple, fomhavde fammendraget den af deres
+Skrift eller Prædiken. Blandt de gamle lutherske
+Kirkelaerere vare Meningerne deltez medens nogle holdt
+det for sandsynligt, at Bekjendelsen hidrørte fra Apost-
+lene, var der andre, som negtede dette, og atter andre,
+som lode det uafgjort. Hvad alle vare enige om, var,
+at dens Jndhold heltigjennem er apostolisk, og at den
+indeholder den christelige Troes Hovedsum Jden nyeste
+Tid har Biskop Grundtvig i Danmark paastaaet, at
+den i Lighed med Fadervor er et Ord af Herrens egen
+Mund, af Ham meddelt Hans Disciple før Himmelfarten
+Den norsk-lutherske Kirke har ved at henregne den
+blandt sine »symbolske Bøger« stillet den i Klasse, ikke
+med de apostoliske Skrifter, men med den niccenske og
+den atha’nasianske Bekjendelse, den augsburgske Konses-
+sion og Luthers lille Katechisme. »
+
+Den apostoliske Bekjendelse er uden Tvivl fremkom-
+met derved, at man fandt det fornødent at askræve dem,
+der skulde døbes, en noget udførligere Bekjendelse af deres
+Tro, og denne Daabsbekjendelse blev da paa Grundlag
+af Daabsbefalingen i Matth. 28, 19 ganske naturlig en
+Bekjendelse til Faderen, Sønnen og den Hellig-Aand.
+Men naar denne Bekjendelse er bleven til, og fra hvem
+den hidrører, lader sig ikke med Bestemthed afgjøre Al-
+lerede i den sidste Halvdel af det andet Aarhundrede blev
+der ved Daaben brugt en Bekjendelse, som i det Væsent-
+lige faldt sammen med vort apostoliske Symbol, og det
+er saaledes ikke urimeligt, at dette i sin Grundform er
+blevet til allerede i det første Aarhundrede eller den apo-
+ 
+
+ 
+
+Vll
+
+stoliske Tid, maaske i dette Aarhundredes anden Halvdel,
+hvori den kirkeltge Gudstjeneste overhovedet fik en mere
+bestemt og udviklet Skikkelse. J den Form, hvori vi nu
+have det, o hvori vi nu have modtaget det fra den ro-
+merske Kir e, møder det os først i det femte Aarhun-
+drede. J den ældre Tid lød Daabsbekjendelsen i den ro-
+merske Kirke saaledes: »Jeg tror paa Gud Fader, Al-
+mægtige Og paa Jesus Christus, Hans enbaarne Søn-
+vor Herre, som er født af den Hellig-Aand og Jomfru
+Maria, som er korsfæstet under Pontius Pilatus og be-
+graven, tredje Dag opstanden fra de Døde. Og paa
+den Hellig-Aand, en hellig Kirke, Shndernes Forladelse,
+Kjødets Opstandelse.« -
+
+Hvorledes det nu end kan forholde sig med denne
+Vekjendelses Oprindelse, saa er den dog isin Grundform
+den ældste blandt alle kirkelige Bekjendelser· Den er den
+umiddelbare kirkelige Gjenlyd af Apostlenes mundtlige og
+skriftlige Forkyndelse af Evangeliet, Kirkens første,umid-
+delbare Svar paa denne For·khndelse, et kort Jndbegreb
+af de væsentligste Punkter i den apostoliske Prædiken og
+den kristelige Tro. Derfor er den ogsaa Kirkens Grund-
+bekjendelse, alle de øvrige kirkelige Bekjendelsers Grundvold.
+
+2. Ben virker-tre Bekjrudrlze
+
+Denne Bekjendelse er fremkaldt ved de arianske
+Stridigheder eller de Kampe, som fra Begyndelsen af
+det 4de Aarhundrede i Kirken bleve førte om Christi
+Guddom. Presten Arius i Alexandrien lærte, at Guds
+Søn var skabt af Intet ved Faderens Vilje, og negtede
+altsaa Hans sande Guddom. For at bilægge den herved
+opkomne Strid sammenkaldte den romerske Kejser Kon-
+ktantin den Store i Aaret 325 en almindelig Kirke-
+orsamling i Nieæa iLilleasien, og Udbyttet af dette
+Mødes Forhandlinger var en Bekjendelse, som anøde-
+stedet fik Navn af den nicænske Bekjendelse. Denne
+Vekjendelse kunde dog ikke straks trænge igjennem iKir-
+ken; Kampen fortsattes endnu i et halvt Aarhundrede,
+indtil den anden almindelige Kirkeforsamling, som under
+Kejser Theodosius den Store blev holdt i Kon-
+ 
+
+V111
+
+stantinopel i Aaret 381. Her blev den nicænske Be-
+kjendelse ikke alene stadfæstet, men ogsaa forøget med
+nogle Tilsætninger, som vare fremkaldte ved nogle i
+Mellemtiden opkomne nye Vildfarelser, og denne nye
+Bekjendelse, som egentlig burde kaldes den konstantino-
+politanske eller nicænsk-konstantinopolitanske, er det nu,
+som senere i Kirken har gaaet under Navnet: »den ni-
+cænske Bekjendelse.« I den vesterlandske Kirke, vor
+Kampen med Arianerne endnu vedvarede gjennem ere
+Aarhundreder, blev denne Bekjendelse kenerehen igjen
+
+ændret i et Par Punkter, og i denne in vesterlandske
+
+· Skikkelse er den da ogsaa bleven vedtagen af vor Kirke.
+
+Den nicænske Bekjendelse er egentlig kun en videre
+Udvikling og nærmere Bestemmelse af den apostoliske Be-
+kjendelse, oprindelig fremgaan af denne i den Skikkelse,
+hvori den i Begyndelsen af det 4de Aarhundrede blev
+brugt i Cæsarea i Palæstina. Derfor er den ogsaa i
+den østerlandske Kirke bleven brugt som Daabsbekjen-
+delse, først i sin oprindelige, nicænske Skikkelse og- der-
+efter, fra Slutningen af det 5te Aarhundrede lige til
+vore Dage, i sin senere, konstantinopolitanske Form-
+Ogsaa indenfor den vesterlandske Kirke blev den navnlig
+i Rom en Tidlang brugt som Daabsbekjendelse, ligesom
+den baade i Østen og i Vesten var i almindelig Brug
+ved den daglige Gudstjeneste eller ved »Messen«, hvis
+Toppunkt var den« hellige Nadverd Medens den apo-
+stoliske Bekjendelse i den Skikkelse, hvori vi nu have
+den, kun bruges i den vesterlandske Kirke, er derimod
+den nicænske Bekjendelse anerkjendt i hele baade den
+østerlandske og vesterlandske Kirke. Sin særegne Betyd-
+ning har den deri, at den klart og bestemt udtaler Kir-
+kens Tro paa Sønnens og den Salig-Aands Guddom
+eller dens Tro paa den treenige ud-
+
+3. Ben atyunarjanzkr Bekjendelse
+
+Denne Bekjendelse har sit Navn af Athanasius,
+Biskop i Alexandrien (f 373), Kirkens ypperste Talsmand
+og orsvarer i den arianske Strid. Imidlertid kan den
+as ere Grunde ikke være forfattet af denne Kirkelærer,
+
+ 
+ 
+
+ 
+
+lx
+
+ 
+
+blandt Andet fordi den forudsætter Kjætterier, som først
+opkom længe efter hans Død Naar og hvor den er
+bleven til, lader sig ikke med Bestemthed angive. Kun
+faa Meget er vist, at den er bleven til indenfor den ve-
+sterlandske Kirke i Tiden mellem Midten af det 5te og
+Midten af det 7de Aarhundrede.
+
+Den athanasianske Bekjendelse fremsætter først den
+rette christelige Tro og Lære om den treenige Gud og
+om Christi gudmenneskelige Person i Modsætning til alle
+de Kjætterier, som i den gamle Kirke havde reist sig mod
+den, og gjentager derpaa tilslut en Del Led af den apo-
+stoliske Bekjendelses anden og tredje Artikel. Den er
+saaledes en nærmere Forklaring og nærmere Udvikling
+af den nicænske Bekjendelse og dermed da tillige, som
+Luther har kaldt den, »et Forsvarssymbol for det første
+(det apostoliske) Symbol.« Den er den modneste Frugt
+af den gamle Kirkes Kamp og Arbeide for at hævde den
+rette Tro paa Gud og Christus, og som saadan er den
+da ikke blot almindeli anerkjendt i den vesterlandske
+Kirke, men den har ogsaa indenfor den østerlandske Kirke
+efterhaanden vundet adskillig Anerkjendelse.
+
+,2.l-. Ben augrhnrgslte Kunirdzjmn
+
+Medens det apostoliske det niedenske o det athccna-
+sianske Shmbol ere Bekjendelser, som ere b evne til iden
+gamle Kirke, og som vor norsk-lutherske Kirke har fælles
+ialfald med alle de øvrige vesterlandske Kirkeafdelin er,
+er derimod den augsburgske Konfession (eller ’e-
+kjendelse) en særlig luthersk Bekjendelse, et af de Bekjen-
+delfesskrifter, hvori den lutherske Kirke i «Reformations-
+tiden har afla t Vidnesbyrd om den nye, klarere og ful-
+dere Erkjendelse af den i Guds Ord aabenbarede Sand-
+hed, som Herren havde skjænket den ved Luthers Re-
+formation.
+
+For at faa«den ved Reformationen fremkaldte Re-
+ligionsstrid bilagt sammenkaldte den tyske Kejfer Karl
+den Femte i Aaret 1530 en Rigsda iAugsburg.
+De evangeliske Rigsstænder med Kurfyrt Johan af
+Sachsen i Spidsen besluttede at nytte den Lejlighed,
+som herved gaves dem til offentlig at bekjende sin Tro
+ 
+
+X
+
+og Lære, og Kursvrsten paalagde derfor Theologerne i
+Wittenberg, Luther, Jonas, Bugenhagen og
+Melanchton, at tage de omtvistede Troeslærdomme og
+Kirkeskikke under Overveielse og snarest muligt give en
+Fremstilling af dem, som kunde fremlægges paa Rigs-
+dagen. Paa Grund af Tidens Knaphed maatte de ind-
+skrænke sig til at forelægge Kurfyrsten et kort Begreb af
+den fælles Tro og Lære, som de Aaret forud havde op-
+stillet (de schwabachske Artikler), og som de nu havde
+forøget med nogle Afhandlinger om Kirkeskikkene. Efterat
+dette Udkast saa igjen var blevet videre bearbejdet af
+Melanchton under Raadførsel navnlig med Luther,
+som tilslut erklærede, at han ikke vidste noget deri at
+forbedre eller ændre, blev det omsider i Augsburg ved-·
+taget af de forsamlede evangeliske Stænder og paa Rigs-
+dagen den 25de Juni 1530 overleveret Kejseren i en
+dobbelt Text, paa Latin o Tysk.
+
+Den augsburgske Konsession falder i to Hoveddele.
+Den første omfatter de »fornemste Troesartik-
+ler«. Middelpunktet danner den fjerde Artikel »om Ret-
+færdiggjørelsen«. J de tre foran aaende Artikler udtaler
+Bekjendelsen sig om Retfærdiggjørelsens eller Frelsens
+Forudsætninger (»om Gud«, »om Arvesynden« og »om
+Guds Søn«), i de to nærmest følgende (»om det kirke-
+lige Embede« og »om den nye Lydighed«) om Maaden,
+hvorpaa vi komme til den retfærdiggjørende Tro, og om
+denne Troes Frugter, derpaa i 7de——17de Artikel om de
+Troendes Samfund eller Kirken, oZ saa endelig i 18de
+——21de Artikel om enkelte vigtige ærdomme, som den-
+gang særlig havde været Gjenstand for Modstandernes
+Angreb. Paa denne Konfessionens første Hoveddel som
+Grundvold hviler saa iggen den anden Hoveddel, somi
+syv Artikler omhandler » e afskaffede Misbrug« eller
+de vigtigste Punkter, hvori man havde seet sig nødt til at
+afskaffe adskillige af den romerske Kirkes Skikke og Ord-
+ninger. I disse 28 Artikler var det altsaa, de evangeliske
+Rigsstænder fremlagde sin Bekjendelse, saaledes som deres
+Prædikanter »af de hellige Skrifter og Guds rene Ord«
+hidtil havde foredraget og i Menighederne forkyndt Læren
+i deres Lande, og som de fremdeles vare«beredte til udfør-
+ligere at forklare den »i Overensstemmelse med Skrifterne.«
+ 
+
+ 
+
+Xl
+
+Ligesom den augsburgske Konfession er den evangelisk-
+lutherske Kirkes første offentlige Bekjendelse, saaledes er
+den ogsaa denne Kirkes almindelige Bekjendelse. Overalt
+i Verden, hvor en evangelisk-luthersk Menighed har været
+at finde, har ogsaa denne Bekjendelse været dens »Øie-
+sten«, det Banner, hvorom den samlede sig. Saaledes
+har den da ogsaa ligesiden Resormationens Indførelse i
+vort Land (1537) været vor norsk-lutherske Kirkes Be-
+kjendelse, efterat den allerede i 1533 var bleven oversat
+i vort Sprog af en aanthers og Melanchthons Disciple,
+Jorgen Jensen Sadolin· Naar deni»NorskeLov«
+betegnes som »den uforandrede augsburgske Bekjen-
+delse«, saa er hermed udtalt, at det er Konfessionen i
+dens oprindelige Skikkelse, vor Kirke anerkjender som sin
+Bekjendelse, ikke »den forandrede augsburgske Konfession«
+eller den i Aaret 1540 udkomne nye Udgave af Konfes-
+sionen, hvori Melanchton, glemmende, at den »ikke var
+hans, men Kirkens Bog«, har tilladt sig at foretage ad-
+skillige Forandringer, navnlig i den 10de Artikel.
+
+5. Intherz lille Katrchjsmnz.
+
+For at raade Bod paa den store aandelige Vankun-
+dighed, som Luther navnlig under en Kirkevisitats i
+Sachsen, hvori han i Aaret 1528 deltog, havde fundet
+ikke alene blandt Folket, men ogsaa blandt de under Pa-
+vedommet opvoksede Prester, udarbeidede han Sommeren
+1529 sin »lille Katechismus« Ordet »Katechismus«
+brugtes i den gamle Kirke om den Undervisning iChri-
+stendommens Grundlærdomme eller Begyndelsesgrunde,
+som blev meddelt de Voksne, der skulde forberedes til Daa-
+ben, og de Børn, som- ved Daaben vare optagne i Kir-
+kens Samfund. Gjenstand for denne Undervisning var
+nærmest Daabsbekjendelsen og Fadervor, og hertil kom
+saa senerehen i Løbet as Middelalderen de ti Bud og til-
+dels ogsaa Sakramenterne og Hustavlen Disse Lærestyk-
+ker, som Luther saaledes allerede forefandt i Brug ved
+den christelige Undervisning, optog han nu ogsaa i sin
+Katechisme. Fra først af indeholdt den kun de fem
+Zovedstykkem de ti Bud, de tre Troesartikler, Fadervor,
+
+aaben og Nadverden. Senerehen optog han mellem
+
+ 
+ 
+
+Xll
+
+det fjerde og det femte Hovedsthkke et nht Afsnit om,
+»hvorledes man skal lære de Enfoldige at skrifte.« An-
+aaende den Orden, hvori han stillede de tre første Hoved-
+tykker, har han selv udtalt fig isin »store Katechismus.«
+Det første Stykke lærer os, »hvad Gud vil, vi skulle gjøre
+og lade.« Det andet si er os, »hvad Gud gjør og iver
+os« for at hjælpe os ti at holde de ti Bud, »hva vi
+maa vente at modtage af Gud«, forat vi skulle kunne
+jøre, hvad vi efter Budene skulle, men af e en Kraft ikke
+unne gjøre. Endelig lærer det tredje Styk e os, »hvor-
+ledes vi skulle bede«,—forat Gud skal kunne »opholde og
+forøge os Troen og de ti Buds Opfyldelse og bortrydde
+Alt, hvad der Hindrer os heri.«
+
+Luthers li e Katechisme er med Rette bleven beteg-
+net som en »Lægmandsbibel, hvori alt det er kortelig sam-
+menfattet, som i den hellige Skrifter udførlig omhandlet,
+og som et Christenmennefke har Behov at vide til sin
+Salighed.« Skjønt den oprindelig ikke var nogen offent-
+lig, i Kirkens Navn forfattet Bekjendelse, opnaaede den
+dog snart paa Grund af Forfatterens Navn o sin egen
+Ypperlighed symbolsk Anseelse i den lutherske irke. J
+vort Sprog blev den først oversat af Sadolin (1532)
+og derefter af Peder Plade (1537). —
+
+ 
+
+Foruden disse vor norsk-lutherske Kirkes Bekjendel-
+fesskrifter gives der ogsaa nogle andre, som have opnaaet
+offentlig Anerkjendelse i andre lutherske. Kirkefamfund,
+nemlig: »Den augsburgske Konfessions Apologi« (forfat-
+tet af Melanchton i Aaret 1530), »De schmalkaldiske
+Artikler« (forf. af Luther 1537), »Luthers store Kate-
+chisme« (1529) og »Konkordieformelen« (forf. af nogle af
+Luthers Disciple 1577). Disse Skrifter, som allesammen
+ere at betragte som videre Forklaringer dels af den angs-
+burgske Konfession, dels af Luthers lille Katechisme, sm-
+des sammen med de ovenfor omtalte, af vor Kirke ved-
+tagne Bekjendelsesskrifter i »Konkordiebogen eller den
+evangelisk-lutherske Kirkes Bekjendelsesskrifter· J norfk
+Oversættelse ud iven af C. P. Caspari og Gisle
+Johnfon. Christiania (J. Dhbwad) 2det Oplag 1881·
+
+ 
+ 
+
+Den apostoliske Bekjendclsc.
+
+Jeg tror paa Gud Fader, Almcegtige, Himmelens og
+Jordens Skaber. «
+
+Og paa Jesus Christus-, Hans enbaarne Søn, vor
+—Herre, som er undfangen af den Hellig-Aand, født af
+Jomfru Maria, pint under Pontius Pilatus, korsfcestet,
+død og begraven, nedfor til Helvede, opstod tredje Dag
+sra de Døde, opfor til Himmels, sidder hos Guds-, den
+almægtige Faders, højreHaand, hvorfra han skal komme
+at dømme Levende og Døde
+
+Jeg tror paa den Hellig-Aand, en hellig christelig««)
+Kirke, de Helliges Samfund, Syndernes Forlade se,
+Kjodets Opstandelse og et evigt Liv. Amen.
+
+ 
+
+M) Den «latinske Textes eoatholioap (almindelig) er af Lut er
+gjengivet med »christelig«· Om denne Oversættelse, som a e-
+rede for Luther var i Brug i Kirken, og som gjennem ham
+blev almindelig indenfor den lutherske Kirke, udtaler han sig
+selv saaledes: ,,Gatholioa kan man ikke vel over-sætte bedre,
+end, som hidtil er skeet, ved christelig, d. e. hvor Christne
+findes i al Verden.«
+ 
+
+11-
+
+Den niccrnfke Bekjendelsc.
+
+Jeg tror paa een Gud, den almægtige Fader, Him-
+melens og Jordens, alt det Synliges og Usyn iges
+Skaber.
+
+O paa een Herre, Jesus Christus, Guds enbaarne
+Søn, sødt af Faderen før alle Tider, Gud af Gud,
+Lys af Lys, sand Gud af sand Gud, sødt, ikke skabt, as
+samme Væsen som Faderen; ved hvem Alt er skabt; som
+for os Mennesker og til vor Frelse nedsteg fra Himmelen
+og blev Kjød ved den Hellig-Aand af Jomfru Maria og
+blev Menneske; som ogsaa blev korsfæstet for os under
+Pontius Pilatus, led og blev begraven og opstod paa
+den tredje Dag efter Skrifterne og opfor til Himmels,
+sidder hos Faderens hojre Haand og skal komme igjen i
+Herlighed at dømme Levende og Døde; paa hvis Rige
+der ej skal være Ende. —
+
+Og paa den Hellig-Aand, som er Herre og gjør
+levende, som udgaar fra aderen og Sønnen, som til-
+bedes og æres tilligemed aderen og Sønnen, som har
+talt gjennem Profeterne.
+
+Og een, hellig, christelig og apostolisk Kirke.
+
+Jeg bekjender een Daab til Syndernes Forladelse
+og forventer de Døde-S Opstandelse og den tilkommende
+Verdens Liv. Amen.
+ 
+
+ 
+
+111·
+
+Den athanasianskc Bekjendelse.
+
+Enhver, som vil blive salig, maa fremfor Alt have
+den rette christelige Tro. Enhver, som ikke bevarer denne
+hel og uforfalsket, vil uden Tvivl gaa evig fortabt.
+
+Men dette er·den rette christelige Tro, at vi ære een
+Gud i en Trefoldighed (af Personer) og Tresoldigheden
+i Enheden, idet vi hverken sammenblande Personerne eller
+adskille Væsenet En er nemlig Faderens Person, en an-
+den Sønnens, en anden den Hellig-Aands. Men Fade-
+rens og Sønnens o den-Hellig-Aands Guddom er een;
+Herligheden er lige sztoy Majestaeten lige evig. Som Fa-
+deren er, saadan er Sønnen, saadan den Hellig-Aand.
+Uskabt er Faderen, uskabt er Sønnen, uskabt den Hellig-
+Aand. Umaalelig er Faderen, umaalelig er- Sønnen,
+umaalelig den Hellig-Aand. Evig er Faderen, evig er
+Sønnen, evig er den Hellig-Aand. Og dog er der ikke
+tre Evi e, men een Evig, ligesom der ikke er tre Uskabte,
+heller ike tre Umaalelige, men een Uskabt og een Umaa-
+lelig. Jligemaade er Faderen almægtig Sønnen almæg-
+tig," den Hellig-Aand almægtig, og dog er der ikkeitre
+Almaegtige, men een Almcegtig. Saaledes er Faderen
+Gud, Sønnen Gud, den Hellig-Aand Gud, og dog er
+der ikke tre Guder, men een Gud. Saaledes er Faderen
+Herre, Sønnen Herre, den Hellig-Aand Herre, og dog
+er der ikke tre Herrer, men een Herre. Thi ligesom den
+christelige Sandhed byder os at bekjende enhver Per-
+son for sig som Gud og Herre, saaledes forbyder den
+4
+
+christelige Tro os at nævne tre Guder og —tre errer.
+Faderen er ikke dannet, heller ikke skabt, heller ik e født
+af Nogen. Sønnen er af Faderen alene, ikke dannet,
+heller ikke skabt, men født Den Hellig-Aand er af -
+deren og Sønnen, ikke dannet, heller ikke skabt, he er
+ikke født, men udgaaende. Der er altsaa een Fader, ikke
+tre Fædre, een Søn, ikke tre Sønner, een Hellig-Aand,
+ikke tre Hellig-Aander. Og i denne Trefoldighed er In-
+tet tidligere eller senere, Intet større eller mindre. Men
+alle tre Personer ere indbyrdes lige evige og lige store,
+Laaat i Alt, som allerede forhen er sagt, baade Trefol-
+higheden maa æres i Enheden og Enheden i Trefoldig-
+e en.—
+
+Den, som altsaa vil blive salig, maa tænke saa-—
+
+ledes om Treenigheden. Men det er nødvendigt til evig
+
+Salighed, at han ogsaa ærlig tror vor Herres Jesu
+Christi Kjødspaatagelse. Det er altsaa den rette Tro, at
+vi tro og bekjende, at vor Herre Jesus Christus, Guds
+Søn, er Gud og Menneske, Gud, født af Faderens Væ-
+sen før al Tid, og Menneske, født af Moderens Væseni
+Tiden, fuldkommen Gud, fuldkomment Menneske, be-
+staaende af en fornuftig Sjæl og et menneskeligtLegeme,
+lig Faderen efter sin guddommelige Natur, ringere end
+Faderen efter sin menneskelige Natur. Endskjont Han
+er Gud og Menneske, er Han dog ikke to, men eenC ri-
+stus, een, ikke ved den guddommelige Naturs Forvand-
+ling til Kjød, men ved den menneskelige Naturs Opm-
+gelse i Gud-— overhovedet een, ikke ved Væsenets Sam-
+menblanding, men ved Persons-Enhed. Thi ligesom den
+fornuftige Sjæl og Legemet er eet Menneske, saaledes er
+Gud og Menneske een Christus, som led til vor Frelse,
+nedfor til Helvede, opstod tredje Dag fra de Døde, op-
+for til Himmels, sidder hos Guds, den almægtige Fa-
+ders, hgjre Haand, hvorfra Han skal komme at dømme
+Levende og Døde Og ved Hans Komme maa alle
+Mennesker opstaa med sine Legemer og aflægge Regnskab
+for sine Gjerningen og de, som have gjort Godt,- skulle
+ind« aa til det evige Liv, men "de, som have gjort Ondt,
+til en evige Jld.
+
+Dette er den rette christelige Tro; hvo der ikke tror
+den ærlig og fast, kan ikke blive salig.
+
+ 
+
+ 
+ 
+
+ 
+
+1v.
+
+Den augsburgske Konfession
+
+eller
+
+den Troesbekjendelse, som blev overrakt Keiser Karl den 5te
+paa Rigsdagen i Augsbnrg Aar 1530.
+
+Jeg taler om dine Vidnesbyrd for Kon-
+ger og skammer mig ikke. Psalme 119, 46·
+
+CHorstrcle til Reiser Ymsl den Ite
+
+1. Uovervindeligste, stormcegtigste Keiser, aller·naa-
+digste Herre! Eftersom Eders Keiserlige Majestæt har
+udskrevet en Rigsdag til Augsbnrg »for atraadslaa om
+Hjælpetropper mod Tyrken, det christne Navns og Chri--
+stendommens grumme, gamle Arvefiende, hvorledes man
+nemlig kan modstaa hans Raseri og Anslag ved varig
+og »vedholdende Krigsrustning, —— dernæst ogsaa om
+Uenighederne angaaende vor hellige Religion og stifte-
+lige Tro, forat de forskjellige Parters Tanker og enin-
+er i dette Reli ionsanliggende kunne med gjensidig
+jærlighed, Over ærenhed og Fordragelighed blive of-
+fentlig hørte, kjendte og overveiede, og saaledes med
+Opgivelse og Rettelse af, hvad der i den hellige Skrift
+paabegge Sider maatte være mindre rigtigt ud agt eller
+forstaaet, Sagen vorde bilagt og bragt tilbage til een
+enfoldig Sandhed og christelig Enighe , saa vi herester
+kunne have og bevare en ren og sand Religion og saa-
+ledes, ligesom vi ere og stride under den ene Christus-,
+ogsaa samdrægtigen leve i en christelig Kirke"<footnote>Disse Ord ere tagne af den keiserlige Udskrivning.</footnote>, — og eftersom Vi underskrevne Kurfyrster og Fyrster med vore øvrige Medforbundne, ligesom de andre Kurfyrster, Fyrster og Stænder, ere blevne stævnede til ovennævnte
+Rigsdag: saa have vi for lydigen at efterkomme den keiserlige Befaling i betimelig Tid indfundet os i Augsburg og — hvab der være sagt uden Selvros — været her iblandt de Første.
+
+2. Da nu Eders Keiserlige Majestæt ogsaa her i
+Augsburg ved Begyndelsen af denne Rigsdag blandt
+Andet har af Kurfyrsterne, Fyrsterne og de øvrige
+Rigsstænder begjæret, at Rigsstænderne skulle i Kraft
+af den keiserlige Udskrivning, hver for sig, paa Tysk og
+Latin opsætte og fremlægge sin Tanke og Mening, og
+da vi efter derom afholdt Raadslagning sidst forløbne
+Onsdag have svaret, at vi for vort Vedkommende paa
+førstkommende Fredag vilde fremlægge for Eders
+Majestæt vor Bekjendelses Artikler: saa fremlægge vi herved
+for at efterkomme Eders Majestæts Vilje vore Prædikanters
+og vor egen Bekjendelse i dette Religionsanliggende,
+saaledes som de af de hellige Skrifter og Guds
+rene Ord<footnote>Efter den tyske Text: "paa (eg. udaf) den guddommelige
+hellige Skrifts Grund."</footnote> hidtil have foredraget og i Menighederne
+forkyndt Læren i vore Lande, Fyrstendømmer, Herskaber
+og Stæder.
+
+3. Saafremt ogsaa de øvrige Kurfyrster, Fyrster
+og Rigsstænder i lignende Skrifter paa Latin og Tysk
+ville ifølge ovennævnte kejserlige Begjæring fremsætte
+sine Meninger i dette Religionsanliggende, saa erklære
+vi os for Eders kejs. Maj. som vor allernaadigste Herre
+beredte til i al Venlighed at forhandle med de nævnte
+Fyrster og vore Venner om de lempeligste Midler og
+Udveje, forat vi, forsaavidt det lader sig gjøre paa en
+forsvarlig Maade, kunne komme overens, og saaledes,
+efterat Sagen mellem begge Parter uden Hadskhed og
+Strid er bleven fredelig afhandlet, Uenigheden endelig
+med Guds hjælp kan vorde bilagt og bragt tilbage til
+en sand enig Religion, ligesom vi ogsaa alle ere og
+ 
+
+ 
+
+7
+
+stride under den ene Christus og skulle bekjende een
+Christus, som det heder i Eders kejs. Majestcets Udfkriv-
+ning, og Alt blive ledet til Guds Sandhed, hvorom vi
+bede Gud med de varmefte Bønner «
+
+4., Skulde derimod, hvad den anden Part, de øv-
+rige Kurfyrster, Fyrster og Stænder, angaar, den Maade
+at behandle Religionssagen paa, som Eders kejs. Maje-
+stæt viselig har forment at burde befolges, nemlig ved
+en saadan gjensidig skristlig Fremstilling og roligt Sam-
+raad,—«kke vinde Fremgang imellem os eller blive uden
+Frugt, saa ville vi herved have afgivet den aabne og
+utvetydige Erklæring, at vi paa ingen Maade ville und-
+slaa os for Noget, som kan bidrage til at tilveiebringe
+en christelig Evighed, der kan bestaa med Gud og en
+god Samvittighed, hvilket da ogsaa Eders kejs. Maj.
+saavelsom de øvrige Kurfyrster og Rigs-Staender samt
+alle Religionens oprigtige Venner, som med roligt og
+billigt Sind ville høre denne Sag, af denne vor og
+Vores Bekjendelse gunstig ville værdiges at høre og
+forstaa.
+
+5. Eders kejs. Maj. har ogsaa ikke een, men flere
+Gange naadigst tilkjendegivet Rigets Kurfyrster» Fyrster
+og øvrige Stænder, og navnlig paa Rigsdagen iSpeyer
+i Aaret 1526 ifølge en af Eders kejs. Maj. given Ju-
+struktion og Fuldmagt ladet offentlig forelcese, at Eders
+kejs.-Majestcet af visse i Eders kejs. Majestaets Navn an-
+førte Grunde hverken vil eller» kan afgjøre eller endelig
+beslutte Noget i dette Religionsanliggende, men derimod
+vil i Embeds Medfør flittig anholde hos Paven om en
+almindelig Kirkeforsamling Ligesaa er det Samme for
+et Aar siden blevet udførlig fremstillet paa. den sidste
+Rigsdag i Speyer. Der har Eders kejs.«Maj. ifølge
+skristlig Befaling gjennem Eders Maj.s Rigsstatholder,
+Herr Ferdinand, Konge til Bohmen og Ungarn, vor
+Ven og naadige Herre, som ogsaa gjennem Eders Ma-
+jestaets Taler og Befuldmægtigede blandt Andet ladet
+Kurfyrsterne, Fyrsterne og Rigets øvrige Stænder til-
+kjendegive, at Eders Maj. havde taget under Overvejelse
+den Betænkning, som af Rigets Statholder, den kejs.
+Regjerings Praesident og de «andre Stænders paa Rigs-
+dagen i Regensburg forsamlede Befuldmaegtigede var af-
+ 
+
+ 
+
+8
+
+given angaaende en almindelig Kirkeforsamling, og at
+ogsaa Eders kejs. Maj. havde fundet det gavnligt, at en
+saadan bliver sammenkaldt. Og da de Forhandlinger,
+som dengang bleve førte mellem Eders kejs. Maj. og
+Paven, vare nær ved at føre til christelig Enighed og
+Forstaaelse, og da Eders kejs. Maj.» derfor ikke tvivlede
+paa, at Paven «o kunde bevæges til at afholde en al-
+mindelig Kirkeflorsamling, saa tilkjendegav Eders kejs.
+Maj. at ville anvende a Flid paa’ at bringe fornævnte
+Pave til i Forening med Eders kejs. Maj. snarest mu-
+ligt offentlig at udskrive en saadan almindelig Kirke-
+forsamling·
+
+6· J det Tilfælde altsaa, at Uenighederne om Re-
+ligionsanliggendet mellem os og det andet Parti ikke
+skulde blive bilagte i Mindelighed og Kjærlighed, Laa
+tilbyde vi os herved til Overflod i al Underdanig ed
+for Eders kejs. Maj. at ville frem1nøde o tale vor Sag
+paa en saadan almindelig fri, christelig irkeforsamling,
+om hvis Sammenkaldelse paa alle de Rigsdage, som
+under Eders kejs. Maj·s Regjering ere afho dte i Riget,
+Kurfyrster, Fyrster og Stænder altid have endrægtig
+forhandlet og enstemmig andraget. Til en saadan al-
+mindelig Kirkeforsamling saavelsom til Eders kejferlige
+Majestæt Pave vi ogsaa i denne store og højvigtige Sag
+allerede ti forn paa tilbørlig Maade og i retslig Form
+appelleret, og denne Appellation til Eders kejs. Maj. og
+en Kirkeforfamling holde vi fremdeles fast ved, idet det
+hverken ved denne eller nogen fremtidig Forhandling er
+vor Agt eller staar i vor Magt at frafalde den, med-
+mindre Tvistighederne i Overensstemmelse med Eders
+kejs. Majs sidste Udskrivning kunde blive iMindelighed
+og Kjærlighed bilagte og bragte til christelig Enighed,
+hvorom vi ogsaa her offentlig og høitidelig afgive vor
+Erklæring.
+ 
+
+ 
+
+(1ste Del).
+Hr sornemsie - Trnrs—3rtwler1s
+
+ 
+
+Den første Artikel.
+Om Gud.
+
+1. Vore Menigheder lære enstemmig, at den ni-
+cænske Kirkeforsamlings Bestemmelse om det guddomme-
+lige Væsens Enhed og de tre Personer er sand og maa
+troes uden nogen Tvivl, at der nemlig er eet guddom-
+meligt Væsen, som baade kaldes og er Gud, evig, ale-
+gemlig, udelelig, af uendelig Magt, Visdom og Godhed,
+alle Tings, de synliges og de usynliges, Skaber og Op-
+holder, og at der dog er tre Personer af samme Væsen
+og Magt og lige evige, Fader, Søn og Hellig-Aand.
+Og Ordet »Person« bruge de isammeBetydning, hvori
+de kirkelige Skribenter have brut det i denne Sag,
+nemlig saaledes, at det betegner ik e en Del af eller en
+Fgekislkab ved noget Andet, men hvad der bestaar for
+ig e v. « ·
+
+. 2. De fordømme alle Kjætterier,« som ere op-
+komne mod denne Artikel, saasom Manichæerne, der an-
+toge to Grundvæsener, et godt og et ondt, ligesaa Valen-
+tinianernc, Arianerne, Eunomianerne, Mahomedanerne2)
+
+1s Efter den tyske Text: ,,Troens og Lærens Artikler.« .
+
+2) Manichæerne, der fremstode i Persien i det tredie Aarhun-
+drede e. Chr. og have sit Navn as Sektens Stifter Mani,
+sammenblandede Christendommen med persisk Hedenskab. —
+Valentinianerne, der have sit Navn af Ægypteren Va-
+lentin (i det 2det Aarh.), vare den vigtigste af de saakaldte
+gnostiske Sekter, som sammenblandede Christendommen med
+græske Filosofers Anskuelser og østerlandske» Folkeslags Reli-
+gionslærdomme;, de lærte, at den synlige Verden var skabt
+og Moseloven given ikke af Gud, men af et underordnet Væ-
+sen, og negtede Christi sande Guddom, idet de kun antoge, at
+Mennesket Jesus fra sin Daab af indtil sin Lidelse var for-
+enet med. en fra den høieste Gud udstrømmet Aand. —7 Arik
+anerne, et kjætterst Parti, der var stiftet af Arius, Prest 1
+10
+
+og alle deres Lige. De fordømme ogsaa-Samosatenerne,
+baade de gamle og de nye1), som, idet de paastaa, at der
+kun er een-Person, bruge træske og ugudelige Tale-
+maader om Ordet og den Hellig-Aand og sige, at de
+ikke ere særskilte Personer, men at Ordet betyder det ly-
+Zkligeis Ord, og Aanden den i Skabningerne nedlagte
+
+øre e.
+
+ 
+   
+
+Den anden Artikel. Axe-s-
+
+Om Arvesynden. JZM
+
+1. Ligeledes lære de, at efter Adams Fald alle
+Mennesker, som fødes paa naturlig Maade, fødes med
+Synd, d. e. uden Gudsfr gt, uden Tillid til Gud og
+med ond Begjærlighed, Pamt at denne Sygdom eller
+arvelige Brøst virkelig er Synd, som fordømmer og paa-
+fører ogsaa nu dem den evige Død, der ikke gjenfodes
+ved Daaben og den Hellig-Aand. »
+
+2. De fordømme Pelagianerne2) og Andre, som
+negte, at den arvelige Brøst er Synd, og for at røve ·
+Christi Fortjeneste sog Velgjernin er Æren paastaa, at
+Mennesket ved Fornuftens egne ræfter kan blive ret-
+færdigt for Gud3).
+
+Alexandrien i Begyndelsen af det 4de Aarh, negtede ligeledes
+Christi Guddom, idet de lærte, at han ikke var af samme Væ-
+sen som Faderen, født af ham fra Evighed af, men skabt af
+hami Tiden. — Eunomianerne vare et Parti blandt
+Arianerne, som endnu skarpere end de øvrige fremhævede, at
+Sønnen var Faderen uli i Væsen; sit Navn Havde de af en
+Bistop Eunomius. —— iahomedanerne, ilhæn ere af
+den arabiske Sværmer og Bedrager Mahomed eller cuham-
+med (dod 632), lære, at Christus blot var et paa overnaturlig
+Maade født Menneske-
+
+l) Samosatenerne, Tilhængerne af Paul af Samosata, Bi-
+
+stop i Antiochia i det Zdje Aarh., negtede Guds Treenighed
+
+· Zg paastode, at Christus kun var et med Gud paa en særegen
+
+taade forbundet Menneske. — Nye Samosatenere kaldes
+
+de, der paa Reformationens Tid fremtraadte som Fornegtere
+af Guds Treenighed.
+
+2) P·elagianerne have sit Navn af den britifke Munk Pelas
+grus, der levede i Slutningen af det 4de og Begyndelsen af
+det 5te Aarh-
+
+3) 2den Art. efter den tyske Text: ,,Fremdeles læres hos os, at efter
+Adams Fald alle Mennesker, som fødes gaa naturlig Maade,
+undfanges og fødes i Synd, det er, at »e alle fra Moders
+ 
+
+11
+
+Den tredje Artikel
+
+-
+
+Om Guds Søn. II kj- Z II «
+
+Ligeledes lære de, at Ordet, det er Guds Søn, har
+paataget sig menneskelig Natur i den benaadede Jomfru
+Marias Liv, saa der er to Naturer, den guddommelige
+og den menneskelige, uadskillelig forenede i Personens
+Enhed, een Christus, sand Gud og sandt Menneske, født
+af Jomfru Maria, i Sandhed pint, korsfæstet, død og
+begraven for at forlige Faderen med os og være et
+Offer ikke blot for den arvelige Skyld, men ogsaa for
+alle Menneskenes gjørli· e Synder. Den samme Christus
+nedfortil Helvede, opstodi Sandhed paa den tredje
+
+Dag, opfor derefter til Himmels for at sidde hos Fade- ’
+
+rens høire Haand og stedse regjere og herske over alle
+Skabninger, helliggjøre dem, som tro paa ham, ved at
+sende den Hellig-Aand i deres Hjerter til at veilede,
+trøste og levendegjøre dem samt forsvare dem mod Djæ-
+velen og Syndens Magt. Den samme Christus skal
+komme aabenbart igjen for at«dømme Levende og Døde
+o. s. v. efter den apostoliske Troesbekjendelse.
+
+Den fjerde Artikel. HTTYJY «
+Om Retfærdiggjørelsen.
+
+Ligeledes lære de, at Menneskene ikke kunne blive
+retfærdiggjorte for Gud ved egne Kræfter, Fortjeneste
+eller Gjerninger, men at de retfærdiggjøres uforskyldt for
+Christi Skyld ved. Troen, naar de tro, at de blive tagne
+til Naade og faa Syndernes Forladelse for Christi Skyld,
+som ved sin Død har gjort Fyldest for vore Synder.
+
+ 
+
+Liv af tre fulde af ond Lyst og Tilbøielighed og af Naturen
+ingen sand Gudsfrygt, ingen sand Tro paa Gud kunne have,
+
+« at o saa denne medfødte Sygdom og Arvesynd i Sandhed er
+Syng og medfører for alle dem, som ikke ved Daaben og den
+HelligsAand atter blive fødte paany, Fordømmelse og Guds
+evige Vrede. Derhos forkastes Pelagianerne og »Andre, som
+ikke agte Arvcsynden for Synd, forat de kunne gjøre Naturen
+retfærdig ved naturlige Kræfter, til Forsmcedelse for Christi
+Lidelse og Fortjeneste«
+
+«-s--
+
+ 
+12
+
+Denne Tro tilregner Gud til Retfærdighed for sig,
+Rom. 3 og 41).
+
+Denfemte Artikel. L- M
+Om det kirkelige EmbedeQTz II- EZ
+
+1. Forat vi skulle komme til denne Tro, eM
+Embede, at lære Cvangeliet og meddele Sakramenterne,
+indstiftet. Thi ved Ordet og Sakramenterne som Mid-
+ler gives den Hellig-Aand2), som, hvor og naar det be-
+
+— hager Gud, virker Troen i dem, som høre Cvangeliet,
+
+- nemlig at Gud ikke for vore Fortjenesters Skyld, men
+for Christi Skyld retfærdiggjør dem, som tro, at de for
+Christi Skyld blive tagne til Naade.
+
+2. De fordømme Gjendøberne og Andre, som mene,
+at Menneskene faa den Hellig-Aand uden det udvortes
+Ord, ved sin egen Beredelse og Gjerning.
+
+Den sjette Artikel.
+Om den nye Lydighed. M OT
+
+Ligeledes lære de, at denne Tro skal bære go .
+Frugter, og at vi bør gjøre gode, af Gud befalede Gjer-
+ninger, fordi Gud saa vil det, ikke forat vi skulle for-
+trøste os til ved saadanne Gjerninger at fortjene Ret-
+færdiggjørelse for Gud; thi Syndsforladelfe og Retfær-
+diggjørelse gribes ved Troen, som ogsaa Christi Ord
+vidner: »Naar J have gjort alt dette, da siger: vi ere
+
+’unyttige Tjenere« [Luk. 17, 10]. Det Samme lære og-
+saa den gamle Kirkes Skribenter; thi Ambrosius siger:
+
+1) 4de Art. efter den tyske Text: »Fren1deles læres, at vi ved
+egen Fortjeneste, Gjerning og Fyldestgjorelse ikke kunne er-
+hverve os Syndernes Forladelse og Retfærdighed for Gud,
+men at vi faa Syndernes Forladelse og blive retfærdige for
+Gud af Naade for Christi Skyld ved Troen, saafremt vi tro,
+at Christus har lidt for os, og at for hans Skyld vor Synd
+bliver os forladt, Retfærdighed og evigt Liv os skjenket. Thi
+denne Tro vil Gud a te og tilregne som Retfærdi hed for
+sig, som St. Paulus siger til Romerne 3die og 4de ap.«
+
+2) Efter den tyske Text: ,,har Gud indftiftet»Prædikeembedet,
+givet Evangeliet o Sakramenterne, ved hvilke som Midler
+han giver den He igsAand« osv.
+
+ 
+ 
+
+ 
+
+13
+
+»Dette er af Gud besluttet, at hvo der tror paa Christus,
+er frelst, idet han uden Gjerningen ved Troen alene,
+uforskyldt modtager Syndernes Forladelse«1).
+
+    
+
+Den syvende Artikel JC y·««»Æ
+»
+
+Om Kirkcn.Æ M
+
+Oc- -7-·-c
+
+Ligeledes lære de, at een hellig Kirke vil betan tyk-
+vedblive. Men Kirken er de ·sellies or amlins ·
+hvilken Evanseliet rettets s. s. - - e
+xettelig forva res. Og ti irkens sande Enhed er det
+Udk, at man stemmer overens om Evangeliets Lære og
+Sakramenternes Forvaltning2). Derimod er det ikke
+nødvendigt, at der overalt er de samme menneskelige
+Overleveringer eller af Mennesker indstiftede Kirkeskikke
+eller Ceremonier. Ligesom Paulus siger: Een Tro, een
+Daab, een Gud og Alles Fader o. s. v. [Ef. 4, 4. 5].
+
+  
+  
+ 
+        
+
+   
+
+Den ottende Artikel
+Hvad Kirken er. -««
+
+1. Hvorvel Kirken egentlig er de Helliges ogi
+Sandhed Troendes Forsamling, er det dog, eftersom i
+dette Liv mange Hyklere og Ondes) ere i samme ind-
+blandede, tilladt at bruge Sakramenterne, om de end for-
+valtes af Onde4), efter Christi Ord: »Paa Mose Stol
+sidde de Skriftkloge og Farisæerne« o. s. v. [Matth.
+23, 2]. Og Sakramenterne og Ordet ere paa Grund af
+
+øs-
+
+l) Disse Ord ere tagne af en Forklaring over Pault Breve, som
+tidli ere anfaaes for at være et Verk af Ambrosius, Bistop
+af ailand (død 397), men som ifølge senere Underfø elfer
+maa tilhøre en anden kirkelig Forfatter fra det 4de Aars.
+
+2) Efter den tyfke Text: »Fremdeles læres, at der altid maa
+være og blive en hellig christeli Kirke, som er Forfamlingen
+af alle Troende, hos hvilke vangeliet prædikes rent og de
+hellige Sakramenter meddeles efter Evangeliet Thi det er
+nok til den christelige Kirkes sande Enighed, at man endrcegtig
+forkynder Evangeliet efter dets rene Mening og meddeler
+Sakramenterne efter det guddommelige Ord.«·«
+
+s) Efter den tyske Text: ,,mange falske Christne, Hyklere, ogsaa
+aabenbare Syndere."
+
+4) Efter den tyske Text: ,,om end de Prester, ved hvem de for-
+valtes, ikke ere fromme.«
+ 
+
+14
+
+Christi Judstiftelse og Befaling kraftige, om de ogsaa
+meddeles ved Onde.
+
+2. De sordømme Donatisterne1) og Andre, som
+lærte, at det ikke var tilladt at bruge de Ondes Tjeneste
+i Kirken, og mente, at de Ondes Tjeneste var unyttig
+og uvirksom.
+
+-Den niende Artikel. ·
+
+» Om Daaben. M M »
+
+»1. Om Daaben lære de, at den er nødvendig til
+
+Salighed, og, at gjennem Daaben tilbhdes Guds Naade,
+
+og at Børn skulle døbes, forat de ved Daaben skulle
+
+overgives til Gud og af ham tages til Naade.
+
+. De fordømme Gjendøberne, som forkaste Barne-
+
+daaben og paastaa, at Børn blive salige uden Daab.
+
+Den tiende Artikel.
+Om Herrens Nadverd.
+
+Om Herrens Nadverd lære de, at Christi Legeme
+og Blod i Herrens Nadverd i Sandhed er tilstede og
+b tver uddelt til de Nydende Og de, forkaste dem, der
+lære anderledes«).
+
+Den ellevte Artikel.
+Om Skriftemaalct.
+
+» Om Skriftemaalet lære de, at den private Afløs-
+mng bør beholdes i Menighederne3), endskjønt det ikke
+er nødvendigt i Skriftemaalet at opre ne alle sine Over-
+trædelser, thi dette er umuligt efter Lsgsalmen [19, 13]:
+»Hvo mærker Overtrædelserne?«s
+
+1) Donatisterue have sit Navn af en afrikansk Viskop Do-
+
+» natus i det 4de Aarh-
+
+') Den tiende Artikel efter den tyske Text: ,,Om Herrens Nad-
+verd bliver lært, at Christi sande Legeme og Blod i Nad-
+verden er i Sandhed tilstede under Brødets o Vinens Skik-
+kelse og der bliver uddelt og modtaget. Der or bliver ogsaa
+den modsatte Lære forkastet.« » « ·
+
+3) Efter den tyske Text: ,,at man t Kirken bør beholde den pri-
+vate Aslosning og ikke lade den falde.« -
+
+ 
+ 
+
+ 
+
+ 
+
+15
+
+Den tolvte Artikel
+Om Boden.
+
+1. Om Boden lære de, at de, som efter sin Daab
+ere faldne i Synd, kunne faa Syndernes Forladelse,
+naarsomhelst de omvende sig, og at Kirken skal meddele
+dem A øsning, som saaledes vende om og gjøre Bod.
+Men oden bestaar egentlig af disse to Stykker: det
+Meller den Skræk, som indjages
+Samvittigheden ved Syndens Erkjendelse, det andet er
+Troen, som undsanges af Evangeliet eller Aflosningen
+og tror, at Shnderne forlades for Christi Skyld, og
+trøster Samvittigheden og frier den fra Skrækken. Der-
+efter skulle ogsaa følge gode Gjerninger, hvilke ere Bo-
+dens Frugter1).
+
+2. De fordømme Gjendoberne, som lære, at de,
+der engang ere retfærdiggjorte, ikke»kunne miste den
+Hellig-Aand, ligesom dem, der paastaa, at Nogle [alle-
+rede] i dette Liv opnaa en saa stor Fuldkommenhed, at
+de ikke kunne synde. V4Mzc»
+
+Z. De fordømme ogsaa Novatianerne2), der ikke
+vilde meddele dem Aflosning, som efter sin Daab vare
+faldne i Synd, naar de vendte om o«g jorde Bod.
+
+4. De forkaste ogsaa dem, som ik e lære, at vi faa
+Syndernes Forladelse ved Troen, men kræve, at vi
+skulle fortjene Naaden ved vore egne Fyldestgjorelser.-
+
+Jszy
+
+    
+
+Den trettende Artikel.
+Om Sakramenternes Brug.
+
+Om Sakramenternes Bru lære de, at Sakramen-
+terne ere indstiftede ikke blot til at være Vekjendelsestegn
+blandt Menneskene-W men me et mere til at være Tegn
+og Vidnesbyrd «om Guds ilje mod os, givne til at
+
+l) Efter den tyske Text: ,,Dernæst skal man ogsaa bedre sig og
+afstaa fra Synden; thi dette skal være Omvendelsens Frugter,
+som Johannes siger Matth. 3, 8: Bærer Omvendelsens vær-
+dige Frugter-A »
+
+2) Novatianerne kaldes faa efter den romerske Prest Nova·
+tianus, der levede i det Zdje Aarh. Æ- M
+
+s) Efter den tyske Text: ,,Tegn, hvorpaa man udvortes kan
+kjende de Christne«
+ 
+
+s-—
+i 16
+
+vække o befæste Troen hos dem, der bruge dem. Der-
+for fku e Sakramenterne bruges saaledes-, at Troen kom-
+mer til, som tror de Forjettelser, der rækkes og vises os
+ved Sakramenterne1). De fordømme derfor dem, som
+lære, at Sakramenterne retfærdiggjøre af gjort Gjer-
+ning2), men ikke lære, at der ved Sakramenternes Brug
+kræves nogen Tro, som tror, at Synderne forlades»
+
+Den fjortende Artikel
+Om den kirkelige Embedsstand.
+
+Om den 'kirkelige Embedsstand lære de, at Jngen
+bør i Kirken offentlig lære eller forvalte Sakramenterne,
+medmindre han dertil er rettelig kaldet3).
+
+Den femtende Artikel.
+Om Kirkeskikke.
+
+1. Om Kirkefkikke4) lære de, at de Skikke skulle
+iagttages, som kunne iagttases uden Synd, og som tjene
+til Fred og god Orden i irken, saasom visse Hellig-
+Dage, Hojtider og deslige
+
+2. Dog bliver Folket angaaende saadanne Ting
+paamindet om, at Samvittighederne ikke maa besværes,
+som om saadan Gudstjeneste skulde være nødvendig til
+Salighed.
+
+3. De paamindes ogsaa om, at saadanne menneske-
+lige Vedtægter, som ere bestemte til at forsone Gud,for-
+tjene Naaden og gjøre Fyldest for Synder, ere stridende
+mod Evangeliet og Læren om Troen; derfor ere ogsaa
+
+1) Efter den tyske Text: ,,Derfor kræve de ogsaa Tro og blive
+
+s da ret brugte, naar man modtager dem i Tro og derved
+tyrker Troen.«
+
+2) apisterne lære, at man faar Del i Guds Naade ved den
+blotte Brug af Sakramenterne som ,,gjort Gjerning« (opu8
+operatum) I: ved den blotte Foretagelse af Handlingem uden
+nogen od indre Rørelse, naar man kun ikke forsætlig mod-
+sætter ig Naaden.
+
+Z) Efter-den tyske Text: ,,Om den kirkelige Embedsstand læres
+der, at Jngen skal i Kirken offentlig lære eller prædike eller
+række Sakramenterne uden ordentligt Kald.«
+
+«) Den tyske Text tilføier: ,,som ere indftiftede af Mennesker«
+
+ 
+ 
+
+ 
+
+17
+
+Løfter og Vedtægter1) om Spifer, Dage o. s. v., fom«s
+ere bestemte til at fortjene Naaden og gjøre Fyldest forkzec
+
+Synder, unyttige og stridende mod Evangeliet.
+
+Deu"sekstcndc Artikcr
+Om de borgerlige Forholde
+
+1. Om de bor erlige Forholde lære de, at de lov-
+lige borgerlige Anor ninger ere Guds gode Gjerninger2),
+at det er de Christne tilladt at beklæde Øvrighedsposter,
+forvalte Dommerembeder, paadomme Sager efter de kej-
+ferlige og andre gjældende Love, fælde Dødsdomme efter
+
+Lov og Ret3), sjore retmæsfig Krig, «øre Kri st·eneste,
+efter Loven slute Handel, have egen Eiendom, aflægge
+Ed, naar Øvrigheden kræver det, indgaa Ægteskab
+
+2. De fordømme Gjendoberne, som forbyde de
+Christne at befatte sig med disse borgerlige Kaldsgjer-
+ninger4).
+
+3. De fordomme ogsaa dem, som sætte den evan-
+gelifke Fuldkommenhed ike iGudsfrygt og Tro, men
+deri, at man forlader fine borgerlige Kaldsgjerningerz
+thi Evangeliet lærer en evig Hjertets Retfærdighed-P
+imidlertid omftoder det ikke det borgerlige Samfund og
+den huslige Stand, men kræver tvertimod paa det
+Strengeste, at man skal bevare dem som Guds Anord-
+ninger og i disse anordnede Forholde øve Kjærlig ed.
+Derfor paaligger det nodvendigvis de Christne ut ad yde
+
+l) Efter den tyske Text: ,,Munkelofter og andre Vedtæ ter.«
+
+2) Efter den tyste Text: ,,Om det borgerlige Samfun og det
+verdslige Regimente læres", at al Øvrighed i Verden, alt ord-
+net Regimente samt alle Love ere en god, af Gud skabt og
+indstiftet Orden.«
+
+3) Efter den ty e Text: »straffe Misdædere med Sværdet.«
+
+«) Efter den ty e Text: ,,fom lære, at intet af det Ovenanforte
+er christeligt·«
+
+5) Efter den tyfke Text: ,,ngaa de blive fordomte, som lære,
+at christelig Fuldkommenhed bestaar i, at man legemlig for-
+lader Hus og Hjem, Hustru og Børn og ikke længer befatter
+sig med de ovenncevnte Ting, medens dog den rette Fuldkom-
+menhed alene bestaar i ret Gudsfrygt og ret Tro paa Gud;
+thi Evangeliet lærer ikke et udvortes, timeligt, men et ind-
+vortes, evigt Hjertets Væsen og Retfærdighed«
+
+KMY ,. ·
+ 
+
+18-
+
+Øvrigheden og Lovene, undtagen naar de byde, hvad
+Synd er, thi da skulle de adlhde Gud mere end Menne-
+skene. Ap. Gjern. 5, 29.
+
+Den syttende Artikel.
+Om Christi Gjenkomst til Dommen.
+
+1. Ligeledes lære de, at Christus ved Verdens
+Ende skal komme synlig igjen for at holde Dom og skal
+opvække alle Døde, give de Fromme og Udvalgte evigt
+Liv og evindelig Glæde, men fordømme de ugudelige
+Mennesker og Djævlene til at pines uden Ende.
+
+2; De fordømme Gjendoberne, som mene, at der
+skal være en Ende paa de fordømte Menneskers og
+Djævlenes Straf.
+
+3. De sordomme ogsaa Andre, som nu udsprede
+jodiske Meninger, at de Fromme skulle før de Dødes
+Opstandelse faa Herredømmet over Verden, efterat de
+Ugudelige allevegne ere undertrykte1). ·
+
+Den attende Artikel.
+Om den frie Vilje.
+
+1. Om den frie Vilje lære de, at den menneskelige
+Vilje har nogen Frihed til at bringe det til borgerlig
+Retfærdighed-B og vælge mellem Ting, som ere Fornuf-
+ten underlagte Derimod har den ikke Kraft til uden
+den Hzellig-Aand at bringe det til Retfærdighed for Gud
+eller en aandelige Retfærdighed3), eftersom det naturlige
+Menneske ikke fatter de Ting, som høre Guds Aand til
+[1 Kor. 2, 14]; men denne Retfærdighed frembringes i
+Hjerterne, naar den Hellig-Aand annammes ved Ordet.
+Dette siger Augustin med de samme Ord iden 3dje
+
+l) Efter den tyske Text: ,,at for de Dobes Ovstandelse idel Hel-
+· thd czlsjromme skulle have et verdsligt Rige og udrydde alle
+gu e 1ge·«
+
+·2) Efter den tyske Text: ,,at føre et udvortes ærbart Liv.«
+
+s) Efter den thske Text: ,,Men uden den Hellig-Aands, Naade,
+
+chelp og Virken formaar Mennesket ikke at være Gud velbess
+ageligt, ak Hjertet at fry te Gud eller at tro eller at udrydde
+
+den mede te onde Lyst akf Hjertet.«
+
+ 
+
+ 
+ 
+
+ 
+
+19
+
+Bog af Hypognostika1): »Vi tilstaa, at alle Mennesker
+have en fri Vilje og et fornuftigt Omdomme, dog ikke
+saaledes, at de derved ere istand til uden Guds Hjælp
+enten at begynde eller ialfald fuldende-) Noget ide
+Ting, som angaa Gud, men kun i det nærværende Livs
+Gjerninger, de onde saavelsom de gode. Ved gode for-
+staar jeg dem, som have sin Oprindelse fra det gode i
+Naturen3), f. Ex. at ville dyrke Jorden, at ville æde og
+drikke, at ville have en Ven, at ville have Klæder, at
+ville bygge et Hus, at ville tage en Hustru, holde Kvæg,
+lære en eller anden god Kunst eller at ville noget andet
+Godt, som henhører til det nærværende Liv. Thi alt
+dette bestaar ikke uden Guds Styrelse; tvertimod, af og
+ved ham baade er og bestaar det. Men ved onde mener
+jeg t. Ex. atville tilbede en Afgud,— at ville begaa et
+Mord« o. s. v.
+
+2. De fordømme Pelagianerne og Andre, som lære, .
+at vi uden den Hellig-Aands Hjælp, alene ved vore na-
+turlige Kræfter, kunne elske Gud over alle Ting samt
+holde Guds Befalinger efter Gjernin ernes Væsen Thi
+endskjont vor Natur nogenlunde kan Zrembringe de ud-
+vortes Gjerninger (den kan nemlig holde Haanden fra
+Tyveri, fra Mord), kan den dog ikke frembringe de indre
+Bevægelser som Gudsfrygt, Tillid til Gud, Kysthed,
+Taalmodighed o. s. v.
+
+Den nittende Artikel
+Om Syndens Ophav. ·
+Om Syndens Ophav lære de, at endskjont Gud skaber
+
+og opholder Naturen, saa er dog Syndens Ophav de
+Ondes, det er Djævelen-3 og de Ugudeliges Vilje, som
+
+ 
+
+l) Efter den tyfke Text: ,,Og forat man kan erkjende, at der
+heri ikke læres noget Nyt, faa er dette Auguftins klare Ord
+om den frie Vilje, som de nu her ere anførte af den 3die
+Bog af Hypognoftika.« Hyp ognostika er Navnet paa et
+Skrift, der indeholder en Gjendrivelse af de vigtigste pela-
+gianske Vildfarelser (fe· S 57 Anm. 2) og derfor i ældre Ti-
+der blev tillagt Pelagianernes ovedmodftander, den beromte
+Augus tin, Bistop i Hippo i frika (dod 430).
+
+2) Men-in en er: sæt endog, at de kunde begynde, saa kunne de
+dog ia fald ikke fuldende.
+
+3) Efter den tyfke Text: »hva«d Naturen formaar.«
+20
+
+uden Guds Hjælp vender sig bort fra Gud1), ligesom
+Christus siger Joh. 8 [44]: »Naar han [Djævelen] taler
+Løgn, taler han af sit Eget.«
+
+Den tyvende Artikel·
+
+M
+
+1. Falskelig beskyldes Vore for, at de forbyde gode
+Gjerninger. Thi de Skrifter, som de have udgivet om
+de ti Bud, saavelsom andre af lignende Indhold vidne
+om, at de have meddelt gavnlig Undervisningom alle
+Livsstillinger og Pligter, hvilke Livsstillinger og hvilke
+Gjerninger i ethvert Kald der behage Gud. Om disse
+Ting lærte Prædikanterne tilforn un Lidet; de dreve
+kun paabarnagtige og unødige Gjerninger, som bestemte
+
+elligdage, bestemte Faster, Broderskaber, Valfarter,
+
+elgendyrkelser, Rosenkrandse, Munkevæsen og Deslige.
+
+ette begynde nu vore Modstandere, efterat de ere paa-
+mindede derom, at aflægge; heller ikke prædike de nu
+saa meget om disse unyttige Gjerninger, som tilforn-
+Derhos begynde de at tale om Troen, hvorom der før
+var en paafaldende Taushed. Nu lære de, at vi retfær-
+diggjøres ikke af Gjerninger alene, men de slaa Tro og
+Gjerninger sammen og sige, at vi retfærdiggjøres ved
+Tro og Gjerningen — en Lære, som vistnok er taale-
+ligere, end den forrige, og kan bringe mere Trøst, end
+deres gamle Lære.
+
+2. Efterdi nu Læren om Troen, hvilken bør være
+Hovedlæren i Kirken, saa længe har henligget ukjendt,
+ligesom o saa Alle maa indrømme, at der om Troens
+Retfærdig ed har hersket den dybeste Taushed i Prædi-
+kenerne, medens alene Læren om Gjerningerne har været
+ashandlet i Menighederne, saa have Vore givet Menig-
+hederne en saadan Paamindelse om Troen: Først at
+vore Gjerninger ikke kunne forsone Gud eller fortjene
+Syndernes Forladelse og Naade og Retfærdiggjørelse,
+
+ 
+
+l) Efter den tyske Text: ,,saa er det dog den forvendte Vilje,
+som virker S nden hos alle Onde o Gndsforagterez thi
+dette er Djæve ens og alle Ugudeliges ilje, hvilken, saasnart
+Gud har slaaet Haanden af dem, har vendt sig bort fra Gud
+til det Onde-«
+
+ 
+.. »A-
+
+--«.--.«.-«s.. .
+
+ 
+
+ 
+
+21
+
+men dette opnaa vi ved Troen alene, naar vi tro, at
+vi for Christi Skyld tages til Naadez thi Han alene er
+sat til en Midler og Forsoner, ved hvem Faderen for-
+liges med os [1 Tim. 2, 5]. Den derfor, som forlader
+sig paa, at han ved Gjerninger fortjener Naaden, han
+foragter Christi Fortjeneste og Naade og søger uden
+Christus, ved menneskelige Kræfter, Vejen til Gud, da
+dog Christus har sagt om sig selv: »Jeg er Vejen,
+Sandheden og Livet« [Joh. 14, 6].
+
+3. Denne Lære om Troen ashandles overalt hos
+Paulusz saaledes Ef. 2 [8]: »Af Naade ereJ frelste
+formedelst Troen, og det ikke af eder, det er en Guds
+Gave, ikke af Gjerninger« o. s. v. Og forat ikke nogen
+skal uden Grund beskylde os for, at vi have udtænkt os
+en ny Udlægning af Paulus, da har hele denne Sag
+Fædrenes Vidnesbyrd for sig. Augustin hævder nemlig
+i mange Skrifter Naaden og Troens Retfærdighed mod
+
+- « Gjerningernes Fortjenester. Det samme lærer og Am-
+
+ 
+
+brosius i sin Bog »om Hedningernes Kaldelse«1) og paa
+andre Steder. Thi saaledes siger han i sin Bog om
+Hedningernes Kaldelse: »Gjenløsningen ved Christil
+Blod vilde blive agtet ringe, og de menneskelige Gjer-
+ningers Fordringer vilde ikke blive underla te Guds
+Barmhjertighed, hvis Retfærdiggjørelsen, som sker
+ved Naaden, skulde skyldes forudgangne Fortjenester, saa
+den ikke blev den Givendes Gave, men den Arbeiden-
+
+· des Løn-« .
+
+4. ·Men endskjont denne Lære agtes ringe af.de
+Uerfarne, saa erfare dog de gudfrygtige og ængstede
+Samvittiggeden at den skjenker saare megen Trøst; thi
+Samvittig ederne kunne ikke blive beroligede ved nogen
+Gjerning, men alene ved Troen, naar de holde sig fuldt
+forvissede om, at de for Christi Skyld have en forsonet
+Gud,· som Paulus lærer: »Retfærdiggjorte ved Troen,
+have vi Fred med Gud« Rom. 5 [1]. Hele denne Lære
+maa hen gres til hin deu forfærdede Samvittigheds Kamp
+
+ 
+
+l) Dette mod Pelagianerne (se S. 10 Anm. 2) rettede Skrift,
+som fordum blev tillagt Ambrosius (se S. 12 Anm. 2), maa
+antages at være forfattet af en af det 5te Aarhundredes
+Kirkelærere. . 3
+ 
+
+s .
+
+22
+
+og kan uden denne Kamp ikke forstaaes. Derfor dømme
+uerfarne og verdsligsindede Mennesker ilde om denne
+Sag, idet de drømme om, at den christelige Retfærdighed
+intet Andet er end den borgerlige og filososifke Ret-
+færdighed.
+
+5. Fordum plagedes Samvittighederne med Læren
+om Gjerningerne, sik Intet at høre af Evangeliets Trøst.
+Nogle drev Samvittigheden ud i Ørkenen eller ind i.
+Klostrene, idet de haabede der at fortjene Naaden ved
+Munkeliv. Andre udtænkte andre Gjerninger for at
+fortjene Naaden og gjøre Fyldest for sine Synder. Der-
+for var det saare fornødent paany at foredrage og for-«
+nye denne Lære om Troen paa Christus, forat»de æng-
+stede Samvittigheder ikke skulde fattes Trøst, men at de
+kunde vide, at ved Troen paa Christus annammes Naade,
+Syndsforladelse og Retfærdiggjørelse.
+
+. Ogsaa paamindes Folket om, ·at det Ord »Tro«
+her ikke betegner den historiske Kundskab alene, saadan
+som den findes ogsaa hos de Ugudelige og Djævelen,
+men at det betegner en Tro, som tror ikke blot Historien-A
+men ogsaa Historiens Virkning, nemlig denne Artikel,
+Syndernes Forladelse, at vi ved Christus have Naade, —
+Retfærdighed og Syndsforladelse.
+
+7. Den, som nu ved, at han formedelst Christus
+har en forsonet Fader, han kjender i Sandhed Gud,
+han ved, at Gud har Omsorg for ham, han paakalder
+ham, han er ikke uden Gud, ligesom Hedningerne Thi
+Djævlene og de Ugudelige kunne ikke tro denne Artikel,
+Syndernes Forladelse. Derfor hade de Gud som en
+Fiende, paakalde ham ikke, vente intet Godt af ham.2)
+Paa samme Maade paaminder ogsaa Augustin sine Læ-
+sere om Ordet »Tro« og lærer, at Ordet »Troen« i
+Skriften bliver taget ikke om Kundskaben, saadan som
+den findes hos de Ugudelige, men om Tillideu, som
+trøster og opreiser de forfærdede Sjæle
+· ’) Den tyske Text tilføjer: »at Christus har lidt og er opstanden
+
+fra de Døde-A
+
+2) Den tyske Text tilføier her: »Saaledes, som her er vist, taler
+ogsaa Skriften om Troen; den kalder ikke en saadan Kundskab,
+som Djævle og ugudelige Mennesker have, Tro. T i saaledes
+læres om Troen Hebr. 11 [1], at det at tro er ik e alene at
+
+kjende Historien, men at have den Tillid til Gud, at man
+tager imod hans Tilsagn«
+
+ 
+ 
+
+23
+
+8. Desforuden lære Vore, at det er fornødent at
+gjøre gode Gjerninger, ikke sorat vi skulle stole paa ved
+dem at fortjene Naaden, men fordi Gud saa vil det-1)
+Kun ved Troen gribes Syndsforladelse og Naade. Og
+efterdi den Hellig-Aand annammes ved Troen, blive
+Hjerterne fornyede og iførte nye Tilbøjeligheder, saa at
+de kunne frembringe gode Gjerningen Thisaa siger
+Ambrosius: »Tro er den gode Viljes og den retfærdige
+Gjernings Moder.« ·Uden den Hellig-Aand ere nemlig
+de menneskeli e Kræfter fulde af ugudelige Tilbøielighe-
+der og for svage til at frembringe gode Gjerninger,
+som skulde kunne bestaa for Gud. Derhos ere dei
+Djævelens Magt, som driver Menneskene til alskens Syn-
+der, til ugudelige Meninger, til aabenbare Forbrydelser,
+saaledes som man kan se hos Filosoferne, som, endskjønt
+de have beftræbt sig for at føre et dydigt Liv, dog ikke
+have sormaaet det, men have besmittet sig med mange
+aabenbare Laster. Saa stor er Menneskets Svaghed, naar
+det er uden Tro og uden den Hellig-Aand og alene
+styrer sig selv ved egne menneskelige Kræfter-
+
+9. Heraf sees da klarlig, at denne Lære ikke bør
+anklages for at forbyde gode Gjerninger, men heller
+berømmes, fordi den viser, hvorledes vi kunne jøre gode
+Gjerningen Thi uden Tro kan den menneskelige Natur
+ingenlunde gjøre de Gjerningen som det første og andet
+Bud kræver. Uden Tro paakalder den ikke Gud, venter
+heller ikke Noget af Gud, fordrager heller ikke Korset,
+men søger menneskelig Hjælp o sætter sin Fortrostning
+dertil-) Saaledes herske alle egjærligheder og menne-
+skelige Raad i H«ertet, naar Tro og Tillid til Gud
+mangler. Derfor sliger ogsaa Christus: »Uden mi kunne
+J slet Intet gjøre« Joh. 15 [5]. Og Kirken syngem
+·»Uden din den Guddomsmagt er i os slet ingen Kraft;
+Alt i os fordærvet er.«3) (
+
+ 
+
+l) Efter den tyske Text: ,,Men for’ Guds Skyld og Gud til Ære-A
+
+2) Efter den tyfke Text: «Thi uden Tro og udenfor Christus er
+menneskelig Natur og Kraft altfor svag til at gjøre gode
+Gjerninger, paakalde Gud, være taalmodig i Lidelse, elske
+Næsten, med Flid opfylde sine Embedspligter, være lydig,
+«undgaa ond Lyst-A
+
+s) Af en gammel Kirkesang: rveni more spjrjtusd (,,Kom,
+Hellig-Aand"). .
+
+ 
+24
+
+Den enogtyvende Artikel.
+Om Helgeners Dyrkelse.
+
+Om Helgeners Dyrkelse lære de, at man vistnok
+kan ihukomme de Hellige og fremstille deres Liv, forat
+vi kunne efterligne deres Tro og gode Gjerninger1),
+Enhver efter sit Kald; saaledes kan Keiseren efterligne
+Davids Exempel i at føre Krig for at fordrive Tyrken
+fra Fædrenelandet, thi de ere begge Kongen Men
+Skriften lærer ikke at paakalde de Fellige eller søge
+Hjælp hos de Helligez thi den fremfti er Christus alene
+som vor Midler, Forsoner, Ypperstepreft og Talsmand
+[1 Tim. 2, 5. Rom. s, 34]. Han skal paakaldes, og
+han har lovet, at han vil høre vore Bønner, og den
+Dyrkelse er ham fremfor Alt velbehagelig, at vi paakalde
+ham i al vor Nød; 1 Joh. 2 [1]: »Derfom Nogen
+synder, da have vi en Talsmand hos Gud« o. s. v.
+
+ 
+
+Dette er omtrent Summen af den Lære, som hos
+os forkyndes. Heraf kan sees, at der i samme Intet
+findes, som afviger fra Skriften eller fra den almindelige
+Kirke eller fra den romerske Kirke, forsaavidt man kjender
+den af Kirkefædrene. Da dette forholder sig saa, fælde
+de en umild Dom, som paastaa, at vore Lærere skulde
+holdes for Kjættere2). Men Uenighederne ere om visse
+
+l) Efter den tyske Text: »forat vi kunne styrke vor Tro, naar
+vi se, hvorledes Naade er dem vederfaren, ogu hvorledes de
+ere blevne hjulpne ved Tro, og at vi derhos nne tage Ex-
+empel af deres gode Gjerninger«. .
+Efter den tyske Text: »Dette er omtrent Summen af den
+Lære, som er prædiket og lært i vore Kirker Samvittighederne
+til ret, riftelig Undervisning og Trøst samt de Troende til
+Fremvækt, ligesom vi ogsaa ligeoverfor Gud nødig vilde
+sætte voregen Sjæl og Samvittighed i høieste og største Fare
+ved at misbruge det guddommelige Navn og Ord eller lade
+vore Børn og Efterkommere arve en anden Lære end den,
+der stemmer med det rene guddommelige Ord og christelig
+Sandhed. Da nu denne Lære er klart grundet i den helli e
+Skrift og derhos, saavidt man kan skjønne af Fædrenes Skri ·
+ter, heller ikke strider mod den almindeli e christelige Kirke,
+end ikke mod den romerske, saa mene vi og aa, at vore Mod-
+
+O
+»
+
+ 
+ 
+
+ 
+
+ 
+
+25
+
+Misbrug, som uden nogen sikker og gyldig Hjemmel
+have in sneget sig i Kirkerne; og selv om der nu i disse
+Ting skulde være nogen Uoverensstemmelse, anstod det
+dog Biskoperne at vise saadan Mildhed, at de formedelst
+den Bekjendelse, vi nu have aflagt, taalte Vore, eftersom
+ikke engang Kirkelovene ere saa strenge, at de kræve de
+samme Kirkefkikke overalt, ligesom heller ikke Skik og
+Brug nogensinde har været ens i alle Kirker, og dog
+blive hos os de gamle Kirkeskikke for en stor Del om-
+hyggelig iagttagne. Thi at alle Ceremonier, alle gamle
+Indretninger afskaffes i vore Kirker, er en falsk Beskyld-
+ning. Men der er bleven ført offentlig Klage over, at
+Misbrug have fundet Sted i de almindelige Kirkeskikke;
+da disse ikke med god Samvittighed kunde billiges, ere
+de for en Del blevne rettede.
+
+(2den Del).
+
+De Brtikler i hvilke rle afskajssetle Mis-
+brug opregnes
+
+ 
+
+Da Kirkerne hos os ikke i nogen Troesartikel afvige
+fra· den almindelige Kirke1), men kun lade nogle faa
+Misbrug fare, som ere nye og tvertimod Kirkelovenes
+Vil e opkomne ved Tidernes Skyld, saa bede vi, at Eders
+Kys Majestæt naadig vil høre, baade Poadder er blevet
+forandret, og Aarsagerne, hvorfor Fo ket ikke er blevet
+tvunget til mod sin Samvittighed at iagttage hine Mis-
+brug. Heller ikke fæste Eders Kejs. Majestæt Tro til
+
+ 
+
+standere ikke kunne være uenige med os i de ovenansorte
+
+Artikler. Derfor handle de, som uden nogen fast Grundi
+uddommelige Bud eller Skriftsteder foretage sig for deres
+khld at udelukke, forkaste og skh Vore, ganske uvenlig, ublidt
+
+o mod al Zristelig Endrce tilghed og Kjærlighed«
+
+1) Efter den th e Text: »den ge ige S rift eller den almindelige
+christelige Kirke-«
+ 
+
+26
+
+dem, der for at optænde Folks ad mod Vore adsprede
+urimelige Bagvaskelser blandt ængden. Paa denne
+Maade have de ved at opirre rettænkende Mænds Sind
+fra Begyndelsen af givet Anledning til denne Splid, og
+ved samme Kunstgreb stræbe de nu at forøge Uenigheden.
+Thi Eders Keis. Majestæt skal uden Tvivl bringe i,Er-
+faring, at det baade med Lære og Kirkeskikke staar bedre
+til hos os, end ubillige og ildesindede Mennesker beskrive
+det. Til Sandheden kan man da heller ikke komme ved
+at lytte til Folkesnak eller Fienders Bagvaskelser. Men
+det er let at skjønne, at Intet tjener mere til at bevare
+Kirkeskikkenes Værdighed og nære Gudsfrygt og Fromhed
+hossksolkey end at Skikkene paa rette Maade iagttages
+i ir erne. —
+
+Den toogtyvende Artikel.
+Om begge Skikkelser i Herrens Nadverd.
+
+1. Lægfolk bliver i Herrens Nadverd Sakramentet
+meddelt under begge Skikkelser, fordi denne Skik har
+Herrens Befaling for sig Matth 26 [27]: »Drikker alle
+deraf!« Her har Christus med klare Ord befalet om
+Kalken, at Alle skulle drikke deraf.
+
+2. Og forat ikke Nogen skal kunne komme med
+den Udflugt at dette Ord gjælder alene Presterne, saa
+anfører Paulus i Brevet til Korinthierne [1 Kor. 11,
+16] et Exempel, hvoraf det fremlyser, at hele Menighe-
+den har brugt begge Skikkelser. Og denne Skik vedlige-
+holdt sig længe i Kirken, og det er ikke bekjendt, naar
+eller ved hvem den er bleven forandret, skjønt Kardinal
+Cusanus1) beretter, naar Forandringen er bleven stad-
+fæstet. Cyprianus2) vidner paa nogle Steder, at Blodet
+blev givet Folket. Det Samme vidner Hieronymus3),
+som siger: »Presterne forvalte Nadverden og uddele Chri-
+sti Blod til Folket.« Ja endog Pave Gelasius forordner4),
+
+13 Nicolans af Cusa, Biskop i Brixen, død 1464·
+
+2 Cyprianns, Biskop i Karthago, død som Martyr 258· ·
+
+3) Hieronymus, en lærd Munk, Forf. af den latinske Bibel-
+oversættelse (Vulgata), død 420.
+
+4) Pave Gelasius døde 497· Den Forordning, hvortil her
+
+sigtes, findes i den romerske Kirkes Lovbog «Gorpus juns
+
+canoniciv p. d. anf. St.
+ 
+
+27
+
+at Sakramentet ikke maa deles (dist. 2 de oonsee1satjone,
+anp, «00mperimus»). Kun ved en Sædvane, som ikke
+er synderlig gammel, er det blevet anderledes Men
+det er vist, at en Skik, som er indført imod Guds An-
+ordning, ikke maa billiges, ligesom Kirkelovene vidne
+(djst. 8, oap. «vekitate» sqq.). Men denne Skik er
+indført ikke alene mod Skriften, men ogsaa mod de
+amle Kirkelove og Kirkens Exempel- Naar derfor
+ogle heller have villet annamme Sakramentet under
+begge Skikkelser, saa burde man ikke have tvunget dem
+til med Besværelse for Samvittigheden at gjøre anderledes.
+Og efterdi Sakramentets Deling ikke stemmer med Chri-
+sti Judstiftelse, lejer man hos os ogsaa at lade den
+hidtil brugelige Lskrocessiony bortfalde.
+
+Den treogtyvende Artikel
+Om Presternes Ægteskab.
+
+1. Der har været almindelig Klage over de Exemp-
+ler, der gaves af Prester, som førte et ukhdsk Levnet.
+Hvorfor ogsaa Pave Pius fden Anden] skal have sagt,
+at der vistnok havde været Grunde til at negte Presterne
+Ægteskab, men at der varlangt vegtigere Grunde til
+igjen at tilstede dem det. Saaledes beretter nemlig Pla-
+tina«). Da nu Presterne hos os vilde undgaa saadanne
+
+«offentlige Forargelsen have de giftet sig og lært, at det
+
+stod dem srit for at indgaa Ægteskab først fordi Pau-
+lus siger: »For Skjørlevnets Skyld have enhver sin
+egen Zuftru«, lige-Laa: »Det er bedre at gifte sig end at
+lide rynde« [1 or. 7, 2 9]. For det An et siger
+Christus: »Jkke Alle fatte dette Ord« [Matth. 19, 12J;
+her lærer han, at ikke Alle ere skikkede til at leve i ugift
+Stand, eftersom Gud har skabt Mennesket til at for-
+plante sig 1 Mos. 1 [28]. Det staar heller ikke i men-
+neskelig Magt uden sære en Guds Gave og Hjælp at
+forandre Skabningens Vil aar. Derfor bør de, som ej
+ere skikkede til enlig Stand, indtræde i Ægteskab Thi
+
+1) erved figtes til den Skik i den romerske Kirke, at Nadverd-
+rødeftsbliver baaret om·i Procession især paa Christi Le-
+gems e t.
+
+2) Platin a-, pavelig Historiestriver og Bibliothekar, død 1481.
+
+ 
+28
+
+Guds Indstiftelse og Anordnin kan ingen menneskelig
+Lov og intet Løfte ophæve. A? disse Aarsager lære da
+Presterne, at det staar dem frit for at indgaa Ægteskab
+
+2. Det er ogsaa vist, at Presterne iden gamle
+Kirke vare gifte. Thi endog Paulus siger: »Til Biskop
+bør vælges En, som er gift« [1 Tim.3, 2]. Og iTysk-
+land ere Presterne først for 400 Aar siden med Magt
+blevne tvungne til ugiftStand; men de satte sig saa al-
+vorlig derimod, at Erkebispen af Mainz, som skulde kund-
+gjøre den romerske Paves Befaling om denne Sag, nær
+var bleven dræbt af de forbitrede Prester i et Oprør1).
+Og saa voldelig gik man tilverks i denne Sag, at man
+ikke alene forbød Presterne for Fremtiden at indgaa
+Ægteskab men endog lod de allerede indgangne opløse,
+tvertimod alle guddommelige og menneskelige Love, ga
+endog tvertimod selve Kirkelovene, — som vare givne ike
+alene af Paverne, men ogsaa af de mest anseede Kirke-
+forsamlinger· Og da nu den menneskelige Natur bliver
+skrøbeligere, alteftersom Verden ældes, er det. paa høj
+Tid at drage Omsorg for, at ikke flere Laster indsnige
+' sig i Tyskland
+
+3. Gud har endvidere indstiftet Ægteskabet til Fore-
+byggelse asSkrobelighed Selve Kirkelovene sige, at den
+gamle Strenghed i de senere Tider stundom bør for-
+mildes formedelst Menneskenes Skrøbelighed, og det var
+at ønske, at dette ogsaa maatte ske i denne Sag. Det
+er ikke urimeligt, at den Tid kan komme, da Kirkerne
+ville man le Prester, saafremt Ægteskab skal formenes dem.
+
+4. en uagtet man her har Guds Jndstiftelse—,
+uagtet Kirkens Sædvane er vitterlig, uagtet hin urene
+enlige Stand afføder man foldig Forargelse, Hor og andre
+Laster, som fortjente at traffes af enhver retsindig Øv-
+righed, saa er der dog, forunderlit nok, ingen Sag,
+hvori man gaar frem med større —?)aardhed, end Pre-
+sternes Ægteskab Gud har befalet at holde Ægteskabet
+1 Ære Lovene have i alle velordnede Statssamfund,
+, endog hos Hedningerne, holdt det i høieste Agt og Ære.
+Men nu blive Folk og det Prester tvertimod Kirkelovens
+Vilje straffede med pinefuld Død af ingen anden Grund,
+
+l) Denne Begivenhed tildrog sig i Erfurt omtrent 1074·
+ 
+
+ 
+
+29
+
+end fordi de have indgaaet Ægteskab Paulus kalder
+den Lære, som forbyder Ægteskab djævelsk 1 Tim. 4
+sl flg.]. Dette er nuomstunder let at forstaa, da Ægte-
+skabsforbudet bliver hævdet ved slige Straffe.
+
+5. Men ligesaalidt,—som nogen menneskelig Lov,
+kan noget Løfte ophæve Guds Jndstiftelse· Derfor raa-
+der ogsaa Cyprian til, at de Kvinder, som·ikke holde sit
+Kydskhedsløfte, skulle gifte sig. Hans Ord ere disse i
+første Bogs ellevte Brev: »Men dersom de ikke kunne
+eller ikke ville blive bestandige, da er det bedre, at de
+
+ifte sig, end at de formedelst sine Lyster skulle falde i
+ldenz i alle Fald maa de ikke volde Brødrene eller
+Søstrene nogen Forargelse«.
+
+6. Selve Kirkelovene vise Lemfceldighed mod dem,
+som, efter hvad der hidtil har været det Sædvanli ste,
+have aflagt Løftet, førend de ere komne til Skjels ar
+og Alder.
+
+Den fireogtyvende Artikel.
+Om Messen.
+
+1. Falskelig beskyldes vore Kirker for, at de af-
+skaffe Messen’); thi Messen bliver beholdt hos os og
+forrettet med den største Ærefrygt og Andagt. Ligeledes
+overholdes næsten alle de sædvan ige Kirkeskikke, und-
+tagen at der paa nogle Steder iblandt de latinske Sange
+bruges tyske, som ere tilføiede for at undervise Folket.
+Thi dertil alene ere Kirkeskikke fornødne, at undervise de
+Ukyndige· Ikke alene Paulus foreskriver [1 Kor. 14, 2
+flg·], at der i Menigheden skal bruges et Tungemaal,
+som Folket forstaar, men dette er ogsaa forordnet ved
+menneskelig Lov. ·
+
+2. Folket vænnes til at nyde Sakramentet i For-
+ening, saa Mange, som dertil ere skikkede; dette forøger
+ogsaa Ærefrygten og Andagten ved den offentlige Guds-
+tjeneste. — Ingen tilstedes nemlig Adgan , medmindre
+han i Forvejen er prøvet. Folket paamin es ogsaa om
+Sakramentets Værdighed og rette Brug samt om, hvor
+
+l) Ved »Mesfen« forstaaes her Altergangen som en Del af den
+kirkelige Gudstjeneste
+ 
+
+30
+
+stor Trøst det bringer de ængstede·Samvittigheder, forat
+de kunne lære at sætte sin Lid til Gud og af ham vente
+og begjære alt Godt. Denne Gudsdyrkelse behager Gud;
+en saadan Brug af Sakramentet nærer det fromme Sinde-
+lag mod Gud. Derfor synes Messen ikke at blive holdt
+med større Andagt hos vore Modstandere, end hos os.
+
+3. Men det er vitterligt, at alle retsindige Mænd
+længe have ført almindelig og hojrostet Klage ogsaa der-
+over, at man skammeligen har vanhelliget Mesbsen ved
+at anvende den til Vindin . Thi det er ikke u ekjendt,
+hvorledes denne Uskik er vidt udbredt i alle Kirker, hvad
+det er for Folk, som holde Messe alene for Løn o Be-
+taling, hvor mange der er, som holde den tvertimod ikke-
+lovens Forbud Men Paulus truer haardeligen dem,
+som uværdeligen omgaaes med Sakramentet, idet han
+siger: »Hvo som æder dette Brød eller drikker Herrens
+Kalk uværdeligen, han er skyldig i Herrens Legeme og
+Blod« sl Kor. 11, 27]. Efterat Presterne derfor hos
+os ere blevne paamindede om denne Synd, ere de stille
+Messer1) hos os ophørte, saasom der næsten ingen stille
+Messer bleve holdte uden sor Vindings Skyld.
+
+4. Biskoperne have heller ikke været uvidende om
+disse Misbrug, og havde de rettet dem itide, skulde der
+nu have været mindre Splid. Fordum havde de ved at
+se gjennem Fingre ladet mange Misbrug indsnigesig i
+Kirken. Nu begynde de sent nok at klage over Kirkens
+Nod, da dog den nærværende Forvirring ingen anden
+Anledning har havt, end netop hine Misbrug, som vare
+saa aabenbare, at de ikke længer kunde taales. Der har
+rejst sig store Tvistigheder om Messen, om Sakramentet
+Maaske nu Verden straffes for den langvarige Vanhelligelse
+af Messerne, som de, der baade kunde og burde have
+raadet Bod derpaa, i saa mange Aarhundreder have taalt
+i Kirkerne. Thi der staar skrevet i de ti Bud: »Hvo
+som tager Guds Navn sorfængeligt, skal ikke blive ustraf-
+fet« [2 Mos. 20. 7]. Men fra Verdens Begyndelse af
+
+l) »Stille Messe« eller »privat Messe« kaldes i den romerske
+Kirke den Messe, hvorved ingen Uddeling af Nadverden finder
+Sted, men Presten kun indvier Brødet o Vinen o ofrer
+Christi Legeme og Blod til Forsoning for evendes e er Do-
+des Synder.
+ 
+
+31
+
+synes aldrig noget Helligt at være blevet saaledes mis-
+brugt til Vinding, som Messen-
+
+b. Hertil kom endnu en Mening, som formerede
+de private Messer i det Uendelige, nemlig at Christus
+ved sin Lidelse har fyldestgjort for Arvesynden o ind-
+stiftet Messen, forat der ved den skulde ske et OFer for
+de daglige Synder, baade Dødssynder og tilgivelige Syn-.
+der. eraf opkom den almindelige Mening, at Messen
+er et erk, der ved gjort Gjerningh udsletter Levendes
+og Dødes Synder. Saa begyndte man da at tviste om,
+hvorvidt en Messe, som blev læst for Flere, var ligesaa
+kraftig, som en for Hver især. Dette Tvistemaal har
+fremkaldt hin uendelige Mangfoldighed af Messer.
+
+6. Angaaende disse Meninger have Vore paa-
+
+· mindet om, at de afvige fra den hellige Skrift og krænke
+
+Christi Lidelses Ære Thi Christi Lidelse var et Offer
+og en Fyldestgjørelse ikke alene for Arvesynden, men og
+for alle øvrige Synder, som der staar skrevet i Brevet
+til Hebræerne [10, 10]: »Vi ere helliggjorte ved Jesu
+Christi Ofring een Gang-« Ligeledes [10, 14]: »Ved eet
+Offer har han for stedse fuldkommet dem, som hellig-
+gjøres«.
+
+7. Ligeledes lærer Skriften, at vi retfærdiggjøres
+for Gud ved Troen paa Christus, naar vi tro, at vore
+Synder forlades os for Christi Skyld. Dersom nu
+Messen udsletter Levendes og Dødes Synder ved gjort
+Gjerning, da opnaaes Retfærdiggjørelsen ved Messens
+Gjerning, ikke ved Troen. Men dette tilsteder Skriften ikke-
+
+8. Men Christus byder at gjøre dette til hans
+Jhukommelse [Luk. 22, 19]. Derfor er Messen indstiftet,
+for at Troen hos dem, som modtage Sakramentet, skal
+komme ihu, hvilke Velgjerninger den modtager ved Chri-
+stus, samt opreise og trøste den ængstede Samvittighed;
+thi det er at ihukomme Christus, at ihukomme hans Vel-
+gjerninger og erkjende, at de i Sandhed blive os tildel.
+Det er ikke nok, at komme Historien ihu, thi den kunne
+ogsaa Jøder og Ugudelige ihukomme· Til den Ende
+skal derfor Messen holdes, at Sakramentet der kan blive
+meddelt dem, som trænge til Trøst, ligesom Ambrosius
+
+ 
+
+l) Om Betydningen heraf se S. 15. Anm. 3.
+
+ 
+, 32
+siger: »Fordi jeg altid synder, maa jeg altid tage Læge-
+
+·dom ind«.!)
+
+9. Men efterdi Messen nu er en saadan Medde-
+lelse af Sakramentet, saa bliver der hos os stadig holdt
+een almindelig Messe hver Helligdag samt ogsaa andre
+Dage, saafremt der gives Nogen, som vil bruge Sakra-
+mentet, og da rækkes Sakramentet dem, som begjære det.
+Og denne Skik er heller ikke ny i Kirken. Thi de Gamle
+før Gregor nævne Jntet om privat Messe. Om den al-
+mindelige Messe derimod tale de ofte. Chrysostomus
+siger, at Presten staar daglig for Alteret og kalder Nogle
+til Nadverdens Nydelse, afholder Andre 2) Og af de
+gamle Kirke-love ser man, at Een har holdt Messen, og
+af ham have de øvrige Prester og Diakoner annammet
+Zerrens Legeme- thi saaledes lyde Ordene i- den nieænske '
+irkelov: »Dia onerne skulle ifølge sin Orden efter Pre-
+sterne modtage den hellige Nadverd af Biskopen eller
+Presten«. Og Paulus byder om Nadverdnydelsen sl
+Kor. 11, 33], at den Ene skal bie paa den anden, forat
+Deltagelsen kan være fælles
+
+10. Da nu Messen, som den bruges hos os, har
+ifølge Skriftens og Fædrenes Vidnesbyrd Kirkens Exem-
+pel for sig, faa fortrøste vi os til, at den ikke skal kunne
+misbilliges, iSærdeleshed da de offentlige Kirkeskikke for
+en stor Del overholdes i Lighed med, hvad hidtil var
+Skik og Brug. Kun er Antallet af Messerne hos os
+forskjelligt, da det formedelst de store og aabenbare Mis-
+brug var til Gavn at indskrænke det. Thi fordum blev
+der ikke en ang i de talrigste Menigheder holdt Messe
+hver Dag, som »Hist0ria trjpartita«3) 9de Bog 38te
+Kapitel vidner: »J Alexandria blive Skrifterne hver
+Onsdag og Fredag læste og af Lærerne udlagte, og Alt
+bliver forrettet, undtagen den højtidelige Offerhandling«.
+
+l) Disse Ord ere tagne af et gammelt Skrift ,,om Sakramen-
+terne«, som tidligere blev tillagt Ambrosius, men maa antages
+at tilhøre en senere Tid.
+
+2) Johannes Chryfostomus, Bistop i Konstantinopel, en
+især for sin Veltalenhed beromt Kirkefader, død 407·
+
+3) Et kirkehistorisk Verk af den østgothiske Statsmand, senere
+Munk »Casfiodorus, der levede i Midten af det 6te Aarh.
+
+ 
+ 
+
+ 
+
+33
+
+Den semogtyvende Artikel. f
+Om Skriftemaalet.
+
+1. Skriftemaalet er ikke afskaffet iKirkerne hos os.
+Thi man pleier ikke at meddele Herrens Legeme uden
+til dem, som forud ere prøvede og afløste Og Folket
+bliver paa det Omhyggeligste undervist om at tro Af-
+løsningen, vorom der før denne Tid har været en stor
+Taushed. enigmand undervises om, at de skulle a te
+Afløsningen saare høit, fordi den er Guds Røst og til-
+siges efter Guds Befaling. Nøglemagteu holdes i Ære, "
+og der mindes om, hvilken stor Trøst den bringer de
+forfærdede Samvittigheder, og at Gud kræver Tro af
+os, at vi skulle tro denne Afløsning som en Røst, der
+lyder fra Himlen, og at denne Tro paa Christus i
+Sandhed opnaar og annammer Syndernes Forladelse.
+Tilforn var det de fyldestgjørende Gjerninger1), som
+man over al Maade ophøiede, men om Troen, C risti
+Fortjeneste og Troens Retfærdighed talte man ik e et
+Ord. Derfor bør vore Kirker i dette Stykke ingenlunde
+lastes· Thi den Ros ere-selv vore Modstandere nødte
+til at give os, at Læren om Boden er med største Flid
+af Vore bleven behandlet og opklaret.
+
+2. Men om Skriftemaalet lære de, at Opregning
+af Overtrædelserne ikke er fornøden, og at Samvittig-
+hederne heller ikke bør besværes med Bekymring for at
+opregne alle Overtrædelser, eftersom det er umuli t at
+opregne dem alle, som Psalmen vidner [19, 13]: » vem
+kjender Overtrædelserne«s« Ligeledes Jeremias [17, 9]:
+»Menneskets Hjerte er ondt og ej til at udgranske.«
+Dersom ingen Synder bleve forladte uden de, som vare
+opregnede, kunde Samvittighederne aldrig faa Ro, da de .
+hverken se eller kunne erindre de fleste Synder. De
+gamle Skribenter vidne ogsaa, at Opregning ikke er. nød-
+vendig. J Dekreterne anføres Chrysostomus’s Ord, der
+
+l) Herved forstaaes de gode Gjerninger, som Skriftefaderen iden
+romerske Kirke paalægger Skriftebornene til ,,Fyldestgjørelse"
+for begangne Synder (f. Ex. Bønner, Almisser o·l·) J For-
+bindelse med »Angeren« og »Bek1endelsen« (sor Presten) ud-
+gjøre de efter hin Kirkes ære »Vodens Sakrament.«
+
+ 
+lyde saa: „Jeg forlanger ikke af dig, at du offentlig skal
+angive dig selv eller anklage dig for Andre; men jeg
+vil, at du skal adlyde Profeten, naar han siger:
+„Fremlæg din Vej for Gud“ [Ps. 37, 5]! Bekjend derfor dine
+Synder for Gud, den rette Dommer, med Bøn.
+Aabenbar ham dine Synder, ikke med Tungen, men i din
+Samvittigheds Erindring“ o. s. v. Og Glossen om
+Boden (Dist. 5 cap. «Consideret«) indrømmer, at
+Skriftemaalet kun er en menneskelig Anordning. Dog
+beholdes Skriftemaalet hos os saavel for den store
+Velgjernings Skyld, vi have i Afløsningen, som ogsaa paa
+Grund af andet Gavn for Samvittighederne.
+
+Den seksogtyvende Artikel.
+Om Forskjel paa Spiser.
+
+1. Det har været en almindelig Tro ikke alene
+blandt Menigmand, men ogsaa blandt Kirkens Lærere,
+at Iagttagelse af Forskjel paa Spiser og lignende
+menneskelige Vedtægter vare Gjerninger, nyttige til at
+fortjene Naaden og gjøre Fyldest for Synden. Og at hele
+Verden har ment dette, er klart deraf, at der daglig
+indførtes nye Skikke, nye Ordener, nye Helligdage, nye
+Faster, og at Lærerne i Guds Hus krævede
+Overholdelsen heraf som en nødvendig Gudsdyrkelse til at fortjene
+Naaden og gjorde Samvittighederne saare forskrækkede,
+naar Noget af dette undlodes. Denne Tro paa
+menneskelige Anordninger har afstedkommet stor Skade i Kirken.
+
+2. For det Første er derved Læren om Naaden og
+Troens Retfærdighed bleven fordunklet, hvilken er det
+fornemste Stykke af Evangeliet og især bør indtage en
+høi og fremragende Stilling i Kirken, forat Christi
+Fortjeneste kan blive ret erkjendt og Troen, som tror, at
+Synderne forlades for Christi Skyld, blive sat høit over
+Gjerningerne. Derfor driver ogsaa Paulus mest paa
+dette Stykke, sætter Loven og menneskelige
+Overleveringer tilside for at vise, at den christelige Retfærdighed er
+noget ganske Andet end deslige Gjerninger, nemlig Troen,
+som tror, at Synderne forlades uforskyldt formedelst
+Christus. Men denne Pauli Lære er næsten bleven
+aldeles undertrykket af menneskelige Anordninger, som have
+ 
+
+35
+
+fremkaldt den Mening, at man ved at gjøre Forskjel
+paa Spiser o ved lignende Dyrkelser maa fortjene
+Naade og Ret ærdighed· Naar man handlede om Boden,
+talte man aldrig om Troen; man fremstillede alene disse
+fyldestgjorende Gjerningerz i disse alene syntes hele Bo-
+den at bestaa-.
+
+3. For det Andet have disse Menneskebud for-
+dunklet Guds Bud, idet Menneskebud bleve langt fore-
+trukne fremfor Guds Bud. Hele Christendommen an-
+toges at bestaa iIagttagelfen af visse Helligdage, Skikke,
+Faster, Klædedragter. Disse Iagttagelser bleve tillagte
+det saare ærefulde Navn af aandeligt Liv og fuldkom-
+ment Liv. Derimod havde Guds Bud til Enhver i sit
+Kald ingen Anseelse; at en Husfader opdrog sineBørn,
+at en Moder fødte Børn, at en Fyrste regjerede sit
+Land, —- dette ansaaes for verdslige og ufuldkomne
+Gjerningen der vare lan t ringere, end hine glimrende
+Iagttagelser. Og denne ildfarelse voldte fromme Sam-
+vittigheder megen Pine, idet de sørgede over, at de vare
+bundne til en ufuldkommen Livsstilling iÆgteskab, Øv-
+righedsposter og andre borgerlige Bestillinger, beundrede
+Munkene og deres Lige og mente salskeligen, at disses
+Iagttagelser vare Gud mere velbehagelige·
+
+4. For det Tredje have saadanne Menneskebud
+bragt Samvittighederne i stor Fare, fordi det var umu-
+ligt at overholde dem alle, og man dog ansaa disse
+Iagttagelser for at være nødvendige Gudsdyrkelser· Ger-
+son1) fortæller, at mange ere faldne i Fortvivlelse, at
+Nogle endog have berøvet sig selv Livet, fordi de mær-
+kede, at de ikke kunde gjøre hine Vedtægter Fyldest, paa
+samme Tid, som de ikke fik høre noget Trøstens Ord
+om Troens Retfærdighed og Naaden. Man ser, hvor-
+ledes Summister2) og andre Theologer samle hine For-
+skrifter og søge efter Formildelser til Lettelse for Sam-
+vittighederne, og dog er det saa langt fra, at de derved
+tilfu de befri Samvittighederne, at e undertiden tvert-
+
+l) Johan Gers on, en beromt Lærer ved Universitetet i Pa-
+—ris, død 1429. (
+
+2) Saaledes kaldtes i den senere Middelalder de Theologer, der
+fremstillede Indbegrebet (summa) af den christelige Lære i en
+videnskabelig Form. —
+
+ 
+ 
+
+36
+
+imod lægge Snarer for dem. Og i Skolerne og Præ-
+dikenerne har man været saaledes optagen med at samle
+hine Forskrifter, at man ikke har havt Tid til at røre
+ved Skriften og fremdrage den mere gavnlige Lære om
+Troen, om Korset, om Haabet, om de bor erlige For-
+holdes Værd, om Samvitti hedernes Trøst i haarde
+Anfegtelser. Derfor have erson og andre Theolo er
+bitterlig klaget over, at Kiv om disse Menneskebud ar
+hindret dem fra at beskjæftige sig med en bedre og nyt-
+tigere Lære Ogsaa Augustinus forbyder at besvære
+Samvittighederne med deslige Iagttagelser og paaminder
+viselig Januarius om, at han maa vide, at saadanne
+Ting bør iagttages, men dog som ligegyldigez saaledes
+lyder nemlig hans Ord.
+
+5. Man bør derfor ikke dømme om Vore, at de
+uden skjellig Grund eller af Had til Biskoperne have
+rørt ved denne Sag, hvilke Nogle salskeligen mistænke
+dem for. Det gjordes højlig fornødent at advare Kir-
+kerne om de Vildfarelser, som havde rejft sig af hine
+misforstaaede Menneskebud. Thi Evangeliet driver os
+til at indskjærpe Menighederne Læren om Naaden og
+Retfærdigheden af Troen, hvilken dog ikke kan forstaaes,
+saafremt Folk tro at kunne fortjene Naaden ved selv-
+valgte Iagttagelser.
+
+. Derfor have de lært, at vi ikke kunne fortjene
+Naaden eller blive retfærdiggjorte ved Iagttagelser af
+Menneskebud, hvorfor man ike maa mene, at disse Iagt-
+tagelser ere en nødvendig Gudsdyrkelse De tilføje Vid-
+nesbyrd af Skriften. Matth. 15 [3] undskylder Christus
+Apostlerne, da de ikke havde rettet sig efter en alminde-
+lig vedtagen Skik, som dog ikke syntes at angaa nogeti
+sig Utilladeligt, men en Middeltin og at være beslægtet
+med de i Loven foreskrevne Renselfey og siger [V. 9]:
+»De dyrke mig forgjæves med Menneskehud·« Han kræ-
+ver altsaa ingen unyttig Dyrkelse. Og lidt efter tilfojer
+han: »Alt det, som indkommer i Munden, gjør ikke
+Mennesket urent.« Ligeledes Rom. 14 [17]: »Guds
+Rige bestaar ikke iMad og Drikke.« Kol 2 [16]:
+»Jngen dømme eder i Mad eller Drikke eller i Hen-
+seende til Sabbath eller Højtid«; ligeledes [V. 20. 21]:
+»Dersom J ere afdøde med Christus fra Verdens Børne-
+ 
+
+ 
+
+ 
+
+37
+
+lærdom, hvi lade J eder som de, der leve iVerden, be-
+svære med Anordninger: Rør ikke, smag ikke, tag ikke
+derpaa?« Ap. Gjern. 15 [10 siger Peter: »Hvorfor
+friste J Gud ved at lægge et ag paa Disciplenes Halse,
+som hverken vi eller vore Fædre have formaaet at bære?
+Men vi tro at blive salige ved vor Herres Jesu Christi
+Naade paa samme Maade, som og de.« Her forbyder
+Peter at besvære Samvittighederne med flere Skikke,
+hvadenten de ere fra Moses eller Andre. Og 1 Tim.
+4 s1—3] kaldes Forbudet mod Spiser Djævles Lærdom,
+fordi det strider mod Evangelier at anordne eller øve
+saadannne Gjerninger i den Hensigt, derved at fortjene
+Naaden, eller som om der ikke kunde være Christendom
+til uden saadan Dyrkelse·
+
+7. Her forekaste Modstanderne os, at vi, ligesom
+sfordums Jovinianus1) forbyde Kjodets Tugtelse og Dø-
+delse. Men det vil besindes anderledes af Vores Skrif-
+ter. Thi om Korset have de altid lært, at det bør de
+Christne at lide Trængfler. Dette er den rette, alvor-
+lige og uskrømtede Dødelse, i mangehaande Trængsler
+at øves og korssaestes med Christus.
+
+8. Derhos lære de, at enhver Christen er fkyldig
+ved legemlig Tugt eller legemlige Øvelser og Arbeider
+saaledes at øve og betvinge sig selv, at ikke Vellevnet
+og Ørkesløshed skal anspore til Synd, —- dog ikke, at
+vi ved disse Øvelser mene at fortjene Naaden eller gjøre
+« Fyldest for vore Synder. Og denne legemlige Tugt
+har man uafladelig at· øve, ikke alene paa nogle enkelte
+bestemte Dage; som Christus befaler [Luk· 21, 34]:
+»Vogter eder, at ikke eders Hjerter besværes med Druk-
+kenfkab.« Ligeledes [Ma-tth. 17, 21]: »Dette Slags
+onde Aander farer ikke ud, uden ved Faste og Bøn.«
+Og Paulus siger [1 Kor. 9, 27]: »Jeg undertvinger
+mit Legeme og holder det i Trældom·« Her viser han
+klarlig, at han derfor tugter sit Legeme, ikke for ved
+saadan Tugt at fortjene Syndernes Forladelse, men for
+at have sit Legeme underdanigt og skikket til aandelige
+Ting, at han kan opfylde sin Pligt efter sit Kald. Der-
+
+l) Jov inian, en romersk Munk i det 4de Aarh., forkastede alle
+udvortes Gudsrygtighedsapelser som unyttige og stxdeligr.
+ 
+
+38
+
+for fordømmes ikke selve Fasterne, men de Paabud, som
+foreskrive visse Dage, visse Spiser, til Fare for Sam--
+vittigheden, som om deslige Gjerninger vare en nød-
+vendig Dyrkelse.
+
+9. Dog vedligeholdes hos os de fleste af de For-
+føjnikiger, der tjene til, at Alt kan ske ordentligen iKir-
+ken, saasom Anordningen om, hvad der ved Messen«skal
+oplæses, «samt om de vigtigste Højtider. Men derhos
+bliver Menigmand paamindet om, at en saadan Dyrkelse
+ikke gjør retfærdig for Gud, og at det ikke maa ansees
+for Synd at undlade saadanne Ting, naar det kan ske
+uden Forargelse. Denne Frihed med Hensyn til men-
+neskeli e Skikke var ikke Fædrene ubekjendt J Øster-
+land oldt de nemlig Paasken paa en anden Tid end i
+Rom, og da Romerne paa Grund af denne Forskjellig-
+hed beskyldte Østerlænderne for at have krænket Kirkens
+Enhed, mindede disse dem om, at saadanne Skikke ikke
+overalt behøve at være de samme. Jrenæus1)siger:
+»Uoverensstemmelse angaaende Faste ophæver ikke Over-
+ensstemmelse i Troen z« ligesom ogsaa Pave Gregor
+(dist. 12) tilkjendegiver, at en saadan Uoverensstemmelse
+ikke krænker Kirkens Enhed. Og i historia tripartitaV
+9de Bog ere mange Exempler paa ulige Skikke samlede,
+o sammesteds læse vi følgende Ord: »Det var- ikke
+Agpostlernes Agt, at give Anordninger om Helligdage,
+men at prædike en god Omgjoengelse og Gudfrygtighed.«
+
+Den syvogtyvende Artikel.
+Om Munkelsften
+
+1. Hvad der hos os læres om Munkeløfterne, vil
+man bedre forstaa, naar man kommer ihu, hvordan
+Klostrenes Tilstand har været, hvor Meget der daglig i
+selve Klostrene er soregaaet tvertimod Kirkelovene. Paa
+
+·Augustins Tid vare de frie Foreninger; senere, da
+
+Klostertugten forfaldt, blev der overalt føjet Løfter til,
+forat Tugten kunde blive jeno rettet, ligesom ved et
+kunstigt udtænkt Fængsel. fterlkaanden blev der foruden
+
+ 
+
+«1) Jrenæus, beromt Kirkefader, Biskop i Lyda, død 202.
+
+2) Se S. 32· Anm. 3.
+ 
+
+ 
+
+39
+
+Løfterne endnu tilføiet man e andre Vedtægter. Og
+disse Baand bleve tvertimod Kirkelovene paalagte Mange,
+førend de havde opnaaet den rette Alder. Mange kom
+ind i dette Slags Liv uden at vide, hvad de dermed
+forde, idet de, om de end havde Alderen, dog manglede
+lForstand til at bedømme sine. egne Kræfter. De, som
+da saaledes vare besnærede, bleve tvungne til at blive,
+endog da, naar de ifølge Kirkelovene kunde blive be-
+friede. Og dette hændte endog oftere i Nonneklostrene,
+end i Munkeklostrene, endskjønt man burde have vist
+større Skaanfomhed mod det svagere Kjøn Denne Haard-
+hed mishagede mange retsindige Mænd før denne Tid,
+idet de aa, hvorledes unge Piger og Drenge bleve
+stuknei loster blot for at faa Livsopholdz de saa,
+hvilke ulykkelige Følger denne Fremgangsmaade havde,
+hvilke Forargelser den afstedkom, hvilke Snarer den
+agde for Samvittighedernez de klagede over, at Kirke-
+lovenes Myndighed i en saa yderst betænkelig Sag blev
+aldeles overseet og tilsidesat.
+
+2. Til disse Onder kom ogsaa en Anskuelse om hine
+Løfter, som man ved, fordum har mishaget endog de
+forstandigere blandt Munkene selv. Man lærte nemlig,
+at Løfterne vare at agte lige med Daabenz man lærte,
+at man ved dette Slags Liv fortjente Syndsforladelse
+og Retfærdighed for Gud. Ja man tillagde Munkelivet
+ikke alene at kunne fortjene Retfærdighed for Gud, men
+endog meget Mere, efterdi man derved iagttog ikke alene
+Budene, men ogsaa de evangeliske Raad l).
+
+3. Paa den Maade fik man Folk til at tro, at
+Munkelgftet var bedre end Daaben, at Munkelivet
+var mere fortjenstligt, end Øvrighedspersoners, Presters
+og Lignendes Liv, hvilke toge vare paa sit Kald efter '
+Guds Anordninger uden selvgjort Gudstjeneste Intet
+af dette kan negtesz thi det staar i deres egne Skrifter.
+
+4. Hvorledes gik det siden til i Klostrene? For-
+dum vare de Skoler, hvor man nndervistes i den hellige
+
+ 
+
+1) Foruden Lovens Bud, som Alle skulle holde, gives der efter
+den romerske Lære ogsaa ,,evangelifke Raad-C der kun ere be-
+stemte for dem, som ville opnaa en hgjere Fuldkommenhed,
+end den af Loven krævede3 hertil hører da navnlig de tre
+Munkelofter, den frivillige Armod, Kydskhed og Lydighed
+40
+
+Skrift og andre Videnskaber, som ere gavnlige for Kirken;
+derfra tog man Prester og Bisper. Nu er det ander-
+ledes; det er unødigt at fortælle, hvad Hvermand ved.
+Fordum sluttede de sig sammen for at lære. Nu soregive
+de, at dette Slags Liv er indstiftet til at fortjene Naade
+og Retfærdighed, ja de udraabe det for en Fuldkommen-
+hedens Stand og stille det høit over Livet i enhver anden
+as Gud indstiftet Stand. Dette anføre vi uden as ad
+at overdrive Noget, forat Vores Lære j«om denne ag
+kan blive bedre forstaaet.
+
+5. For det Første lære de os os saaledes an aa-
+ende dem, der indtræde i Ægte ab, at det staar lle,
+som ikke ere skikkede til at leve i ugift Stand, frit for
+at indtræde i Ægteskab, fordi Løfter ikke kunne gjøre
+Guds Jndstiftelse og Befaling til Intet. Det er Guds
+Befaling: »er Skjorlevnets Skyld have Enhver sin
+egen Hustru« ll Kor. 7, 2]. Og ikke Guds Befaling
+alene, men ogsaa Naturen, som den af ham er skabt og
+ordnet, nøder dem til at gifte sig, som ikke ved Guds
+særegne Gave derfra ere undtagne, ifølge hint: »Det er
+ikke godt, at Mennesket er alene« ll Mos. 2,18]. Der-
+for gjøre ikke de sig skyldige i nogen Synd, som ere
+hin Guds Befaling og Ordning lydige. Hvad kan ind-
+vendes herimod? Lad Nogen anslaa Løftets forbindende
+Kraft saa højt, han vil, — han —vil dog ikke kunne drive
+det dertil, at Løftet skal kunne gjøre Guds Befaling til
+Intet. Kirkelovene bestemme, at i ethvert Løfte forbe-
+holdes den Højeres Ret; saa jælde da disse Løfter endnu
+me et mindre ligeoverfor GuTs Bud. Dersom den ved
+LøPter indgangne Forpligtelse ikke af nogensomhelst Aar-
+sag kunde forandres, saa kunde heller ikke de romerske
+Paver have sritaget derfor; thi et Menneske har ikke
+Lov til at ophæve en Forpligtelse, der ligefra grunder
+sig paa et guddommeligt Bud. Men meget viseng have
+de romerske Paver forment, at man bør vise Billighed
+med Hensyn til hin Forpligtelse. Man læser derfor, at
+de ofte have sritaget fra Løfterne. Bekjendt er istorien
+om Arragonernes Konge, der blev tilbagekaldt ra Klo-
+steret1); ogsaa fra vor Tid har man Exempler herpaa.
+1) Don Ramiro, Prins afArra onien, var indtraadt i et Klo-
+
+ster, men ombyttede, da hans roder, den arragoniste Konge,
+var død uden Børn, Klosteret med Thronen i Aaret 1134·
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+41
+
+6· Dernaest, hvorfor anslaa Modstanderne Løftets
+- forbindende Kraft eller Virkning saa høit, medens de tie
+stille om Løftets egen Natur, at det nemlig maa angaa
+Ting, som ere mulige, at det maa være frivilligt, aflagt ifølge
+egen Drift og med velberaad Hu? Men hvorledes det
+staar i et Menneskes Magt at bevare en bestandig Kyst-
+hed er noksom bekjendt. Og hvormange er det vel, som
+aflægge Løftet af egen Drift og med velberaad Hu?
+Unge Piger og Drenge overtales, førend de selv kunne
+dømme derom, til at aflægge Løftet; stundom tvinges de
+endog dertil. Det er derfor ikke billigt at tale saa strengt
+om Forpligtelsen, da dog Alle maa indrømme, at det
+strider mod Løftets Natur, at det bliver aflagt uden egen
+Drift og uden Overlæg De fleste Kirkelove erklære de
+Løfter for ugyldige, som ere aflagte før det 15de Aar,
+fordi Ingen før denne Alder antages at have saa megen
+Forstand, at han kan tage en Bestemmelse for sit hele
+Liv. En anden Kirkelov, som tager mere Hensyn til
+menneskelig Skrøbelighed, kræver nogle Aar mere; den
+forbyder, at der aflægges noget Løfte før det 18de Aar.
+Men hvilken af disse Love vi end ville følge, have dog
+de Fleste gyldig Undskyldning til at forlade Klostrene,
+fordi de Fleste have aflagt Løftet før denne Alder.
+
+7. Endelig, om det end kunne dadles, at man
+brød Løftet, synes deraf dog ikke straks at følge, at Ægte-
+skaber, der ere indgaaede af saadanne Personer, bør op-
+løses. Augustin mener, at de ikke bør opløses (27de
+Spørgsm. 1ste Kap« om Ægteskabet), og hans Mening
+» er ikke af rinZK Vegt, skjønt Andre senere have været
+
+af en anden ening.
+
+8. Endskjont nu Guds Anordning angaaende Ægte-
+skabet synes at fritage de Fleste fra deres Løfter, anføre
+Vore dog endnu en anden Grund for, at disse Løfter
+ere ugyldige, den nemlisje at enhver Gudsdyrkelse, som
+uden Guds Befaling af ennesker 'er indstiftet og udseet
+til at fortjene Retfærdiggjørelse og Naade, er ugudelig,
+som Christus siger: »D"e dyrke mig forgjæves med Men-
+neskebud« sMattkf 15, 9]. Og Paulus lærer overalt, at
+Retfærdighed ik e er at søge ved vore egne Iagttagelser
+og Dyrkelser, som ere udtænkte af Mennesker, men at
+
+ 
+ 
+
+42
+
+den ved Troen vorder dem til Del, som tro, at de af
+Gud tages til Naade for Christi Skyld.
+
+9. Men nu er det vitterligt, at Munkene have
+lært, at selvvalgte Gudsdyrkelser fyldestg"øre for Syn-
+derne, fortjene Naade og Retfærdiggjøre e. Hvad er
+dette Andet, end at forringe Christi Ære samt fordunkle
+og fornegte Troens Retfærdighed? Jeraf følger da, at
+hine gjængse Løfter have været ugu elige Dyrkelser og
+derfor ere ugyldige Thi et ugudeligt og mod Guds
+Bud a agt øste har ingen Ghl ighedz thi, som Kirke-
+loven iger, intet Løfte bør binde til det, som er Synd.
+
+10. Paulus siger: »J have Intet med Christus
+at gjøre, J, som ville retfærdiggjøres ved Loven, I ere
+faldne fra Naaden« [Gal. 5. 4]. Saa gjælder det da
+ogsaa om dem, som ville retfærdi gjøres ved Løfter, at
+de Intet have mod Christus at gjøre og ere faldne fra
+Naaden. Thi ogsaa de, der tilskrive Løfter sin Retfær-
+diggjørelse, tilskrive dermed sine egne Kræfter, hvad der
+egentlig hører Christi Ære til. —
+
+11. Men negtes kan det ikke, at Munkene have
+lært, at de ved sine Løfter og Iagttagelser blive retfær-
+diggjorte og fortjene Syndernes Forladelse; ja de have
+fundet paa, hvad der er endnu urimeligere, de have sagt,
+at de kunne laane Andre sine gode Gjerningen Dersom
+Nogen vilde give en hadsk Skildring. af disse Tin , hvor
+Meget kunde an da ikke samle, hvorover nu unkene
+selv skamme sig. Hertil kommer, at de have indbildt
+Folk, at disse selvgjorte Gudsd rkelser ere den christelige
+Fuldkommenheds Stand. Er ike dette at tilskrive Gjer- »
+ningerne Retfærdiggjørelsen? Det er ikke en ringe For-
+argelse i Kirken, at forelægge Folket en vis Dyrkelse,
+udtænkt af Mennesker uden Guds Anordning, og lære,
+at en saadan Dyrkelse retfærdiggjør Mennesket. Thi
+Troens Retfærdighed som først og fremst bør foredrages
+i Kirkerne, sættes i Skyggen, naar hin vidunderlige
+Engledyrkelse, hint Armodens, Ydmyghedens og den enlige
+Ztands udvortes Skin, holdes frem for Menneskenes
+
+jne.
+
+12. Desuden stilles Guds Bud og den rette Guds-
+dyrkelse i Skygge, naar Folk høre, at Munkene alene ere
+i Fuldkommenhedens Stand; den christelige Fuldkommen-
+ 
+
+ 
+
+43
+
+hed bestaar nemlig meget mere i alvorligen at frygte
+Gud og saa tillige sætte hele sin Lid til Ham og for-
+medelst Christus fortrøste sig til, at vi have en forsonet
+Gud, bede Gud om Hjælp og sikkert vente den af ham
+i Alt, hvad vi efter Kalds Medfør have at udrette, samt
+derhos i vor udvortes Vandel ufortrødent gjøre gode
+Gjerninger og tage vare paa vort Kald. CPeri bestaar
+den sande Fuldkommenhed og den sande udsdyrkelsez
+den bestaar ikke i enlig Stand, i Tiggeri eller i smud-
+sige Klæder. Men Folket danner sig mange fordærvelige
+Meninger paa Grund af hine falske Lovtaler over Munke-
+livet. De høre ugift Stand hæves til Skyerne; derfor
+er det med befværet Samvittighed, at de leve i Ægte-
+skab. De høre, at Tiggere alene ere fuldkomne; derfor
+er det med befværet Samvittighed, at de beholde sin
+Eiendom og drive Handel. De høre, at det kun er et
+evangelisk Raad ikke at søge Hevn; derfor er der Nogle,
+som ikke betænke sig paa selv at tage Hevn i det private
+Liv; de høre nemlig, at det er et Raad, intet Bud-
+Andre derimod anse Øvrighedsposter og borgerlige Be-
+stillinger for at være Christne uværdige
+
+13. Vi læse om Exempler paa Mennesker, der ave
+forladt Ægtefælle, Embede i Staten og skjult sig i lo-
+strene. Dette kaldte de at fly Verden og søge et Liv,
+der er Gud velbehageligere, og de indsaa ikke, at man
+skal tjene Gud netop i de Bud, han selv har givet, ikke i
+de Bud, fom ere udtænkte af Mennesker. Ethvert Liv,
+som grunder sig paa Guds Anordning, er godt og fuld-
+komment. Herom gjøres det sornødent at paaminde
+iJolket Før disse Tider har ogsaa allerede Gerson dad-
+et Munkenes vildfarende Mening om Fuldkommenhed,
+oge han bevidner, at paa hans Tid var den Lære ny, at
+P unkelivet var Fuldkommenhedens Stand.
+
+14. Saa mange ugudelige Meninger medføre alt-
+saa Løfterne: at de retfærdiggjøre, at i dem bestaar den
+chrkistelige Fuldkommenhed, at de udgjøre Opfyldelsen af
+a e Raad og Bud, at man ved dem gjør Mere, end
+hvad Loven kræver. Da alt dette er fast og grundløst,
+aa gjør det ogsaa Løfterne ugyldige.
+ 
+
+44
+
+Den otteogtyvende Artikel·
+Om den kirkelige Magt.
+
+1. Der har været stor Strid om Viskopernes Magt
+og Myndighed, under hvilken Nogle paa en helt upas-
+sende Maade have sammenblandet gejstlig og verdslig
+Magt. Og af denne Sammenblanding have de sværeste
+Krige, de største Uroligheder rejst sig, idet Paverne, støt-
+tende sig til Nøglema ten, ikke alene have anordnet nye
+Gudsdyrkelser samt esværet Samvittighederne ved at
+forbeholde sig særegne Tilfælde og ved voldsomme Ban-
+sættelser, men endog formastet sig til at afsætte og ind-
+sætte Konger i Verden og fratage Keisere deres Herre-
+dømme Denne ugudelige Færd have fromme og lærde
+Mænd i Kirken allerede forlængesiden alvorlig dadlet.
+Til Samvittighedernes Trøst have Vore derfor seet sig
+nødsagede til at vise Forskjellen mellem den gejstlige og
+den verdslige Magt, og de have lært, at begge ifølge
+Guds Befaling skulle betragtes med hellig Ærefrygt og
+holdes højt i Agt som Guds største Velgjerninger paa
+Jorden.
+
+2. De lære nemlig, at Nøglemagten eller Bispernes
+Magt ifølge Evangeliet er en Magt eller af Gud given
+Befaling og Fuldmagt til at forkynde Evangeliet, at
+forlade og beholde Synder og forvalte Sakramenterne.
+Thi med denne Befaling udsender Christus Apostlerne:
+»Ligesom Faderen har udsendt mig, saa udsender og jeg «
+eder. Annammer den Hellig-Aand! Dem, hvis Synder
+J forlade, ere de forladtez dem, hvis Synder J beholde,
+ere de beholdne« sJoh 20, 21 flg.]. ;,Gaar hen og
+Ræk-Helt Evangeliet for al Skabningen« o. s. v. Mark.
+16 .
+
+3. Denne Myndighed udøves alene ved at lære
+eller forkynde Ordet og række Sakramenterne, enten til
+Mange eller til Enkelte, eftersom Kaldet kan kræve det;
+thi her gives ikke timelige Ting, men evige, en evig
+Retfærdighed, den Hellig-Aand, et evigt Liv. Disse
+Ting ere ikke at faa uden Ordets og Sakramenternes
+Betjening, som Paulus siger: »Evangeliet er en Guds
+Kraft til Saliggjørelse for hver den, som tror« sRom.
+1, 16]. Da altsaa den geistlige Magt har det Overv,
+ 
+
+ 
+
+45
+
+at meddele evige Goder, og alene ndoves ved Ordets
+Betjening, er den ikke det verdslige Regimente til noget
+Hinden ligesaalidtsom Syngekunsten er det verdslige
+Regimente til Hinder; thi det verdslige Regimente har
+med ganske andre Ting at bestille, end Evangelietz Øv-
+righeden værger ikke Sjælene, men Legemerne og de
+legemlige Ting mod aabenbare Krænkelser og holder
+ved Sværdet og timelige Straffe Menneskene i Ave for
+at opretholde den borgerlige Retfærdighed og Fred.
+
+4. Derfor skal man ikke sammenblande den gejstlige
+og den verdslige Magt. Den gejstlige har sin Befaling,
+den nemlig, at forkynde Evangelier og række Sakramen-
+terne. Den skal intet Indgreb g«øre i fremmed Myn-
+dighed, ikke afsætte og indsætte onger i Verden, ikke
+afskaffe Øvrighedens Love, ikke ophæve lovmæssig Lydig-
+hed, ikke lægge Hindringer i Veien for Domme angaa-
+ende nogen borgerlig Anordning eller Overenskomst, ikke
+foreskrive Øvri heden Love angaaende Statens Forfatning,
+som Christus stiger: »Mit Rige er ikke as denne Verden«
+[Joh. 18, 36]. Ligeledes-: »Hvo har sat mig til Dom-
+mer eller Deler over eder« [Luk. 12, 14]? Og Paulus
+siglkm »Vort Borgerskab ( er i Himlene« Fil. 3 [2].
+» ore Stridsvaaben ere ikke kjødelige, men mægtige for
+Gud til at forstyrre Anslag« o. s. v. 2 Kor. 10 [4].
+
+5. Paa denne Maade skjelne Vore mellem den ene
+og den anden Magts Kaldspligter og byde at holde
+begge i AHt og Ære og anerkjende dem som Guds
+Gaver og elgjerninger.
+
+6· Saafremt Biskoperne have nogen verdslig Magt,
+da have de denne ikke som Biskoper, ifølge Evangeliets
+Anordning, men ifølge menneskelig Ret, som Noget, der
+af Konger og Kejsere er dem for enet til deres Besid-
+delsers verdslige Besthrelse Dette er imidlertid en an-·
+den Forretning. end Evangeliets Betjenin .
+
+7. Naar der altsaa spørges om Bisgkopernes Em-
+bedsmyndighed, da bør der skjelnes mellem det verdslige
+Regimente o den gejstlige Myndighed. Ifølge Evan-
+
+eliet eller, som det heder, ifølge guddommelig Ret til-
+ommer der ikke Biskoperne som Biskoper, d..e. som dem-
+hvem Ordets og Sakramenternes Bekjenin er betroet,
+nogen anden Myndighed, end den at for ade Synder,
+
+ 
+ 
+
+46
+
+undersø e Læren, forkaste den Lære, der afviger fra
+Evange iet, udelukke de Ugudelige, hvis Ugudelighed er
+aabenbar, af Kirkens Samfund, ikke ved menneskelig
+Magt, men ved Ordet. Heri ere Menighederne nød-
+vendigvis og ifølge guddommelig Ret skyldige at vise
+dem Lydighed ifølge hint Ord: »Hvo, som hører eder,
+hører mig« [Luk. 10, 16]. Men naar de lære eller fast-
+sætte Noget, som strider mod Evangeliet, da have Menig-
+hederne Guds Befaling, som forbyder Lydighed: »Vog-
+ter eder for de falske Profeter« Matth· 7 [15]: »Om
+endog en Engel fra Himmelen forkynder et andet Evan-
+gelium, han være en Forbaudelse« Gal. 1 [18]. »Vi
+formaa ikke Noget imod Sandheden, men sor Sand-
+heden« 2 Kor. 13 [8]. Ligeledes: »Os er given Magt
+til Opbyggelse og ikke til Nedbrydelse« [V. 10]. Saa-
+ledes foreskrive ogsaa Kirkelovene (11. gu. V11. oap.
+»Saoerd0tes« og eap. »0ves«)· Og Augustin siger i
+sit Skrift mod Petilians Brev: »Man skal heller ikke
+give de katholske Biskoper Medhold, saafremt de i noget
+Stykke fare vild eller have nogen- Mening, som strider
+mod de guddommelige kanoniske Skrifter.«
+
+8· Dersom de have nogen anden Magt eller Em-
+bedsmyndighed til at dømme i visse Sager, som f. Ex.
+« angaaende Ægteskab, Tiende o. f. v., da have de denne
+ifølge menneskelig Ret; naar her Ordinarierne1) ere efter-
+ladne, saa nødes Fyrsterne endog mod sin Vilje til at
+stifte Ret blandt sine Undersaatter, forat Freden kan
+blive bevaret-
+
+H Fremdeles er det ogsaa et omtvistet Spørgsmaal,
+om Bisperne eller Presterne have Ret til at anordne
+gudstjenstlige Skikke i Kirken samt fastsætte Love om
+Spiser, Hoxtiden Grader mellem Kirkens Tjenere, gejst-
+lige Ordener o. s. v. De, der tillægge Bisperne denne
+Myndighed, anføre dette Vidnesbyrd: »Ieg har endnu
+Meget at sige eder, men J kunne ikke bære det nu; men
+naar han, den Sandheds Aand, kommer, skal han vej-
+lede eder til al Sandhed« [Joh. 16, 12]. De anføre
+
+————
+
+l) Ordinarius kaldes i den romerske Kirke enhver Bistop der
+er den ordentlige og selvstændige Indehaver af den kirlelige
+Dommermyndighed indenfor et Stift.
+ 
+
+ 
+
+47
+
+o saa Apostlernes Exempel, hvilke bøde, at man skulde
+afholde sig fra Blodet og det Kvalte [Ap. Gj. 15, 20].
+De anføre, at Sabbathen er forandret til Søndagen,
+som det synes, tvertimod de ti Bud; og der er intet
+Exempel, som de gjøre mere Væsen af, end Sabbathens
+Forandring. Stor, paastaa de, maa Kirkens Magt være,
+naar den kan fritage for et af de ti Bud.
+
+10· Men angaaende dette Spørgsmaal lære Vore
+saa, at Biskoperne, som ovenfor vist, ikke have Magt til
+at fastsætte Noget, som strider mod Evangeliet Det
+samme lære Kirkelovene (1x, Dist.) Endvidere strider
+det mod Skriften at give Love eller kræve dem opfyldte,
+sorat vi ved saadan Iagttagelse skulle gjøre Fyldest for
+vore Synder eller fortjene Naade og Retfærdighed Thi
+Christi Fortjenestes Ære krænkes, naar vi ved saadanne
+Iagttagelser stræbe at fortjene Retfærdiggjørelse. Det
+er ogsaa vitterligt, at paa Grund af denne Tro har An-
+tallet af Overleveringerne i Kirken voksetidetUendelige,
+medens Læren om Troen og Troens Retfærdig ed har
+været begraven, idet fra Tid til anden flere estdage
+bleve anordnede, Faster paabudte, nye Ceremonier, nye
+Helgendyrkelser indførte, fordi Ophavsmændene hertil
+troede, at de ved slige Gjerninger kunde fortjene sig
+Naaden. Saaledes er fordum Bodslovenes Antal
+Poksetlz hvoraf vi endnu se nogle Spor i Fyldestgjørel-
+erne . "
+
+11. Ligeledes handle Ophavsmændene til saadanne
+Love mod Guds Be aling, naar de lægge Syndenivisse
+Spiser, Dage og deslige Ting og besvære Kirken med
+Lovens Trældom, ret som om Christne for at fortjene
+Retfærdiggjørelsen behøvede en D rkelse som den levitiske,
+hvis Anordning da Gud skulde gave betroet til Apost-
+lerne og Biskoperne. Saa skrive nemlig Nogle, og,Pa-
+verne synes for en Del at være blevne vildledede ved
+Moselovens Exempel. Herfra hidrøre disse Byrder, at
+det skal være en Dødssynd at arbejde med Hænderne
+paa en Helligdag, selv naar Andre ikke forarges derved,
+at det skal være en Dødssynd at forsømme de af Kirke-
+lovene— sastsatte Bedetimer, at visse Spiser besmitte Sam-
+
+l) Smlgn. S. 33 Anm. 1.
+ 
+
+48
+
+vittigheden, at Faster ere Gjerninger, som forsone Gud,
+
+at Synd i et forbeholdt Tilfælde ikke kan forlades,
+
+udenat det sker i Kraft af dens Myndighed, som har
+
+taget Forbeholdet, uagtet dog selve Kirkelovene ikke tale
+
+FSm Porbehold af Skylden, men kun af den kirkelige
+tra .
+
+12. Hvorfra have Biskoperne Retten til at paa-
+læ ge Kirkerne disse Bud til Samvittighedernes Besnæ-
+rel?e, da dog Peter [Apostl· Gjern. 15, 10J forbyder
+»at læg e noget Aag paa Disciplenes Nakker«, og au-
+lus [2 or. 13, 101 siger, »at der er givet dem agt
+til Opbhggelse, ikke til Nedbrhdelse«? Hvorfor forøge
+de da Synderne ved disse Paabud?
+
+» Men der gives klare Vidnesbyrd, som forbyde
+at give deslige Bud, hvorved Naaden skulde kunne for-
+tjenes, eller som skulde være nødvendige til Salighed.
+Paulus slilgen »Derfor dømme Jngen eder iMad eller
+Drikke e er hvad nogen Højtid eller Nymaane eller
+Sabbath angaar« [Kor· 2, 16]. Ligeledes: ;,Dersom
+J ere afdøde med Christus fra Verdens Børnelærdom,
+hvorfor give J da Anordninger, som om I levedei
+Verden: Rør ikke, smag ikke, tag ikke derpaa, hvilket
+alt forgaar ved Brugen, og det er Menneskers Bud og
+Lærdom, hvilke have Visdom-3 Skin« [V. 20]. Ligesaa
+hos Titus [1, 14] forbyder han aabenbarlig saadanne
+Bud: »J skulle ikke agte paa jødiske Fabler og menneske-
+lige Bud, som vende sig fra Sandheden.«
+· 14. Saa taler ogsaa Christus selv [Matth. 15, 14]
+om dem, som kræve Opfyldel en af Menneskebud: »La-
+der dem fare, de ere blinde og Blindes Vejledere«z og
+han sorkaster saadanne Dyrkelfer: »Hver Plantelse, som
+min himmelske Fader ikke har plantet, skal oprykkes med
+Rod« [V. 13].
+
+15. Dersom Biskoperne have Ret til at paalægge
+Kirkerne en Uendelighed af Menneskebud og lægge Sna-
+rer for Samvittighederne, hvorfor forbyder da Skriften
+saa tidt og ofte at give og at lhde Menneskebud? Hvor-
+for kalder den dem en djævelsk Lære [l Tim. 4, 11?
+Har- da den Hellig-Aand givet denne Advarsel for-
+gjæves?
+
+16. Heraf følger altsaa, at da Anordninger, der
+ 
+
+ 
+
+49
+
+ere indstistede som nødvendige eller i den Tanke, derved
+at fortjene Naaden, staa i Strid med Evangeliet, er det
+ikke nogen Biskop tilladt at indstifte eller kræve saadanne
+
+Dyrkelser. Det er nemlig fornødent i Kirkerne at fast-· « "
+
+holde Læren om den christelige Frihed, at Trældom un-
+der Loven ikke er nødvendig til Retfærdiggjørelse, som
+det heder i Brevet til Galaterne [5, 1]: »Lader eder
+ikke atter tvinge under Trældoms Aag!« Det er for-
+nødent at holde fast ved det fornemste Stykke i Evan-
+eliet, at vi erholde Naaden for Intet ved Troen paa
+hristus, ikke ved visse Iagttagelser eller ved Dyrkelser,
+indstistede af Mennesker.
+
+Y. Hvad skal man mene om Søndagen og lig-
+nende Kirkeskikke«s Hertil svares, at det er Biskoperne
+eller Presterne tilladt at træffe Foranstaltninger, forat
+Alt i Kirkerne kan ske med Orden og Sømmelighed, ikke
+sorat vi ved dem skulle fortjene Naade eller gjøre Fyl-
+
+« dest for vore Scsjndey eller forat Samvittighederne skulle
+
+bindes til at an e dem for nødvendige Dyrkelser og anse
+det for Synd, naar de overtræde dem uden Anstød for
+Andre. Saaledes forordner Paulus, at i Forsamlin-
+gerne skulle Kvinderne bedække sit Hoved ll Kor. 11,
+5. 6], at i Forsamlingen skulle de, der udlægge Skriften,
+høres, den Ene efter den Anden [1 Kor. 14, 30].
+
+L Saadanne Forfojninger tilkommer det Kirken
+at overholde for Kjærlighedens og Fredens Sk ld, forat
+den Ene ikke skal forarge den Anden, forat At kan ske
+i Kirkerne med Orden og uden Forstyrrelse [1 Kor. 14
+40. smlg. Fil 2, 14], dog saa, at Samvittighederne ikke
+besværes eller anse dem for Ting, der ere nødvendige
+til Salighed, og holde det for Synd, naar de krænke
+dem uden Anstød for Andre, ligesom Ingen vil falde
+paa at sige, at den Kvinde sorsynder sig, som viser sig
+offentlig med ubedoekket Hoved, naar Ingen deri finder
+noget "Anstødeligt.
+
+»19z Saaledes forholder det sig med -Søndagens,
+Paaskens, Pintsens samt lignende Helligdages Hellighol-
+delse og Kirkeskikkenes Iagttagelse. De, der mene, at
+Tlligholdelsen af Sønda en istedetfor Sabbathen er i
+
+ast af Kirkens Myndigged paabuden som nødvendig,
+tage storligen fejl. Skriften har ophævet Sabbathen,
+ 
+
+50
+
+idet den lærer, at alle mosaiske Ceremonier kunne bort-
+falde, efterat Evangeliet er aabenbaret, Men da det dog
+var nødvendigt at fastsætte en bestemt Dag, forat Folket
+kunde vide, naar de skulde komme sammen, saa har Kir-
+ken dertil bestemt Søndagen, som ogsaa as den Grund
+synes at være bleven foretrukken, for at man kunde have
+et Exempel paa christelig Frihed og vide, at hverken
+Sabbathens eller nogen anden Dags Helligholdelse er
+nødvendig »
+
+2. Om Lovens Forandring om den nye Lovs
+Ski ke, om Sabbathens Forlægge se har der været ført
+sælsomme Disputationer, hvilke alle hidrøre fra den falske
+Formening, at Kirken maatte have en Dyrkelse i Lighed
+med den levitiske, og at Christus har overdraget Apost-
+lerne og Biskoperne at udtænke nye Ceremonier,· som
+skulde være nødvendige til Salighed. Disse Vildfarelser
+have indsne et sig i Kirken paa en Tid, da Troens
+Retfærdighe ikke blev fremstillet med tilstrækkelig Klar-
+hed. Nogle paastaa, at Søndagens Helligholdelse vel
+ikke er en guddommelig Anordning, men dog ligesom en
+
+uddommelig Anordning; de give Forskrifter angaaende
+,elligdage, hvorvidt det paa dem er tilladt at arbejde.
+
+vad er saadanne Paastande andet, end Snarer for
+
+amvittighederne? Thi om man end stræber at lempe
+paa Overleveringerne, kan man dog aldrig opnaa nogen
+ret Billighed, saalænge den Tro vedbliver, at de ere
+nødvendige, og en saadan Tro maa vedblive overalt,
+hvor man Intet vil vide af Troens Retfærdighed og
+den christelige Frihed.
+» 21. Apostlerne befalede, at man skulde afholde sig
+fra Blod [Ap. Gj. 15, 20]. vem iagttager vel det
+nu? Og dog synde ikke de, om nu ike iagttage det,
+fordi ikke engang Apostlerne elv vilde besvære Sam-
+vittighederne med en saadan Trældom, men sorbgde det
+for en Tid for at forebygge Forargelse Ved et saa-
+dant Bud maa man nemlig have for Øje, hvad der er "
+Evangeliets bestandige Vilje og Mening.
+
+22. Neppe nogen af Kirkelovene bliver nøjagtig
+overholdt, og hver Dag gaar mange af dem af Brug
+selv hos dem, som paa det Jvrigste forsvare Overleverin-
+gerne. Heller ikke kan man paa nogen Maade skaffe
+ 
+
+ 
+
+51
+
+Raad o Hjælp for Samvittighederne, medmindre saa-
+dan Bi ighed iagttages, at man erkjender, at de kunne
+iagttages uden dog at ansees for nødvendige, og at
+Samvittighederne ikke krænkes, om end Overleveringerne
+gaa as Brug. ,
+
+23. Men Viskoperne vilde lettelig kunne sikre sig
+den skyldige Lydighed, saafremt de ikke dreve paa Iagt-
+tagelsen af Overleveringer, som ikke med god Samvittig-
+hed kunne iagttages. Nu paabyde de ugift Stand, op-
+tage Ingen [i Lærerstanden], medmindre han aflægger
+Ed paa ikke at ville sorkynde Evangeliets rene Lære
+Kirkerne forlange ikke, at Bisperne for at tilveiebringe
+Enighed skulle opgive Noget as sin Værdighed, om
+Saadant end vel kunde sømme sig for gode Hyrder. De
+forlange kun, at de skulle borttage utilbørlige B rder,
+som ere nhe og paalagte imod den almindelige irkes
+Sædvane Enkelte Bestemmelser kunne vistnok fra først
+af have havt rimelige Grunde sor sig, men passe dog
+ikke sor senere Tider. Om nogle as dem er det klart,
+at det er Uforstand, som har fremkaldt dem. Det an-
+stod derfor nu den prestelige Mildhed at lempe paa dem,
+thi Forandring i saadanne Ting rokker ikke Kirkens
+Enighed Thi mange menneskelige Overleveringer have,
+som selve Kirkelovene ndvise, i Tidens Løb undergaaet
+Forandring. Skulde vi derfor ikke opnaa, at disse Iagt-
+» tagelser, som ikke kunne overholdes uden Synd, vorde
+I- eftergivne, da bør det os at følge den apostoliske Regel,
+LomAbeder at adlyde Gud mere end Mennesker [Ap. Gj.
+24. Peter sorbyder Biskoperne at herske og byde
+over Kirkerne [1 Pet. 5, 3]. Her handles dog ikke om
+at fratage Bisperne deres Myndighed, men her forlanges
+kun dette Ene, at de skulle taale, at Evangeliet forkyn-
+des purt og rent, og vise Estergivenhed med Hensyn til
+nogle faa Bestemmelser, som ikke kunne iagttages uden
+Synd. Ville de heri Intet eftergive, da se de selv til,
+hvorledes de kunne aflægge Gud Regnskab for, at de
+ved sin Haardnakkethed have forvoldt Kirkens Splittelse.
+ 
+
+52
+
+Slutningsord
+
+1. Dette er de fornemste Artikler, der ansees for»
+omtvistede. lThi endskjont flere Misbrug kunde paa-
+tales, have vi dog for at undgaa Vidtloftighed kun sam-
+menfatter de vigtigste, hvoraf man lettelig vil kunne
+slutte sig til det Øvrige
+
+2. Der har været fort ho"røftede Klager over Af-
+laden, over Valfarterne, over isbrug as Banscettelsen.
+Sognene bleve paa mangfoldige Maader plagede af
+Afladskræmmere. Utallige Tvistigheder havde Presterne
+med Munkene om Sogneret, Skriftemaal, Begravelser,
+Prædikener ved særegne Lejligheder og utallige andre
+Ting. Alt Saadant have vi forbigaaet, forat det, som
+i denne Sag er det Vigtigste, des lettere kunde blive
+forstaaet, naar det blev fremsat i al Korthed. Heller
+ikke er no et af dette ytret eller anført for at beskjæmme
+Nogen. Hkkun det have vi omtalt, som forekom os nød-
+vendigt at sige, forat det kan indsees, at der hos os ikke
+er opta et Noget hverken i Læren eller i Kirkeskikkene,
+som strider mod Skriften eller den almindelige Kirke;
+thi dette er vitterligt, at vi paa det Omhyggeligste have
+vaaget over, at ingen nye eller ugudelige Lærdomme
+skulde faa Indpas i vore Kirker.
+
+3. Ifølge Eders Kejserlige Majestaets Befaling
+have vi da hermed villet fremlægge ovenanforte Artikler,
+forat i dem vor Troesbekjendelse kan ligge for Dagen,
+og Hovedsummen erfares af den Lære, som Lærerne
+hos os fore. Skulde der savnes Noget i denne Be-
+kjendelse, da ere vi beredte til, om Gud vil, at give
+en udforligere Forklaring i Overensftemmelfe med
+Skrifterne1).
+
+1) Efter den tyske Text: »Og om der skulde findes Nogen, som
+ikke havde nok deri, saa er man villig til at give en Saadan
+'g?erfe Besked med Begrundelse af den guddommelige hellige
+
+ri t.«
+ 
+
+ 
+
+53
+
+ 
+
+Eders Kejserlige Majestoets tro og underdanige
+Johannes, Hertug af Sachsen, Kurfyrste. Georg, Mark-
+greve af Brandenbur. Ernst, Hertug af Lüneburg«
+
+hilipp, Landgreve a? Zessen Johannes Friedrich,
+
+ertug af Sachsm rantz, Hertug af Lüneburg·
+
+Wolfgang, Fyrste af Anhalt· Raadet og Øvrigheden i
+Nürnberg. Raadet i Reutlingen.
+ 
+
+v.
+Gnchirjdjnn1).
+Dr. Martin Luthers lille Katechismus
+
+for de menige Sogneprester og Prædikanter."
+
+Dr. Martin Luthers Fortale.
+
+« Martin Luther ønsker alle troeckf fromme Sogne-
+prester og Prædikanter Naade, Barmhjertighed og Fred
+i Jesus Christus, vor Herre-
+
+1. Til at bringe denne Katechismus eller christe-
+lige Lære i saadan kort, simpel og enfoldig Form har
+den beklagelige, elendige Nød tvunget og drevet mig,
+. som jeg nylig erfarede, da ogsaa jeg var med at visitere
+Kirkerne. Ak, du kjære Gud, hvor mangen Jammer har
+jeg der seet, at Menigmand, især paa Landet, saa al-
+deles Intet ved om den christelige Lære, og mange Sog-
+neprester desværre ere saare uski kede og udygtige til at
+lære, og dog skulle Alle hede Christne, være dobte og
+- nyde det hellige Sakrament, kunne’ hverken Fadervor
+eller Troen eller de ti Bud, leve hen som det kjære
+Kvæg og ufornuftige Svin og have dog nu, da Evan-
+geliet er kommet, ypperlig lært ret som Mestre at mis-
+
+ 
+
+l) D. e. en liden Haandbog
+
+ 
+« Eder-»A-
+
+« ——Æ« M Ikk-» sp- ». , -.— ......
+
+ 
+
+ 
+
+55
+
+bruge al Frihed. Og J Bistoperl Hvad ville J dog
+engang svare Christus, at J saa skammelig have ladet
+Folket qaa hen og aldrig noget Øieblik røgtet eders Em-
+bede? At dog ikke al-Ulykke maatte komme over eder!
+J paabyde Sakramentet i een Skikkelse og drive paa
+eders Menneskebud, men spørge paa samme Tid Intet
+efter, om de kunne Fadervor, Troen, de ti Bud eller
+nogetsomhelst Gudsord. Ak og Ve over eders Hoved
+evindelig! Derfor beder jeg for Guds Skyld eder alle,-
+mine k«ære Herrer og Brødre, som ere Sogneprester eller
+Prædi anter, at J af Hjertet ville tage eder as eders
+Embede, forbarme eder over eders Folk, som er eder
+betroet, og hjælpe os at indprente Folket, især Ungdom-
+men, Katechismen og, forsaavidt I ikke vide at gjøre det
+bedre, tage disse Tavler og denne Form for eder og
+forelaegge Folket det Ord for Ord paa følgende Maade.
+2. For det Første maa Prædikanten for alle Ting
+vogte sig for og undgaa mangeslags eller forskjellig Text
+og Form af de ti Bud, Fadervor, Troen, Sakramen-
+terne o. s. v., men tage een Form for sig, blive ved
+den og bestandig drive paa den det ene Aar som det
+andet. Thi de Unge og Enfoldige maa man undervise
+med een- bestemt Text og Form; ellers blive de meget
+let forvirrede, naar man lærer idag faa og om et Aar
+saa, som vilde man gjøre det bedre, og dermed bliver
+al Møje og alt Arbejde spildt. Det have de kjære Fædre
+ogsaa vel indseet, som have brugt Fadervor, Troen, de
+ti Bud, Altsammen paa een og samme Maade. Derfor
+skulle vi o saa lære de Unge og Ensoldige saadanne
+Stykker saa edes, at vi ikke forandre en 'Stavelse eller
+foreholde eller foresige dem det ene Aar anderledes end
+det andet. Derfor vælg digLid hvilken Form du vil, ( og
+bliv saa derved evindelig! en naar du prædiker for
+de Lærde og Forstandige, saa kan du vise din Kunst og
+fremstille disse Stykker saa broget og kruset og dreje
+dem saa’mesterlig, som du formaar. Men naar du- har
+med Ungdommen at gjøre, maa du blive ved een bestemt,
+fast orm og Maade og lære dem fremfor Alt disse
+Sthk er, nemlig de ti Bud, Troens Fadervor o. s. v.,
+efter Texten Ord for Ord, at de ogsaa kunne sige det
+saaledes efter og lære det udenad. .
+
+ 
+ 
+
+56
+
+3. Men dem, der ikke ville lære det, dem skal man
+sige, at de forne te Christus og ingen Christne ere; de
+skulle heller ikke stedes til Sakramentet, ikke holde noget
+Barn over Daaben, heller ikke bruge noget Stykke af
+den christeli e Frihed, men ligefrem hjemvises til Paven
+og hans O "cialer1), ja til selve Djævelen Dertilmed
+skulle Forældre og Husfædre negte dem —Mad og Drikke
+og lade dem vide, at Fyrsten vil jage slige Folk ud af
+Landet o. s. v. Thi hvornel man ikke kan eller skal
+tvinge Nogen til Troen, faa skal man dog holde og
+drive Joben til, at de vide, hvad der er ret og uret hos
+dem, os vem de ville bo, ernære sig og leve. Thi
+den, der vil bo i en Stad, han skal kjende og holde
+Stade-as Lov, som han vil nyde Godt af, hvadenten han
+nSnkj skror eller i Hjertet hos sig selv er en Skalk eller
+
+e m.
+
+4. For det Andet, naar de kunne Texten godt,
+saa lær dem derefter ogsaa Meningen, saa de forstaa,
+hvad dermed er sagt, og tag saa atter for dig den For-
+klaring, du finder i disse Tavler, eller ogsaa en anden
+» kort, bestemt Forklaring, hvilken du vil, og bliv ved den
+og forandre den ikke med en Stavelse, ligesom nylig er
+sagt om Texten, og tag dig Tid dertil; thi det er ikke
+nødvendigt, at du tager alle Stykker fore paa een Gang,
+men. det ene efter det andet. Naar de først ret forftaa
+det første 1Bud, saa tag derpaa det andet for dig, ogsaa
+fremdeles; ellers blive de overlæsfede, saa de ikke ret
+beholde noget af dem-
+
+5. For det Tredje, naar du nu har lært dem denne
+zkthe Katechisme, saa tag den store Katechisme forsdig
+kog giv dem ogsaa en ri ere og videre Forstand paa
+Tingen Der maa du da sremhæve ethvert Bud, enhver
+Bon, ethvert Stykke med dets mangehaande Gjerningen
+Nytte, Gavn, Fare og Skade, saaledes som du rigelig
+finder det aktsammeni saa mange Bøger, som derom
+sere skrevne. Og i Besynderlighe maa du drive mest
+’paa det Bud og Stykke, som mest bliver krænket i din
+Menighed. Det fyvende Bud om Tyveri maa,du saa-
+ledes eftertrykkelig indskjærpe Haandverkere, Handelsmnmd,
+
+ 
+
+1) D. e. Embedsmcend»der vare indsatte af Biskoperne til at un-
+dersøge og paadomme de dem underlagte Retssager·
+
+ 
+ 
+
+ 
+
+57
+
+ 
+
+ogsaa Vønder og Tjenestefolk; thi hos deslige Folk er
+allehaande Utroskab og Tyvagtighed stor. Det fjerde
+Bud maa du ligeledes vel indskjærpe Børn og Menig-
+mand, at de maa være stille, tro, lydige og fredsomme-
+lige, og altid maa du anføre mange Exempler af·Skrif-
+ten paa, at Gud har straffet eller velsignet saadanne
+Folk I Besynderlighed maa du der ogsaa iiidskjærpe
+Øvrigheden og Forældrene, at de maa regjere vel og
+hokde sine Børn til Skole, og vise dem, hvorledes de
+ere skyldige til at gjøre Saadant, og hvilken fordømme-
+lig Synd de begaa, naar de ikke gjøre det, thi de om-
+
+«styrte og ødelægge derved baade Guds og Verdens Rige
+
+som de værste Fiender baade af Gud og Menneskene;
+hold ogsaa vel frem for dem, hvilken gruelig Skade de
+jøre, naar de ikke hjælpe til at opdrage Børn til Pre-
+ter, Prædikanter, Skrivere o. s. v., at Gud vil straffe
+dem forfærdelig derfor. Thi her er det ret foerent
+at prædikez Forældre og Øvrighed synde nutildags i
+dette Stykke saaledes, at det ikke lader sig udsige; Djæ-
+velen har olgsaa noget Grusomt i Sinde. « .
+
+6. Ti slut, efterdi Pavens Tyranni nu er forbi,
+saa ville de ikke mere gaa til Sakramentet, men foragte
+det. Her er det nødvendigt at drive og tilskynde, dog
+saaledes at forstaa: Vi skulle ikke tvinge Nogen til Troen
+eller til Sakramentet, ej heller bestemme nogen Lov, Tid
+eller Sted, men prædike saaledes, at de uden vor Lov
+drive sig selv frem og ligesom nøde os Prester til at
+række dem Sakramentet, og dette gjør man paa den
+Maade, at man siger dem: Naar En ikke søger eller be-
+gjærer Sakramentet idetmindste een til fire Gange om
+Aaret, da er det at frygte, at han foragter Sakramentet
+og ikke-er nogen Christen, ligesom den ingen C risten
+er, som ikke tror eller hører Evangelietz thi C ristus
+sagde ikke: »Lader dette være«, eller: »Foragter dette«,
+men: »Gjører dette, saaofte I det drikke« o. f. v. Han
+vil i Sandhed have det gjort og ikke paa nogen Maade
+forsømt og foragtet. »·Gjører dette«, siger han. Men
+naar Nogen ikke agter Sakramentet høit, da er det et
+Tegn paa, at han ingen Synd, intet Kjød, ingen Djæ-
+vel, ingen Verden, ingen Død, ingen-Fare, intet Hel-
+vede kjender, d. e. han tror Intet af alt dette, om’han
+ 
+
+« 58
+
+end sidder midt i det til op over Ørene og er Djæve-
+lens to Gange; paa den anden Side trænger-han heller
+ikke til nogen Naade, Liv, Paradis, Himmerige, Chri-
+stus, Gud eller nogetsomhelft Godt. Thi hvis han
+troede, at han havde saa meget Ondt og trængte til faa
+meget Godt,- saa vilde han ikke saaledes forsomme Sa-
+kramentet, hvori saadant Onde bliver afhjulpet og saa
+'rneget Godt fkjenket. Man behøver heller ikke med nogen
+Lov at tvinge en Saadan til Sakramentet, men han
+vil komme løbende og farende af sig selv, tvinge sig selv
+og nøde dig, at du maa give ham Sakramentet-
+
+7. Derfor maa du her ikke opstille nogen Lov,
+ligesom Paven gjør. Hold kun ret frem Nytten og
+Skaden, Nøden og Gavnet, aren og Frelsen i dette
+Sakrament, saa ville de nok omme af sig selv, udenat
+du tvinger dem; komme de dog ikke, saa lad dem fare
+og sig dem, at de høre Djævelen til, siden de-ikke føle
+sin store Nød og ikke agte Guds naadige Hjælp Men
+hvis du ikke indskjærper Saadant eller gjør en Lov og
+Gift deraf, saa er det din Skyld, at de foragte Sakra-
+mentet. Hvorledes skulde de ikke være dovne og lade,
+naar du sover og tier?
+
+8· Derfor, agt derpaa, Preft og Prædikant! Vort
+Embede er nu blevet noget Andet, end det var under
+Paven; det er nu blevet Alvor og til Frelse. Derfor
+har det ogsaa nu langt mere Møie og Arbejde, Fare
+ng Anfegtelse, dertil liden Løn og Tak i Verden; men
+
+hriftus vil selv være vor Løn, saafremt vi arbejde med
+Trofkab Dertil hjælpe os al Naades Fader! Ham være
+Lov og Tak i Evighed ved Christus, vor Herre! Amen.
+ 
+
+ 
+
+ 
+
+59
+
+ 
+
+1.
+
+Hr ti YUrL ..
+saaledes som en Husfader enfoldigt skal foreholde
+sit dTyende dem.
+
+Det første Bud.
+Du skal ikke have andre Guder.
+Hvad er det? Svar:
+
+Vi skulle over alle Ting frygte og elske Gud og
+forlade os paa ham-
+
+Det andet Bud.
+Du skal ikke tage din Guds Navn forfængelig1).
+Hvad er det? Svar: .
+Vi skulle frygte og elske Gud, saa vi ikke ved hans
+
+Navn bande, sværge, øve Trolddom; lyve eller bedrage,
+men i al »Nød paakalde det, bede, love og takke-
+
+Detftredje Bud.
+Du skal helligholde Hviledagen2).
+Hvad er det? Svar:
+Vi skulle frygte og elske Gud, saa vi ikke foragte
+Prædikenen og hans Ord, men holde det helligt, gjerne
+høre og lære det. » s
+
+Det fjerde Bud.
+Du skal hædre din Fader og din Moder-By
+Hvad er det? Svar: »
+Vi skulle frygte og elske Gud, saa vi ikke foragte
+eller fortorne vore Forældre og Herrer, men holde dem
+i Ære tjene, adlyde, elske og agte dem.
+
+l) Den latinske Text tilføjer: ,,thi Herren vil ikke holde den uskyl-
+dig, som tager Hans Navn forfængeli ,«· « .
+
+2) Den latinge Text: »Kom ihu, at du Felligholder·Hviledagen·«
+
+s) Den latin e Text tilfojer: ,,forat det maa gaa dig vel, og du
+
+" maa længe leve paa Jorden.«
+ 
+
+60
+
+Det femte Bud.
+
+Du skal ikke slaa ihjel.
+
+Hvad er det? Svar-
+· Vi skulle frygte og elske Gud, saa vi ikke gjøre vor
+Næste nogen Skade eller noget Ondt paa hans Legeme,
+men hjælpe og staa ham bi i al slegemlig Nod.
+
+Det sjette.«Bud.
+Du skal ikke bedrive Hor.
+Hvad er det? Svar:
+Vi skulle frygte og elske Gud, saa vi føre et kyst
+og tugti t Levnet i Ord og Gjerninger og elske og ære,
+Enhver Lsin Ægtefælle.
+
+Det fyvende Bud-«
+Du skal ikke stjæle.
+Hvad er det? Svar:
+Vi ulle frygte og elske Gud, saa vi ikke tage vor
+Næstes enge eller Gods, ej heller tilvende os dem ved
+
+falsk Vare eller Handel, men hjælpe ham at bevare sit
+Gods og fremme sin Næring
+
+Det ottende Bud.
+Du skar ikke ch falsk Vidnesbyrd mod din seneste
+Hvad er det? Svar:
+Vi skulle frygte og elske Gud, saa vi ikke falskelig
+belyve, forraade, bagtale eller bery te vor Næste, men
+
+undskylde m og tale Godt om am og udlægge Alt
+til det Ved te.
+
+Det niende Bud.
+Du skal ikke begjære din Næstes Hussz
+Hvad er det? Svar:
+
+Vi skulle frygte og elske Gud, saa vi ikke med List
+tra te efter vor Næstes Arv eller Hus eller med noget
+S» ti af Ret kilvende os det o. s. v., men være ham til
+Hjælp og Tjeneste, forat han maa beholde det.
+
+ 
+ 
+
+61
+
+Det tiende Bud.
+Du skal ikke begjære din Næstes Hustru, Tjener-, Pige, Fæ eller
+. hvad hans er. »
+Hvad er det? Svar:
+
+Vi skulle frygte og elske Gud, saa vi ikke fravende,
+afnvde eller fralokke vor Næste hans Hustru, Tyende
+eller Foe, men holde dem til at blive shos ham] og gjøre,
+hvad de ere skyldige. —
+
+Hvad siger nu Gud om alle disse Bud? Svar:
+
+Han siger saa: »Jeg, Herren din Gud, er en nid-
+kjær Gud, som hvad dem angaae, der hade mig, hjem-
+soger Fædrenes Synd paa Børnene indtil tredje og
+fjerde Led; men dem, der elske mig og vlde mine Bud,
+dem gjør jeg vel imod i tusinde Led-« [ Mos. 20, 5f.]
+
+Hvad er det? var:
+
+Gud truer med at straffe alle dem, der overtræde
+disse Bud; derfor skulle vi frygte for hans Vrede og
+ikke handle mod disse Vuds Men han forjetter alle dem,
+der holde disse Bud, Naade og alt Godt; derfor skulle
+vi ogsaa elske ham og forlade os paa ham og gjerne
+gjøre efter hans Bud.
+
+11.
+
+Troen
+saaledes som en Hnsfader paa det Enfoldigste sIal
+foreholde sit Tyende den.
+Den første Artikel.
+Om Skabelsen.
+Jeg tror paa Gud Fader-, Min-stige, Himmelens og Jordens
+Slader. .
+Hvad er det? Svar:
+Jeg tror, at Gud har-skabt mig tilligemed alle
+Skabninger, har givet mig og fremdeles opholder Le-
+geme og Sjæl, Øjne, Øren og alle Lemmer, Fornuft og
+ 
+
+ 
+
+62
+
+alle Sandser, dertilmed Klæder og Sko, Mad og Drikke,
+Hus og Hjem, Hustru og Børn, Mark, Fæ og alt Godt,
+at han rigelig og daglig forsorger mig med al Nodtorft
+og Næring for dette Legeme og Liv, beskjermer mig mod
+al Fare og vogter og bevarer mig for alt Ondt, og
+dette altsammen af idel faderlig, guddommelig Godhed
+og Barmhjertighed, uden nogensomhelst min Fortjeneste
+eller Værdighed; og for alt dette er jeg skyldig at takke
+og prise ham og derfor at tjene ham og være ham ly-
+
+dig. Det er visselig sandt.
+
+Den an d en Artikel.
+Om Gjenlosningem
+
+Og paa Jesus Christus, hans eenbaariie Smi, vor erke,
+som er undfaugen af den Hellig-Aand, født af Jomfru aria,
+pint under Poiitius Pilatns, korsfwstet, dod og begraven, ned-
+for til Helvede, opstod igjen tredje Dag fra de Døde, opfor til
+
+immels sidder hos Guds, den almægtige Faders, hojre Haand,
+vorfra han skal komme for at dømme Levende og Døde
+
+Hvad er det? Svar:
+
+Jeg .tror,» ·at Jesus Christus, sand Gud, født af
+Faderen i Evighed, og tillige sandt Menneske, født af
+omfru Maria, er min Herre, som har gjenlost mig
+fortabte og fordømte Menneske, erhvervet og vundet mig
+fra alle Synder, fra Døden og fra Djævelens Magt,
+ikke med Guld eller Sølv, men med sit hellige, dyrebare
+Blod og med sin uskyldige Lidelse og Død, forat jeg
+skal være hans· Egen og i hans Rige leve under ham
+og tjene ham i evig Retfærdighed Uskyldighed og Sa-
+lighed, ligesom han er opstanden-fra Døden, lever og
+regjerer i Evighed. Det er visselig sandt. «
+
+Den trcdjc Aktikc1.
+
+Om Helliggjsrelseii.
+
+· - , e e i ri eli Kirke,
+de HJelel geyozakitilfauujitkn sjeiildtsriklegndsforkadklslilyg chhodfeth gOpstan-
+delse og et evigt Liv. Ameii.
+
+Hvad er.det? Svar;
+Jeg tror, at jeg ikke af egen Fornuft eller Kraft
+kan tro paa Jesus Christus, min Herre, eller komme til -
+ 
+
+ 
+
+63
+
+ham, men den Hellig-Aand har kaldet mig ved Evan-
+gelietz oplyst mig med sine Gaver, helliggjort og opholdt
+mig i den rette Tro, ligesom han kalder, forsamler, op-
+lyser, helliggjør den hele Christenhed paa Jorden og
+opholder den hos Jesus Christus i den rette, ene Tro-
+i hvilken Christenhed han hver Dag, rigelig forlader mig »
+og alle Troende al Synd og paa en yderste Dag vil
+opvække mig og alle Døde og give mig tilligemed alle
+Troende i Christus et evigt Liv. Det er visselig sandt.
+
+111.
+
+Mariervon
+
+saaledes som en Husfader paa det Enfoldigste
+skal foreholde sit Tyende det.
+Fader vor, du, som er i Himmelen!
+Hvad er det? Svar:
+
+Gud vil hermed lokke os, at vi skulle tro, at han
+er vor rette Fader og vi hans rette Børn, forat vi trø-
+ftig og med fuld Tillid skulle bede ham, ligesom de
+kjære Børn sin kjære Fader-
+
+Den første Bøn.
+Helliget vorde dit Navn!
+Hvad er det? Svar:
+
+Guds Navn er vistnok i sig selv,helligt, men vi «
+bede i denne Bøn, at det ogsaa maa blive helliget hos os.
+
+Hvorledes sker det? Svar: .
+
+Naar Guds Ord læres purt ·og rent, og vi ogsaa
+leve hellig derefter som Guds Børn; dertil hjælp os,
+kjære Fader i Himmelen! Men hvo der lærer og lever
+anderledes-, end Guds Ord lærer, han vanhelli er Guds
+Navn iblandt os; derfra bevar os, himmelske Fader!
+ 
+
+64
+
+Den anden Bon.
+Tilkotmne dit Rige!
+Hvad er det? Svar:
+
+Guds Rige kommer vel uden vor Bøn af sig selv,
+men vi bede i denne Bon, at det ogsaa maa komme til os.
+
+Hvorledes sker det? Svar:
+
+Naar den himmelske Fader giver os sin salig-Aand
+saa vi ved hans Naade unne tro hans he ige Ord og
+leve gudelig her i Tiden og hisset i Evighed.
+
+Den tredje Bøn-
+Ske din Bilje, som i Himmelen, faa og paa Jorden!
+Hvad er det? Svar:
+
+Guds gode, naadige Vilje sker vel uden vor Bon,
+men vi bede i denne Bon, at den ogsaa maa fke hos os.·
+
+Hvorledes sker det? Svar:
+Naar Gud bukker al ond Vilje o forhindrer alle
+
+.onde Raad, som i e ville lade os helige Guds Navn
+
+og lade hans Rige komme, saaledes som det er Djæve-
+lens, Verdens og vort Kjods Vilje, men styrker og
+opholder os fast i sit Ord gg sin Tro indtil vor Ende.
+Det er hans naadige, gode ilje·
+
+Den fjerde Bon.
+Giv os idag vort daglige Brød!
+Hvad er det? Svar:
+Gud giver nok dagligt Brød ogsaa uden vor Bon,
+ogsaa alle onde Mennesker-, men vi bede i denne Bon, «
+
+at han vil lade os paaskjonm og med Taksigelse modtage
+vort daglige Brod.
+
+Hvad forstaaes da ved dagligt Brod? Svar:
+
+Alt, hvad der hører til Legemets Næring og Nod-
+torft, faasom Mad, Drikke,-.K«læder, Sko, Hus, Gaard,
+Mark, Fee, Penge, Gods, en from Ægtefælle, fromme
+Børn, fromt Thende, fromme og trofaste Overherrer,
+ 
+
+god Styrelse, godt Vejr,- Fred, Sundhed, Tugt, Ære,
+
+' gode Venner, trofaste Naboer og deslige Ting.
+
+Den femte Bon.
+Og forlad os vor Skyld,'fom vi forlade vore Skyldnere!
+Hvad er det? Svar:
+
+Vi bede i denne Bon, at den himmelske Fader ikke
+vil se hen til vor Synd og ikke for dens Skyld negte os
+denne Bøn," thi vi ere ikke værd Noget af det, vi bede
+om, have heller ikke fortjent det, men at han vil tilgive
+os det altsammen af Naade, thi vi synde daglig meget
+og fortjene idel Straf; saa skulle vi visselig ogsaa igjen
+hjertelig tilgive og gjerne gjøre dem vel, som forsynde
+sig imod os.
+
+Den sjette Bon.
+Og led os ikke udi Fristelse!
+Hvad er det? Svar:
+
+Gud frister vel Ingen, men vi bede i denne Bon,
+at Gud vil bevare og opholde os, forat ikke Djævelen,
+Verden og vort eget Kde skal bedrage os eller forsvre
+os til Vantro, Fortvivlelse og anden stor Skjændsel og
+Last, og at vi, om vi dermed skulde blive anfegtede, dog
+tilsidst maa overvinde og beholde Sejer. «
+
+Den syvende Bøn-
+Men freks os fra det Onde!
+Hvad er det? Svar:
+
+Vi bede i denne Bøn som i en Sum, at den him-
+melfke Fader vil frelse os fra alleslags Ondt, paa Le eme
+og Sjæl, Gods og Ære, og tilsidst, naar vor ime
+kommer, forunde os en salig Ende og i Naade Jhente os
+fra denne Jammerdal til sig i Himmelen.
+
+Amm.
+Hvad« er det? Svar:
+
+At jg skal være vis paa, at saadanne Bønner ere
+den himmelske Fader velbehagelige og bonhortez thi han
+
+ 
+ 
+
+66
+
+har selv befalet os at bede saaledes og forjættet, at han
+vil bonhore os. Amen, Amen, d. e. Ja, Ja, det skal
+ske saaledes-
+
+ 
+
+1V
+
+Ben hellige Vaab- Sabrameut
+
+saaledes som en Husfadck cufoldig skal fcjkholdc
+sit Tyende det.
+
+For det Første
+Hvad er Daaben? Svar:
+
+Daaben er ikke simpelt Vand alene, men den er
+Vandet, indbefattet i Guds Befaling og forenet med
+Guds Ord.
+
+Hvilket er da dette Guds Ord? Svar:
+
+Der, hvor den Herre Christus siger hos Matthæus
+i det sidste Kapitel: »Gaar hen og lærer alle Folk og
+dober dem i Navnet Faderens og Sønnens og den
+Hellig-Aands« [Matth. 28, l9].
+
+For det Andet.
+
+Hvad giver eller nytter Daaben? Svar:
+
+Den virker Syndernes Forladelse, srelser fra Døden
+og Djævelen og giver alle dem den evige Salighed,
+der tro det, saaledes som Guds Ord og Forjættelse lyder.
+
+Hvilket er da dette Guds Ord og Forjættelse? Svar:
+
+Der, hvor vor Herre Christus siger hos Markus i
+det sidste Kapitel: »Hvo som tror og bliver døbt, skal
+blive salig; men hvo om ikke tror, skal blive sordomt«—
+[Mark. 16, 161.. .
+
+For det Tredje.
+
+Hvorledes kan Vand udrette saadanne store Ting? Svar:
+
+Vand udretter det vistnok ikke, men Guds Ord,
+som er med og hos Vandet, og Troen, som forlader sig
+
+ 
+ 
+
+67
+
+paa dette Guds Ord i Vandet. Thi uden Guds Ord
+er Vandet simpelt Vand og ingen Daab; men med Guds
+Ord er det en Daab, d. e. et naaderigt Livsens Vand
+og et Gjenfødelsens Bad i den Hellig-Aand, om
+St. Paulus siger til Titus i det tredje Kap. [V. .5 .]:
+»Ved Gjenfødelsens Bad og Fornyelsen ved den He ig-
+Aand, hvilken han har rigelig udost over os ved Jesus
+Christus, vor Herre, sorat vi, retfærdiggjorte ved hans
+Naade, skulle efter Haabet vorde Arvinger til det evige
+Liv. Dette er en trovcerdig Tale.«
+
+For det Fjerde.
+Hvad betyder da saadan Doben med Vand? Svar:
+
+, Det betyder, at den gamle Adam i os skal druknes
+ved daglig Anger og Bod og dø med alle Synder og
+onde Lyster, og derimod et nyt Menneske daglig frem-
+komme og opstaa, som skal leve for Gud i Retfærdighed
+og Renhed evindelig.
+
+Hvor staar det skrevet? -Svar:
+
+St. Paulus siger til Romerne i det sjette Kap.
+[V. 4]: »Vi ere begravne med Christus ved Daaben til
+Døden, forat, ligesom Christus er oprejst fra de Døde
+ved Faderens Herlighed, saa skulle og vi vandre i et
+nyt Levnet-«
+
+v.
+Hvorledes man skal Imse tie Gnkoltljge
+ut skqistr
+
+Skriftemaalet indbefatter i sig to Stykker, det ene,
+at man bekjender Synden, det andet, at man modtager
+Aflosningen eller Syndsforladelsen af Skriftefaderen,
+som af Gud selv, og endelig ikke tvivler derom, men
+tror fast, at Synderne derved ere forladte for Gud i
+Himmelen. - .
+
+ 
+ 
+
+« 68
+
+ 
+
+Hvilke Synder skal man da skriste?
+
+For Gud skal man bekjende sig skyldig i alle Syn-
+der, ogsaa i dem, vi ikke kjende, ligesom vi gjørei
+Fadervor. Men for Skriftefaderen skulle vi alene bekjende
+de Synder, som vi vide og føle i Hjertet.
+
+Hvilke ere. de?
+
+Se her hen til- din Stand efter de ti Bud, om du -
+
+er Fader, Moder, Søn, Datter, Husbond, Husmoder,
+Tjener, om du har været ulydig, utro, doven, om du
+har handlet ilde mod Nogen i Ord eller Gjerning, om
+du har stjaalet, været forsømmelig, skjødesløs, gjort Skade.
+
+Kjære, fremsæt mig en kort Maade at skrifte paa! Svar:
+
+Saaledes skal du sige til din Skriftefader: »Værdige,
+kjære Herre! Jeg beder eder, at I vil høre mit Skrifte-
+maal og tilsige mig Syndernes Forladelse for Guds
+Skyld.«
+
+Sig frem! -
+
+»Jeg, arme Synder, bekjender mig for Gud skyldig
+i alle Synder; isærdeleshed bekjender jeg for eder, at
+jeg er ·en Tjener, Tjenestepige o. s. v., men jeg tjener
+desværre min Husk-ond med Utroskab, thi ved den og
+den Lejlighed har jeg ikke gjort, hvad de befalede mig;
+jeg har fortgrnet dem og bragt dem til at bande, har
+været forsommelig og ladet Skade ske, har ogsaa været
+uforstammet i Ord og Gjerning, har trættet med mine
+Jævnlige, knurret og bandet «mod min Husmoder Alt
+dette gjør mig ondt, og jeg beder om Naade; jeg vil
+bedre mig.«
+
+En usbond eller Husmoder sige saaledes: »Jsær-
+deleshed ekjender jeg for eder, at jeg ikke med Troskab
+gaCr ledet mit Barn, mit Tyende, min Hustru til Guds
+
+re. Jeg har bandet, givet slet Exempel med utugtige
+Ord og Gjerninger, gjort min Nabo Skade og talt ilde
+om ham, solgt for dyrt, givet falske og ikke fulde Varer-O
+——— og hvad an nu forøvrigt kan have gjort mod Guds
+Bud og sin tand.
+« Men om Nogen ikke finder sig befværet med saa-
+danne eller stgrre Synder, da skal han ikke være ængstelig
+derfor eller videre søge eller opdigte Synder og saaledes
+ 
+
+ 
+
+ 
+
+69
+
+gjøre Skriftemaalet til en Pine; men nævn en eller to,
+som du ved, saaledes: »Jscerdeleshed bekjender jeg, at
+jeg engang har bandet, engang talt usømmeligt, engang
+forsømt det og det« o. s. v. ·— og lad det saa dermed
+være nok! »
+Men ved du slet ingen (hvad dog ikke vel er mu-
+ligt), saa nævn heller ingen isærdeleshed, men modtag
+Forladelsen paa det almindelige Skriftemaal, som du sor
+Guds Ansigt aslægger for Skriftefaderen! »
+Derpaa skal Skriftefaderen sige:
+»Gud være dig naadig og styrke din Tro! Amen.«
+
+Fremdeles: s
+
+»Tror du ogsaa, at min Forladelse er Guds For-
+
+ladelse ?«
+Svar:
+»Ja, Herrel«
+, Derpaa sige han: f
+
+»Di ske, som du tror! Og jeg, efter vor Herres
+Jesu Christi Befaling, forlader jeg dig dine Synder i
+Navnet aderens og Sønnens og den Hellig-Aands.
+Amen. ak hen i Fred 1«
+
+Men de, som ere meget besværede i Samvittigheden
+eller ere bedrøvede og anfegtede, dem vil en Skriftefader
+vel vide med slerelSprog af Guds Ord at trøste og
+lokke til Troen. Dette skal kun være en almindelig
+Maade at skriste paa sor de Ensoldige.
+
+v1.
+
+. Blterens Zakmmrnte
+saaledes som en Hussader enfoldig skal forholde
+sit Tvende det.
+Hvad er Alterens Sakrament? Svar:
+
+—« Det er vor Herres Jesu Christi sande Legeme og
+Blod under Brødet og Vinen, as Christus selv indstiftet,
+sorat vi Christne skulle æde og drikke det.
+6
+70
+
+Hvor staar det skrevet? Svar:
+
+Saaledes skrive de hellige Evangelister, Matthaeus
+[26, 26 ff.], Markus [14, 22 ff.], Lukas [22, 19 f.] og
+St. Paulus [1 Kor. 11, 23 ff.]: »Vor Herre Jesus
+Christus, i den Nat, da han blev forraadt, tog han
+Brødet, takkede og brød det og gav sine Diseiple et og
+sagde: Tager hen,· æder! Dette er«mit Legeme, som-
+gives for eder. Dette gjorer til min Jhukommelse!
+
+igesaa tog han og Kalken efter Aftensmaaltidet, tak-
+kede og gav dem den og sagde: Tager hen og drikker
+alle deraf! Denne Kalk er det nye Testament i mit
+Blod, som udgydes for eder- til Syndernes Forladelse-
+Dette gjører, saa ofte som J det drikke, til min Jhn-
+— kommelse !« (
+
+Hvad nytter da saadan Æden og Drikken? Svar:
+
+Det vise os disse Ord: »som for eder gives og
+udgydes til Syndernes Forladelse«, nemlig, at deri
+Sakramentet ved disse Ord gives os Syndernes For-
+ladelse, Liv og Salighed; thi hvorSyndernes For-
+ladelse er, der er ogsaa Liv og Salighed-
+
+Hvorledes kan legemlig Æden og Drikken udrette saa-
+danne store Ting? Svar:
+
+. At nede og drikke udretter det vistnok ikke, men de
+Ord, som der staa: »som for eder gives og udgydes
+til Syndernes Forladelse«, hvilke Ord tilligemed den
+legemlige Æden og Drikken er Hovedstykket i Sakra-
+mentet, og hvo der tror disse Ord, han har, hvad de
+sige, og som de lyde, nemlig Shndernes Forladelse
+
+Hvo annammer da saadant Sakrament værdigen? Svar:
+
+Faste og legemlig Beredelse er vel en smuk ud-
+vortes Tugt, men den er ret værdig og vel skikket, som
+har Troen paa disse Ord: »som for eder gives og ud-
+gydes til Shndernes Forladelse.« Men hvo der ikke
+tror disse Ord eller tvivler, han er uværdig og uskikketz
+thi det Ord: »for eder« kræver idel troende Hjerter.
+ 
+
+71
+
+ 
+
+Hvorledes en Hussader skal lære sit Tvende at bede om
+Velsignelse Morgen og Aften.
+
+Morgenbonnen
+
+Om Morgenen, naar du staar op af din Seng, skal
+du betegne dig med det hellige Korses Tegln og sige:
+
+»Hjælve Gud Fader, Søn og Hellig- and !«
+
+Derpaa, knælende eller staaende, Troen os Fader-
+vorz vil du, saa kan du dertil føie denne li e Bon:
+»Jeg takker dig, min himmelske Fader, ved Jesus Chri-
+stus-, din kjære Søn, at du i denne Nat har bevaret
+mig for al Skade og Fare, og beder dig, at du ogsaa
+denne Dag vil bevare mig for Synder og alt Ondt, saa
+al min Gjerning og mit ganske Liv maa tækkes dig; thi
+jeg befaler mig, mit Legeme og min Sjæl og Alt i dine
+Hænder Din hellige Engel være med mig, saa den
+onde Fjende ingen Magt saar over mig! Amen.« ·
+
+Og gaa saa med Glæde til din Gjerning og syng-
+om du vil, en Psalme, saasom de ti Bud, eller hvad
+din Andagt giver dig. ’
+
+Aftenbonnen«
+
+Om Aftenen, naar du gaar tilsengs-, skal du bete ne
+dig med det hellige Korses Tegn og sige: »Hjaelpe ud
+Fader, Søn og Hellig-Aand!«
+
+Derpaa, knælende eller staaende, Troen og Fader-
+vorz vil du, saa kan du dertil foje denne lille Bou:
+»Jeg takker dig, min himmelske Fader, ved Jesus Chri-
+stus, din kjære Som at du denne Dag naadig har be-
+varet mig, og jeg beder dig, at du vil forlade mig alle
+mine Synder, hvormed jegshar handlet ilde, og naadig
+bevare mig i denne Nat; thi jeg befaler mig, mit Le-
+zeme og min Sjæl og Alt i dine Hænder Din hellige
+
+ngel være med.mig, ·saa den onde Fiende ingen Magt
+faar over mig! Amen.«
+
+Og saa straks og glad til at sove!
+ 
+
+72
+
+Hvorledes en Husfader skal lære sit Tyende at bede
+,,Bene(1jaite« og ,,(1’kkatias«1).
+
+Børnene og Tyendet skulle med foldede Hænder og
+ærbart træde hen for Bordet og sige: »Alles Øer
+vogte paa dig, Herre, og du giver dem deres Spise i-
+sin Tid; du oplader din milde Haand og mætter alt
+det, som lever, med Velbehag.«
+
+Forklarende Bemærkning
+
+»Velbehag« betyder, at alle levende Skabninger faa
+saa Meget at æde, at de ere glade og vel tilmode der-
+ved; thi Bekymringer og Gjerrighed forhindrer saadant
+Velbehag.
+
+Derefter Fadervor og denne følgende Bøn: »Herre
+Gud, himmelske Fader, velsigu os og disse dine Gaver-
+som vi modtage af din milde Godhed ved Jesus Chri-
+stus, vor Herre! Amen.«
+
+G1·atias.
+
+Ligesaa. skulle de ogsaa efter Maaltidet føre paa
+samme Maade, ærbart og med foldede Ham er sige:
+»Takker Herren, thi han er god, og hans Miskundhed
+varer evindelig; han, som giver alt Kjød Føde, som
+give Kvæget dets Foder og Ravnungerne, som raabe til
+ham; han har ikke Behag i Hestens Styrke, ej heller
+Velbehag i Nogens Ben; Herren har Behag i dem, som
+frygte ham, og som vente paa hans Miskundhed.« ,
+
+Derefter Fadervor og denne følgende Bøn: »Vi
+takke dig, Herre Gud Fader, ved Jesus Christus, vor
+Herre, for alle dine Velgjerninger, Du, som lever og
+regjerer i Evighed! Amen·«
+
+l) D. e. Bøn før og efter Maaltidet.
+
+ 
+ 
+
+Ry- -—-. f- —»»»—·
+
+ 
+
+73
+
+ 
+
+Hustavlen,
+
+indeholdende nogle Sprog for allehaande hellige Stænder, hvor-
+ved enhver af dem som ved sin egen Text bliver vaamindet om
+sit Embede og sin Tjeneste.
+
+For Biskoperne, Presterne og Prædikanterne.
+
+En Biskop bør det at være ustraffelig, een Kvindes
+Mand, aarvaagen, sindig, sømmeli , gjæstfri, skikket til
+at lære Andre-, ikke hengiven til in, ikke til at slaa,
+ikke til slet Vinding, men billig, ikke kivagtig, ikke pengek
+gjerrig, En, som vel forestaar sit eget Hus, som har
+lydige Børn med al Ærbarhed, ikke En, som nylig er
+bleven omvendt, En, som holder fast ved det sande Ord
+efter Undervisningen, forat han kan være dygtig til "
+baade at formane ved den sunde Lære og at overbevise
+dem, som sige imod. 1 Tim. 3 [2 fs.] Tit. 1. [6 fs].
+
+Hvad Tilhørerne ere sine Lærere skyldige.
+
+Herren har forordnet for dem, som forkynde Evan-
+geliet, at de skulle leve af Evangelier 1 Kor. 9 [14].
+Den, som undervises i Ordet, skal dele alt Godt med
+den, som underviser ham. Gal. 6 [6]. De Ældste,
+som ere gode Forstandere, skal man holde dobbelt Ære
+værd, især de, som arbejde i Ordet og i Lærdommenz
+thi Skriften siger: Du skal ikke binde Munden til paa
+en Okse, som tærsker, og Arbejderen er sin Løn værd-
+1 Tim. [17. 18]. Adlyder eders Vejledere og værer
+dem hørige, thi de vaage over eders Sjæle som de, der
+skulle gjøre Regnskab, forat de kunne gjøre det med
+Glæde og ikke sukkende, thi det er eder ikke gavnligt.·
+Hebr. 13 [17]1).. · «
+
+Om verdslig Øvrighed
+
+Hvert Menneske være de foresatte Øvrigheder under-
+derdanig, thi der er ikke Øvrighed uden af Gud, saa at
+den, som sætter sig op imod Øvrigheden, modstaar Guds
+Forordning, men de, som modstaa, skulle faa sin Dom;
+
+11) Dette Stykke findes kun i den latinske Text.
+ 
+
+74
+
+thi den bærer ikke Sværdet forgjæves thi den er Guds
+Tjener, en Hevner til Straf over den, som gjør det
+Onde. Rom. 13 sl ff.]. ..
+
+Hvad Undersaatterne ere Øvrighedenskyldige·
+
+Giver Kejseren det, som Kejserens er. Matth 22.
+[21]. Hvert Menneske være de foresatte Øvrigheder un-
+derdanig o. s. v. Derfor er det fornødent at være
+underdanig, ikke alene for Straffens’Skyld, men ogsaa
+for Samvittigheden-s; thi derfor betale I ogsaa Skatz
+thi de ere Guds Tjenere, som just tage vare paa dette.
+Giver derfor Alle, hvad I e·re dem skyldige, den Stat, som
+skyldes Skat, den Told, som skyldes Told, den Frygt,
+som skyldes Frygt, den Ære, som skyldes Ære Rom.
+13 sl. 5 ff.]· ·Jeg formaner først for alle Ting, at der
+gjøres ydmyge Begjæringer, Bønner, Forbsnner, Tak-
+sigelser for alle Mennesker, for Konger og alle dem, som
+ere i høj Værdighed, forat vi maa leve et roligt og
+stille Liv i al Gudfrygtighed og Ærbarhed. 1 Tim. 2
+[1 f.]. Paamind dem at være Fyrster og Øvrigheder
+underdanige o. s. v. Tit. 3 [1]-. Bærer al menneskelig
+Orden underdanige for Herrens Skyld, det være en
+Konge som den Ypperste eller Befalingsmænd som de,
+der sendes af ham. 1 Pet. 2 [13 f.]1).
+
+For Ægtemændene.
+
+J Mænd, lever med eders Hustruer som med den
+svagere Del med Forstand og viser dem Ære, da ogsaa
+de ere Medarvinger til Livets Naadegave, forat eders
+Bønner ikke skulle forhindres. .1 Pet. 3 s7]. Og værer
+ikke bitre mod dem. Kol. 3 [19].
+
+For Ægtekvinderne.
+
+Kvinderne være sine egne Mænd underdanige» som
+Herren, ligesom Sara var Abraham lydig og kaldte ham
+gem, og hendes Børn ere J blevne, dersom J gjøre
+Efodt oglikke frygte for nogen Rædsel 1 Pet. 3 sl. 6.
+
+5, .
+
+1) Dette Stykke findes kun i den latinske Text-
+
+ 
+ 
+
+tmNMU»k· —— —»
+
+75 ’
+
+For For æld«rene.
+
+J Fædre, opirrer ikke eders Børn, forat de ikke
+skulle tabe Modet, men opfoder dem i Herrens Tugt og
+Formaning Ef. 6 [4 Kol. 3, 21]. .
+
+For Børnene-
+
+J Børn, adlyder eders Forældre i Herren, thi dette ·
+er ret. Ær din Fader og Moder — hvilket er det
+første Bud med Forjættelse —, forat det maa gaa dig
+vel, og du maa længe leve paa Jorden. Ef. 6 [1 ff.].
+
+For T»jenerne, Pigerne, Daglø11nerne, Arbej-
+derne o. s. v.
+
+J Tjenere, adlyder eders Herrer efter Kjodet med
+Fryt og Bæven i eders Hjertes Enfoldighed, som
+Christus-, ikke med Øjentjenefte, som de, der ville tækkes
+Mennesker, men som Christi Tjenere, saa J gjøre Guds
+Vilje af Hjertet og med Velvillighed tjene Herren og
+ikke.Mennesker, da J vide, at hvad Godt Enhver gjor,
+det skal gjengjældes ham af Herren, hvadenten han er
+Tjener eller Fri. Ef. 6 [5 ff. Kol. 3, 22].
+
+For Husbonderne og Husmodrene
+
+J Herrer, gjører det Samme mod dem og lader
+Trudsel fare, da J vide, at ogsaa eders Herre eri
+Himlene, og der er ikke Persons Anseelse hos ham. Ef’
+6 [9 Kol. 4,«1].
+
+For Ungdommen i Almindelighed
+
+J Un e, værer de Ældste underdanige og smykker
+eder med dmyghed, thi- Gud staar de Hoffærdige imod-
+men de Ydmyge giver han Naade. Ydmyger eder der-
+for under Guds vældige Haand, for at han maa op-
+hoje eder i sin Tid. 1 Pet. 5 [5 f.]
+
+For Enkerne.
+
+Den, som er en ret Enke og forladt, har sat sit
+Haab til Gud og bliver ved i Bøn og Paakaldelse Nat
+29l5Dfa1gz men den vellystige er levende død. 1 Tim.
+
+ 
+ 
+
+ 
+
+ 
+
+76’
+For Menighedeti.
+
+Elsk din Næste som dig selv! J dette Ord ere alle
+Bud ·indbefattede· Rom.13 [9]. Og holder ved med
+Bøn for alle Mennesker 1 Tim. 2 [1].
+
+Naar Hver sit Gudsord lære vil,
+Da staar det godt i Huset til.
+Paa den norske Lutherstiftelses Forla« er ud ivet o at
+erholde i Landets Voglader: q g g
+
+Besser, Dr. F. W. John Willianis. Sydhavsoernes Mis-
+sionaer med Jllustrationer. 1 Kr., i Shirtingsbind, 1.50 og
+i Guldsnit 1.75. — »
+
+Brun, Sv., Sogneprest Sabbat og Søndag ().15.
+
+Culross, Dr. James. Hjemmet i Bethanien. Dets Glæder,
+dets Sorger og dets himmelske Gjæst 50 Øre, i Shirtings——
+
+« bind 1 Kr. 35 Øre, med Guldsnit l Kr. 60 Ore
+
+Den trofaste Forjætter. Betragtning til hver Dag i en Maaned-
+indb. 30 Ore, i Pragtbind 65 og 90 Orc.
+
+Det Jsraelitiske Tabernakel med Forklaringer og tyve Tegninger.
+80 Orc, indb. i Papbind 45 Ore
+
+En Lommebibels Hændelser. 2det Oplag· 2.40, i Shirtingsbind
+3.40, med Guldsnit 4.00. —
+
+Ellens Blomster-. En Fortælling for Børn med mange Jlluftra-
+tioner· J Papbind 1.30, i Shirtingsbind 1.80.
+
+Fiskergutten fra Øen Man. Med Jllustrationer· 1.60, i Shir-
+tingsbind 2.40, i Guldsnit 3.20.
+
+Fries, N-, Pastor. G yldne Traade. En Fortælling 30
+Øre, indb. i Papbind 45 Ore Fra Landsbyen og Skoven.
+Tre Fortællingen 50 Øre, i Shirtingsbind 1 Kr. 20 Øre.
+
+thn, A. F. Det hellige Fadervor, indb. 75 Øre, iShirtingsbind
+1 Kr. 20 Orc.
+
+Jactternes Over-vinder eller den Kamp, alle maa kjæmpe Alle-
+gorist Fortælling med 40 Jllustrationer. J Papbind l.75, i
+Shirtingsbind 2.40.
+
+Kahnis, Dr. Karl Fr. Ang. Kirkens Gang fremstilleti
+Livsbilleder, indb. 6 Kr., i Guldsnit 6 Kr. 50 Ore
+Klaveness, Th. Ægteskabet og Huslivet Et Ord til unge
+Ægtefong. 35 Dre, indb. 0.50 og 0.75 i Pragtbind med Guld-
+
+.snit1 «r·
+
+Kuutzen, O. Kristelige Fortællinger til Luthers Katekisntus. J
+Papbind 30 Bre.
+
+Kom il)u, at du helliger Hviledageti. Tre Fortællingen 15 Ore
+
+Laache, N. J Husandagtsbog, Bibelstykker med Betragt-
+ninger til hver Dag i Aaret. Indb. i Velskb. 5 Kr. 20 Øre,
+i Shagrinsvirlskh 6 Kr. 50 Øre, i Pragtbind med Guldsnit
+7 Ki. 50 Ore "
+
+D1··. Martin Luther, hans s
+hans 400aarige Fodsels« ,
+af Pastor J G. Blom.
+tinggbind 1 Kr. 50 Or
+
+75 Ore .
+-)epoibiblioiel(ei
+
+Kataloger bliver paa For
+
+7690 89 556
+
+ 
+h

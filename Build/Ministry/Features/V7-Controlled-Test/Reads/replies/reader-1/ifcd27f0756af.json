@@ -1,0 +1,121 @@
+{
+ "item_id": "ifcd27f0756af",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Gregory quotation matches its modern rendering and the anf06 text at lines 3017-3021, but 'and some did' softens the record's 'many gave way'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Gregory's panegyric, in which a law student at Caesarea is won to philosophy, and the lapsed controversy over those who denied under persecution are both made into evidence that there was room for doubters, which changes what each source is about."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Our teachers built the whole method on questions' and 'Struggle was not failure. It was where the work happened' are given as teaching, though no cited source establishes them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Yes' at once and stays on the visitor's question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One gifted pupil's experience and the school tradition's knowing-impulse (attested for the school only) are made the whole community's way, though the answer does not flatten everything."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm, direct and personal, with images such as the floor and ceiling and the open door."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The unqualified 'Yes' leaves out what the sources show cutting the other way: candidates tested and the dissolute shut out (Contra Celsum III.51), the strict party on the lapsed, and the open authorship of the Address."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from inside the community's teaching, baptismal and repentance practices."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The paragraph on the lapsed is a sideways move from doubt to apostasy under persecution, which makes the answer longer and less direct than needed."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Pistis and metanoia are glossed in place, and the sentences are plain."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teachers built the whole method on questions.",
+   "source_words": "To believe was only the beginning. The soul was made to know God and to go on being drawn deeper. ... This is attested for the school tradition. Its presence in the broader community is a reconstruction, stated as such.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.force.knowing-impulse description. The record speaks of knowledge beyond belief within the school tradition. Nothing cited says the method was 'built on questions'."
+  },
+  {
+   "answer_words": "One of our students, Gregory, said that while he studied under a teacher, love was kindled in him",
+   "source_words": "not_for: one student's experience generalized as how every pupil came to faith; evidence for the school at Alexandria, when Gregory studied under Origen at Caesarea; a plain factual report, when the Address is epideictic praise",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.quote.gregory-spark use_note. The Address (anf06 lines 2912-3083) tells of a law student about to leave for Berytus who was won to philosophy by Origen's arguments and friendship at Caesarea. It is not about a believer struggling to believe, and 'one of our students' places him in the Alexandrian community without saying Caesarea."
+  },
+  {
+   "answer_words": "You brought your questions to a teacher. You did not carry them alone. And you stayed near - listening, asking, testing what you heard - inside a community that prayed.",
+   "source_words": "having previously, so far as possible, tested the souls of those who wish to become their hearers ... certain persons appointed to make inquiries regarding the lives and behaviour of those who join them, in order that they may prevent those who commit acts of infamy from coming into their public assembly",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51 (anf04 lines 44833-44868), cited for alx.term.katechesis. In the source it is the community that tests the candidates, by their lives and conduct. The answer turns it around into candidates testing what they heard, and passes over the exclusion."
+  },
+  {
+   "answer_words": "When people gave way under persecution - and some did - we brought them back through repentance, even at cost.",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods. When peace came, the community fought bitterly over them. The strict party demanded they stay out.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure text and positions ('restoration of the fallen prevailed over rigorism - with real struggle'). The answer shrinks 'many' to 'some' and leaves out the bitter fight and the rigorist party. Contra Celsum III.51 also says the lapsed were received only 'after a greater interval' and were never placed 'in any office or post of rank'."
+  },
+  {
+   "answer_words": "We did not pretend failure away, and we did not make the failed unforgivable.",
+   "source_words": "Where the restoring side won, we refused the two easy exits",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure text, and its not_for ('a claim that the church always chose well'). The qualifier is dropped, so a contested outcome reads as the stance of the whole community."
+  },
+  {
+   "answer_words": "That honesty about our own struggle left room for yours.",
+   "source_words": "The lapsed: those who gave way under persecution. The church struggled over whether and how they could return.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon alx.term.lapsi; alx.dw.church-failure. The lapsed controversy concerned people who denied the faith under persecution, not people who struggled to believe. Treating the two as the same supports the 'Yes' with evidence that does not bear on it."
+  },
+  {
+   "answer_words": "Struggle was not failure. It was where the work happened.",
+   "source_words": "To believe was only the beginning. The soul was made to know God and to go on being drawn deeper.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.force.knowing-impulse description. No cited source frames doubt or struggle as the place where formation happened."
+  },
+  {
+   "answer_words": "One of our students, Gregory, said that while he studied under a teacher",
+   "source_words": "Nautin disputed its authorship and date.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.gregory-spark reading_card.open and use_note not_for ('the Address's authorship and dating as settled'). The answer states the authorship without that caveat."
+  },
+  {
+   "answer_words": "One of our students, Gregory, said that while he studied under a teacher",
+   "source_words": "open: Nautin disputed its authorship and date. This formation weakened after Origen's rupture.",
+   "type": "other: reading-note check, a confusing or unsupported claim in the project-authored card",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.quote.gregory-spark reading_card.open, sourced to alx.gravity.learning-formation, which is not provided. Gregory's own study under Origen at Caesarea (c. 238) came after the Alexandrian rupture (c. 231), so 'This formation weakened after Origen's rupture' sits uneasily beside this quotation and cannot be checked against the passage given."
+  }
+ ]
+}

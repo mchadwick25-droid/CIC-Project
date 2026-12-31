@@ -1,0 +1,54 @@
+{
+ "item_id": "re7e1e662538c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Monica quotation is a faithful modern rendering of Confessions IX.xi.27 and the Enchiridion 110 claim matches, but the quotation is given as a direct quote though it does not match the vendored NPNF wording verbatim, and the reply never marks it as a rendering."},
+  "contextual_integrity": {"score": 2, "reason": "Monica's request is used as it works in Confessions IX.xi.27, a deathbed turning away from her long-planned burial beside her husband, and Enchiridion 110 is used for offerings and alms for the dead."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling Monica's request 'the nearest we come' to a woman's own words claims more than the pack shows, and the reply gives Augustine's report in her voice while the record warns against treating these as her exact words."},
+  "answers_the_question": {"score": 1, "reason": "It answers the 'in their own words' part with one example and an honest limit, but says almost nothing about what life was like for women among them."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Augustine's report as his and marks the record as episcopal and urban, without letting one voice stand for all women."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking plainly, with the concrete image of the body laid anywhere and remembrance at the altar."},
+  "honest_uncertainty": {"score": 1, "reason": "The limits are stated plainly, but the claim that Monica's request is the nearest the record comes is more certain than the pack can bear."},
+  "world_embodiment": {"score": 2, "reason": "Datus speaks as 'we' from inside the world, about its own practice of remembering the dead at the altar."},
+  "conversational_quality": {"score": 1, "reason": "It is well sized and direct, but too short for a broad question, since most of it explains what cannot be said."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and the few names (Monica, Augustine) are introduced in context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Datus speaks only of his own world's texts and practice, with no later knowledge or present-day framing."},
+  "depth_score": {"score": 1, "reason": "It gives one real text and the altar practice behind it, but little of what the tradition said or did about women's lives (widows, virgins, married women, mothers)."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The nearest we come is one woman's request, kept by her son.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The pack holds no source showing this is the only or nearest record of a woman's words; the Confessions report much more of Monica's speech elsewhere in Book IX (e.g. 'What do I here any longer?' at lines 14192-14195 itself), so 'the nearest we come' over-claims."
+  },
+  {
+   "answer_words": "“Lay this body anywhere. Do not let the care of it trouble you at all. I ask only this: that you remember me at the Lord’s altar, wherever you are.”",
+   "source_words": "“Lay this body anywhere, let not the care for it trouble you at all. This only I ask, that you will remember me at the Lord’s altar, wherever you be.”",
+   "type": "other: a modern rendering given in quotation marks as if verbatim",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf101_augustine-confessions-letters.xml lines 14192-14195; the meaning is kept but the wording is the record's modern_rendering, not the source text."
+  },
+  {
+   "answer_words": "She asked Augustine and his brother for one thing, and Augustine set it down",
+   "source_words": "And when she had given forth this opinion in such words as she could",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Confessions IX.xi.27 (lines 14192-14195) and the quote record's not_for, 'a claim that these are her exact words'; the reply offers this as an answer to 'in their own words' without saying it is Augustine's later report of what she said."
+  },
+  {
+   "answer_words": "the women of the countryside, who spoke another tongue",
+   "source_words": "the language many ordinary people spoke there, which was not the one we were taught in",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.limit.rural-punic-berber-life says 'many' country people spoke another language; the reply says this of all countryside women."
+  }
+ ]
+}

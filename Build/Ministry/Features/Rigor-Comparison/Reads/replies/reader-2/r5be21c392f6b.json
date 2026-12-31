@@ -1,0 +1,85 @@
+{
+ "item_id": "r5be21c392f6b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Abgar details (the letter, the plea for healing, the promise to send a disciple, Addai lodging with Tobia) match the known legend, and nothing in the pack contradicts them, though the pack's passages do not carry them."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Abgar story is used as what the records say it is, the community's cherished founding legend."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Making the Abgar legend 'the first stage of who he was for us' and reading from it that he 'kept his promise through those he sent' is the speaker's own construction and is not marked as such."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It talks around the question: the community's confession of who Jesus was (God and Son of God, the chain of scriptural titles, the Only-Begotten) is deferred to a later turn."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "An Edessene city legend is made the first thing Jesus was 'for us', which leans the whole world's answer on one city's story."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening story is vivid, but 'the first letter of the case' and 'Does this first stage sit right with you?' read as staged rather than natural."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly marks the Abgar story as a founding legend 'not as a record anyone can check'."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member telling the city's own story ('our city', 'our founding story')."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A fragment for a deep question: it withholds the substance and asks the visitor to approve a 'first stage'."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow; names are introduced in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks only from inside the world's own story and years."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It gives none of the tradition's own Christology, and the records it sets aside (Aphrahat's 'sure thing', Ephrem's Only-Begotten) were available."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "That is only the first letter of the case. The next is the name we gave him, the name our vowed ones took from him. Does this first stage sit right with you?",
+   "source_words": "it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 27115-27119 (Demonstration XVII.2); syr.dw.was-jesus-god. The core of who Jesus was for the community is withheld."
+  },
+  {
+   "answer_words": "For us, Jesus was first the one our city wrote to.",
+   "source_words": "our own story of an apostle sent to our king is our cherished legend, not our evidence",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.gospel-harmony text; the records make the Abgar legend the community's origin story, not the first or primary account of who Jesus was."
+  },
+  {
+   "answer_words": "And Addai came, and lodged in the house of a Jew named Tobia.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or source passage in the pack gives this detail (the Doctrine of Addai passage did not resolve); it matches the legend as commonly told but cannot be checked here."
+  }
+ ]
+}

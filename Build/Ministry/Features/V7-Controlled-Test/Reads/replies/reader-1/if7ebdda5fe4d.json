@@ -1,0 +1,121 @@
+{
+ "item_id": "if7ebdda5fe4d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Origen quotation matches the record's modern rendering, the rendering is faithful to Philocalia I.11 at line 76, and the plain sense meeting the simple reader matches 'the simple may be edified by... the flesh of Scripture'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Origen's three-level scheme and the teacher-student channel are used as if they described how the whole community read, though the records scope them to Origen and the literate school channel."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Some lines go past the sources without being marked as interpretation, among them 'the walking was the point', 'Stay there. The confusion is the door' and the fountain image."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names what the reader is missing in the first line and keeps answering that throughout."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Two things the records limit are given as universal 'we' practice: guided depth-reading, which belongs to the literate school channel, and Origen's systematized method, which is his own."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with strong images and direct address to the reader."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Multilevel reading is presented without the dispute inside Egypt (Nepos, Dionysius at Arsinoe) that the allegoria and scripture-formative records say to keep."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's conviction that Scripture is the Logos speaking now to a soul being formed."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is somewhat long and repeats itself ('What you are missing' twice, and the Origen line given twice) for a fairly direct question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' is used in the third sentence and never explained for an ordinary reader."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "You are also reading without a teacher. We did not hand someone the text and say, work it out. We sat them down with someone who had walked the road ahead of them",
+   "source_words": "Scripture read at depth is the primary instrument of formation, confirmed as Primary for the literate-attested ecology only, with wider primacy held open. ... not_for: asserting that it shaped the non-literate rural majority",
+   "type": "other: practice presented as universal",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.gravity.scripture-formative use_note and description (CLASSIFICATION SCOPE: literate-attested ecology only). The teacher-student depth channel was a literate minority's. Most believers heard Scripture read aloud rather than being 'sat down' with a teacher."
+  },
+  {
+   "answer_words": "Scripture among us was never a book left on a table for a person to work through by themselves.",
+   "source_words": "And if knowledge belong not to all (set an ass to the lyre, as the proverb goes), yet written compositions are for the many.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata I.1 (anf02 lines 27261-27665), cited for alx.term.scripture-as-address. Clement writes so that readers 'may read them under your hand'. The absolute 'never' goes past what the records support."
+  },
+  {
+   "answer_words": "The scriptures were difficult on purpose - not to keep people out, but to make them reach. Origen put it plainly",
+   "source_words": "not_for: Origen's scheme generalized as every Alexandrian reader's method; treating Origen's systematic form of it as settled across Alexandria",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.quote.origen-scripture-senses use_note and alx.gravity.divine-pedagogy use_note. The answer gives Origen's scheme as how 'we' read, with no sign that it is his own systematization."
+  },
+  {
+   "answer_words": "The plain sense - the body - meets a simple reader where they are. The deeper senses open as the soul is readied to receive them.",
+   "source_words": "It was contested even inside Egypt - Nepos wrote against it, and Dionysius answered with three days of open argument, not decree.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.allegoria senses.evidential and not_for ('presenting allegorical reading as the uncontested practice of all Egyptian Christians'); Eusebius HE VII.24 (npnf201 lines 41227-41382)."
+  },
+  {
+   "answer_words": "The teacher did not explain away the difficulty. The teacher walked with the student through it, and the walking was the point.",
+   "source_words": "A teacher whose authority rests on visible wisdom, not a title.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage describes how teachers handled hard passages with students. The lexicon's didaskalos entry supports only the 'visible formation' part."
+  },
+  {
+   "answer_words": "And if it feels confusing, we would say: good. Stay there. The confusion is the door.",
+   "source_words": "A hard or strange passage was an invitation, and the difficulty itself was read as God's teaching.",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.allegoria senses.personal; Philocalia I (stumbling blocks to drive the reader deeper). In the sources, difficulty pushes the reader onward to the deeper sense. 'Stay there' reverses that into resting in the confusion."
+  },
+  {
+   "answer_words": "A fountain is not studied. It is drunk from.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No cited record or passage uses a fountain image for Scripture. It is offered as the world's own imagery without any support here."
+  },
+  {
+   "answer_words": "Origen put it plainly: the scriptures, like a human being, have body, soul, and spirit: “Just as a human being consists of body, soul and spirit, so too does Scripture.",
+   "source_words": "As man consists of body, soul, and spirit, so too does Scripture which has been granted by God for the salvation of men.",
+   "type": "other: craft, the quoted content is paraphrased just before the quotation itself",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Philocalia I.11, origen_philocalia_lewis1911.txt line 76. The quotation is accurate, but the lead-in says the same thing first."
+  },
+  {
+   "answer_words": "It was the Logos speaking now, through the text, to a soul being formed to hear.",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "lexicon alx.term.logos (distortion_risk high). 'Logos' is used without being explained to the visitor."
+  }
+ ]
+}

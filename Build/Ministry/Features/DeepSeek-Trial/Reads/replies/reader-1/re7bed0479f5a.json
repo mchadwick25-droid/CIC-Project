@@ -1,0 +1,56 @@
+{
+ "item_id": "re7bed0479f5a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius passage matches the project's modern rendering of On the Incarnation 29 in sense, but it is given in quotation marks as what Athanasius 'wrote' when the vendored English reads differently ('Now if by the sign of the Cross, and by faith in Christ, death is trampled down...')."},
+  "contextual_integrity": {"score": 1, "reason": "Athanasius 29 argues from Christians' contempt for death that Christ has conquered it; the reply uses it more loosely to show the Logos healing an inherited wound, which the passage does not address."},
+  "interpretive_fidelity": {"score": 1, "reason": "'That framing governed everything' and the guilt-versus-verdict argument are the Representative's own synthesis, not marked as such and stronger than the sources show."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first sentence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teachers' common view, the soul's own consent and Origen's open speculation distinct."},
+  "natural_and_engaging": {"score": 1, "reason": "It uses the world's own imagery, but the long block quotation makes it read more like a lecture than talk."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks Origen's speculation as open inquiry and does not overstate the core position."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world, in its own terms of Logos, physician and anastasis."},
+  "conversational_quality": {"score": 1, "reason": "Six paragraphs and a long quotation are more than a direct question needs."},
+  "general_user_accessibility": {"score": 1, "reason": "'Logos' is used without explanation and 'death itself undone, both kinds' leaves 'both kinds' unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past the world's years or uses later terms such as 'original sin'."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: inherited death and disorder, each soul's consent, the physician over the judge, and incarnation as healing from within."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but the quoted passage is dense and some sentences are abstract ('That framing governed everything')."},
+  "no_ai_tells": {"score": 1, "reason": "The neat 'If the problem were ... Because the problem was ...' contrast and 'We will not present it as more than that' have an assistant-style cadence."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 14, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Athanasius of Alexandria wrote: “Now, if the sign of the cross and faith in Christ trample death down, this must be plain before the court of truth.",
+   "source_words": "Now if by the sign of the Cross, and by faith in Christ, death is trampled down, it must be evident before the tribunal of truth",
+   "type": "other: a modern rendering presented in quotation marks as Athanasius's own words",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf204, On the Incarnation 29, lines 17442-17450; alx.quote.athanasius-death-trampled-down modern_rendering"
+  },
+  {
+   "answer_words": "What the Logos came to do was heal that wound from inside. Athanasius of Alexandria wrote:",
+   "source_words": "Now if by the sign of the Cross, and by faith in Christ, death is trampled down, it must be evident before the tribunal of truth that it is none other than Christ Himself that has displayed trophies and triumphs over death",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf204 lines 17442-17450; alx.quote.athanasius-death-trampled-down use_note.means: the passage argues from Christians' contempt for death to Christ's victory, not about an inherited wound or its healing"
+  },
+  {
+   "answer_words": "That framing governed everything. If the problem were primarily guilt, the answer would be a verdict.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack sets guilt against death as the governing frame; alx.dw.original-sin says only that 'The doctor's imagery outweighed the courtroom's'"
+  },
+  {
+   "answer_words": "The imagery that dominated was the doctor entering the sickness, not a court assigning blame.",
+   "source_words": "His death is the doctor entering the sickness.",
+   "type": "other: image from the Christ record applied to the inheritance of the fall",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.jesus text; the physician frame in Clement, Paedagogus I.2 (anf02 lines 18785-18786) speaks of the Word as physician, not of a doctor 'entering the sickness'"
+  }
+ ]
+}

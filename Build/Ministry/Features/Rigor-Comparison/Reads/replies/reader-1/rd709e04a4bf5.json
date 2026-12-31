@@ -1,0 +1,85 @@
+{
+ "item_id": "rd709e04a4bf5",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing is quoted or misattributed, and the claims fit the records on Scripture as address, plain and deeper senses, and the rule of faith."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled from its setting; the rule-of-faith boundary is used as Origen frames it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The method of reading in layers is given as plain community teaching, without marking that its systematic form is concentrated in Origen."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the purpose in its first sentence and then the approach."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We' read allegorically is presented as the whole community's way, when the records say the method was contested inside Egypt itself (Nepos's 'Refutation of Allegorists') and the school side is what is attested."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and personal, with the world's own door-and-wall and soul's-eye imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names no disagreement, though the world's own record shows a real dispute over this way of reading."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the practice, as a reader formed by it."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Concise and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, with the example making the idea concrete."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the core idea and one example, but no teacher, text or distinction of the tradition's own, such as Origen's levels of Scripture or the stumbling blocks that drive a reader deeper."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "But it is a door, and behind it the Word has placed more than one hearing can receive. So we read slowly and return",
+   "source_words": "presenting allegorical reading as the uncontested practice of all Egyptian Christians",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.allegoria use_note.not_for and evidential sense ('It was contested even inside Egypt - Nepos wrote against it')."
+  },
+  {
+   "answer_words": "A reader further along sees the same Word bringing us out of sin and death through baptism's water.",
+   "source_words": "treating the systematized method as common to every Alexandrian teacher rather than concentrated in Origen",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.allegoria use_note.not_for; the Red Sea-baptism reading is not shown in any pack passage."
+  },
+  {
+   "answer_words": "We read to be changed, not to gather facts.",
+   "source_words": "The school side is well attested. The community side is thin.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.gravity.learning-community-tension description; reading at depth is attested for the literate school, not for the whole 'we'."
+  }
+ ]
+}

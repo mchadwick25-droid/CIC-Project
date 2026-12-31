@@ -1,0 +1,12 @@
+source_file: browne-robert_treatise-of-reformation-without-tarying-for-anie_crippen1903.txt
+assignments:
+- row_id: browne-robert_treatise-of-reformation-without-tarying-for-anie_crippen1903--treatise-of-reformation
+  work: Browne, A Treatise of Reformation without Tarying for Anie (1582)
+  author: browne-robert
+  locus: the whole file after Crippen's introduction
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: The founding Separatist pamphlet, printed at Middelburg in 1582, in a modern English edition.
+    Held ahead of S-01; the tree has not ruled where the line sits.

@@ -1,0 +1,12 @@
+source_file: stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905.txt
+assignments:
+- row_id: stojanovic_stari-srpski-zapisi-i-natpisi-knj3-srp-chu_beograd1905--stojanovic-stari-srpski-zapisi-3
+  work: 'Stojanović, Стари српски записи и натписи, књига III (Београд: Српска краљевска академија, 1905)'
+  author: stojanovic
+  locus: 'The first supplement''s dated records of 1517-1650: file lines 9241-13664 (entry dated 1519 at file line 9241; the first supplement begins at file line 8651). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - orthodoxy-under-the-ottomans-parish-millet-and-n
+  role: tradition
+  confidence: needs-ruling
+  note: 'Further dated colophons and inscriptions by Serbian scribes, printed by a Serbian scholar, with the registers for the whole work. The OCR of the Slavonic is poor, so treat this as a second witness until checked against the page image. The Ottoman Orthodoxy entry is Greek-centred, so whether Serbian colophons sit under it is the tree''s question. Held also ahead of S-79.'
+  language: chu

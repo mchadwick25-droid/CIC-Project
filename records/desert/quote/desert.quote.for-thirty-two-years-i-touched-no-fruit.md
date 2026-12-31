@@ -1,0 +1,56 @@
+---
+id: desert.quote.for-thirty-two-years-i-touched-no-fruit
+world_id: desert-monasticism
+record_type: quote
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F4-T
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: >-
+    Documented as Palladius's own report, gathered on visits he describes making. He names his informants where he has them, and marks what he heard from the man himself.
+sources:
+- source_id: desert.source.palladius-lausiac-history
+  locus: "Lausiac History ch. XLV (Philoromus), in Clarke's translation (cic/texts/palladius_lausiac-history_clarke1918.txt, line 495; the same chapter, sections 2-3, where he says he was initiated and born again)"
+  license: public-domain
+text: >-
+  He renounced the world in the days of Julian the infamous Emperor, and spoke to him with boldness. Julian ordered him to be shaved and buffeted by boys. He endured the ordeal patiently and expressed his thanks to Julian, as he told us himself. ... He told us this: "For thirty-two years I touched no fruit." Once when timidity attacked him, in order to get rid of it, he shut himself up in a tomb for six years.
+modern_rendering: >-
+  He renounced the world in the days of the infamous Emperor Julian. He spoke to Julian with
+  boldness. Julian ordered him shaved and beaten by boys. He endured this ordeal patiently, and he
+  expressed his thanks to Julian, as he himself told us. ... He told us this: "For thirty-two years,
+  I did not touch fruit." Once, when fear attacked him, in order to get rid of it, he shut himself in
+  a tomb for six years.
+speaker_or_author: Palladius, reporting Philoromus of Galatia in his own words
+license: verbatim
+modern_lens_note: >-
+  Asked whether they were born again, this passage answers with a date and a discipline rather
+  than an experience: a life renounced in a named emperor's reign, and then counted in years of
+  not touching fruit. Later in the same chapter Philoromus does speak of being born again, and
+  he joins it to the time he was initiated. 'As he told us himself' and 'He told us this' mark
+  the two places in this passage where Palladius claims first-hand speech. The ellipsis spans
+  his account of the fight against fornication and gluttony and his forty years in one
+  monastery.
+retrieval:
+  tier: 1
+  retrieve_when:
+  - "participant asks whether people here were born again or converted"
+  - "participant asks how someone here would describe what happened to them"
+  - "participant asks whether there was a moment their life changed"
+relations:
+- type: associated-with
+  target: desert.dw.born-again
+use_note:
+  means: "Palladius reports Philoromus of Galatia, who renounced the world under Julian, telling him he touched no fruit for thirty-two years."
+  not_for:
+    - "Philoromus as an Egyptian desert monk, when he lived in Galatia"
+    - "a sudden inward conversion experience"
+    - "his austerities as ordinary monastic practice"
+  years: {from: 419, to: 420}
+  status: provisional
+---

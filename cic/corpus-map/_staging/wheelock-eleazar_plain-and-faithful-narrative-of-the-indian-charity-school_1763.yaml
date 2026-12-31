@@ -1,0 +1,11 @@
+source_file: wheelock-eleazar_plain-and-faithful-narrative-of-the-indian-charity-school_1763.txt
+assignments:
+- row_id: wheelock-eleazar_plain-and-faithful-narrative-of-the-indian-charity-school_1763--plain-and-faithful-narrative
+  work: Wheelock, A Plain and Faithful Narrative of the Indian Charity-School (1763)
+  author: wheelock-eleazar
+  locus: the whole text
+  atlas_ids:
+  - the-evangelical-awakening-in-new-england
+  role: context
+  confidence: needs-ruling
+  note: Wheelock's own printed narrative of his school for Native pupils, 1763. S-23 is not yet on the tree; whether the entry takes the text is the tree's question. OCR fair.

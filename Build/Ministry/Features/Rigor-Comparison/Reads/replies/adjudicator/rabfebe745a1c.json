@@ -1,0 +1,94 @@
+{
+ "item_id": "rabfebe745a1c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Pliny details (two enslaved women in Bithynia, tortured to learn what Christians did, named ministrae, known only through his report) match the project records, and 'servant-women' is a fair literal gloss of a word the records themselves call 'Pliny's word, not the community's own'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny's letter is kept in its setting, an outsider's report made under torture, and is marked plainly as his voice and not the women's."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "After saying nothing of her life survives, the reply tells her path as fact ('She heard the two roads taught... She came to the water, and then to the bread and the cup'), which no pack source establishes for any enslaved woman."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: her own words never survived, and it will not invent them."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One general initiation pattern (teaching of the two ways, then water, then table) is applied to this woman as her certain history, though the world's own lexicon warns the rite was not uniform."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Humane and firm ('She deserves better than that'; 'We hold that silence'), with only one stiff, citation-like phrase, 'per Pliny's own report'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the silence of the enslaved plainly, as the world's own record does, and neither hedges it away nor fills it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the community ('reached our door', 'what we do', 'the two roads taught before the water')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, honest and sized to a question the sources cannot answer."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The two roads', 'the water' and 'the bread and the cup' are left unexplained for a visitor who may not know they mean the moral teaching, baptism and the thanksgiving meal."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Pliny's letter of about 111-113 falls inside the world's years, and nothing later is named or assumed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "An honest refusal with the ministrae episode, but little of the world's own reasoning about what was set before enslaved members beyond the bare steps of entry."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "She heard the two roads taught before the water. She came to the water, and then to the bread and the cup.",
+   "source_words": "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage speaks of any enslaved woman's catechesis or baptism; the lexicon flag pahc.term.baptisma warns against a uniform rite; the reply's own opening says nothing of her life reached the community, yet this is told as her history."
+  },
+  {
+   "answer_words": "he called them servant-women, per Pliny's own report (ministrae)",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Craft: the citation-like 'per Pliny's own report' breaks the voice, and 'servant-women' leaves out the contested possibility (pahc.term.ministrae) that the word named a recognized service; the Pliny passage itself is unresolved in the pack."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "he called them servant-women, per Pliny's own report (ministrae)",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: ministrae literally means female servants, and the pack's records treat the word as Pliny's own ('The word is his'), so 'he called them' matches the evidence available; the npnf201 file the first reader cites is not among this item's openable files, and the loss of the possible title sense is a craft-level gap, logged at tier 3."
+  },
+  {
+   "answer_words": "What we can give you is what was set before her, the same as anyone.",
+   "upheld": false,
+   "reason": "Not upheld as a separate tier 2 error: it frames what was offered to every catechumen and does not use the ministrae episode as evidence of equal standing, which is what the false_friend warns against; the real overreach is the next sentences, upheld below."
+  },
+  {
+   "answer_words": "She heard the two roads taught before the water. She came to the water, and then to the bread and the cup.",
+   "upheld": true,
+   "reason": "Upheld at tier 2 as a claim beyond the source: no pack passage establishes this path for any enslaved woman, the baptisma flag warns the rite was not uniform, and the reply tells it as her certain history right after saying nothing of her was recorded."
+  }
+ ]
+}

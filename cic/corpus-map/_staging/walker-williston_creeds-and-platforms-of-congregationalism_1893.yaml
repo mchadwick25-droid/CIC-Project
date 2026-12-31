@@ -1,0 +1,14 @@
+source_file: walker-williston_creeds-and-platforms-of-congregationalism_1893.txt
+assignments:
+- row_id: walker-williston_creeds-and-platforms-of-congregationalism_1893--creeds-and-platforms
+  work: Walker, Creeds and Platforms of Congregationalism (1893)
+  author: walker-williston
+  locus: chapters I to X (Browne to the Cambridge Platform, from file line 410); the later chapters (the
+    Half-Way Covenant onward, from 13803) belong to S-09, which is not yet on the tree
+  atlas_ids:
+  - puritanism
+  role: context
+  confidence: assigned
+  note: A scholar's compilation of 1893 of Congregational texts. Context for the entry's window; the 1662
+    Propositions, the Boston Confession of 1680 and the Saybrook Platform of 1708 fall after it and wait
+    for S-09.

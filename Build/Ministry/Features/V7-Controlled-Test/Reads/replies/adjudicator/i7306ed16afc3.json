@@ -1,0 +1,105 @@
+{
+ "item_id": "i7306ed16afc3",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The teaching, the water ladder, the threefold pouring and the Lord's-day confession match the records, but the one-or-two-day fast is moved onto the baptizer as well, and the literacy claim rests on no cited record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's instructions are used as they work in their own text, but they are told as the general path of 'you' rather than as one community's handbook."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It explains the missing first-person accounts with its own inference about illiteracy, stated as fact, where the record puts the silence down to the Didache being a book of instructions."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives the steps in order straight away: teaching, fasting, water, then the table."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The confession practice is marked as 'at least one of our own communities', but the baptism sequence from that same single manual is presented as everyone's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's own images of the road, the water and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states plainly what the manual does not record, but it drops the record's Inferential-Thin, Didache-only limit on the step sequence itself."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community throughout ('our own word', 'what held us together')."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a step-by-step question, and it moves directly through the steps."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Eucharistia is glossed, but 'That road' and 'the way of life' are used without the Two Ways ever being named, so the opening is hard to follow."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Then came fasting - a day or two, for you and for the one who would baptize you.",
+   "source_words": "Before the baptism, both the one baptizing and the one being baptized were told to fast, along with any others who were able. The one being baptized fasted one or two days beforehand.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). Other: detail conflated. pahc.story.two-ways-catechumen text (Didache 7). The 'one or two days' applies to the one being baptized only, not to the baptizer."
+  },
+  {
+   "answer_words": "You were baptized in running water where it could be found, other water if not, or water poured three times over your head, in the name of the Father, the Son, and the Holy Spirit.",
+   "source_words": "the specific procedural detail (water-type fallback sequence, threefold pouring) is not claimed beyond the Didache's own single, likely Syrian, community ... this story's own specific sequence remains Didache-only.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (first reader: one author as the tradition, sure; second reader: flattened uncertainty, fairly sure; one error). pahc.story.two-ways-catechumen divergence_note and formation_confidence 'Inferential-Thin'. The answer gives this one manual's sequence as how 'you' joined, and later calls it 'Our teaching manual' without limiting it to one community. Confidence is fairly sure because the record says the general shape (teaching before baptism, the triple name, fasting) is corroborated by Justin and Ignatius; only the specific sequence is Didache-only."
+  },
+  {
+   "answer_words": "other water if not, or water poured three times over your head",
+   "source_words": "Running water if it could be found; other water if not. If neither was available, water was poured three times over the head",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (second reader). Other: the condition is lost. pahc.story.two-ways-catechumen text. Pouring is a last resort 'if neither was available', but 'or' presents it as an equal option."
+  },
+  {
+   "answer_words": "most of us could not read or write, so the people who actually walked this road left no account in their own words.",
+   "source_words": "No source names a single person who actually walked this path - every element is instructional, drawn from what the Didache tells a community to do",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.story.two-ways-catechumen absent_detail. The record puts the silence down to the Didache being a book of instructions, and no cited record or passage addresses literacy. The answer invents a cause and states it as fact. Justin, a convert, writes in the first person plural of washing and bringing the newly baptized to the brethren (First Apology 65, anf01 lines 16401-16535)."
+  },
+  {
+   "answer_words": "It never says what the person in the water was feeling, whether anyone froze, or what got said to someone who did.",
+   "source_words": "every element is instructional, drawn from what the Didache tells a community to do, never a record of one specific catechumen doing it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld (both readers). Other: an oddly specific, unmotivated scenario. pahc.story.two-ways-catechumen absent_detail. No record raises anyone 'freezing'. The image is unclear (cold water, or fear?) and reads as an imported particular rather than the world's own absence."
+  },
+  {
+   "answer_words": "Before anything else, you were taught. That road went all the way down to sharing what you had instead of calling it your own.",
+   "source_words": "Before anything else, one of us preparing for baptism was taught the Two Ways: a way of life and a way of death.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (first reader). Other: craft. pahc.story.two-ways-catechumen tellable_as; pahc.term.two-ways. 'That road' has no antecedent because the Two Ways teaching is never named or explained."
+  },
+  {
+   "answer_words": "After the water, the way of life did not end.",
+   "source_words": "But let no one eat or drink of your Thanksgiving (Eucharist), but they who have been baptized into the name of the Lord",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (second reader). Didache 9.5 (anf07 lines 12954-13006) and Justin, First Apology 65 ('after we have thus washed him ... bring him to the place where those who are called brethren are assembled'). The cited sources show the step that completes joining: first admission to the common prayers and the table. The answer moves from the water to Sunday confession in general and leaves that step out."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: golubinskii_istoriia-russkoi-tserkvi-t2-pervaia-polovina-rus_moskva1900.txt
+assignments:
+- row_id: golubinskii_istoriia-russkoi-tserkvi-t2-pervaia-polovina-rus_moskva1900--istoriia-russkoi-tserkvi-t2-first-half
+  work: 'Е. Голубинскій, История русской церкви, Періодъ второй, Московскій, т. II, первая половина (Москва: Университетская типографія, 1900)'
+  author: golubinskii
+  locus: 'The founding of the Kazan see in 1555 and Gurii''s appointment of 3 February 1555, his maintenance and his instruction on converting the Tatars, at file lines 38084-38116; the Moscow council of 1555 at file line 37744. Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - russian-church-stoglav-to-nikon
+  role: context
+  confidence: provisional
+  note: 'A scholarly later history of the Russian church. This half-volume holds the main account of the Kazan see and Archbishop Gurii that the held second half cross-refers to. Context only. Held ahead of S-42.'
+  language: rus

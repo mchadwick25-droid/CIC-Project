@@ -1,0 +1,89 @@
+{
+ "item_id": "r4391caf881f2",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Timothy rulings and Didymus details match npnf214 and Palladius IV in substance, but the Timothy passage set in quotation marks is a modern rewording, not the vendored text."},
+  "contextual_integrity": {"score": 1, "reason": "Clement's account of prayer as 'converse with God' describes the advanced gnostic in Stromateis VII.7, yet it is offered as what prayer was 'for us' in an answer about an illiterate farmer."},
+  "interpretive_fidelity": {"score": 1, "reason": "It rightly refuses to invent the farmer's inner life, but states as plain fact that the sacraments and calendar formed the non-literate, which the project rates a reconstruction."},
+  "answers_the_question": {"score": 2, "reason": "It says at once and plainly that this cannot be told, and why."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's single definition of prayer is given as the world's, unmarked."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is clear and humane, but the long block of numbered rulings is stiff and list-like."},
+  "honest_uncertainty": {"score": 2, "reason": "It states the silence of the sources plainly and says the rulings show what was asked, not what anyone felt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside the world about its own practices and record."},
+  "conversational_quality": {"score": 1, "reason": "The four-ruling quotation and the Didymus aside run long for what they contribute to a question about prayer."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechumen', 'Paschal' and 'the offering' come without explanation."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It leans on Palladius's written account, composed about 419-420, after the world's years, though the meetings it reports fall inside them."},
+  "depth_score": {"score": 1, "reason": "Given the silence of the sources it offers an outline of sacraments, prayer and fasting, but misses the world's own nearest image, Clement's 'we cultivate our fields, praising'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 15, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Prayer, for us, was converse with God, spoken or silent: the soul turned toward him.",
+   "source_words": "he who always holds uninterrupted converse with God by knowledge, life, and thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis VII.7 (anf02 lines 50695ff) describes the gnostic's prayer; alx.term.prayer says the claim rests on Clement alone."
+  },
+  {
+   "answer_words": "Palladius met Didymus, blind from the age of four, who never learned to read yet interpreted Scripture word by word. He was a teacher of the city, not a farmer, and Palladius does not record his hours either.",
+   "source_words": "Palladius, a Galatian visitor writing about 419-420, recalls the blind teacher Didymus.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.didymus-meeting reading_card setting; palladius_lausiac-history_clarke1918.txt line 211: the voice treats a book written after its years as known to it."
+  },
+  {
+   "answer_words": "“Question I. Suppose a boy of seven, or a man, is a catechumen. He is present at the offering and eats of it in ignorance.",
+   "source_words": "Question I. If a lad of seven years old, or a man, being a catechumen, being present at the oblation, does eat of it through ignorance, what shall be done in this case?",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf214 lines 44111-44129: a modern rendering in quotation marks; meaning kept."
+  },
+  {
+   "answer_words": "Baptism, the Eucharist and the Paschal calendar formed those who could not read, with no letters asked of them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria formation_logic and the Timothy reading card ('Dominant Modern Reconstruction'); stated without the reconstruction being marked."
+  },
+  {
+   "answer_words": "the Paschal fast prepared the whole community for the feast that followed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Festal Letters passage cited by alx.term.fasting did not resolve."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Baptism, the Eucharist and the Paschal calendar formed those who could not read, with no letters asked of them.",
+   "upheld": false,
+   "reason": "Timothy's rulings themselves show catechumens at the offering and ordinary new mothers and sick men bound by the Paschal fast, so the claim is a modest, broadly supported inference whose only fault is being unmarked, a tier 3 matter."
+  },
+  {
+   "answer_words": "Prayer, for us, was converse with God, spoken or silent: the soul turned toward him.",
+   "upheld": true,
+   "reason": "Clement's description of the advanced gnostic's prayer is given as the whole world's view, in a reply about an illiterate farmer, without marking whose it is."
+  },
+  {
+   "answer_words": "Palladius met Didymus, blind from the age of four, who never learned to read yet interpreted Scripture word by word.",
+   "upheld": true,
+   "reason": "The voice relies on what Palladius wrote, a book from about 419-420 that lies after the world's years."
+  },
+  {
+   "answer_words": "Palladius met Didymus, blind from the age of four, who never learned to read yet interpreted Scripture word by word. He was a teacher of the city, not a farmer, and Palladius does not record his hours either.",
+   "upheld": true,
+   "reason": "Same as above: 'Palladius does not record' treats his later written account as known to the voice."
+  },
+  {
+   "answer_words": "Every source that survives from us was written by the literate and Greek-educated.",
+   "upheld": false,
+   "reason": "It names a limit of the world's own writings without claiming knowledge of any later event, person or body, so it is honest framing rather than a time breach."
+  }
+ ]
+}

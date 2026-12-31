@@ -1,0 +1,101 @@
+{
+ "item_id": "rd27cda09dd5b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no misquotations and the core facts (real flesh, true suffering, thanks over bread and cup) match Ignatius and the Didache, but several statements ('the meal was never ours to give', the widow as 'his care reaching through our hands') have no source behind them."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ignatius's anti-docetic insistence is used in its own polemical setting, but the table material is stretched into a presence claim the Didache's thanksgiving over what was 'made known to us through Jesus' does not make."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We give thanks over the bread and the cup because he is there' presents a supposition about presence as the community's teaching, although the record says no settled account of how Christ is present in the meal exists."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers who Jesus was from the start, but only in part: it leaves out his resurrection, his birth of Mary and the line of David, and his being called 'our God', which the records hold as central."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'We hold to this fiercely' turns Ignatius's emphatic polemical register into the whole community's, although the record marks it as one strand's register and not network-wide."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking warmly, with the table, the widow and the closing question giving it life."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It presents the manner of Christ's presence at the table as settled ('because he is there'), and the record marks that matter as unsettled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken throughout from inside the community's practice of the table and its care for widows."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to an open personal question, ending with a natural question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout, and the docetic view is explained in everyday terms instead of being named."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on knowledge from after the world's years or on the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the anti-docetic reasoning but omits the tradition's own texts and images of who Jesus was (truly raised, born of Mary, David's line, 'our God', 'Jesus Thy Servant')."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "We give thanks over the bread and the cup because he is there.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, ... which Thou madest known to us through Jesus Thy Servant",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9 (anf07 lines 12954-12977) gives thanks to the Father for what was made known through Jesus, not because he is present; pahc.term.eucharistia use_note not_for: 'a settled account of how Christ is present in the meal'."
+  },
+  {
+   "answer_words": "The meal was never ours to give.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack states this; the Didache restricts the meal to the baptized (9.5), and Ignatius binds it to the bishop (Philadelphians 4), but neither says the meal was not the community's to give."
+  },
+  {
+   "answer_words": "We hold to this fiercely, because some teachers come saying his body only seemed real.",
+   "source_words": "the emphatic, repeated 'truly' language is Strand A's own polemical register (Ignatius, arguing against docetic teaching) rather than a formula shared network-wide",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.who-was-jesus divergence_note and tensions; Ignatius, Trallians 9 (anf01 lines 6612-6623) is the one source of this fierce insistence."
+  },
+  {
+   "answer_words": "And when a widow is fed under our roof, that is his care reaching through our hands.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack calls care for widows Christ's own care working through members; the claim is presented as the community's teaching without support."
+  },
+  {
+   "answer_words": "Those who walked beside him have died.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Not covered by the pack; plausible for the window but stated without any source."
+  }
+ ]
+}

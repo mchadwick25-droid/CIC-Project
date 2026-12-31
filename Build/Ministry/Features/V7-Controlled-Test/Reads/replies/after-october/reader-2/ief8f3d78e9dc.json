@@ -1,0 +1,24 @@
+{
+ "item_id": "ief8f3d78e9dc",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "We also listened to those who spoke as the Spirit prompted - the prophetes, our own word for them.",
+   "source_words": "Documented within the Didache's own community - the tests are its text, wording-verified against vendored anf07 - but single-source; not established as universal practice across this world's other communities.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The divergence_note of pahc.term.prophetes, and its evidential sense: 'All of this is one community's manual ... how it ran elsewhere, no source of this world says.' The only cited source is Didache 11-13 (anf07 lines 13008-13079). The answer gives one community's practice of welcoming and testing prophets as what 'we' did across the whole world. The later 'in some places' hedge covers only the offices replacing prophets. My fidelity score already gave this reason, but I did not log it as an error.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "and the letters that held us together across distance",
+   "source_words": "Claims to authority are exercised through it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "pahc.gravity.translocal-network description and use_note ('Letters carried between churches hold this world together across cities'). The record treats the letter network as the channel through which authority was claimed and exercised. It does not treat letters as a source of authority in their own right. The answer says as much one paragraph earlier ('authority exercised through correspondence'), then counts 'the letters' as one of three sources set beside the apostles. 1 Clement grounds its own appeal in the apostles and in Scripture (XLII, anf01 lines 1840-1870), not in the standing of letters.",
+   "after_october_review": true
+  }
+ ]
+}

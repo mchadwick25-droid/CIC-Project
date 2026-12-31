@@ -1,0 +1,101 @@
+{
+ "item_id": "rb5d1964e335d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement line is put in quotation marks in a reworded form, not the source's words, and it comes from chapter II, not the 'opening' of the book; the meaning is unchanged."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's physician passage is used for what it says, and is marked as Clement's own picture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We did not build a worked-out account of why' around infant baptism, and the flat 'no guilt at birth', claim more than the pack can bear, and Origen elsewhere does give a reason."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and gives the reason."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks Clement's picture as his own and keeps Origen's speculation apart from common teaching."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Clear and warm, built on the world's own doctor-and-wound image."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says Origen raised the soul's descent only as an open question, when whether he taught it as his own view is itself disputed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, in the world's own medical language."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a doctrinal question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Passions of the soul that go against nature' is left unexplained, and a modern reader may take 'passions' in the wrong sense."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge; 'guilt at birth' answers the visitor's own framing."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinctions: wound versus debt, inherited death and weakness versus each soul's own fall, and the Word as physician."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "“So our Instructor, the Word, cures the passions of the soul that go against nature. He does this by urging us on.”",
+   "source_words": "Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Clement, Paedagogus I.2, anf02 lines 18785-18786; a modern rendering is presented in quotation marks as Clement's words."
+  },
+  {
+   "answer_words": "Clement, opening his book on the Instructor, described the Word's work this way",
+   "source_words": "Chapter II.—Our Instructor’s Treatment of Our Sins.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Division path of the quoted passage, anf02 lines 18785-18786: other: the quotation comes from chapter II, not the book's opening."
+  },
+  {
+   "answer_words": "We baptized infants as a received custom, and we did not build a worked-out account of why around it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers infant baptism; Origen's own works outside the pack connect it to stains of sin, so 'no account of why' is more certain than the sources bear."
+  },
+  {
+   "answer_words": "Origen wondered whether the soul had a descent of its own before this life, but he raised it as an open question, never as our teaching.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.fall-descent plain_meaning (lexicon flags); the dispute over Origen's own view is reduced to a settled 'open question'."
+  },
+  {
+   "answer_words": "No: we did not speak of guilt at birth",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on alx.dw.original-sin; its Origen De Principiis source did not resolve in the pack, so the negative claim is unsupported by any passage shown."
+  }
+ ]
+}

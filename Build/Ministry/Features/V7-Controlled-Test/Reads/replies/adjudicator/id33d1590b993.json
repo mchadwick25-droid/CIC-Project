@@ -1,0 +1,105 @@
+{
+ "item_id": "id33d1590b993",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is quoted and the Logos-speaking and body-of-Scripture ideas match alx.term.scripture-as-address and Philocalia I line 76, but the flat claim that Scripture was 'never a closed book you sat down with by yourself' has no cited support, so I side with the first reader against the second reader's 2."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Both readers agree, and I confirm: Origen's systematic body-soul-spirit rule is lifted out of his own argument and given as the community's common practice, though the point that the plain sense serves the simple still stands."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The 'may be' suggestions are marked, but the answer drops the gravity record's scope limit on primacy and overreaches on reading never being solitary, which is mild-to-moderate overreach rather than a wholly unsupported teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence says what the reader is missing, and the close names it again: the assembly, the teacher, and a listening stance."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "I side with the first reader: Origen's three-sense scheme and the literate-only primacy of Scripture are both spoken as what 'we' all did, which is one author and one stratum made to speak for the world, against two explicit not_for lines in alx.gravity.scripture-formative."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Warm in places and it ends on a good image, but 'That is formation language, not study tips' and the verbless 'Not a rulebook. Not a reference work.' read as assistant-voice tells."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "I side with the first reader: two matters the records hold open or contested (ecology-wide primacy, held open; allegorical depth-reading, disputed inside Egypt per the cited Nepos story) are both presented as settled, which meets the rubric's 0 anchor."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's conviction that the Logos speaks now through Scripture to a soul being formed."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long for the question, with the transformation point made several times and padded with fragments and asides."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Mostly plain, but 'Logos' is used three times before the later gloss 'God's own Word', and 'formation' is never explained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Scripture among us was never a closed book you sat down with by yourself.",
+   "source_words": "Scripture reached people through more than one channel: the teachers' depth-reading, the homily heard aloud, the Psalm prayed until it became the soul's own words.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.term.scripture-as-address senses.personal names several channels, not a ban on solitary reading. Clement, Stromata I.1 (anf02 lines 27261-27665) assumes private reading of written works: 'that you may read them under your hand, and may be able to preserve them'. Origen's rule (origen_philocalia_lewis1911.txt line 76) speaks of each reader recording the senses 'in his own soul'. Both readers flagged this at tier 2; confirmed. The opening 'that is not how they were meant to be read' rests on the same overreach."
+  },
+  {
+   "answer_words": "The plain sense - the body - is there for everyone, and it builds up the simple believers.",
+   "source_words": "that the simple may be edified by, as it were, the flesh of Scripture (for thus we designate the primary sense), the more advanced by its soul, and the perfect by the spiritual law",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, Philocalia I (origen_philocalia_lewis1911.txt line 76), given unnamed as the community's 'we'. alx.gravity.scripture-formative use_note not_for: 'presenting Origen's systematized allegorical method as ecology-wide'. Both readers agree; confirmed. The following two 'may be' sentences carry the same scheme."
+  },
+  {
+   "answer_words": "What you find confusing may be a depth your formation has not yet reached.",
+   "source_words": "he wrote a book on this subject, entitled Refutation of Allegorists.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.2 (npnf201 lines 41290-41382), in the cited alx.story.arsinoite-conference: a bishop's book against deeper reading held whole village churches. alx.gravity.scripture-formative not_for: 'treating allegorical reading as uncontested'; the story's reading card rates the dispute inside Egypt as Contested. The answer presents depth-reading as simply how 'we' read. Ruling on the second reader's anchor ('And we read it all as the Logos speaking...every genealogy'): reading the whole of Scripture, not only passages about Jesus, is backed by alx.term.christological-reading (not_for 'limiting it to passages that seem to be about Christ'), so the error lies in the unmarked depth-reading frame, not in that sentence. One error, not two."
+  },
+  {
+   "answer_words": "Scripture read at depth was the primary instrument by which we formed people.",
+   "source_words": "CLASSIFICATION SCOPE: confirmed Primary for the literate-attested ecology only; ecology-wide primacy held open (alx.contested.ecology-wide-primacy).",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.gravity.scripture-formative description and use_note (means: 'with wider primacy held open'; not_for: 'asserting that it shaped the non-literate rural majority'). The sentence is lifted almost word for word from the record with its scope limit removed. Both readers agree; confirmed."
+  },
+  {
+   "answer_words": "That is formation language, not study tips.",
+   "source_words": "(none: craft error within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: AI tell. The speaker comments on its own wording instead of speaking from within the world. Both readers agree."
+  },
+  {
+   "answer_words": "One more thing. Not a rulebook. Not a reference work.",
+   "source_words": "(none: craft error within the answer)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: assistant-voice cadence. Verbless fragments with no stated subject. Both readers agree."
+  },
+  {
+   "answer_words": "It was the Logos speaking now, through the text, to a soul formed to hear him.",
+   "source_words": "The Word: God's own reason and speech, through whom all things were made, and who became flesh in Jesus.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: term used before it is explained. alx.term.logos plain_meaning (quoted) is not given; the answer only later says 'God's own Word'. The sentence itself matches alx.term.scripture-as-address plain_meaning."
+  }
+ ]
+}

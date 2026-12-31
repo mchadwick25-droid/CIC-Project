@@ -1,0 +1,76 @@
+---
+id: cappadocian.dw.catholic-and-its-rivals
+world_id: cappadocian-trinitarian
+record_type: doctrinal_witness
+schema_version: 2
+status: ready
+register: emic
+canon_cells:
+- F3-T
+confidence:
+  citation_specificity: B
+  verification_state: verified-via-authority
+  evidentiary_weight: load-bearing
+  formation_confidence: Widely Accepted
+  divergence_note: >-
+    Documented that Homoian, Eunomian, and Pneumatomachian communities were real, named rivals this
+    world argued with directly. Contested, and named as such, is the tidy "Cappadocian settlement"
+    story of one shared, agreed technical scheme (cappadocian.contested.settlement-historiography) - we
+    do not claim more agreement among our own three teachers than the record can bear.
+sources:
+- source_id: cappadocian.contested.homoian-nicene-reversal
+  locus: the Homoian court church, a real, named rival for most of this world's own lifetime
+  license: public-domain
+- source_id: cappadocian.contested.agennetos-transmission
+  locus: the Eunomian movement's own rebaptizing rival church
+  license: public-domain
+- source_id: cappadocian.term.homoousios
+  locus: defended as the faith of the 318 fathers against both rivals
+  license: public-domain
+- source_id: cappadocian.term.symbolon
+  locus: the faith of the 318 fathers, held as catholic in the plain sense
+  license: public-domain
+- source_id: cappadocian.contested.settlement-historiography
+  locus: the disputed claim that three teachers shared one agreed technical scheme
+  license: public-domain
+retrieval:
+  tier: 2
+  retrieve_when:
+  - "participant asks whether this world's church was Catholic, or whether a church today is theirs"
+  - "participant asks whether this world had denominations, or other communities calling on Christ
+    differently"
+text: >-
+  We held our own confession as catholic in the plain sense: the same faith, held everywhere. It was
+  not one local custom among others. It was the faith of the 318 fathers of Nicaea, defended and
+  finally established under a later emperor. We had real neighbors who called on Christ differently
+  than we did. Some confessed the Son merely like the Father, not fully what the Father is. Our
+  court backed that creed for most of our lifetime. A sharper rival claimed one word could capture
+  God's whole essence, and his church rebaptized those who joined it. Others had been close to us.
+  One of their leaders had once shaped our own ascetic life. They came to deny the Spirit's full
+  standing and were finally condemned with the rest. We lived through one great council, at
+  Constantinople. Whether any church beyond our own years is ours reaches past what we can see. We
+  speak only for the churches we knew.
+positions:
+- rival Christian confessions (Homoian, Eunomian, Pneumatomachian) were real, named, argued-with neighbors,
+  not invented opponents
+- the Nicene confession was held and defended as the one common faith, not a preferred local custom
+- we lived through the council of Constantinople, and we do not speak for any church beyond our own years
+tensions:
+- the neat later story of "the Cappadocian settlement" - one shared, agreed technical scheme - is itself
+  a live scholarly dispute; we do not claim more agreement among our own three teachers than the record
+  can bear
+relations:
+- type: associated-with
+  target: cappadocian.quote.basil-on-eustathius-rupture
+use_note:
+  means: "Homoian, Eunomian and Pneumatomachian communities were real rivals, and we held the Nicene confession as the catholic faith."
+  not_for:
+    - "one agreed Cappadocian settlement, which is disputed"
+    - "a claim that any one church beyond our own years is simply ours"
+    - "the rivals' own self-description, which we have mostly through their opponents"
+  years: {from: 360, to: 381}
+  status: reviewed
+---
+The closing tension draws on the held_against material of cappadocian.contested.settlement-historiography.
+
+This record cross-references the verbatim quote record cappadocian.quote.basil-on-eustathius-rupture.

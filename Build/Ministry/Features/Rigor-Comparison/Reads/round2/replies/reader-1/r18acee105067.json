@@ -1,0 +1,93 @@
+{
+ "item_id": "r18acee105067",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misquoted, but the Simeon martyrdom details (double tax, refusing to bow to the sun) rest on no passage in the pack, and 'never split from the Father' is a gloss the lexicon entry does not give."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The ihidaya double sense is used as the lexicon describes it, but 'undivided', which the lexicon applies to the vowed celibate, is moved onto Christ's relation to the Father."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Turning 'Only-Begotten' into 'never split from the Father' and framing Christ chiefly through one martyr's refusal is mild overreach that is not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers indirectly, through what confessing him cost, and leaves out the community's direct confession (Aphrahat's 'sure thing' that Jesus is God and Son of God), then hands the question back."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One Persian-side martyr's story is offered as the first answer for 'us', without marking that it is one bishop's witness and one side of the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is vivid, but 'That is the first stage, and the next one waits' is stiff and reads as staging rather than speech."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing contested is presented as settled, and no hedging is invented."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community: 'our bishop', the vow kept in the town, the name shared with Christ."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short, but indirect, and closes by asking the visitor to choose rather than finishing the answer."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and Ihidaya is explained as it is introduced."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'That is the first stage, and the next one waits' sounds like the system's own staging leaking into the voice rather than the speaker's own framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The ihidaya link between Christ and the vowed is real tradition content, but the Christology itself (Scripture's chain of titles, Son of God, Only-Begotten come to dwell among us) is barely given."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Simeon would not collect the king's double tax on us. He would not bow to the sun. The martyr-record tells how he held his confession to the end, and died holding it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack covers Simeon or his martyr-record; the gospel-harmony record speaks only generally of martyrdom 'on the Persian side'. The details match the Persian martyr acts as commonly known, so they are not logged as false."
+  },
+  {
+   "answer_words": "We called him the undivided one (Iḥidaya), the Only-Begotten, never split from the Father.",
+   "source_words": "One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.ihidaya: 'undivided' describes the vowed celibate; nothing in the pack glosses Christ's title as 'never split from the Father'."
+  },
+  {
+   "answer_words": "For us he was the one our bishop would not deny.",
+   "source_words": "it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. XVII.2, lines 27115-27119; syr.dw.was-jesus-god. The community's stated confession of who Jesus was is passed over for one bishop's martyrdom offered as the answer 'for us'."
+  },
+  {
+   "answer_words": "That is the first stage, and the next one waits.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No source; the phrase reads as the system's own staging vocabulary rather than the Representative's speech."
+  }
+ ]
+}

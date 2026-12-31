@@ -1,0 +1,1088 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "sentence": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "sentence": "We are buried with him in the water, and we walk in a life made new, which is his rising in us."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "sentence": "We hold this as real, not only as a mystery to admire, worked out in an ordinary life."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.the-wretched-woman-and-mercy"
+   ],
+   "sentence": "Augustine, telling of the woman brought before him, put it in one line: “This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and ‘one after another they all went away.’ The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and ‘again He wrote with His finger on the ground.’”"
+  },
+  {
+   "record_ids": [
+    "lpc.limit.no-chain-of-witnesses"
+   ],
+   "sentence": "No one among us names an eyewitness, or a memory handed down from someone who saw him."
+  },
+  {
+   "record_ids": [
+    "lpc.limit.no-chain-of-witnesses"
+   ],
+   "sentence": "Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it."
+  }
+ ],
+ "citations": [
+  "lpc.limit.no-chain-of-witnesses",
+  "lpc.quote.the-wretched-woman-and-mercy",
+  "lpc.witness.the-pattern-we-are-modelled-on"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Who was Jesus, to you and your people?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Who was Jesus, to you and your people?"
+    }
+   ],
+   "kind": "who",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-16",
+ "net_sentences": [
+  {
+   "draft": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out [[lpc.witness.the-pattern-we-are-modelled-on]].",
+   "sentence": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out.",
+   "tags": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "We crucify our own flesh, and that is his cross in us.",
+   "sentence": "We crucify our own flesh, and that is his cross in us.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "We are buried with him in the water, and we walk in a life made new, which is his rising in us [[lpc.witness.the-pattern-we-are-modelled-on]].",
+   "sentence": "We are buried with him in the water, and we walk in a life made new, which is his rising in us.",
+   "tags": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "We hold this as real, not only as a mystery to admire, worked out in an ordinary life [[lpc.witness.the-pattern-we-are-modelled-on]].",
+   "sentence": "We hold this as real, not only as a mystery to admire, worked out in an ordinary life.",
+   "tags": [
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "He is also the one who stays when the accusers have gone.",
+   "sentence": "He is also the one who stays when the accusers have gone.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Augustine, telling of the woman brought before him, put it in one line: [[quote:lpc.quote.the-wretched-woman-and-mercy]]",
+   "placed_quote": "lpc.quote.the-wretched-woman-and-mercy",
+   "sentence": "Augustine, telling of the woman brought before him, put it in one line: “This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and ‘one after another they all went away.’ The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and ‘again He wrote with His finger on the ground.’”",
+   "tags": [
+    "lpc.quote.the-wretched-woman-and-mercy"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "No one among us names an eyewitness, or a memory handed down from someone who saw him [[lpc.limit.no-chain-of-witnesses]].",
+   "sentence": "No one among us names an eyewitness, or a memory handed down from someone who saw him.",
+   "tags": [
+    "lpc.limit.no-chain-of-witnesses"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it [[lpc.limit.no-chain-of-witnesses]].",
+   "sentence": "Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it.",
+   "tags": [
+    "lpc.limit.no-chain-of-witnesses"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "We know him through that testimony, though none of us knew any of them.",
+   "sentence": "We know him through that testimony, though none of us knew any of them.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  }
+ ],
+ "offered": [
+  "lpc.limit.no-chain-of-witnesses",
+  "lpc.witness.marriage-a-threefold-good",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.term.the-flock",
+  "lpc.term.catechesis",
+  "lpc.story.election-of-cyprian",
+  "lpc.quote.a-hundred-thousand-sesterces",
+  "lpc.quote.bishop-of-bishops",
+  "lpc.witness.the-pattern-we-are-modelled-on",
+  "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+  "lpc.quote.the-wretched-woman-and-mercy",
+  "lpc.gravity.confessor-authority-vs-episcopal-peace"
+ ],
+ "raw_text": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out [[lpc.witness.the-pattern-we-are-modelled-on]]. We crucify our own flesh, and that is his cross in us. We are buried with him in the water, and we walk in a life made new, which is his rising in us [[lpc.witness.the-pattern-we-are-modelled-on]]. We hold this as real, not only as a mystery to admire, worked out in an ordinary life [[lpc.witness.the-pattern-we-are-modelled-on]].\n\nHe is also the one who stays when the accusers have gone. Augustine, telling of the woman brought before him, put it in one line: [[quote:lpc.quote.the-wretched-woman-and-mercy]]\n\nNo one among us names an eyewitness, or a memory handed down from someone who saw him [[lpc.limit.no-chain-of-witnesses]]. Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it [[lpc.limit.no-chain-of-witnesses]]. We know him through that testimony, though none of us knew any of them.\n",
+ "reply_shape": {
+  "placed": [
+   "lpc.quote.the-wretched-woman-and-mercy"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out. We crucify our own flesh, and that is his cross in us. We are buried with him in the water, and we walk in a life made new, which is his rising in us. We hold this as real, not only as a mystery to admire, worked out in an ordinary life.\n\nHe is also the one who stays when the accusers have gone. Augustine, telling of the woman brought before him, put it in one line: “This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and ‘one after another they all went away.’ The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and ‘again He wrote with His finger on the ground.’”\n\nNo one among us names an eyewitness, or a memory handed down from someone who saw him. Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it. We know him through that testimony, though none of us knew any of them.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on"
+    ],
+    "sentence": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out.",
+    "sources": [
+     {
+      "label": "His death and rising are not facts we simply affirm and set aside",
+      "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on"
+    ],
+    "sentence": "We are buried with him in the water, and we walk in a life made new, which is his rising in us.",
+    "sources": [
+     {
+      "label": "His death and rising are not facts we simply affirm and set aside",
+      "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-pattern-we-are-modelled-on"
+    ],
+    "sentence": "We hold this as real, not only as a mystery to admire, worked out in an ordinary life.",
+    "sources": [
+     {
+      "label": "His death and rising are not facts we simply affirm and set aside",
+      "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "sentence": "Augustine, telling of the woman brought before him, put it in one line: “This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and ‘one after another they all went away.’ The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and ‘again He wrote with His finger on the ground.’”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "This is the voice of Justice: Let her, the sinner, be punished, but not by sinners: let the law be fulfilled, but not by the transgressors of the law. This certainly is the voice of justice: by which justice, those men pierced through as if by a dart, looking into themselves and finding themselves guilty, “one after another all withdrew.” The two were left alone, the wretched woman and Mercy. But the Lord, having struck them through with that dart of justice, deigned not to heed their fall, but, turning away His look from them, “again He wrote with His finger on the ground.”",
+      "label": "Tractates on the Gospel of John, Tractate 33 on the Gospel of John — Augustine, our bishop at Hippo",
+      "means": "Augustine says that when the accusers had gone, only two were left: the wretched woman, and Mercy.",
+      "original": [
+       {
+        "file": "cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+        "label": "Latin",
+        "lines": "23617-23626"
+       }
+      ],
+      "record_id": "lpc.quote.the-wretched-woman-and-mercy",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Tractates on the Gospel of John, Ten Homilies on the First Epistle of John, Sermon on the Mount and Harmony of the Gospels, Nicene and Post-Nicene Fathers, Series I, vols. VI and VII",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vols. VI and VII, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml and cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+        "edition_date": null,
+        "locus": "Tractate 33 on the Gospel of John (NPNF Tractate XXXIII), section 5; English at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 5444-5447; Latin at cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt, lines 23617-23626",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-tractates-on-john-and-related-exegesis",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+          "label": "English",
+          "lines": "5444-5447"
+         },
+         {
+          "file": "cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+          "label": "Latin",
+          "lines": "23617-23626"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and “one after another they all went away.” The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and “again He wrote with His finger on the ground.”"
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.limit.no-chain-of-witnesses"
+    ],
+    "sentence": "No one among us names an eyewitness, or a memory handed down from someone who saw him.",
+    "sources": [
+     {
+      "label": "Had anyone among us known someone who saw him? No one among us names an eyewitness, or cl…",
+      "record_id": "lpc.limit.no-chain-of-witnesses",
+      "record_type": "honest_limit",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "the creed's own expository structure, received and taught rather than evidentially defended",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, A Treatise on Faith and the Creed, On the Creed: A Sermon to Catechumens, and Concerning Faith of Things Not Seen, Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+        "edition_date": null,
+        "locus": "the creed taught to catechumens directly, not argued toward",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-creedal-catechetical-works",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+         "year": 1886
+        },
+        "locus": "Book XXII, Chapter 5, arguing the resurrection's own credibility from the world's belief in the apostles' own testimony -- verified directly against cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 45334-45390",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-city-of-god",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.limit.no-chain-of-witnesses"
+    ],
+    "sentence": "Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it.",
+    "sources": [
+     {
+      "label": "Had anyone among us known someone who saw him? No one among us names an eyewitness, or cl…",
+      "record_id": "lpc.limit.no-chain-of-witnesses",
+      "record_type": "honest_limit",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "the creed's own expository structure, received and taught rather than evidentially defended",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, A Treatise on Faith and the Creed, On the Creed: A Sermon to Catechumens, and Concerning Faith of Things Not Seen, Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+        "edition_date": null,
+        "locus": "the creed taught to catechumens directly, not argued toward",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-creedal-catechetical-works",
+        "translator": null,
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+         "year": 1886
+        },
+        "locus": "Book XXII, Chapter 5, arguing the resurrection's own credibility from the world's belief in the apostles' own testimony -- verified directly against cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 45334-45390",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-city-of-god",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Tractates on the Gospel of John, Ten Homilies on the First Epistle of John, Sermon on the Mount and Harmony of the Gospels, Nicene and Post-Nicene Fathers, Series I, vols. VI and VII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vols. VI and VII, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml and cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+      "edition_date": null,
+      "locus": "Tractate 33 on the Gospel of John (NPNF Tractate XXXIII), section 5; English at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 5444-5447; Latin at cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt, lines 23617-23626",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-tractates-on-john-and-related-exegesis",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+        "label": "English",
+        "lines": "5444-5447"
+       },
+       {
+        "file": "cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+        "label": "Latin",
+        "lines": "23617-23626"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 455
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "1": {
+       "sentence": "We crucify our own flesh, and that is his cross in us.",
+       "tags": [
+        "lpc.witness.the-pattern-we-are-modelled-on"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.the-wretched-woman-and-mercy"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "He is also the one who stays when the accusers have gone.",
+       "tags": [
+        "lpc.quote.the-wretched-woman-and-mercy"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.limit.no-chain-of-witnesses"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "2": {
+       "sentence": "We know him through that testimony, though none of us knew any of them.",
+       "tags": [
+        "lpc.limit.no-chain-of-witnesses"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [
+     "lpc.quote.the-wretched-woman-and-mercy"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out [[lpc.witness.the-pattern-we-are-modelled-on]].",
+     "sentence": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out.",
+     "tags": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "We crucify our own flesh, and that is his cross in us.",
+     "sentence": "We crucify our own flesh, and that is his cross in us.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "We are buried with him in the water, and we walk in a life made new, which is his rising in us [[lpc.witness.the-pattern-we-are-modelled-on]].",
+     "sentence": "We are buried with him in the water, and we walk in a life made new, which is his rising in us.",
+     "tags": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "We hold this as real, not only as a mystery to admire, worked out in an ordinary life [[lpc.witness.the-pattern-we-are-modelled-on]].",
+     "sentence": "We hold this as real, not only as a mystery to admire, worked out in an ordinary life.",
+     "tags": [
+      "lpc.witness.the-pattern-we-are-modelled-on"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "He is also the one who stays when the accusers have gone.",
+     "sentence": "He is also the one who stays when the accusers have gone.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Augustine, telling of the woman brought before him, put it in one line: [[quote:lpc.quote.the-wretched-woman-and-mercy]]",
+     "placed_quote": "lpc.quote.the-wretched-woman-and-mercy",
+     "sentence": "Augustine, telling of the woman brought before him, put it in one line: “This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and ‘one after another they all went away.’ The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and ‘again He wrote with His finger on the ground.’”",
+     "tags": [
+      "lpc.quote.the-wretched-woman-and-mercy"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "No one among us names an eyewitness, or a memory handed down from someone who saw him [[lpc.limit.no-chain-of-witnesses]].",
+     "sentence": "No one among us names an eyewitness, or a memory handed down from someone who saw him.",
+     "tags": [
+      "lpc.limit.no-chain-of-witnesses"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it [[lpc.limit.no-chain-of-witnesses]].",
+     "sentence": "Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it.",
+     "tags": [
+      "lpc.limit.no-chain-of-witnesses"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "We know him through that testimony, though none of us knew any of them.",
+     "sentence": "We know him through that testimony, though none of us knew any of them.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "who",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.marriage-a-threefold-good",
+    "lpc.witness.no-salvation-outside-the-church",
+    "lpc.witness.the-pattern-we-are-modelled-on"
+   ],
+   "gravity": [
+    "lpc.gravity.confessor-authority-vs-episcopal-peace"
+   ],
+   "honest_limit": [
+    "lpc.limit.no-chain-of-witnesses"
+   ],
+   "quote": [
+    "lpc.quote.a-hundred-thousand-sesterces",
+    "lpc.quote.bishop-of-bishops",
+    "lpc.quote.who-should-despair-of-the-forgiveness-of-his-sins",
+    "lpc.quote.the-wretched-woman-and-mercy"
+   ],
+   "story": [
+    "lpc.story.election-of-cyprian"
+   ],
+   "term": [
+    "lpc.term.the-flock",
+    "lpc.term.catechesis"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [
+   {
+    "class": "inherited_ungrounded",
+    "sentence": "He is also the one who stays when the accusers have gone."
+   }
+  ],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [
+    "lpc.quote.the-wretched-woman-and-mercy"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "To us he is the pattern our own life is cut to: his cross, his burial, his rising and his going up to the Father were ordered so that we could live them out. We crucify our own flesh, and that is his cross in us. We are buried with him in the water, and we walk in a life made new, which is his rising in us. We hold this as real, not only as a mystery to admire, worked out in an ordinary life.\n\nHe is also the one who stays when the accusers have gone. Augustine, telling of the woman brought before him, put it in one line: “This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and ‘one after another they all went away.’ The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and ‘again He wrote with His finger on the ground.’”\n\nNo one among us names an eyewitness, or a memory handed down from someone who saw him. Augustine reasoned instead from the apostles themselves: plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it. We know him through that testimony, though none of us knew any of them.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 5,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 668,
+     "char_start": 72,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the NPNF English as printed. The capital 'M' in 'Mercy' is the translator's; the Latin misericordia is the plain word for mercy. 'Dart' renders telum, a thrown weapon.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.the-wretched-woman-and-mercy",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 5,
+     "surface": "“This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and ‘one after another they all went away.’ The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and ‘again He wrote with His finger on the ground.’”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "His death and rising are not facts we simply affirm and set aside",
+     "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Had anyone among us known someone who saw him? No one among us names an eyewitness, or cl…",
+     "record_id": "lpc.limit.no-chain-of-witnesses",
+     "record_type": "honest_limit",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "the creed's own expository structure, received and taught rather than evidentially defended",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, A Treatise on Faith and the Creed, On the Creed: A Sermon to Catechumens, and Concerning Faith of Things Not Seen, Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+       "edition_date": null,
+       "locus": "the creed taught to catechumens directly, not argued toward",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-creedal-catechetical-works",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+        "year": 1886
+       },
+       "locus": "Book XXII, Chapter 5, arguing the resurrection's own credibility from the world's belief in the apostles' own testimony -- verified directly against cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 45334-45390",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-city-of-god",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "His death and rising are not facts we simply affirm and set aside",
+     "record_id": "lpc.witness.the-pattern-we-are-modelled-on",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 53, 'Christ's Cross and Burial, Resurrection, Ascension, and Sitting Down at the Right Hand of God, are Images of the Christian Life' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, line 21778",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The text field is the NPNF English as printed. The capital 'M' in 'Mercy' is the translator's; the Latin misericordia is the plain word for mercy. 'Dart' renders telum, a thrown weapon.",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "This is the voice of Justice: Let her, the sinner, be punished, but not by sinners: let the law be fulfilled, but not by the transgressors of the law. This certainly is the voice of justice: by which justice, those men pierced through as if by a dart, looking into themselves and finding themselves guilty, “one after another all withdrew.” The two were left alone, the wretched woman and Mercy. But the Lord, having struck them through with that dart of justice, deigned not to heed their fall, but, turning away His look from them, “again He wrote with His finger on the ground.”",
+     "label": "Tractates on the Gospel of John, Tractate 33 on the Gospel of John — Augustine, our bishop at Hippo",
+     "means": "Augustine says that when the accusers had gone, only two were left: the wretched woman, and Mercy.",
+     "original": [
+      {
+       "file": "cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+       "label": "Latin",
+       "lines": "23617-23626"
+      }
+     ],
+     "record_id": "lpc.quote.the-wretched-woman-and-mercy",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Tractates on the Gospel of John, Ten Homilies on the First Epistle of John, Sermon on the Mount and Harmony of the Gospels, Nicene and Post-Nicene Fathers, Series I, vols. VI and VII",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vols. VI and VII, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml and cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+       "edition_date": null,
+       "locus": "Tractate 33 on the Gospel of John (NPNF Tractate XXXIII), section 5; English at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 5444-5447; Latin at cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt, lines 23617-23626",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-tractates-on-john-and-related-exegesis",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+         "label": "English",
+         "lines": "5444-5447"
+        },
+        {
+         "file": "cic/texts/augustine_in-ioannis-evangelium-tractatus-lat_migne-garnier1902-t3-pt2.txt",
+         "label": "Latin",
+         "lines": "23617-23626"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law. This certainly is the voice of justice. By that justice those men were pierced as if by a dart. They looked into themselves and found themselves guilty, and “one after another they all went away.” The two were left alone, the wretched woman and Mercy. The Lord had struck them through with that dart of justice. But He did not think their fall worth watching. He turned His gaze away from them, and “again He wrote with His finger on the ground.”",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Had anyone among us known someone who saw him? No one among us names an eyewitness, or cl…",
+     "record_id": "lpc.limit.no-chain-of-witnesses",
+     "record_type": "honest_limit",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "the creed's own expository structure, received and taught rather than evidentially defended",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, A Treatise on Faith and the Creed, On the Creed: A Sermon to Catechumens, and Concerning Faith of Things Not Seen, Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml",
+       "edition_date": null,
+       "locus": "the creed taught to catechumens directly, not argued toward",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-creedal-catechetical-works",
+       "translator": null,
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+        "year": 1886
+       },
+       "locus": "Book XXII, Chapter 5, arguing the resurrection's own credibility from the world's belief in the apostles' own testimony -- verified directly against cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 45334-45390",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-city-of-god",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 157,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 212,
+     "text_start": 158
+    },
+    {
+     "index": 2,
+     "text_end": 308,
+     "text_start": 213
+    },
+    {
+     "index": 3,
+     "text_end": 395,
+     "text_start": 309
+    },
+    {
+     "index": 4,
+     "text_end": 454,
+     "text_start": 397
+    },
+    {
+     "index": 5,
+     "text_end": 1123,
+     "text_start": 455
+    },
+    {
+     "index": 6,
+     "text_end": 1211,
+     "text_start": 1125
+    },
+    {
+     "index": 7,
+     "text_end": 1385,
+     "text_start": 1212
+    },
+    {
+     "index": 8,
+     "text_end": 1457,
+     "text_start": 1386
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "He is also the one who stays when the accusers have gone."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

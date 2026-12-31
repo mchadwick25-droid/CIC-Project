@@ -1,0 +1,80 @@
+{
+ "desert": {
+  "shape_tokens_est": 2004,
+  "world_prompt_tokens_est": {
+   "B": 18120,
+   "V": 21099
+  },
+  "added_tokens_est": 2979,
+  "section_in_block": [
+   1
+  ],
+  "block_has_cache_control": [
+   true
+  ],
+  "voice_calls_per_turn": {
+   "B": 1,
+   "V": 1
+  },
+  "turns_with_redraft": {
+   "B": 0,
+   "V": 0
+  },
+  "n": {
+   "B": 10,
+   "V": 10
+  }
+ },
+ "hal": {
+  "shape_tokens_est": 2004,
+  "world_prompt_tokens_est": {
+   "B": 17006,
+   "V": 19345
+  },
+  "added_tokens_est": 2339,
+  "section_in_block": [
+   1
+  ],
+  "block_has_cache_control": [
+   true
+  ],
+  "voice_calls_per_turn": {
+   "B": 1.1,
+   "V": 1
+  },
+  "turns_with_redraft": {
+   "B": 1,
+   "V": 0
+  },
+  "n": {
+   "B": 10,
+   "V": 10
+  }
+ },
+ "ijc": {
+  "shape_tokens_est": 2004,
+  "world_prompt_tokens_est": {
+   "B": 16334,
+   "V": 19043
+  },
+  "added_tokens_est": 2709,
+  "section_in_block": [
+   1
+  ],
+  "block_has_cache_control": [
+   true
+  ],
+  "voice_calls_per_turn": {
+   "B": 1.1,
+   "V": 1.2
+  },
+  "turns_with_redraft": {
+   "B": 1,
+   "V": 2
+  },
+  "n": {
+   "B": 10,
+   "V": 10
+  }
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "item_id": "i2af474494d9e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows the records closely, but it turns 'our favorite name' into 'what we called him most often', a frequency claim no record supports."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Physician image and the sinful woman are used as the record itself applies them, to the one who wants to believe and cannot."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not believing yet is not the same as being shut out' is presented as 'what we held', but the records frame the welcome around repentance, not around unbelief."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers with the world's response: the Physician, an open door, no forcing, and the cost of turning."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Teaching the record credits to 'the sage' is folded into a general 'we taught', which blurs one author's view into the community's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is warm and concrete, and uses the world's own images of the physician and the woman in tears."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that there were no living eyewitnesses and that the Abgar story is legend, not evidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, from the community's own hymns, letters and martyrs."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a personal question and does not lecture."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'An apostle sent to our king' and 'on the Persian side' assume background an ordinary adult will not have."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "We would call him what we called him most often: the Physician.",
+   "source_words": "we answered with our favorite name for him: the Physician.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text. 'Favorite' is turned into a frequency claim ('most often') that nothing in the record supports."
+  },
+  {
+   "answer_words": "And he does not turn away the one who is sorry.",
+   "source_words": "And he does not reject the one who repents",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text and tensions ('the world's welcome runs through repentance'). Type: other, a weakened paraphrase: being sorry is less than repenting, though the answer's last line partly restores the point."
+  },
+  {
+   "answer_words": "What we can tell you is what we held: that not believing yet is not the same as being shut out.",
+   "source_words": "God does not reject the penitent - concealment, not sin, is what blocks healing",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician positions; use_note.not_for 'an unconditional acceptance that bypasses repentance'. No cited record states this as a teaching about people who do not yet believe."
+  },
+  {
+   "answer_words": "We loved to tell, again and again, of a woman who came to him in tears past every watching eye. Her story was told among us again and again",
+   "source_words": "We also loved to preach about the woman who came to Jesus in tears, past every watching eye. Her story was told among us again and again",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.physician text. Type: other, a craft fault: 'again and again' is repeated in back-to-back sentences, and the woman is not identified as the sinful woman of Ephrem's homily."
+  }
+ ]
+}

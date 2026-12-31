@@ -1,0 +1,46 @@
+{
+ "item_id": "rdf05b0f92176",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Pearl hymn is quoted in a modern rendering placed in quotation marks rather than Morris's wording, a slip of form that keeps the meaning; the other facts match the records."},
+  "contextual_integrity": {"score": 2, "reason": "The Pearl passage is used as its own setting supports: turning the pearl is the method, and the hymn itself says the pearl fills him 'in the place of books, and the reading thereof'."},
+  "interpretive_fidelity": {"score": 1, "reason": "It spreads Ephrem's raza method to 'our people on both sides of the frontier', though the term record warns that Aphrahat's plainer typology should not be made equal to Ephrem's theory."},
+  "answers_the_question": {"score": 2, "reason": "It gives the approach and its purpose, reading for the hidden truth signs carry, in the first sentence."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Ephrem's dominance honestly, but still presents his way of reading as the shared practice of the whole world across both empires."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, built around the world's own image of the pearl turned in the hand."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the record comes from teachers and that how ordinary believers heard Scripture cannot be told."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the world's way of seeing, with its own terms and its own poet."},
+  "conversational_quality": {"score": 2, "reason": "A fitting length and direct for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Raza and shrara are only partly glossed, and 'daughter of the covenant' is used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words reaches past its own years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: symbol bound to truth, nature and Scripture read alike, and the pearl showing faces on every side so that the Son cannot be grasped."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty. It became a fountain, and from it I drank mysteries of the Son. I set it, my brothers, on the palm of my hand so I could examine it. I went to look at it from one side, and it showed faces on every side. I discovered that the Son cannot be grasped, since he is wholly Light.”",
+   "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty; it became a fountain, and I drank out of it mysteries of the Son. I put it, my brethren, upon the palm of my hand, that I might examine it: I went to look at it on one side, and it proved faces on all sides. I found out that the Son was incomprehensible, since He is wholly Light.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 21794-21801 (The Pearl, Hymn I.1): the quoted words are a modern rendering, not the source text"
+  },
+  {
+   "answer_words": "The same way of reading by symbol belonged to our people on both sides of the frontier, under different rulers and different dangers.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara, use_note.not_for and senses.evidential ('Aphrahat uses the same typological move more plainly'); the force record's wider claim is not backed by any source passage in the pack"
+  },
+  {
+   "answer_words": "No ordinary believer and no daughter of the covenant left words that were kept",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other (craft: term used without explanation)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.qyama: 'daughter of the covenant' needs a gloss for a general reader"
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg3"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs3" />
+  <g
+     transform="translate(93.85000000000002 21) scale(470)"
+     id="g3">
+    <g
+       transform="translate(0 0) scale(0.0013513513513513514)"
+       id="g2">
+      <path
+         fill="#CB6E52"
+         d="M61 301C146 184 328 250 510 234C323 257 92 235 61 400Z"
+         id="path1" />
+      <path
+         fill="#EDE5D6"
+         d="M0 709V188C0 69 71 0 205 0H510C190 33 62 31 62 197V709A31 31 0 0 1 0 709"
+         id="path2" />
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,93 @@
+{
+ "item_id": "rc6b468f74003",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The one quotation is wrong: the Arian saying was that there was a time when the Son was not, not 'when the Father was not'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Origen-Demetrius parting is placed in an answer about doctrinal disputes and spoken of as 'charges', when the records say Demetrius condemned an irregular ordination, not a doctrine."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'For most of our life the bishop settled it' and 'a council settled it at Nicaea' claim more than the records allow, since they describe teachers deciding first and the Nicene quarrel going on long after the council."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names who settled disputes early, but its evidence is thin, and it leaves out the best attested case of how a dispute was settled (Dionysius at Arsinoe)."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It flattens the world's changing pattern (teachers, then bishop, then council) into the bishop deciding 'for most of our life'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own line 'Teachers opened questions; bishops guarded the line'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid about Eusebius and the fairness of the charges, but presents Nicaea as settling the quarrel."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from inside, as one whose bishop 'carries that line'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one substance' and 'the great quarrel about the Son' are given without explanation, and 'our most loved teacher' is not named."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays within the world's years; 'all it came to mean' points to developments within the world's own fourth century rather than to later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline but leaves out the tradition's own reasoning, such as Origen's rule of apostolic tradition or why Athanasius reached for a word not found in Scripture."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Then brothers in our own house said of the Word, \"there was a time when the Father was not.\"",
+   "source_words": "When Arius taught that the Son was the first and highest creature, the council at Nicaea answered with homoousios",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.dw.was-jesus-god; the Arian watchword condemned at Nicaea is 'there was when he [the Son] was not'; no pack passage contains the reply's wording, and 'the Father was not' reverses the subject"
+  },
+  {
+   "answer_words": "For most of our life the bishop settled it, against what had always been received.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council. Early on, teachers argued. They used books, lectures, and letters. Authority went to proven wisdom.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils text"
+  },
+  {
+   "answer_words": "In the great quarrel about the Son, a council settled it at Nicaea.",
+   "source_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils (the emperor 'backed it with force'); alx.force.post-nicene-authority-shift (exile, synods); Ad Afros (npnf204 line 60954) shows the Nicene faith still contested by rival synods decades later"
+  },
+  {
+   "answer_words": "The parting of our most loved teacher and his bishop comes to us through Eusebius, who loves order. Whether the charges were fair, we cannot tell.",
+   "source_words": "a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils use_note not_for; alx.story.origen-demetrius; offered as evidence about doctrinal settlement without saying the matter was an ordination"
+  }
+ ]
+}

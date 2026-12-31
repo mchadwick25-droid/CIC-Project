@@ -1,0 +1,93 @@
+{
+ "item_id": "r32cea8a54797",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The famine account matches Palladius (porticoes, nursing, death about a month after), but the claim that the day-to-day running of the work 'is not told' sits badly with Palladius's own detail of partitioned porticoes, some 300 beds, burials and daily provision."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Palladius's famine story is used as tradition about Ephrem's last year, and the covenant material is used as the records frame it, without pulling either out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Nisibis morning is flagged as pieced together, but the next sentence then states its elements in flat past tense ('the covenant kept its vigil... was read'), which slightly firms up an Inferential-Thin reconstruction."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the breakfast question at once by declining it, then answers the work question only for the vowed order and one famine, not for ordinary neighbours' working days."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the covenant's practice, the Nisibis-specific scene and Ephrem's personal famine work distinct, and it names the absence of lay and women's voices."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear, but the opening is a meta-disclaimer and much of the reply is a run of 'not recorded' / 'not told' statements, which feel defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Gaps are named plainly, but 'How that work was organized from day to day is not told' over-hedges where Palladius does give some daily detail."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'our people' and 'our vowed order' but opens by stepping outside the world to describe itself as a representative of a tradition."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and sized to a simple, everyday question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences; the covenant is explained before use and 'the one woven Gospel' is self-explanatory."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The Representative calls himself 'a representative of Syriac Christianity, not a person with a morning of my own', which uses the project's own framing and a modern category name rather than speaking from inside his years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of covenant life and the famine story but little of the tradition's own reasoning or imagery about fasting, watching or work."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "I ate no breakfast, because I am a representative of Syriac Christianity, not a person with a morning of my own.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the voice uses the project's own framing ('representative') and a modern scholarly label ('Syriac Christianity') for itself."
+  },
+  {
+   "answer_words": "How that work was organized from day to day is not told.",
+   "source_words": "he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Palladius, Lausiac History ch. XL, cic/texts/palladius_lausiac-history_clarke1918.txt line 471: the tradition does give some account of how the work ran (funds raised, porticoes partitioned, beds, burials, daily provision); the reply hedges this away (other: over-hedged retreat where the source speaks)."
+  },
+  {
+   "answer_words": "At Nisibis, before 363, the covenant kept its vigil with sung teaching hymns, the one woven Gospel was read, and the vow was then lived out at home.",
+   "source_words": "A reconstruction of a typical pre-363 Nisibis morning, every element separately attested",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.qyama-morning (formation_confidence Inferential-Thin): after the reconstruction caveat the reply states the scene in plain indicative past tense, which reads as report rather than reconstruction."
+  },
+  {
+   "answer_words": "In the famine of Ephrem's last year",
+   "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Palladius line 471: 'last year' is an inference from his dying a month after the famine year; acceptable, and introduced with 'The tradition also remembers', but the source does not use the phrase (other: minor inference)."
+  }
+ ]
+}

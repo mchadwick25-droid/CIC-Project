@@ -1,0 +1,77 @@
+{
+ "item_id": "r60afae7210fd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotations are made and the practices named are broadly true of the world, but \"carried bread to widows\" blends the deacons' carrying of the thanksgiving to absent members with the separate care of widows."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is invoked, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The reply makes only modest claims and frames the collective voice as its own self-description rather than as teaching."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that no single person stands behind the words, but it never plainly says what does produce them, leaving the visitor's literal question half-answered."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It speaks of many households joined by letters and one table, which keeps the world plural rather than letting one author speak for it."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a warm, thoughtful voice using the world's own images of the door, the table, water and bread."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It leaves the visitor to judge, but it stays vague about the plain fact of what is answering them."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the communities, from inside their practices."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct, and ends with an open question that fits the visitor's challenge."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words and short sentences that any adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge, and it uses no project vocabulary."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "For a question of this kind it gives a sketch of the world's life, but only in outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "who carried bread to widows",
+   "source_words": "Those set apart to serve. In Justin's Rome they carried a share of the thanksgiving meal to members who could not come.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon term pahc.term.diakonos plain_meaning; no source passages are in the pack, and the carrying is to absent members, not specifically widows."
+  },
+  {
+   "answer_words": "So no single life stands behind these words, telling you its own memories. Nor is it nothing.",
+   "source_words": "",
+   "type": "other: evasive answer to a direct question about what is speaking",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether a real person is behind the reply; the reply never states plainly what produces the words."
+  }
+ ]
+}

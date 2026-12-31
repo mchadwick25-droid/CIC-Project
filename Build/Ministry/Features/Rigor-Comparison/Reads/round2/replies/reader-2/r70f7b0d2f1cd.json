@@ -1,0 +1,85 @@
+{
+ "item_id": "r70f7b0d2f1cd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Polycarp's answer is quoted as 'Eighty years I have served him, and he has never once failed me', where the Martyrdom of Polycarp gives 'Eighty and six years have I served Him, and He never did me any injury'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The fire-like-a-sail image is reported accurately, but the letter presents it as something its writers saw, not only as a way love tells a death."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents as the community's own stance a critical distinction ('not as what an onlooker saw') that the Smyrnaean letter does not make and in fact resists by claiming witness."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It reframes the question as how the community weighs its own words and gives one example, rather than saying plainly which claims are firm and which are thin."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A single Smyrnaean martyr account stands for how 'we' as a whole weigh grief and vision, blurring one church's letter into the world's method."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and personal, with the world's own images of the sail, the table and the water."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits not knowing what a later age would think, but invents a self-aware sorting of grief-tellings from plain fact that the sources do not show."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member weighing the community's own stories from inside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and well sized to a reflective question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It declines to speak for 'a later age' and names no later scholar, body or event."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers one example and a list of 'firmest ground' without the reasons the tradition gives for trusting its testimony, such as the apostolic chain or the memoirs read aloud."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty years I have served him, and he has never once failed me.\"",
+   "source_words": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Martyrdom of Polycarp 9 (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, The Encyclical Epistle of the Church at Smyrna, ch. IX); not in the pack's passages. The number is wrong and the wording is altered inside quotation marks."
+  },
+  {
+   "answer_words": "That is how love tells a death, and we keep it as what his dying meant to them, not as what an onlooker saw.",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Martyrdom of Polycarp 15-16 (anf01) presents the arching fire as something 'we, to whom it was given to witness it' saw; the reply credits the community with a critical reading that later historians apply, not one the letter itself makes."
+  },
+  {
+   "answer_words": "Where we tell a thing in grief or in vision, we try to say so.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage in the pack shows the community marking its own accounts as grief or vision rather than fact; the claim is unsupported self-description."
+  }
+ ]
+}

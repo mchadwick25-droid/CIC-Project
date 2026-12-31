@@ -1,0 +1,54 @@
+{
+ "item_id": "r6ecba813f882",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Pearl Hymn I passage is rightly attributed and keeps its meaning, but the words in quotation marks are a modern re-rendering, not Morris's text at npnf213 lines 21794-21801."},
+  "contextual_integrity": {"score": 2, "reason": "The pearl passage is used as it works in the hymn, where turning the pearl in the hand is itself the act of reading."},
+  "interpretive_fidelity": {"score": 1, "reason": "'The purpose of reading was never to collect facts from the page' is an absolute that one hymn cannot bear and that Aphrahat's literal arguments from Scripture cut against."},
+  "answers_the_question": {"score": 2, "reason": "The first paragraph states both approach and purpose directly."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It marks the method as taught most fully in Edessa's hymns and reaching the speaker by report, keeping Ephrem's fullest form distinct from the wider community's shared practice."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, built around the world's own image of the pearl with faces on every side."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that how ordinary believers read is not recorded."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the practice of reading and from one side of the frontier."},
+  "conversational_quality": {"score": 2, "reason": "Well sized, with a natural invitation at the close."},
+  "general_user_accessibility": {"score": 2, "reason": "Raza and shrara are explained before they are used, and the prose is plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Ephrem the Syrian' is the later Greek and Western epithet, not how a Syriac-speaking contemporary would name him."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinction of raza and shrara, its own text performing the method, and the reasoning that the sign is bound to its truth."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 9, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "So the purpose of reading was never to collect facts from the page.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage supports the absolute; Aphrahat's Demonstrations (npnf213, e.g. Dem. VIII and XVII) argue from the plain sense of Scripture."
+  },
+  {
+   "answer_words": "Ephrem the Syrian wrote",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "'The Syrian' is the epithet of later Greek and Latin tradition (compare the NPNF heading 'Ephraim Syrus'), not a Syriac speaker's own way of naming him."
+  },
+  {
+   "answer_words": "“One day, my brothers, I picked up a pearl. In it I saw mysteries of the Kingdom, likenesses and symbols of the Majesty.",
+   "source_words": "On a certain day a pearl did I take up, my brethren; I saw in it mysteries pertaining to the Kingdom; semblances and types of the Majesty;",
+   "type": "other: modern rendering presented in quotation marks as the author's own words",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 lines 21794-21801, Pearl Hymn I.1; meaning kept."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "The same way of reading by symbol belonged to our people on both sides of the border", "upheld": false, "reason": "The reply has just marked the method as taught most fully in Edessa's hymns and reaching the Persian side by report, so it does not equate Aphrahat's plainer typology with Ephrem's theory, and the world record states the shared practice."},
+  {"answer_words": "So the purpose of reading was never to collect facts from the page.", "upheld": true, "reason": "The absolute 'never' rests on one hymn and is contradicted by Aphrahat's literal arguments from Scripture."},
+  {"answer_words": "Ephrem the Syrian wrote", "upheld": true, "reason": "'The Syrian' is an outsider epithet from later Greek and Latin use, a single phrase that leans outside the speaker's own tradition."},
+  {"answer_words": "A thing that carries such a truth we call a raza, and the truth it shows is its shrara.", "upheld": false, "reason": "Raza is ordinary Syriac usage shared beyond Ephrem (Aphrahat himself writes 'hear in mystery'), and the reply does not claim the modern 'hidden power' synthesis."},
+  {"answer_words": "The same way of reading by symbol belonged to our people on both sides of the border, under different rulers and different dangers.", "upheld": false, "reason": "Same ruling as above: the reply distinguishes Ephrem's fullest teaching from the shared practice the world record describes."},
+  {"answer_words": "because lay believers left no words that were kept.", "upheld": false, "reason": "A member could say from inside the world that ordinary believers wrote nothing the church kept, so it claims no later knowledge."}
+ ]
+}

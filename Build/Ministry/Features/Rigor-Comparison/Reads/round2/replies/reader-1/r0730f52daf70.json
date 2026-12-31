@@ -1,0 +1,109 @@
+{
+ "item_id": "r0730f52daf70",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but 'never split from him' and the gloss 'the undivided one' are not what the sources say; Ephrem says the Only-Begotten 'departed from [being] with Deity' to dwell in the Virgin."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The ihidaya name is used as the core divine claim, though the records tie its double sense to the vowed life and say the teachers never state they meant both senses."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The name itself carries the claim' and 'The hymn is the argument' are offered as the world's teaching when they are interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the Son only in outline and defers the Spirit entirely, so the three-part question is only partly met."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Sung more than reasoned out in steps' makes Ephrem's hymn mode the whole world, when Aphrahat's Demonstration XVII argues in prose that 'Jesus our Lord is God, the Son of God'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The meta-talk of 'second stage' and 'third stage' and the abstract image of 'a formed eye' make it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the thin record on the Spirit, but uses that thinness to say nothing, though the pack's texts do mention the Spirit."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a confessing member ('We confess', 'we stand')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short for a deep question, and it holds back most of the answer behind a check-in."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The hymn is the argument' and 'the way a formed eye rests on what it sees' are hard to follow without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Now the second stage' and 'The Spirit is the third stage, and it waits' frame the reply in process terms from outside the world's voice."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It leaves out the tradition's own content in the pack, such as Aphrahat's titles 'God, the Son of God... Light of light' and Ephrem's 'begotten from the Godhead according to His nature', and offers a name and an image instead."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "He comes from the Father and is never split from him.",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, On Our Lord 1, npnf213 lines 22306-22309; no pack source states the 'never split' formulation."
+  },
+  {
+   "answer_words": "We call him the Only-Begotten, the undivided one (Iḥidaya). The name itself carries the claim.",
+   "source_words": "Whether our teachers meant both senses on purpose, they do not say.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ihidaya senses.informational and divergence_note: the double hearing is a modern-scholarship reading; 'undivided' belongs to the ascetic sense."
+  },
+  {
+   "answer_words": "Our teaching on the Father and the Son was sung more than reasoned out in steps.",
+   "source_words": "and prove concerning Him, that He Who came from God is the Son of God, and (is) God.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. XVII.2, npnf213 lines 27096-27412 (pack passage): a reasoned prose proof, not a hymn."
+  },
+  {
+   "answer_words": "The record we carry speaks of it more thinly than of the Son, and that thinness stays as it is.",
+   "source_words": "By the word Worm did the Spirit foreshow Him in parable ... The type that the Holy Ghost figured to-day its meaning was [explained.]",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, Nativity Hymn I, npnf213 lines 17524-17753 (pack passage); On Our Lord 2 also speaks of birth 'by the Spirit'. The reply gives nothing on the Spirit's relation to Father and Son."
+  },
+  {
+   "answer_words": "Now the second stage, which is how we hold it.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Process framing ('second stage', 'third stage') in the Representative's voice, not drawn from any world source."
+  },
+  {
+   "answer_words": "the way a formed eye rests on what it sees",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source uses this image; it is unexplained for a general visitor."
+  }
+ ]
+}

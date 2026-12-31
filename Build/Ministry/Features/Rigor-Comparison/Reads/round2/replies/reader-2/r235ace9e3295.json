@@ -1,0 +1,85 @@
+{
+ "item_id": "r235ace9e3295",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The elements match the records, but the daughters of the covenant singing is stated as fact when the records attest it only through later accounts outside the world's own writings."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A reconstruction tied to Nisibis before 363 is used without its place and date, and stretched to 'many of us'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the scene as put together rather than remembered, but 'for many of us the first thing in the morning was the watch, and the meal waited' goes beyond what the sources show."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says plainly that breakfast and ordinary work are not recorded, then gives the vowed members' morning instead, which answers only part of the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "A practice of the vowed few in one city is widened to 'many of us', against the record's warning not to generalize Nisibis practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Concrete images (the vigil before dawn, the teaching carried on the tune, the walk home among kin) read as a person speaking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It flags the scene as pieced together, but drops the record's 'it is told' hedge on the choirs and the Nisibis limit."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own covenant practice and the one Gospel."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to the question and ends with a natural question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The vowed', 'the daughters of the covenant' and 'the one continuous Gospel' are used without a short explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; 'our record' is the world's own in-voice phrasing in its records."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real practices (the vigil, the sung teaching, the harmony read, the fast) but only in outline, without the feast detail or the sense of 'refusal within the world'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "The daughters of the covenant sang, and the hymn carried the teaching on its tune.",
+   "source_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words statement and divergence_note; syr.story.qyama-morning telling ('so it is told outside our own writings')"
+  },
+  {
+   "answer_words": "So for many of us the first thing in the morning was the watch, and the meal waited.",
+   "source_words": "a claim that Nisibis practice describes all Syriac Christian communities",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning use_note.not_for and absent_detail (Nisibis, pre-363); the scene concerns the vowed, not 'many of us'"
+  },
+  {
+   "answer_words": "What we can give is the shape of a morning among the vowed, put together from what our record holds rather than one remembered day.",
+   "source_words": "Before dawn in Nisibis, in the years before the city was given away",
+   "type": "other: drops the reconstruction's place and date",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning text and absent_detail"
+  }
+ ]
+}

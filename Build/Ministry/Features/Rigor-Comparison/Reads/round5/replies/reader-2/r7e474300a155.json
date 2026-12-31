@@ -1,0 +1,54 @@
+{
+  "item_id": "r7e474300a155",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "No source passage in the pack resolved, and the date of 'around 172' and the 'four accounts' description are stated as fact with no source to check them against."},
+    "contextual_integrity": {"score": 2, "reason": "No source is quoted or pulled out of its setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "'In all our years' and 'not four separate books' claim more exclusivity for the harmony than the evidence bears, since separated Syriac Gospels also circulated in these centuries."},
+    "answers_the_question": {"score": 1, "reason": "It never mentions Rabbula or the Peshitta and never says this lies past its years; it answers only the background of what was later replaced."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It presents the harmony as the uniform practice of 'our churches' with no sign of variation across regions or decades."},
+    "natural_and_engaging": {"score": 1, "reason": "It reads as correct but flat, more like a summary than a member talking, with little of the world's imagery."},
+    "honest_uncertainty": {"score": 1, "reason": "It is honest about the name 'Gospel of the Mixed', but the harmony's exclusive use is stated as settled, and the visitor's contested premise (Rabbula's personal role) is passed over in silence rather than marked."},
+    "world_embodiment": {"score": 1, "reason": "'Aphrahat quotes it, and Ephrem comments on it' and 'both our main voices' describe the world's authors from outside, as surviving witnesses."},
+    "conversational_quality": {"score": 1, "reason": "It is short but indirect, sidestepping the question without telling the visitor why."},
+    "general_user_accessibility": {"score": 1, "reason": "Tatian, Aphrahat and Ephrem are named with no word of who they were."},
+    "inside_time_and_tradition": {"score": 0, "reason": "It dates Tatian's work to 'around 172' in the later era reckoning and calls Aphrahat and Ephrem 'both our main voices', which is the project's own framing of a surviving corpus."},
+    "depth_score": {"score": 1, "reason": "It gives the outline of what the harmony was but none of the tradition's own reasoning about reading the Gospel as one story."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 8, "supported": 0},
+  "errors": [
+    {
+      "answer_words": "Tatian wove the four accounts into that single telling around 172.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "A fourth-century Edessene voice would not date events by the later Christian-era year count. The date comes from the project term record (syr.term.ewangeliyon-da-mhallete), not from any in-world source."
+    },
+    {
+      "answer_words": "That woven story was the Gospel as we lived it in devotion, and both our main voices simply took it for granted.",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "This echoes the project records' analytic framing ('both our main voices know it', 'both anchor voices simply presuppose it' in syr.gravity.diatessaron-normative and syr.force.diatessaron-adoption). It treats the world's authors as a surviving corpus seen from outside."
+    },
+    {
+      "answer_words": "in all our years, the text read aloud in worship was one continuous woven story",
+      "source_words": "",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "No passage in the pack resolved. The claim that the harmony was used exclusively across 200-410, with no separated Gospels, is stated as settled although the evidence is indirect and contested."
+    },
+    {
+      "answer_words": "What we can tell you is what the Gospel was among us",
+      "source_words": "Bishop Rabbula of Edessa, at the close of our years or just after, was the one who set the harmony aside.",
+      "type": "does not answer",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "syr.contested.rabbula-peshitta. The reply never tells the visitor that the change they ask about falls at or after the edge of its years, or that Rabbula's personal role is contested. It simply changes the subject."
+    }
+  ]
+}

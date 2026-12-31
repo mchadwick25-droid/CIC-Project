@@ -1,0 +1,46 @@
+{
+ "item_id": "r4ad6cda2577e",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The covenant details and the Nisibis reconstruction match the records, but calling the covenant's 'working day' service alone departs from the record, which sends them back to 'their work in town'."},
+  "contextual_integrity": {"score": 2, "reason": "The Nisibis morning is kept to pre-363 Nisibis and offered as a reconstruction, as its record requires."},
+  "interpretive_fidelity": {"score": 1, "reason": "Saying flatly that no writing tells what anyone ate is more certain than any record here can show, and the covenant's 'work' is narrowed beyond the evidence."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that food and ordinary work are not recorded, then offers the nearest thing it can show."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the vowed covenant apart from ordinary neighbors and ties the morning to one city."},
+  "natural_and_engaging": {"score": 1, "reason": "It is readable, but the opening 'does not reach the table either' points back to something the visitor never heard, and the middle is a bit flat."},
+  "honest_uncertainty": {"score": 2, "reason": "It marks the morning plainly as a reconstruction and names the silence about feelings."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, from inside: 'our vowed order', 'our teaching hymns'."},
+  "conversational_quality": {"score": 2, "reason": "It is short and fits a question the sources can barely answer."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as the covenant and the woven Gospel are explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of covenant service and the vigil, but little of the world's own reasoning or imagery."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "What we can show you is the working day of the covenant, our vowed order. ... Their work was service to the congregation: the fast, the watch, the vigil, the singing.",
+   "source_words": "When the light is full, the covenanters keep their fast and go back to their own households and their work in town.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning telling, last paragraph; syr.term.qyama names their service but does not call it their whole working day"
+  },
+  {
+   "answer_words": "no writing of ours says what our neighbors ate, or how a farmer or a weaver among us spent a working day.",
+   "source_words": "No ordinary lay believer's own words survive.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.core.syriac thinness lists six silences, and food and daily work are not among them; no honest_limit record in the pack covers diet or labor"
+  },
+  {
+   "answer_words": "Our record does not reach the table either",
+   "source_words": "",
+   "type": "other: craft (the opening 'either' refers back to nothing the visitor saw)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "reply_seen_by_visitor, first sentence"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "item_id": "i96afe7f7e0ce",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The Persian bishops fought over their own chief's claim to first place.",
+   "source_words": "whether the sage himself held office is unknown, and the Persian hierarchy's early shape is knowable only through later tradition - both stay open",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.decides tensions. The dispute over Papa's primacy (c. 315) is part of the Persian hierarchy's early shape, which the record says is known only through later tradition. The outside referee notes that it rests mainly on much later sources, such as the acts of the Synod of Dadisho (424), which may be tendentious. The answer states it as plain fact. My filed error on the twenty-year vacancy did not cover this sentence."
+  },
+  {
+   "answer_words": "Our poet's madrashe - the teaching hymns sung in the churches - answered Bardaisan, Marcion, and Mani",
+   "source_words": "I am not ignorant that there were some very learned men who formerly flourished in Osroëne, as, for instance, Bardasanes ... and Harmonius, his son. It is related that this latter ... was the first to subdue his native tongue to meters and musical laws",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE III.16 (npnf202 lines 32040-32181) is a fifth-century Greek historian's 'It is related' report. It names only Bardaisan's circle. syr.term.madrasha says only that 'the church historians record Ephrem deliberately answering those songs with his own'. No cited record names Marcion or Mani. The picture of hymn answering rival hymn comes from later historians and hagiography, as the outside referee also notes, and the answer gives it in the world's own voice as plain fact without marking it."
+  },
+  {
+   "answer_words": "not by silencing them but by singing the true teaching louder",
+   "source_words": "Our great poet, who sang so well, could also be scornful. ... Our polemic flattened neighbors into demons' tools.",
+   "type": "other: softens a fault the record says must be told plainly",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.unsettled text and positions ('the polemical flattening of rivals is a fault the record itself displays'). syr.dw.unsettled is a cited record. The answer makes Ephrem's polemic sound gentle and only positive, singing 'louder' and not silencing, and leaves out the scorn the record tells the voice to state 'without softening'."
+  },
+  {
+   "answer_words": "But no settled machinery stood over the whole.",
+   "source_words": "episcopal authority was real: local bishops, occasional synods, one bishop at Nicaea",
+   "type": "other: Persian-side picture given for the whole world",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.decides positions. The world spans the Roman side as well (Nisibis to 363, Edessa). That church sat within the imperial conciliar church, and the answer itself names Nicaea, a council that ruled on disputed belief. The outside referee adds that Bishop Barse of Edessa was exiled under Valens (Chronicle of Edessa; Theodoret HE 4.16). Those texts are not among the provided passages. 'Over the whole' holds for Persia but reads the Roman side out."
+  }
+ ]
+}

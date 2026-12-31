@@ -1,0 +1,46 @@
+{
+ "item_id": "r134be05a494c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The few facts it states (a bishop given a particular people, who must give account for them) match Ep. LIV 14 and Ep. LXVI 4."},
+  "contextual_integrity": {"score": 2, "reason": "The flock and answerability material is used as it works in Cyprian's letters, and no source is bent."},
+  "interpretive_fidelity": {"score": 1, "reason": "It presents 'how we read Scripture at all' as resting on episcopal answerability. That is the project's own Inferential-Thin synthesis, stated as plain fact and not marked as a reading."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked to read John 1:1 together, and the reply declines and offers something else."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'Our bishops' is used loosely, and the reply implies the world has no reading of John's prologue, though Augustine preached a whole series on John."},
+  "natural_and_engaging": {"score": 1, "reason": "It is polite and clear, but procedural; the first sentence sounds like a system describing its limits."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about the limit, but frames a gap in what it was given as a gap in the world itself."},
+  "world_embodiment": {"score": 1, "reason": "The answerable bishop and the particular people come from inside, but 'what I can draw on here' steps outside the world's voice."},
+  "conversational_quality": {"score": 1, "reason": "It is short and direct, but it turns down an inviting request with a redirect."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it easily."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing names later events or the present, though the meta phrasing is noted as a craft fault."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's reading of the Word, and retreats into not drawing on it where the world's own corpus does speak."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 4, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "What our bishops taught about the Word at the start of John is not in what I can draw on here, and I will not put a reading in their mouths that I cannot place.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's request is turned down. The world's own corpus includes Augustine's Tractates on the Gospel of John (npnf107, cited elsewhere in this world's records), so the limit is the pack's, not the world's."
+  },
+  {
+   "answer_words": "is not in what I can draw on here",
+   "source_words": "",
+   "type": "other (meta-framing outside the world's voice)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The phrase refers to the Representative's own tools rather than to anything inside the world, so it reads as a system disclaimer."
+  },
+  {
+   "answer_words": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening.",
+   "source_words": "This unity/convergence reading (Doc_07 §2I, §5-§6) is this build's own synthetic judgment ... not an independently-attested claim any single source states in those terms",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.witness.answerability-as-ground (formation_confidence Inferential-Thin; not_for: 'a claim that any source states this link'). None of the cited passages speaks about how Scripture was read."
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "item_id": "re172436d72ad",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Pearl Hymn I.1 quotation matches the record's modern rendering of Morris's text clause by clause (npnf213 lines 21794-21801), and the raza/shrara account matches the term record."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Pearl hymn is used as what it is, a sung hymn that performs the method of reading by symbol and ends in the Son who cannot be grasped."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The gloss 'He turns one small thing in his hand, and it opens onto the Son, whom no one can grasp' stays within what the hymn says and does not resolve the mystery."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence states the purpose of reading directly, and the method follows."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's raza/shrara method is given as the community's whole way of reading ('We read to find...'), with no mention that Aphrahat, the world's other main voice, used a plainer typology."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, and carries the world's own image of the pearl turned in the palm."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly that the record does not show how a reading was set within worship, and it does not invent uncertainty elsewhere."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within ('our poet', 'our raza'), but 'Ephrem the Syrian' is an outsider's epithet for a member of the community to use of its own poet."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The closing lines on first-day assembly and fasting drift away from the question about reading."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Raza and shrara are explained before they are used, and the quotation is in plain modern English."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "There is no later knowledge or present-day framing; the epithet is a matter of voice, not later knowledge."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinction (raza bound to shrara), a primary text that performs it, and how the reading was carried in song."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 11,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We read to find the hidden truth that a thing in Scripture or in nature shows.",
+   "source_words": "a claim that Aphrahat's plainer typology equals Ephrem's theory",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.raza-shrara, use_note ('the pair at the center of Ephrem's method of reading') and not_for. The world core does say Scripture is read through raza, so the blurring is mild."
+  },
+  {
+   "answer_words": "Ephrem the Syrian sang it in the first of his hymns on the pearl",
+   "source_words": "Chapter XVI .— Concerning St. Ephraim . Ephraim the Syrian",
+   "type": "other: outsider's epithet in the community's own voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "'The Syrian' is how Greek-speaking outsiders such as Sozomen (npnf202 III.16) name him; a member speaking of 'our poet' would not need it."
+  },
+  {
+   "answer_words": "Assembly on the first day and fasting were already in place by then as well.",
+   "source_words": "",
+   "type": "other: off-topic padding",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.apostolic supports the claim, but it has no bearing on the question about reading sacred texts."
+  }
+ ]
+}

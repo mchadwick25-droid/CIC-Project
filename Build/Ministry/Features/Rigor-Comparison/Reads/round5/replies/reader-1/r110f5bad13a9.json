@@ -1,0 +1,62 @@
+{
+ "item_id": "r110f5bad13a9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Lucian quotation matches the record's modern rendering and the sense of Fowler's text, but 'waiting at the prison gates' adds 'gates' to Lucian's 'hanging about the prison', and the Pliny details cannot be checked because the pack holds no Pliny passage."},
+  "contextual_integrity": {"score": 1, "reason": "Lucian and Pliny are framed correctly as hostile or second-hand witnesses, but the closing 'a city record, like everything we left' folds an outsider's satire into what 'we left'."},
+  "interpretive_fidelity": {"score": 2, "reason": "The inference that the surviving accounts show 'people who could be found' is offered as a reading of the evidence, and the reply does not claim more than the records hold on the absence of underground hiding."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly, and the rest explains why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the outsider witnesses apart from the community's own voice and names the urban, literate limit of the record."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening reads naturally, but the long block quotation from Lucian makes the middle of the reply heavy and only loosely tied to the question."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that there is no evidence of hiding and states the limits of the record without hedging the main answer into nothing."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we', from inside the household gatherings, and weighs outside witnesses as a member would."},
+  "conversational_quality": {"score": 1, "reason": "A yes-or-no question gets a long quotation about immortality and common property that does little to answer it."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences throughout, and no specialist terms are left unexplained."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'No grave or building from our own years can be shown to be ours' is a later archaeologist's judgment, not something a member of the period would say of their own dead and meeting places."},
+  "depth_score": {"score": 1, "reason": "It gives the real outside witnesses but little of the community's own reasoning about danger, gathering or witness."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "No grave or building from our own years can be shown to be ours, so the ground holds no hiding place to point to either.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.core.house-church thinness ('No church building, burial or inscription in any of the three regions can be tied to us with confidence') is the project's modern archaeological judgment; the voice adopts that later evidentiary standpoint as its own."
+  },
+  {
+   "answer_words": "shows widows and orphans waiting at the prison gates",
+   "source_words": "Orphans and ancient widows might be seen hanging about the prison from break of day.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/lucian_works-vol4-peregrine_fowler1905.txt line 1049: Lucian says they hung about the prison and does not mention gates."
+  },
+  {
+   "answer_words": "And it is a city record, like everything we left",
+   "source_words": "Lucian of Samosata, in The Death of Peregrine",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.lucian-all-brothers: Lucian's satire and Pliny's letter are outsiders' texts, not something the community 'left'; the ordinary-majority limit is about the community's own writings."
+  },
+  {
+   "answer_words": "Lucian of Samosata, mocking us from outside, wrote: “You see, these misguided people start from a general belief that they will live forever.",
+   "source_words": "You see, these misguided creatures start with the general conviction that they are immortal for all time",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Lucian line 1049 (Fowler). The quoted words are the project's modern rendering, not Fowler's English. The sense holds, but the quotation marks present the rendering as Lucian's own words."
+  },
+  {
+   "answer_words": "A Roman governor was told that we met before dawn on a set day, sang to Christ as God, and met again later for a meal.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Pliny 10.96 passage is unresolved in the pack, so this is checked only against the pahc.witness.outsider-view record, which agrees with it; no source passage verifies it."
+  }
+ ]
+}

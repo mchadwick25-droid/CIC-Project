@@ -1,0 +1,77 @@
+{
+ "item_id": "rb084264e433a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its named facts (Aphrahat addressing an established covenant order, Ephrem's harmony commentary, the Abgar-Addai story, the late report of the choirs) match the records and the Addai and Eusebius passages."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Addai legend is used as the community's own story, as the Doctrine of Addai and Eusebius' note frame it, and the choir report is kept to its late setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'wrote in their own hand' slightly overstates what the record shows, since the hymns survive in copies rather than as autographs."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers directly by sorting its claims from firmest to weakest, which is what scrutiny would do, without claiming a later scholar's view."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Aphrahat, Ephrem and the community's legend distinct and does not let one voice stand for the rest."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The shelf image is fitting, but 'That is the first sorting' and the staged structure read a little stiffly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Saying the founding account 'cannot prove those letters were ever written' is softer than the world's own plain verdict that the story is legend, not history, and the main gaps (laity, women's own words, the Jewish side) go unmentioned."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member sorting its own sayings, not as an outside catalogue."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and direct and invites the visitor to test a specific claim."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It stays clear and avoids unexplained technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It explicitly declines to speak for 'another age' and never names later scholars or bodies."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a real sorting with concrete cases, but only two tiers and few of the world's own named strengths and silences."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 7,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The firmest is what our teachers wrote in their own hand.",
+   "source_words": "the poet's hymns were copied and kept among us",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges text; the writings survive in copies, not autographs, so 'in their own hand' is loose."
+  },
+  {
+   "answer_words": "we tell it as ours, but it cannot prove those letters were ever written",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "other: understated verdict; softens 'legend, not history' into a mere lack of proof",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE I.13 note, npnf201 lines 9436-9793; record syr.story.abgar-addai-legend absent_detail ('None of this is history')."
+  }
+ ]
+}

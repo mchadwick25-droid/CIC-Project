@@ -1,0 +1,101 @@
+{
+ "item_id": "r3f718ebae8de",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp details match the Martyrdom of Polycarp in anf01, but the quoted answer is a modern paraphrase set in quotation marks rather than the source's words, though the meaning holds."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The sail image is taken from a passage the Smyrnaeans present as eyewitness report, and the reply recasts it as love's telling rather than what onlookers saw, which loosens its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It claims the community keeps the fire miracle 'not as what an onlooker saw' and says 'where we tell a thing in grief or in vision, we try to say so', but the letter explicitly claims witness ('we, to whom it was given to witness it, beheld a great miracle')."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to predict a later age's verdict but answers the underlying question of strong and thin ground, though only through one example."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It attributes to the whole world a self-critical habit of marking grief and vision that no source shows, blurring the Smyrnaean letter's own view with the speaker's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking, with vivid imagery of the sail, the old man and the table."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names thin and strong ground, but the line it draws between them is asserted rather than shown and the uncertainty it attributes to the world is partly invented."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we', but its sorting of miracle from hard fact is a later historian's method laid over a member's voice."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to a broad question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "It avoids naming later ages, but its sorting of the martyr account into a miraculous telling and a firmer factual core leans on a later critical method rather than the world's own stance."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one well-chosen example and a brief list of firm ground, but little of the world's own reasoning about how it knows what it knows (the handed-on chain, the memoirs read aloud)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "\"Eighty-six years I have served him, and he has done me no wrong.\"",
+   "source_words": "Eighty and six years have I served Him, and He never did me any injury: how then can I blaspheme my King and my Saviour?",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, Martyrdom of Polycarp ch. IX, lines 3990-3992"
+  },
+  {
+   "answer_words": "That is how love tells a death, and we keep it as what his dying meant to them, not as what an onlooker saw.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle, and have been preserved that we might report to others what then took place.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, Martyrdom of Polycarp ch. XV, lines 4140-4142"
+  },
+  {
+   "answer_words": "Where we tell a thing in grief or in vision, we try to say so.",
+   "source_words": "we, to whom it was given to witness it, beheld a great miracle",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, Martyrdom of Polycarp ch. XV, lines 4140-4142; no pack passage shows such a practice"
+  },
+  {
+   "answer_words": "What we hold harder is plainer",
+   "source_words": "",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The Martyrdom of Polycarp tells the heavenly voice, the fire and the stadium answer on the same footing (ch. IX, XV); sorting a miraculous telling from a firmer historical core is a later critical method, not shown in any pack source."
+  },
+  {
+   "answer_words": "the fire curved around him like a sail filled with wind and would not touch him",
+   "source_words": "the fire, shaping itself into the form of an arch, like the sail of a ship when filled with the wind, encompassed as by a circle the body of the martyr. And he appeared within not like flesh which is burnt",
+   "type": "other: slight loosening of detail",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, Martyrdom of Polycarp ch. XV-XVI, lines 4143-4145, 4158-4159; 'would not touch him' compresses 'could not be consumed'"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+source_file: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895.txt
+assignments:
+- row_id: hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895--hallesche-nachrichten-v2
+  work: Hallesche Nachrichten, new edition, vol. 2 (1895)
+  author: hallesche-nachrichten
+  locus: the whole volume; the preface at file line 143
+  atlas_ids:
+  - german-pietism-spener-francke-halle
+  role: tradition
+  confidence: needs-ruling
+  note: The Halle Foundation's own printed reports from its pastors in Pennsylvania; this volume's reports fall mostly after the entry's window of reports to 1750. S-22 is not yet on the tree; whether the entry takes the text is the tree's question. OCR fair.

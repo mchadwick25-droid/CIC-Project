@@ -1,0 +1,93 @@
+{
+ "item_id": "rdad9ce82eed5",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow the records, but 'driven out by his own bishop' is stronger than Eusebius's account of Origen leaving for Caesarea amid Demetrius's hostility."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The marks of the catholic church and the shifts in authority are used as the records frame them, as what the world belonged to and how it changed."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-stage story of authority and 'we learned to use exile' are project synthesis stated as plain fact, and the pack's passages do not show them."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that it will not name an heir, and it gives the visitor a test for weighing any church's claim."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows the tensions inside the world (teacher against bishop, school against community, persuasion against force) instead of one smooth tradition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person talking, and it ends with a pointed challenge to any claimant."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It declines to name an heir and notes that the community side of the record is thin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('we were part of the catholic church') and from inside the world's idea of wholeness."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith' and 'Nicaea' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'We speak from before the divisions that shaped the churches you know' assumes knowledge of later splits the world could not have."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the marks of belonging and the threads inside the tradition but gives little of the world's own reasoning or texts behind them."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "We speak from before the divisions that shaped the churches you know, and we would rather say so than claim an heir.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church tensions; the current wording of the record took out the earlier 'We speak from before the splits that made today's map', and the reply puts that later knowledge of church divisions back in the voice"
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop",
+   "source_words": "Origen left for Caesarea (c. 231-234). Demetrius condemned the irregular ordination. ... The structure is well attested. The details rest on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.origen-demetrius-conflict description (HIGH-risk Eusebius transmission, HE VI.8, VI.23-26); the reply states the expulsion flatly and does not mark that it rests on Eusebius"
+  },
+  {
+   "answer_words": "after Nicaea we learned to use exile and condemnation ourselves",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only alx.dw.church-failure supports this, and its sources are unresolved in the pack; the bishop of Alexandria was himself sent into exile by emperors, so 'we used exile' needs a source the pack does not give"
+  },
+  {
+   "answer_words": "the rule of faith",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the term is listed as a mark of the church but never explained to the visitor"
+  }
+ ]
+}

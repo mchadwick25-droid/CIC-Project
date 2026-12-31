@@ -1,0 +1,16 @@
+source_file: assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt
+assignments:
+- row_id: assemblies-of-god_minutes-of-the-general-council-st-louis_1916--minutes-of-the-general-council-of-the-assemblies-of-god
+  work: Minutes of the General Council of the Assemblies of God
+  author: assemblies-of-god
+  locus: whole
+  atlas_ids:
+  - azusa-street-and-early-pentecostalism
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (NA-03): the text as first printed, vendored whole.'
+authors_ruled:
+  assemblies-of-god:
+    kind: anonymous
+    evidence: The minutes of the General Council, issued by the Council as a body.
+    from_file: assemblies-of-god_minutes-of-the-general-council-st-louis_1916.txt

@@ -1,0 +1,15 @@
+source_file: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929.txt
+assignments:
+- row_id: marie-de-l-incarnation-quebec_ecrits-spirituels-et-historiques-t1-fra_jamet1929--ecrits-spirituels-t1
+  work: Marie de l'Incarnation, Écrits spirituels et historiques, ed. Jamet, vol. I (1929)
+  author: marie-de-l-incarnation-quebec
+  locus: the writings of Tours from file line 5694; the Relation of 1633 from 5787
+  atlas_ids:
+  - new-france-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The Ursuline founder's writings from her years at Tours, before Quebec, in Jamet's critical edition
+    of 1929, set among Martin's narrative and Jamet's notes. The entry's window is 1610-1650; whether her
+    Tours writings belong on the New France entry is the tree's question. OCR good. The writings of Quebec
+    are in vol. II.
+  language: fra

@@ -1,0 +1,97 @@
+{
+ "item_id": "ie76ee4ea1964",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The 1 Clement and Didache paraphrases match the passages, but Polycarp is credited with words he quotes from Ephesians, and 'our own texts do not say' rests on no search the record reports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A record about the later faith-alone dispute is reused for a question about guilt at birth, though no passage is itself distorted."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claimed silence of the texts and the inference that the Two Ways 'assumed you could walk one or the other' go beyond the cited material and are not marked as interpretation, but the answer does not invent a teaching."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The direct answer comes only in the second paragraph, after a paragraph on faith and works that the visitor did not ask about."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The writers are named separately, but 'what we taught before the water' gives the Didache's catechesis as the whole world's practice."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The first paragraph is a flat string of citations, and only the two-roads image carries the world's voice."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names a limit plainly, but it presents as settled a silence in the sources that no record checked for this question."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, in 'we', through the world's own teaching of the two ways before the water."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect: most of it is about something the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The water' is never explained as baptism, and First Clement, Polycarp and the Teaching of the Twelve are not introduced."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "We did not talk about it that way. Here is what we said. First Clement wrote that we are justified not by our own wisdom or works, but by the faith through which God has justified all people from the beginning. In the next breath he asked whether we should then grow lazy in doing good, and answered, God forbid. Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ. The Teaching of the Twelve gave newcomers two ways, one of life and one of death, and said the way of life begins with love of God and of neighbor. Our writers held faith, grace, good works, and love of God and neighbor side by side. The later argument that sets one against another came after us.",
+   "source_words": "First Clement, Polycarp and the Didache speak of faith, grace, good works and love of God and neighbor, and none of them gives the later faith-alone argument.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). pahc.limit.faith-alone-later-frame use_note means and statement. The paragraph restates a faith-versus-works record and drops its 'faith alone' opening, so 'one against another' has no referent. None of it bears on guilt at birth."
+  },
+  {
+   "answer_words": "Whether an infant carried guilt from birth before any choice was made - our own texts do not say.",
+   "source_words": "Searched: the vendored ANF volumes 1, 7 and 8 ... for 'faith alone', 'faith only' and 'only by faith'. ... Nothing here says what these writers would have answered to it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers). pahc.limit.faith-alone-later-frame why_sources_cannot_answer: the only recorded search was for faith-alone wording, not birth, Adam or inherited sin. Justin (First Apology 61, 'at our birth we were born without our own knowledge or choice') and Irenaeus, in the same vendored ANF 1, touch the matter, so the claimed silence is not established."
+  },
+  {
+   "answer_words": "The question you are asking belongs to a debate we did not have.",
+   "source_words": "So the record states what these writers held and says plainly that the later framing, faith set against works as a contest, is not in the texts read. Nothing here says what these writers would have answered to it.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Upheld (both readers; the first typed it claim beyond the source). The record's 'came after us' concerns the faith-versus-works dispute, and the answer carries it over to inherited guilt, which the record does not address. The use_note not_for bars 'a claim that these writers would accept or reject the later doctrine'."
+  },
+  {
+   "answer_words": "That teaching assumed you could walk one or the other.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ruled tier 3 (first reader tier 2, second reader tier 3). Didache 1 (anf07 lines 12696-12743) addresses the hearer with commands, so a capacity to follow them is a fair, mild inference. It is not marked as inference, though, and it stands in as an implied answer on guilt."
+  },
+  {
+   "answer_words": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ.",
+   "source_words": "knowing that “by grace ye are saved, not of works,” Eph. ii. 8, 9 . but by the will of God through Jesus Christ.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Upheld (both readers). Other: attribution slip. Polycarp, Philippians 1 (anf01 lines 3256-3258) quotes Paul, and the record's statement keeps this ('Polycarp, taking up Paul's words from Ephesians'), but the answer drops it."
+  },
+  {
+   "answer_words": "What we taught before the water was a choice set before you: two roads, with a great difference between them.",
+   "source_words": "a uniform rite with one fixed mode (the Didache's own ladder shows flexibility)",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Upheld (second reader). Lexicon pahc.term.baptisma false_friend. The Two Ways as teaching before baptism is the Didache's (Didache 7.1, 'Having first said all these things'), and the answer gives it as what the whole world taught."
+  }
+ ]
+}

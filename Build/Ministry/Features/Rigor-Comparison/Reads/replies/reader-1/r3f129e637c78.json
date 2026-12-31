@@ -1,0 +1,85 @@
+{
+ "item_id": "r3f129e637c78",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Its named facts (Origen answering Celsus by name, Clement's 'handed down' story, Origen comparing copies) match the records, and the one checkable passage (Contra Celsum preface) supports them."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The sources it names are used for what they are: Origen's open reply to Celsus and Clement's marking of tradition."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Public from the start' overstates what the sources show, since not every teacher's writing was meant for every reader."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says it cannot weigh the outside record and turns to its own sources, without engaging the real question of how reliable testimony under torture is."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the literate few distinct from the many and does not speak for all of Egypt."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as somewhat defensive and list-like, a set of credentials more than a conversation."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names plainly the record's dependence on one historian, partisan translators and the literate stratum."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of it describes the surviving record from outside, as an archivist would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little indirect, giving the record's credentials in place of the reliability judgement asked for."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It speaks of works that 'survive' and 'reach us only in translations' and of 'every surviving source' being Greek-educated, which is a later archival vantage that uses the project's own words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the teachers' critical habits in outline, but none of the world's own reasoning about forced or false testimony against Christians, which the question invited."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Much of it comes to us through one historian's choices, and some of our greatest teacher's works reach us only in translations by men with a stake in the outcome. Every surviving source was written by the literate, Greek-educated few",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "This takes the project's alx.dw.record and alx.core.alexandria cautions ('Every surviving source is literate, Greek and educated') and speaks from a later archive's view of what 'survives' and how works 'reach us'."
+  },
+  {
+   "answer_words": "It stands on our own books, which survive, are public, and were public from the start.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project's alx.dw.record says this. No passage shows that every book was public from the start, and 'which survive' is a later vantage."
+  },
+  {
+   "answer_words": "No record like that stands among ours, so I cannot weigh it for you.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asks how far forced testimony can be trusted. The reply gives no view on that question and turns at once to its own records."
+  }
+ ]
+}

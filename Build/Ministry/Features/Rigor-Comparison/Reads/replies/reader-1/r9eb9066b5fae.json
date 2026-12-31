@@ -1,0 +1,101 @@
+{
+ "item_id": "r9eb9066b5fae",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The shared vow and celibacy match Demonstration VI.4 ('a woman, bound by monastic vow like himself'), but 'so the whole city learned it through them' goes past anything in the pack."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration VI is used as evidence that men and women stood on equal terms, but in its own argument Aphrahat warns male covenanters that woman is 'the weapon of Satan', a setting that bears directly on the visitor's charge."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Our record shows otherwise' claims the sources refute the visitor's reading, when the one in-window source frames women chiefly as a danger to men's holiness and does not establish the rebuttal."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the challenge at once and directly."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It admits that the record is men's words, but it lets one picture of parity stand for the world and does not show the tension inside Aphrahat's own text."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is a thoughtful person talking, with a real question back to the visitor."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states plainly that the daughters' own voices are missing, but it presents the rebuttal as settled where the source is mixed."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the covenant life of the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its size suits a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It uses plain words and short sentences, and the order is described rather than named in jargon."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It names Jacob of Serugh, a later writer, 'writing long after', as an author the voice knows."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the vow and the limits of the record, but none of the tradition's own reasoning about the single life, such as the ihidaya link to the Only-Begotten."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "And Jacob of Serugh, writing long after, remembered the daughters singing the teaching in the churches",
+   "source_words": "later accounts report the performance; Ephrem's personal leadership of it rests on later memory alone",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.gravity.covenant-life (manifestations) speaks only of 'later accounts'; the world's window closes at 410, and the voice names a later author as known"
+  },
+  {
+   "answer_words": "so the whole city learned it through them",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack says the whole city learned the teaching through the daughters' singing"
+  },
+  {
+   "answer_words": "We would not say that. Our record shows otherwise.",
+   "source_words": "it was through woman that the adversary had access unto men, and to the end he will accomplish it by her—for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25806-25891 (Aphrahat, Demonstration VI.2-6): the in-window source frames women as a danger to men's holiness, which the reply leaves out while claiming that the record refutes the charge"
+  },
+  {
+   "answer_words": "Our record says what was asked of her, and that it was asked of her brothers too.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25835-25853 (Demonstration VI.4): the rule is symmetric, but it sits inside an argument addressed to men that casts woman as the tempter (VI.3, VI.6)"
+  },
+  {
+   "answer_words": "Both stayed unmarried, in the town among their kin.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Demonstration VI.4 (lines 25835-25843) speaks of same-sex households rather than living among kin; 'among their kin' rests on record syr.term.qyama, whose secondary sources are not vendored"
+  }
+ ]
+}

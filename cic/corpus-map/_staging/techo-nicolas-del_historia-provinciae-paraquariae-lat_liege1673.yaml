@@ -1,0 +1,15 @@
+source_file: techo-nicolas-del_historia-provinciae-paraquariae-lat_liege1673.txt
+assignments:
+- row_id: techo-nicolas-del_historia-provinciae-paraquariae-lat_liege1673--historia-provinciae-paraquariae
+  work: Historia Provinciae Paraquariae Societatis Iesu (Liège, 1673)
+  author: techo-nicolas-del
+  locus: Book I from file line 2794 (host line 2782), the Guairá at file lines 4085-4086 and 5238-5638; Montoya
+    sent to the Guairá at file line 14675 (host line 14663); the whole history is file lines 2794 to 48914
+  atlas_ids:
+  - the-society-of-jesus
+  role: context
+  confidence: needs-ruling
+  note: The Latin original of Techo's Jesuit provincial history, written after the entry's window (1673); a
+    primary witness to how the Society told its own mission story, of which the Library also holds the Spanish
+    of 1897. OCR fair (long s as f); quotations need the page image. Held ahead of S-28.
+  language: lat

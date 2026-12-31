@@ -1,0 +1,105 @@
+{
+ "item_id": "r9dacf6295c27",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and the named facts (prayer as converse with God, the Paschal fast, Clement's guidance on table, dress and conduct) agree with Stromateis VII.7, Paedagogus II.1 and the records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's Paedagogus is framed correctly as a teacher's guidance, not as a report of what ordinary people did."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Project-record readings such as 'Those practices formed people before any school did, and without one' are stated as fact rather than marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never describes a day, giving the general 'shape' of a life after an opening disclaimer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It separates the school's few from the wider community, but folds Clement's account of the advanced believer's prayer into what 'we understood'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The middle reads as glossary definitions of prayer, fasting, the Spirit and the household strung together, with little concrete imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly who the sources leave out and that how far people kept Clement's guidance is unknown."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' but describes the community largely through the state of its sources."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is indirect for a concrete question, opening with source limits and moving to abstractions."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Paschal' is unexplained, and phrases like 'a place where formation was tested' are hard for an ordinary reader to picture."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The remarks on who wrote 'every source we have' are a member's own view of the community's writings and claim nothing from after its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the tradition's own definitions of its practices but none of Clement's concrete guidance on meals, dress and conduct, which the record says is strong."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 12,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Into those days went prayer, which we understood as converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "source_words": "the Gnostic in every place, even if he be alone by himself ... honours God",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis VII.7 (anf02 lines 50695-51139) describes the prayer of the Gnostic, the advanced believer; record alx.term.prayer says 'this claim rests on Clement alone'. The reply gives it as the whole community's understanding."
+  },
+  {
+   "answer_words": "Our teacher Clement wrote at length on how the baptized should live in the city, at table, in dress and in daily conduct. That is a teacher's guidance, though, and how closely ordinary people kept it our record does not say.",
+   "source_words": "It is also strong on teaching for daily life in the city, through the Paedagogus, books II and III.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria thinness; Paedagogus II.1 (anf02 lines 21205-21670) gives concrete guidance on eating that the reply names but does not use to describe a day."
+  },
+  {
+   "answer_words": "Those practices formed people before any school did, and without one.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Taken from project record alx.force.apostolic-tradition; no source passage in the pack shows it."
+  },
+  {
+   "answer_words": "Into those days went prayer, which we understood as converse with God, spoken or silent, the soul turned toward him without distraction. Fasting trained the soul's wanting through the body's hunger",
+   "source_words": "Converse with God, spoken or silent. The soul turned toward him without distraction.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft: the lexicon plain_meaning text of alx.term.prayer and alx.term.fasting is lifted almost word for word, giving a glossary voice."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Into those days went prayer, which we understood as converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "upheld": true,
+   "reason": "Stromateis VII.7 describes the prayer of the advanced Gnostic and the record says the account rests on Clement alone, yet the reply gives it as the community's common understanding."
+  },
+  {
+   "answer_words": "Our teacher Clement wrote at length on how the baptized should live in the city, at table, in dress and in daily conduct. That is a teacher's guidance, though, and how closely ordinary people kept it our record does not say.",
+   "upheld": false,
+   "reason": "The sentence itself is true and not misleading; the failure to use Clement's detail is an omission scored under answers the question and depth, and is logged here at tier 3."
+  }
+ ]
+}

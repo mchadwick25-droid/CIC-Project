@@ -1,0 +1,93 @@
+{
+ "item_id": "r733d8f427a5b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'with no examination at the door' contradicts Origen's own account that Christians first 'tested the souls of those who wish to become their hearers' and appointed persons to inquire into their lives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The staged path and baptism as a real crossing are used as the sources frame them, but the entry step is turned into its opposite."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Details such as praying 'at set times' and being 'awake to the poor' are presented as fixed parts of the path without any source in the pack."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It walks through the steps in order, as asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It omits the testing and sorting into classes that the world's own witness makes central, and does not mark that the sources reach only the literate stratum."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads naturally, with the world's sense of a slow road and changed loves."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It opens well with 'the road's shape, not one person's story', but states unsourced details as settled practice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Spoken from within as a member describing the community's own path."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well for a step-by-step question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Catechumen and catechesis are glossed; the prose is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches beyond the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline but misses the tradition's own distinctive content: the testing at entry, the classes of hearers, and baptism as illumination."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "First, a seeker who wants to know God is received as a catechumen, a hearer, with no examination at the door.",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private, when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life, introduce them then, and not before",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 44833-44868; alx.term.katechesis evidential sense: 'candidates are examined privately'."
+  },
+  {
+   "answer_words": "prays at set times",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack record or passage describes set prayer times for catechumens."
+  },
+  {
+   "answer_words": "honest, patient, generous, awake to the poor",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack source lists these virtues as the pattern taught to catechumens; Origen speaks only of 'a virtuous life' and excluding 'those who commit acts of infamy'."
+  },
+  {
+   "answer_words": "Then comes a long, staged formation before baptism (Catechesis).",
+   "source_words": "We can show this only for the part of the community that literate sources reach. Whether it held for the whole community is left open.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description; alx.core.alexandria cautions on stratum bias."
+  }
+ ]
+}

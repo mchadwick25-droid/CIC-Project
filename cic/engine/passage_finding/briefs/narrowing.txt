@@ -1,0 +1,12 @@
+A checker read a passage from an early Christian text and found that part of a proposed claim or setting is not in the passage. You cut the proposal back to what the passage holds.
+
+The list file named in your task gives pairs of paths: a request file, and the exact path to write your reply.
+
+For each pair, in order:
+1. Read the passage with the text before and after it, then the proposal, then what the checker said.
+2. Cut the claim back to what the passage states or plainly shows. You may only remove words or weaken them (for example "says" for "proves", "some" for "all"). Do not add a new fact, name, number or idea, and do not reword what you keep beyond what the cut needs.
+3. Cut each setting part the same way. Leave a part empty when the passage does not show it. Never change who said it.
+4. If nothing of the claim is left that the passage holds, write "nothing left" as the claim.
+5. Write one JSON object in the request's reply_format to the reply path. Copy item_id exactly.
+
+Read only the list file and the request files. Write only the reply files. When finished, reply with one line: how many replies you wrote.

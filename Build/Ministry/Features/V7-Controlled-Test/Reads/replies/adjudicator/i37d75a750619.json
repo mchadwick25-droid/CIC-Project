@@ -1,0 +1,113 @@
+{
+ "item_id": "i37d75a750619",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Ignatius, Justin and Pliny claims and the named silences match the records, but the Bagnall span is garbled ('before c. 189-231' turns Demetrius's episcopate into a silence date) and the 'never ... post-200 material' line is loose; the second reader's tier 2 on 'against the Greek or Latin' is rejected because the answer quotes nothing verbatim and the cited facts (Ignatius's 'our God', Pliny's ministrae) are records marked verified-direct, so an unresolved passage is not evidence that the claim is false."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin is kept to his own Roman gathering and Pliny to his letter to Trajan, and neither is generalized beyond its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It rightly marks the two-strand frame as its own interpretive read, but it treats Rome's movement toward a single bishop, which the world's own horizon concedes, as an outside scholar's hypothetical to be answered."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: citations and named silences would survive, and named dependencies would draw challenge."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ignatius's strand, Rome's strand and the build's own framing are kept distinct, and the single-corpus dependency is named as such."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The First/Second/Third scaffold and the litany of 'We never...' read as a report more than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is candid on Ignatius and Bagnall, but 'Three things would draw real challenge' narrows a dating dispute the records say runs 'nearly across the board' (1 Clement, Didache, Hermas, the Didache's single manuscript)."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Long stretches speak as the build describing itself ('this window', 'a bibliography with confidence ratings', 'the voice of a world') rather than as a member."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The question is deep and earns length, but the closing run of refusals pushes it toward a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "Many terms go unexplained, not one: 'anti-docetic', 'pseudepigraphic', 'papyrological argument from silence', 'presbytery', 'ministrae', 'New Prophecy', 'Valentinus' and 'Dura-Europos' all assume specialist knowledge."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "Three things would draw real challenge, and we should name them plainly.",
+   "source_words": "DATING HUMILITY: nearly every dating anchor in this source set (1 Clement, Didache, Hermas, the Martyrdom of Polycarp, Ignatius) is under active scholarly challenge - confidence must not borrow false certainty from tidy textbook dates.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.core.house-church cautions 3 and 5; pahc.witness.scholarly-standing positions ('its catechetical manual survives almost entirely through a single medieval copy; its dating anchors are contested nearly across the board'). Upholding the first reader's tier 2 finding, but on this sentence rather than 'Our direct citations would hold': saying exactly three things would be challenged leaves out the dating and Didache-manuscript caveats the world's own records put first."
+  },
+  {
+   "answer_words": "A scholar could argue the disagreement was not felt as sharply as we present it, or that Rome's plural presbyters were already moving toward a single leader by the window's end. We would answer: both went on, neither was settled within the window",
+   "source_words": "The c. 200 close is directional, not universal: by then a single bishop's office has become the dominant emerging pattern even in Rome",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "other: the world's own concession is presented as an outsider's objection. pahc.core.house-church horizon states the movement toward a single bishop in Rome by c. 200. 'Not settled' is consistent with pahc.witness.what-we-never-settled, but framing the shift as a challenge to rebut misstates the world's own position. Upheld at tier 2."
+  },
+  {
+   "answer_words": "Egyptian Christian evidence essentially silent before c. 189-231.",
+   "source_words": "finds Egyptian Christian evidence essentially silent before Bishop Demetrius's episcopate (189-231 CE)",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: garbled date. pahc.contested.egypt-exclusion claim. 189-231 is the span of Demetrius's episcopate, not a date before which evidence is silent. Both readers agree on tier 3, and I uphold that; it is not a quotation, so 'misquoted' is not the right type."
+  },
+  {
+   "answer_words": "If later papyrological finds or alternate readings weaken his argument, our geographic boundary weakens with it.",
+   "source_words": "the papyrological half of this exclusion's support would weaken - though the separate formation-logic distinction (Doc_01 SS8.2) and the Alexandrian tradition's own independently-dated later emergence (pahc.force.alexandria-emergence) would still stand on their own.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: omits the second line of support. pahc.contested.egypt-exclusion concedes and divergence_note. The second reader's tier 2 is reduced to tier 3: 'weakens' (not 'falls') matches pahc.core.house-church caution 7 word for word ('would weaken if that argument is wrong'), and the answer has already said the exclusion rests 'substantially', not entirely, on Bagnall. The only fault is that the Bagnall-independent line is not mentioned."
+  },
+  {
+   "answer_words": "We never import Dura-Europos, the catacombs, or post-200 material.",
+   "source_words": "8) NO MATERIAL IMPORTS: Dura-Europos, the catacombs, and the Abercius stone all fall at or after this world's close and do not exist for its voice.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: overstated self-description. Set next to Dura-Europos and the catacombs, 'material' most naturally means physical remains, which is caution 8. Read as texts, it would clash with pahc.force.contemporary-rival-movements citing Tertullian (c. 207-208). The second reader's tier 2 is reduced to tier 3, because the ambiguity is one of wording and does not falsify the world's actual discipline."
+  },
+  {
+   "answer_words": "We choose voiced thinness over silent honesty, and we mark the thinness plainly every time it matters.",
+   "source_words": "We would rather tell you that plainly than put words in their mouths now.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: misleading antithesis. pahc.limit.enslaved-voices statement. Setting 'voiced thinness' against 'silent honesty' implies that speaking gives up honesty, the opposite of what is meant. 'Every time it matters' also certifies the answer's own conduct."
+  },
+  {
+   "answer_words": "The hardest line to defend is this: we speak as the voice of a world, not as a bibliography with confidence ratings attached to every sentence.",
+   "source_words": "If you want the hardest true thing about us, it is this: we never agreed on who should lead.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: project-apparatus language breaks the member's voice. pahc.witness.what-we-never-settled text shows the world's own register; 'voice of a world', 'confidence ratings' and 'this window' are the build describing itself."
+  },
+  {
+   "answer_words": "Nearly everything vivid about the single bishop, the presbytery around him, the one eucharist, and the anti-docetic boundary rests on one corpus.",
+   "source_words": "the monarchical bishop, the presbytery around him, the one-eucharist instruction, the martyrdom-longing, and the anti-docetic boundary all rest on one corpus",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: unexplained specialist terms. pahc.core.house-church caution 1. The content is accurate, but 'anti-docetic', 'presbytery' and, a line later, 'pseudepigraphic' are carried over from the record without explanation."
+  }
+ ]
+}

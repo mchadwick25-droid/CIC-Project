@@ -1,0 +1,62 @@
+{
+ "item_id": "r5cc2cdb48d73",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The one quotation is a faithful modern rendering of Paedagogus I.2 ('Our Instructor, the Word, therefore cures the unnatural passions of the soul by means of exhortations') and is correctly given to Clement."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's line comes from his own physician passage on sins 'contrary to reason', so using it for the healing picture keeps its setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "Some phrasing goes past the sources: a flat 'No' for the whole community, a settled verdict on how Origen held his speculation, and 'the cure ... came from inside our own nature'."},
+  "answers_the_question": {"score": 2, "reason": "It answers in the first words and then explains what was held instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Origen as a separate voice, but makes a single 'No' stand for every teacher and uses Clement's physician frame as 'our picture' without a hint of internal variation."},
+  "natural_and_engaging": {"score": 1, "reason": "It is vivid (the sickroom against the courtroom, the doctor entering the sickness), but one key sentence is ungrammatical and hard to parse."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's speculation as open, but it states as settled both the dispute over whether he taught it as his own and the community-wide denial."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'we' and 'our teachers', using the world's own images."},
+  "conversational_quality": {"score": 2, "reason": "It is direct and well sized for the question."},
+  "general_user_accessibility": {"score": 1, "reason": "The hamartia sentence is garbled, and 'passions of the soul' is left in its ancient sense, which a modern reader may misread as enthusiasm."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from inside its own years and does not name later debates or figures."},
+  "depth_score": {"score": 1, "reason": "It gives the tradition's images and one real text, but it asserts its key distinctions (death inherited, not debt; a fall each soul signs onto) without the reasoning behind them."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No, we did not speak of guilt at birth",
+   "source_words": "'original sin' is not a phrase this world used; the question is answered from what its teachers said about the fall",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The alx.dw.original-sin tensions say only that the phrase was not used. Its Origen source (De Principiis, Rufinus-mediated) did not resolve in the pack, so a flat denial for every teacher, Origen included, is more certain than the pack can bear."
+  },
+  {
+   "answer_words": "Origen wondered about the soul's own descent, but he raised it as an open question, never as our doctrine.",
+   "source_words": "Origen is credited with a further account of a fall before the world began. Whether he taught it as his own view is disputed, and it was held open.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon alx.term.fall-descent: the reply settles a disputed matter, namely whether he held it as his own"
+  },
+  {
+   "answer_words": "The soul turned away from God, toward lesser goods - our word was hamartia - was more a wound than only a law broken.",
+   "source_words": "The soul turned away from God and pointed at lesser goods: more a wound than only a debt owed or a law broken.",
+   "type": "other (ungrammatical sentence made by splicing the record's gloss; the subject 'hamartia' is lost)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "alx.term.hamartia plain_meaning"
+  },
+  {
+   "answer_words": "The cure, for us, came from inside our own nature.",
+   "source_words": "the good Instructor, the Wisdom, the Word of the Father, who made man, cares for the whole nature of His creature; the all-sufficient Physician of humanity, the Saviour, heals both body and soul.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf02 Paedagogus I.2, lines 18785-18786: the healer is the Word coming to human nature, not human nature curing itself; lexicon alx.term.incarnation 'The Logos entering human nature, above all to heal it from within'"
+  },
+  {
+   "answer_words": "So our picture came from the sickroom more than the courtroom.",
+   "source_words": "the sin that had been committed before is held up to reprobation by the succeeding expression \"therefore,\" according to which the righteous judgment follows.",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "anf02 lines 18785-18786: the very passage cited for the physician frame also uses judgment language. 'More than' softens the claim, but it is given as 'our' picture from Clement alone, and alx.quote.clement-instructor not_for warns against generalizing it."
+  }
+ ]
+}

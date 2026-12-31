@@ -1,0 +1,89 @@
+{
+ "item_id": "i83097dca0f71",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The penitence details match the record, but the teaching is placed in Edessa when its source is Aphrahat, the Persian sage, and the claim that teachers 'did not expect anyone to arrive already certain' has no source."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's teaching on penitence for sin is recast as teaching about doubt, and an honest limit about the order of the baptismal service is recast as a limit on pastoral care, which changes the point of both."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Space for struggle was there, in the teaching' rests on treating unbelief as the wound of sin, which the record does not support, though the answer does mark what it cannot know about practice."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says 'Yes' at once but then spends most of its length on what cannot be known, giving little substance on how a struggling believer was held."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's fourth-century Persian teaching is blurred into the Edessa milieu of about 200, so whose view and which place are confused."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The field-surgeon image is strong, but the second paragraph turns into a chain of disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The uncertainty it states is borrowed from a baptismal-rite limit that does not fit, while the real gap (no source addresses doubt as such) goes unnamed."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It opens from inside, but 'Our record shows' and 'Our record never wrote down' slide into describing the archive from outside."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A short, warm opening is followed by an indirect paragraph about missing manuals and the city's religious mix."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout; the names (Marcion, Bardaisan) are lightly framed and do not block understanding."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "They talked about struggle the way field surgeons talk about wounds: everyone in this fight gets hurt, and the only deadly mistake is hiding the wound while it gets worse.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.penitence-prayer use_note, and text ('our pastoral craft was the medicine of penitence'; locus Demonstration VII, 'the whole teaching on penitents'). The wound is sin confessed in penitence, not difficulty believing. The answer swaps 'struggle' in for sin."
+  },
+  {
+   "answer_words": "Our teachers did not expect anyone to arrive already certain.",
+   "source_words": "penitence is medicine, confession is showing the wound, and the healer is bound to mercy and confidence",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "No cited record speaks of certainty, doubt or how converts were expected to arrive. The claim, and the closing 'Space for struggle was there, in the teaching', are supposition presented as teaching."
+  },
+  {
+   "answer_words": "No manual survives, no letter laying out who stood where or what was said in what order. The pieces are real and we can show you each of them: confession as medicine, the healer bound to silence, restoration to the community. Our record never wrote down how they fit together on an actual morning.",
+   "source_words": "What we kept is hymns and teaching: the font sung as a womb, the sealing set on each one, the covenant vow taken before the water. The pieces are real and we can show you each of them. Our record never wrote down how they fit together on an actual morning: who stood where, and what was said in what order.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence statement and use_note ('The record keeps the pieces of baptismal formation (the font, the sealing, the covenant vow) but no order of worship survives'). Its scope is 'the SEQUENCE only' of baptismal worship. The answer keeps its wording but swaps in the penitence pieces, so a limit about liturgy becomes a limit about pastoral care, where 'who stood where' makes no sense."
+  },
+  {
+   "answer_words": "And Edessa, where much of this teaching took shape, was a city of many religions",
+   "source_words": "Selections from the Hymns and Homilies of Ephraim the Syrian and from the Demonstrations of Aphrahat the Persian Sage.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: wrong place. The penitence teaching is Aphrahat's (syr.dw.penitence-prayer, years 337-344; npnf213 division path, 'Aphrahat the Persian Sage'). He wrote in the Persian Empire, not in Edessa. The Edessa force record describes the setting in which the community first took shape."
+  },
+  {
+   "answer_words": "pagans, a large Jewish community, Marcion's followers, Bardaisan's circle at the court. No single identity had hardened yet.",
+   "source_words": "Bardaisan at Abgar VIII's court while a church building stands by 201",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.frontier-plural-milieu manifestations. The plural court milieu it describes is about 200, while the teaching the answer cites is from 337-344, so two periods are joined. The pluralism point also does not bear on whether a doubter had a place. The force record's sources are unresolved or not vendored."
+  }
+ ]
+}

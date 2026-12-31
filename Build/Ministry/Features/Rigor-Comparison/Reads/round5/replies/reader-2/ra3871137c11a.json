@@ -1,0 +1,54 @@
+{
+ "item_id": "ra3871137c11a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Nothing is misquoted, but the flat opening 'No single person or court settled it for us' is not established by any passage, and the pack's own Catholicos record mentions a synod c. 315 that contested a bishop's primacy."},
+  "contextual_integrity": {"score": 1, "reason": "Records built to answer questions about Scripture's authority and surviving remains are pressed into an answer about settling doctrinal disputes, which loosens what they were made to show."},
+  "interpretive_fidelity": {"score": 1, "reason": "It moves from 'the records do not describe a decision' to 'no single person or court settled it', which states a supposition as fact."},
+  "answers_the_question": {"score": 1, "reason": "It gives a direct first line, but the substance is mostly that the process cannot be described, with the evidence half answered by listing kinds of writing."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Persian side distinct, but speaks of Ephrem's madrasha practice as simply how 'a congregation learned the faith' for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person, with the image of a congregation 'keeping the tune'."},
+  "honest_uncertainty": {"score": 1, "reason": "It states its limits plainly, but turns an absence of evidence into a firm claim that no person or court settled disputes."},
+  "world_embodiment": {"score": 1, "reason": "The evidence paragraph ('what we can show you is a few kinds of writing', 'the records I can draw on here') describes the world from outside, like a catalogue."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to a two-part question and answers each part in turn."},
+  "general_user_accessibility": {"score": 2, "reason": "Madrasha and Catholicos are explained; only 'the woven Gospel' is left a little unclear."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'None of the records I can draw on here' uses the project's corpus framing rather than the speaker's own world."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of teaching by worship and song but none of the world's own instances of contested teaching being met, such as Aphrahat's answers or Ephrem's hymns against rivals."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "No single person or court settled it for us.",
+   "source_words": "Papa's actual primacy was fiercely contested in his own lifetime by Miles of Susa and Aqib-Alaha at a synod c. 315.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.catholicos, evidential sense; no source passage in the pack supports the absence of any settling body"
+  },
+  {
+   "answer_words": "None of the records I can draw on here describes a dispute being brought to someone and decided, so how such a decision was actually reached, we cannot tell you.",
+   "source_words": "Papa's actual primacy was fiercely contested in his own lifetime by Miles of Susa and Aqib-Alaha at a synod c. 315.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "'The records I can draw on here' is the project's corpus framing; the pack's own term record also names a synod where a dispute was brought (syr.term.catholicos)"
+  },
+  {
+   "answer_words": "Doctrine itself was taught by singing it, in the teaching hymn, the madrasha, so a congregation learned the faith by keeping the tune.",
+   "source_words": "The stanzaic teaching hymn with refrain - Ephrem's dominant vehicle for theological argument",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.term.madrasha ties the practice to Ephrem; the Ephrem passages did not resolve, and Sozomen III.16 (npnf202 lines 32040-32181) shows only Harmonius's songs"
+  },
+  {
+   "answer_words": "Our letters date themselves to the year, our hymns were copied into books, and a short city chronicle was drawn from real archives.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.remains only; all its source passages failed to resolve, so none of these three claims is shown in the pack"
+  }
+ ]
+}

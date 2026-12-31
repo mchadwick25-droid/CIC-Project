@@ -1,0 +1,56 @@
+{
+ "item_id": "r1e5e49512f98",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius quotation matches the record's approved rendering of On the Incarnation 54, but the claim that the teachers named no unhealable wound is contradicted by Origen's own treatment of blasphemy against the Holy Spirit in On First Principles I.3.7."},
+  "contextual_integrity": {"score": 1, "reason": "Athanasius's line on the Word's deifying mission is stretched into the 'center' of a conviction about whether any sin is unforgivable, a loose but not reversing use."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents 'no sin puts a soul beyond God's reach' as what the world held, which the sources do not establish and Origen's own text qualifies by naming the relapsed sinner as guilty of blasphemy against the Spirit."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers the question directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's restoration hope is attributed to him, but the opening 'We held' turns a hopeful strand into the whole world's settled view."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own wound-and-physician and image imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks Origen's hope as held 'with open hands', yet flattens the real tension over the Gospel's unforgivable sin into near-settled hope."},
+  "world_embodiment": {"score": 2, "reason": "Speaks as a member through eikon, the physician, divine teaching and the soul's own turning."},
+  "conversational_quality": {"score": 2, "reason": "Sized to a serious question and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "The one Greek term, eikon, is glossed in place and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It speaks from within the world's years and names no later council, scholar or event."},
+  "depth_score": {"score": 1, "reason": "It gives the wound-and-healing frame and freedom, but omits the tradition's own direct handling of the sin against the Spirit, the text the question turns on."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the last paragraph has a long dashed sentence running well past 25 words."},
+  "no_ai_tells": {"score": 1, "reason": "The closing 'But the direction it points is real' line is a tidy summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "We did not name a wound so deep that the physician could not reach it.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772, contrasting forgivable sin against the Son of man with blasphemy against the Spirit."
+  },
+  {
+   "answer_words": "We held that no sin puts a soul beyond God's reach",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7, anf04 lines 23765-23772 draws a line between forgivable and unforgivable sin; the apokatastasis lexicon entry marks the restoration hope as an open question, not a world-wide holding."
+  },
+  {
+   "answer_words": "Athanasius put the center of that conviction plainly: “For he was made man, so that we might be made God...”",
+   "source_words": "By them we recognise His deifying mission.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Athanasius, On the Incarnation 54, npnf204 lines 18743-18744: the line names the goal of the incarnation, not a claim about the reach of forgiveness for every sin."
+  },
+  {
+   "answer_words": "our teachers found it harder to set a limit on God's healing than to extend it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage supports this generalisation about all the teachers; Origen I.3.7 (anf04 lines 23765-23772) does set a limit."
+  }
+ ]
+}

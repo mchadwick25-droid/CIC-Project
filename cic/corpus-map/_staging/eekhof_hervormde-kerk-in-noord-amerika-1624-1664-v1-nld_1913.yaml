@@ -1,0 +1,14 @@
+source_file: eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913.txt
+assignments:
+- row_id: eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913--hervormde-kerk-in-noord-amerika-v1
+  work: Eekhof, De Hervormde Kerk in Noord-Amerika (1624-1664), part I
+  author: eekhof
+  locus: the whole volume; the Michaelius chapter from file line 1379
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: context
+  confidence: needs-ruling
+  note: A Dutch scholar's history of 1913 of the Reformed church in New Netherland, quoting Michaelius's
+    letter of 1628 in Dutch excerpt. Context. S-39 is not yet on the tree; the sweep named dutch-further-reformation-and-refuge-culture
+    or the VOC entry as its nearest home.
+  language: nld

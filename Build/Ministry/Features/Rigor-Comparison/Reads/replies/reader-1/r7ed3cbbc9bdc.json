@@ -1,0 +1,93 @@
+{
+ "item_id": "r7ed3cbbc9bdc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Lucian rendering matches line 1049 of the Fowler text and the Didache path is accurately given, but 'taught in the open, house by house' is not in the Didache passages cited."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Lucian passage is about belief in immortality, brotherhood and shared goods, not about whether Christians hid, so it is used for a point it does not address, though the reply then fairly marks its mocking setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The flat 'No' and 'Outsiders ... did not describe a hidden people' go beyond what the cited sources establish; that the record is urban and literate does not show believers did not conceal themselves."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' in the first word."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks the Didache as one community's manual and the surviving record as the voice of a literate urban few."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with honest limits stated plainly and no clutter of disclaimers."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states its limits on the quiet majority well, but the opening 'No' and the claim about outsiders are more certain than the evidence it gives can support."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' and 'us' throughout, from inside the community's own memory."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The long Lucian quote takes up much of the reply without bearing on the question asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and followable, and Lucian is introduced before he is quoted."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks from inside its years and does not name later sites or events."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (urban, literate record; house teaching; outside mockery) but not the world's own evidence on where and when gatherings met or how visible they were, such as Justin's Sunday gathering in one place."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "What we did leave shows people being taught in the open, house by house.",
+   "source_words": "the Didache teaches the two ways first and then tells the reader to baptize (Didache 1:1 and 7:1)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf07 lines 12696-12904 and pahc.force.two-ways-catechetical-inheritance describe the content and order of teaching, not its being given 'in the open' or 'house by house'."
+  },
+  {
+   "answer_words": "Outsiders who watched us did not describe a hidden people either.",
+   "source_words": "You see, these misguided creatures start with the general conviction that they are immortal for all time",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lucian line 1049 says nothing about whether Christians hid; other outside witnesses of the period (Celsus's charge of secret associations, Pliny's report of meetings before dawn) point the other way, so the general statement about 'outsiders' is not supported (not in pack; not line-checked)."
+  },
+  {
+   "answer_words": "No. What we left is a city record, written in Antioch, the towns of Asia Minor and Rome by the few among us who could write.",
+   "source_words": "Most believers could not read and left no letters, so the surviving record is the voice of a few writers in the cities.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.ordinary-majority is a statement about who wrote the surviving texts; it is offered as the reason for 'No', which it does not support."
+  },
+  {
+   "answer_words": "Lucian of Samosata, a satirist mocking us from outside, wrote:",
+   "source_words": "a neutral or accurate account of how Christian belief worked",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Lucian line 1049: the quoted portion concerns immortality, brotherhood and common property; the nearby lines about orphans and widows at the prison and deputations from Asian cities would bear on visibility but are not used."
+  }
+ ]
+}

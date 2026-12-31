@@ -1,0 +1,81 @@
+{
+ "item_id": "i989e318a0d0e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Each named fact (about four letters, three rivals flattened into one 'deception', a quarrel over precedence that began before the persecution) matches the two records, though no source passage was resolved to check them against."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The polemic is kept local and one-sided, as the records frame it, and nothing is applied to Jewish people or practice today."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Our poet's gift for scorn unsettled us' gives the world an unease that the records say it did not record, where the records place the discomfort in the telling."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It names the polemic at once, but then says no one was troubled by it, and the last paragraph restates the question as one the visitor did not ask."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the sage, the poet and the bishops apart, but it blurs present-day telling with in-world reaction by making the poet's scorn something that 'unsettled us'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It opens on a fragment and grows defensive at the end ('We will not invent one to ease the discomfort')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the Jewish side is lost and that no Christian dissent survives, adding 'if it existed' without inventing a voice."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member owning its own record, including the tools for the fallen: confession, penitence and restoration."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short, but indirect, contradicting itself and then answering a question the visitor did not ask."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage', 'the poet', 'the sage's letters' and 'the persecution' are never identified for a general reader."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our poet's gift for scorn unsettled us in another way.",
+   "source_words": "Mostly, we did not see our failures as failures.; the discomfort belongs to the telling, not to an imagined in-world minority",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.failures text; syr.dw.unsettled tensions. syr.dw.unsettled says only 'Our great poet, who sang so well, could also be scornful.'"
+  },
+  {
+   "answer_words": "The one-sided argument with the Jews. ... No one of our own is on record as troubled by that.",
+   "source_words": "No one among us is on record as troubled by that.",
+   "type": "other: the answer contradicts itself, offering as what unsettled 'you' something it then says no one was troubled by",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.unsettled text; the answer does not mark the unease as belonging to the present telling."
+  },
+  {
+   "answer_words": "The question you are asking is whether anyone among us spoke against the anti-Jewish polemic, or named the one-sidedness as wrong.",
+   "source_words": "[question wording withheld] unsettled you?",
+   "type": "other: puts a question in the visitor's mouth that the visitor did not ask",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor's question."
+  },
+  {
+   "answer_words": "It fills roughly four of the sage's letters",
+   "source_words": "Roughly four of the sage's letters argue against the Jews with a bitterness the record never balances.",
+   "type": "other: unexplained insider reference ('the sage', 'letters')",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.failures text; the answer never says who the sage is or that the 'letters' are his Demonstrations."
+  }
+ ]
+}

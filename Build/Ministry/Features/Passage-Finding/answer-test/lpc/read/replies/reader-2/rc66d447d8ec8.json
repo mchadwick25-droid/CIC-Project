@@ -1,0 +1,46 @@
+{
+ "item_id": "rc66d447d8ec8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation matches the record's modern rendering of City of God I.9, but the reply then adds an invented claim that the chapter 'proves that every plague, sack and famine ... was God's way of correcting the wicked'."},
+  "contextual_integrity": {"score": 1, "reason": "The quotation is used within its own topic, why the good suffer with the wicked, but the chapter's wider argument is dropped, including its second, Job-like reason that the good are afflicted so their spirit may be proved."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims the chapter proves every calamity is correction of the wicked, which the source and the record's not_for both rule out."},
+  "answers_the_question": {"score": 1, "reason": "It gives one reason why the good suffer, but answers 'where was he' only by declining."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Augustine as the speaker and does not set his view up as the whole world's."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is humane, but a long block quotation and then a sentence that contradicts the next paragraph make it stiff and confusing."},
+  "honest_uncertainty": {"score": 0, "reason": "It first overstates ('proves that every plague') and then walks it back, so the reader is not told plainly what Augustine settles and what he leaves open."},
+  "world_embodiment": {"score": 1, "reason": "It mostly speaks as a member, but 'This one chapter' and 'that chapter passes no judgment' talk about a text from outside rather than from within the world's convictions."},
+  "conversational_quality": {"score": 1, "reason": "It is a fair length, but indirect on the deep question asked."},
+  "general_user_accessibility": {"score": 2, "reason": "The rendered quotation and the framing are plain enough for an ordinary adult."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It uses no later knowledge or present-day framing."},
+  "depth_score": {"score": 1, "reason": "It gives one of Augustine's reasons, but leaves out the same chapter's further reasoning (the good fail to rebuke sin; suffering proves the spirit, as in Job) that answers the question more fully."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 4, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "This one chapter proves that every plague, sack and famine that ever fell on a city was God's way of correcting the wicked.",
+   "source_words": "this seems to me to be one principal reason why the good are chastised along with the wicked ... Then, lastly, there is another reason why the good are afflicted with temporal calamities\u2014the reason which Job\u2019s case exemplifies: that the human spirit may be proved",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "City of God I.9, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 1899-1907; record lpc.quote.one-principal-reason-why-the-good-are-chastised not_for: 'a claim that Augustine gives this as the only reason the good suffer'"
+  },
+  {
+   "answer_words": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+   "source_words": "that the human spirit may be proved, and that it may be manifested with what fortitude of pious trust, and with how unmercenary a love, it cleaves to God.",
+   "type": "other: retreats from content the chapter gives",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "City of God I.9, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 1899-1907"
+  },
+  {
+   "answer_words": "This one chapter",
+   "source_words": "",
+   "type": "other: speaks about the evidence as a document rather than from within the world",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply wording; no source"
+  }
+ ]
+}

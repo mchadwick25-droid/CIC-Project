@@ -1,0 +1,13 @@
+source_file: le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691.txt
+assignments:
+- row_id: le-clercq-chrestien_nouvelle-relation-de-la-gaspesie-fra_1691--gaspesie
+  work: Le Clercq, Nouvelle relation de la Gaspésie (1691)
+  author: le-clercq-chrestien
+  locus: the whole book, from file line 19
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A Récollet missionary's account of his mission among the Mi'kmaq, written within the entry's window.
+    S-13 is not yet on the tree; whether the entry takes the text is the tree's question. French. OCR
+    fair.

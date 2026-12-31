@@ -1,0 +1,54 @@
+{
+ "item_id": "rcc960b584a28",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Trallians 9 rendering follows the shorter recension clause by clause, correctly drops the bracketed 'truly' before 'died', and the Didache cup prayer is paraphrased accurately."},
+  "contextual_integrity": {"score": 2, "reason": "Trallians 9 is used as the anti-docetic argument it is, and the Didache prayer is used as a thanksgiving over the cup."},
+  "interpretive_fidelity": {"score": 1, "reason": "Mostly within the sources, but 'the one through whom our thanks reached the Father' stretches the Didache, which says the vine was made known through Jesus, and 'None of us ... explained' is stated flatly where Ignatius does gesture at it."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly: a real man, our God, the one through whom thanks reached the Father."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Ignatius is named as one voice and others 'said the same thing more quietly', but the Didache's cup-first prayer is given as what 'we' did at the meal without marking it as one handbook's order."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member speaking, with the world's own images of the holy vine of David and stopping one's ears."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that no surviving writer worked out how calling Jesus God fits with God being one."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from inside, with 'our neighbors', 'our thanksgiving meal' and 'we thanked the Father'."},
+  "conversational_quality": {"score": 1, "reason": "The long block quotation takes up most of the first paragraph, which makes it a little long for an invitation to speak in her own words."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences, and eucharistia is glossed as the thanksgiving meal before it is named."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later councils, terms or the visitor's present."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the 'truly' chain against those who said he only seemed to suffer, the resurrection as the pledge of ours, the confession of him as God, and the Didache's thanksgiving through Jesus."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 12, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "He was also the one through whom our thanks reached the Father.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant; to Thee be the glory for ever.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9.2 (anf07, lines 12954-12977): what comes 'through Jesus' is the Father's making known of the vine and of life and knowledge, not the community's thanks; only the doxology in 9.4 ('glory and the power through Jesus Christ') comes near the claim."
+  },
+  {
+   "answer_words": "When we gave thanks over the cup at the thanksgiving meal, our eucharistia, we thanked the Father for the holy vine of David his servant",
+   "source_words": "Three independent voices across all three regions - the Didache, Ignatius, Justin - each attest a genuinely different order.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.term.eucharistia evidential sense and false_friend ('a uniform ritual with fixed prayers'); Justin, First Apology 65 gives a different form of thanksgiving. The reply presents one handbook's prayer as what 'we' said."
+  },
+  {
+   "answer_words": "None of us whose writing survives explained how calling him God fits with calling the Father God, when God is one.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record pahc.witness.jesus-as-god supports this, but its passage did not resolve. Ignatius, Ephesians 7 (shorter recension, anf01), does reach toward an account ('God existing in flesh ... both made and not made'). The statement holds against any worked-out doctrine but may be a little too absolute."
+  },
+  {
+   "answer_words": "Some among our neighbors said he only seemed to suffer",
+   "source_words": "",
+   "type": "other: claim not shown in the pack's passages",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Trallians 9 in the pack does not name the 'seemed to suffer' teaching. It appears in Trallians 10 (anf01), so the claim is true, but the pack's cited passage does not show it."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r442155fc1723",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The anti-Montanist rendering matches anf07 line 11308 clause by clause, and the Ignatius and Melito points agree with the sources and records."},
+  "contextual_integrity": {"score": 2, "reason": "The anti-Montanist passage is used as a hostile writer's report on the New Prophecy, and it is explicitly not offered as a second witness against a phantom Christ."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the sources bear: Ignatius's instruction, not proof it was followed, and the Melito fragment as possibly his."},
+  "answers_the_question": {"score": 2, "reason": "It answers both parts directly: no one settled doctrine for all; Ignatius tied it to the bishop; Asian gatherings judged the New Prophecy; and the evidence for this is thin."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's households distinct from Rome and names the anti-Montanist writer as a hostile voice from late in the period."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a frank member speaking, with images such as the phantom Christ and a rival's table."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly how thin the evidence is, gives the doubt about Melito, and states that no source shows a member acting on Ignatius's rule."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, of 'what we fought over' and 'lived beside us'."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a two-part question that asks for evidence."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion and the followers of Valentinus are named with no word of who they were, and 'the New Prophecy' is introduced only in passing."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'No one could yet call them beaten' leans slightly on knowing how these movements later fared."},
+  "depth_score": {"score": 1, "reason": "It is honest about the evidence but leaves out the world's other ways of judging teaching, such as the Didache's rule to hear no teacher who teaches another doctrine and Rome's appeal to the apostolic chain in 1 Clement."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Even then, Marcion, the followers of Valentinus and the New Prophecy still lived beside us, and no one could yet call them beaten.",
+   "source_words": "That instruction is itself this build's own disclosed corrective against reading later orthodoxy's settled verdict back into this window, not a further Documented fact",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.contested.rivals-undefeated 'concedes' field: the 'undefeated' framing is the project's own corrective. The word 'yet' hints at a later outcome the speaker could not know, though a speaker in the 190s could also mean only 'not beaten so far'."
+  },
+  {
+   "answer_words": "Our best witness that churches met to judge a dispute is about a new prophetic movement, not about doctrine of God.",
+   "source_words": "subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical",
+   "type": "other: understates what the source shows",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308: the source describes the gatherings examining 'novel doctrines' and rejecting them as heretical. This is a doctrinal judgment by gathering, so the visitor's question gets a more direct answer than the reply's framing allows, even though the dispute was not about God's nature."
+  },
+  {
+   "answer_words": "Rome's letters show nothing like that argument.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "This rests only on the pahc.gravity.boundary-drawing record ('It does not explain the Roman material, which shows nothing like it'); no Roman passage in the pack shows it either way."
+  }
+ ]
+}

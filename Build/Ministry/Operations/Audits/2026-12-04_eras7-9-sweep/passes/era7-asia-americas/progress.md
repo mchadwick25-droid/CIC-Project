@@ -1,0 +1,6 @@
+- roster read: eras 6-8 rows in region, 62 gap stories listed (none in my era/region 1517-1650: nearest are Montesinos 1511, Candida Xu 1680, Vaz 1687)
+- candidate list drafted; verifying sources (Bradford opened via archive.org historyofplymout01brad; Dobrizhoffer held)
+- Sources opened: Bradford 1912 (archive historyofplymout01brad), Whitaker 1613, Williams Bloudy Tenent 1848, Lery 1880; held: Dobrizhoffer, Muratori, Corwin, JR v28 v36, Beza t1, Legge, Sahagun t3, Marnas t1, Xavier (Coleridge) v1, Geddes, Winthrop v1, Rhodes. Writing deliverables next.
+- candidates.md written (18 candidates + 8 holds)
+- names.md and candidates.json written
+- summary.md: the write tool refused this file name for a subagent; the summary is returned in the handback message instead. All other files (candidates.md, names.md, candidates.json, progress.md) are on disk.

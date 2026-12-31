@@ -1,0 +1,72 @@
+{
+ "item_id": "r64c3bab2afa4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Athanasius line is exact, but the Dionysius quotation is a modern rendering, not the source's words, and 'teachers driven out by their bishops' turns one documented rupture into a plural pattern."},
+  "contextual_integrity": {"score": 1, "reason": "The Nepos conference, the plague and the church's failures are lifted from their own settings into an answer about who Jesus was, where they do not bear on the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "'Until they were persuaded' extends Coracion's persuasion to the whole group, and 'witness, not philanthropy' is the project's own framing presented as the community's."},
+  "answers_the_question": {"score": 1, "reason": "The opening sentences answer, but most of the reply drifts to doubt, Nepos, the plague and church failures."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It marks 'our school tradition', but presents the school's learning-as-formation without its time limit or its reliance on Clement and Origen."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a string of stitched record summaries rather than a person answering the visitor."},
+  "honest_uncertainty": {"score": 1, "reason": "It admits the church's failures, but states the school tradition and the outcome at Arsinoe more firmly than the records allow."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member throughout ('our brethren', 'our own record')."},
+  "conversational_quality": {"score": 0, "reason": "A long lecture that wanders well beyond a direct question about Jesus."},
+  "general_user_accessibility": {"score": 0, "reason": "The rule of faith, the Arsinoite villages, Nepos, the lapsed controversy and psyche all appear without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing it says falls outside the world's years or tradition."},
+  "depth_score": {"score": 1, "reason": "The Christology is correct but only sketched, and most of the length goes to topics other than who Jesus was."},
+  "readability_northstar": {"score": 1, "reason": "One long first paragraph carries many ideas, with several long, dash-nested sentences."},
+  "no_ai_tells": {"score": 1, "reason": "Assembled-summary feel, a stock 'X, not Y' line ('witness, not philanthropy') and a self-describing close ('We spoke from inside a world where...')."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 18, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Dionysius says: “In many other respects I approve of Nepos and love him. I do so for his faith, his hard work and his diligence in the Scriptures, and for his many psalms. Many of our people still delight in them. And I hold him in all the more reverence because he has gone to his rest before us. But the truth must be loved and honored most of all.”",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures, and for his extensive psalmody, with which many of the brethren are still delighted; and I hold him in the more reverence because he has gone to rest before us. But the truth should be loved and honored most of all.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf201 lines 41312-41317 (Eusebius HE VII.24.4); the quoted words are the project's modern_rendering, presented as Dionysius's own words"
+  },
+  {
+   "answer_words": "teachers driven out by their bishops",
+   "source_words": "Our greatest teacher was driven out by his own bishop, not by pagans.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text (one teacher, Origen, and one bishop, Demetrius); no pack source supports a plural pattern"
+  },
+  {
+   "answer_words": "Bishop Dionysius sat with them for three days of patient public argument until they were persuaded",
+   "source_words": "The leader of the other side, Coracion, was persuaded, and said so in front of everyone. Some of the other brethren, the account says, were glad at the spirit of agreement all had shown.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.arsinoite-conference text; Eusebius HE VII.24.6-9 (npnf201 lines 41335-41382); McGiffert's note says chiliasm 'still prevailed in some of the outlying districts of Egypt for a number of generations' (npnf201 lines 41227-41382)"
+  },
+  {
+   "answer_words": "most of our brethren fearlessly nursed the sick and died with them, taking on their own sickness",
+   "source_words": "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ. And they died with them most joyfully, taking the affliction of others",
+   "type": "other: garbled paraphrase - the source has them taking on the affliction of others",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf201 lines 41084-41127 (Eusebius HE VII.22.7)"
+  },
+  {
+   "answer_words": "That care was given as witness, not philanthropy.",
+   "source_words": "This world's own record frames the nursing as witness, not philanthropy",
+   "type": "other: project's own interpretive framing (modern_contrast) presented as the community's self-description",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.story.plague-nursing modern_contrast"
+  },
+  {
+   "answer_words": "When the churches in the Arsinoite villages split over a teaching, Bishop Dionysius sat with them",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question asks who Jesus was; the Nepos, plague and church-failure material does not address it"
+  }
+ ]
+}

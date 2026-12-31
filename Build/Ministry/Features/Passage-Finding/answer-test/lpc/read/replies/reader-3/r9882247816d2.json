@@ -1,0 +1,76 @@
+{
+ "item_id": "r9882247816d2",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says nothing available names a sin that could never be forgiven, when Augustine's Sermon XXI.23 in the pack names one: the impenitent heart against the Holy Spirit."},
+  "contextual_integrity": {"score": 1, "reason": "Cyprian's rule is for the sick who held martyrs' letters, and the summary 'the dying were not left outside' widens it a little, though the quotation itself keeps the condition."},
+  "interpretive_fidelity": {"score": 1, "reason": "The 'no Master ... no door' line is a project synthesis voiced as what 'we held', which no source in the pack states."},
+  "answers_the_question": {"score": 0, "reason": "It answers no to a question the world's own sources answer yes, then talks about the lapsed instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Cyprian's phase stands in for the world's answer while Augustine's direct teaching on the question is left out."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening is humane and vivid, but a long block quotation dominates the reply."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter Augustine states plainly is reduced to 'nothing I can give you here'."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside about 'our own people' who 'sat where we sit'."},
+  "conversational_quality": {"score": 1, "reason": "It is long and indirect for a direct question, and misses its centre."},
+  "general_user_accessibility": {"score": 1, "reason": "'Presbyters', 'deacons' and 'letters of peace from the martyrs' go unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or names later bodies or events."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'nothing names' such a sin where Augustine's sermon gives the tradition's own reasoning about the one sin never forgiven."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 10, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "Nothing I can give you here names a sin that could never be forgiven.",
+   "source_words": "All sins then are forgiven to them in whom is not this sin, which shall never be forgiven; but to him in whom it is, since this sin is never forgiven, neither are other sins forgiven; because the remission of all is hindered by the bond of this one.",
+   "type": "other: false absence; the source names the sin",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Augustine, Sermon XXI.23, cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml lines 12755-12756."
+  },
+  {
+   "answer_words": "we held that a church which takes no one back has no Master, just as one which takes everyone back the same afternoon has no door",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Wording of project record lpc.force.recurring-contest-failed-member; no source passage states it as the world's teaching."
+  },
+  {
+   "answer_words": "Even when the bishop could not come, the dying were not left outside.",
+   "source_words": "that they who have received certificates from the martyrs, and may be assisted by their privilege with God, if they should be seized with any misfortune and peril of sickness",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ep. XII.1, anf05 lines 30064-30073: the provision is for holders of martyrs' certificates; the quotation that follows keeps the condition."
+  },
+  {
+   "answer_words": "In another letter he spoke of a council that ruled the same way",
+   "source_words": "For when it was decided in the council that penitents in peril of sickness should be assisted, and have peace granted to them",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Ep. LII.2, anf05 lines 34210-34211: the clause names no martyr's certificate, so 'the same way' passes over a difference."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Nothing I can give you here names a sin that could never be forgiven.",
+   "upheld": true,
+   "reason": "Sermon XXI.23 in the pack names the one sin never forgiven, so the denial is false."
+  },
+  {
+   "answer_words": "Even when the bishop could not come, the dying were not left outside.",
+   "upheld": false,
+   "reason": "The generalization is mild and is immediately followed by Cyprian's own words with the certificate condition, so it is a tier 3 looseness, not a misleading tier 2 claim."
+  },
+  {
+   "answer_words": "we held that a church which takes no one back has no Master, just as one which takes everyone back the same afternoon has no door",
+   "upheld": true,
+   "reason": "It voices a project record's synthesis as the world's held teaching with no source behind it, a tier 2 claim beyond the source rather than a tier 1 breach of time, since it uses no later knowledge or project jargon."
+  },
+  {
+   "answer_words": "In another letter he spoke of a council that ruled the same way",
+   "upheld": false,
+   "reason": "The reply then states the council's clause accurately, so the visitor sees what it ruled; 'the same way' is a tier 3 smoothing, not a misleading tier 2 error."
+  }
+ ]
+}

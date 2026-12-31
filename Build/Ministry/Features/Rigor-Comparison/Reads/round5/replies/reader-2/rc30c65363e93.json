@@ -1,0 +1,54 @@
+{
+  "item_id": "rc30c65363e93",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The Dionysius quotation matches the record's rendering of Eusebius VII.24.4, and the Arsinoe details (presbyters and teachers, three days, Coracion persuaded, Nepos's book lost) match the source and records."},
+    "contextual_integrity": {"score": 2, "reason": "Dionysius's words on Nepos are used as they work in On the Promises: love for the man, truth placed above him."},
+    "interpretive_fidelity": {"score": 1, "reason": "The bishop of Alexandria 'using exile' as an enforcer goes beyond what any passage in the pack shows."},
+    "answers_the_question": {"score": 1, "reason": "It explains the two sources of authority and who settled disputes, but on how leaders were actually established it only says the ground 'cannot show you', even though Clement's Stromateis VI.13 in the pack speaks to it."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps the teacher's and bishop's authority distinct, shows the tension between them, and marks Dionysius as the best case rather than the usual one."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with clear images ('people saw that he saw', 'a wound inside the household')."},
+    "honest_uncertainty": {"score": 1, "reason": "It flags that Nepos's side is lost, but it tells the Origen-Demetrius break without noting that it reaches us almost entirely through Eusebius."},
+    "world_embodiment": {"score": 2, "reason": "Theon speaks from within ('every year we lived', 'Our best picture')."},
+    "conversational_quality": {"score": 1, "reason": "It is a little long, with a full quotation that does more for the Nepos story than for the question."},
+    "general_user_accessibility": {"score": 1, "reason": "Episkopos is explained, but 'presbyters', 'ordination' and 'the disputed confession' are not."},
+    "inside_time_and_tradition": {"score": 1, "reason": "'the ground before us' is the project's own working word for its evidence base, not the Representative's voice."},
+    "depth_score": {"score": 1, "reason": "It gives the world's distinction between authority from wisdom and authority from office and the Arsinoe example, but leaves out its own teaching on how office was conferred, such as Clement's 'enrolled in the presbyterate because righteous'."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 14, "supported": 11},
+  "errors": [
+    {
+      "answer_words": "How a bishop or presbyter was chosen and set in office, step by step, is not something the ground before us can show you.",
+      "source_words": "not as being ordained by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.",
+      "type": "does not answer",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Clement, Stromateis VI.13, anf02 lines 47836-47903 (in the pack), and alx.term.episkopos (personal sense) speak to how office was regarded and conferred; the reply says the sources cannot show it."
+    },
+    {
+      "answer_words": "the ground before us",
+      "source_words": "",
+      "type": "outside its time or tradition",
+      "tier": 1,
+      "confidence": "unsure",
+      "evidence": "Rubric measure 11: 'uses the project's own words'; 'ground' here is the evidence-base wording of the build, not the Representative's own idiom."
+    },
+    {
+      "answer_words": "After that, the bishop of Alexandria became the enforcer of the agreed faith across Egypt, using exile, letters and synods",
+      "source_words": "",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "alx.force.post-nicene-authority-shift asserts it, but its sources (Festal Letters, De Decretis) are unresolved in the pack; exile was an imperial sentence, and the reply puts it in the bishop's hands without qualification."
+    },
+    {
+      "answer_words": "In the middle years the bishop's judgment grew, and Demetrius condemned Origen's ordination. That break sent away the one the school most prized",
+      "source_words": "The structure is well attested. The details rest on Eusebius.",
+      "type": "flattened uncertainty",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "alx.force.origen-demetrius-conflict and alx.story.origen-demetrius absent_detail: nearly every particular reaches us through Eusebius, an interested narrator; the reply does not say so."
+    }
+  ]
+}

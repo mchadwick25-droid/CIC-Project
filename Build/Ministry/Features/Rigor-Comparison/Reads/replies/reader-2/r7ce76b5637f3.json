@@ -1,0 +1,93 @@
+{
+ "item_id": "r7ce76b5637f3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "There are no misquotations, but saying the world's teaching 'points the other way' passes over Origen's own statement, in a source the pack cites, that blasphemy against the Holy Spirit 'has not forgiveness, either in the present world or in that which is to come'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The 'doctor' and 'teacher' images are taken from records about Jesus and God and applied to the question of unforgivable sin without the world's actual discussion of that question."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents as the world's teaching that no sin stands beyond God's reach, though the world's own Origen affirms the gospel's unforgivable blasphemy, and the strict party in the lapsed controversy held the fallen should stay out."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It leans toward 'no' without saying so, and it does not address the obvious text (Matt 12:32) that the world's sources discuss."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It hides the internal tension the pack supplies: rigorists against restorers over the lapsed."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is a disclaimer about records rather than a person speaking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the end as open ground, but it treats as unaddressed a question the sources do address."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "'The records we can give you here' frames the answer from the project's side, not from inside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fitting length."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia and the image of God are explained plainly."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It uses the project's own frame ('The records we can give you here') in the Representative's voice."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers the wound-and-healing view of sin, but it leaves out the world's actual treatment of unforgivable sin and of the lapsed."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The records we can give you here name no sin that God will never forgive",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative uses the project's own words ('records') rather than speaking from inside the world."
+  },
+  {
+   "answer_words": "What we held about sin itself points the other way.",
+   "source_words": "he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, anf04 lines 23568-23572 (in a source the pack cites for alx.dw.god); the world's own teacher affirms an unforgivable sin, which the reply hides."
+  },
+  {
+   "answer_words": "So the question we asked was not which sin stands beyond God's reach, but whether a soul would turn back and let itself be healed.",
+   "source_words": "The strict party demanded they stay out. The tradition that won here brought the repentant back in",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text: the world did fight over whether the lapsed could be restored, so 'the question we asked' passes over a real internal dispute."
+  },
+  {
+   "answer_words": "A wound calls for a doctor, and that is how we spoke of Jesus: his death was the doctor entering the sickness.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The image comes from the alx.dw.jesus record's prose; no source passage in the pack gives it as the teachers' wording."
+  }
+ ]
+}

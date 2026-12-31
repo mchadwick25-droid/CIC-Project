@@ -1,0 +1,99 @@
+{
+ "item_id": "r4d1503e1e15d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Tatian's harmony around 172, Aphrahat quoting it and Ephrem commenting on it match the records, but 'does not survive as a whole book among us' is false for the world's own years, when the harmony was read whole."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled from its setting, and the harmony is described in its role in worship as the records give it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'For all our years ... not four books side by side' claims more than can be borne, since the separated Old Syriac Gospels also belong to the period."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that its record cannot judge Rabbula's act, which lies past its years, and then gives what the change would have touched."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The harmony is presented as the sole Gospel of every church for every year, with no sign that separated Gospels were also in use."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, built around the image of the Gospel heard as one unfolding story."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about Rabbula and about the date of the Syriac name, but it states the harmony's exclusive use as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, of 'our churches' and 'our people' hearing the Gospel in worship."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct, and fitted to a question it can only partly meet."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Harmony' is explained as four accounts woven into one telling, and the Syriac name is glossed."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'Even that harmony does not survive as a whole book among us' tells of the text's later loss, a fact from after the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline (one woven Gospel, two witnesses) but little of why the single story mattered in the tradition's own reading."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Even that harmony does not survive as a whole book among us.",
+   "source_words": "a surviving book (the harmony survives only in fragments and translations)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete false_friend and senses.evidential. The loss of the whole text is a fact about later survival, and within the world's years Ephrem had the whole harmony to comment on (syr.gravity.diatessaron-normative)."
+  },
+  {
+   "answer_words": "For all our years, the Gospel in our churches was one continuous story, not four books side by side.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage resolved in the pack. The separated Old Syriac Gospels (Sinaitic and Curetonian) belong to the same centuries, so an exclusive claim for every church and every year overstates what can be known."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Even that harmony does not survive as a whole book among us.",
+   "upheld": true,
+   "reason": "The harmony was read whole in the world's own years, and its loss as a book is known only from after them."
+  },
+  {
+   "answer_words": "If you want to weigh what was lost or gained when it was set aside, our record can show you what was there, but not what came after it.",
+   "upheld": false,
+   "reason": "It takes up the visitor's own premise conditionally, and in the same breath it says the record cannot reach what came after, so the voice does not claim the later event as its own knowledge."
+  },
+  {
+   "answer_words": "If you want to weigh what was lost or gained when it was set aside",
+   "upheld": false,
+   "reason": "Same words as the ruling above: this is the visitor's premise, not later knowledge claimed by the voice."
+  },
+  {
+   "answer_words": "For all our years, the Gospel in our churches was one continuous story, not four books side by side.",
+   "upheld": true,
+   "reason": "The separated Old Syriac Gospels belong to the period, so an exclusive claim for every church and every year is more certain than the evidence allows."
+  }
+ ]
+}

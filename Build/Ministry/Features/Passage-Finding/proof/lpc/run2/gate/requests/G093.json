@@ -1,0 +1,34 @@
+{
+ "item_id": "G093",
+ "reader": "R4",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "On the words of the Gospel, John vi. 53, ‘Except ye eat the flesh,’ etc., and on the words of the apostles. And the Psalms. Against the Pelagians.",
+ "text_before": "violence; it is gentle, it is sweet; it is the very sweetness that draweth thee. Is not a sheep drawn, when fresh grass is shown to it in its hunger? Yet I imagine that it is not bodily driven on, but fast bound by desire. In such wise do thou come too to Christ; do not conceive of long journeyings; where thou believest, there thou comest. For unto Him, who is everywhere we come by love, not by sailing. But forasmuch as even in this kind of voyage, waves and tempests of divers temptations abound; believe on the Crucified; that thy faith may be able to ascend the Wood. Thou shalt not sink, but shalt be borne upon the Wood. Thus, even thus, amid the waves of this world did he sail, who said, “But God forbid that I should glory, save in the Cross of our Lord Jesus Christ.”",
+ "passage": "3. But wonderful it is, that when Christ Crucified is preached, two hear, one despiseth, the other ascendeth. Let him that despiseth, impute it to himself; let not him that ascendeth, arrogate it to himself. For he hath heard from the True Master; “No man cometh unto Me, except it were given unto him of My Father.” Let him joy, that it hath been given; let him render thanks to Him who giveth it, with a humble, not an arrogant heart; lest what he hath attained through humility, he lose through pride. For even they who are already walking in this way of righteousness, if they attribute it to themselves, and to their own strength, perish out of it. And therefore Holy Scripture teaching us humility saith by the Apostle, “Work out your own salvation with fear and trembling.” And lest hereupon they should attribute ought to themselves, because he said, “Work,” he subjoined immediately, “For it is God who worketh in you both to will and to do of His good pleasure.” “It is God who worketh in you;” therefore “with fear and trembling,” make a valley, receive the rain. Low grounds are filled, high grounds are dried up. Grace is rain. Why dost thou marvel then, if “God resist the proud, and giveth grace unto the lowly”? Therefore, “with fear and trembling;” that is, with humility. “Be not high-minded, but fear.” Fear that thou mayest be filled; be not high-minded, lest thou be dried up.",
+ "text_after": "4. But you will say, “I am walking in this way already; once there was need for me to learn, there was need for me to know by the teaching of the law what I had to do: now I have the free choice of the will; who shall withdraw me from this way?” If thou read carefully, thou wilt find that a certain man began to uplift himself, on a certain abundance of his, which he had nevertheless received; but that the Lord in mercy, to teach him humility, took away what He had given; and he was on a sudden reduced to poverty, and confessing the mercy of God in his recollection, he said, “In my abundance I said, I shall never be moved.” “In my abundance I said.” But I said it, I who am a man said it; “All men are liars, I said.” Therefore, “in",
+ "proposal": {
+  "speaker": "Lucian",
+  "setting": {
+   "said_by": "Lucian",
+   "to_whom": "his hearers",
+   "occasion": "a sermon on John 6, 'Except ye eat the flesh', against the Pelagians",
+   "answers": "the question why one who hears the preaching rises and another scorns it"
+  },
+  "claim": "The passage shows that Augustine marvels that when Christ crucified is preached, two hear, one scorns and one rises, and the one who rises must not claim credit."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

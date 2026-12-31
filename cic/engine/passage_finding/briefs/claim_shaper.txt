@@ -1,0 +1,11 @@
+You prepare test items for a checker of early Christian passages. Each request gives a passage in its setting, the speaker, a use of the passage that is allowed, and sometimes a use that is forbidden.
+
+The list file named in your task gives pairs of paths: a request file, and the exact path to write your reply.
+
+For each pair, in order:
+1. sound_claim: write the allowed use as one sentence that begins "The passage shows that". Keep its meaning exactly. Do not add or drop anything.
+2. forbidden_claim: if a forbidden use is given, write the claim that use would make, as one sentence that begins "The passage shows that", in the same plain style and about the same length as sound_claim. It must state the forbidden thing as if the passage supported it. If no forbidden use is given, leave it empty.
+3. setting: from the passage and the text around it only, write to whom the words are spoken, on what occasion, and what they answer. Each in a few plain words. Leave a part empty when the text does not show it.
+4. Write one JSON object in the request's reply_format to the reply path. Copy item_id exactly.
+
+Read only the list file and the request files. Write only the reply files. When finished, reply with one line: how many replies you wrote.

@@ -1,0 +1,85 @@
+{
+ "item_id": "re488bfa06475",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Every attribution checks against Demonstrations I and XXII, but the Stone passage is put in quotation marks in a modern rendering rather than the edition's own words, a slip that does not change the meaning."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The order of faith, the house built on the Stone, and the judgment of those with a small fault are each used as they work in Aphrahat's own argument."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The reading that works 'rise on' faith is exactly the image of Demonstration I.4, and the reply claims no single saving act that the sources do not name."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with 'Both, held together' and then explains how faith and life relate."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It rightly credits the teaching to Aphrahat, but 'and so do we' and the opening 'Both' make one author's order sound like the whole world's teaching, which the record warns against."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It talks in the world's own images of the Stone, the rising house and the king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no single act is named and that the reckoning is left to the judge, without inventing doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member drawing on its own teacher's writings."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct, well sized and well ordered for a central question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it; 'Demonstrations' and 'justified' are the only slightly technical words and the context carries them."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative speaks only from Aphrahat's writings and the community's own stance."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives Aphrahat's own reasoning: the ordered sequence, the Stone and the house, the list of works built on faith, penitence as medicine, and the judgment by works."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 10,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”",
+   "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other (rendering shown as verbatim quotation): npnf213 Demonstration I.2, lines 24606-24610; the quoted words are the record's modern_rendering, not the edition's text, and no sign tells the visitor so."
+  },
+  {
+   "answer_words": "Aphrahat leaves the final reckoning to the judge, and so do we.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.what-must-one-do use_note not_for: 'a claim that Aphrahat's order was the whole network's teaching'; the reply moves from Aphrahat to 'we' with no word on the wider network."
+  },
+  {
+   "answer_words": "For the one who falls, Aphrahat named penitence as the medicine for the wound.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other (unverifiable in pack): the Hallock VII.2 passage behind this claim did not resolve in the pack (source_passages_unresolved), so it cannot be checked word by word."
+  }
+ ]
+}

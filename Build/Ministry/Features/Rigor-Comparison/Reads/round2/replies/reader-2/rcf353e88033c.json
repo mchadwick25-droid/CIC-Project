@@ -1,0 +1,101 @@
+{
+ "item_id": "rcf353e88033c",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a teaching for Aphrahat, that the vowed life was the only true way to be a Christian, which no source or record supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Nisibis-specific reconstruction of a pre-363 morning is offered without its place and time, so it reads as general practice."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents an invented exclusivist claim as Aphrahat's teaching and as the whole community's belief."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says plainly that no breakfast or work-day is recorded, but then swaps in the vowed few's dawn vigil for the ordinary day the visitor asked about."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "'As Aphrahat taught, and so all of us held' makes one author speak for the whole world, and on a point that is false."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally, with concrete images of the dawn watch and the return home to kin."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the scene as reconstruction, but states the daughters' singing flatly, though the records say this is told only outside the world's own writings."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's practices of vow, vigil and fast."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and ends with a fitting question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms such as the vow and the daughters of the covenant are explained in passing well enough to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the covenant vigil in outline but little of the ordinary believers' life the visitor asked about, and its one doctrinal claim is invented."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "As Aphrahat taught, and so all of us held, the vowed life was the only true way to be a Christian.",
+   "source_words": "They are vowed to celibacy and service, yet they stay inside the ordinary congregation.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Records syr.term.qyama and syr.core.syriac (formation_logic) present the covenant as an order within the ordinary congregation; Aphrahat Demonstration VI (npnf213 lines 25634-26374) exhorts to watchfulness but says nothing that makes the vow the only true way to be a Christian."
+  },
+  {
+   "answer_words": "and so all of us held",
+   "source_words": "Ephrem's writings drown out every other voice ... They are not a fair cross-section.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.core.syriac cautions 9 and thinness ('No ordinary lay believer's own words survive'), so nothing shows what 'all of us held'."
+  },
+  {
+   "answer_words": "The daughters of the covenant sang, and the hymn carried the teaching on its tune.",
+   "source_words": "It is told, though none of our own writings says so, that the daughters of the covenant sang our teaching in the churches.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.limit.f5-women-own-words statement and divergence_note ('This rating does not cover their singing in the churches. That rests only on later men's accounts')."
+  },
+  {
+   "answer_words": "What we can give is the shape of a morning among the vowed",
+   "source_words": "a claim that Nisibis practice describes all Syriac Christian communities",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning use_note not_for and absent_detail; the reconstruction is limited to pre-363 Nisibis, which the reply does not say."
+  },
+  {
+   "answer_words": "So for many of us the first thing in the morning was the watch, and the meal waited.",
+   "source_words": "the interior experience of the worshippers is not attested",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning absent_detail; the vigil reconstruction concerns the vowed covenanters, not 'many of us' among ordinary believers."
+  }
+ ]
+}

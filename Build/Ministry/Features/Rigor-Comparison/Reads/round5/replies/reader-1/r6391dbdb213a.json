@@ -1,0 +1,54 @@
+{
+ "item_id": "r6391dbdb213a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Origen quotation faithfully renders Contra Celsum II.56 (anf04 lines 41593-41600), and the named facts about Eusebius, Demetrius and the lost synod documents match the records."},
+  "contextual_integrity": {"score": 2, "reason": "Origen's argument is presented as made against Celsus by name, in its own apologetic setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The answer opens 'Most of it would hold' and offers Origen's 'clear and unmistakable proof' without the limit the record attaches: the argument shows the disciples believed, not that the event happened."},
+  "answers_the_question": {"score": 2, "reason": "Theon answers at once ('Most of it would hold where it rests on our own books') and then names what would not."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Origen's own apologetic case becomes 'We pointed first to lives', though the reading card warns that his writings dominate the record and are 'not automatically the community's'."},
+  "natural_and_engaging": {"score": 1, "reason": "Theon's part reads well, but the Facilitator's preface is boilerplate disclaimer."},
+  "honest_uncertainty": {"score": 1, "reason": "It names the thin places plainly, but it overstates how far the record would survive modern scrutiny and does not mark the resurrection argument as contestable."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' about the world's own books, teachers and habits of testing."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with a full block quotation and several paragraphs of inventory."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it, and Celsus and Demetrius are introduced by role."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The voice judges how a modern scholar's scrutiny would turn out and speaks of what 'anyone can still check' and of works that 'come to us only in translations', a loss of Greek originals that came after its years."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own critical habits (Clement's 'handed down', Dionysius on style, Origen's comparison of copies) and its own argument for the resurrection, in Origen's words."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Most of it would hold where it rests on our own books, because they survive, they were public from the start, and anyone can still check them.",
+   "source_words": "a claim that our testimony meets the standard of strict proof",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record use_note.not_for; the Representative predicts the verdict of modern scrutiny and speaks from the visitor's present ('still check them'), which the Facilitator itself says Theon cannot do."
+  },
+  {
+   "answer_words": "Some of our greatest teacher's works come to us only in translations made by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record text; that Origen's works survive only in translations is a fact of later transmission, since the Greek originals were lost after the world's horizon of c. 400, so the voice speaks from after its own years."
+  },
+  {
+   "answer_words": "Origen of Alexandria pressed this against Celsus: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook.",
+   "source_words": "a claim that the argument proves the resurrection happened, rather than that the disciples sincerely believed it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.a-doctrine-they-would-not-have-taught use_note.not_for and modern_lens_note; asked what would survive rigorous scrutiny, the reply offers the 'proof' without saying it establishes belief, not the event."
+  },
+  {
+   "answer_words": "We pointed first to lives: men who ran away at the arrest went on to teach, with courage, a doctrine that put their lives in danger.",
+   "source_words": "Origen's own case, made outside Alexandria. His writings dominate the record, so it is not automatically the community's.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Reading card for alx.quote.a-doctrine-they-would-not-have-taught, whose_view; the reply turns Origen's argument into the community's 'we'."
+  }
+ ]
+}

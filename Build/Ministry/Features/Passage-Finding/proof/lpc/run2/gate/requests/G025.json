@@ -1,0 +1,34 @@
+{
+ "item_id": "G025",
+ "reader": "R1",
+ "work": {
+  "title": "Expositions on the Book of Psalms (Enarrationes in Psalmos)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Psalm CXXXVII",
+ "text_before": "hath served us. Do we ask, what reward? This is the repayment. For what hath that Babylon done to us? We have already sung in another Psalm, “The words of the wicked have prevailed against us.” For when we were born, the confusion of this world found us, and choked us while yet infants with the empty notions of divers errors. The infant that is born destined to be a citizen of Jerusalem, and in God’s predestination already a citizen, but meanwhile a prisoner for a time, when learneth he to love ought, save what his parents have whispered into his ears? They teach him and train him in avarice, robbery, daily lying, the worship of divers idols and devils, the unlawful remedies of enchantments and amulets. What shall one yet an infant do, a tender soul, observing what its elders do, save follow that which it seeth them doing.",
+ "passage": "Babylon then has persecuted us when little, but God hath given us when grown up knowledge of ourselves, that we should not follow the errors of our parents.…How shall they repay her? As she hath served us. Let her little ones be choked in turn: yea let her little ones in turn be dashed, and die. What are the little ones of Babylon? Evil desires at their birth. For there are, who have to fight with inveterate lusts. When lust is born, before evil habit giveth it strength against thee, when lust is little, by no means let it gain the strength of evil habit; when it is little, dash it. But thou fearest, lest though dashed it die not; “Dash it against the Rock; and that Rock is Christ.” 13. Brethren, let not your instruments of music rest in your work: sing one to another songs of Sion. Readily have ye heard; the more readily do what ye have heard, if ye wish not to be willows of Babylon fed by its streams, and bringing no fruit. But sigh for the everlasting Jerusalem: whither your hope goeth before, let your life follow; there we shall be with Christ. Christ now is our Head; now He ruleth us from above; in that city He will fold us to Himself; we shall be equal to the Angels of God. We should not dare to imagine this of ourselves, did not the Truth promise it. This then desire, brethren, this day and night think on. Howsoever the world shine happily on you, presume not, parley not willingly with your lusts. Is it a grown-up enemy? let it be slain upon the Rock. Is it a little enemy? let it be dashed against the Rock. Slay the grown-up ones on the Rock, and dash the little ones against the Rock. Let the Rock conquer. Be built upon the Rock, if ye desire not to be swept away either by the stream, or the winds, or the rain. If ye wish to be armed against temptations in this world, let longing for the everlasting Jerusalem grow and be strengthened in your hearts. Your captivity will pass away, your happiness will come; the last enemy shall be destroyed, and we shall triumph with our King, without death.",
+ "text_after": "Psalm CXXXVIII. 1. The title of this Psalm is brief and simple, and need not detain us; since we know whose resemblance David wore, and since in him we recognise ourselves also, for we too are members of that Body. The whole title is, “To David himself.” Let us see then, what is to David himself. The title of the Psalm is wont to tell us what is treated of within it: but in this, since the title informs us not of this, but tells us only to Whom it is chanted, the first verse tells us what is treated of in the whole Psalm, “I will confess to Thee.” This confession then let us hear. But first I remind you, that the term confession in Scripture, when we speak of confession to God, is used in two senses, of sin, and of praise. But confession of sin all know,",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "to_whom": "his hearers, addressed as brethren",
+   "occasion": "an exposition of Psalm 137",
+   "answers": "the psalm's line that Babylon's little ones are to be dashed"
+  },
+  "claim": "The passage shows that Augustine says the verse has no literal sense."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

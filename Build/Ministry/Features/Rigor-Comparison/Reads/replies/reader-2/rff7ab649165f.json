@@ -1,0 +1,77 @@
+{
+ "item_id": "rff7ab649165f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The checkable facts (homoousios as 'of one substance with the Father', Dionysius sitting with the village presbyters and teachers for three successive days) match the Nicene Creed text and Eusebius HE VII.24.6-7."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Arsinoite conference is used as Dionysius himself frames it, as a public examination by patient argument, and the creed is used for what it confesses."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The reading of Nicaea as 'relief and burden at once' and the shift from teachers to bishops to council are offered as the world's own reflection, not as source statements."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that Chalcedon lies outside the world's record, before turning to the council it did know."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps both faces of deciding, persuasion at Arsinoe and imperially backed enforcement at Nicaea, rather than letting one stand as the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images such as the 'drawn line' and the three days at Arsinoe."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what lies beyond its record without hedging the matters it does know."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('our record', 'our best picture'), not as an outside describer."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short and sized to a question it can only partly answer, offering a relevant substitute rather than a lecture."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Homoousios is glossed at first use and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The closing phrase 'a later council's line' treats Chalcedon as a known later council that drew a doctrinal line, which leans slightly on knowledge the voice disclaims."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "On Chalcedon itself it can say nothing, and the substitute content on Nicaea and Arsinoe is correct but only an outline of the tradition's reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "How a later council's line was received is a question for those who lived after us.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "The voice says no council by that name stands in its record, yet then calls it 'a later council' that drew a 'line'; this assumes knowledge of the council's date and doctrinal character from after its years. Mild; it may also be read as a reasonable inference from the visitor's question."
+  },
+  {
+   "answer_words": "under an emperor who called them and backed the ruling with force",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack shows the emperor convening Nicaea or enforcing it; the claim rests only on the project record alx.dw.councils (historically sound, but unsupported by the pack's passages)."
+  }
+ ]
+}

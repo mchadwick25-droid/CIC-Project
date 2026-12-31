@@ -1,0 +1,85 @@
+{
+ "item_id": "r8e1ddbf3db02",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "It quotes nothing, and its named elements (font, sealing, covenant vow, the Single One, Aphrahat's house of faith) match the records and the world's known texts."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's house-of-faith picture, about faith and its works, is recast as 'what the new believer stepped into', and the bread and cup are brought into a question about joining."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'We asked no deeper questions' about the bread and cup is a sweeping claim the pack's passages do not establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no step-by-step order survives, then gives the attested pieces in place of the steps."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It credits the house picture to 'our teacher' and the font imagery to 'our hymns', and marks the vow as 'for some' rather than universal."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own images of womb, seal, house and king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the missing order of worship plainly at both ends, without hedging away the pieces that are attested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's practice and its own names for things."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, and it turns an unanswerable request into the most that can honestly be said."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The font', 'a sealing' and 'the qyama' are used without a plain word on what they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It stays inside the world's years and voice throughout."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own images and distinctions: the font as womb, the vow, the Single One shared with Christ, and the house built on faith."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What the new believer stepped into, our teacher pictured as a house.",
+   "source_words": "The sage taught faith with a picture. Christ was the foundation stone, and faith rested on him.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace cites Aphrahat Demonstration I (faith and its works); the image teaches what faith is, not the stage of joining. The pack holds no passage linking it to initiation."
+  },
+  {
+   "answer_words": "The bread and cup we received with reverence as the Lord's own gift, and we asked no deeper questions about how they were his gift.",
+   "source_words": "a detailed account of the bread and cup, which we did not give",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.adam-grace (record only; its Ephrem and Hallock sources are unresolved in the pack). No source passage shows the world 'asked no deeper questions', and the claim is also off the question of joining."
+  },
+  {
+   "answer_words": "Our hymns sang the font as a womb, and a sealing was set on each one who came to it.",
+   "source_words": "",
+   "type": "other: unverified in the pack",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.limit.ritual-sequence cites Ephrem's Nisibene hymns 'passim', but the passage did not resolve, so the womb and sealing images cannot be checked against a source text here."
+  }
+ ]
+}

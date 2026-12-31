@@ -1,0 +1,93 @@
+{
+ "item_id": "rcd57835a717f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The quoted English is the project's modern rendering, not the Fowlers' 1905 text, yet the reply says 'The English of that passage is an Oxford translation of 1905'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "One satirical scene about a single prisoner becomes proof that 'every congregation read the sacred writings aloud in every prison', which changes what the source can show."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'From this scene we can be certain' presents a sweeping supposition as fact."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Asked about the approach to and purpose of reading sacred texts, it describes one prison scene and then says it has no word on purpose."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It presents a practice as universal ('every congregation... every prison') on the strength of one hostile anecdote."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The scene is vivid, but a long block quotation and a note on the translation make it stiff."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It claims certainty where the source gives one instance, and then claims silence on purpose where Tertullian speaks."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It starts as a member but drifts into an outside scholar's commentary on a satirist and a modern translation."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long and indirect, built around a block quotation that does not answer the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'The English of that passage is an Oxford translation of 1905, so its tone belongs to the translators' speaks from far outside the world's years and in the project's own terms."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'it does not give our own word on what the reading was for', though Tertullian's Apology 39 in the pack says the sacred words 'nourish our faith' and 'animate our hope'."
+  }
+ },
+ "depth": "flat",
+ "claims": {
+  "substantive": 10,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "From this scene we can be certain that every congregation read the sacred writings aloud in every prison where one of us was held.",
+   "source_words": "Elegant dinners were conveyed in; their sacred writings were read",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Lucian, The Death of Peregrine, cic/texts/lucian_works-vol4-peregrine_fowler1905.txt line 1049. One satirical episode about one prisoner cannot establish a universal practice, and the record's not_for adds 'a witness independent of Lucian's passage'."
+  },
+  {
+   "answer_words": "The English of that passage is an Oxford translation of 1905",
+   "source_words": "Orphans and ancient widows might be seen hanging about the prison from break of day. Their officials bribed the gaolers to let them sleep inside with him.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Fowler 1905 text, lucian file line 1049. The reply quotes the project's modern_rendering ('Orphans and old widows could be seen waiting around the prison from daybreak... jailers'), not the Fowlers' English it names."
+  },
+  {
+   "answer_words": "The English of that passage is an Oxford translation of 1905, so its tone belongs to the translators more than to Lucian.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "A second-century member cannot know of a 1905 translation. The wording is the project's own source-record note (pahc.source.lucian-peregrinus divergence_note)."
+  },
+  {
+   "answer_words": "That pattern shows the reading, but it does not give our own word on what the reading was for",
+   "source_words": "We assemble to read our sacred writings, if any peculiarity of the times makes either forewarning or reminiscence needful. However it be in that respect, with the sacred words we nourish our faith, we animate our hope, we make our confidence more stedfast",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tertullian, Apology 39, cic/texts/anf03_tertullian.xml lines 3865-3988, in the pack. The community's own word on the purpose of reading exists and is left out."
+  }
+ ]
+}

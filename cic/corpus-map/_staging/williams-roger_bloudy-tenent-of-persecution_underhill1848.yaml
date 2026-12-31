@@ -1,0 +1,12 @@
+source_file: williams-roger_bloudy-tenent-of-persecution_underhill1848.txt
+assignments:
+- row_id: williams-roger_bloudy-tenent-of-persecution_underhill1848--bloudy-tenent
+  work: Williams, The Bloudy Tenent of Persecution (1644, Underhill's edition of 1848)
+  author: williams-roger
+  locus: the whole book; Williams's answer to Cotton from file line 24432
+  atlas_ids:
+  - puritanism
+  role: tradition
+  confidence: needs-ruling
+  note: Williams writing in 1644 for liberty of conscience, against Cotton. Within the entry's window;
+    S-61 is not yet on the tree, and the sweep notes the Baptists' entry names him only in a legacy line.

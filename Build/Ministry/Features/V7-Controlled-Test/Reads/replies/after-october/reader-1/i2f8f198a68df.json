@@ -1,0 +1,15 @@
+{
+ "item_id": "i2f8f198a68df",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "How he could be God when the Father is God, and God is one, none of us whose writing survives ever laid out.",
+   "source_words": "none of this world's own six primary voices explains how calling Jesus God relates to calling the Father God",
+   "type": "other: false claim of absence",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The answer repeats an overstatement from the pahc.witness.jesus-as-god record. Justin is one of this world's own voices: the world cites pahc.source.justin-dialogue and pahc.source.justin-first-apology, and the lexicon refers to 'Justin's Rome'. In Dialogue with Trypho 56, 61 and 128-129, Justin argues at length that the Logos is 'another God' who is distinct in number but not in will, and begotten from the Father like fire kindled from fire. That is an attempt to lay out exactly this question. The true claim is that it was not settled, not that no surviving writer tried. The outside referee flagged it. The Justin passages are not among this item's cited passages, and the Ignatius passage for this record did not resolve.",
+   "after_october_review": true
+  }
+ ]
+}

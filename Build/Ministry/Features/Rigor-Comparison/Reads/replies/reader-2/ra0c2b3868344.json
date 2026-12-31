@@ -1,0 +1,85 @@
+{
+ "item_id": "ra0c2b3868344",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the world's record 'names no sin that God will never forgive' and keeps no teacher's ruling on 'a sin beyond pardon', but Origen's De Principiis I.3.7, in a text this world draws on, explains the blasphemy against the Holy Spirit as unforgivable."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The lapsed controversy, a dispute about readmission to the church's communion, is used as the 'test case' for whether God forgives, a slightly loose transfer from church discipline to divine pardon."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It draws a general conclusion that no sin is unforgivable from the lapsed settlement and the project records, beyond what those sources establish, though it marks Origen's universal hope as an open question."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in the first sentence, but the answer rests on a false claim that the sources are silent."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the strict party, the restoring side, Dionysius and Origen's personal hope distinct rather than speaking with one voice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's images of the wound and the doctor entering the sickness."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It handles Origen's hope with fit reserve, but declares an absence of teaching where the sources do speak."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's memory of persecution and its convictions about sin and repentance."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Four dense paragraphs run a little long for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Hamartia and metanoia are glossed when used, and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing after the world's years is named or assumed."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives real content on the lapsed and on sin as a wound, but omits the tradition's own reasoning on the sin against the Holy Spirit, the very text the question invites."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Nor can we give you a ruling from our teachers on any single saying about a sin beyond pardon; what we have does not keep one.",
+   "source_words": "he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "other: false claim of absence",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.7, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23765-23772 (Rufinus's Latin), contrasting the forgivable sin against the Son of man with blasphemy against the Holy Spirit."
+  },
+  {
+   "answer_words": "The record we can give you names no sin that God will never forgive",
+   "source_words": "he who has committed a sin against the Son of man is deserving of forgiveness; ... whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is ... guilty of blasphemy against the Holy Spirit.",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "anf04 lines 23765-23772; the world's own teacher names such a sin and reasons about who commits it."
+  },
+  {
+   "answer_words": "our hardest test case went the other way",
+   "source_words": "The lapsi were those who gave way under persecution, whom the church struggled over readmitting and reconciled with discipline and at cost.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.lapsi use_note: the controversy concerned readmission to communion, not a ruling on what God will or will not forgive."
+  }
+ ]
+}

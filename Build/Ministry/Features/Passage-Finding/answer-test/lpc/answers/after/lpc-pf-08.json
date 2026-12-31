@@ -1,0 +1,1292 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "sentence": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.the-father-is-god-the-son-is-god"
+   ],
+   "sentence": "Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: “The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "sentence": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "sentence": "There the Church comes after the Trinity, the way a house belongs to the one who lives in it."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "sentence": "An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses."
+  }
+ ],
+ "citations": [
+  "lpc.quote.the-father-is-god-the-son-is-god",
+  "lpc.witness.the-only-son-and-the-trinity"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "what is the trinity in plain words"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "what is the trinity in plain words"
+    }
+   ],
+   "kind": "what_is",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [
+   {
+    "display": "Trinity",
+    "source": "message_scan",
+    "term_id": "_fleet.modern.trinity"
+   }
+  ],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-08",
+ "net_sentences": [
+  {
+   "draft": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead [[lpc.witness.the-only-son-and-the-trinity]].",
+   "ratio": 0.77,
+   "sentence": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead.",
+   "tags": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "verdict": "ok",
+   "why": "grounded 77% in own tagged records"
+  },
+  {
+   "draft": "Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: [[quote:lpc.quote.the-father-is-god-the-son-is-god]]",
+   "placed_quote": "lpc.quote.the-father-is-god-the-son-is-god",
+   "sentence": "Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: “The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.”",
+   "tags": [
+    "lpc.quote.the-father-is-god-the-son-is-god"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "That is the teaching as he stated it to his people, not a proof of how three can be one.",
+   "sentence": "That is the teaching as he stated it to his people, not a proof of how three can be one.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (number) with no citation tag"
+  },
+  {
+   "draft": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten [[lpc.witness.the-only-son-and-the-trinity]].",
+   "ratio": 0.75,
+   "sentence": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten.",
+   "tags": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "verdict": "ok",
+   "why": "grounded 75% in own tagged records"
+  },
+  {
+   "draft": "It is what we say aloud in our creed.",
+   "sentence": "It is what we say aloud in our creed.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "There the Church comes after the Trinity, the way a house belongs to the one who lives in it [[lpc.witness.the-only-son-and-the-trinity]].",
+   "sentence": "There the Church comes after the Trinity, the way a house belongs to the one who lives in it.",
+   "tags": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Not everyone accepted this confession, either.",
+   "sentence": "Not everyone accepted this confession, either.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses [[lpc.witness.the-only-son-and-the-trinity]].",
+   "ratio": 1.0,
+   "sentence": "An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses.",
+   "tags": [
+    "lpc.witness.the-only-son-and-the-trinity"
+   ],
+   "verdict": "ok",
+   "why": "grounded 100% in own tagged records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.the-only-son-and-the-trinity",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.quote.the-father-is-god-the-son-is-god",
+  "lpc.gravity.collegial-communion-preserved",
+  "lpc.witness.baptism-traced-to-the-apostles",
+  "lpc.witness.heard-for-salvation-not-for-wish",
+  "lpc.term.bishop-of-bishops",
+  "lpc.term.plenary-council",
+  "lpc.quote.bishop-of-bishops",
+  "lpc.gravity.conciliar-authority-theory"
+ ],
+ "raw_text": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead [[lpc.witness.the-only-son-and-the-trinity]]. Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: [[quote:lpc.quote.the-father-is-god-the-son-is-god]]\n\nThat is the teaching as he stated it to his people, not a proof of how three can be one. Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten [[lpc.witness.the-only-son-and-the-trinity]].\n\nIt is what we say aloud in our creed. There the Church comes after the Trinity, the way a house belongs to the one who lives in it [[lpc.witness.the-only-son-and-the-trinity]]. Not everyone accepted this confession, either. An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses [[lpc.witness.the-only-son-and-the-trinity]].\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.the-father-is-god-the-son-is-god": [
+    {
+     "detail": "John",
+     "kind": "name",
+     "snippet": "pirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if three Gods are me",
+     "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+    },
+    {
+     "detail": "Gods",
+     "kind": "name",
+     "snippet": "How Father, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers w",
+     "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+    },
+    {
+     "detail": "preach",
+     "kind": "genre",
+     "snippet": "her, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if",
+     "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.the-father-is-god-the-son-is-god"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead. Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: “The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.”\n\nThat is the teaching as he stated it to his people, not a proof of how three can be one. Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten.\n\nIt is what we say aloud in our creed. There the Church comes after the Trinity, the way a house belongs to the one who lives in it. Not everyone accepted this confession, either. An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.witness.the-only-son-and-the-trinity"
+    ],
+    "sentence": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead.",
+    "sources": [
+     {
+      "label": "For us, Jesus being God and the Trinity belong to one confession",
+      "record_id": "lpc.witness.the-only-son-and-the-trinity",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 56, 'The Holy Spirit and the Church' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 21850-21866",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "Chapter 17, the conference at Hippo with Maximinus, 'a bishop of these Arians'; its records show 'what the Catholic Church maintains and teaches regarding the divine Trinity' -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2942-2950",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "the 1919 editor's introduction (not Possidius's text): the siege of Hippo by the Vandals and \"the Arian Geiseric\" -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 468-477",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.the-father-is-god-the-son-is-god"
+    ],
+    "sentence": "Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: “The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father, and the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.",
+      "label": "Tractates on the Gospel of John, Tractate 39 on the Gospel of John — Augustine, our bishop at Hippo",
+      "means": "Augustine says the Father, the Son and the Holy Spirit are each God and each distinct from the others, yet the Trinity is one God.",
+      "original": [],
+      "record_id": "lpc.quote.the-father-is-god-the-son-is-god",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Tractates on the Gospel of John, Nicene and Post-Nicene Fathers, Series I, vol. VII",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VII, vendored as cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf107_augustine-homilies-john-soliloquies.xml line 423: New York, March 23, 1888.",
+         "year": 1888
+        },
+        "locus": "Tractate 39 on the Gospel of John (headed Tractate XXXIX in the NPNF translation), section 3; English at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 6070-6073",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-tractates-on-the-gospel-of-john",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. John Gibb, D.D. (Tractates 1-37) and Rev. James Innes (Tractates 38-124)",
+         "source": "npnf107_augustine-homilies-john-soliloquies.xml line 436: Translated by Rev. John Gibb, Professor in the Presbyterian Theological College at London, and Rev. James Innes, Panbride."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+          "label": "English",
+          "lines": "6070-6073"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-only-son-and-the-trinity"
+    ],
+    "sentence": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten.",
+    "sources": [
+     {
+      "label": "For us, Jesus being God and the Trinity belong to one confession",
+      "record_id": "lpc.witness.the-only-son-and-the-trinity",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 56, 'The Holy Spirit and the Church' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 21850-21866",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "Chapter 17, the conference at Hippo with Maximinus, 'a bishop of these Arians'; its records show 'what the Catholic Church maintains and teaches regarding the divine Trinity' -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2942-2950",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "the 1919 editor's introduction (not Possidius's text): the siege of Hippo by the Vandals and \"the Arian Geiseric\" -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 468-477",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-only-son-and-the-trinity"
+    ],
+    "sentence": "There the Church comes after the Trinity, the way a house belongs to the one who lives in it.",
+    "sources": [
+     {
+      "label": "For us, Jesus being God and the Trinity belong to one confession",
+      "record_id": "lpc.witness.the-only-son-and-the-trinity",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 56, 'The Holy Spirit and the Church' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 21850-21866",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "Chapter 17, the conference at Hippo with Maximinus, 'a bishop of these Arians'; its records show 'what the Catholic Church maintains and teaches regarding the divine Trinity' -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2942-2950",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "the 1919 editor's introduction (not Possidius's text): the siege of Hippo by the Vandals and \"the Arian Geiseric\" -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 468-477",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.the-only-son-and-the-trinity"
+    ],
+    "sentence": "An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses.",
+    "sources": [
+     {
+      "label": "For us, Jesus being God and the Trinity belong to one confession",
+      "record_id": "lpc.witness.the-only-son-and-the-trinity",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Chapter 56, 'The Holy Spirit and the Church' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 21850-21866",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "Chapter 17, the conference at Hippo with Maximinus, 'a bishop of these Arians'; its records show 'what the Catholic Church maintains and teaches regarding the divine Trinity' -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2942-2950",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+        "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+        "edition_date": {
+         "formation_confidence": "Documented",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+         "year": 1919
+        },
+        "locus": "the 1919 editor's introduction (not Possidius's text): the siege of Hippo by the Vandals and \"the Arian Geiseric\" -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 468-477",
+        "rights_status": null,
+        "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+         "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Tractates on the Gospel of John, Nicene and Post-Nicene Fathers, Series I, vol. VII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VII, vendored as cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf107_augustine-homilies-john-soliloquies.xml line 423: New York, March 23, 1888.",
+       "year": 1888
+      },
+      "locus": "Tractate 39 on the Gospel of John (headed Tractate XXXIX in the NPNF translation), section 3; English at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 6070-6073",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-tractates-on-the-gospel-of-john",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. John Gibb, D.D. (Tractates 1-37) and Rev. James Innes (Tractates 38-124)",
+       "source": "npnf107_augustine-homilies-john-soliloquies.xml line 436: Translated by Rev. John Gibb, Professor in the Presbyterian Theological College at London, and Rev. James Innes, Panbride."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+        "label": "English",
+        "lines": "6070-6073"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 147
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "Down-tiered from Doc_03's own Tier 1 proposal, which rested on raw frequency (119 occurrences of 'preach' within the Sermons alone). Doc_05 SS5.2's own ecological finding is that this gravity functions as the medium the other gravities are taught and enforced through, not as an independently organizing force -- raw frequency measured the volume of the channel, not the weight of what it carries.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "medium",
+    "false_friend": [
+     "a stern moralizing monologue, or a polished performance piece, assumed to be one component of a service among several"
+    ],
+    "heard_today": "A modern listener may hear either a stern moralizing monologue or a polished performance piece, and assume it is one component of a service among several.",
+    "id": "lpc.term.preaching",
+    "matched_name": "preaching",
+    "meant_here": "For us preaching was the bishop's regular talk to the whole gathered church, baptized and still learning alike. It came from the person personally answerable for the hearers. It was tied to the occasion and responsive rather than scripted, and openly aware of what it competed with for people's own attention.",
+    "plain_meaning": "You are in the room, baptized or still learning. Again and again, the same voice works on you. It is not a lecture and not a show. It is the man in charge of you, telling you to your face what he thinks you need.",
+    "quick_meaning": "For us, preaching is the regular talk to the whole church, baptized or still learning. It is how our bishop speaks to all of us at once.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Sermons on Selected Lessons of the New Testament, Nicene and Post-Nicene Fathers, Series I, vol. VI",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VI, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 608: New York, December, 1887.",
+       "year": 1887
+      },
+      "locus": "the Sermons, roughly 97 sermons, about 308,000 words; Sermon I.1 -- 'I am not speaking to hearts that are deaf, and to minds that will disdain the word, but this your longing expectation is a prayer for me'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 9398-9398; Sermon LXXXII (Ben. 132) 1 -- 'For those of you who have been baptized and the faithful do know what He meant. But those among you who are yet called Catechumens, or Hearers' ... 'Accordingly our discourse is directed to both'; verified directly against cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml, lines 20038-20039",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-sermons-on-selected-lessons",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. R. G. MacMullen (edited by Dr. Schaff)",
+       "source": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 582: Translated by the Rev. R. G. MacMullen. Edited by Dr. Schaff."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": null,
+        "lines": "9398-9398"
+       },
+       {
+        "file": "cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+        "label": null,
+        "lines": "20038-20039"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Tractates on the Gospel of John, Ten Homilies on the First Epistle of John, Sermon on the Mount and Harmony of the Gospels, Nicene and Post-Nicene Fathers, Series I, vols. VI and VII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vols. VI and VII, vendored as cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml and cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+      "edition_date": null,
+      "locus": "the Tractates on John, exegetical preaching",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-tractates-on-john-and-related-exegesis",
+      "translator": null,
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Cyprian's own pastoral treatises, several originally preached or read to the Carthaginian church",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Tractates on the Gospel of John, Nicene and Post-Nicene Fathers, Series I, vol. VII",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VII, vendored as cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf107_augustine-homilies-john-soliloquies.xml line 423: New York, March 23, 1888.",
+       "year": 1888
+      },
+      "locus": "Tractate 39 on the Gospel of John (headed Tractate XXXIX in the NPNF translation), section 3; English at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 6070-6073",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-tractates-on-the-gospel-of-john",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. John Gibb, D.D. (Tractates 1-37) and Rev. James Innes (Tractates 38-124)",
+       "source": "npnf107_augustine-homilies-john-soliloquies.xml line 436: Translated by Rev. John Gibb, Professor in the Presbyterian Theological College at London, and Rev. James Innes, Panbride."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+        "label": "English",
+        "lines": "6070-6073"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 158,
+    "translational_sense": "A modern listener may hear either a stern moralizing monologue or a polished performance piece, and assume it is one component of a service among several. For us preaching was the bishop's regular talk to the whole gathered church, baptized and still learning alike. It came from the person personally answerable for the hearers. It was tied to the occasion and responsive rather than scripted, and openly aware of what it competed with for people's own attention.",
+    "world_word": "preaching"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.the-father-is-god-the-son-is-god",
+      "lpc.witness.the-only-son-and-the-trinity"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.the-only-son-and-the-trinity"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.2,
+       "sentence": "That is the teaching as he stated it to his people, not a proof of how three can be one.",
+       "tags": [
+        "lpc.witness.the-only-son-and-the-trinity"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (number) only 20% grounded in its own tags"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.the-only-son-and-the-trinity"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "It is what we say aloud in our creed.",
+       "tags": [
+        "lpc.witness.the-only-son-and-the-trinity"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "sentence": "Not everyone accepted this confession, either.",
+       "tags": [
+        "lpc.witness.the-only-son-and-the-trinity"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.the-father-is-god-the-son-is-god": [
+      {
+       "detail": "John",
+       "kind": "name",
+       "snippet": "pirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if three Gods are me",
+       "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+      },
+      {
+       "detail": "Gods",
+       "kind": "name",
+       "snippet": "How Father, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers w",
+       "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+      },
+      {
+       "detail": "preach",
+       "kind": "genre",
+       "snippet": "her, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if",
+       "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.the-father-is-god-the-son-is-god"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead [[lpc.witness.the-only-son-and-the-trinity]].",
+     "ratio": 0.77,
+     "sentence": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead.",
+     "tags": [
+      "lpc.witness.the-only-son-and-the-trinity"
+     ],
+     "verdict": "ok",
+     "why": "grounded 77% in own tagged records"
+    },
+    {
+     "draft": "Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: [[quote:lpc.quote.the-father-is-god-the-son-is-god]]",
+     "placed_quote": "lpc.quote.the-father-is-god-the-son-is-god",
+     "sentence": "Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: “The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.”",
+     "tags": [
+      "lpc.quote.the-father-is-god-the-son-is-god"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "That is the teaching as he stated it to his people, not a proof of how three can be one.",
+     "sentence": "That is the teaching as he stated it to his people, not a proof of how three can be one.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (number) with no citation tag"
+    },
+    {
+     "draft": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten [[lpc.witness.the-only-son-and-the-trinity]].",
+     "ratio": 0.75,
+     "sentence": "Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten.",
+     "tags": [
+      "lpc.witness.the-only-son-and-the-trinity"
+     ],
+     "verdict": "ok",
+     "why": "grounded 75% in own tagged records"
+    },
+    {
+     "draft": "It is what we say aloud in our creed.",
+     "sentence": "It is what we say aloud in our creed.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "There the Church comes after the Trinity, the way a house belongs to the one who lives in it [[lpc.witness.the-only-son-and-the-trinity]].",
+     "sentence": "There the Church comes after the Trinity, the way a house belongs to the one who lives in it.",
+     "tags": [
+      "lpc.witness.the-only-son-and-the-trinity"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Not everyone accepted this confession, either.",
+     "sentence": "Not everyone accepted this confession, either.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses [[lpc.witness.the-only-son-and-the-trinity]].",
+     "ratio": 1.0,
+     "sentence": "An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses.",
+     "tags": [
+      "lpc.witness.the-only-son-and-the-trinity"
+     ],
+     "verdict": "ok",
+     "why": "grounded 100% in own tagged records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_is",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.the-only-son-and-the-trinity",
+    "lpc.witness.baptism-traced-to-the-apostles",
+    "lpc.witness.heard-for-salvation-not-for-wish"
+   ],
+   "gravity": [
+    "lpc.gravity.collegial-communion-preserved",
+    "lpc.gravity.conciliar-authority-theory"
+   ],
+   "quote": [
+    "lpc.quote.the-father-is-god-the-son-is-god",
+    "lpc.quote.bishop-of-bishops"
+   ],
+   "story": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "term": [
+    "lpc.term.bishop-of-bishops",
+    "lpc.term.plenary-council"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.the-father-is-god-the-son-is-god": [
+     {
+      "detail": "John",
+      "kind": "name",
+      "snippet": "pirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if three Gods are me",
+      "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+     },
+     {
+      "detail": "Gods",
+      "kind": "name",
+      "snippet": "How Father, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers w",
+      "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+     },
+     {
+      "detail": "preach",
+      "kind": "genre",
+      "snippet": "her, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if",
+      "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.the-father-is-god-the-son-is-god"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "For us, the Trinity is the one God we confess: the Father, his only Son Jesus Christ our Lord, and the Holy Ghost, together making up one Godhead. Augustine, preaching on the Gospel of John to his own congregation, answered those who asked whether we meant three Gods: “The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.”\n\nThat is the teaching as he stated it to his people, not a proof of how three can be one. Whatever is said of the man Christ Jesus, we refer back to the one person of the Only-begotten.\n\nIt is what we say aloud in our creed. There the Church comes after the Trinity, the way a house belongs to the one who lives in it. Not everyone accepted this confession, either. An Arian bishop, Maximinus, disputed it with Augustine at Hippo, before many witnesses.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 9,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 20,
+     "char_start": 11,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Down-tiered from Doc_03's own Tier 1 proposal, which rested on raw frequency (119 occurrences of 'preach' within the Sermons alone). Doc_05 SS5.2's own ecological finding is that this gravity functions as the medium the other gravities are taught and enforced through, not as an independently organizing force -- raw frequency measured the volume of the channel, not the weight of what it carries.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.preaching",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "preaching",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 392,
+     "char_start": 122,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "John",
+       "kind": "name",
+       "snippet": "pirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if three Gods are me",
+       "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+      },
+      {
+       "detail": "Gods",
+       "kind": "name",
+       "snippet": "How Father, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers w",
+       "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+      },
+      {
+       "detail": "preach",
+       "kind": "genre",
+       "snippet": "her, Son and Holy Spirit are each God yet not three Gods. A sermon-tractate on John 8:26-27, answering unbelievers who ask if",
+       "span": "record lpc.quote.the-father-is-god-the-son-is-god"
+      }
+     ],
+     "record_id": "lpc.quote.the-father-is-god-the-son-is-god",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.”",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "For us, Jesus being God and the Trinity belong to one confession",
+     "record_id": "lpc.witness.the-only-son-and-the-trinity",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 56, 'The Holy Spirit and the Church' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 21850-21866",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+       "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+       "edition_date": {
+        "formation_confidence": "Documented",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+        "year": 1919
+       },
+       "locus": "Chapter 17, the conference at Hippo with Maximinus, 'a bishop of these Arians'; its records show 'what the Catholic Church maintains and teaches regarding the divine Trinity' -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2942-2950",
+       "rights_status": null,
+       "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+       "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+       "edition_date": {
+        "formation_confidence": "Documented",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+        "year": 1919
+       },
+       "locus": "the 1919 editor's introduction (not Possidius's text): the siege of Hippo by the Vandals and \"the Arian Geiseric\" -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 468-477",
+       "rights_status": null,
+       "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "For us, Jesus being God and the Trinity belong to one confession",
+     "record_id": "lpc.witness.the-only-son-and-the-trinity",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Chapter 56, 'The Holy Spirit and the Church' -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 21850-21866",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+       "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+       "edition_date": {
+        "formation_confidence": "Documented",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+        "year": 1919
+       },
+       "locus": "Chapter 17, the conference at Hippo with Maximinus, 'a bishop of these Arians'; its records show 'what the Catholic Church maintains and teaches regarding the divine Trinity' -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 2942-2950",
+       "rights_status": null,
+       "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Possidius of Calama, Sancti Augustini Vita Scripta a Possidio Episcopo (Life of Augustine), ed. and trans. Herbert T. Weiskotten (Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919)",
+       "edition": "Princeton: Princeton University Press; London: Humphrey Milford, Oxford University Press, 1919; vendored as cic/texts/possidius_vita-augustini_weiskotten1919.txt",
+       "edition_date": {
+        "formation_confidence": "Documented",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 69: Published 1919.",
+        "year": 1919
+       },
+       "locus": "the 1919 editor's introduction (not Possidius's text): the siege of Hippo by the Vandals and \"the Arian Geiseric\" -- verified directly against cic/texts/possidius_vita-augustini_weiskotten1919.txt, lines 468-477",
+       "rights_status": null,
+       "source_id": "lpc.source.possidius-vita-augustini-weiskotten1919",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Herbert T. Weiskotten (editor of the revised Latin text and author of the English version)",
+        "source": "possidius_vita-augustini_weiskotten1919.txt line 53: EDITED WITH REVISED TEXT, INTRODUCTION, NOTES, AND AN ENGLISH VERSION BY HERBERT T. WEISKOTTEN"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "The Father is God, the Son is God, the Holy Spirit is God: and yet He is not the Father who is the Son, nor He the Son who is the Father, and the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.",
+     "label": "Tractates on the Gospel of John, Tractate 39 on the Gospel of John — Augustine, our bishop at Hippo",
+     "means": "Augustine says the Father, the Son and the Holy Spirit are each God and each distinct from the others, yet the Trinity is one God.",
+     "original": [],
+     "record_id": "lpc.quote.the-father-is-god-the-son-is-god",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Tractates on the Gospel of John, Nicene and Post-Nicene Fathers, Series I, vol. VII",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. VII, vendored as cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf107_augustine-homilies-john-soliloquies.xml line 423: New York, March 23, 1888.",
+        "year": 1888
+       },
+       "locus": "Tractate 39 on the Gospel of John (headed Tractate XXXIX in the NPNF translation), section 3; English at cic/texts/npnf107_augustine-homilies-john-soliloquies.xml, lines 6070-6073",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-tractates-on-the-gospel-of-john",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. John Gibb, D.D. (Tractates 1-37) and Rev. James Innes (Tractates 38-124)",
+        "source": "npnf107_augustine-homilies-john-soliloquies.xml line 436: Translated by Rev. John Gibb, Professor in the Presbyterian Theological College at London, and Rev. James Innes, Panbride."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf107_augustine-homilies-john-soliloquies.xml",
+         "label": "English",
+         "lines": "6070-6073"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "The Father is God, the Son is God, the Holy Spirit is God. And yet the one who is the Son is not the Father. The one who is the Father is not the Son. And the Holy Spirit, the Spirit of the Father and the Son, is neither the Father nor the Son. The Trinity is one God.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 146,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 539,
+     "text_start": 147
+    },
+    {
+     "index": 2,
+     "text_end": 629,
+     "text_start": 541
+    },
+    {
+     "index": 3,
+     "text_end": 725,
+     "text_start": 630
+    },
+    {
+     "index": 4,
+     "text_end": 764,
+     "text_start": 727
+    },
+    {
+     "index": 5,
+     "text_end": 858,
+     "text_start": 765
+    },
+    {
+     "index": 6,
+     "text_end": 905,
+     "text_start": 859
+    },
+    {
+     "index": 7,
+     "text_end": 993,
+     "text_start": 906
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     2
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "That is the teaching as he stated it to his people, not a proof of how three can be one."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "It is what we say aloud in our creed."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Not everyone accepted this confession, either."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

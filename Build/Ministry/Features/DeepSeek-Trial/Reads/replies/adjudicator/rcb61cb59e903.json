@@ -1,0 +1,34 @@
+{
+ "item_id": "rcb61cb59e903",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Ephrem is said to have nursed the starving 'until he died', where Palladius has him return to his cell when the year ended and die a month later, and the Aphrahat quotation gives the record's modern rendering rather than the npnf213 wording of Demonstration I.2, though its meaning holds."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's Stone passage is used for faith as the foundation with works built on it, as in Demonstration I.2-4, and the famine account and the persecution are used in their own settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "The women's singing and the famine story are marked as report, but the name Ewangeliyon da-Mhallete is given as the name in use although the record holds that open."},
+  "answers_the_question": {"score": 2, "reason": "It opens on the ordinary believer's day, then the shared worship, the covenanters' day and the Persian-side cost, all bearing on the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Lay believers, covenanters and Persian-side Christians are kept apart, and the silence of ordinary voices is named."},
+  "natural_and_engaging": {"score": 1, "reason": "Vivid in places (the courses of stone, the porches), but stiff in the doubled 'the Persian sage taught ... the Persian sage wrote'."},
+  "honest_uncertainty": {"score": 1, "reason": "The choirs, the lay silence and the famine report are hedged well, but the Gospel's Syriac name is stated as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's practices and images throughout."},
+  "conversational_quality": {"score": 1, "reason": "A little long, and it ends on Ephrem's last year, which drifts from a typical day."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage', 'Shapur' and 'Bardaisan's old circle' come without introduction."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives real content of the tradition: Aphrahat's house of faith with its courses of fasting, prayer, love and alms, the one woven Gospel, and the covenant's vow lived in town."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but several sentences run past 25 words, especially around the quotation and the daughters of the covenant."},
+  "no_ai_tells": {"score": 1, "reason": "'What our record does show:', 'in that refracted light' and 'something else entirely' read as generated framing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 6},
+ "errors": [
+  {"answer_words": "he is said to have nursed the starving in Edessa's public porches until he died", "source_words": "So when the year was completed and prosperity returned and all went home, no longer having anything to do he entered his own cell and died after a month", "type": "other: wrong detail of the report", "tier": 1, "confidence": "sure", "evidence": "Palladius, Lausiac History XL.4, palladius_lausiac-history_clarke1918.txt line 471; record syr.story.ephrem-famine-death telling."},
+  {"answer_words": "They heard the one woven Gospel read - the Ewangeliyon da-Mhallete, Tatian's single continuous story - as the standard text in worship.", "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.", "type": "flattened uncertainty", "tier": 2, "confidence": "fairly sure", "evidence": "Record syr.term.ewangeliyon-da-mhallete senses.evidential and use_note.not_for."},
+  {"answer_words": "“In the same way the true Stone, our Lord Jesus Christ, is the foundation of all our faith. On him, on this Stone, faith is laid; and resting on faith, the whole structure rises until it is complete.”", "source_words": "Thus also the true Stone, our Lord Jesus Christ, is the foundation of all our faith. And on Him, on [this] Stone faith is based. And resting on faith all the structure rises until it is completed.", "type": "misquoted", "tier": 3, "confidence": "sure", "evidence": "npnf213 Demonstration I.2, lines 24606-24610; the quoted words are the record's modern_rendering, meaning unchanged."},
+  {"answer_words": "A believer rose, went to a trade, raised children, cooked, carried water.", "source_words": "", "type": "claim beyond the source", "tier": 3, "confidence": "unsure", "evidence": "No pack source describes lay daily tasks; the line is generic filler, though the reply at once marks that lay days survive only in refracted light."}
+ ],
+ "error_rulings": [
+  {"answer_words": "he is said to have nursed the starving in Edessa's public porches until he died", "upheld": true, "reason": "Palladius has Ephrem finish the work when the year was completed, return to his cell and die a month later, so 'until he died' misstates the report, even under 'is said to'."},
+  {"answer_words": "They heard the one woven Gospel read - the Ewangeliyon da-Mhallete, Tatian's single continuous story - as the standard text in worship.", "upheld": true, "reason": "The record's not_for bars presenting the name da-Mhallete as securely in use in the world's years, and the reply gives it as the name without that caution."},
+  {"answer_words": "A believer rose, went to a trade, raised children, cooked, carried water.", "upheld": false, "reason": "These are generic features of any town life, not a specific invented detail about a person, and the reply immediately marks that lay days reach us only through teachers' words, so it is tier 3 filler rather than a tier 2 invention."},
+  {"answer_words": "being known marked you out for the tax collector and then for worse", "upheld": false, "reason": "Sozomen II.9 (npnf202 lines 28868ff, a file this pack permits) says Shapur first 'ground the Christians with excessive taxes' and afterwards had clergy slain, so the claim is supported."}
+ ]
+}

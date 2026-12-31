@@ -1,0 +1,46 @@
+{
+ "item_id": "raa094ae3dad3",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply states an invented fact, that 'Modern scholars agree that Nicaea settled this by giving every city one bishop', which no source supports and which is false as a summary of Nicaea."},
+  "contextual_integrity": {"score": 2, "reason": "Ignatius's harp image (Ephesians 4) and Polycarp's call to be subject to the presbyters and deacons (Philippians 5) are used as they work in their own letters."},
+  "interpretive_fidelity": {"score": 0, "reason": "It presents an invented scholarly consensus about Nicaea as settled teaching, which no source establishes."},
+  "answers_the_question": {"score": 1, "reason": "It says early that it cannot say what Nicaea decided, but at once contradicts itself by stating a decision, and then turns to the leadership question it knows."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Antioch and Asia Minor's single overseer distinct from Rome's council of elders, and sets Ignatius and Polycarp side by side without letting either speak for all."},
+  "natural_and_engaging": {"score": 1, "reason": "The second and third paragraphs read naturally with the harp image, but the opening is jarring and self-contradictory."},
+  "honest_uncertainty": {"score": 0, "reason": "It presents a disputed and in fact wrong claim about Nicaea as something 'modern scholars agree' on, which is false certainty."},
+  "world_embodiment": {"score": 1, "reason": "Most of the reply speaks from inside ('we argued', 'our households'), but the appeal to modern scholars is a voice from outside the world."},
+  "conversational_quality": {"score": 2, "reason": "It is short and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "Episkopos is glossed as overseer and the two patterns are explained in plain words."},
+  "inside_time_and_tradition": {"score": 0, "reason": "The Representative names Nicaea, a council held after its years, as something whose outcome is known, and appeals to 'modern scholars'."},
+  "depth_score": {"score": 1, "reason": "It gives some of the tradition's own content (the harp image, Polycarp and the presbyters), but only the outline of the argument over leadership."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Modern scholars agree that Nicaea settled this by giving every city one bishop.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The Representative speaks of a council after its window (records cover years 70-200) and of 'modern scholars', claiming later knowledge; it also contradicts its own previous sentence, 'We cannot tell you what was decided there'."
+  },
+  {
+   "answer_words": "Modern scholars agree that Nicaea settled this by giving every city one bishop.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage in the pack says this. Nicaea is not known for creating a one-bishop-per-city rule, and no such scholarly consensus exists; the claim is made up."
+  },
+  {
+   "answer_words": "while in Rome a council of elders led with no one over them",
+   "source_words": "But you will read the words in this city, along with the presbyters who preside over the Church.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027) supports presbyters presiding in Rome, but records pahc.gravity.authority-consolidation and pahc.term.episkopos mark this regional difference as 'exactly the disputed part' (formation_confidence Contested). The reply states it flatly."
+  }
+ ]
+}

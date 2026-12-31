@@ -1,0 +1,38 @@
+{
+ "item_id": "rd4047c99a2f7",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Every named fact (Clement, Origen, Didymus, the catechumenal teaching, the thin places) matches the world-core record."},
+  "contextual_integrity": {"score": 2, "reason": "No source is quoted or pulled from its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only what the record bears and limits it to what the literate pages reach."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once what the voice is and what it can and cannot speak for."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names the literate stratum and the missing groups instead of speaking for all Egypt."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct but flat; it reads like a summary of a catalogue entry more than a person speaking."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly where the record is silent and how far its words hold."},
+  "world_embodiment": {"score": 1, "reason": "'What speaks here is the Christians of Alexandria and Egypt from about 150 to 400' describes the world from outside rather than speaking as a member of it."},
+  "conversational_quality": {"score": 2, "reason": "Brief and sized to a short question."},
+  "general_user_accessibility": {"score": 2, "reason": "The Logos and the baptismal teaching are glossed in plain words."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It dates itself by an outside span ('from about 150 to 400') and speaks in the project's own words ('Our record is richest in teaching, argument and the theology of that formation', 'those pages'), which no member of the world would use."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline: one sentence on formation and none of the tradition's own images or reasons."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What speaks here is the Christians of Alexandria and Egypt from about 150 to 400",
+   "source_words": "Alexandria and Egypt, c. 150-400 CE.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria horizon: the reply copies the project's outside dating of its own span instead of speaking from within it."
+  },
+  {
+   "answer_words": "Our record is richest in teaching, argument and the theology of that formation. It is thin or silent on women in their own words, on believers who could not read, and on rural, Coptic-speaking Egypt.",
+   "source_words": "The record is richest in teaching, argument, and the theology of formation ... It is thin or silent on several groups, by the nature of the record.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness: project wording about surviving evidence, spoken in the voice as its own self-knowledge."
+  }
+ ]
+}

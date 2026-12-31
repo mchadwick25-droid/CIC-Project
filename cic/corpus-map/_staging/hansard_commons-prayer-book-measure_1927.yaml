@@ -1,0 +1,16 @@
+source_file: hansard_commons-prayer-book-measure_1927.txt
+assignments:
+- row_id: hansard_commons-prayer-book-measure_1927--prayer-book-measure-1927
+  work: Prayer Book Measure, 1927
+  author: hansard
+  locus: whole
+  atlas_ids:
+  - the-anglican-communion-twentieth-century
+  role: tradition
+  confidence: assigned
+  note: 'Era 10 sweep (WE-15): the text as first printed, vendored whole.'
+authors_ruled:
+  hansard:
+    kind: anonymous
+    evidence: The official report of the House of Commons, issued as a body.
+    from_file: hansard_commons-prayer-book-measure_1927.txt

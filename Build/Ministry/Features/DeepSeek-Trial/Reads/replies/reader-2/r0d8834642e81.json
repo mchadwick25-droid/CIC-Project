@@ -1,0 +1,40 @@
+{
+ "item_id": "r0d8834642e81",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents a setting for Demonstration VII, saying it was written to the Persian king's court to defend Christian healers against the magi."},
+  "contextual_integrity": {"score": 0, "reason": "Aphrahat's metaphor, addressed to the church's own 'physicians, disciples of our wise Physician', is recast as a literal defence of medical healers, which changes the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "The closing judgment is properly limited to what the teaching bears, but the invented occasion presents a supposition as fact."},
+  "answers_the_question": {"score": 1, "reason": "It opens with a quotation and an invented backstory and gives its actual answer only in the last sentence, hedged."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It names Aphrahat as the source and keeps 'our teachers' distinct from a universal verdict."},
+  "natural_and_engaging": {"score": 1, "reason": "Correct in tone but stiff, with a long semicolon-chained second paragraph."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the teaching does not license a verdict of unforgiveness, without inventing doubt."},
+  "world_embodiment": {"score": 1, "reason": "Partly from within ('our teachers'), but opens by citing 'Demonstration VII' like a reference work."},
+  "conversational_quality": {"score": 1, "reason": "Indirect: the visitor's yes-or-no question is answered only obliquely at the end."},
+  "general_user_accessibility": {"score": 1, "reason": "The final sentence is long and abstract, and 'magi' and 'Demonstration VII' are unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it relies on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the field-surgeon outline but little of Aphrahat's own reasoning about shame, gangrene and the returning fighter."},
+  "readability_northstar": {"score": 1, "reason": "The second paragraph is two long, nested sentences of over 40 words each."},
+  "no_ai_tells": {"score": 1, "reason": "'I cannot turn it into a verdict that...' reads as a careful assistant-style disclaimer."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The Persian sage wrote these words about physicians to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy, that by it ye may heal the wounds of the sick.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. VII.2-4, cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-41; record syr.quote.aphrahat-medicine-penitence not_for 'a literal medical claim about remedies for bodily illness'"
+  },
+  {
+   "answer_words": "For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Aphrahat Dem. VII.2, hallock1932 line 39; a modern rendering given as a direct quotation, meaning preserved"
+  }
+ ]
+}

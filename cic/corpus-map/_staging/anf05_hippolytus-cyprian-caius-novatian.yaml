@@ -1,0 +1,871 @@
+# CCEL DC.Creator for this volume: caius, cyprian, hippolytus, novatian. ANF
+# div1s are author sections: 3 Hippolytus, 4 Cyprian, 5 Caius, 6 Novatian,
+# 7 Appendix.
+#
+# HIPPOLYTUS HAS NO CENSUS HOME. He is Rome, c. 170-236; the nearest entry,
+# post-apostolic-house-church, ends at 200 CE. Every "own tradition" row for
+# Hippolytus below is therefore needs-ruling against that shelf. His
+# heresiological assignments (Refutation) are solid regardless.
+#
+# Skipped as apparatus: title pages, preface, introductory notices,
+# elucidations, indexes; also div2 3.5 "Appendix to the Works of Hippolytus.
+# Containing Dubious and Spurious Pieces" is NOT skipped (see its row) since
+# its content is ancient pseudo-Hippolytea, not editorial matter. div2 7.2
+# "Acts and Records of the Famous Controversy" (269 words) IS skipped - it is
+# an editorial headnote to the appendix, not a text.
+#
+# The two anonymous treatises in div1 7 are ancient 3rd-c. texts despite the
+# div1 being marked apparatus; each carries an authors_ruled entry below.
+source_file: anf05_hippolytus-cyprian-caius-novatian.xml
+authors_ruled:
+  pontius:
+    kind: metadata-omission
+    evidence: 'div2 4.3 title "The Life and Passion of Cyprian, Bishop and Martyr. By Pontius
+      the Deacon."; anf05 DC.Creator lists only caius, cyprian, hippolytus, novatian.
+
+      '
+  anonymous-against-novatian:
+    kind: anonymous
+    evidence: 'div2 7.3 title "Anonymous Treatise Against the Heretic Novatian"; no DC.Creator
+      attribution. A 3rd-c. work transmitted namelessly (sometimes conjecturally given to
+      Sixtus II in the editorial notice) - a work entity, not a person.
+
+      '
+  anonymous-on-rebaptism:
+    kind: anonymous
+    evidence: 'div2 7.4 title "Anonymous Treatise on Re-baptism"; no DC.Creator attribution.
+      Transmitted namelessly among Cyprian''s works.
+
+      '
+assignments:
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-refutation-of-all-heresies-philosophumena
+  work: The Refutation of All Heresies (Philosophumena)
+  author: hippolytus
+  locus: div2 3.3 - Books I, IV-X (II-III lost)
+  atlas_ids:
+  - montanism-the-new-prophecy
+  - ebionite-nazoraean-current
+  role: context
+  confidence: assigned
+  note: 'The corpus''s most systematic heresiological source. Coverage derived by grep: Valentinus/Valentinians
+    x96, Basilides x54, Marcion x32, Noetus x24, Elchasaites x28, Montanists x15, Ebionites
+    x12. Assigned to the entries it describes and argues against, per the brief''s ruling
+    that the doctrinal-floor and contested entries are valid targets; built worlds may draw
+    on it for those entries only as register: etic. Book IX on Callistus (x96) is also a prime
+    inside source for early 3rd-c. Roman church politics - covered by the separate needs-ruling
+    row.
+
+    '
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-refutation-of-all-heresies-philosophumena-2
+  work: The Refutation of All Heresies (Philosophumena)
+  author: hippolytus
+  locus: div2 3.3 - Books I, IV-X (II-III lost)
+  atlas_ids:
+  - valentinian-and-other-gnostic-christianities
+  - marcion-marcionism
+  role: context
+  confidence: assigned
+  note: 'The corpus''s most systematic heresiological source. Coverage derived by grep: Valentinus/Valentinians
+    x96, Basilides x54, Marcion x32, Noetus x24, Elchasaites x28, Montanists x15, Ebionites
+    x12. Assigned to the entries it describes and argues against, per the brief''s ruling
+    that the doctrinal-floor and contested entries are valid targets; built worlds may draw
+    on it for those entries only as register: etic. Book IX on Callistus (x96) is also a prime
+    inside source for early 3rd-c. Roman church politics - covered by the separate needs-ruling
+    row.
+
+    Role normalised to `context` for the doctrinal-floor entry: this work describes that movement
+    from outside rather than speaking as it, and the brief allows a built world to draw on
+    floor material only as `register: etic`.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-refutation-of-all-heresies-philosophumena-3
+  work: The Refutation of All Heresies (Philosophumena)
+  author: hippolytus
+  locus: div2 3.3
+  atlas_ids:
+  - roman-church-third-century
+  role: tradition
+  confidence: assigned
+  note: The author's OWN tradition home. Hippolytus of Rome (c. 170-236) has no census entry;
+    post-apostolic-house-church is the nearest Roman antecedent but its range ends 200 CE,
+    before he wrote. Needs a ruling on where the early 3rd-c. Roman church files - the same
+    gap affects Caius and (differently) Novatian. Points to the census entry added for this
+    movement in the meantime.
+- row_id: anf05_hippolytus-cyprian-caius-novatian--treatise-on-christ-and-antichrist
+  work: Treatise on Christ and Antichrist
+  author: hippolytus
+  locus: div2 3.4, 'Dogmatical and Historical' - Treatise on Christ and Antichrist
+  atlas_ids:
+  - roman-church-third-century
+  role: tradition
+  confidence: assigned
+  note: The one complete treatise in the extant-works section; early Christian eschatology
+    from Rome, c. 200. needs-ruling only for the shelf - no census home for Hippolytus (see
+    Refutation row). Points to the census entry added for this movement in the meantime.
+- row_id: anf05_hippolytus-cyprian-caius-novatian--against-the-heresy-of-one-noetus
+  work: Against the Heresy of One Noetus
+  author: hippolytus
+  locus: div2 3.4, 'Dogmatical and Historical' - Against the Heresy of One Noetus
+  atlas_ids:
+  - roman-church-third-century
+  role: tradition
+  confidence: assigned
+  note: Foundational anti-monarchian treatise. The census has no entry for modalist Monarchianism
+    (Noetians/Sabellians), so the work it argues against has no bucket either - flagged; shelved
+    with its author's needs-ruling home. Points to the census entry added for this movement
+    in the meantime.
+- row_id: anf05_hippolytus-cyprian-caius-novatian--exegetical-fragments-of-hippolytus
+  work: Exegetical fragments of Hippolytus
+  author: hippolytus
+  locus: div2 3.4, 'Exegetical' - fragments on Hexaemeron through Matthew and Luke (assigned
+    as one body)
+  atlas_ids:
+  - roman-church-third-century
+  role: tradition
+  confidence: assigned
+  note: Commentary fragments (Genesis, Psalms, Proverbs, Song of Songs, Daniel, etc.), assigned
+    as one body per the granularity rule for fragment collections. Shelf needs-ruling as for
+    all Hippolytus (no census home). Points to the census entry added for this movement in
+    the meantime.
+- row_id: anf05_hippolytus-cyprian-caius-novatian--dogmatical-and-historical-fragments-of-hippolytus-incl
+  work: Dogmatical and historical fragments of Hippolytus (incl. Against Plato, Against Beron
+    and Helix, On the Holy Theophany, Expository Treatise Against the Jews)
+  author: hippolytus
+  locus: div2 3.4, 'Dogmatical and Historical' - remaining pieces, assigned as one body
+  atlas_ids:
+  - roman-church-third-century
+  role: tradition
+  confidence: assigned
+  note: Smaller pieces and fragments, several of disputed authenticity (Against Beron and
+    Helix is generally held later; the Theophany discourse is questioned). One body per the
+    fragment-collection rule; shelf needs-ruling as for all Hippolytus. Points to the census
+    entry added for this movement in the meantime.
+- row_id: anf05_hippolytus-cyprian-caius-novatian--appendix-to-the-works-of-hippolytus-dubious-and-spurious
+  work: Appendix to the Works of Hippolytus (dubious and spurious pieces)
+  author: hippolytus
+  locus: div2 3.5 - incl. discourse on the end of the world, lists of the Twelve and Seventy
+    Apostles, canons ascribed to Hippolytus
+  atlas_ids:
+  - roman-church-third-century
+  - apocryphal-and-pseudepigraphal-literature
+  role: tradition
+  confidence: assigned
+  note: 'STRUCTURE.md marks this div2 apparatus, but the content is ancient pseudo-Hippolytean
+    material (editor''s own title says dubious and spurious), kept rather than dropped. Needs
+    a ruling on the shelf (no Hippolytus home) - points to the census entry added for this
+    movement in the meantime. On whether a spurious corpus files under the attributed name:
+    it does, and it also files as what it is - one of nine works across six entries asking
+    the same underlying question, resolved under a single principle rather than one by one.
+    Brief 6.2 says derive from the markup rather than re-attribute from outside knowledge,
+    so the transmitted-author shelf stands: that is how the corpus presents it and how a reader
+    will look for it. And apocryphal-and-pseudepigraphal-literature is added, because a work
+    circulating under a name that is not its author''s is a pseudepigraphon by definition.
+    The two together say the whole truth - where it sits, and what it is - without re-attributing
+    anything. The spurious corpora could instead be detached from their attributed authors
+    in a future pass, if that reading is preferred.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-life-and-passion-of-cyprian-bishop-and-martyr
+  work: The Life and Passion of Cyprian, Bishop and Martyr
+  author: pontius
+  locus: div2 4.3
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.iii/line26345, iv.iii/line26399, iv.iii/line26449, iv.iii/line26497,
+    iv.iii/line26549, iv.iii/line26571, iv.iii/line26618, iv.iii/line26642, iv.iii/line26680,
+    iv.iii/line26707, iv.iii/line26753, iv.iii/line26800, iv.iii/line26848, iv.iii/line26875,
+    iv.iii/line26915, iv.iii/line26947, iv.iii/line26970, iv.iii/line26998]
+  language: eng
+  date: {formation_confidence: unknown, checked: "Build/worlds/lpc/Doc_02_Source_Ecology.md says only 'composed after Cyprian's martyrdom (258), within living memory'; ANF 5 div2 4.3 has no introductory notice. A lower bound of 258 is stated, no end"}
+  note: 'By Pontius the Deacon, Cyprian''s own deacon - often counted the earliest Christian
+    biography. Author ruled above (metadata omission). Squarely inside the Latin pastoral
+    entry''s Carthage 240s-430 range.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-epistles-of-cyprian
+  work: The Epistles of Cyprian
+  author: cyprian
+  locus: 'div2 4.4 - 82 epistles, assigned as one body (includes letters TO Cyprian: Roman
+    clergy, Cornelius, the confessors, Firmilian)'
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  - novatianism
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.iv.i/line27028, iv.iv.i/line27077, iv.iv.i/line27096, iv.iv.i/line27128,
+    iv.iv.i/line27165, iv.iv.i/line27201, iv.iv.i/line27223, iv.iv.i/line27249, iv.iv.i/line27292,
+    iv.iv.i/line27315, iv.iv.i/line27359, iv.iv.i/line27398, iv.iv.i/line27429, iv.iv.i/line27447,
+    iv.iv.i/line27475, iv.iv.i/line27501, iv.iv.ii, iv.iv.iii, iv.iv.iv, iv.iv.v, iv.iv.vi,
+    iv.iv.vii, iv.iv.viii, iv.iv.ix, iv.iv.x, iv.iv.xi, iv.iv.xii, iv.iv.xiii, iv.iv.xiv, iv.iv.xv,
+    iv.iv.xvi, iv.iv.xvii, iv.iv.xviii, iv.iv.xix, iv.iv.xx, iv.iv.xxi, iv.iv.xxii, iv.iv.xxiii,
+    iv.iv.xxiv, iv.iv.xxv, iv.iv.xxvi, iv.iv.xxvii, iv.iv.xxviii, iv.iv.xxix, iv.iv.xxx/line30248,
+    iv.iv.xxx/line30283, iv.iv.xxx/line30313, iv.iv.xxx/line30351, iv.iv.xxx/line30371,
+    iv.iv.xxx/line30413, iv.iv.xxx/line30449, iv.iv.xxx/line30476, iv.iv.xxxi, iv.iv.xxxii,
+    iv.iv.xxxiii, iv.iv.xxxiv, iv.iv.xxxv, iv.iv.xxxvi, iv.iv.xxxvii, iv.iv.xxxviii, iv.iv.xxxix,
+    iv.iv.xl, iv.iv.xli, iv.iv.xlii, iv.iv.xliii, iv.iv.xliv, iv.iv.xlv, iv.iv.xlvi, iv.iv.xlvii,
+    iv.iv.xlviii, iv.iv.xlix, iv.iv.l, iv.iv.li/line32085, iv.iv.li/line32112, iv.iv.li/line32148,
+    iv.iv.li/line32178, iv.iv.li/line32197, iv.iv.li/line32221, iv.iv.li/line32242,
+    iv.iv.li/line32283, iv.iv.li/line32311, iv.iv.li/line32347, iv.iv.li/line32387,
+    iv.iv.li/line32413, iv.iv.li/line32438, iv.iv.li/line32460, iv.iv.li/line32481,
+    iv.iv.li/line32512, iv.iv.li/line32530, iv.iv.li/line32553, iv.iv.li/line32611,
+    iv.iv.li/line32643, iv.iv.li/line32686, iv.iv.li/line32703, iv.iv.li/line32725,
+    iv.iv.li/line32764, iv.iv.li/line32789, iv.iv.li/line32811, iv.iv.lii, iv.iv.liii,
+    iv.iv.liv/line33097, iv.iv.liv/line33132, iv.iv.liv/line33184, iv.iv.liv/line33227,
+    iv.iv.liv/line33265, iv.iv.liv/line33308, iv.iv.liv/line33332, iv.iv.liv/line33371,
+    iv.iv.liv/line33389, iv.iv.liv/line33437, iv.iv.liv/line33461, iv.iv.liv/line33490,
+    iv.iv.liv/line33519, iv.iv.liv/line33596, iv.iv.liv/line33638, iv.iv.liv/line33683,
+    iv.iv.liv/line33714, iv.iv.liv/line33737, iv.iv.liv/line33756, iv.iv.liv/line33789,
+    iv.iv.lv/line33845, iv.iv.lv/line33892, iv.iv.lv/line33934, iv.iv.lv/line33956,
+    iv.iv.lv/line33980, iv.iv.lv/line34020, iv.iv.lv/line34056, iv.iv.lv/line34081,
+    iv.iv.lv/line34114, iv.iv.lv/line34137, iv.iv.lv/line34163, iv.iv.lvi, iv.iv.lvii, iv.iv.lviii,
+    iv.iv.lix, iv.iv.lx, iv.iv.lxi, iv.iv.lxii/line34933, iv.iv.lxii/line34974,
+    iv.iv.lxii/line34999, iv.iv.lxii/line35038, iv.iv.lxii/line35057, iv.iv.lxii/line35088,
+    iv.iv.lxii/line35131, iv.iv.lxii/line35157, iv.iv.lxii/line35187, iv.iv.lxii/line35218,
+    iv.iv.lxii/line35238, iv.iv.lxii/line35266, iv.iv.lxii/line35304, iv.iv.lxii/line35341,
+    iv.iv.lxii/line35361, iv.iv.lxii/line35404, iv.iv.lxiii, iv.iv.lxiv, iv.iv.lxv, iv.iv.lxvi,
+    iv.iv.lxvii/line35931, iv.iv.lxvii/line35985, iv.iv.lxvii/line36010, iv.iv.lxvii/line36035,
+    iv.iv.lxvii/line36072, iv.iv.lxvii/line36105, iv.iv.lxvii/line36134, iv.iv.lxvii/line36178,
+    iv.iv.lxviii, iv.iv.lxix, iv.iv.lxx, iv.iv.lxxi, iv.iv.lxxii/line36844, iv.iv.lxxii/line36880,
+    iv.iv.lxxii/line36913, iv.iv.lxxii/line36930, iv.iv.lxxii/line36950, iv.iv.lxxii/line36982,
+    iv.iv.lxxii/line36999, iv.iv.lxxii/line37016, iv.iv.lxxii/line37051, iv.iv.lxxii/line37078,
+    iv.iv.lxxii/line37101, iv.iv.lxxii/line37116, iv.iv.lxxii/line37138, iv.iv.lxxii/line37167,
+    iv.iv.lxxii/line37188, iv.iv.lxxii/line37206, iv.iv.lxxii/line37240, iv.iv.lxxii/line37274,
+    iv.iv.lxxii/line37311, iv.iv.lxxii/line37353, iv.iv.lxxii/line37379, iv.iv.lxxii/line37415,
+    iv.iv.lxxii/line37440, iv.iv.lxxiii/line37461, iv.iv.lxxiii/line37496, iv.iv.lxxiii/line37543,
+    iv.iv.lxxiii/line37565, iv.iv.lxxiii/line37586, iv.iv.lxxiii/line37619, iv.iv.lxxiii/line37636,
+    iv.iv.lxxiii/line37657, iv.iv.lxxiii/line37696, iv.iv.lxxiii/line37720, iv.iv.lxxiii/line37756,
+    iv.iv.lxxiii/line37782, iv.iv.lxxiv/line37798, iv.iv.lxxiv/line37835, iv.iv.lxxiv/line37857,
+    iv.iv.lxxiv/line37893, iv.iv.lxxiv/line37917, iv.iv.lxxiv/line37941, iv.iv.lxxiv/line37960,
+    iv.iv.lxxiv/line38001, iv.iv.lxxiv/line38020, iv.iv.lxxiv/line38045, iv.iv.lxxiv/line38103,
+    iv.iv.lxxiv/line38131, iv.iv.lxxiv/line38174, iv.iv.lxxiv/line38193, iv.iv.lxxiv/line38217,
+    iv.iv.lxxiv/line38247, iv.iv.lxxiv/line38283, iv.iv.lxxiv/line38315, iv.iv.lxxiv/line38333,
+    iv.iv.lxxiv/line38360, iv.iv.lxxiv/line38389, iv.iv.lxxiv/line38411, iv.iv.lxxv/line38445,
+    iv.iv.lxxv/line38501, iv.iv.lxxv/line38533, iv.iv.lxxv/line38549, iv.iv.lxxv/line38576,
+    iv.iv.lxxv/line38594, iv.iv.lxxv/line38643, iv.iv.lxxv/line38659, iv.iv.lxxv/line38696,
+    iv.iv.lxxv/line38718, iv.iv.lxxv/line38738, iv.iv.lxxv/line38769, iv.iv.lxxv/line38814,
+    iv.iv.lxxv/line38842, iv.iv.lxxv/line38869, iv.iv.lxxv/line38899, iv.iv.lxxv/line38920,
+    iv.iv.lxxvi, iv.iv.lxxvii, iv.iv.lxxviii, iv.iv.lxxix, iv.iv.lxxx, iv.iv.lxxxi, iv.iv.lxxxii]
+  language: eng
+  date: {start: 246, end: 258, source: "anf05_hippolytus-cyprian-caius-novatian.xml div2 4.2 Introductory Notice to Cyprian: Epistle to Donatus 246, remaining letters to his martyrdom 258", formation_confidence: Widely Accepted}
+  note: 'The central documentary corpus of mid-3rd-c. North African church life: the Decian
+    persecution, the lapsed, schism, plague, rebaptism. Assigned as one body per the letters-corpus
+    granularity rule. Also assigned to novatianism: the correspondence with and about Cornelius,
+    Novatian and the confessors (c. 250-253) is a principal external witness to that schism,
+    including letters from the Roman side. Note: the corpus embeds letters by others (Cornelius,
+    the Roman clergy, Firmilian of Caesarea, the confessors) under Cyprian''s name - CCEL
+    attributes the whole body to cyprian.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-epistles-of-cyprian-2
+  work: The Epistles of Cyprian
+  author: cyprian
+  locus: div2 4.4
+  atlas_ids:
+  - donatism
+  role: antecedent
+  confidence: assigned
+  note: 'FLAG, not assertion (per group instruction): the Donatists claimed Cyprian - his
+    rebaptism practice and purity-of-clergy ecclesiology - as their charter authority, and
+    Augustine''s anti-Donatist works argue with Cyprian''s letters at length. `role: antecedent`,
+    a third relation in the corpus-map schema for exactly this: Cyprian is not a Donatist,
+    so `tradition` would be false; he died fifty years before the schism, so `context` - describing
+    a movement from outside - would be false too. He is the authority both sides argued FROM.
+    The rule the antecedent role carries: an antecedent assignment requires that the entry''s
+    own vendored sources argue from the text. Measured here rather than asserted - Augustine''s
+    On Baptism, Against the Donatists names Cyprian 306 times, Agrippinus 28, in 92,000 words.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--epistle-lxxiv-anf-older-numbering-lxxv-modern-csel-hartel
+  work: 'Epistle LXXIV (ANF/older numbering) / LXXV (modern CSEL-Hartel numbering) - Firmilian,
+    Bishop of Caesarea in Cappadocia, to Cyprian, Against the Letter of Stephen. A.D. 256'
+  author: cyprian
+  locus: div3 "Epistle LXXIV" (id iv.iv.lxxiv), inside the div2 4.4 Epistles-of-Cyprian body
+  atlas_ids:
+  - cappadocian-nicene-pastoral-monastic-tradition
+  role: tradition
+  confidence: provisional
+  note: 'No `firmilian` author slug exists in AUTHORS.md, so this row is filed under `cyprian`
+    (the corpus author of record for div2 4.4) rather than left unattributed; the letter is
+    Firmilian''s own, embedded in Cyprian''s corpus, exactly as the shared Epistles-of-Cyprian
+    row above already discloses ("the corpus embeds letters by others... under Cyprian''s name").
+    `confidence: provisional`, not `assigned`, for the same reason as the Thaumaturgus rows
+    in this file and in npnf214/anf06: third-century, a century before this entry''s 360-380s
+    census range, and no census entry for 3rd-c. Cappadocia/Pontus itself. Split out from the
+    shared Epistles-of-Cyprian row, following the same npnf214 per-father split precedent used
+    elsewhere in this file: one work by one author, distinguishable from its shared-corpus
+    row, is worth a row of its own rather than an added atlas_id, since the shared Epistles-of-Cyprian
+    row is `confidence: assigned` and this assignment is not. Doc_02 §1.6 cites this letter
+    under both numberings ("Epistle 74 in the ANF/older numbering, Epistle 75 in the modern
+    CSEL/Hartel numbering; cite both forms") - both carried in `work:` above so a reader searching
+    either number finds this row.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-unity-of-the-church-de-unitate
+  work: On the Unity of the Church (De Unitate)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise I
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.i/line40550, iv.v.i/line40601, iv.v.i/line40631, iv.v.i/line40665,
+    iv.v.i/line40698, iv.v.i/line40726, iv.v.i/line40752, iv.v.i/line40781, iv.v.i/line40819,
+    iv.v.i/line40849, iv.v.i/line40874, iv.v.i/line40900, iv.v.i/line40953, iv.v.i/line41012,
+    iv.v.i/line41038, iv.v.i/line41066, iv.v.i/line41098, iv.v.i/line41122, iv.v.i/line41147,
+    iv.v.i/line41169, iv.v.i/line41211, iv.v.i/line41235, iv.v.i/line41266, iv.v.i/line41287,
+    iv.v.i/line41321]
+  language: eng
+  date: {start: 251, end: 251, source: "Build/worlds/lpc/Doc_01_World_Identification_Boundaries_Orientation.md section 7: De Unitate written c. 251 against Novatian and Felicissimus", formation_confidence: Widely Accepted}
+  note: 'The classic treatise on schism and the one episcopate, written amid the Novatianist
+    and Felicissimus crises.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-unity-of-the-church-de-unitate-2
+  work: On the Unity of the Church (De Unitate)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise I
+  atlas_ids:
+  - donatism
+  role: antecedent
+  confidence: assigned
+  note: 'FLAG as with the Epistles: both sides of the Donatist controversy argued from this
+    text, and it was written against the Novatianist schism among others. `role: antecedent`
+    for donatism: both sides of that controversy argued from this text and Augustine''s On
+    Baptism works through it at length; Cyprian himself predates the schism by fifty years.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-unity-of-the-church-de-unitate-3
+  work: On the Unity of the Church (De Unitate)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise I
+  atlas_ids:
+  - novatianism
+  role: context
+  confidence: assigned
+  note: 'FLAG as with the Epistles: both sides of the Donatist controversy argued from this
+    text, and it was written against the Novatianist schism among others. `role: context`
+    for novatianism. The two targets needed DIFFERENT relations, so the row is split - Cyprian
+    is the authority Donatism claimed, and a contemporary opponent of the Novatian schism he
+    lived through. One work, two relations, two rows.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-dress-of-virgins-de-habitu-virginum
+  work: On the Dress of Virgins (De Habitu Virginum)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise II
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.ii/line41346, iv.v.ii/line41372, iv.v.ii/line41400, iv.v.ii/line41441,
+    iv.v.ii/line41482, iv.v.ii/line41515, iv.v.ii/line41544, iv.v.ii/line41578, iv.v.ii/line41597,
+    iv.v.ii/line41616, iv.v.ii/line41635, iv.v.ii/line41664, iv.v.ii/line41685, iv.v.ii/line41721,
+    iv.v.ii/line41740, iv.v.ii/line41768, iv.v.ii/line41789, iv.v.ii/line41818, iv.v.ii/line41839,
+    iv.v.ii/line41862, iv.v.ii/line41913, iv.v.ii/line41942, iv.v.ii/line41976]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 Introductory Notice to Cyprian (anf05 div iv.ii), the treatise's own ANF heading and argument, Build/worlds/lpc Doc_01 and Source_Registry, records/lpc/source: none states a window for this work"}
+  note: 'Pastoral discipline for consecrated virgins, following Tertullian''s dress treatises.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-lapsed-de-lapsis
+  work: On the Lapsed (De Lapsis)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise III
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.iii/line41992, iv.v.iii/line42028, iv.v.iii/line42069, iv.v.iii/line42089,
+    iv.v.iii/line42116, iv.v.iii/line42165, iv.v.iii/line42199, iv.v.iii/line42230,
+    iv.v.iii/line42248, iv.v.iii/line42277, iv.v.iii/line42301, iv.v.iii/line42330,
+    iv.v.iii/line42358, iv.v.iii/line42384, iv.v.iii/line42415, iv.v.iii/line42447,
+    iv.v.iii/line42465, iv.v.iii/line42490, iv.v.iii/line42530, iv.v.iii/line42556,
+    iv.v.iii/line42575, iv.v.iii/line42593, iv.v.iii/line42625, iv.v.iii/line42659,
+    iv.v.iii/line42694, iv.v.iii/line42725, iv.v.iii/line42752, iv.v.iii/line42770,
+    iv.v.iii/line42808, iv.v.iii/line42833, iv.v.iii/line42869, iv.v.iii/line42920]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 Introductory Notice to Cyprian (anf05 div iv.ii), the treatise's own ANF heading and argument, Build/worlds/lpc Doc_01 and Source_Registry, records/lpc/source: none states a window for this work"}
+  note: 'The post-Decian treatise on those who sacrificed under persecution - the founding
+    document of the penitential controversy that runs through Novatianism and later Donatism.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-lapsed-de-lapsis-2
+  work: On the Lapsed (De Lapsis)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise III
+  atlas_ids:
+  - donatism
+  role: antecedent
+  confidence: assigned
+  note: 'FLAG as with the Epistles: the lapsed/traditor problem is exactly the question Donatism
+    reopened after the Diocletianic persecution. `role: antecedent`, a third relation in the
+    corpus-map schema for exactly this. Cyprian is not a Donatist, so `tradition` would be
+    false; he died fifty years before the schism, so `context` - describing a movement from
+    outside - would be false too. He is the authority both sides argued FROM. The rule the
+    antecedent role carries: an antecedent assignment requires that the entry''s own vendored
+    sources argue from the text. Measured here rather than asserted - Augustine''s On Baptism,
+    Against the Donatists names Cyprian 306 times, Agrippinus 28, in 92,000 words.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-lord-s-prayer-de-dominica-oratione
+  work: On the Lord's Prayer (De Dominica Oratione)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise IV
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.iv/line42952, iv.v.iv/line42988, iv.v.iv/line43012, iv.v.iv/line43056,
+    iv.v.iv/line43098, iv.v.iv/line43147, iv.v.iv/line43179, iv.v.iv/line43208, iv.v.iv/line43229,
+    iv.v.iv/line43256, iv.v.iv/line43294, iv.v.iv/line43324, iv.v.iv/line43340, iv.v.iv/line43375,
+    iv.v.iv/line43395, iv.v.iv/line43426, iv.v.iv/line43456, iv.v.iv/line43478, iv.v.iv/line43503,
+    iv.v.iv/line43529, iv.v.iv/line43565, iv.v.iv/line43590, iv.v.iv/line43610, iv.v.iv/line43629,
+    iv.v.iv/line43673, iv.v.iv/line43707, iv.v.iv/line43743, iv.v.iv/line43762, iv.v.iv/line43800,
+    iv.v.iv/line43825, iv.v.iv/line43861]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 Introductory Notice to Cyprian (anf05 div iv.ii), the treatise's own ANF heading and argument, Build/worlds/lpc Doc_01 and Source_Registry, records/lpc/source: none states a window for this work"}
+  note: 'Catechetical-pastoral exposition, dependent on Tertullian''s De Oratione.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--an-address-to-demetrianus-ad-demetrianum
+  work: An Address to Demetrianus (Ad Demetrianum)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise V
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.v/line43887, iv.v.v/line43932, iv.v.v/line43951, iv.v.v/line43992,
+    iv.v.v/line44010, iv.v.v/line44031, iv.v.v/line44053, iv.v.v/line44079, iv.v.v/line44102,
+    iv.v.v/line44134, iv.v.v/line44171, iv.v.v/line44204, iv.v.v/line44235, iv.v.v/line44263,
+    iv.v.v/line44282, iv.v.v/line44302, iv.v.v/line44332, iv.v.v/line44363, iv.v.v/line44382,
+    iv.v.v/line44405, iv.v.v/line44437, iv.v.v/line44493, iv.v.v/line44515, iv.v.v/line44553]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 Introductory Notice to Cyprian (anf05 div iv.ii), the treatise's own ANF heading and argument, Build/worlds/lpc Doc_01 and Source_Registry, records/lpc/source: none states a window for this work"}
+  note: 'Reply to a pagan critic blaming Christians for the empire''s disasters - apologetic
+    from inside the Latin pastoral world.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--an-address-to-demetrianus-ad-demetrianum-2
+  work: An Address to Demetrianus (Ad Demetrianum)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise V
+  atlas_ids:
+  - latin-apologists
+  role: tradition
+  confidence: assigned
+  note: 'Cross-linked from a Source Readiness Dossier finding. Cyprian himself
+    is not one of this entry''s core authors (Tertullian, Felix, Arnobius, Lactantius, Commodian);
+    this is the first Cyprian material in this bucket. A genuine apology addressed to a hostile
+    pagan outsider (Demetrianus, a proconsul blaming Christians for plague, famine, and war)
+    - squarely the genre this entry exists to hold, not merely an adjacent congregational text.
+
+    '
+  locus_ids:
+  - div3:iv.v.v
+  language: eng
+  date:
+    start: 251
+    end: 253
+    source: Harnack 1904 (end of 251 or beginning of 252, 'mit einiger Wahrscheinlichkeit'); Monceaux 1901 II (252 or 253)
+    formation_confidence: Dominant Modern Reconstruction
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-vanity-of-idols-quod-idola-dii-non-sint
+  work: On the Vanity of Idols (Quod Idola Dii Non Sint)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise VI
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: provisional
+  locus_ids: [iv.v.vi/line44597, iv.v.vi/line44628, iv.v.vi/line44651, iv.v.vi/line44688,
+    iv.v.vi/line44718, iv.v.vi/line44736, iv.v.vi/line44766, iv.v.vi/line44784, iv.v.vi/line44808,
+    iv.v.vi/line44825, iv.v.vi/line44842, iv.v.vi/line44873, iv.v.vi/line44898]
+  language: eng
+  date: {start: 246, end: 248, source: "anf05_hippolytus-cyprian-caius-novatian.xml div2 4.2 Introductory Notice to Cyprian: written before he became bishop (248), after the baptism of 246 that the same notice dates; start is that baptism", formation_confidence: Inferential-Thin}
+  note: 'Authenticity has been questioned (it compiles Tertullian and Minucius Felix), but
+    it is transmitted in the Cyprianic corpus and CCEL prints it among the genuine treatises.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-vanity-of-idols-quod-idola-dii-non-sint-2
+  work: On the Vanity of Idols (Quod Idola Dii Non Sint)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise VI
+  atlas_ids:
+  - latin-apologists
+  role: transmission
+  confidence: provisional
+  note: 'Cross-linked from a Source Readiness Dossier finding. Filed as transmission, not tradition, given the same disputed authorship already noted above - but that dependency cuts both ways for this entry specifically: it compiles Tertullian and Minucius Felix, both already primary authors here, which makes it a plausible transmission-tier link even while its own authorship stays contested. Voices recorded for this work: felix (chs. 1-9, largely word for word (Harnack 1904, printed pp. 336-337)); tertullian (chs. 10-15, Apology 21-23 copied with slight changes (Harnack 1904, printed pp. 336-337)); unknown (the compiler; ascribed to Cyprian in the manuscript tradition, authorship Contested).'
+  locus_ids:
+  - div3:iv.v.vi
+  language: eng
+  date:
+    formation_confidence: unknown
+    checked: 'date window as first recorded: after Tertullian''s Apology and the Octavius; before its insertion into the Cyprianic collection, at the latest early in the fourth century; source: Harnack 1904, printed pp. 336-337, reporting Soden on the manuscript tradition; Authorship is Contested: Harnack (1904) argues against Cyprian; Monceaux and Bardenhewer defend him, as Harnack reports. If Cyprian wrote it, it falls in his lifetime (to 258).; first recorded confidence: Contested'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-mortality-de-mortalitate
+  work: On the Mortality (De Mortalitate)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise VII
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.vii/line44915, iv.v.vii/line44937, iv.v.vii/line44956, iv.v.vii/line44987,
+    iv.v.vii/line45013, iv.v.vii/line45047, iv.v.vii/line45080, iv.v.vii/line45107,
+    iv.v.vii/line45158, iv.v.vii/line45179, iv.v.vii/line45205, iv.v.vii/line45226,
+    iv.v.vii/line45254, iv.v.vii/line45283, iv.v.vii/line45303, iv.v.vii/line45334,
+    iv.v.vii/line45351, iv.v.vii/line45377, iv.v.vii/line45397, iv.v.vii/line45418,
+    iv.v.vii/line45441, iv.v.vii/line45460, iv.v.vii/line45483, iv.v.vii/line45502]
+  language: eng
+  date: {start: 252, end: 253, source: "Build/worlds/lpc/Doc_01_World_Identification_Boundaries_Orientation.md section 2: the Carthage plague and De Mortalitate (c. 252-253)", formation_confidence: Widely Accepted}
+  note: 'Pastoral consolation during the great plague of the 250s - lived congregational experience
+    of epidemic, mortality and hope.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-works-and-alms-de-opere-et-eleemosynis
+  work: On Works and Alms (De Opere et Eleemosynis)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise VIII
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.viii/line45541, iv.v.viii/line45580, iv.v.viii/line45609, iv.v.viii/line45627,
+    iv.v.viii/line45654, iv.v.viii/line45690, iv.v.viii/line45720, iv.v.viii/line45750,
+    iv.v.viii/line45774, iv.v.viii/line45811, iv.v.viii/line45832, iv.v.viii/line45853,
+    iv.v.viii/line45872, iv.v.viii/line45898, iv.v.viii/line45921, iv.v.viii/line45954,
+    iv.v.viii/line45981, iv.v.viii/line46016, iv.v.viii/line46041, iv.v.viii/line46071,
+    iv.v.viii/line46095, iv.v.viii/line46110, iv.v.viii/line46145, iv.v.viii/line46200,
+    iv.v.viii/line46217, iv.v.viii/line46246]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 Introductory Notice to Cyprian (anf05 div iv.ii), the treatise's own ANF heading and argument, Build/worlds/lpc Doc_01 and Source_Registry, records/lpc/source: none states a window for this work"}
+  note: 'Almsgiving as the congregation''s practical piety.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-advantage-of-patience-de-bono-patientiae
+  work: On the Advantage of Patience (De Bono Patientiae)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise IX
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.ix/line46282, iv.v.ix/line46315, iv.v.ix/line46345, iv.v.ix/line46361,
+    iv.v.ix/line46406, iv.v.ix/line46430, iv.v.ix/line46472, iv.v.ix/line46498, iv.v.ix/line46527,
+    iv.v.ix/line46562, iv.v.ix/line46584, iv.v.ix/line46613, iv.v.ix/line46653, iv.v.ix/line46689,
+    iv.v.ix/line46720, iv.v.ix/line46741, iv.v.ix/line46762, iv.v.ix/line46795, iv.v.ix/line46824,
+    iv.v.ix/line46860, iv.v.ix/line46883, iv.v.ix/line46901]
+  language: eng
+  date: {start: 256, end: 256, source: "anf05_hippolytus-cyprian-caius-novatian.xml div3 4.5.9 heading of On the Advantage of Patience: sent with the Epistle to Jubaianus, a.d. 256", formation_confidence: Widely Accepted}
+  note: 'Written amid the baptismal controversy with Rome; reworks Tertullian''s De Patientia.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-jealousy-and-envy-de-zelo-et-livore
+  work: On Jealousy and Envy (De Zelo et Livore)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise X
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.x/line46933, iv.v.x/line46975, iv.v.x/line46994, iv.v.x/line47017,
+    iv.v.x/line47037, iv.v.x/line47071, iv.v.x/line47102, iv.v.x/line47128, iv.v.x/line47145,
+    iv.v.x/line47166, iv.v.x/line47192, iv.v.x/line47218, iv.v.x/line47242, iv.v.x/line47264,
+    iv.v.x/line47300, iv.v.x/line47330, iv.v.x/line47355, iv.v.x/line47388]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 Introductory Notice to Cyprian (anf05 div iv.ii), the treatise's own ANF heading and argument, Build/worlds/lpc Doc_01 and Source_Registry, records/lpc/source: none states a window for this work"}
+  note: 'Pastoral treatise against rivalry in the congregation.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--exhortation-to-martyrdom-addressed-to-fortunatus-ad
+  work: Exhortation to Martyrdom, Addressed to Fortunatus (Ad Fortunatum)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise XI
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.xi.i, iv.v.xi.ii, iv.v.xi.iii, iv.v.xi.iv, iv.v.xi.v, iv.v.xi.vi, iv.v.xi.vii,
+    iv.v.xi.viii, iv.v.xi.ix, iv.v.xi.x, iv.v.xi.xi, iv.v.xi.xii, iv.v.xi.xiii/line48021,
+    iv.v.xi.xiii/line48158, iv.v.xi.xiii/line48235, iv.v.xi.xiv, iv.v.xi.xv]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 Introductory Notice to Cyprian (anf05 div iv.ii), the treatise's own ANF heading and argument, Build/worlds/lpc Doc_01 and Source_Registry, records/lpc/source: none states a window for this work"}
+  note: 'Scripture testimonies arming the congregation for the Valerianic persecution.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--three-books-of-testimonies-against-the-jews-ad-quirinum
+  work: Three Books of Testimonies Against the Jews (Ad Quirinum)
+  author: cyprian
+  locus: div3 under 4.5 - Treatise XII
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.v.xii.i, iv.v.xii.ii.i, iv.v.xii.ii.ii, iv.v.xii.ii.iii, iv.v.xii.ii.iv,
+    iv.v.xii.ii.v, iv.v.xii.ii.vi, iv.v.xii.ii.vii, iv.v.xii.ii.viii, iv.v.xii.ii.ix, iv.v.xii.ii.x,
+    iv.v.xii.ii.xi, iv.v.xii.ii.xii, iv.v.xii.ii.xiii, iv.v.xii.ii.xiv, iv.v.xii.ii.xv,
+    iv.v.xii.ii.xvi, iv.v.xii.ii.xvii, iv.v.xii.ii.xviii, iv.v.xii.ii.xix, iv.v.xii.ii.xx,
+    iv.v.xii.ii.xxi, iv.v.xii.ii.xxii, iv.v.xii.ii.xxiii, iv.v.xii.ii.xxiv, iv.v.xii.ii.xxv,
+    iv.v.xii.iii.i, iv.v.xii.iii.ii, iv.v.xii.iii.iii, iv.v.xii.iii.iv, iv.v.xii.iii.v,
+    iv.v.xii.iii.vi, iv.v.xii.iii.vii, iv.v.xii.iii.viii, iv.v.xii.iii.ix, iv.v.xii.iii.x,
+    iv.v.xii.iii.xi, iv.v.xii.iii.xii, iv.v.xii.iii.xiii, iv.v.xii.iii.xiv, iv.v.xii.iii.xv,
+    iv.v.xii.iii.xvi, iv.v.xii.iii.xvii, iv.v.xii.iii.xviii, iv.v.xii.iii.xix, iv.v.xii.iii.xx,
+    iv.v.xii.iii.xxi, iv.v.xii.iii.xxii, iv.v.xii.iii.xxiii, iv.v.xii.iii.xxiv, iv.v.xii.iii.xxv,
+    iv.v.xii.iii.xxvi, iv.v.xii.iii.xxvii, iv.v.xii.iii.xxviii, iv.v.xii.iii.xxix, iv.v.xii.iii.xxx,
+    iv.v.xii.iii.xxxi, iv.v.xii.iv.i, iv.v.xii.iv.ii, iv.v.xii.iv.iii, iv.v.xii.iv.iv,
+    iv.v.xii.iv.v, iv.v.xii.iv.vi, iv.v.xii.iv.vii, iv.v.xii.iv.viii, iv.v.xii.iv.ix, iv.v.xii.iv.x,
+    iv.v.xii.iv.xi, iv.v.xii.iv.xii, iv.v.xii.iv.xiii, iv.v.xii.iv.xiv, iv.v.xii.iv.xv,
+    iv.v.xii.iv.xvi, iv.v.xii.iv.xvii, iv.v.xii.iv.xviii, iv.v.xii.iv.xix, iv.v.xii.iv.xx,
+    iv.v.xii.iv.xxi, iv.v.xii.iv.xxii, iv.v.xii.iv.xxiii, iv.v.xii.iv.xxiv, iv.v.xii.iv.xxv,
+    iv.v.xii.iv.xxvi, iv.v.xii.iv.xxvii, iv.v.xii.iv.xxviii, iv.v.xii.iv.xxix, iv.v.xii.iv.xxx,
+    iv.v.xii.iv.xxxi, iv.v.xii.iv.xxxii, iv.v.xii.iv.xxxiii, iv.v.xii.iv.xxxiv, iv.v.xii.iv.xxxv,
+    iv.v.xii.iv.xxxvi, iv.v.xii.iv.xxxvii, iv.v.xii.iv.xxxviii, iv.v.xii.iv.xxxix, iv.v.xii.iv.xl,
+    iv.v.xii.iv.xli, iv.v.xii.iv.xlii, iv.v.xii.iv.xliii, iv.v.xii.iv.xliv, iv.v.xii.iv.xlv,
+    iv.v.xii.iv.xlvi, iv.v.xii.iv.xlvii, iv.v.xii.iv.xlviii, iv.v.xii.iv.xlix, iv.v.xii.iv.l,
+    iv.v.xii.iv.li, iv.v.xii.iv.lii, iv.v.xii.iv.liii, iv.v.xii.iv.liv, iv.v.xii.iv.lv,
+    iv.v.xii.iv.lvi, iv.v.xii.iv.lvii, iv.v.xii.iv.lviii, iv.v.xii.iv.lix, iv.v.xii.iv.lx,
+    iv.v.xii.iv.lxi, iv.v.xii.iv.lxii, iv.v.xii.iv.lxiii, iv.v.xii.iv.lxiv, iv.v.xii.iv.lxv,
+    iv.v.xii.iv.lxvi, iv.v.xii.iv.lxvii, iv.v.xii.iv.lxviii, iv.v.xii.iv.lxix, iv.v.xii.iv.lxx,
+    iv.v.xii.iv.lxxi, iv.v.xii.iv.lxxii, iv.v.xii.iv.lxxiii, iv.v.xii.iv.lxxiv, iv.v.xii.iv.lxxv,
+    iv.v.xii.iv.lxxvi, iv.v.xii.iv.lxxvii, iv.v.xii.iv.lxxviii, iv.v.xii.iv.lxxix, iv.v.xii.iv.lxxx,
+    iv.v.xii.iv.lxxxi, iv.v.xii.iv.lxxxii, iv.v.xii.iv.lxxxiii, iv.v.xii.iv.lxxxiv,
+    iv.v.xii.iv.lxxxv, iv.v.xii.iv.lxxxvi, iv.v.xii.iv.lxxxvii, iv.v.xii.iv.lxxxviii,
+    iv.v.xii.iv.lxxxix, iv.v.xii.iv.xc, iv.v.xii.iv.xci, iv.v.xii.iv.xcii, iv.v.xii.iv.xciii,
+    iv.v.xii.iv.xciv, iv.v.xii.iv.xcv, iv.v.xii.iv.xcvi, iv.v.xii.iv.xcvii, iv.v.xii.iv.xcviii,
+    iv.v.xii.iv.xcix, iv.v.xii.iv.c, iv.v.xii.iv.ci, iv.v.xii.iv.cii, iv.v.xii.iv.ciii,
+    iv.v.xii.iv.civ, iv.v.xii.iv.cv, iv.v.xii.iv.cvi, iv.v.xii.iv.cvii, iv.v.xii.iv.cviii,
+    iv.v.xii.iv.cix, iv.v.xii.iv.cx, iv.v.xii.iv.cxi, iv.v.xii.iv.cxii, iv.v.xii.iv.cxiii,
+    iv.v.xii.iv.cxiv, iv.v.xii.iv.cxv, iv.v.xii.iv.cxvi, iv.v.xii.iv.cxvii, iv.v.xii.iv.cxviii,
+    iv.v.xii.iv.cxix, iv.v.xii.iv.cxx, iv.v.xii.iv.cxxi, iv.v.xii.iv.cxxii]
+  language: eng
+  date: {start: 246, end: 248, source: "anf05_hippolytus-cyprian-caius-novatian.xml div2 4.2 Introductory Notice to Cyprian: written before he became bishop (248), after the baptism of 246 that the same notice dates; start is that baptism", formation_confidence: Inferential-Thin}
+  note: 'Proof-text collection; a principal witness to the Latin biblical text and to catechetical
+    method in 3rd-c. Africa. Adversus-Judaeos framing noted for later readers.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-seventh-council-of-carthage-under-cyprian-on-the-baptism
+  work: The Seventh Council of Carthage under Cyprian (on the baptism of heretics)
+  author: cyprian
+  locus: div2 4.6 - sententiae of the 87 bishops, September 256
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.vi.i/line54964, iv.vi.i/line55019, iv.vi.i/line55047, iv.vi.i/line55072,
+    iv.vi.i/line55116, iv.vi.i/line55145, iv.vi.i/line55163, iv.vi.i/line55186, iv.vi.i/line55215,
+    iv.vi.i/line55240, iv.vi.i/line55267, iv.vi.i/line55290, iv.vi.i/line55316, iv.vi.i/line55339,
+    iv.vi.i/line55372, iv.vi.i/line55396, iv.vi.i/line55416, iv.vi.i/line55441, iv.vi.i/line55469,
+    iv.vi.i/line55502, iv.vi.i/line55528, iv.vi.i/line55558, iv.vi.i/line55592, iv.vi.i/line55624,
+    iv.vi.i/line55648, iv.vi.i/line55681, iv.vi.i/line55702, iv.vi.i/line55729]
+  language: eng
+  date: {start: 256, end: 258, source: "Contested across the repo: Source_Registry row 4 and records/lpc/source cyprian-seventh-council-of-carthage give 256; anf05_hippolytus-cyprian-caius-novatian.xml div2 4.6 heading gives a.d. 258; npnf214_seven-ecumenical-councils.xml heading gives a.d. 257", formation_confidence: Contested}
+  note: 'Conciliar acts under Cyprian''s presidency - a collective document (the recorded
+    votes of 87 African bishops), filed under cyprian because CCEL attributes the section
+    to him; noted here so the collective character is not lost.
+
+    '
+  translator: {name: "Rev. Ernest Wallis, Ph.D.", source: "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]", formation_confidence: Documented}
+  edition_date: {formation_confidence: unknown, checked: "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume."}
+- row_id: anf05_hippolytus-cyprian-caius-novatian--the-seventh-council-of-carthage-under-cyprian-on-the-baptism-2
+  work: The Seventh Council of Carthage under Cyprian (on the baptism of heretics)
+  author: cyprian
+  locus: div2 4.6
+  atlas_ids:
+  - donatism
+  role: antecedent
+  confidence: assigned
+  note: 'FLAG: the 256 rebaptism council was the Donatists'' standing proof that African tradition
+    required rebaptism of those baptized outside the church. Same antecedent-tradition question
+    as the Epistles. `role: antecedent`, a third relation in the corpus-map schema for exactly
+    this. Cyprian is not a Donatist, so `tradition` would be false; he died fifty years before
+    the schism, so `context` - describing a movement from outside - would be false too. He
+    is the authority both sides argued FROM. The rule the antecedent role carries: an antecedent
+    assignment requires that the entry''s own vendored sources argue from the text. Measured
+    here rather than asserted - Augustine''s On Baptism, Against the Donatists names Cyprian
+    306 times, Agrippinus 28, in 92,000 words.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--treatises-attributed-to-cyprian-on-questionable-authority-on
+  work: Treatises attributed to Cyprian on questionable authority (On the Public Shows; On
+    the Glory of Martyrdom; Of the Discipline and Advantage of Chastity; Exhortation to Repentance)
+  author: cyprian
+  locus: div2 4.7 - four pieces, assigned as one body
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  - novatianism
+  - apocryphal-and-pseudepigraphal-literature
+  role: tradition
+  confidence: assigned
+  locus_ids: [iv.vii.ii/line55869, iv.vii.ii/line55920, iv.vii.ii/line55953, iv.vii.ii/line55986,
+    iv.vii.ii/line56023, iv.vii.ii/line56067, iv.vii.ii/line56104, iv.vii.ii/line56128,
+    iv.vii.ii/line56151, iv.vii.ii/line56182, iv.vii.iii/line56214, iv.vii.iii/line56268,
+    iv.vii.iii/line56286, iv.vii.iii/line56306, iv.vii.iii/line56337, iv.vii.iii/line56374,
+    iv.vii.iii/line56398, iv.vii.iii/line56428, iv.vii.iii/line56448, iv.vii.iii/line56487,
+    iv.vii.iii/line56512, iv.vii.iii/line56541, iv.vii.iii/line56565, iv.vii.iii/line56597,
+    iv.vii.iii/line56631, iv.vii.iii/line56669, iv.vii.iii/line56711, iv.vii.iii/line56734,
+    iv.vii.iii/line56756, iv.vii.iii/line56785, iv.vii.iii/line56801, iv.vii.iii/line56826,
+    iv.vii.iii/line56848, iv.vii.iii/line56869, iv.vii.iii/line56893, iv.vii.iii/line56917,
+    iv.vii.iii/line56946, iv.vii.iii/line56978, iv.vii.iv/line57010, iv.vii.iv/line57047,
+    iv.vii.iv/line57079, iv.vii.iv/line57114, iv.vii.iv/line57132, iv.vii.iv/line57159,
+    iv.vii.iv/line57180, iv.vii.iv/line57202, iv.vii.iv/line57244, iv.vii.iv/line57268,
+    iv.vii.iv/line57296, iv.vii.iv/line57324, iv.vii.iv/line57362, iv.vii.iv/line57389,
+    iv.vii.v/line57413, iv.vii.v/line57447, iv.vii.v/line57472, iv.vii.v/line57501,
+    iv.vii.v/line57526, iv.vii.v/line57551, iv.vii.v/line57577, iv.vii.v/line57608,
+    iv.vii.v/line57638, iv.vii.v/line57662, iv.vii.v/line57690, iv.vii.v/line57717,
+    iv.vii.v/line57743]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 div2 4.7 Translator's Introduction and Source_Registry row 6: the four pieces are disputed and the repo gives no window"}
+  note: 'Pseudo-Cyprianic body, kept under cyprian because that is how CCEL transmits it.
+    Two pieces (On the Public Shows, and the chastity treatise) are widely attributed to Novatian
+    in modern scholarship, which is why novatianism appears here. On whether the attribution
+    question should move them: this is one of nine works across six entries asking the same
+    underlying question, whether a spurious corpus files under the attributed name at all -
+    resolved under a single principle rather than one by one. IT DOES, AND IT ALSO FILES AS
+    WHAT IT IS. Brief 6.2 says derive from the markup rather than re-attribute from outside
+    knowledge, so the transmitted-author shelf stands: that is how the corpus presents it
+    and how a reader will look for it. And apocryphal-and-pseudepigraphal-literature is added,
+    because a work circulating under a name that is not its author''s is a pseudepigraphon
+    by definition. The two together say the whole truth - where it sits, and what it is -
+    without re-attributing anything. The spurious corpora could instead be detached from their
+    attributed authors in a future pass, if that reading is preferred.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--fragments-of-caius-dialogue-against-proclus-against-the
+  work: Fragments of Caius (Dialogue Against Proclus; Against the Heresy of Artemon; Canon
+    Muratorianus)
+  author: caius
+  locus: div2 5.3 - three fragment groups, assigned as one body
+  atlas_ids:
+  - roman-church-third-century
+  - montanism-the-new-prophecy
+  role: tradition
+  confidence: provisional
+  note: 'Roman presbyter, fl. c. 200-220. The Dialogue disputes Proclus, leader of a Montanist
+    party - hence the montanism assignment (argued-against entry). ANF also prints the Muratorian
+    Canon here though its authorship is editorial conjecture, and the anti-Artemon fragment
+    targets adoptionist Monarchianism, which has no census entry. Shelf shares the Hippolytus
+    problem (Rome just after pahc''s 200 CE line) - provisional. Caius is a Roman presbyter
+    of exactly these decades, and roman-church-third-century holds them.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--a-treatise-of-novatian-concerning-the-trinity
+  work: A Treatise of Novatian Concerning the Trinity
+  author: novatian
+  locus: div2 6.3
+  atlas_ids:
+  - novatianism
+  - roman-church-third-century
+  role: tradition
+  confidence: assigned
+  note: 'Novatian''s major work, written while still a Roman presbyter in good standing, before
+    the schism - doctrinally the fullest Latin trinitarian statement before Nicaea. Tradition
+    for the entry that bears his name; also pre-schism Roman theology in its own right, the
+    same reasoning that holds Caius (above) under roman-church-third-century. Surfaced by a
+    source-research pass on that world''s (I.33) sourcing gaps.
+
+    '
+- row_id: anf05_hippolytus-cyprian-caius-novatian--on-the-jewish-meats-de-cibis-judaicis
+  work: On the Jewish Meats (De Cibis Judaicis)
+  author: novatian
+  locus: div2 6.4
+  atlas_ids:
+  - novatianism
+  role: tradition
+  confidence: assigned
+  note: 'Pastoral letter on the food laws, written in retirement during persecution.
+
+    '
+- row_id: anf05_hippolytus-cyprian-caius-novatian--anonymous-treatise-against-the-heretic-novatian
+  work: Anonymous Treatise Against the Heretic Novatian
+  author: anonymous-against-novatian
+  locus: div2 7.3
+  atlas_ids:
+  - novatianism
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: provisional
+  locus_ids: [vii.iii.ii/line62279, vii.iii.ii/line62330, vii.iii.ii/line62399,
+    vii.iii.ii/line62420, vii.iii.ii/line62435, vii.iii.ii/line62462, vii.iii.ii/line62493,
+    vii.iii.ii/line62537, vii.iii.ii/line62591, vii.iii.ii/line62619, vii.iii.ii/line62650,
+    vii.iii.ii/line62691, vii.iii.ii/line62722, vii.iii.ii/line62749, vii.iii.ii/line62778,
+    vii.iii.ii/line62810, vii.iii.ii/line62848]
+  language: eng
+  date: {start: 254, end: 256, source: "anf05_hippolytus-cyprian-caius-novatian.xml div2 7.3 introductory notice: written early in the reign of Valerian (254-256); Source_Registry row 8 gives c. 255", formation_confidence: Widely Accepted}
+  note: '3rd-c. anti-Novatianist treatise (c. 255, probably African; the editorial notice
+    mentions a conjecture of Sixtus II). Assigned to novatianism as the movement it argues
+    against, and to the Latin pastoral entry as its likely milieu. Sits in a div1 STRUCTURE.md
+    marks apparatus, but is an ancient text, kept.
+
+    '
+- row_id: anf05_hippolytus-cyprian-caius-novatian--anonymous-treatise-on-re-baptism-de-rebaptismate
+  work: Anonymous Treatise on Re-baptism (De Rebaptismate)
+  author: anonymous-on-rebaptism
+  locus: div2 7.4
+  atlas_ids:
+  - latin-pastoral-congregational-christianity
+  role: tradition
+  confidence: provisional
+  locus_ids: [vii.iv.ii/line62933, vii.iv.ii/line63025, vii.iv.ii/line63076, vii.iv.ii/line63108,
+    vii.iv.ii/line63155, vii.iv.ii/line63180, vii.iv.ii/line63198, vii.iv.ii/line63283,
+    vii.iv.ii/line63314, vii.iv.ii/line63352, vii.iv.ii/line63425, vii.iv.ii/line63481,
+    vii.iv.ii/line63518, vii.iv.ii/line63588, vii.iv.ii/line63634, vii.iv.ii/line63683,
+    vii.iv.ii/line63750, vii.iv.ii/line63786, vii.iv.ii/line63822, vii.iv.ii/line63852]
+  language: eng
+  date: {formation_confidence: unknown, checked: "ANF 5 div2 7.4 introductory notice says only 'about the time of that Father' (Rigaltius) while the baptismal dispute was live; no years stated"}
+  note: 'The anti-Cyprianic side of the 250s rebaptism controversy, arguing heretical baptism
+    should stand - the position Rome held and the one later canonized against the Donatists.
+    Ancient text inside an apparatus-marked div1, kept. Its bearing on donatism''s prehistory
+    is noted but not assigned - same antecedent question as the Cyprian flags.
+
+    '
+- row_id: anf05_hippolytus-cyprian-caius-novatian--refutation-noetus-callistus-modalist
+  work: The Refutation of All Heresies, Book IX (Noetus, Callistus, Sabellius) and X
+  author: hippolytus
+  locus: div2 3.3, Book IX
+  atlas_ids:
+  - modalist-monarchianism
+  role: context
+  confidence: assigned
+  note: 'Hippolytus''s account of Noetus''s school at Rome under Zephyrinus and Callistus, and of Sabellius.
+    Hostile and partisan (his rivalry with Callistus). Context: it describes the movement from outside,
+    so a built world draws on it only as register: etic.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--refutation-bardesanes
+  work: The Refutation of All Heresies, on Bardesanes (VI.35, VII.31)
+  author: hippolytus
+  locus: div2 3.3; Book VI, Chapter XXX (div4 iii.iii.iv.xxxi, about raw line 9602) and Book VII
+  atlas_ids:
+  - bardaisanite-current
+  role: context
+  confidence: assigned
+  note: 'Hippolytus names ''Bardesanes the Armenian'' with the Valentinians of the Italian school. Context:
+    it describes the movement from outside, so a built world draws on it only as register: etic.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--against-noetus-modalist
+  work: Against the Heresy of One Noetus
+  author: hippolytus
+  locus: div2 3.4, 'Dogmatical and Historical' - Against the Heresy of One Noetus
+  atlas_ids:
+  - modalist-monarchianism
+  role: context
+  confidence: assigned
+  note: 'The census''s named source for this movement: Noetus''s teaching quoted in order to answer it,
+    and the presbyters of Smyrna examining him. Context: it describes the movement from outside, so a
+    built world draws on it only as register: etic.'
+- row_id: anf05_hippolytus-cyprian-caius-novatian--novatian-trinity-modalist
+  work: 'A Treatise of Novatian Concerning the Trinity: the chapters against the Sabellians'
+  author: novatian
+  locus: div2 6.3
+  atlas_ids:
+  - modalist-monarchianism
+  role: context
+  confidence: assigned
+  note: 'Novatian''s answer to those who make Christ the Father; its Latin is novatian_de-trinitate-lat_fausset1909.
+    Context: it describes the movement from outside, so a built world draws on it only as register: etic.'

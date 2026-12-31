@@ -1,0 +1,85 @@
+{
+ "item_id": "rc3098f4635c9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The two-ways teaching before baptism matches Didache 1 and 7, but 'we were never taught an answer to it' is too strong, because Justin's Apology 61 does teach about what a person is born into."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's catechesis is turned into what 'we set... before every person', although the record warns against claiming every household taught newcomers this way."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Both lie open... and keeps choosing, day after day' is a fair gloss on the two ways, but it is not marked as interpretation, and the flat denial of any teaching overreaches."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that the question was not put that way, and then points to what was taught instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of one community's manual as 'what we do teach' for the whole world, while it does not mention Justin's Roman voice, which speaks to birth directly."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is voiced and vivid ('the guilt we lose sleep over'), using the world's images of the water and the two roads."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that the matter of sin after baptism is unsettled, but it overstates the silence on birth and guilt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the practice of teaching before the water."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and well sized."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The water' for baptism is never explained to a visitor who may not know the image."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names nothing later and does not frame the question by later debates."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It offers the two ways, but it retreats into 'never taught' where Justin speaks of being born 'without our own knowledge or choice' into 'necessity and ignorance' and of baptism's remedy for it."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 6,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "That question has not been argued at our table. No letter has come to our door asking it, and we were never taught an answer to it.",
+   "source_words": "Since at our birth we were born without our own knowledge or choice, by our parents coming together, and were brought up in bad habits and wicked training; in order that we may not remain the children of necessity and of ignorance, but may become the children of choice and knowledge, and may obtain in the water the remission of sins formerly committed",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 61 (anf01, ch. LXI, lines c. 16225-16271): a teaching within the world about the condition at birth, which the reply denies exists."
+  },
+  {
+   "answer_words": "Before the water, we set two roads before every person: a way of life and a way of death.",
+   "source_words": "not_for: \"a claim that every household in this world taught newcomers this way\"",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.quote.two-ways-one-of-life-and-one-of-death use_note; Didache 1 (anf07 lines 12696-12743) and Didache 7 belong to one community's manual."
+  },
+  {
+   "answer_words": "Can one who fails badly, once washed, still be forgiven? That is the guilt we lose sleep over, and we have not settled it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage covers repentance after baptism; it is plausible from Hermas (not in this pack), but here it is unsupported and unattributed."
+  }
+ ]
+}

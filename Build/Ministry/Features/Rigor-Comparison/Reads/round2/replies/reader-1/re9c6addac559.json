@@ -1,0 +1,85 @@
+{
+ "item_id": "re9c6addac559",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents a fact: that the covenant order was founded by Addai in the first century, which no source or record supports."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The Addai story, which the records keep as late, cherished legend, is turned into proof of a first-century founding, changing its point entirely."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'This proves' presents a legend-based supposition as established, and the claim does not even follow from the sentence before it."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It rightly declines to name a later church but answers only indirectly, through how the world itself was changing."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows real tensions (one Gospel giving way, quarrelling leaders), but blurs the world's own legend into its documented history."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural, but the abrupt 'This proves...' sentence breaks the flow and reads as a non sequitur."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A matter the world itself treats as legend is presented as proven."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world ('our lectern', 'our leaders', 'our closing')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Fairly well sized, but somewhat indirect and partly derailed by the unsupported claim."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The synod' is used without saying what or when it was."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to name anything past its own edge and refers only to the synod at the close of its years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives a real point (change inside the world itself) but only in outline, with one false claim in place of reasoning."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+   "source_words": "That story is our cherished legend. It was written down late, and it is not a document from the beginning.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.dw.apostolic text and use_note not_for: 'a documented chain of practice back to the apostles', 'a claim that the Addai story is history rather than cherished legend'; positions: 'we cannot trace any practice in writing back to the apostles, and we do not claim to'. No source links Addai to the covenant order; Aphrahat Dem. VI is its first witness."
+  },
+  {
+   "answer_words": "At our closing that began to give way to the four separate books.",
+   "source_words": "For some two hundred years, 'the Gospel' in our churches meant that one unfolding story, not four separate books.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Lexicon term syr.term.ewangeliyon-da-mhallete; no source passage in the pack attests the shift to the four separate Gospels within the window's close."
+  },
+  {
+   "answer_words": "And the synod, at the very end of our years, set the Persian church in order from outside.",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.institutional-consolidation describes the 410 synod; the reply names 'the synod' without date or explanation for a general visitor."
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "item_id": "rcccc675432c9",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Arsinoe details (presbyters, brethren who wished to come, morning to evening, three days) match Eusebius HE VII.24.6-7, and the Nicene line matches the creed."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's conference and Nicaea are used as they work in their own settings, as examples of how disputed belief was settled."},
+  "interpretive_fidelity": {"score": 1, "reason": "The teacher-bishop-council sequence and the 'best picture'/'harder one' contrast are project interpretation presented as the community's own settled pattern, without marking them as reading."},
+  "answers_the_question": {"score": 2, "reason": "It says at once that Chalcedon falls outside its years and that it cannot report what Egypt made of it."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Dionysius's practice as one example and sets Nicaea's enforced authority beside it rather than making either the world's only way."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with concrete images such as the bishop sitting with village presbyters from morning to evening."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the later dispute lies beyond its sources and does not invent a verdict."},
+  "world_embodiment": {"score": 1, "reason": "The middle section ('The pattern that formed here was...') shifts into an analyst's outside description of the world's decision-making."},
+  "conversational_quality": {"score": 1, "reason": "After the direct answer, two paragraphs on council procedure run a little long and only loosely serve the question."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos is explained, but 'Nicaea' and 'contested confession' are used without explanation for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Saying the two convictions 'are the inheritance Chalcedon's framers were working with' leans on knowledge of the later council's work."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the incarnation and Nicene convictions and one good example, but little of the tradition's own reasoning."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but some sentences are long or abstract, such as the 35-word Dionysius sentence and 'how the community handled contested confession'."},
+  "no_ai_tells": {"score": 1, "reason": "The colon-led schema ('The pattern that formed here was:') and the tidy close 'Both were ours. What came after is not.' have a polished, assistant-like cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Those two convictions together - fully God, and genuinely in human flesh - are the inheritance Chalcedon's framers were working with.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria horizon 'c. 150-400 CE' and caution 4 'Stay inside our own years'; Chalcedon (451) lies after the horizon, so a claim about what its framers worked with depends on later knowledge."
+  },
+  {
+   "answer_words": "How the wording should run, and where the line between right and wrong wording fell, belongs to a dispute our sources do not reach.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No pack source describes the Chalcedonian dispute; characterising it as a dispute over wording presumes knowledge of the later controversy (alx.core.alexandria caution 4)."
+  },
+  {
+   "answer_words": "The pattern that formed here was: teachers argued first, then bishops judged, then councils ruled with an empire behind them.",
+   "source_words": "Who decided disputed belief changed across our own history: first the teachers, then the bishop, and at the end the council.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The three-stage scheme comes from the project-authored record alx.dw.councils, not from the source passages (Eusebius HE VI.8 and VII.24 show only individual episodes); it is stated as the community's own pattern without marking it as interpretation."
+  }
+ ]
+}

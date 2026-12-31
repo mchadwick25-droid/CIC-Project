@@ -1,0 +1,635 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "sentence": "Lucian gave it, on one condition: each case had to go to the bishop."
+  },
+  {
+   "record_ids": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "sentence": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings."
+  }
+ ],
+ "citations": [
+  "lpc.story.celerinus-writes-to-lucian"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did you pray to saints or keep relics?"
+   },
+   {
+    "order": 2,
+    "text": "Isn't that idolatry?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did you pray to saints or keep relics?"
+    },
+    {
+     "order": 2,
+     "text": "Isn't that idolatry?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-05",
+ "net_sentences": [
+  {
+   "draft": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+   "sentence": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (proper-noun:['name']) with no citation tag"
+  },
+  {
+   "draft": "Lucian gave it, on one condition: each case had to go to the bishop [[lpc.story.celerinus-writes-to-lucian]].",
+   "narrates_story": true,
+   "ratio": 1.0,
+   "sentence": "Lucian gave it, on one condition: each case had to go to the bishop.",
+   "tags": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "verdict": "ok",
+   "why": "grounded 100% in own tagged records"
+  },
+  {
+   "draft": "So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed.",
+   "sentence": "So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:['bishop']) with no citation tag"
+  },
+  {
+   "draft": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings [[lpc.story.celerinus-writes-to-lucian]].",
+   "ratio": 0.92,
+   "sentence": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+   "tags": [
+    "lpc.story.celerinus-writes-to-lucian"
+   ],
+   "verdict": "ok",
+   "why": "grounded 92% in own tagged records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.heard-for-salvation-not-for-wish",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.story.the-plague-and-the-enemies",
+  "lpc.story.election-of-cyprian",
+  "lpc.quote.love-and-do-what-thou-wilt",
+  "lpc.quote.apart-in-heart-united-in-body",
+  "lpc.force.organized-carthaginian-church",
+  "lpc.contested.grace-pelagius-characterization",
+  "lpc.term.preaching",
+  "lpc.quote.let-your-creed-be-a-mirror",
+  "lpc.force.inherited-latin-theological-vocabulary"
+ ],
+ "raw_text": "Whether we prayed to the saints or kept their relics is not in anything I can give you here, so I cannot tell you either way, and I cannot answer the charge of idolatry from words I do not have. What I can give you is how much weight we gave to those who had suffered for the Name while they still lived. In the persecution, a confessor named Celerinus wrote, not to a bishop, but to another confessor, Lucian, and asked him to win peace for his own sister and for two women, Numeria and Candida [[lpc.story.celerinus-writes-to-lucian]]. Lucian gave it, on one condition: each case had to go to the bishop [[lpc.story.celerinus-writes-to-lucian]]. So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed. Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings [[lpc.story.celerinus-writes-to-lucian]].\n",
+ "reply_shape": {
+  "placed": [],
+  "removed": [
+   {
+    "draft": "In the persecution, a confessor named Celerinus wrote, not to a bishop, but to another confessor, Lucian, and asked him to win peace for his own sister and for two women, Numeria and Candida [[lpc.story.celerinus-writes-to-lucian]].",
+    "sentence": "In the persecution, a confessor named Celerinus wrote, not to a bishop, but to another confessor, Lucian, and asked him to win peace for his own sister and for two women, Numeria and Candida.",
+    "why": "words attributed without a placed quote"
+   },
+   {
+    "draft": "Whether we prayed to the saints or kept their relics is not in anything I can give you here, so I cannot tell you either way, and I cannot answer the charge of idolatry from words I do not have.",
+    "sentence": "Whether we prayed to the saints or kept their relics is not in anything I can give you here, so I cannot tell you either way, and I cannot answer the charge of idolatry from words I do not have.",
+    "why": "states an absence that no record it cites states"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived. Lucian gave it, on one condition: each case had to go to the bishop. So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed. Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "sentence": "Lucian gave it, on one condition: each case had to go to the bishop.",
+    "sources": [
+     {
+      "heart": "Celerinus, a confessor, asked Lucian in prison to win peace for his fallen sister and two other women. Lucian gave it in the martyrs' name, if each case went before the bishop.",
+      "label": "How one confessor asked another, not a bishop, to seek peace for his sister and two other women",
+      "means": "Celerinus asked Lucian to win peace for his sister, Numeria and Candida, and Lucian gave it if each case went to the bishop.",
+      "narrative_tier": 1,
+      "record_id": "lpc.story.celerinus-writes-to-lucian",
+      "record_type": "story",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "30528-30750"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "telling_long": "Celerinus, who had confessed Christ, was one of our confessors at Rome. Lucian, one of the Carthaginian confessors, was in prison, and not one letter had come from him since the two were last together.\n\nThen news reached Rome that Lucian had been tried and had confessed Christ before the magistrates. Celerinus was glad, and he wrote asking Lucian to pray that Celerinus too might be worthy to be crowned as a martyr with him.\n\nBut Celerinus was in great trouble too. His sister had fallen away from Christ, and it seemed plain to him that she had sacrificed and angered our Lord. To Celerinus she was dead in spirit, and he asked Lucian to grieve with him.\n\nIt was Easter, a time of joy, yet Celerinus wept day and night in sackcloth and ashes. He would go on weeping until the Lord came to her help, through Lucian or the martyrs who had already died.\n\nTwo other women weighed on him, Numeria and Candida, whom Lucian knew. They too had sinned, but they had repented and done good works for our banished colleagues. So Celerinus trusted that Christ would have mercy on them if Lucian and the other confessors asked Him.\n\nHe begged Lucian to take the case to the other confessors. Whichever of them was first to die as a martyr should forgive the two women their great sin.\n\nWith Candida it was not so simple, for she had given gifts so that she would not have to sacrifice. She seems to have gone only as far as the Tria Fata, a spot on her way up to sacrifice, and then come back down. So Celerinus knew she had not sacrificed.\n\nThe clergy in charge had lately heard both cases and told the women to wait as they were until a new bishop was appointed.\n\nStatius, Severianus and the other confessors who had come from Lucian joined the plea. The two women had met them at the harbor and brought them into the city. They had cared for sixty-five.\n\nWhen Lucian answered from his prison, he said the letter had filled him with so much joy that it almost overcame him. Lucian had confessed trembling, before only the lesser magistrates. But when Celerinus confessed, Lucian said, his words had driven back the emperor himself.\n\nLucian grieved for the women too, and wished he could speak of them without remembering so great a crime.\n\nHe explained why he could grant the pardon, which the confessors called peace. Before the blessed martyr Paulus died, he called Lucian to him. He said, \"If any one, after my being called away, shall ask for peace from you, grant it in my name.\" The confessors dying with Lucian had all agreed, and their letters had given peace to all.\n\nBy the emperor's command they were to die of hunger and thirst, shut up in two cells to wear them down. The fire of their torture was more than anyone could bear. He went on, \"But now we have attained the brightness itself.\"\n\nSo Numeria and Candida would have peace by the order of Paulus and the other martyrs, and Lucian listed those martyrs by name. Many had already died of hunger in that prison, and he expected to join them within a few days.\n\nBut he set one condition: each case was first to be set before the bishop, and confession made. Then he asked that these women have peace, along with all whom Celerinus knew to be dear to the confessors.\n\nHe sent greetings to many by name but left out the rest because he was already weary, and he asked them to forgive him."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.story.celerinus-writes-to-lucian"
+    ],
+    "sentence": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+    "sources": [
+     {
+      "heart": "Celerinus, a confessor, asked Lucian in prison to win peace for his fallen sister and two other women. Lucian gave it in the martyrs' name, if each case went before the bishop.",
+      "label": "How one confessor asked another, not a bishop, to seek peace for his sister and two other women",
+      "means": "Celerinus asked Lucian to win peace for his sister, Numeria and Candida, and Lucian gave it if each case went to the bishop.",
+      "narrative_tier": 1,
+      "record_id": "lpc.story.celerinus-writes-to-lucian",
+      "record_type": "story",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "30528-30750"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "telling_long": "Celerinus, who had confessed Christ, was one of our confessors at Rome. Lucian, one of the Carthaginian confessors, was in prison, and not one letter had come from him since the two were last together.\n\nThen news reached Rome that Lucian had been tried and had confessed Christ before the magistrates. Celerinus was glad, and he wrote asking Lucian to pray that Celerinus too might be worthy to be crowned as a martyr with him.\n\nBut Celerinus was in great trouble too. His sister had fallen away from Christ, and it seemed plain to him that she had sacrificed and angered our Lord. To Celerinus she was dead in spirit, and he asked Lucian to grieve with him.\n\nIt was Easter, a time of joy, yet Celerinus wept day and night in sackcloth and ashes. He would go on weeping until the Lord came to her help, through Lucian or the martyrs who had already died.\n\nTwo other women weighed on him, Numeria and Candida, whom Lucian knew. They too had sinned, but they had repented and done good works for our banished colleagues. So Celerinus trusted that Christ would have mercy on them if Lucian and the other confessors asked Him.\n\nHe begged Lucian to take the case to the other confessors. Whichever of them was first to die as a martyr should forgive the two women their great sin.\n\nWith Candida it was not so simple, for she had given gifts so that she would not have to sacrifice. She seems to have gone only as far as the Tria Fata, a spot on her way up to sacrifice, and then come back down. So Celerinus knew she had not sacrificed.\n\nThe clergy in charge had lately heard both cases and told the women to wait as they were until a new bishop was appointed.\n\nStatius, Severianus and the other confessors who had come from Lucian joined the plea. The two women had met them at the harbor and brought them into the city. They had cared for sixty-five.\n\nWhen Lucian answered from his prison, he said the letter had filled him with so much joy that it almost overcame him. Lucian had confessed trembling, before only the lesser magistrates. But when Celerinus confessed, Lucian said, his words had driven back the emperor himself.\n\nLucian grieved for the women too, and wished he could speak of them without remembering so great a crime.\n\nHe explained why he could grant the pardon, which the confessors called peace. Before the blessed martyr Paulus died, he called Lucian to him. He said, \"If any one, after my being called away, shall ask for peace from you, grant it in my name.\" The confessors dying with Lucian had all agreed, and their letters had given peace to all.\n\nBy the emperor's command they were to die of hunger and thirst, shut up in two cells to wear them down. The fire of their torture was more than anyone could bear. He went on, \"But now we have attained the brightness itself.\"\n\nSo Numeria and Candida would have peace by the order of Paulus and the other martyrs, and Lucian listed those martyrs by name. Many had already died of hunger in that prison, and he expected to join them within a few days.\n\nBut he set one condition: each case was first to be set before the bishop, and confession made. Then he asked that these women have peace, along with all whom Celerinus knew to be dear to the confessors.\n\nHe sent greetings to many by name but left out the rest because he was already weary, and he asked them to forgive him."
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "A confessor who answered from a prison cell. He and others there had been ordered to die of hunger and thirst. He sent peace to Numeria and Candida, two women he knew well, once each case was set before the bishop.",
+    "dates": {
+     "display": "a confessor imprisoned under persecution, condemned to die by hunger and thirst, who replied to Celerinus from prison, granting peace to Numeria and Candida once their case was set before the bishop (Ep. XXI)"
+    },
+    "id": "lpc.figure.lucian",
+    "matched_name": "Lucian",
+    "names": [
+     {
+      "name": "Lucian, a confessor among us",
+      "tag": "in-world"
+     },
+     {
+      "name": "Lucian of Carthage (fl. mid-3rd century)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "30528-30750"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 110
+   },
+   {
+    "bridge_line": "A confessor who wrote to another confessor in prison. He wept for his sister, who had sacrificed, and asked him to help restore her.",
+    "dates": {
+     "display": "a confessor -- imprisoned under persecution and did not deny Christ; wrote to Lucian, a fellow confessor in prison, asking that his own sister and two other women be received back to communion (Ep. XX)"
+    },
+    "id": "lpc.figure.celerinus",
+    "matched_name": "Celerinus",
+    "names": [
+     {
+      "name": "Celerinus, a confessor among us",
+      "tag": "in-world"
+     },
+     {
+      "name": "Celerinus of Carthage (fl. mid-3rd century)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "30528-30750"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 281
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.story.celerinus-writes-to-lucian"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.38,
+       "sentence": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+       "tags": [
+        "lpc.story.celerinus-writes-to-lucian"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (proper-noun:['name']) only 38% grounded in its own tags"
+      },
+      "2": {
+       "ratio": 0.38,
+       "sentence": "So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed.",
+       "tags": [
+        "lpc.story.celerinus-writes-to-lucian"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (figure-name:['bishop']) only 38% grounded in its own tags"
+      }
+     },
+     "sentence_count": 4,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [
+     {
+      "draft": "In the persecution, a confessor named Celerinus wrote, not to a bishop, but to another confessor, Lucian, and asked him to win peace for his own sister and for two women, Numeria and Candida [[lpc.story.celerinus-writes-to-lucian]].",
+      "sentence": "In the persecution, a confessor named Celerinus wrote, not to a bishop, but to another confessor, Lucian, and asked him to win peace for his own sister and for two women, Numeria and Candida.",
+      "why": "words attributed without a placed quote"
+     },
+     {
+      "draft": "Whether we prayed to the saints or kept their relics is not in anything I can give you here, so I cannot tell you either way, and I cannot answer the charge of idolatry from words I do not have.",
+      "sentence": "Whether we prayed to the saints or kept their relics is not in anything I can give you here, so I cannot tell you either way, and I cannot answer the charge of idolatry from words I do not have.",
+      "why": "states an absence that no record it cites states"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+     "sentence": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (proper-noun:['name']) with no citation tag"
+    },
+    {
+     "draft": "Lucian gave it, on one condition: each case had to go to the bishop [[lpc.story.celerinus-writes-to-lucian]].",
+     "narrates_story": true,
+     "ratio": 1.0,
+     "sentence": "Lucian gave it, on one condition: each case had to go to the bishop.",
+     "tags": [
+      "lpc.story.celerinus-writes-to-lucian"
+     ],
+     "verdict": "ok",
+     "why": "grounded 100% in own tagged records"
+    },
+    {
+     "draft": "So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed.",
+     "sentence": "So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:['bishop']) with no citation tag"
+    },
+    {
+     "draft": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings [[lpc.story.celerinus-writes-to-lucian]].",
+     "ratio": 0.92,
+     "sentence": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+     "tags": [
+      "lpc.story.celerinus-writes-to-lucian"
+     ],
+     "verdict": "ok",
+     "why": "grounded 92% in own tagged records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "contested_claim": [
+    "lpc.contested.grace-pelagius-characterization"
+   ],
+   "doctrinal_witness": [
+    "lpc.witness.heard-for-salvation-not-for-wish"
+   ],
+   "force": [
+    "lpc.force.organized-carthaginian-church",
+    "lpc.force.inherited-latin-theological-vocabulary"
+   ],
+   "quote": [
+    "lpc.quote.love-and-do-what-thou-wilt",
+    "lpc.quote.apart-in-heart-united-in-body",
+    "lpc.quote.let-your-creed-be-a-mirror"
+   ],
+   "story": [
+    "lpc.story.celerinus-writes-to-lucian",
+    "lpc.story.the-plague-and-the-enemies",
+    "lpc.story.election-of-cyprian"
+   ],
+   "term": [
+    "lpc.term.preaching"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [
+    {
+     "draft": "In the persecution, a confessor named Celerinus wrote, not to a bishop, but to another confessor, Lucian, and asked him to win peace for his own sister and for two women, Numeria and Candida [[lpc.story.celerinus-writes-to-lucian]].",
+     "sentence": "In the persecution, a confessor named Celerinus wrote, not to a bishop, but to another confessor, Lucian, and asked him to win peace for his own sister and for two women, Numeria and Candida.",
+     "why": "words attributed without a placed quote"
+    },
+    {
+     "draft": "Whether we prayed to the saints or kept their relics is not in anything I can give you here, so I cannot tell you either way, and I cannot answer the charge of idolatry from words I do not have.",
+     "sentence": "Whether we prayed to the saints or kept their relics is not in anything I can give you here, so I cannot tell you either way, and I cannot answer the charge of idolatry from words I do not have.",
+     "why": "states an absence that no record it cites states"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived. Lucian gave it, on one condition: each case had to go to the bishop. So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed. Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 6,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.lucian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Lucian",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 68,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "story",
+     "record_id": "lpc.story.celerinus-writes-to-lucian",
+     "record_type": "story",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Lucian gave it, on one condition: each case had to go to the bishop.",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 122,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "story",
+     "record_id": "lpc.story.celerinus-writes-to-lucian",
+     "record_type": "story",
+     "repeat": true,
+     "sentence_index": 3,
+     "surface": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "heart": "Celerinus, a confessor, asked Lucian in prison to win peace for his fallen sister and two other women. Lucian gave it in the martyrs' name, if each case went before the bishop.",
+     "label": "How one confessor asked another, not a bishop, to seek peace for his sister and two other women",
+     "means": "Celerinus asked Lucian to win peace for his sister, Numeria and Candida, and Lucian gave it if each case went to the bishop.",
+     "narrative_tier": 1,
+     "record_id": "lpc.story.celerinus-writes-to-lucian",
+     "record_type": "story",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Ep. XX (Celerinus to Lucian) and Ep. XXI (Lucian's reply); cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30528-30750",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "30528-30750"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "telling_long": "Celerinus, who had confessed Christ, was one of our confessors at Rome. Lucian, one of the Carthaginian confessors, was in prison, and not one letter had come from him since the two were last together.\n\nThen news reached Rome that Lucian had been tried and had confessed Christ before the magistrates. Celerinus was glad, and he wrote asking Lucian to pray that Celerinus too might be worthy to be crowned as a martyr with him.\n\nBut Celerinus was in great trouble too. His sister had fallen away from Christ, and it seemed plain to him that she had sacrificed and angered our Lord. To Celerinus she was dead in spirit, and he asked Lucian to grieve with him.\n\nIt was Easter, a time of joy, yet Celerinus wept day and night in sackcloth and ashes. He would go on weeping until the Lord came to her help, through Lucian or the martyrs who had already died.\n\nTwo other women weighed on him, Numeria and Candida, whom Lucian knew. They too had sinned, but they had repented and done good works for our banished colleagues. So Celerinus trusted that Christ would have mercy on them if Lucian and the other confessors asked Him.\n\nHe begged Lucian to take the case to the other confessors. Whichever of them was first to die as a martyr should forgive the two women their great sin.\n\nWith Candida it was not so simple, for she had given gifts so that she would not have to sacrifice. She seems to have gone only as far as the Tria Fata, a spot on her way up to sacrifice, and then come back down. So Celerinus knew she had not sacrificed.\n\nThe clergy in charge had lately heard both cases and told the women to wait as they were until a new bishop was appointed.\n\nStatius, Severianus and the other confessors who had come from Lucian joined the plea. The two women had met them at the harbor and brought them into the city. They had cared for sixty-five.\n\nWhen Lucian answered from his prison, he said the letter had filled him with so much joy that it almost overcame him. Lucian had confessed trembling, before only the lesser magistrates. But when Celerinus confessed, Lucian said, his words had driven back the emperor himself.\n\nLucian grieved for the women too, and wished he could speak of them without remembering so great a crime.\n\nHe explained why he could grant the pardon, which the confessors called peace. Before the blessed martyr Paulus died, he called Lucian to him. He said, \"If any one, after my being called away, shall ask for peace from you, grant it in my name.\" The confessors dying with Lucian had all agreed, and their letters had given peace to all.\n\nBy the emperor's command they were to die of hunger and thirst, shut up in two cells to wear them down. The fire of their torture was more than anyone could bear. He went on, \"But now we have attained the brightness itself.\"\n\nSo Numeria and Candida would have peace by the order of Paulus and the other martyrs, and Lucian listed those martyrs by name. Many had already died of hunger in that prison, and he expected to join them within a few days.\n\nBut he set one condition: each case was first to be set before the bishop, and confession made. Then he asked that these women have peace, along with all whom Celerinus knew to be dear to the confessors.\n\nHe sent greetings to many by name but left out the rest because he was already weary, and he asked them to forgive him.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 109,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 178,
+     "text_start": 110
+    },
+    {
+     "index": 2,
+     "text_end": 280,
+     "text_start": 179
+    },
+    {
+     "index": 3,
+     "text_end": 403,
+     "text_start": 281
+    }
+   ],
+   "unverified_claims": {
+    "count": 2,
+    "sentence_indexes": [
+     0,
+     2
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "So a sufferer's word carried real weight among us, and it was still sent to the bishop to be weighed."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

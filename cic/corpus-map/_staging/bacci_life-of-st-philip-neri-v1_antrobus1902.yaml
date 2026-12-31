@@ -1,0 +1,12 @@
+source_file: bacci_life-of-st-philip-neri-v1_antrobus1902.txt
+assignments:
+- row_id: bacci_life-of-st-philip-neri-v1_antrobus1902--bacci-the-life-of-saint-philip-neri-english-vol-i
+  work: Bacci, The Life of Saint Philip Neri, English, vol. I
+  author: bacci
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Bacci's Life (1622), drawn from the canonization processes, in the revised English of 1902. Held
+    for S-66.

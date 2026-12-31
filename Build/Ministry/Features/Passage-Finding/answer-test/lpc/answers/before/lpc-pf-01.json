@@ -1,0 +1,902 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.story.the-plague-and-the-enemies"
+   ],
+   "sentence": "In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own."
+  },
+  {
+   "record_ids": [
+    "lpc.story.the-plague-and-the-enemies"
+   ],
+   "sentence": "Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped."
+  }
+ ],
+ "citations": [
+  "lpc.story.the-plague-and-the-enemies"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did you tithe?"
+   },
+   {
+    "order": 2,
+    "text": "How did you decide what to give?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did you tithe?"
+    },
+    {
+     "order": 2,
+     "text": "How did you decide what to give?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-01",
+ "net_sentences": [
+  {
+   "draft": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+   "sentence": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+   "sentence": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "What we do have is a time when giving was tested.",
+   "sentence": "What we do have is a time when giving was tested.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own [[lpc.story.the-plague-and-the-enemies]].",
+   "ratio": 0.92,
+   "sentence": "In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own.",
+   "tags": [
+    "lpc.story.the-plague-and-the-enemies"
+   ],
+   "verdict": "ok",
+   "why": "grounded 92% in own tagged records"
+  },
+  {
+   "draft": "Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped [[lpc.story.the-plague-and-the-enemies]].",
+   "sentence": "Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped.",
+   "tags": [
+    "lpc.story.the-plague-and-the-enemies"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.baptism-as-new-birth",
+  "lpc.term.catechesis",
+  "lpc.story.the-death-of-cyprian",
+  "lpc.story.the-plague-and-the-enemies",
+  "lpc.quote.thank-offerings-for-the-very-good",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+ ],
+ "raw_text": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had. How one of our believers settled what to give is not written down either, so that choice stays out of reach. What we do have is a time when giving was tested. In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own [[lpc.story.the-plague-and-the-enemies]]. Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped [[lpc.story.the-plague-and-the-enemies]].\n",
+ "reply_shape": {
+  "placed": [],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had. How one of our believers settled what to give is not written down either, so that choice stays out of reach. What we do have is a time when giving was tested. In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own. Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.story.the-plague-and-the-enemies"
+    ],
+    "sentence": "In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own.",
+    "sources": [
+     {
+      "heart": "Pontius says that when plague struck and people put out their own, Cyprian taught us to love even our enemies. Then good was done to all people, not only to our own.",
+      "label": "How our bishop met a plague by teaching us to love even our enemies, and to help everyone, not only our own",
+      "means": "Pontius says that in the plague Cyprian preached love of enemies, and help reached beyond believers.",
+      "narrative_tier": 1,
+      "record_id": "lpc.story.the-plague-and-the-enemies",
+      "record_type": "story",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "SSSS9-10; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27920-28000",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "27920-28000"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Mortalitate 1-2; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46695-46728",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "46695-46728"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "telling_long": "A dreadful plague broke out in our city and went through the houses one after another. Every day it struck without warning and killed countless people, each one in his own home.\n\nThe whole city was afraid, and people shuddered and fled the infection. They even put their own dying friends out of their homes, as if putting out the dying could keep death out as well.\n\nSoon the bodies of many lay all over the city, left as mere corpses. Anyone who walked past could see that the same death would come to him in his turn, and the sight called for pity. But no one cared for anything except his own gain, however cruel. No one did for another what he would want done for himself.\n\nIn those days our bishop also wrote to us about all these deaths. Many of us kept a steady mind and a firm faith, but some were shaken because their minds were weak or their faith was failing. So he reminded us that the Lord had warned of wars, famines, earthquakes and plagues, so that they would not take us by surprise.\n\nWhen we gathered, our bishop first spoke about mercy, using examples from the holy readings to show how much kind deeds count with God.\n\nAfter that he went further, and told us that there was nothing special about caring only for our own people. To be perfect, we had to do more than any tax collector or pagan does, and overcome evil with good. We had to show mercy the way God shows it, and love even our enemies and pray for those who persecute us.\n\nGod makes His sun rise and sends rain to feed the seed, for strangers as well as for His own people. If we call ourselves His children, why do we not follow the example of our Father? We were born of God, he said, so we ought to act like it. When the Father is good, His children should show they are His by being good the way He is good.\n\nSo the work began, and the tasks were shared out to suit each person and his place among us. Many who were too poor to give money gave their own labor instead, and that work was worth more than any money. Good was done to everyone, not only to our own people.\n\nOur deacon Pontius set this beside the story of Tobias, a man known for his great kindness. He judged that more was done in our city, and he asked Tobias to forgive him again and again for saying so. Tobias must admit, Pontius wrote, that much was possible before Christ came but more after, since all is made complete in the time of Christ. When the king killed people and threw out their bodies, Tobias gathered up the dead, but he gathered only those of his own people."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.story.the-plague-and-the-enemies"
+    ],
+    "sentence": "Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped.",
+    "sources": [
+     {
+      "heart": "Pontius says that when plague struck and people put out their own, Cyprian taught us to love even our enemies. Then good was done to all people, not only to our own.",
+      "label": "How our bishop met a plague by teaching us to love even our enemies, and to help everyone, not only our own",
+      "means": "Pontius says that in the plague Cyprian preached love of enemies, and help reached beyond believers.",
+      "narrative_tier": 1,
+      "record_id": "lpc.story.the-plague-and-the-enemies",
+      "record_type": "story",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "SSSS9-10; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27920-28000",
+        "rights_status": null,
+        "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "27920-28000"
+         }
+        ],
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "De Mortalitate 1-2; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46695-46728",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+          "label": null,
+          "lines": "46695-46728"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "telling_long": "A dreadful plague broke out in our city and went through the houses one after another. Every day it struck without warning and killed countless people, each one in his own home.\n\nThe whole city was afraid, and people shuddered and fled the infection. They even put their own dying friends out of their homes, as if putting out the dying could keep death out as well.\n\nSoon the bodies of many lay all over the city, left as mere corpses. Anyone who walked past could see that the same death would come to him in his turn, and the sight called for pity. But no one cared for anything except his own gain, however cruel. No one did for another what he would want done for himself.\n\nIn those days our bishop also wrote to us about all these deaths. Many of us kept a steady mind and a firm faith, but some were shaken because their minds were weak or their faith was failing. So he reminded us that the Lord had warned of wars, famines, earthquakes and plagues, so that they would not take us by surprise.\n\nWhen we gathered, our bishop first spoke about mercy, using examples from the holy readings to show how much kind deeds count with God.\n\nAfter that he went further, and told us that there was nothing special about caring only for our own people. To be perfect, we had to do more than any tax collector or pagan does, and overcome evil with good. We had to show mercy the way God shows it, and love even our enemies and pray for those who persecute us.\n\nGod makes His sun rise and sends rain to feed the seed, for strangers as well as for His own people. If we call ourselves His children, why do we not follow the example of our Father? We were born of God, he said, so we ought to act like it. When the Father is good, His children should show they are His by being good the way He is good.\n\nSo the work began, and the tasks were shared out to suit each person and his place among us. Many who were too poor to give money gave their own labor instead, and that work was worth more than any money. Good was done to everyone, not only to our own people.\n\nOur deacon Pontius set this beside the story of Tobias, a man known for his great kindness. He judged that more was done in our city, and he asked Tobias to forgive him again and again for saying so. Tobias must admit, Pontius wrote, that much was possible before Christ came but more after, since all is made complete in the time of Christ. When the king killed people and threw out their bodies, Tobias gathered up the dead, but he gathered only those of his own people."
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "SSSS9-10; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27920-28000",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "27920-28000"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Mortalitate 1-2; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46695-46728",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "46695-46728"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 299
+   },
+   {
+    "bridge_line": "Our bishop's own deacon. He went with him into exile, and after the execution he wrote the account of his life and death.",
+    "dates": {
+     "display": "Cyprian's own deacon, present with him at his banishment to Curubis; wrote The Life and Passion of Cyprian after his bishop's execution in 258, the first Christian biography"
+    },
+    "id": "lpc.figure.pontius",
+    "matched_name": "Pontius",
+    "names": [
+     {
+      "name": "Pontius, our bishop's own deacon",
+      "tag": "in-world"
+     },
+     {
+      "name": "Pontius the Deacon (fl. mid-3rd century)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "SSSS9-10; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27920-28000",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "27920-28000"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Mortalitate 1-2; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46695-46728",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "46695-46728"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 356
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "In the vendored English edition of Cyprian the Latin plebs occurs exactly three times, all inside the 19th-century American editor's own introductory and elucidatory prose, none inside Cyprian's own letters. Cyprian's Latin does use it: Hartel's letters carry plebs in running text, 89 whole-word occurrences with notes excluded, and letter 43 is headed CYPRIANVS PLEBI VNIVERSAE S. 'The people' is the English volume's own recurring rendering for the congregation as an acting body. It is a working handle, and whether plebs becomes the world word is not settled.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "a passive congregation with no real leverage over its own clergy",
+     "a modern democratic electorate, with a formal ballot and a fixed voting procedure"
+    ],
+    "heard_today": "A modern listener may hear either a passive congregation or a modern democratic electorate with formal voting rights.",
+    "id": "lpc.term.the-people",
+    "matched_name": "the people",
+    "meant_here": "We mean a corporate body whose consent and demand genuinely constitute a call to office, and which can be exerted disruptively, but which holds no procedural mechanism and can still be refused.",
+    "plain_meaning": "We are not a silent audience. We put men into office, and we say so out loud. We can stand in front of a bishop's own seat and refuse to go home.",
+    "quick_meaning": "For us, 'the people' names the congregation when it acts. They consent, they demand, and they elect -- unlike the flock, which is the congregation being cared for.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle XXXIX, addressed to the people concerning five schismatic presbyters",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter CXXVI 1, the Hippo crowd; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 44486-44507",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "44486-44507"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Letters, Nicene and Post-Nicene Fathers, Series I, vol. I",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. I, vendored as cic/texts/npnf101_augustine-confessions-letters.xml",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf101_augustine-confessions-letters.xml line 725: New York, October, 1886.",
+       "year": 1886
+      },
+      "locus": "Letter XXXI 4, Augustine's own account of accepting the episcopate -- 'the love of Valerius and the importunity of the people'; verified directly against cic/texts/npnf101_augustine-confessions-letters.xml, lines 25850-25858",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-general-correspondence",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. J. G. Cunningham, M.A.",
+       "source": "npnf101_augustine-confessions-letters.xml line 21712: Translated by the Rev. J. G. Cunningham, M.A."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf101_augustine-confessions-letters.xml",
+        "label": null,
+        "lines": "25850-25858"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "SSSS9-10; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27920-28000",
+      "rights_status": null,
+      "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "27920-28000"
+       }
+      ],
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "De Mortalitate 1-2; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46695-46728",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "46695-46728"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 496,
+    "translational_sense": "A modern listener may hear either a passive congregation or a modern democratic electorate with formal voting rights. Neither is right. A corporate body whose consent and demand genuinely constitute a call to office, and which can be exerted disruptively, but which holds no procedural mechanism and can still be refused.",
+    "world_word": "the people"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.story.the-plague-and-the-enemies"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+       "tags": [
+        "lpc.story.the-plague-and-the-enemies"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "1": {
+       "sentence": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+       "tags": [
+        "lpc.story.the-plague-and-the-enemies"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "sentence": "What we do have is a time when giving was tested.",
+       "tags": [
+        "lpc.story.the-plague-and-the-enemies"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 5,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+     "sentence": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+     "sentence": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "What we do have is a time when giving was tested.",
+     "sentence": "What we do have is a time when giving was tested.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own [[lpc.story.the-plague-and-the-enemies]].",
+     "ratio": 0.92,
+     "sentence": "In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own.",
+     "tags": [
+      "lpc.story.the-plague-and-the-enemies"
+     ],
+     "verdict": "ok",
+     "why": "grounded 92% in own tagged records"
+    },
+    {
+     "draft": "Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped [[lpc.story.the-plague-and-the-enemies]].",
+     "sentence": "Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped.",
+     "tags": [
+      "lpc.story.the-plague-and-the-enemies"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.baptism-as-new-birth"
+   ],
+   "force": [
+    "lpc.force.augustine-engagement-cyprian-conciliar-acts"
+   ],
+   "quote": [
+    "lpc.quote.thank-offerings-for-the-very-good",
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another"
+   ],
+   "story": [
+    "lpc.story.the-death-of-cyprian",
+    "lpc.story.the-plague-and-the-enemies"
+   ],
+   "term": [
+    "lpc.term.catechesis"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had. How one of our believers settled what to give is not written down either, so that choice stays out of reach. What we do have is a time when giving was tested. In a time of plague, our bishop Cyprian preached that we must love even our enemies, and Pontius tells us the help reached beyond believers, not only our own. Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 39,
+     "char_start": 32,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 3,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 96,
+     "char_start": 89,
+     "confidence": {
+      "citation_specificity": "B",
+      "divergence_note": "Widely Accepted rather than Documented: Pontius's own presence at Curubis is licensed for that specific fact but his own biography generally (SSSS2-4, Cyprian's conversion) has not been independently re-checked this session (lpc.source.pontius-life-and-passion-of-cyprian's own divergence_note).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-via-authority"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.pontius",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 3,
+     "surface": "Pontius",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 80,
+     "char_start": 70,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "In the vendored English edition of Cyprian the Latin plebs occurs exactly three times, all inside the 19th-century American editor's own introductory and elucidatory prose, none inside Cyprian's own letters. Cyprian's Latin does use it: Hartel's letters carry plebs in running text, 89 whole-word occurrences with notes excluded, and letter 43 is headed CYPRIANVS PLEBI VNIVERSAE S. 'The people' is the English volume's own recurring rendering for the congregation as an acting body. It is a working handle, and whether plebs becomes the world word is not settled.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.the-people",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 4,
+     "surface": "the people",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 123,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Widely Accepted rather than Documented because the address's own content reaches us only through Pontius reporting the sermon in a work written to praise the man who preached it -- a reported speech inside a biography of praise, not a letter in the man's own hand (Story-Chunks/lpcstory002, Tier Justification).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-direct"
+     },
+     "kind": "story",
+     "record_id": "lpc.story.the-plague-and-the-enemies",
+     "record_type": "story",
+     "repeat": false,
+     "sentence_index": 4,
+     "surface": "Pontius is the only one who describes it, and he does not say whether the people who persecuted us were among those helped.",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "Widely Accepted rather than Documented because the address's own content reaches us only through Pontius reporting the sermon in a work written to praise the man who preached it -- a reported speech inside a biography of praise, not a letter in the man's own hand (Story-Chunks/lpcstory002, Tier Justification).",
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Widely Accepted",
+      "verification_state": "verified-direct"
+     },
+     "heart": "Pontius says that when plague struck and people put out their own, Cyprian taught us to love even our enemies. Then good was done to all people, not only to our own.",
+     "label": "How our bishop met a plague by teaching us to love even our enemies, and to help everyone, not only our own",
+     "means": "Pontius says that in the plague Cyprian preached love of enemies, and help reached beyond believers.",
+     "narrative_tier": 1,
+     "record_id": "lpc.story.the-plague-and-the-enemies",
+     "record_type": "story",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Pontius the Deacon, The Life and Passion of Cyprian, Bishop and Martyr, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "SSSS9-10; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 27920-28000",
+       "rights_status": null,
+       "source_id": "lpc.source.pontius-life-and-passion-of-cyprian",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "27920-28000"
+        }
+       ],
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "De Mortalitate 1-2; cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46695-46728",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+         "label": null,
+         "lines": "46695-46728"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "telling_long": "A dreadful plague broke out in our city and went through the houses one after another. Every day it struck without warning and killed countless people, each one in his own home.\n\nThe whole city was afraid, and people shuddered and fled the infection. They even put their own dying friends out of their homes, as if putting out the dying could keep death out as well.\n\nSoon the bodies of many lay all over the city, left as mere corpses. Anyone who walked past could see that the same death would come to him in his turn, and the sight called for pity. But no one cared for anything except his own gain, however cruel. No one did for another what he would want done for himself.\n\nIn those days our bishop also wrote to us about all these deaths. Many of us kept a steady mind and a firm faith, but some were shaken because their minds were weak or their faith was failing. So he reminded us that the Lord had warned of wars, famines, earthquakes and plagues, so that they would not take us by surprise.\n\nWhen we gathered, our bishop first spoke about mercy, using examples from the holy readings to show how much kind deeds count with God.\n\nAfter that he went further, and told us that there was nothing special about caring only for our own people. To be perfect, we had to do more than any tax collector or pagan does, and overcome evil with good. We had to show mercy the way God shows it, and love even our enemies and pray for those who persecute us.\n\nGod makes His sun rise and sends rain to feed the seed, for strangers as well as for His own people. If we call ourselves His children, why do we not follow the example of our Father? We were born of God, he said, so we ought to act like it. When the Father is good, His children should show they are His by being good the way He is good.\n\nSo the work began, and the tasks were shared out to suit each person and his place among us. Many who were too poor to give money gave their own labor instead, and that work was worth more than any money. Good was done to everyone, not only to our own people.\n\nOur deacon Pontius set this beside the story of Tobias, a man known for his great kindness. He judged that more was done in our city, and he asked Tobias to forgive him again and again for saying so. Tobias must admit, Pontius wrote, that much was possible before Christ came but more after, since all is made complete in the time of Christ. When the king killed people and threw out their bodies, Tobias gathered up the dead, but he gathered only those of his own people.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 107,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 216,
+     "text_start": 108
+    },
+    {
+     "index": 2,
+     "text_end": 266,
+     "text_start": 217
+    },
+    {
+     "index": 3,
+     "text_end": 425,
+     "text_start": 267
+    },
+    {
+     "index": 4,
+     "text_end": 549,
+     "text_start": 426
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "How one of our believers settled what to give is not written down either, so that choice stays out of reach."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "What we do have is a time when giving was tested."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

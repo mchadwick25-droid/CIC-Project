@@ -1,0 +1,54 @@
+{
+ "item_id": "r4391caf881f2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Timothy quotation is a faithful modern rendering of Questions I, VIII, X and XI with its omissions marked, and the Didymus details (blind from four, never learned to read, interpreted Scripture word by word) match Palladius IV."},
+  "contextual_integrity": {"score": 2, "reason": "Timothy's rulings are framed as a bishop's answers from the 380s and Didymus as a city teacher rather than a farmer, which keeps both in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that baptism, the Eucharist and the Paschal calendar formed the non-literate is the project's reconstruction, stated as plain fact with no source passage behind it."},
+  "answers_the_question": {"score": 2, "reason": "It says at once and directly that the farmer's inner hour-by-hour experience cannot be told, and why, which is the honest answer to what was asked."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Clement's account of prayer as converse with God is given as what prayer was 'for us', so one author's view stands for the world."},
+  "natural_and_engaging": {"score": 1, "reason": "The voice is clear and honest, but a long block quotation of canon rulings makes the middle stiff."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that the non-literate are never heard from directly and that the rulings show what was asked, not what anyone felt."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'us' from inside the world, about its own record and practices."},
+  "conversational_quality": {"score": 1, "reason": "The four-ruling quotation is longer than the point it serves needs."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catechumen' and 'Paschal' are used without explanation, and 'the offering' is not glossed as the Eucharist."},
+  "inside_time_and_tradition": {"score": 1, "reason": "It leans on Palladius's account, a book written about 419-420, after the world's years, though the meetings it reports fall inside them."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of prayer and fasting but misses the world's own nearest text, Clement's picture of believers who 'cultivate our fields, praising', which would have spoken directly to the farmer."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "Baptism, the Eucharist and the Paschal calendar formed those who could not read, with no letters asked of them.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Only the project record alx.core.alexandria (formation_logic) says this, and the Timothy reading card rates it 'Dominant Modern Reconstruction'; no source passage in the pack shows it."
+  },
+  {
+   "answer_words": "Prayer, for us, was converse with God, spoken or silent: the soul turned toward him.",
+   "source_words": "he who always holds uninterrupted converse with God by knowledge, life, and thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromateis VII.7 (anf02 lines 50695ff) describes the Gnostic's prayer; the prayer record (years 180-215) says the claim 'rests on Clement alone', but the reply gives it as the world's view."
+  },
+  {
+   "answer_words": "the Paschal fast prepared the whole community for the feast that followed.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The record cites Athanasius's Festal Letters for this, but the pack marks that passage unresolved; the Paedagogus II.1 passage is about plain eating, not the Paschal fast."
+  },
+  {
+   "answer_words": "Palladius met Didymus, blind from the age of four, who never learned to read yet interpreted Scripture word by word.",
+   "source_words": "I met him four times in all, visiting him at intervals during a period of ten years.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Palladius, Lausiac History IV (file line 211); per the reading card, Palladius wrote about 419-420, after the world's horizon of c. 400, so the voice cites his written account as known."
+  }
+ ]
+}

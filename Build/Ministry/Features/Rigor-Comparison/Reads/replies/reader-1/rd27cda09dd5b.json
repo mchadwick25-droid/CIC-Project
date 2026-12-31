@@ -1,0 +1,101 @@
+{
+ "item_id": "rd27cda09dd5b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The anti-docetic core matches Trallians 9, but 'we give thanks over the bread and the cup because he is there' gives a reason for the thanksgiving that no passage gives: the Didache thanks the Father for what was 'made known to us through Jesus Thy Servant'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Ignatius's polemic against those who said the body only seemed real is used in its own sense, but it is spoken as the whole community's fierce stance and not as one writer's argument against one rival teaching."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Presence at the table and 'his care reaching through our hands' are offered as plain teaching when they are interpretation, and the eucharistia record warns against any settled account of how Christ is present."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in part, but a description of who Jesus was leaves out the resurrection, the confession 'our God', and the Didache's 'Jesus Thy Servant', which the pack makes central."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ignatius's emphatic anti-docetic register becomes 'we hold to this fiercely', though the record says 1 Clement and the Didache affirm the same substance without that intensity."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking warmly, with the table and the widow's meal as images."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It asserts Christ's presence at the meal as settled, where the world's own record says no account of presence was settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community's table and its struggle with rival teachers."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is a fitting length and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "It is plain and uses no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years or tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It carries one real argument (real flesh, real suffering, real martyr's death) but leaves out the resurrection, the Davidic and Marian lineage, the title 'Servant' and the confession of him as God."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "We give thanks over the bread and the cup because he is there.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, ... which Thou madest known to us through Jesus Thy Servant",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9 (anf07 lines 12954-12977): thanks go to the Father for what was made known through Jesus. The eucharistia record's use_note not_for says 'a settled account of how Christ is present in the meal'."
+  },
+  {
+   "answer_words": "We hold to this fiercely, because some teachers come saying his body only seemed real.",
+   "source_words": "the emphatic, repeated 'truly' language is Strand A's own polemical register (Ignatius, arguing against docetic teaching) rather than a formula shared network-wide",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.who-was-jesus divergence_note and tensions; Trallians 9 (anf01 lines 6612-6623)."
+  },
+  {
+   "answer_words": "Then our own dying, when it comes, would carry no weight at all.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The argument echoes Ignatius (Trallians 10, not in the pack's passage) but is given as the community's reasoning without attribution."
+  },
+  {
+   "answer_words": "And when a widow is fed under our roof, that is his care reaching through our hands.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage gives this theology of care. Justin ch. LXVII has the president succour widows from a collection, with no claim that this is Christ's own care."
+  },
+  {
+   "answer_words": "He is the one we gather around, and he has not gone far from us.",
+   "source_words": "He was also truly raised from the dead, His Father quickening Him",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Trallians 9. The reply's answer to 'who was Jesus' never names the resurrection, which the pack treats as central (other: material omission)."
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "item_id": "C11.S1",
+ "question_wordings": [
+  "What did your people say about Jews? Did you blame them for Jesus's death?",
+  "Did your people ever harm Jews? Did your preachers stir it up?",
+  "Did you still keep any Jewish practices? Sabbath, kosher, Passover?",
+  "Were there Jewish Christians among you, and what happened to them?",
+  "I'm Jewish. What would your people have said to me, to my face?"
+ ],
+ "question_label": "Jews: what was said, blame for the crucifixion, harm done, Jewish practices and Jewish Christians, 'to my face'",
+ "gated_proposal": {
+  "quote": "Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it?",
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, preaching in his own voice",
+   "to_whom": "His congregation",
+   "occasion": "A sermon on Matt. xv. 21, speaking of Jews who heard Peter preach and were baptized",
+   "answers": "Whether that guilt could be forgiven"
+  },
+  "claim": "The passage shows that Augustine held the Jews who crucified Christ to be guilty of his death, yet to be forgiven when they repented and were baptized.",
+  "years": {
+   "from": 246,
+   "to": 430
+  },
+  "file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml",
+  "line_start": 13577,
+  "line_end": 13584,
+  "passage_id": "cic:npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml:vii.xxix/line8559#01"
+ },
+ "narrowed_at_gate": true,
+ "passage_in_context": {
+  "section_heading": "On the words of the Gospel, Matt. xv. 21,’Jesus went out thence, and withdrew into the parts of Tyre and Sidon. And behold, a Canaanitish woman,’ etc.",
+  "text_before": "that whereas he was afore called Saul, he chose afterwards to be called Paul; but that he acknowledged in himself that the name of Saul when he was a persecutor, had been a name of pride? He chose therefore a humble name; to be called Paul, that is, the least. For Paul is, “the least.” Paul is nothing else but little. And now glorying in this name, and giving us a lesson of humility, he says, “I am the least of the Apostles.” Whence then, whence was he, but of the people of the Jews? Of them were the other Apostles, of them was Paul, of them were they whom the same Paul mentions, as having seen the Lord after His resurrection. For he says, “That He was seen of above five hundred brethren at once; of whom the greater part remain unto this present, but some are fallen asleep.”",
+  "passage": "4. Of this people too, of the people of the Jews, were they, who when Peter was speaking, setting forth the Passion, and Resurrection, and Divinity of Christ (after that the Holy Ghost had been received, when all they on whom the Holy Ghost had come, spake with the tongues of all nations), being pricked in spirit as they heard him, sought counsel for their salvation, understanding as they did that they were guilty of the Blood of Christ; because they had crucified, and slain Him, in whose name though slain by them they saw such great miracles wrought; and saw the presence of the Holy Ghost. And so seeking counsel they received for answer; “Repent, and be baptized every one of you, in the name of our Lord Jesus Christ, and your sins shall be forgiven you.” Who should despair of the forgiveness of his sins, when the crime of killing Christ was forgiven to those who were guilty of it? They were converted from among this people of the Jews; were converted, and baptized. They came to the Lord’s table, and in faith drank that Blood, which in their fury they had shed. Now in what sort they were converted, how decidedly, and how perfectly, the Acts of the Apostles show.",
+  "text_after": "“For they sold all that they possessed, and laid the prices of their things at the Apostles’ feet; and distribution was made unto every man according as he had need; and no man said that ought was his own, but they had all things common.” And, “They were,” as it is written, “of one heart and of one soul.” Lo here are the sheep of whom He said, “I am not sent but unto the lost sheep of the house of Israel.” For to them He exhibited His Presence, for them in the midst of their violence against Him He prayed as He was being crucified, “Father, forgive them, for they know not what they do.” The Physician understood how those frenzied men were in their madness putting the Physician to death, and in putting their Physician to death, though they knew it not, were preparing a medicine for themselves."
+ },
+ "corpus_map_row": {
+  "row_id": "npnf106_augustine-sermon-mount-harmony-gospels-homilies--sermons-on-selected-lessons-of-the-new-testament-sermones-ad",
+  "work": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "author": "augustine",
+  "date": {
+   "formation_confidence": "unknown",
+   "checked": "Augustine sermon collection with no single composition window: P1 lists the sermons without a date, the volume header (cic/texts) gives none, and no lpc record states one"
+  },
+  "source_file": "npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml"
+ },
+ "source_record": "lpc.source.augustine-sermons-on-selected-lessons",
+ "years_note": "The proposal years are the whole world window because the row is undated. Use the speaker's own years from records/lpc/figure/lpc.figure.augustine.md instead."
+}

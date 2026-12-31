@@ -1,0 +1,113 @@
+{
+ "item_id": "i6205fc9c5a0d",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Tatian passage sits in quotation marks but matches neither the vendored ANF text nor the record's modern_rendering, and the Syriac name da-Mhallete is given as what 'we called' it, though the term record marks that as unresolved."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Tatian's own conversion, written in a Greek setting before the window, is made the first step of joining this Syriac community, which is exactly the use the quote record's not_for rules out."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "Having said that no order survives, it builds one anyway: faith, then baptism, then a sealing 'on each one who came up from the water', then healing 'After baptism'. The honest_limit record says this sequence cannot be stated."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens with the honest limit and names the attested pieces, but then drifts into a long Tatian quote, the Diatessaron and Adam's sin, which do not bear on joining."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's teaching and the covenant order are kept as this world's own, but a pre-window author's personal conversion stands in for how members came to faith."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The house-for-a-king image reads well, but the opening and closing reuse the limit record almost word for word, and the block quote stiffens it."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The missing ritual order is stated plainly, but the disputed name of the harmony is given as settled, and the implied sequence undercuts the stated limit."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: the font as womb, the sealing, the covenant vow and Aphrahat's building of faith."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs long for what it can actually say, with two digressions that do not serve a procedural question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Qyama and the harmony are explained, but 'the sealing' is never explained and 'our Persian teacher' is never named."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "“Retiring by myself, I sought how I might discover the truth. While I was giving my most earnest attention to the matter, I happened to meet certain non-Greek writings -- too old to compare with the opinions of the Greeks, and too divine to compare with their errors. I was led to put faith in these writings by several things. The language was plain. The writers were unpolished. They showed foreknowledge of future events. Their precepts were excellent. And there was the declaration that the government of the universe is centered in one Being.”",
+   "source_words": "retiring by myself, I sought how I might be able to discover the truth. And, while I was giving my most earnest attention to the matter, I happened to meet with certain barbaric writings, too old to be compared with the opinions of the Greeks, and too divine to be compared with their errors; and I was led to put faith in these by the unpretending cast of the language, the inartificial character of the writers, the foreknowledge displayed of future events, the excellent quality of the precepts, and the declaration of the government of the universe as centred in one Being.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Tatian, Address to the Greeks XXIX, anf02 lines 6970-6978, and the modern_rendering of syr.quote.tatian-barbaric-writings ('Withdrawing by myself, I searched for how I might be able to discover the truth ... The style of the language was unpretentious'). The quoted words are a third wording that neither verified text contains. Ruled tier 2, not tier 1: the meaning is kept, so nothing false is put in Tatian's mouth, but an unverified re-wording is presented as his words."
+  },
+  {
+   "answer_words": "What we can tell you is this. A person came to faith. Our teacher Tatian, who wove the Gospel into one story for us long before our years began, said he was persuaded by ancient writings",
+   "source_words": "a text written inside this world's window, since Tatian wrote before 200 ... a picture of how ordinary Syriac Christians came to faith",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.quote.tatian-barbaric-writings, use_note.not_for. In ch. XXIX (anf02 lines 6970-6978) the passage follows Tatian's tour of the Roman cults and mysteries. It is a Greek-trained rhetorician's personal apologetic account, and the answer makes it the model first step of joining this community. Both readers agree."
+  },
+  {
+   "answer_words": "who wove the Gospel into one story for us long before our years began",
+   "source_words": "Tatian wove the four accounts into a single narrative around 172.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete, plain_meaning; the window opens in 200. Around 172 is about a generation before the window, not 'long before'. And 'for us' implies the harmony was made for this community, which no cited record states."
+  },
+  {
+   "answer_words": "That Gospel - the one woven story, which we called the Ewangeliyon da-Mhallete, the Gospel of the Mixed - was what our churches read in worship.",
+   "source_words": "Whether the Syriac name 'da-Mhallete' was in use within the window is genuinely unresolved - Ephrem himself just says 'the Gospel'.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.term.ewangeliyon-da-mhallete, senses.evidential, and use_note.not_for ('a claim that the Syriac name da-Mhallete is securely attested within the window'). syr.gravity.diatessaron-normative's not_for says the same. Both readers agree."
+  },
+  {
+   "answer_words": "The one who believed was baptized. The font was sung as a womb, a second birth. A sealing was set on each one who came up from the water.",
+   "source_words": "The record keeps the pieces of baptismal formation (the font, the sealing, the covenant vow) but no order of worship survives, so the sequence on an actual morning is unknown.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence, use_note.means and not_for ('a claim that tells a step-by-step service'). Putting the sealing after the water gives the rite an order that no cited source supplies, right after the answer has disclaimed any sequence. Outside the supplied sources, early Syriac initiation is usually reconstructed with the anointing before the water, so the implied order may also be wrong."
+  },
+  {
+   "answer_words": "After baptism, what the believer inherited from Adam - death's rule and sin's wounding, the sickness in the human race - was answered by what our Lord had done",
+   "source_words": "What people inherit from Adam, we described as death's rule and sin's wounding, a sickness in the human race. And we preached that our Lord took sin and nailed it to his cross.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace text, and Aphrahat Dem. XXII (npnf213 lines 27994-28630). The teaching on Adam and the cross is general. It is not tied anywhere to a moment 'after baptism'. Framing it as a stage after the water changes the doctrine into a step in an invented sequence, so the second reader's tier 2 is upheld over the first reader's tier 3."
+  },
+  {
+   "answer_words": "That vow - the qyama - was a promise of celibate life for good.",
+   "source_words": "The covenant: our own vowed order. Its members - the sons and daughters of the covenant - promised a celibate life for good.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: term misapplied. syr.term.qyama, plain_meaning and world_word 'qyama (bnay qyama / bnat qyama)': qyama names the covenant order, not the vow itself."
+  },
+  {
+   "answer_words": "For some two hundred years, 'the Gospel' among us meant that one unfolding story, not four separate books.",
+   "source_words": "The record keeps the pieces of baptismal formation (the font, the sealing, the covenant vow) but no order of worship survives",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence, use_note.means. The Diatessaron paragraph is a digression with no bearing on how someone joined. The second reader's tier 2 finding on 'We asked no deeper questions about how they were his gift' is not upheld: the line follows the syr.dw.adam-grace record and fits Ephrem's known warnings against prying, so it is not shown to be misleading."
+  }
+ ]
+}

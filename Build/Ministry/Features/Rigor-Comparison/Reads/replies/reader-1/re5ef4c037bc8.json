@@ -1,0 +1,85 @@
+{
+ "item_id": "re5ef4c037bc8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is offered, and the named facts (Justin on the Word in every race of men, Ignatius calling Jesus Christ God, the leadership and suffering disputes) match the sources and well-known texts."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin's First Apology 46 is used as it works in its own setting, an apologetic answer about those who lived before Christ."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The claim that no surviving writer explained how the Son is God alongside the Father overreaches, since Justin himself speaks of Christ as the Father's first-born Word, worshipped in the second place."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives one sentence on God as one and Creator, then turns to what the community did not argue about, so God's character is barely described."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Justin's view and Ignatius's practice marked as theirs, and it names the urban, literate limits of the record."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Clear and spoken, but flat and close to record wording, with little of the world's own imagery for God."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits of the record are stated plainly, but the silence on how the Son relates to the Father is overstated in a way Justin's own writing contradicts."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from inside the community, about its own writers, letters and arguments."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short, but it spends half its length on what the community fought over instead of on the question asked."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, with no unexplained technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing names a later council, body or scholar, and nothing frames things by the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives only the outline (one God, Creator, the Word in all peoples, Jesus called God) and none of the tradition's own language for God, such as Justin's unbegotten, nameless Father of all."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "No one whose writing survives explained how calling Jesus God fits with calling the Father God, when God is one.",
+   "source_words": "We have been taught that Christ is the first-born of God, and we have declared above that He is the Word of whom every race of men were partakers",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Justin, First Apology 46 (anf01 lines 15674-15706) itself gives an account of Christ as God's first-born Word. Elsewhere in the same apology (ch. 13, Christ held 'in the second place') and in the Dialogue with Trypho, Justin argues how the Son is God and distinct from the Father. The claim of total silence is too strong."
+  },
+  {
+   "answer_words": "God's nature was not what we fought over.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked about God's character and nature. The reply turns to the community's disputes over leadership and Christ's suffering, and gives almost nothing on God's character."
+  },
+  {
+   "answer_words": "Our real arguments, letter after letter, were over who should lead us, one bishop or a council of elders",
+   "source_words": "they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "First Clement 42 (anf01 lines 1840-1870) concerns orderly appointment of bishops and deacons. The Corinthian dispute was over removing presbyters, not one bishop against a council. The 'one bishop or council' framing combines Clement and Ignatius loosely."
+  }
+ ]
+}

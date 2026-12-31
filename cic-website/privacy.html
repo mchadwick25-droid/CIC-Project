@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Church in Conversation</title>
+<meta name="description" content="What we store from a pilot conversation, how long we keep it, who reads it, and how to ask us to delete it.">
+<meta property="og:title" content="Privacy — Church in Conversation">
+<meta property="og:description" content="What we store from a pilot conversation, how long we keep it, who reads it, and how to ask us to delete it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://churchinconversation.com/privacy.html">
+<meta property="og:image" content="https://churchinconversation.com/assets/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Three figures from different centuries of Christian history talk around a wooden table with a scroll and books.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Alegreya+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/feedback.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img class="brand-logo" src="assets/logo-arriving.svg" alt="" aria-hidden="true">
+      <span class="wordmark">Church in Conversation</span>
+    </a>
+    <nav class="feature-bar" aria-label="Main features">
+      <a class="feature-btn" href="https://www.churchfamilytree.com/">Church Family Tree</a>
+      <a class="feature-btn" href="index.html#who">Conversation with One</a>
+      <a class="feature-btn" href="table.html">Build a Table</a>
+    </nav>
+    <button type="button" class="feedback-toggle" id="feedback-toggle" aria-haspopup="dialog" aria-expanded="false">Tell us what you think</button>
+    <div class="menu">
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-haspopup="true" aria-expanded="false" aria-controls="site-menu">
+        Menu
+        <svg class="menu-caret" viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <nav class="site-nav" id="site-menu" aria-label="Site">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" style="padding-bottom:1rem;">
+    <p class="eyebrow">Privacy</p>
+    <h1>What we do with a conversation</h1>
+  </section>
+
+  <section class="page-section" id="what-we-store">
+    <p class="eyebrow">What's stored</p>
+    <h2>Your conversation is saved</h2>
+    <p>This is a pilot. This page says what we store, how long we keep it, and how to ask us to delete it.</p>
+    <p>When you talk with a Representative or at a Table, we save the conversation. That includes your messages and every reply. We use it to check accuracy, catch problems, and see how real conversations go.</p>
+    <p>We do not ask for your name or email. We do not collect them unless you send them to us yourself, for example by writing to us.</p>
+    <p>Each conversation gets a session code. We store only a scrambled version of that code (a hash), not the code itself. The code lets you come back to your conversation later.</p>
+    <p>Your messages are stored in the same database as that scrambled code and your visitor ID (see below). A conversation can be linked to both.</p>
+    <p>We also keep a usage log. It records the cost and size of each model call, the time, and which tradition was used. It does not hold the text of your messages.</p>
+  </section>
+
+  <section class="page-section" id="contributions">
+    <p class="eyebrow">Contributions</p>
+    <h2>Giving goes through Stripe</h2>
+    <p>If you give to the project, you pay on Stripe's own pages. Stripe holds your name, email and payment details. Our conversation system never receives them, and nothing links a contribution to a conversation.</p>
+  </section>
+
+  <section class="page-section" id="visitor-cookie">
+    <p class="eyebrow">The visitor cookie</p>
+    <h2>One cookie, to keep the free allowance fair</h2>
+    <p>When you start a conversation, our server may set a cookie named cic_visitor. It holds a random ID and a signature that proves we issued it. It holds no name, email, or device details.</p>
+    <p id="cookie-one-job">The cookie does one job. It lets us count unique visitors.</p>
+    <p id="cookie-two-jobs" hidden>The cookie does two jobs. It keeps track of your free allowance, described in the next section. It also lets us count unique visitors.</p>
+    <p>The cookie is only sent to this site. It does not follow you to other sites, and we do not use it for advertising. You do not need an account.</p>
+    <p>It lasts up to 400 days. You can delete it in your browser settings at any time. If you do, you get a new ID.</p>
+  </section>
+
+  <section class="page-section" id="go-deeper" hidden>
+    <p class="eyebrow">Get more conversations</p>
+    <h2>The free allowance and the pilot pack</h2>
+    <p>Tokens are not on sale. Your free tokens refill every 30 days.</p>
+    <p>If a code came from a payment, you paid on Stripe's own page. Stripe asks for your name, email and card, and we never see your card details. We keep only the payment's ID and its amount, with the code it made, and never your name or email. The amount and ID are deleted after 90 days. The ID also stays with the code's record until that record is deleted. Stripe's own privacy policy covers what Stripe keeps.</p>
+    <p>Your free allowance is kept for each visitor. We store a scrambled value made from your visitor ID, the day you first used it, and how much you have used. If your browser has no visitor cookie, we use your network address instead, scrambled the same way. We delete this record 30 days after that first day.</p>
+    <p>To keep the free allowance fair, we also count messages that got a safety check and no reply from a Representative. We keep one count for your visitor ID and one for your network address, each as a scrambled value and a number. We delete each count 30 days after the first message it counted.</p>
+    <p>If you join the pilot, you get a code that holds your free pack of tokens. The code itself stays in your browser. We store only a scrambled version of it (a hash). With it we keep how many tokens it holds and has used, the day it was made, and the week it was last used.</p>
+    <p>We do not store the code with your visitor ID or your conversations. We do not record which conversation used it. We keep the record while the code still has tokens. Once they are used up, we delete it 30 days after the end of the week it was last used.</p>
+    <p>So that each connection gets one pack, we keep your network address only in scrambled form. With it we keep how many packs it has had and the day of the first. We delete it 90 days after that day.</p>
+    <p>When you join, you choose which description fits you best. We keep only a count of each answer. Your answer is not linked to you or to your code.</p>
+    <p>A backup can keep any of these records for up to 14 more days. Someone who held our server's secret key, and knew your visitor ID or network address, could match it to these records. If you delete your cookie, we can no longer match you to your free allowance.</p>
+  </section>
+
+  <section class="page-section" id="accounts-optional" hidden>
+    <p class="eyebrow">Accounts</p>
+    <h2>An account is optional</h2>
+    <p>You do not need an account to use this site. An account keeps your conversations and your tokens in one place, and lets you open them on any device.</p>
+    <p>Accounts are for people 18 or over. We ask you to confirm it with one click. We do not ask for a date of birth, and we do not keep one. A way in for younger people, with a parent or teacher, is not open yet.</p>
+  </section>
+
+  <section class="page-section" id="accounts-holds" hidden>
+    <p class="eyebrow">Accounts</p>
+    <h2>What an account holds</h2>
+    <p>We keep no name. You type your email address to sign in. We keep it encrypted, and we use it only to send you sign-in codes and notices about your account and your purchases, and to show it to you in your account. We never use it for marketing.</p>
+    <p>We also keep a scrambled copy of your address, made with a secret key. It lets us find your account when you sign in. It cannot be turned back into your address.</p>
+    <p>If we give free tokens to an account, we only keep a scrambled copy of the email for up to 90 days or the account holder accepts the gift, then the email is deleted.</p>
+    <p>Your account holds the day you made it, the day your free tokens refill, the week you last used it, and that you confirmed you are 18 or over. It holds the ways you sign in, and a list of the conversations you saved. It also holds a scrambled link to each code you add, so your tokens follow you to any device.</p>
+    <p>Stripe knows who paid. What you say in a conversation is never stored with your payment. Without an account, it is never stored with your code either. With an account, your account joins your tokens and your conversations. That is how they follow you from one device to another.</p>
+    <p>Nothing about you is carried from one conversation to the next.</p>
+  </section>
+
+  <section class="page-section" id="accounts-signin" hidden>
+    <p class="eyebrow">Accounts</p>
+    <h2>Signing in</h2>
+    <p>You sign in with a code we email you. It works once, for ten minutes. There is no password.</p>
+    <p>You can also sign in with Google or Apple, if we offer it. They learn that you use this service. We keep a scrambled copy of the identifier they give us, and nothing else from them.</p>
+  </section>
+
+  <section class="page-section" id="accounts-back" hidden>
+    <p class="eyebrow">Accounts</p>
+    <h2>A way back</h2>
+    <p>After your first saved conversation, we offer you a recovery code. We keep only a scrambled copy of it, so we cannot show it again.</p>
+    <p>If you use it to move to a new email address, we wait a week and we tell your old address first. That gives you time to stop it.</p>
+    <p>If you lose both your email and your recovery code, we cannot get your account back.</p>
+  </section>
+
+  <section class="page-section" id="accounts-delete" hidden>
+    <p class="eyebrow">Accounts</p>
+    <h2>Download or delete</h2>
+    <p>In your account you can download your data, delete one conversation, or delete your whole account. Downloading your data and deleting your account each ask for a fresh code first, so no one else can do it from your screen.</p>
+    <p>The download gives you the facts we hold about your account. Your saved conversations are not in it yet.</p>
+    <p>When you delete your account, it is closed the same day, and you are signed out. You have 90 days to re-open it by signing in. Until then we keep everything in it. After 90 days we erase it for good.</p>
+    <p>Erasing removes every saved conversation and its words. It also removes the review copy of them. Your email address goes too, both the encrypted copy and the scrambled one. So does the link between your account and your codes.</p>
+    <p>Some things stay for a while. Stripe keeps its own record of any payment. The token system keeps each code's row and its payment reference, with no name. Our email provider and our host may keep short records that a message was sent or a page was fetched. While your account waits to be erased, our backup storage holds a scrambled mark of its random ID and its last day. That way a restored backup cannot re-open it. Once it is erased, a scrambled mark of its random ID stays for 16 days. That way a restored backup cannot bring it back. Backups drop deleted data within 14 days. Backups of account files are encrypted before they leave our server.</p>
+    <p>If you do not use your account for two years, we close it the same way. You have 90 days to re-open it. After that we delete it, with everything saved in it.</p>
+    <p>If someone gives us an email address, we can check whether it has an account. We can do that only with that address.</p>
+  </section>
+
+  <section class="page-section" id="retention">
+    <p class="eyebrow">Retention</p>
+    <h2>Kept for 90 days</h2>
+    <p>We delete a conversation after 90 days. Copies we make to check quality are deleted on the same schedule.</p>
+    <p id="accounts-retention" hidden>If you save a conversation in your account, we keep it until you delete it or your account is erased.</p>
+    <p>If a conversation sits untouched for 7 days, we mark it as idle. That is a label only. You can still pick the conversation back up with your code.</p>
+    <p>Every day we back up our databases to private object storage. The backups include saved conversations. We keep the last 14 days of backups, and older ones are deleted automatically. So a deleted conversation can stay in a backup for up to 14 more days.</p>
+  </section>
+
+  <section class="page-section" id="quality-checks">
+    <p class="eyebrow">Quality checks</p>
+    <h2>Kept apart and scrubbed</h2>
+    <p>To improve the conversations, we keep a separate copy of questions and replies. We remove names, email addresses, phone numbers and web addresses from it. It is kept apart from your conversation. We delete it after 90 days.</p>
+    <p>The scrubbing does not catch everything. A place, a job or a story about yourself may stay in the copy.</p>
+    <p id="accounts-review" hidden>When we erase your account, we delete the review copy of your saved conversations too.</p>
+  </section>
+
+  <section class="page-section" id="who-reads-it">
+    <p class="eyebrow">Who reads it</p>
+    <h2>Reviewed by our team, for quality</h2>
+    <p>Our project team reviews conversations to check that each reply is accurate and true to its sources. Conversations never ask for your name or email, so we don't know who you are unless you tell us.</p>
+    <p>We do not sell your conversations, and we never quote from them.</p>
+  </section>
+
+  <section class="page-section" id="feedback">
+    <p class="eyebrow">Feedback</p>
+    <h2>What we keep when you tell us something</h2>
+    <p>Under each reply in a conversation, you can mark that it helped. We then store which conversation and which reply it was, and the sources behind it.</p>
+    <p>You can also mark that a reply was not clear or not accurate. We then store which conversation and which sentence it was, the sources behind that sentence, the reason you chose, and any line you added.</p>
+    <p>In neither record do we store the words of the reply or of your conversation.</p>
+    <p>When you use &ldquo;Tell us what you think,&rdquo; we store the page you were on, what you wrote, your answer about quoting, and your email if you gave one.</p>
+    <p>We keep each item until a person has checked it, and for 90 days after that. We delete your email when we reply, or when we close the item if no reply is owed.</p>
+    <p>We quote a comment only if you said we may, and only in the way you chose. A mark on a reply is never quoted.</p>
+    <p>At the bottom of a conversation, a Table and each Church Family Tree page, you can press a like or send a short report about accuracy or craft. A like stores the page it was pressed on and the time. A report stores the page, the kind of problem (accuracy or craft), your note, the time and, only if you give it, your email. Neither stores the words of any conversation or sets a cookie. Your browser remembers locally that you pressed a like, so you do not press it twice. We keep a report until a person has checked it, and for 90 days after that. We delete your email when we reply, or when we close the report.</p>
+  </section>
+
+  <section class="page-section" id="services">
+    <p class="eyebrow">Services</p>
+    <h2>Who helps us run it</h2>
+    <p>Replies are written by Anthropic's Claude, running on Amazon's servers. Amazon keeps your messages out of AI training.</p>
+    <p>Render hosts our server. Cloudflare hosts this website and our backups.</p>
+    <p id="accounts-services" hidden>Amazon's email service sends our sign-in emails. Google or Apple see your sign-in only if you choose them.</p>
+    <p>We count visits to this website to see which pages are read. This count uses no cookies and does not identify you.</p>
+  </section>
+
+  <section class="page-section" id="deletion">
+    <p class="eyebrow">Deletion</p>
+    <h2>Delete it sooner, any time</h2>
+    <p>To delete a conversation before the 90 days are up, use "Delete this conversation" in the conversation. You can also email <a href="mailto:info@churchinconversation.com">info@churchinconversation.com</a> with your session code, or tell us roughly when you talked and which tradition you spoke with. We'll confirm when it's done.</p>
+  </section>
+
+  <section class="page-section" id="questions">
+    <p class="eyebrow">Questions</p>
+    <h2>Ask us anything</h2>
+    <p>Faithways Studio, Inc. runs Church in Conversation. It is a public benefit corporation in Colorado, and it is responsible for the data this page describes.</p>
+    <p>We are a small team. If anything here is unclear, write to <a href="mailto:info@churchinconversation.com">info@churchinconversation.com</a>.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 Faithways Studio, Inc., a Colorado public benefit corporation &middot; <a href="license.html">License</a> &middot; <a href="terms.html">Terms</a>. Creating safe spaces to explore faith and the story of Jesus.</span>
+    <nav>
+      <a href="about.html">About</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="license.html">License</a>
+      <a href="mailto:info@churchinconversation.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function(){
+"use strict";
+var menu = document.querySelector('.menu');
+var menuToggle = document.getElementById('menu-toggle');
+if (menu && menuToggle) {
+  menuToggle.addEventListener('click', function(ev){
+    ev.stopPropagation();
+    var isOpen = menu.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  document.addEventListener('click', function(ev){
+    if (!menu.contains(ev.target)) {
+      menu.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+  document.addEventListener('keydown', function(ev){
+    if (ev.key === 'Escape' && menu.classList.contains('open')) {
+      menu.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.focus();
+    }
+  });
+}
+})();
+</script>
+<script src="assets/go-deeper-config.js"></script>
+<script src="assets/privacy-go-deeper.js"></script>
+<script src="assets/feedback.js" defer></script>
+</body>
+</html>

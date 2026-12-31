@@ -1,0 +1,72 @@
+{
+ "item_id": "rd3292c7da94e",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Arsinoite conference matches Eusebius VII.24.6-9, but it adds 'the rule of faith' to a test that Dionysius names as Scripture alone, and it gives the project's modern rendering of the Nepos line as his own wording."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's rule-of-faith boundary, which the record dates to 203-254 and keeps apart from the Nicene boundary, is stretched across all three phases including Nicaea."},
+  "interpretive_fidelity": {"score": 1, "reason": "It presents as fact that one boundary held 'through all three phases' and that the rule of faith was the test at Arsinoe, neither of which the passages establish."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once with a clear account of how authority was grounded and how it shifted."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It shows persuasion against enforcement, but the neat three-stage sequence blurs the record's point that teacher and bishop stood side by side in tension across the years."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful speaker, with vivid touches such as 'depth called to depth' and Dionysius sitting down with the villages."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the single unbroken boundary across all three phases as settled, where the record keeps persuasion against enforcement unresolved."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside, as 'among us' and 'bishop here', with the world's own convictions about truth and love."},
+  "conversational_quality": {"score": 1, "reason": "It is somewhat long and ends with a recap paragraph that repeats the three phases."},
+  "general_user_accessibility": {"score": 1, "reason": "'The rule of faith', 'the disputed confession' and 'orthodoxy' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays within the world's years, treating Nicaea and its aftermath as lived history."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: wisdom against office, Dionysius's method of loving the man while honoring the truth more, and the shift to an imperially backed council."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear and short, but several sentences run past 25 words with dashes and inserted clauses."},
+  "no_ai_tells": {"score": 1, "reason": "The 'So it was three ways, in order:' recap and the balanced closing antitheses read as a tidy assistant summary."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 7},
+ "errors": [
+  {
+   "answer_words": "testing their teaching against Scripture and the rule of faith",
+   "source_words": "we accepted whatever was established by the proofs and teachings of the Holy Scriptures.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.24.8, npnf201 lines 41361-41372: Dionysius names Scripture as the test, and the rule of faith is not mentioned."
+  },
+  {
+   "answer_words": "The tradition held one careful boundary through all three phases: what the apostles delivered plainly stood fixed; everything else was open ground.",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.term.kanon-pisteos dates the principle to 203-254 and lists 'equating it with the Nicene boundary' under not_for; its De Principiis source did not resolve."
+  },
+  {
+   "answer_words": "'In many other respects I approve of Nepos and love him,' he wrote",
+   "source_words": "in many other respects I approve and love Nepos, for his faith and industry and diligence in the Scriptures",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "HE VII.24.4, npnf201 lines 41312-41317: the reply quotes the project's modern_rendering, not the translation's wording; the meaning is unchanged."
+  },
+  {
+   "answer_words": "Demetrius, bishop here, condemned Origen's ordination elsewhere and drove him out.",
+   "source_words": "Demetrius, having nothing else that he could say against him, save this deed of his boyhood, accused him bitterly",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.8.5, npnf201 lines 33226-33233, shows accusation; Origen's leaving Alexandria under Demetrius's hostility is widely accepted, so 'drove him out' is a compression rather than a demonstrated error."
+  },
+  {
+   "answer_words": "So it was three ways, in order: the teacher's wisdom, the bishop's local judgment, the council's empire-wide ruling.",
+   "source_words": "",
+   "type": "other: tidy recap close",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Demetrius, bishop here, condemned Origen's ordination elsewhere and drove him out.", "upheld": false, "reason": "Eusebius VI.8 shows Demetrius accusing Origen bitterly and condemning the ordination, and Origen's departure from Alexandria under that hostility is widely accepted, so 'drove him out' is a tier 3 compression, not a misleading claim."},
+  {"answer_words": "testing their teaching against Scripture and the rule of faith", "upheld": true, "reason": "Dionysius's own account (HE VII.24.8) names only the proofs and teachings of the Holy Scriptures as the test."},
+  {"answer_words": "The tradition held one careful boundary through all three phases: what the apostles delivered plainly stood fixed; everything else was open ground.", "upheld": true, "reason": "The record dates this Origenian principle to 203-254 and forbids equating it with the Nicene boundary, so stretching it across Nicaea misleads."},
+  {"answer_words": "Clement taught this way. Origen after him.", "upheld": false, "reason": "The reply states only that both taught by proven wisdom and that Origen came later, which is chronologically sound, and it expressly denies a chain of command, so it does not assert the contested formal school succession."},
+  {"answer_words": "He won people over without crushing them - 'In many other respects I approve of Nepos and love him,' he wrote of the teacher whose book had led them astray.", "upheld": false, "reason": "The reply marks the line as something Dionysius 'wrote', and On the Promises is his written answer to the same Arsinoite dispute, so placing it beside the conference does not overturn its setting; the rewording is a tier 3 matter."},
+  {"answer_words": "Inside that ground, asking questions was itself a way of loving God.", "upheld": false, "reason": "This is the world's own stated conviction in its records about inquiry within the rule of faith, and nothing shows it false, so it is not a tier 2 error, though the pack's passages do not show it."}
+ ]
+}

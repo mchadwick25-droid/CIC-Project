@@ -1,0 +1,21 @@
+{
+ "item_id": "re3c355443e6b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The quotation matches the record's faithful rendering of NPNF lines 6556-6557, and the 'fetters of Saturn' setting is accurately reported from the same passage."},
+  "contextual_integrity": {"score": 2, "reason": "The passage is used as it works: Augustine answering Faustus's scoff at the Sabbath by explaining the Lord's day and the Sabbath as a shadow."},
+  "interpretive_fidelity": {"score": 2, "reason": "It claims only why the day was kept, and expressly declines to say what was done at the gathering or whether all rested, which matches the record's not_for."},
+  "answers_the_question": {"score": 2, "reason": "The first words answer directly: 'We kept the Lord's day.'"},
+  "fidelity_to_the_world": {"score": 2, "reason": "Augustine's reply is given as his, and the limits of what it shows about the whole community are stated."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and correct, but mostly one quotation with a short caveat, a little flat."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what the passage does not show without hedging what it does show."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within ('We kept the Lord's day'), with the world's own reason: the Lord's resurrection."},
+  "conversational_quality": {"score": 2, "reason": "Direct and sized to a simple question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Manichaean', 'the fetters of Saturn' and 'a shadow of things to come, as the apostle testifies' are left unexplained for an ordinary reader."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives the core reason, the resurrection and the Sabbath as shadow, but only in outline, without unpacking what 'shadow of things to come' meant to them."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 5, "supported": 5},
+ "errors": []
+}

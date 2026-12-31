@@ -1,0 +1,33 @@
+{
+ "item_id": "G012",
+ "reader": "R1",
+ "work": {
+  "title": "Tractates on the Gospel of John (In Evangelium Ioannis tractatus)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Chapter XXI. 12–19.",
+ "text_before": "a false one presumptuously usurped through an erroneous estimate of ourselves. Now there is no need that we should any more fear the passage out of the present life, because in the Lord’s resurrection we have a foregoing illustration of the life to come. Now thou hast cause, Peter, to be no longer afraid of death, because He liveth whom thou didst mourn when dead, and whom in thy carnal love thou didst try to hinder from dying in our behalf. Thou didst dare to step in before the Leader, and thou didst tremble before His persecutor: now that the price has been paid for thee, it is thy duty to follow the Buyer, and follow Him even to the death of the cross. Thou hast heard the words of Him whom thou hast already proved to be truthful; He Himself hath foretold thy suffering, who formerly foretold thy denial.",
+ "passage": "5. But first the Lord asks what He knew, and that not once, but a second and a third time, whether Peter loved Him; and just as often He has the same answer, that He is loved, while just as often He gives Peter the same charge to feed His sheep. To the threefold denial there is now appended a threefold confession, that his tongue may not yield a feebler service to love than to fear, and imminent death may not appear to have elicited more from the lips than present life. Let it be the office of love to feed the Lord’s flock, if it was the signal of fear to deny the Shepherd. Those who have this purpose in feeding the flock of Christ, that they may have them as their own, and not as Christ’s, are convicted of loving themselves, and not Christ, from the desire either of boasting, or wielding power, or acquiring gain, and not from the love of obeying, serving, and pleasing God. Against such, therefore, there stands as a wakeful sentinel this thrice inculcated utterance of Christ, of whom the apostle complains that they seek their own, not the things that are Jesus Christ’s. For what else mean the words, “Lovest thou me? Feed my sheep,” than if it were said, If thou lovest me, think not of feeding thyself, but feed my sheep as mine, and not as thine own; seek my glory in them, and not thine own; my dominion, and not thine; my gain, and not thine; lest thou be found in the fellowship of those who belong to the perilous times, lovers of their own selves, and all else that is joined on to this beginning of evils?",
+ "text_after": "For the apostle, after saying, “For men shall be lovers of their own selves,” proceeded to add, “Lovers of money, boastful, proud, blasphemers, disobedient to parents, unthankful, wicked, irreligious, without affection, false accusers, incontinent, implacable, with out kindness, traitors, heady, blinded; lovers of pleasures more than of God; having a form of godliness, but denying the power thereof.” All these evils flow from that as their fountain which he stated first, “lovers of their own selves.” With great propriety, therefore, is Peter addressed, “Lovest thou me?” and found replying, “I love Thee:” and the command applied to him, “Feed my lambs,” and this a second and a third time. We have it also demonstrated here that love and liking are one and the same thing; for the Lord also in the last question said not Diligis me? but, Amas me? Let us, then, love not ourselves, but Him; and in",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine",
+   "occasion": "a tractate on John 21, the Lord's questions to Peter",
+   "answers": "the Lord's threefold question 'Lovest thou me?' and Peter's threefold denial"
+  },
+  "claim": "The passage shows that Augustine says feeding the Lord's flock is the duty of love, and warns against feeding it as one's own for glory, power or gain."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

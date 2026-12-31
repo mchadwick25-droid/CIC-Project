@@ -1,0 +1,85 @@
+{
+ "item_id": "r95ed1d756c1c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (both sexes in the order, lifelong celibacy, town residence, ihidaye tied to the Only Begotten, sources only by men) match the records and Aphrahat VI ('The Only Begotten Who is from the bosom of His Father shall cause all the solitaries to rejoice')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It leans on Aphrahat's Demonstration VI for a picture of men and women standing equally in one order, but leaves out that the same Demonstration calls woman 'the weapon of Satan' and tells men and women to live apart, which bears directly on the visitor's charge."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The opening 'No, we would not say that was what it was' is firmer than the closing evidence (shared order, shared towns) can carry, though it does admit the women's side is missing."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the challenge in its first sentence and then gives reasons."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of what 'we' held, but it smooths over the tension inside the world's own main source, where the women's vow is framed through Eve and the 'condemnation of the daughters of Eve'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Reads as a person answering a hard question with some grace and the world's own terms."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly that no woman's own account survives, but by omitting Aphrahat's hostile language about women it makes the matter look less open than it is."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'The claim that the order had a settled rule ... is contested' is the outside vocabulary of a scholarly dispute."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized and direct for a pointed question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms like qyama and ihidaye are explained as they come."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Calling the order's rule and hierarchy a 'contested' claim leans on a later scholarly debate rather than on what a member in those years would know of his own order."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the covenant but not the tradition's own reasoning about the women's vow (betrothal to Christ, release from the curse of childbirth and marriage) that would have met the question."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "No, we would not say that was what it was",
+   "source_words": "from the beginning it was through woman that the adversary had access unto men, and to the end he will accomplish it by her—for she is the weapon of Satan, and through her he fights against the champions.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Aphrahat, Demonstration VI.6, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25888-25892 (see also VI.4, lines 25835-25841: 'Woman then ought to dwell with woman, and man to dwell with man'). The reply uses Demonstration VI's covenant teaching to rebut the charge while leaving out the same text's view of women."
+  },
+  {
+   "answer_words": "The claim that the order had a settled rule, an enclosure or an inner chain of command in our years is contested, and we will not assert it.",
+   "source_words": "the most recent scholarly treatment (Malki Malki 2024) reads fourth- through eighth-century material as one stratum",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.contested.qyama-structure: the 'contest' is a modern scholarly debate; the Representative voices it as such rather than speaking from inside his own years."
+  },
+  {
+   "answer_words": "So we can show you that the women stood in the same order and lived in the same towns as the men.",
+   "source_words": "And all the pure virgins who are betrothed to Christ ... are far removed from the curse of the Law, and are redeemed from the condemnation of the daughters of Eve; for they are not wedded to men so as to receive the curses and come into the pains.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat VI.6, lines 25931-25938: the tradition's own account of what the vow meant for women is available and bears on 'independent life', but the reply ends on a thin conclusion that does not meet the charge (other: weak answer to the challenge where the source speaks)."
+  }
+ ]
+}

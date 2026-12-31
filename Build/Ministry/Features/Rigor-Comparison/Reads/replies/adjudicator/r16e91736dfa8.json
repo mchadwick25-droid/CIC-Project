@@ -1,0 +1,120 @@
+{
+ "item_id": "r16e91736dfa8",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'not tested but formed' reverses Origen's Contra Celsum III.51, where Christians first 'tested the souls' of would-be hearers and appointed people to inquire into their lives."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is quoted or pulled from its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Several details (set hours of prayer, the great fast as part of the path) are given flatly where the pack's passages do not establish them for catechumens."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It gives a step-by-step path from seeker to baptism and beyond, as asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives one composite path and drops the examination and the two classes of entrants that the world's own witness describes."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with images of the long hearing and the crossing."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It marks the path as 'the shape many walked', but states thinly attested details with full confidence."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing his own community's path."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized to the question, ending with a question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Catechumen is glossed, but 'the table' and 'the great fast and the feast that follows' are left for the reader to decode."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years, and katechesis is the world's own word."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It outlines stages but omits the world's own distinctive content: Origen's private testing, the two classes, the inquiry into conduct, and Clement's 'Being baptized, we are illuminated'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "one who is hearing, not tested but formed",
+   "source_words": "The Christians, however, having previously, so far as possible, tested the souls of those who wish to become their hearers, and having previously instructed them in private",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Contra Celsum III.51, anf04 lines 44833-44868; the same chapter has 'certain persons appointed to make inquiries regarding the lives and behaviour of those who join them'; record alx.term.katechesis calls it 'staged, tested teaching'."
+  },
+  {
+   "answer_words": "prayer at set points in the day",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage ties fixed hours of prayer to catechumens."
+  },
+  {
+   "answer_words": "The year carried them through the great fast and the feast that follows",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Records alx.core.alexandria ('the Paschal calendar') and alx.term.fasting (the Paschal fast) support the fast, but no passage ties it to the catechumen's path."
+  },
+  {
+   "answer_words": "Their life was shaped too: generous, honest, patient, awake to the poor.",
+   "source_words": "when they appear (before entering the community) to have sufficiently evinced their desire towards a virtuous life",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (generic stand-in): Contra Celsum III.51; a generic list of virtues replaces the source's actual test of a changed life before admission."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "one who is hearing, not tested but formed",
+   "upheld": true,
+   "reason": "Contra Celsum III.51 says plainly that Christians tested the souls of would-be hearers and inquired into their lives; the reply states the opposite."
+  },
+  {
+   "answer_words": "prayer at set points in the day",
+   "upheld": false,
+   "reason": "Unsourced for catechumens in the pack but not shown false by any passage, and the pack's own records treat prayer as a formation practice; tier 3 at most."
+  },
+  {
+   "answer_words": "The year carried them through the great fast and the feast that follows, a cycle that waited for no one but drew each along.",
+   "upheld": false,
+   "reason": "The Paschal fast and feast are in the world's records as the whole-community calendar; tying catechumens to it is unsourced in the pack but plausible and not shown false (tier 3)."
+  },
+  {
+   "answer_words": "This was the shape many walked, not one person's story.",
+   "upheld": false,
+   "reason": "'Many', not 'all', and the line itself disclaims a single story; the stratum caution is not breached enough to mislead."
+  },
+  {
+   "answer_words": "and worship with us, though not yet at the table",
+   "upheld": false,
+   "reason": "The records tie the table to the baptized (Clement's illumination at baptism, the eucharistia record), and Contra Celsum III.51 shows entrants held apart until admitted; the line is unsourced in detail but not misleading."
+  }
+ ]
+}

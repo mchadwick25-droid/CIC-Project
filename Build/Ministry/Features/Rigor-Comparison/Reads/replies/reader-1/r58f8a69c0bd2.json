@@ -1,0 +1,85 @@
+{
+ "item_id": "r58f8a69c0bd2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'This proves that the covenant order was founded by Addai himself in the first century' is an invented claim, and it contradicts the record."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The apostolic and authority records are used in their sense until the closing sentence of the first paragraph turns the Addai legend into proof."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a legend as proof of a first-century founding, which no source establishes and the record expressly rules out."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It sets out what an heir would have to match and says an exact match is hard to claim, but it never says plainly that it cannot speak to present-day churches."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The world's own stance, that Addai is 'our cherished legend, not a document from the beginning', is overturned in the same paragraph, which blurs what the world actually holds."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The closing paragraph is a list of gaps, and the self-contradiction reads poorly."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A matter the world itself treats as legend is presented as proven."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's practices and its account of authority."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Addai', 'the covenant' and 'the synod' are used without being explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It does not name any present-day church or later events, and 'the synod' falls at the window's own edge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the inheritance (practice older than proof, plural authority), but only in outline."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "This proves that the covenant order was founded by Addai himself in the first century.",
+   "source_words": "That story is our cherished legend. It was written down late, and it is not a document from the beginning. ... we cannot trace any practice in writing back to the apostles, and we do not claim to",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.apostolic, text and positions; use_note.not_for: 'a documented chain of practice back to the apostles' and 'a claim that the Addai story is history rather than cherished legend'"
+  },
+  {
+   "answer_words": "the women who sang had not one line kept",
+   "source_words": "Their singing in the churches is reported only by later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges (current wording: 'The women of the covenant had not one line of their own kept'); the women's singing rests only on later accounts"
+  },
+  {
+   "answer_words": "What we can give you is the shape of what any heir would have to match.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.one-church, tensions: the reply sidesteps the question without saying it lies outside the voice's years"
+  }
+ ]
+}

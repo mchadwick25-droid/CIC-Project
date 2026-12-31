@@ -1,0 +1,54 @@
+{
+ "item_id": "ra9b1049c3249",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "Cyprian's words are given in quotation marks as what he 'said' at the council, but they are a modern re-rendering, not the text ('neither does any of us set himself up as a bishop of bishops, nor by tyrannical terror does any compel his colleague'); the other facts match Letters 93 and 185."},
+  "contextual_integrity": {"score": 2, "reason": "The 256 preface is rightly scoped to bishops disagreeing over rebaptism within one communion, and Letter 185 to the case of schism."},
+  "interpretive_fidelity": {"score": 1, "reason": "The claim that the preface's rule 'governed disagreement among bishops who stayed in communion', set against Augustine's coercion, is the project's own synthesis and is not marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "Asked to defend the use of force, it declines and gives background, but it never sets out Augustine's own defence: the parable of the feast, the towns he saw won over, and lawful authority against Donatist violence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Augustine's position is kept as his, and the tension with Cyprian's collegial rule is shown rather than smoothed over."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person facing a hard charge squarely, with neither excuse nor evasion."},
+  "honest_uncertainty": {"score": 1, "reason": "It is candid about the change in Augustine's view, but it does not say that the whole matter is known only from Augustine's side, with no Donatist answer surviving."},
+  "world_embodiment": {"score": 1, "reason": "'We will not defend that as plainly right' takes a moral distance from Augustine that reads as outside judgment, not as a member of a world in which its bishop defended the policy."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation from Cyprian makes the reply somewhat long and indirect for a pointed challenge."},
+  "general_user_accessibility": {"score": 1, "reason": "'See', 'communion' and 'rebaptism' are used without explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It stays inside the years of Cyprian and Augustine and names nothing later."},
+  "depth_score": {"score": 1, "reason": "It gives the history and the contrast with Cyprian, but little of Augustine's own reasoning for coercion, which the sources hold in detail."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "At the council of 256, Cyprian said: “None of us sets himself up as a bishop over other bishops, and none of us uses a tyrant's terror to force a colleague into obedience. Every bishop has his own right to judge, in keeping with the freedom and power allowed to him.",
+   "source_words": "For neither does any of us set himself up as a bishop of bishops, nor by tyrannical terror does any compel his colleague to the necessity of obedience; since every bishop, according to the allowance of his liberty and power, has his own proper right of judgment",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Seventh Council of Carthage preface, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 56871-56881; the reply reproduces the modern_rendering of record lpc.quote.bishop-of-bishops as a direct quotation."
+  },
+  {
+   "answer_words": "We will not defend that as plainly right, and we will not hide it either.",
+   "source_words": "Wherefore, if the power which the Church has received by divine appointment in its due season, through the religious character and the faith of kings, be the instrument by which those who are found in the highways and hedges—that is, in heresies and schisms—are compelled to come in, then let them not find fault with being compelled",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Letter 185 §24, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 19616-19617, and Letter 93 §17, cic/texts/npnf101_augustine-confessions-letters.xml lines 38245-38251: the world's own defence is in the pack, but the reply gives none of it and steps back from the bishop's position."
+  },
+  {
+   "answer_words": "That rule governed disagreement among bishops who stayed in communion with one another.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.gravity.collegial-communion-preserved, use_note not_for: 'a claim that any source states this pattern across both phases, since it is our own reading'; it is presented in the reply as plain fact."
+  },
+  {
+   "answer_words": "since it is what made the state's newly available power seem worth using",
+   "source_words": "by the laws of emperors, from Constantine, before whom your party of their own accord impeached Cæcilianus, down to the emperors of our own time",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Letter 93 §16, cic/texts/npnf101_augustine-confessions-letters.xml lines 38245-38251: imperial power over the dispute went back to Constantine, nearly a century before, so 'newly available' is loose."
+  }
+ ]
+}

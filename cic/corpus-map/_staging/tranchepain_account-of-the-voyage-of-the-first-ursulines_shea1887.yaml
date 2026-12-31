@@ -1,0 +1,13 @@
+source_file: tranchepain_account-of-the-voyage-of-the-first-ursulines_shea1887.txt
+assignments:
+- row_id: tranchepain_account-of-the-voyage-of-the-first-ursulines_shea1887--tranchepain-account-of-the-voyage-of-the-first-ursulines-1887
+  work: Tranchepain, Account of the voyage of the first Ursulines (1887)
+  author: tranchepain
+  locus: whole file
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: Shea's English translation of the first Ursuline Superior's account of the 1727 voyage to
+    New Orleans. It sits on the nearest entry because S-94 is not on the tree. The year is the host
+    record date and the record also names a 1877 magazine printing. OCR good. Held for S-94.

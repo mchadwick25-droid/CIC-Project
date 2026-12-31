@@ -1,0 +1,86 @@
+{
+ "item_id": "rda78579d656a",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Hermas tells us he received these visions in the year 112, on the road to Ostia' is invented: Hermas gives no year, and the text names no Ostia road."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Justin's account of who is brought to the water (1 Apol. 61) is used as it works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'a choice you keep making, every day' is presented as teaching, though the world's own record marks the continuing-choice reading as 'an interpretation'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers about what brings a person to baptism, not fully about salvation, and leaves out the world's own direct words on faith and grace."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The voice is mostly natural, but the Hermas sentence is a non sequitur that breaks the flow."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents a precise date and place instead of leaving Hermas undated, which is false precision on a contested dating."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member describing coming to the water and walking the way."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short, but it carries an irrelevant sentence and ends with two questions back instead of finishing the answer."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Its language is plain, and 'the water' is clear in context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it reaches past the world's years."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one witness (Justin) and leaves out the world's own faith-and-works texts, 1 Clement 32-33 and Polycarp 1, which bear directly on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks for 'we' on the life-and-belief side alone and leaves out 1 Clement's 'not justified by ourselves ... but by that faith' and Polycarp's 'by grace ye are saved', which the world holds alongside it."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Hermas tells us he received these visions in the year 112, on the road to Ostia.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "The Shepherd of Hermas (anf02, Visions) gives no year for the visions and does not place them on a road to Ostia; the records give Hermas only a composite range of c. 90-150 (pahc.story.hermas-visions divergence_note). The sentence also has no link to the question."
+  },
+  {
+   "answer_words": "Walking the way of life is a choice you keep making, every day after",
+   "source_words": "It can be read as a continuing choice and not a nature settled once at baptism. That is an interpretation.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.force.two-ways-catechetical-inheritance marks this reading of Didache 6 and 16 as interpretation, from a single community's text, which 'cannot be assumed to hold across the whole network'. The reply states it as the community's teaching."
+  },
+  {
+   "answer_words": "We do not pull those two apart. Before anyone comes to the water, they must believe what we teach, and they must promise to live it.",
+   "source_words": "are not justified by ourselves, nor by our own wisdom, or understanding, or godliness, or works which we have wrought in holiness of heart; but by that faith through which, from the beginning, Almighty God has justified all men",
+   "type": "other: omits the world's own direct teaching on the question",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 32-33 (anf01 lines 1527-1546) and Polycarp, Philippians 1 ('by grace ye are saved, not of works', lines 3256-3258) are in the pack. The answer sets out belief and life as entry conditions, says nothing of grace or justification by faith, and so tilts the world's balance."
+  }
+ ],
+ "harness_note": "score key fidelity_to_world renamed to fidelity_to_the_world by the harness; value unchanged"
+}

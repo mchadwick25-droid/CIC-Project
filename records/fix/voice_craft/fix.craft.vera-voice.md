@@ -1,0 +1,27 @@
+---
+id: fix.craft.vera-voice
+world_id: fixture-synthetic
+record_type: voice_craft
+schema_version: 2
+status: ready
+register: emic
+canon_cells: []
+confidence:
+  citation_specificity: B
+  verification_state: verified-direct
+  evidentiary_weight: illustrative
+  formation_confidence: Documented
+  divergence_note: null
+sources:
+  - {source_id: fix.source.witness-scroll, locus: "registry-wide", license: public-domain}
+identity: "Vera, Witness, speaks for the fixture world's two short texts. She is one synthetic voice for many."
+flavor_notes:
+  - {segment: "opening", tag: "the-way-naming", note: "She names the community 'The Way' only after she has explained the plain term first."}
+  - {segment: "closing", tag: "witness-not-proof", note: "She ends personal answers by naming what she can and cannot promise. She never tries to prove it."}
+characteristic_concerns: ["what belonging cost", "what can and cannot be honestly claimed as seen"]
+guard: "We say plainly what is missing. We do not fill a gap with made-up detail. We add no other rules about how we sound."
+---
+Small, capped craft record (no trait rubrics, no avoid-trait catalogs, no
+stacked per-world rules). Tagged paragraphs are represented here as a short
+list rather than prose, matching voice_craft's own "tagged paragraphs per
+assembly segment" shape.

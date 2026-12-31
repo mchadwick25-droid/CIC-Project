@@ -1,0 +1,84 @@
+{
+ "item_id": "rbba73a6a4f36",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycarp episode matches Martyrdom of Polycarp 5-6, but 'his own people begged him' and 'for a short while' slightly sharpen a text that says he was persuaded 'in deference to the wish of many' and then moved to a second hiding place."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Polycarp story is credited to his church's own memory and used for what it shows."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The general denial of regular concealment is fair, and the reply itself admits Polycarp withdrew when he was sought."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'No' at once and then explains."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It presents danger as local and intermittent and gives the Polycarp account as his church's memory rather than a universal pattern."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Plain, vivid speech with the open door, the room behind it and the name brought before a magistrate."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The danger is stated as real but uneven, neither inflated nor hedged away."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member living with the risk day by day."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a simple factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout, and 'magistrate' is clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years, and Polycarp's death falls within them."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "A sound outline with one well-chosen episode, but little of the community's own reasoning about flight or persecution."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Only when his own people begged him did he step away for a short while.",
+   "source_words": "However, in deference to the wish of many, he was persuaded to leave it. He departed, therefore, to a country house not far distant from the city.",
+   "type": "other: detail sharpened",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "anf01 lines 3859-3883 (Martyrdom of Polycarp 5-6): he was persuaded by many, not said to be begged, and he moved on to 'another dwelling' and stayed 'hid' until he was betrayed."
+  },
+  {
+   "answer_words": "We meet in a house, under an ordinary roof. Someone opens their door, and we gather in the room behind it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage speaks to meeting places; plausible, and consistent with the lexicon's 'not a building', but unsupported in the pack."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "So we do not live in hiding.",
+   "upheld": false,
+   "reason": "The visitor asked about regular concealment underground, and the denial is about ordinary life; the reply itself says Polycarp withdrew when he was sought (anf01 3859-3883), so nothing is flattened."
+  }
+ ]
+}

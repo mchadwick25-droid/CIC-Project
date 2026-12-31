@@ -1,0 +1,14 @@
+{
+ "item_id": "i5d3fdf1636ec",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "If there is a particular record you are asking about, name it, and we will tell you whether we hold it and what weight we give it.",
+   "source_words": "Much of what survives comes through one later historian's selection.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "As the outside referee notes, the question almost certainly means Pliny's letter to Trajan (Ep. 10.96). That letter was known inside this world's window through Tertullian, Apology 2, and through Eusebius, HE 3.33. Eusebius is one of this world's own cited sources (alx.dw.record, alx.dw.church-failure). Instead of naming the record and saying why it stands outside the community's own account, the answer ends by handing the question back to the visitor. My filed errors cover the opening denial and the turn away from the question, but not this closing deferral."
+  }
+ ]
+}

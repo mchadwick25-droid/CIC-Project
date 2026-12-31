@@ -1,0 +1,46 @@
+{
+  "item_id": "rb1a4d9ab5d46",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The two practices named, the sacrifice at the altar and alms in the church for the dead, match Enchiridion 110."},
+    "contextual_integrity": {"score": 1, "reason": "Enchiridion 110 is about whether offerings benefit the dead according to their merit, and the reply loosely reframes it as 'where we kept our dead close'."},
+    "interpretive_fidelity": {"score": 1, "reason": "Reading the offerings as a way of keeping the dead close is the reply's own gloss and is not marked as one."},
+    "answers_the_question": {"score": 1, "reason": "It opens with a dangling 'That is where' that refers to nothing, and leaves out the world's direct teaching on whether the dead are near the living."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It does not claim ordinary believers' feelings as the world's view, and it keeps to practice."},
+    "natural_and_engaging": {"score": 1, "reason": "It is gentle, but the broken opening and the turn to what the sources lack make it feel clipped."},
+    "honest_uncertainty": {"score": 1, "reason": "The limit on ordinary believers' feelings is real, but it is applied so widely that it hides what Augustine says about his own dead mother and whether the dead visit."},
+    "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but half the reply describes the limits of the world's records from outside."},
+    "conversational_quality": {"score": 1, "reason": "It starts mid-thought and stays a fragment for a tender, open question."},
+    "general_user_accessibility": {"score": 1, "reason": "'The sacrifice at the altar' is used without explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing in it leans on knowledge from after the world's time."},
+    "depth_score": {"score": 0, "reason": "It falls back on 'our writings do not say' when On Care for the Dead §16 and Monica's request in Confessions IX.11 speak directly to whether the dead are close."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 5, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "That is where we kept our dead close.",
+      "source_words": "",
+      "type": "other",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "other: the reply opens on a demonstrative that refers to nothing earlier in it, which looks like a truncated sentence."
+    },
+    {
+      "answer_words": "Whether an ordinary believer among us felt a father still in the room, our writings do not say.",
+      "source_words": "If the souls of the dead took part in the affairs of the living, and if it were their very selves that, when we see them, speak to us in sleep; to say nothing of others, there is my own self, whom my pious mother would no night fail to visit",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "On Care to Be Had for the Dead §16, npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 44244-44248: the world's bishop addresses exactly whether the dead are present to the living, and the reply leaves it out and implies silence."
+    },
+    {
+      "answer_words": "That is where we kept our dead close. We offered the sacrifice at the altar for them",
+      "source_words": "But these services are of advantage only to those who during their lives have earned such merit, that services of this kind can help them.",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Enchiridion 110, npnf103 lines 23550-23582: the offerings are framed by their benefit to the dead according to merit, not as closeness to the dead."
+    }
+  ]
+}

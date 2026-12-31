@@ -1,0 +1,15 @@
+source_file: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913.txt
+assignments:
+- row_id: zeumer_quellensammlung-zur-geschichte-der-deutschen-reichsverfassung-with-instrumentum-pacis-osnabrugensis-lat-deu_2nd-ed1913--instrumentum-pacis-osnabrugense-1648-with-article-v
+  work: Instrumentum pacis Osnabrugense (1648), with Article V; Instrumentum pacis Monasteriense
+  author: zeumer
+  locus: file lines 29830-32880
+  atlas_ids:
+  - the-tridentine-church
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: 'The Peace of Westphalia in its Latin text: Article V on the churches, the normal year 1624, and
+    the extension of the peace to the Reformed. Primary record, OCR fair. Held for S-48, a gap story;
+    shelved on the Catholic and Reformed entries it rules on.'
+  language: lat-deu

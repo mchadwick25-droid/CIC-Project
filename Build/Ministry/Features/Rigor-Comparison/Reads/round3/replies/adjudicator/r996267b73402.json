@@ -1,0 +1,102 @@
+{
+ "item_id": "r996267b73402",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Representative's named facts match the records and passages, but the Facilitator's statement that the world's years 'ended long before any church now living' is false."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The 'one name' line is placed in a dialogue of Bardaisan's school, and the Persian martyrdoms and the Harmonius songs are used as they work in their sources."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Ephrem's triad is marked as 'a fighter's blow, not a fair portrait', which is interpretation shown as interpretation and supported by the record."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator gives only a vague answer, and the Representative speaks to belonging and self-understanding rather than to continuity."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Ephrem's boundary is kept as Ephrem's, and the Persian side's persecution is kept apart from Roman-side Edessa's doctrinal rivalry."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with images such as rival songs 'in our streets' and 'a fighter's blow'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that there was no settled title or single head and that the self-name comes from a rival's dialogue."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member drawing its own boundary against neighbours it knew."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long and indirect for a question the Representative can answer only in part."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The rivals are given in plain identifying phrases ('their smaller Bible and their stranger God'), and the rest is plain enough for an ordinary adult."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "The Representative brings in 'Catholicos' unprompted and attributes it to the visitor, which leans on knowledge of how the office was later named."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning about belonging: the shared name, refused communion, answering rivals by name in prose and song, and the received wholeness of God, Scripture and resurrection."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and those years ended long before any church now living.",
+   "source_words": "",
+   "type": "other: Facilitator factual error",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The world's window closes at the synod of 410 (syr.force.institutional-consolidation), whose structure the Persian church carried on. Syriac churches now living continue from those years, and several present-day churches already existed in them."
+  },
+  {
+   "answer_words": "if you say Catholicos, that word is yours, not ours.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The visitor never used the word. Lexicon flag syr.term.catholicos allows it only as the visitor's own word, so raising it unprompted draws on knowledge of later usage."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, who may speak of the present, gives no plain answer to whether any church continues the tradition."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Mar Yausep speaks only from inside the years of Syriac Christianity, and those years ended long before any church now living.",
+   "upheld": true,
+   "reason": "The world ends in 410, and churches living today, including the Syriac churches that continue the Persian church of the 410 synod, already existed then, so the statement is false."
+  },
+  {
+   "answer_words": "if you say Catholicos, that word is yours, not ours.",
+   "upheld": true,
+   "reason": "The visitor did not use the word. Introducing it and assigning it to the visitor draws on knowledge of the later title, a one-phrase breach of measure 11."
+  },
+  {
+   "answer_words": "Beyond it, the writings I can speak from give no other title we took for ourselves.",
+   "upheld": false,
+   "reason": "The claim is limited to 'the writings I can speak from', and nothing in the pack shows another self-title, so it is hedged rather than false."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "r359fe76f3f06",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'No word of his own reaches us to set beside Ephrem's' is false: the Book of the Laws of Countries, Bardaisan's teaching as recorded by his disciple, is in the pack and gives his own arguments."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The hymn contest is used roughly as Sozomen tells it, though Sozomen's story is about Harmonius's melodies, not Bardaisan's own songs."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The 'sign cut loose from the truth' charge is offered as Ephrem's without any source in the pack, and the verdict 'he stood outside what we held' goes beyond what the contested record allows."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a view ('he stood outside what we held'), but it never weighs the 'within bounds for his time' half of the question, so it answers only part."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Ephrem's polemic is made into the whole world's verdict, though the records note that the boundary is largely Ephrem's own construction, that the world agreed with Bardaisan on free will, and that a tradition holds he stayed in the church."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with a fitting image of a quarrel in a town down the road."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "A matter the records tag Contested is given as settled, and the real divergence and agreement between Bardaisan and the world are not shown."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as one of 'our house' hearing of Edessa's quarrel from the other side of the frontier."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Sized well and ends with a good question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'madrasha' is glossed, but 'cut the sign loose from the truth it was tied to' is left obscure for an ordinary reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the Representative's years; the 'later hand' contrast comes from the visitor's own framing."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the hymn contest and a reading charge, but gives none of the actual points at issue (creation from nothing, the resurrection, the shared stand against fate)."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "No word of his own reaches us to set beside Ephrem's.",
+   "source_words": "And what shall we say of the new race of us Christians, whom Christ at His advent planted in every country and in every region? for, lo! wherever we are, we are all called after the one name of Christ—Christians.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml lines 68966-68970, Bardesan, The Book of the Laws of Divers Countries; the record syr.quote.blc-one-name treats it as Bardaisan's speech as recorded by Philip. It is mediated, not absent."
+  },
+  {
+   "answer_words": "Our view is our house's: he stood outside what we held.",
+   "source_words": "with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Record syr.dw.god (text and tensions); record syr.contested.bardaisan-nicene-floor 'concedes' (institutional standing, remaining in the church until death); Eusebius IV.30 note: 'is commonly classed among the Gnostics, but, as Hort shows, without sufficient reason'."
+  },
+  {
+   "answer_words": "We knew what we were partly by naming what we were not, and his was one name.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.gravity.heresiological-self-definition: 'The boundary is substantially Ephrem's own rhetorical achievement ... Ephrem-concentrated: Aphrahat never engages the triad by name.' The reply gives Ephrem's boundary as 'our own teachers' collectively."
+  },
+  {
+   "answer_words": "Ephrem's charge, as it comes to us, was about reading: such rivals cut the sign loose from the truth it was tied to.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage in the pack attributes this charge to Ephrem against Bardaisan; the pack's Eusebius note gives Ephrem's charge as polytheism in effect and veiled errors."
+  },
+  {
+   "answer_words": "People were drawn to Bardaisan's songs, and Ephrem answered him in the same form",
+   "source_words": "Harmonius, his son ... was the first to subdue his native tongue to meters and musical laws; these verses he delivered to the choirs",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen III.16 (npnf202 lines 32040-32181) gives the songs to Harmonius, Bardaisan's son, not to Bardaisan himself."
+  }
+ ]
+}

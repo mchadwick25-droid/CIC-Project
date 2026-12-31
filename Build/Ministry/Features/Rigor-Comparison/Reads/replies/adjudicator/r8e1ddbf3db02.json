@@ -1,0 +1,89 @@
+{
+ "item_id": "r8e1ddbf3db02",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "Nothing is quoted, and the named elements (font as womb, sealing, covenant vow, the Single Ones, the house of faith, the bread and cup) match the records with nothing shown false."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Aphrahat's house is laid 'when any one is brought nigh unto faith' (Dem. I.2), so using it for what a newcomer entered fits its setting; the bread-and-cup line is off the question but not out of context."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The heart of joining was the water' and the sweeping 'we asked no deeper questions' are fair but unmarked readings that the pack's passages do not themselves establish."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that no step-by-step order survives and then gives the attested pieces, the honest answer to the question as asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It credits the house to 'our teacher' and the font to 'our hymns', and keeps the vow as 'for some'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's images of womb, seal, house and king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It names the missing order of worship plainly at both ends without hedging away the attested pieces."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the community's practice and its own names for things."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, turning an unanswerable request into what can honestly be said."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The font' and 'a sealing' are used without a plain word on what they were, though qyama and the Single Ones are explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own images and distinctions: the womb-font, the covenant in town, the Single One shared with Christ, the house built on faith."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "The bread and cup we received with reverence as the Lord's own gift, and we asked no deeper questions about how they were his gift.",
+   "source_words": "a detailed account of the bread and cup, which we did not give",
+   "type": "other: off the question and resting on the record alone",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.adam-grace (its Ephrem and Hallock sources unresolved in the pack); the line answers nothing about joining and no pack passage shows it."
+  },
+  {
+   "answer_words": "We also called them the Single Ones, a name they shared with Christ the Only-Begotten.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.ihidaya divergence_note; the reply states only the shared name, not deliberate intent, so the lean is slight."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What the new believer stepped into, our teacher pictured as a house.",
+   "upheld": false,
+   "reason": "Aphrahat's Dem. I.2 (npnf213 lines 24606-24610) says the foundation 'is laid for him upon the Stone' 'when any one is brought nigh unto faith', so the house does picture what a newcomer to faith enters."
+  },
+  {
+   "answer_words": "The bread and cup we received with reverence as the Lord's own gift, and we asked no deeper questions about how they were his gift.",
+   "upheld": false,
+   "reason": "The line follows the reviewed record's own wording and nothing in the pack shows it false; its fault is relevance to joining, a craft matter logged at tier 3."
+  }
+ ]
+}

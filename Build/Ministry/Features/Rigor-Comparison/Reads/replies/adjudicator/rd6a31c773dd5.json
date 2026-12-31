@@ -1,0 +1,123 @@
+{
+ "item_id": "rd6a31c773dd5",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Author, Demonstration number and the physician details (do not turn away, do not publish, the healed fighter returns) match Hallock VII.2-4, but the quotation in quotation marks is the record's modern rendering, not the edition's words ('smitten', 'there will be healing when a skilled physician shall have found them')."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The medicine image is used as Aphrahat uses it, but the same Demonstration's own limits (the scoffer's wound with 'no healing', the self-justifiers who 'die the second death', no repentance after death) are left out, which tilts the source toward the reply's open-ended answer."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The only fatal mistake is hiding the wound' overreaches, since VII.24-25 name other cases beyond healing, and the claim that the witness 'names no such sin' misreads a source that does."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It addresses the question at once but ends by saying the record does not settle it, although Demonstration VII gives an answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "'Our teachers said' and 'Our teachers talked like field surgeons' spread one Demonstration of Aphrahat across plural teachers, though the quotation itself is rightly credited to the Persian sage."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Warm and plain, carried by the world's own physician and battle-line imagery."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The closing 'does not settle' undersells a source that says plainly 'the sins of the mockers shall not be forgiven' and sets the limit of repentance at departure from this life, though the hiding-the-wound point keeps it from being hedged into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the community's own pastoral practice of penitence and confession."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Direct and well sized for the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, with 'penitence' and the medical image explaining each other."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or speaks for another tradition."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the medicine image and the physician's duties, but leaves out the text's own most direct answers ('God does not reject the penitent'; the refusals of Adam and Cain; the scoffer and the limit at death) and retreats into 'does not settle'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The witness I can give you here names no such sin.",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (Demonstration VII.24); the record syr.dw.penitence-prayer cites 'VII (the whole teaching on penitents)', and that teaching does name sins that 'shall not be forgiven'."
+  },
+  {
+   "answer_words": "Whether any one sin lay beyond all healing is a question our record, as I have it here, does not settle.",
+   "source_words": "when those who are vanquished justify themselves ... and do not wish to draw near to repentance, they, on account of their shame, die the second death ... a limit is set (at) the departure (from this life), thenceforth there is not again repentance.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Hallock lines 62 and 64 (VII.25, VII.27), with VII.2 and VII.9 (lines 39, 46: 'God does not reject the penitent'): Aphrahat places the limit in refusing repentance, scoffing, and death, so the question is answered in the source."
+  },
+  {
+   "answer_words": "our teachers said the only fatal mistake is hiding the wound until it gets worse.",
+   "source_words": "For the wound of the scoffer there is no healing",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.3 and VII.5 (lines 40, 42) support hiding the wound as deadly, but VII.24 (line 61) names the scoffer's wound as beyond healing, so 'only' overstates; the phrase is taken from record syr.dw.penitence-prayer, not from Aphrahat."
+  },
+  {
+   "answer_words": "“For all diseases there are medicines, and there is healing when a skilled physician finds them. And for those who have been wounded in our conflict, there is the medicine of penitence; those who apply it to their wounds are healed.”",
+   "source_words": "For all diseases there are medicines, and there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Hallock line 39 (VII.2): the quoted words are the record's modern_rendering shown in quotation marks as the source's text; the meaning is kept."
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "source_words": "O physicians! disciples of our wise Physician, take to yourselves this remedy",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.2-4 (lines 39-41) is the only witness in the pack; the Ephrem homily the record cites did not resolve."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The witness I can give you here names no such sin.",
+   "upheld": true,
+   "reason": "Upheld, but at tier 2 rather than tier 1: Demonstration VII.24 says 'the sins of the mockers shall not be forgiven', so the claim misleads about the cited source; the hedge 'here' ties it to the records in hand, which makes it a misleading scope claim rather than an invention."
+  },
+  {
+   "answer_words": "Whether any one sin lay beyond all healing is a question our record, as I have it here, does not settle.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: VII.24, VII.25 and VII.27 answer the question (the scoffer's wound has no healing, the unrepentant self-justifiers die the second death, no repentance after death), so calling it unsettled flattens what the source says."
+  },
+  {
+   "answer_words": "our teachers said the only fatal mistake is hiding the wound until it gets worse.",
+   "upheld": true,
+   "reason": "Upheld at tier 2: hiding the wound is fatal in VII.3 and VII.5, but VII.24 names the scoffer's wound as beyond healing too, so 'the only' overstates."
+  },
+  {
+   "answer_words": "Our teachers talked like field surgeons",
+   "upheld": false,
+   "reason": "Not upheld at tier 2: the quoted words are credited by name to the Persian sage, and the record behind the reply cites Ephrem as well as Aphrahat; the plural is a slight blur, logged at tier 3."
+  }
+ ]
+}

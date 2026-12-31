@@ -1,0 +1,121 @@
+{
+ "item_id": "ic2b5af4eae40",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The record wording is carried over faithfully, but 'apostolic succession' and a 'visible succession' of teachers and bishops are added to it, and Nepos, an Egyptian bishop, is called 'a dead teacher'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record's sentence about the 'restoring side' (the side that brought the lapsed back) is moved to follow post-Nicene coercion and loses its referent, so it reads as being about something else."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'The path stayed the same - apostolic succession' is a synthesis that no cited record makes, and it closes the tension between persuasion and force that the record leaves open."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Sources and path are taken up early, but the list of 'four things' starts at 'Second' and never names the first, and half the answer is about who settled disputes."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the world's own tensions in view (persuasion against force, the rupture the church remembered), but imposes a succession of teachers and bishops that the didaskalos and catechetical-school entries warn against."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It opens by restating the question, the list of sources is broken, and the gap is stated twice."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The documentary gap between the apostles and the first witnesses is stated plainly and left open."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world, of 'our greatest teacher' and 'our own record'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Much longer than the question needs, it wanders into the Arsinoite dispute, Nicaea and the church's failures."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Several terms go unexplained for a general reader, among them 'apostolic deposit', 'presbyters', 'the Arsinoite', 'the disputed confession' and 'the restoring side'."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "what the apostles themselves taught was handed down through teachers and bishops in a visible succession, and we held to it.",
+   "source_words": "We received our practices, and we kept the receiving visible. (alx.dw.apostolic); A teacher whose authority rests on visible wisdom, not a title. (alx.term.didaskalos)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.apostolic describes a deposit checked against the churches' shared practice and the scriptures, and a receiving kept visible, not a chain of office-holders. alx.term.didaskalos rests a teacher's authority on visible wisdom rather than appointment, and the lexicon entry for the didaskaleion lists 'an official position with named, dated office-holders' as a false friend. The closing phrase 'the teaching line' repeats the claim. Origen's 'orderly succession' sentence (De Principiis, preface) did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "The path stayed the same - apostolic succession - but who held the gate shifted.",
+   "source_words": "persuasion vs enforcement: both are in the record, and the world never resolved which was its true face",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.councils tensions. No cited record names 'apostolic succession' as the world's path, and the councils record treats the move from teachers to bishops to council as a real change that the world never resolved. The answer folds it into one continuous path under a later technical term."
+  },
+  {
+   "answer_words": "The sources themselves were four things. Second, the rule of faith: the short summary of what the apostles handed down, which set the bounds for reading Scripture.",
+   "source_words": "Baptism, the bread and cup - the eucharistia, the thanksgiving - the scriptures read aloud were the tradition's general, unobjected practice. The rule of faith is the one our teachers named outright as the apostles' deposit, handed down.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "(other: broken list) alx.dw.apostolic. The list starts at 'Second', never gives the first (Scripture, which is named only in the closing paragraph), and leaves the fourth unlabelled. The break falls at the very point where the answer says what the sources were."
+  },
+  {
+   "answer_words": "The churches there had come to believe a dead teacher's book about the end of the world.",
+   "source_words": "Of this Egyptian bishop Nepos, we know only what is told us in this chapter.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "(other: slip of detail) Eusebius, Church History VII.24 note (lines 41227-41382). Nepos was a bishop. Calling him only 'a teacher' hides that one bishop's book was answered by another bishop, in an answer that is about who held authority."
+  },
+  {
+   "answer_words": "Where the restoring side won, we refused the two easy exits: we did not pretend the failure away, and we did not make the failed unforgivable.",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods. When peace came, the community fought bitterly over them. The strict party demanded they stay out. The tradition that won here brought the repentant back in, even at the deathbed, and Dionysius defended doing so.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.church-failure text: the 'restoring side' is the side that brought the lapsed back after persecution. The answer drops the lapsed controversy and places this sentence straight after post-Nicene 'exile and condemnation', so it seems to be about that, and the visitor cannot tell who 'the failed' are."
+  },
+  {
+   "answer_words": "You ask what tied us [question wording withheld] path those things reached us. Here is what we held and what we can show.",
+   "source_words": "No source words: the point is the answer's own opening.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "(other: assistant-style opening) The answer restates the question before answering. That is a habit of generated text, not the world's own way of speaking."
+  },
+  {
+   "answer_words": "What we cannot give you is documentary proof of unbroken practice for each rite all the way back to the apostles. The gap is there, and we say so plainly.",
+   "source_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "(other: repetition) alx.dw.apostolic. The second paragraph already states the gap in the record's own words, and the close repeats it without adding anything."
+  },
+  {
+   "answer_words": "[reading note: alx.dw.councils source locus and use_note] VI.8 (Demetrius condemning Origen's ordination - \"Demetrius... wrote of his deed as most foolish to the bishops throughout the world\" and later \"accused him bitterly\" over the ordination); not_for: a claim that Demetrius ruled on a doctrine, when what he condemned was Origen's ordination",
+   "source_words": "Chapter VIII.— Origen’s Daring Deed. 1. At this time while Origen was conducting catechetical instruction at Alexandria, a deed was done by him which evidenced an immature and youthful mind",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius, Church History VI.8 (cited passage, lines 33134-33321): the chapter's 'deed' is Origen's self-castration. In VI.8.4-5, beyond the trimmed text, Demetrius writes of that deed as most foolish, and after the ordination he 'accused him bitterly' of 'this deed of his boyhood'. The note's gloss pins the quoted words on the ordination instead. The answer does not use the quotation."
+  },
+  {
+   "answer_words": "[reading note: alx.term.episkopos senses.personal] Clement said of presbyters that one is \"not regarded righteous because a presbyter, but enrolled in the presbyterate because righteous.\" The office came after a good life. It did not make one.",
+   "source_words": "Such an one is in reality a presbyter of the Church, and a true minister (deacon) of the will of God, if he do and teach what is the Lord’s; not as being ordained ... by men, nor regarded righteous because a presbyter, but enrolled in the presbyterate ... because righteous. And although here upon earth he be not honoured with the chief seat, ... he will sit down on the four-and-twenty thrones",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Clement, Stromata VI.13 (cited passage, lines 47836-47903). The 'presbyterate' here is the true rank of the perfected believer, held 'not as being ordained by men' and possibly without 'the chief seat' on earth. The note reads it as a rule for how church office was filled, and it quotes 'not' where Clement has 'nor'. The answer does not use the quotation."
+  }
+ ]
+}

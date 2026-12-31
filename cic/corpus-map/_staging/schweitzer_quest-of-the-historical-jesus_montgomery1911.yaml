@@ -1,0 +1,16 @@
+source_file: schweitzer_quest-of-the-historical-jesus_montgomery1911.txt
+assignments:
+- row_id: schweitzer_quest-of-the-historical-jesus_montgomery1911--the-quest-of-the-historical-jesus-tr-w-montgomery-second
+  work: 'The Quest of the Historical Jesus, tr. W. Montgomery, second English edition (London: A. and
+    C. Black 1911)'
+  author: schweitzer
+  locus: from file line 311 (host 299, I. The Problem) to file line 22026 (the end of chapter XX, before
+    the Index of Authors); Preface at file line 81, Contents at file line 208
+  atlas_ids:
+  - the-mainline-century-liberal-and-neo-orthodox
+  role: tradition
+  confidence: needs-ruling
+  note: A history of the Life-of-Jesus research of the German liberal century, written in 1906 and here
+    in the English of 1911, within the entry's window, so tradition under the shelf rule (context is for a book written after the window); whether it belongs here or on an era 9 row for
+    German liberal theology (S-16) is the tree's question. Held ahead of S-16.
+  language: eng

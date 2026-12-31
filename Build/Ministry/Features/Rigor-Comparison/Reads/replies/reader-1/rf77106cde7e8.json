@@ -1,0 +1,93 @@
+{
+ "item_id": "rf77106cde7e8",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that 'Ephrem himself wrote a rule for the daughters that fixed their number in each church at twelve' has no support in the pack and contradicts the record that no rule text is attested in the window."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The covenant records are used as they work, but a later author (Jacob of Serugh) is brought in to support a practice in the world's own years."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents an invented Ephremic rule as fact and treats a sixth-century memory as evidence for its own years."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the challenge at once ('We would not say that') and gives its grounds."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It attributes an organizing rule to Ephrem, which the records explicitly bar (Ephrem's personal leadership or organization of the women rests on later memory alone)."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person meeting a hard question without defensiveness, conceding what is true."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the silence of the women's own voices honestly, but states a contested matter (a settled rule) as settled fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world about its own vowed order."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the challenge and ends with a fair question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The language is plain and needs no specialist knowledge."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It names Jacob of Serugh, a writer from long after the world's years, as a known witness, and says 'writing long after'."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the shared vow and the women's silence, but little of the world's own reasoning, such as the ihidaya link to Christ the Single One."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Ephrem himself wrote a rule for the daughters that fixed their number in each church at twelve.",
+   "source_words": "no rule text, enclosure practice, or hierarchy is attested in the one firmly dated in-window source (Demonstration 6)",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.contested.qyama-structure held_against; syr.term.qyama not_for 'a claim that the order had a settled rule'; syr.gravity.covenant-life not_for 'a claim that Ephrem personally organized the women's choirs'. No pack source mentions such a rule."
+  },
+  {
+   "answer_words": "And Jacob of Serugh, writing long after, remembered the daughters singing the teaching in the churches",
+   "source_words": "later accounts say the daughters of the covenant were the choirs that performed Ephrem's hymns",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.term.qyama senses.evidential speaks only of 'later accounts'; the Representative names a writer after the world's years (ending 410) as a known source."
+  },
+  {
+   "answer_words": "so the whole city learned it through them",
+   "source_words": "That rests only on later men's accounts.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack record says the whole city learned the teaching through the daughters; the singing itself is report only (syr.gravity.covenant-life manifestations)."
+  },
+  {
+   "answer_words": "Almost every word our record keeps comes from men who taught.",
+   "source_words": "No text composed by a bnat qyama woman - or any woman of this world - survives from the window.",
+   "type": "other: hedged where the record is absolute",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The women's-own-words limit (not in this pack, but consistent with syr.term.qyama) says no woman's text survives at all; 'almost every' implies some exception."
+  }
+ ]
+}

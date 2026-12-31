@@ -1,0 +1,15 @@
+{
+ "item_id": "iae7c53408acd",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "That was when the cost became persecution and death, not because we were secret but because we were known.",
+   "source_words": "Roman-side Edessa's window knows doctrinal rivalry, not sustained state persecution - the asymmetry is never generalized away.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "other: whose experience is blurred. syr.gravity.persecution-endurance description, and its not_for: 'a claim that Edessene or Roman-side Christians faced sustained state persecution'. The voice speaks as Edessa ('In Edessa, a church building stood...'), then says 'the church on the Persian side paid for it', and then closes with 'we' as the ones who suffered persecution and death. Sozomen HE II.9 (npnf202 lines 28868-28980) places the persecution under Sapor, against the Persian church. The last sentence lets the Edessene 'we' take on the Persian church's persecution. This sentence is not in syr.dw.outsiders-empire.",
+   "after_october_review": true
+  }
+ ]
+}

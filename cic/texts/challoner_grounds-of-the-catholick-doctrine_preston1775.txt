@@ -1,0 +1,2892 @@
+Title: The Grounds of the Catholick Doctrine, contained in the Profession of Faith, published by Pope Pius the Fourth, by way of Question and Answer; the eighth edition (title page, host lines 1-21)
+Creator: No author is named on the title page; the host record names Richard Challoner, 1691-1781, and Pope Pius IV (for the Profession of Faith)
+Publisher: Preston: printed by W. Stuart (title page, host lines 33-34)
+Publication Date: 1775 (title page, host line 37, 'MDCCLXXV'; the host record also gives 1775)
+Rights: Public Domain (pd-us-by-date: published 1775). The archive.org record gives possible-copyright-status NOT_IN_COPYRIGHT. The scan prints no copyright line.
+Language: eng
+Source: archive.org item a626005800chaluoft (a Saint Mary's College of California copy, with the National Institute for Newman Studies as sponsor, as the record gives), full text from the item's own djvu.txt at https://archive.org/download/a626005800chaluoft/a626005800chaluoft_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 3); the byte count of the downloaded file (123,790) equals the size archive.org lists for the djvu.txt.
+Provenance note: The item's own djvu.txt is reproduced after this header unaltered; nothing is removed. The scan carries no library stamp or digitization banner (a search for 'library', 'Google' and 'Digitized' finds none). The attribution to Challoner is the host record's; the print does not name him. A host line number plus 12 gives this file's line number. Rights basis: public domain by date; the imprint year on the title page is 1775.
+Content note: A short catechetical book on the creed of Pius IV. The title page carries an epigraph from 1 Peter iii. 15 (host lines 24-26) and a quotation from the Athanasian Creed (40-45). The Profession of Faith itself is printed from line 51. Then eleven chapters in question and answer: I, of the Church (189); II, of Scripture and tradition (621); III, of the sacraments (828); IV, of the Real Presence and transubstantiation (1119); V, of communion in one kind (1263); VI, of the Mass (1424); VII, of purgatory (1549); VIII, of the veneration and invocation of saints (1726); IX, of images (2161); X, of indulgences (2306); XI, of the supremacy of St. Peter and his successors (2373). 'FINIS' at 2869, followed by a note (2872) that the Scripture is quoted from the common Protestant Bible for the sake of readers used to it. English. OCR fair: the long s is read as 'f' ('Profeffion', 'fuffered'), so every quotation is checked against the page image.
+
+______________________________________________________________________
+
+THE 
+
+GROUNDS 
+
+OF     THE 
+
+Catholick    Do&rine, 
+
+Contained  in  the 
+
+Profeffion  of  F  AITH, 
+
+PUBLISHED      B  Y 
+
+Pope  PIUS  the  Fourth, 
+
+BY       WAY       OF 
+
+QUESTION  and  ANSWER, 
+
+The  Eighth   Edition. 
+
+
+Be  ready  always  to  give  an  Anfwer  to  every  one  that 
+afketh  you  a  Reajon  of  the  Hope  that  is  in  you. 
+i  Peter  iii.  15. 
+
++ 
+
+#    §   # 
+#  -*- 1-+  * 
+
+PRESTON: 
+Printed   by  W.   STUART. 
+
+
+MDCCLXXV, 
+
+
+Whofocvcr  will  be  faved  :  Before  all  Things 
+it  is  necefiary  that  he  hold  the  Catholick 
+Faith.  Which  Faith  except  every  one  do 
+keep  whole  and  undefilcd :  Without  doubt 
+he  fhall  perifh  everlaftingly.  St.  Atkanqfiufs 
+Creed. 
+
+
+i 
+
+
+PROFESSION 
+
+O  F 
+
+Catholick  Faith,  c^V. 
+
+<f*W«S»^U*%l>  ^'  ^  w*th  a  **rm  Faith  believe  and 
+5^*  ^^g.  £  profefs  all  and  every  one  of  thofe 
+3  V  t!  i!  Things,  which  are  contained  in  that 
+
+Jfe  4fc  Creed,  which  the  Holy  Roman  Church 
+
+If  «te^*p  2  maketn  u**e  °^  ^°  wit»  I  believe  in 
+^^^^^  one  God,  the  Father  Almighty,  Ma- 
+ker of  Heaven  and  Earth,  of  all  Things  vifible  and 
+invifible :  And  in  one  Lord  Jefus  Chrijl,  the  only  be- 
+gotten Son  of  God,  and  born  of  the  Father  before  all 
+Ages ;  God  of  God ;  Light  of  Light ;  true  God  of  the 
+true  God;  begotten,  not  made;  confubftantial  to  the 
+Father,  by  whom  all  Things  were  made.  Who  for  us 
+Men,  and  for  our  Salvation,  came  down  from  Heaven, 
+and  was  incarnate  by  the  Holy  Ghoft  of  the  Virgin 
+Mary,  and  was  made  Man.  Was  crucified  alfo  for  us 
+under  Pontius  Pilate;  he  fuffered  and  was  buried :  And 
+the  third  Day  he  rofe  again,  according  to  the  Scrip- 
+tures: He  alcended  into  Heaven;  fits  at  the  Right- 
+hand  of  the  Father,  and  is  to  come  again  with  Glo- 
+ry to  judge  the  Living  and  the  Dead;  of  whofe  King- 
+dom there  (hall  be  no  End.  And  in  the  Holy  GhoJfy 
+the  Lord  and  Life-giver,  who  proceeds  from  the  Fa- 
+ther and  the  Son,  who  together  with  the  Father  and 
+A  2  the 
+
+
+4  /?  Profession*?/ 
+
+the  Son,  is  adored  and  glorified,  who  fpoke  by  the 
+Prophets.  And  fl  believe]  one,  hol>,  Catholick, 
+and  Apoftolick  Church :  I  confefs  one  Baptifm  for 
+the  Remiflion  of  Sins  :  And  I  look  for  the  Refur- 
+rection  of  the  Dead,  and  the  Life  of  the  World  to 
+come.     Amen. 
+
+I  moft  itedfaftly  admit  and  embrace  Apcftolical 
+and  Ecclefiaftical  Traditions,  and  all  other  Obfer- 
+vances  and  Ccnftitutions  of  the  fame  Church. 
+
+I  alfo  admit  the  holy  Scriptures  according  to  that 
+Senfe  which  our  holy  Mother,  the  Church,  has 
+held,  and  does  hold,  to  which  it  belongs  to  judge 
+of  the  true  Senfe  and  Interpretation  of  the  Scriptures : 
+Neither  will  I  ever  take  and  interpret  them  other- 
+wife  than  according  to  the  unanimous  Confent  of  the 
+Fathers. 
+
+I  alfo  profefs,  that  there  are  truly  and  properly 
+Seven  Sacraments  of  the  New  Law,  inftituted  by 
+Jefus  Chrijl,  our  Lord,  and  neceffary  for  the  Salva- 
+tion of  Mankind,  tho'  not  all  for  every  one:  To 
+wit,  Baptifm,  Confirmation,  Eucharifi,  Penance,  Ex- 
+treme Unclicn,  Order,  and  Matrimony:  And  that 
+they  confer  Grace  :  And  that  of  thefe,  Baptifm, 
+Confirmation,  and  Order,  cannot  be  reiterated  with- 
+out Sacrilege.  I  alfo  receive  and  admit  the  received 
+and  approved  Ceremonies  of  the  Catholick  Church, 
+ufed  in  the  folemn  Adminiftration  of  all  the  afore- 
+faid  Sacraments. 
+
+I  embrace  and  receive  all  and  every  one  of  the 
+Things  which  have  been  defined  and  declared  in  the 
+holy  Council  of  Trent,  concerning  Original  Sin  and 
+JttJIifiuiticn. 
+
+1  profefs  likewife,  that  in  the  Mafs  there  is  of- 
+fered to  God  a  true,  proper,  and  propitiatory  Sacri- 
+fice for  the  Living  and  the  Dead.  And  that  in  the 
+viofl  holy  Sacrament  of  the  Eucharift,  there  is  truly, 
+really,  and  Jubfiantially,  the  Body  and  Blood,  together 
+with  the  Soul  and  Divinity  of  our  Lord  Jefus  Chrift  : 
+
+And 
+
+
+Catholick  Faith,  &c.  5 
+
+And  that  there  is  made  a  Converfion  of  the  whole 
+Subftance  of  the  Bread  into  the  Body,  and  of  the 
+whole  Subftance  of  the  Wine  into  the  Blood;  which 
+Converfion  the  Catholick  Church  calls  Tranfubjl (infla- 
+tion. I  alio  confefs,  that  under  either  kind  alone  Chrift 
+is  received  whole  and  entire,  and  a  true  Sacrament. 
+
+I  conftantly  hold,  that  there  is  a  Purgatory,  and 
+that  the  Souls  therein  detained  are  helped  by  the 
+Suffrages  of  the  Faithful. 
+
+Likewife,  that  the  Saints,  reigning  together  with 
+Chriji,  are  to  be  honoured  and  invocated,  and  that 
+they  offer  Prayers  to  God  for  us,  and  that  their  Re- 
+licks  are  to  be  had  in  Veneration. 
+
+I  moft  firmly  alTert,  that  the  Images  of  Chrift,  of 
+the  Mother  of  God,  ever  Virgin,  and  alfo  of  other 
+Saints,  ought  to  be  had  and  retained,  and  that  due 
+Honour  and  Veneration  is  to  be  given  them. 
+
+I  alfo  affirm,  that  the  Power  of  Indulgences  was 
+left  by  Chrift  in  the  Church,  and  that  the  Ufe  of 
+them  is  moft  wholefome  to  Chrift  ian  People. 
+
+I  acknowledge  the  Holy,  Catholick,  Apoftolick,  Ro- 
+man Church  for  the  Mother  and  Miftrefs  of  all 
+Churches;  and  I  promife  true  Obedience  to  the  Bi- 
+Jhop  of  Rome,  SucceiTor  to  St.  Peter,  Prince  of  the 
+Apoftles,  and  Vicar  of  Jefus  Chrifl. 
+
+I  likewife  undoubtedly  receive  and  profefs  al!  o- 
+ther  Things  delivered,  defined,  and  declared  by  the 
+facred  Canons  and  General  Councils,  and  particu- 
+larly by  the  holy  Council  of  Trent.  And  I  condemn, 
+rejeel:,  and  anathematize  all  Things  contrary  there- 
+to, and  all  Herefies  which  the  Church  has  con- 
+demned, rejected,  and  anathematized. 
+
+I  N.  N.  do  at  this  prefent  freely  profefs,  and 
+fincerely  hold  this  true  Catholick.  Faith,  without 
+which  no  one  can  be  faved  :  And  I  promife  mofl 
+conitantly  to  retain  and  confefs  the  fame  entire  and 
+unviolated,  with  God's  AfMance,  to  the  End  of 
+my  Life. 
+
+A  3  The 
+
+
+The  Grounds  of  the  Catholick  Doc- 
+trine, contained  in  the  Profession 
+?/Faith  o/PIUS   IV. 
+
+CHAP.     I. 
+
+Of  the  Church. 
+
+Qi  UT^H  d  T  «  J^r  ProfeJJion  as  to  the  Article  of 
+*r      the  church  ? 
+A.  It  is  contained  in  thofe  Words  of  the  Nicene 
+Creed,  /  believe  One  Ho/y,  Cathd'uk,  and  ApoftoUck 
+C  urcb. 
+
+Q.  What  do  you  gather  from  thefe  Words  t 
+A.  l .  That  Jefus  Chrift  has  always  a  true  Church 
+upon  Earth.  2.  That  this  Church. is  always  one  by 
+the  Union  of  all  her  Members  in  one  Faith  and  Com- 
+munion. 3.  That  lhe  is  always  pure  and  holy  in  her 
+Doctrine  andTerms  ofCommnnion,and  consequent- 
+ly always  free  from  pernicious  Errors.  4.  That  the  is 
+Catholick,  th.n  is,  XJtuvtrfal^  by  being  the  Church  of 
+all  Ages,  and  more  or  left  of  all  Nations.  5.  That 
+this  Church  mutt  have  in  her  a  Succeilion  from  the 
+Apofiles,  and  a  lawful  Million  derived  from  them. 
+6  (Which  follows  from  all  the  reft.)  That  this  true 
+Church  of  Chri/i  cannot  be  any  of  the  Protejiant 
+Sects,  but  mud  be  the  ancient  Church  communica- 
+ting with  the  Pope  or  Bifhop  of  Rome. 
+
+Sect.  i.  That  Chrift  has  always  a  true  Church 
+upon  Earth. 
+Q.  How  do  you  prove  that  Chrift  has  always  a  true 
+Church  upon  Earth  ? 
+
+A.  From  many  plain  Texts  of  Scripture,  in  which 
+it  is  promifed  or  foretold  that  the  Church  or  King- 
+dom 
+
+
+Catholick  DoBrine,  &c.  7 
+
+dom  eftablifh'd  by  Chrifl  fhould  ftand  till  the  End  of 
+the  World.  Matthav  xvi.  v.  18.  Thou  art  Peter 
+fi.  e.  a  Rock]  tf£^  upon  this  Rock  will  I  build  my 
+church,  and  the  gates  of  hell  floall  not  prevail  againft  it, 
+Matthew  xxviii.  v.  19,  20.  Go  ye  therefore  and 
+teach  all  Nations,  baptizing  them,  &c.  teaitjing  them 
+to  objerve  all  Things  whatfcc:ier  I  have  commanded  you: 
+Jnd  behold  I  am  with  you  always  even  to  the  end  of  the 
+world.  Pf.  Ixxii.  v.  5,  7.  They  /ball  fear  thee 
+as  long  as  the  fun  and  moon  endure,  throughout  all 
+generations—— In  his  days,  [that  is,  after  the  coming 
+of  Chrifl)  /ball  the  righteous  flourifh  and  abundance 
+of  peace,  Jo  long  as  the  moon  endureth.  Daniel  ii.  v.  44. 
+In  the  Days  oj  thefe  Kings  jhall  the  God  of  heaven  fet 
+up  a  kingdom  [the  Church  or  Kingdom  of  Chri/fj 
+which  Jhall  never  be  defirofd--  and  it  JJoail  fland  for 
+ever. 
+
+Q^  TVhat  other  Proof  have  you  for  the  perpetual 
+Continuance  of  the  Church  of  Chnft  ? 
+
+A.  The  Creed,  in  which  we  profefs  to  believe  the 
+holy  Catholick  Church.  For  the  Creed  and  every 
+Article  thereof  mud  be  always  true  ;  and  therefore 
+there  nrmft  always  be  a  ho.y  Catholick  Church. 
+
+Q_  Can  you  prove  that  Chnlt'j  Church  upon  Earth 
+is  always  Vifble  ? 
+
+A.  Yes,  from  many  Texts  of  Scripture,  as  IJaiah 
+ii.  v.  1,  1,  3,  iffc.  and  Aiicah  iv.  v.  1,  2.  where 
+the  Church  of  Chrijl  is  defcribed  as  a  mountain  upon 
+the  tot)  of  mountains,  expofed  to  the  View  of  all  na- 
+tions flowing  unto  it.  And  Daniel  ii.  v.  35.  as  a  great 
+m  uv/ain  filling  the  whole  Earth.  Ma'tt.  v.  v.  14.  as  a 
+city  jet  on  a  bill  which  cannot  be  hid.  Ifaiah  Ix.  v.  1 1, 
+12  as  a  City  whofe  gates  Jloallbe  open  continually ; 
+and  Jhall  not  be  fhut  day  nor  night,  that  men  may  bring 
+thither  the  forces  of  the  Gentiles,  and  that  their  kings 
+may  be  brought.  Upon  the  walls  of  which  City  God 
+has  jet  watchmen.  Ifaiah,  I xii.  v.  6.  which  /ball  never 
+bold  their  Peace  day  nor  night. 
+
+Sect, 
+
+
+8  The  Grounds  of 
+
+Sect.  2.  That  ChriftV   Church  upon   Earth 
+in  always  One. 
+
+Q^  How  do  you  prove  that  ChrirYi  Church  upon 
+Earth  can  he  but  One  ? 
+
+A.  From  many  Texts  of  Scripture,  Song  0/ Solo- 
+mon vi.  v.  9,  10.  My  dove,  my  undefiled  is  But 
+One,— Fair  as  the  moon,  dear  as  the  fun,  terrible 
+as  an  army  zuith  banners,  John  x.  v.  16.  Other 
+jimp  1  have  which  are  not  of  this  fold  (viz.  the 
+Gentiles,  who  were  then  divided  from  the  Jews)  them 
+alfo  I  mufl  bring,  and  they  flail  hear  my  voice,  and 
+there  /hall  be  One  Fold  and  One  Shepherd. 
+Ephef.  iv.  v.  4.,  5.  There  is  One  Body  WOne  Spirit, 
+as  you  are  caWd  in  One  Hope  of  your  calling,  One 
+Lord,  Que  Faith,  One  Baptijm.  In  fine,  as  we  have 
+feen  already,  the  Church  of  Chrift  is  a  Kingdom 
+which  (hall  ftand  for  ever  ;  and  therefore  mult  be  al- 
+ways One,  For  every  kingdom  divided  again/1  it/elf  is 
+brought  to  de/olaticn,  and  every  city  or  hou/e  divided 
+againjl  it  J  elf  '/hall  not  /land.     Matt.  xii.  v.  25. 
+
+Q.  May  not  Per/ens  be  faved  in  any  Religion? 
+
+A.  No  certainly:  St.  Paul  tells  us,  Heb.  xi.  v.  6. 
+That  without  Faith  it  is  impofjible  to  pleafe  God :  And 
+St.  Peter  afTures  us,  Acts  iv.  v.  12.  That  there  is  no 
+other  name  under  heaven  given  to  men  by  which  we  may 
+be  faved,  but  the  Name  of  Jefus  :  And  Chrijl  him- 
+felf  tells  us,  Mark  xvi.  v.  16.  He  that  believeth  not, 
+/hall  be  damn'd.  So  that  it  is  manifeft  from  the 
+holy  Scripture,  that  true  Faith  is  neceflary  to  Sal- 
+vation. Now  true  Faith,  in  order  to  pleafe  God,  and 
+fave  our  Souls,  muft  be  entire ;  that  is  to  fay,  muil 
+believe  without  Exception  all  fuch  Articles  as  by 
+God  and  his  Church  are  propofed  to  be  believed  : 
+And  he  that  voluntarily  and  obllinately  dilbelieveth 
+any  one  of  thefe  Articles,  is  no  lefs  void  of  true 
+faving  Faith  than  he  that  difbelieves  them  all :  As 
+St.  James  tells  us,  with  regard  to  practical  Duties, 
+
+chap. 
+
+
+Catholick  Doflrine,  &c.  9 
+
+chap.  ii.  v.  10  Whojoever  /ball  keep  the  whole  law > 
+yet  offend  in  one  point ,  he  in  guilty  of  all.  Hence  S|. 
+PauU  Gal.  v.  v.  20.  reckons  Herefies,  that  is,  falfe 
+Religions,  amongft  thofe  Works  of  the  Flefh,  of 
+which  he  pronounces,  that  they  who  do  fuch  things'/hall 
+not  inherit  the  kingdom  of  God :  And  God  himfelf, 
+Jfaiah  lx.  v.  12.  tells  his  Church,  the  nation  and 
+kingdom  that  will  not  Jerve  thee,  fhall  perifh. 
+
+Q.  Can  any  one  be  out  of  the  Way  of  Salvation 
+without  the  Guilt  of  mortal  Sin  ? 
+
+A.  No.  But  all  fuch,  as  through  Obftinacy,  Neg- 
+h'gence,  or  Indifference  in  Matters  of  Religion,  will 
+not  hear  the  true  Church  and  her  Paftors,  are  guilty 
+of  mortal  Sin.  Matt,  xviii.  v.i-j.  If  he  neglecl  to  hear 
+the  churchy  let  him  be  to  thee  as  a  heathen  and  a  pub- 
+lican. Luke  x.  v.  16.  He  that  heareth  you  fthe  Paf- 
+tors of  the  Church]  heareth  me\  and  he  that  defpifeth 
+you,  defpifeth  me ;  and  he  that  dejpifeth  me>  defpifeth 
+him  that  fent  me. 
+
+Qi  But  what  do  you  think  of  thofe  whofe  Confcience 
+perfuades  them  they  are  in  the  true  Church  f 
+
+A.  If  this  Error  of  theirs  proceed  from  invincible 
+Ignorance,  they  may  be  excufed  from  the  Sin  of  He- 
+refy ;  provided  that  in  the  fincere  Difpofitions  of  their 
+Hearts  they  would  gladly  embrace  the  Truth,  if  they 
+could  find  it  out,  in  fpite  of  all  Oppofition  of  Inte- 
+reft,  PafTion,  tffc.  But  if  this  Error  of  their  Confcience 
+be  not  invincible,  but  fuch  as  they  might  difcover,  if 
+they  were  in  earneft,  in  a  Matter  of  fo  great  a  Confe- 
+quence;  their  Confcience  will  not  excufe  them,  no 
+more  than  St.  Paul's,  whilft  out  of  biind  Zeal  he 
+perfecuted  the  Church;  or  the  miftaken  Confcience 
+of  the  Jews,  when  putting  the  Difciples  of  Chrifl  to 
+Death  they  thought  they  did  a  Service  to  God,  John 
+xvi.  v.  2.  For  there  is  a  way  that  feemeth  right  unto 
+Man ;  but  the  end  thereof  are  the  ways  of  death. 
+Proverbs  xvi.  v.  25. 
+
+Q.  But  does  not  the  Scripture  fomewhere  fay y  That 
+a  Remnant  of  all  Religions  (hall  be  faved  ?  A. 
+
+
+io  The  Grounds  of 
+
+A  No :  Tho'  I  have  often  heard  fuch  Words  al- 
+ledged  by  Protejlants,  they  are  not  any-where  to  be 
+found  in  Scripture,  from  the  Beginning  of  Genefis  to 
+the  End  of  Revelation.  I  fuppofe  what  has  given 
+Occafion  to  their  Miftake  rauft  have  been  the  Words 
+of  St.  Paul,  Romans  ix.  v.  27.  where  quoting  IJaiah 
+x.  v.  22.  he  tells  us,  Tho*  the  number  of  the  children 
+oflfrad  be  as  the  /and  of  the  fea,  a  remnant  (that  is, 
+a  fmall  Part  of  them  only)  Jhall  be  faved :  Which 
+Remnant  the  Apoftle  himfelf  explains,  Rom.  xi.  v.  5. 
+of  fuch  of  the  Jewijb  Nation  as  at  that  Time  by  en- 
+tring  into  the  Church  were  faved  by  God's  Grace. 
+But  what  is  this  to  a  Salvation  of  a  Remnant  of  all 
+Religions?  A  Doctrine  fo  vifibly  contradicting  the 
+Scripture,  that  even  the  EngYiJh  Proteftant  Church' 
+herfelf,  in  the  18th  of  her  39  Articles,  has  declared 
+tljem  to  be  accurfed  who  prefume  to  maintain  it. 
+
+Sect.  3.  That  the  Church  of  Chrift  is  always 
+Holy  in  her  Doclrine  and  Terms  of  Com- 
+tnunicny  and  always  free  from  pernicious 
+Errors. 
+
+Q.  How  do  you  prove  this  ? 
+
+A.  1/?,  Becaufe,  as  we  have  feen  above  from  Matt, 
+xvi.  v.  18.  our  Lord  Jefus  Chrift,  who  cannot  tell 
+us  a  Lie,  has  promifed  that  his  Church  mould  be 
+built  upon  a  Rocky  Proof  againft  all  Floods  and  Storms, 
+like  the  Houfe  of  the  wife  Builder,  of  whom  he 
+fpeaks,  Matt.  vii.  v.  25.  and  that  the  Gates  of  Hell, 
+that  is,  the  Power  of  Darknefs,  fhould  never  prevail 
+againft  it.  Therefore  the  Church  of  Chrift  could 
+never  ceafe  to  be  Holy  in  her  Doclrine ;  could  never 
+fall  into  Idolatry,  Superftition,  or  any  heretical  Er- 
+rors whatfoever. 
+
+idly,  Becaufe  Chrift,  who  is  the  way,  the  truth  and 
+the  life,  John  xiv.  v.  6.  has  promifed,  Matt,  xxviii. 
+v.  19,  20.  tothePaftors  and  Teachers  of  his  Church, 
+
+to 
+
+
+Catholicfc  Doffrine,  Sec.  it 
+
+to  be  with  them  always,  even  to  the  end  of  the  world. 
+Therefore  they  could  never  go  aftray  by  pernicious 
+Errors  :  For  how  could  they  go  out  of  the  right 
+Way  of  Truth  and  Life,  who  are  aflured  to  have  al- 
+ways in  their  Company,  for  their  Guide,  him  who 
+is  the  Wayt  the  Truth,  and  the  Life. 
+
+idly,  Becaufe  our  Lord  has  promifed  to  the  fame 
+Teachers,  John  xiv.  v.  16,  17. 1  will  pray  the  Father , 
+and  he  /hall  give  you  another  Comforter,  that  he  may 
+abide  with  you  For  ever,  even  the  Spirit  of 
+Truth.  And  v.  16,  he  aflured  them  that  this  Spirit 
+of  Truth  Jhall teach  them  all  Things:  And  c.  xvi. 
+v.  13,  that  he  Jhall  guide  them  into  all  Truth. 
+How  then  could  it  be  poflible  that  the  whole  Body 
+of  thefe  Paftors  and  Teachers  of  the  Church,  who, 
+by  Virtue  of  thefe  Promifes,  were  to  be  for  ever 
+guided  into  all  Truth  by  the  Spirit  of  Truth,  fhall  at 
+*    any  Time  fall  from  the  Truth  by  Errors  in  Faith? 
+
+\thly,  Becaufe,  Ifaiah  lix.  v.  20,  21.  God  has 
+made  a  folemn  Covenant,  that  after  the  Coming  of 
+our  Redeemer,  his  Spirit  and  his  Words,  that  is,  the 
+.  whole  Doctrine  which  this  Redeemer  was  to  teach, 
+fhall  be  for  ever  maintained  by  his  Church  through 
+all  Generations.  The  Redeemer  Jhall  come  to  Zion,  &c. 
+This  is  my  Covenant  with  them,  faith  the  Lord :  My 
+Spirit  which  is  upon  thee,  and  my  words  which  I  have 
+put  in  thy  mouth,  Jhall  not  depart  out  of  thy  mouth,  nor 
+out  of  the  mouth  of  thy  feed,  nor  out  of  the  mouth  of 
+thy  feed's  Jeed,  faith  the  Lord,  from  henceforth  and  for 
+ever. 
+
+$tkly,  Becaufe  the  Church  oiChri/l  is  reprefented, 
+Ifaiah  xxxv.  v.  S.  as  a  high  way,  a  way  ofholinefs, 
+a  Way  fo  plain  and  fo  fecure,  that  even  fools  Jbould 
+not  err  therein.  How  then  could  it  ever  be  poflible 
+that  the  Church  herfelf  (hould  err  ? 
+
+6thly9  Becaufe  pernicious  Errors  in  Faith  and 
+Morals  muft  needs  be  fuch  as  to  provoke  God's 
+Indignation :  tNow  God  Almighty  has  promifed  to 
+
+his 
+
+
+12  1 he  Grounds  of 
+
+his  Church,  Ifaiah  liv.  v.  9,  10.  As  1 have  /worn  that 
+the  waters  of  Noah  JJjould  no  more  go  over  the  earthy 
+fo  have  I  fjuorn,  that  I  would  not  be  wrath  with  thee9 
+nor  rebuke  thee  :  For  the  mountains  /hall  depart,  and 
+the  hills  be  removed :  But  my  kindnefs  Jhall  not  depart 
+from  thee,  neither  Jhall  the  covenant  of  my  peace  be  re- 
+moved,  Jaith  the  Lord,  that  hath  mercy  on  thee,  So 
+that,  as  we  are  allured  that  there  (hall  not  be  a  fe- 
+cond  Flood  ;  fo  we  are  that  the  Church  of  Chrift 
+mail  never  draw  upon  herfelf  the  Wrath  of  God  by 
+teaching  Errors  contrary  to  Faith. 
+
+In  fine,  the  Church  is  called  by  St.  Paul,  i  77- 
+mothy  iii.  v.  15.  The  pillar  and  ground  of  the  Truth. 
+Therefore  (he  cannot  uphold  pernicious  Errors,  p 
+From  ail  which  it  is  manifeft,  that  the  Church  of 
+Chrijl  is  infallible  in  all  Matters  relating  to  Faith  ; 
+fo  that  (he  can  neither  add  nor  retrench  from  what 
+Chrijl  taught. 
+
+Sect.  4.    that  the  Church  of  Chrift  is  Ca- 
+tholick  or  Univcrfal. 
+
+Q^  What  do  you  underjland  by  this  ? 
+
+A.  Not  only,  that  the  Church  of  Chrijl  (hall  al- 
+ways be  known  by  the  Name  of  Catholick,  by  which 
+(he  is  call'd  in  the  Creed  ;  but  that  (he  (hall  alfo  be 
+truly  Catholick  or  Univerfal,  by  being  the  Church  of 
+all  Ages,  and  of  all  Nations. 
+
+Q.  How  do  you  prove  that  the  true  Church  of 
+Chrift  mufl  he  the  Church  of  all  Ages  ? 
+
+A.  Becaufe  the  true  Church  of  Chrift  muft  be  that 
+which  had  its  Beginning  from  Chrijl-,  and,  as  he  pro- 
+mifed,  was  to  continue  to  the  End  of  the  World. 
+See  Seel.  1,  and  3. 
+
+Q.  How  do  you  prove,  that  the  true  Church  of 
+Chrift  muft  be  the  Church  of  all  Nations. 
+
+A.  From  many  Texts  of  Scripture,  in  which  the 
+true  Church  of  Chrijl  is  always  represented  as  a  nu- 
+merous 
+
+
+Catholick  Doftrine,  &c.  13 
+
+merous  Congregation  fpread  through  the  World.  Ge- 
+nefis  xxii.  v.  1 8.  In  thy  feed  Jball  all  the  Nations  oftbe 
+earth  be  blefjcd.  Pfalm  ii.  v.  8.  AJk  of  me,  and  1 
+fhall  give  thee  the  heathen  for  thine  inheritance ;  and 
+the  uttermoft  parts  of  the  earth  for  thy  pcffeffion.  Pfal. 
+xxii.  ^.27.  All  the  ends  of  the  world  Jhall  remember 
+and  turn  unto  the  Lord,  and  all  the  kindreds  of  the  na- 
+tions Jball '  worjhip  before  thee.  Ifaiah  xlix.  v.  6.  It  is 
+a  light  thing  that  thou  Jliouldejl  be  my  Jervant  to  raije 
+
+up  the  tribes  of  Jacob /  will  aljo  give  thee  for  a 
+
+light  to  the  Gentiles,  that  thou  mafjl  be  my  Jalvation 
+unto  the  end  cf  the  earth.  Ifaiah  liv.  v.  1,  2,  3. 
+Sing,  O  barren,  thou  that  didjl  not  bear,  break  forth 
+into  finging,  and  cry  aloud  that  thou  didjl  not  travel 
+with  child ;  for  more  are  the  children  of  the  defolate, 
+than  the  children  of  the  married  wife,  faith  the  Lord. 
+Enlarge  the  place  of  thy  tent,  and  let  them  fir  etch  forth 
+the  curtains  of  thy  habitation :  Jpare  not,  lengthen 
+thy  cords  andjirengthcn  thy  flakes :  for  thou  Jhalt  break 
+forth  on  the  right  hand  and  on  the  left ;  and  thy  feed  Jball 
+inherit  the  Gentiles,  &e.  Malachi  i.  v.  n.  From 
+the  rifing  of  the  fun  even  to  the  going  down  of  the  fame 
+my  name  Jball  be  great  among  the  Gentiles.  See  Ifaiah 
+ii.  v.  2,  3.  Micah  iv.  v.  1,  2.  Daniel  \u  v.  13,  £sV. 
+
+Sect.  5.  That  the  Church  of  Chrift  mufl  be 
+Apoftolical,  by  a  Succeffwn  of  her  Paflors^ 
+and  a  lawful  Mijfion  derived  from  the  Afojlles. 
+
+Q.  How  do  you  prove  this  ? 
+
+A.  \fl,  Becaufe  only  thofe  that  can  derive  their  Li- 
+neage from  the  Apoftles  are  the  Heirs  of  the  Apoftles: 
+And  confequently  they  alone  can  claim  a  Right  to 
+the  Scriptures,  to  the  Adminiftration  of  the  Sacra- 
+ments, or  any  Share  in  the  Paftoral  Miniftry:  'Tis 
+their  proper  Inheritance,  which  they  have  received 
+from  the  Apoftles,  and  the  Apoftles  from  Chriji.  As 
+my  Father  hath  fent  me,  even  jo  I  fend  you.  John  xx. 
+v.  21.  B  2dhj 
+
+
+J4  Tht  Grounds  of 
+
+idly,  Becaufe  Chrijl  promifed  to  the  Apoitles  and 
+their  Succeffors,  that  he  would  be  with  them  alwa\  . 
+to  the  end  of  the  world.  Matt,  xxviii.  v.  20.  and  that 
+the  Holy  Chert,  the  jpirlt  of  truth,  jlmild  abidt  with 
+them  for  ever,  John  xiv.  v.   16,   17. 
+
+Sect.  6.   That  Catholicks,    and  not  Protec- 
+tants, are  the  true  Church  of  Chrift. 
+
+Q.  How  do  you  prove  that  the  Catholick  Church  in 
+Communion  with  Rome,  is  the  true  Church  of  Q\\r\i\, 
+rather  than  Proteftants  or  other  Sectaries  ? 
+
+A.  From  what  has  been  already  faid  in  the  forego- 
+ing Seelions :  For,  \ft,  The  true  Church  of  Chrift 
+can  be  no  other  than  that  which  has  always  had  a  vifi- 
+ble  Being  in  the  World  everfince  Chri/Vs  Time;  as 
+we  have  feen  Seel.  1.  She  was  founded  by  Chrijl  him- 
+felf,  with  exprefs  Promife,  that  the  gates  of  hell  Jliould 
+not  prevail againft  her,  Matt.  xvi.  v.  18.  She  is  the  king- 
+dom of  Chrijl  which  Jhall  never  be  dcjlroyed,  Dan.  ii. 
+v.  44.  Therefore  the  true  Church  of  Chrift  can  be 
+no  other  than  the  Catholick,  which  alone  has  always 
+had  a  vifible  Being  in  the  World  ever  fince  Chri/Vs 
+Time :  Not  the  Proteflant,  or  any  other  modern  Scc>, 
+which  only  came  into  the  World  fince  the  Year  1 500. 
+For  thofe  that  came  into  the  World  15CO  Years  af- 
+ter Chrijl,  came  into  the  World  15CO  Years  too 
+late  to  be  the  Religion  or  Church  of  Chrijl. 
+
+idly,  The  true  Church  of  Chrift,  in  virtue  of  the 
+Promife  both  of  the  Old  and  New  Teftament,  was  to 
+continue  pure  and  holy  in  her  Doclrine  and  Terms 
+of  Communion  in  all  Ages,  even  to  the  End  of  the 
+World,  as  we  have  feen  Seel.  3.  and  confequently 
+could  never  (land  in  need  of  a  Proteflant  Reforma- 
+tion :  Therefore  that  which  was  of  old  the  true 
+Church  of  Chrif  mull  Hill  be  fo ;  and  it  is  vain  to 
+feek  for  the  true  Church  among  any  of  the  Se&s  of 
+Pretenders  to  Reformation  j  becaufe  they  all  build  upon 
+
+
+Catholick  DocJrint,  Zee.  15 
+
+a  wrong  Foundation,  that  is,  upon  the  Suppofition  that 
+the  Church  of  Chrijl  was  for  many  Ages  gone  aftray. 
+3^/y,  The  true  Church  of  Chrijl  muft  be  Catholick, 
+or  Univerfal ;  (lie  muft  not  only  be  the  Church  of  all 
+Ages,  but  alfo  more  or  lefs  the  Church  of  all  Nations, 
+as  we  have  feen  Sect.  4,  She  muft  be  Apoftolical,  by 
+a  Succeffion  and  Million  derived  from  the  Apoftles,  as 
+we  alfo  have  feen  Seft.  5.  Now  thefe  Characters  can- 
+not agree  to  any  of  our  modern  Sects,  but  only  to 
+the  old  Religion,  which  alone  is  the  Church  of  all 
+Ages,  and  more  or  lefs  of  all  Nations  ;  and  which 
+defcends  in  an  uninterrupted  Succeflion  continued  in 
+the  fame  Communion  from  the  Apoftles  down  to 
+thefe  our  Days.  Therefore  the  old  Religion  alone  is 
+the  true  Church  of  Chriji :  Which  can  be  but  one, 
+and  in  one  Communion,  as  we  have  feen  Seel.  2. 
+
+•^^^^^^^•^^^^^.^^^^^^^ 
+CHAP.     II. 
+
+Of  Scripture  and  Tradition. 
+
+Q.  TT/'HAT  is  your  Belief  concerning  the  Scripture  ? 
+
+y"    A.  That  it  is  to  be  received  by  all  Chri- 
+Jlians  as  the  infallible  Word  of  God. 
+
+Q.  Do  you  look  upon  the  Scripture  to  be  clear  and 
+plain  in  all  Points  neceflary ;  that  is,  in  all  Juch  Points 
+wherein  our  Salvation  is  Jo  far  concern  d,  that  the 
+mifunder /landing  and  mifmterpreting  of  it  may  endanger 
+our  eternal  Welfare  ? 
+
+A.  No :  Becaufe  St.  Peter  affures  us,  2  Pet.  lift 
+v.  16.  That  in  St.  Paul's  Epiftle  there  are  fome 
+things  hard  to  be  underjlood,  which  they  that  are  unlearn- 
+ed and  U7ijlable  wreft,  as  they  do  alfo  the  other  [crip- 
+tures,  to  their  own  deftruclion. 
+
+Q.  How  then  is  this  Danger  to  be  avoided  f 
+
+A.  By  taking  the  Meaning  and  Interpretation  of 
+
+the  Scripture  from  the  fame  Hand,  from  which  we 
+
+B  2  received 
+
+
+1 6  The  Grounds  of 
+
+received  the  Book  itfelf,  that  is,  from  the  Church. 
+Q.  IVhy  may  not  every  particular  Chriftian  have 
+Liberty  to  interpret  the  Scripture  according  to  his  aim 
+private  Judgment,  without  Regard  to  the  Interpretation 
+of  the  Church? 
+
+A.   ijl,  Becaufe  no  prophecy  of  the  [cripture  is  of 
+private  interpretation,  2  Pet.  i.  v.  20.     idly,  Becaufe 
+as  Men's  Judgments  are  as  different  as  their  Faces, 
+fuch  Liberty  as  this  muft  needs  produce  as  many  Re- 
+ligions almoft  as  Men.     %dfy9  Becaufe  Chrijl  has  left 
+his  Church,  and  her  Paftors  and  Teachers,  to  be  our 
+Guides  in  all  Controverfies  relating  to  Religion,  and 
+confequently  in  the  underftanding  of  holy  Writ. 
+Eph.  iv.  v.  11,   12,  &c.  He  gave  fome  apofV.es,  and 
+fame  prophets,  and  feme  evangelijls,  and  feme  pajiors 
+and  teachers,  for  the  perfecting  of  the  faints,  for  the 
+work  of  the  miniftry,  for  the  edifying  of  the  body  of 
+Chrift,  till  we  all  come  in  the  unity  of  the  faith  and 
+of  the  knowledge  of  the  Son  of  God  unto  a  perfeel 
+man,    unto  the  meafure  of  the  ftaiure  of  the  fulnefe 
+of  Chrift.    That  we  henceforth  be  no  more  children  tif- 
+fed to  and  fro,  and  carried  about  with  every  wind  of 
+doclrine,  by  the  flight  of  men  and  cunning  craftinefs, 
+zvhereby  they  lie  in  wait  to  deceive ,  but  jpeaking  the 
+truth  in  love,  may  grow  up  in  him  in  all  things  which 
+is  the  head,  even  Chrijl.  Hence  St.  John,  in  his  firft 
+Epiflle,  Chap.  iv.  v.  6.  gives  us  this  Rule,  for  the 
+trying  of    Spirits.     He  that  kneweth  God,    heareth 
+us ,  [the  Pallors  of  the  Church  ]  he  that  is  not  of  God, 
+heareth  not  us :  by  this  we  know  the  fpirit  of  truth,  and 
+the  fpirit  of  error. 
+
+Q.  Why  does  the  Church  in  her  Vrofejfion  of  Faith, 
+oblige  her  Children  never  to  take  or  interpret  the  Scrip- 
+ture otherwije  than  according  to  the  unanimous  Co?iJeut 
+of  the  holy  Fathers  ? 
+
+A.  To  arm  them  againft  Danger  of  Novelty  and 
+Error  :  Proverbs  xxii.  v.  28.  Remove  not  the  anci- 
+ent land-mark  which  thy  fathers  have  fet. 
+
+Sect. 
+
+
+Catholick  DcSlrine,  &C.  17 
+
+Sect.    2.    Of    Jpojlolical    and    Ecclefiajlical 
+Tradition. 
+
+Q.  What  do  you  mean  by  Apoftolical  Traditions  ? 
+
+A.  All  fuch  Points  of  Faith,  or  Church  Difcipline,. 
+which  were  taught,  or  eftablifh'd  by  the  Apoftles,  and 
+have  careful!)  been  preferved  in  theChurcheveriince. 
+
+Q.  What Difference  is  there  Letween  Apoftolical 
+and  EcclefiafticaJ  Traditions? 
+
+A.  The  Difference  is  this,  that  Jpoflolical  Tra- 
+ditions are  thofe  which  had  their  Original  or  Inftitu- 
+tion  from  the  Apoftles :  Such  as  Infants  Baptifm,  the 
+Lord's  Day,  receiving  the  Sacrament  fafting,  £sV. 
+Ecclefiajlical  Traditions  are  fuch  as  had  their  Inftitu-  ' 
+tion  from  the  Church,  as  Holidays  and  Fails  ordain'd 
+by  the  Church. 
+
+Qi  How  are  we  to  know  what Traditions  are  truly 
+Apoftolical,  and  what  not  ? 
+
+A.  In  the  fame  Manner,  and  by  the  fame  Autho- 
+rity, by  which  we  know  what  Scriptures  are  Apoftoh- 
+cal,  and  what  not :  That  is,  by  the  Authority  of  the  A- 
+poftolicalChurch  guided  by  the  unerring  Spirit  ofGod , 
+
+Q.  But  ivhy  Jhould  not  the  Scripture  alone  be  the 
+Rule  of  our  Faith,  without  having  Recourfe  to  Apofto-- 
+Ucal  Tradition? 
+
+A.  1.  Becaufe,  without  the  Help  of  Apoftolical 
+Tradition,  we  cannot  fo  much  as  tell  what  is  Scrip- 
+ture, and  what  is  not.  2.  Becaufe  Infants  Baptifm 
+and  feveral  other  necefTary  Articles  are  either  not  at 
+all  contain'd  in  Scripture,  or  at  leaft  are  not  plain  in 
+the  Scripture,  without  the  Help  of  Tradition. 
+
+Q.  What  Scripture  can  you  bring  in  Favour  of  Tra- 
+dition ? 
+
+A.  Therefore  brethren  /land  faft^  and  hold  the  tra- 
+ditions^ ivhich  ye  have  been  taught ,  whether  by  word 
+or  our  epi/ile,  2  ThefT.  ii.  v.   15.   AJk  thy  father, 
+and  he  will  JheurJhee,  thy  elders,  and  they  will  tell: 
+B  3 
+
+
+*8  The  Grounds  of 
+
+thee,  Deut.  xxxii.  v.  7.  See  Pfal.  xix.  v.  5,  6,  y. 
+J  Cor.  xi.  v.  2.  2  Thcff.  iii.  v.  6.  2  Tim.  i. 
+v.  13.  C.  ii.  »,  2.     C.  iii.  v.  14. 
+
+Sect.   3.   Of  the  Ordinance  and  Confii  tut  ions 
+of  the  Church. 
+
+Q.  Why  do  you  make  ProfeJJien  of  admitting  and 
+embracing  all  the  Ordinances  and  Conjlitutions  of  the 
+Church  r 
+
+A.  Becaufe  Chrifl  has  fo  commanded.  He  that 
+hcareth  you,  heareth  me,  and  he  that  dejpijeth  you,  de- 
+fpifeth  me,  Luke  x.  v.  j  6.  As  my  father  hath  Jent 
+me,  even  fo  I  /end  you,  John  xx.  v.  21.  Hence  St. 
+Paul,  Heb.  xiii.  v.  17.  tells  us,  Obey  them  that  hav* 
+the  rule  over  you,  and  fubmit  your/elves, 
+
+Q.  Why  does  the  Church  command  fo  many  Holidays 
+to  be  kept  ?  Is  it  not  enough  to  keep  the  Sunday  holy  ? 
+
+A.  God  in  the  old  Law  did  not  think  it  enough  to 
+appoint  the  weekly  Sabbath,  which  was  the  Satur- 
+day :  But  alfo  ordain'd  feveral  other  Feftivals,  as  that 
+of  the  Paffover,  in  Memory  of  the  Delivery  of  his 
+People  from  the  Egyptian  Bondage,  that  of  the  Weeks 
+or  Pentecojl,  that  of  Tabernacles,  ts'c.  and  the  Church 
+has  done  the  fame  in  the  new  Law,  to  celebrate  the 
+Memory  of  the  chief  Myfteries  of  our  Redemption, 
+and  to  blefs  God  in  his  Saints.  And  in  thisProteJlants 
+fecm  to  agree  with  us,  by  appointing  almoft  all  the 
+fame  Holidays  in  their  Com:non-Prayer-Book. 
+
+Q.  IsitnotfaidintheLaiv,  Exod.  xx.  v.  9.  Six 
+days  (halt  thou  labour  and  do  all  thy  work,  &c.  Why 
+then  Jhould  the  Church  derogate  from  this  Part  of  the 
+Commandment  ? 
+
+A.  This  was  to  be  underftood  in  cafe  no  Holiday 
+came  in  the  Week ;  otherwife  the  Law  would  con- 
+tradict itfelf,  when  in  the  23d  Chap,  of  Leviticus  it 
+appoints  fo  many  other  Holidays  beikles  the  Sabbath, 
+
+with 
+
+
+Catholick   Doclrine,  &c.  19 
+
+with  Command  to  abftain  from  all  fervile  Work  on 
+them. 
+
+Q^  As  to  faffing  Days,  do  you  look  upon  it  Jlnful  t& 
+eat  Meat  on  thoje  Days  without  Necejjity  ? 
+
+A.  Yes :  Becaufe  it  is  a  Sin  to  difobey  the  Church : 
+If  he  neglecl  to  hear  the  church,  let  him  be  to  thee  as  a 
+heathen  and  a  publican.  Matt,  xviii.  v.  17. 
+
+Q.  Does  not  Chrift  fay,  Matt.  xv.  v.  u.  That 
+which  goeth  into  the  Mouth  doth  not  defile  a  Man  ? 
+
+A.  True:  'Tis  not  any  Uncleannefs  in  the  Meat, 
+as  many  ancient  Hereticks  imagin'd,  or  any  Dirt  or 
+Duft  which  may  ftick  to  it  by  eating  it  without  firft 
+warning  the  Hands,  (of  which  Cafe  our  Lord  fpeaks 
+in  the  Text  here  quoted)  which  can  defile  the  Soul: 
+For  every  Creature  of  God  is  good,  and  whatfoever 
+corporal  Filth  enters  in  at  the  Mouth  is  calt  forth  into 
+the  Draught:  But  that  which  defiles  the  Soul,  when 
+a  Perfon  eats  Meat  on  a  fading  Day,  is  the  Difobe- 
+dience  of  the  Heart,  in  tranfgrefling  the  Precept  of 
+the  Church  of  God.  In  like  Manner,  when  Adam 
+eat  of  the  forbidden  Fruit,  it  was  not  the  Apple 
+which  entered  in  by  the  Mouth,  but  the  Difobe- 
+dience  to  the  Law  of  God  which  defiled  him. 
+
+
+CHAP.    III. 
+
+Of  the  Sacraments. 
+
+Q.  JTfH  AT  do  you  mean  by  a  Sacrament  ? 
+
+.  "  A.  An  Inftitution  of  Chrift,  confifting  In 
+fome  outward  Sign  or  Ceremony,  by  which  Grace 
+is  given  to  the  Soul  of  the  worthy  Receiver. 
+
+Q^  How  many  fuch  Sacraments  do  you  find  in  Scrip* 
+ture  f 
+
+A.  Thefe  Seven ;  Baptifm,  Confirmation,  Eucharift, 
+(which  Proteftants  call  the  Lord's  Supper)  Penance, 
+Extreme  Vnclion  (or  the  Anointing  of  the  Sick)  Holy 
+Orders^  and  Matrimony.  Q;  What 
+
+
+20  7 be  Grounds  of 
+
+Q  What  Scripture  have  you  for  Baptifm? 
+
+A.  John  iii.  v,  5.  Except  a  jnan  be  born  of  water 
+and  of  the  fpirit,  he  cannot  enter  the  Kingdom  cf  God. 
+Matt,  xxviii.  v.  19.  Go  teach  all  nations,  baptizing  them 
+in  the  name  of  the  Father,  and  of  the  Son,  and  of  the 
+Holy  Ghoft. 
+
+Q.  How  do  you  prove  that  this  Commifficu  given  to 
+the  Apoflles  of  baptizing  all  IS  at  ions,  is  to  be  underfeed 
+cf  Baptifm  adminijler'd  in  IVater  ? 
+
+A.  From  the  Belief  and  Practice  of  the  Church  of 
+Chrifl  in  all  Ages,  and  of  the  Apoftles  themfelves ; 
+who  adminifter'd  Baptifm  in  Water  :  Acts  viii.  v. 
+36,   38.  .See  here  is  water,  faid  the  Eunoch  to  St. 
+
+Philip,  what  does  hinder  me  to  be  baptized  f And 
+
+they  went  down  both  into  the  water,  both  Philip  and 
+the  Eunech;  and  he  baptized  him.  Acts  x.  v.  47,  48. 
+Can  any  man  forbide  water,  faid  St.  Peter,  that  thefe 
+fiould  not  be  baptized,  which  have  received  the  Holy  Ghofi 
+as  well  as  we  ?  And  he  commanded  them  to  be  baptized 
+in  the  name  cf  the  Lord. 
+
+Q.  What  do  ycu  mean  by  Confirmation  ? 
+
+A.  Confirmation  is  a  Sacrament,  wherein,  by  the 
+Invocation  of  the  Holy  Ghoft,  and  Impofitionof  the 
+Bifhop's  Hands  with  the  UncYion  of  Holy  Chrifm, 
+a  Perfon  receives  the  Grace  of  the  H.  Ghoft,  and  a 
+Strength  in  order  to  the  Profeilion  of  his  Faith. 
+
+Q^  What  Scripture  have  you  for  Confirmation  ? 
+
+A,  Acls  viii.  15,  17.  Where  Peter  and  John  con- 
+firm'd  the  Samaritans.  They  pray' d  for  them  that  they 
+might  receive  the  Holy  Ghoft.— Then  laid  thy  their  hands 
+en  them,  and  they  received  the  Holy  Ghc/i. 
+
+Q.  What  Scripture  have  ycu  for  the  Eucharift,  or 
+Supper  of  the  Lord. 
+
+A.  We  have  the  Hiftory  of  its  Inftitution  fet 
+down  at  large,  Mat.  xxvi.  Mar.  xiv.  Lukexxu.  1  Cor. 
+xi.  And  that  this  Sacrament  was  to  be  continued  in 
+the  Church  till  the  Lord  comes,  that  is,  till  the  Day  of 
+Judgment,  we  learn  from  St,  Paul,  1  Cor.  xi.  v.  26. 
+
+Q.  What 
+
+
+Catholick  Doftrine,  Sec.  21 
+
+Q.  JVhat  do  you  mean  by  the  Sacrament  of  Penance  ? 
+
+A.  The  Confeffion  of  Sins  with  a  fincere  Repent- 
+ance, and  the  Pneft's  Abiblution. 
+
+Q.  JVhat  Scripture  have  you  to  prove  that  the  Bi- 
+Jhops  and  Priefts  of  the  Church  have  Power  to  abfolve 
+the  Sinner  that  confief/es  his  Sins  with  a  fine  ere'  Re- 
+pentance ? 
+
+A.  John  xx.  v.  22,  23.  Receive  ye  the  H.  Ghoft : 
+IVhofefoever  fins  ye  remit,  they  are  remitted  unto  them: 
+And  whofejoever  fins  ye  retain,  they  are  retained.  Matt. 
+xviii.  v.  18.  Verily  I  Jay  unto  you,  IVhatfoever  ye  /hall 
+bind  on  earth  Jhall  be  bound  in  heaven :  And  whatfoever 
+ye  Jhall  loofe  on  earth /hall  be  loofed  in  heaven.  Which 
+Texts  Proteflants  feem  to  underftand  in  the  fame 
+Manner  as  we,  fince,  in  theirCorhmon-Prayer-Book, 
+in  the  Order  for  the  Vifitation  of  the  Sick,  we  find  this 
+Rubrick  :  Here  Jhall  thefick  Perfon  be  moved  to  make 
+a  fpecial  Confejfion  of  his  Sins,  if  he  feels  his  Confidence 
+troubled  with  any  weighty  Matter.  After  which  Con- 
+fejfion the  Prieji  Jhall  abfolve  him  (if  he  humbly  and 
+heartily  defire  it)  after  this  Sort  : 
+
+Our  Lord  Jefius  Chrijl^  who  hath  left  Power  to 
+hi  s  Church  to  abfolve  all  Sinners  who  truly  repent  and 
+believe  in  him,  of  his  great  Mercy  forgive  thee  thine 
+Offences :  And  by  this  Authority  committed  to  me,  I 
+abfolvethee  from  all  thy  Sins,  In  theName  of  theFa- 
+ther,  and  of  the  Son,  and  of  the  H.  Ghoft.  Amen. 
+
+Q.  How  do  you  prove  from  the  Texts  above  quoted  of 
+John  xx.  v.  22,  23.  and  Matt,  xviii.  v.  18.  The  tfe- 
+ctjfity  of  the  Faithjul  confe/fing  their  Sins  to  the  Paflors 
+of  the  Church,  in  order  to  obtain  the  Abjolution  and 
+Ranijfion  of  them? 
+
+A.  Becaufe  in  the  Texts  above  quoted  Chrijl  has 
+made  the  Paftors  of  his  Church  his  Judges  in  the 
+Court  of  Confcience,  with  Commiflionand  Authority 
+to  bind  or  to  loo/e,  to  forgive  or  to  retain  Sins,  accord- 
+ing to  the  Merits  of  the  Caufe,  and  the  Difpofition 
+of  the  Penitents.  Now  as  no  Judge  can  pafs  Sentence 
+
+with- 
+
+
+22  The  Grounds  of 
+
+without  having  a  full  Knowledge  of  the  Caufe;  which 
+cannot  be  had  in  this  Kind  of  Caufes,  which  regard 
+Men's  Confciences,  but  by  their  own  Confeflion;  it 
+clearly  follows,  that  he  who  has  made  the  Paftors  of 
+his  Church,  the  Judges  of  Men's  Confciences,  has 
+alfo  laid  an  Obligation  upon  the  Faithful  to  lay  open 
+the  State  of  their  Confciences  to  them,  if  they  hope 
+to  have  their  Sins  remitted.  Nor  would  our  Lord 
+have  given  to  h  s  Church  the  Power  of retaining  Sins, 
+much  lefs  the  keys  of  the  kingdom  of heaven ,  Matt, 
+xvi.  v.  19.  if  fuch  Sins  as  exclude  Men  from  the 
+Kingdom  of  Heaven  might  be  remitted  indepen- 
+dently of  the  Keys  of  theChurch. 
+
+Qi  Have  you  any  other  Texts  of  Scripture,  which 
+favour  the  Catholick  Doftrine  and  Pro  dice  of  Con- 
+fejfion  f 
+
+A.  Yes,  We  find  in  the  old  Law,  which  was  a 
+Figure  of  the  Law  of  Chrift,  that  fuch  as  were  in- 
+fected with  the  Leprofy,  which  was  a  Figure  of 
+Sin,  were  obliged  to  (hew  themfelves  to  the  Priefts, 
+and  fubjecl:  themfelves  to  their  Judgment.  See  Lev. 
+xiii.  and  xiv.  and  Matt.  viii.  v.  4.  Which,  according 
+to  the  holy  Fathers,  was  an  Emblem  of  the  Confef- 
+fion  of  Sins  in  the  Sacrament  of  Penance.  And  in 
+the  fame  Law  a  fpecial  Confeflion  of  Sins  was  ex- 
+prefsly  prefcribed.  Numb.  v.  v.  6,  7.  When  a  man 
+cr  Woman  Jhall  commit  any  fin  that  men  commit,  to 
+do  a  trefpafs  againfl  the  Lord,  and  that  perfon  he 
+guilty,  then  they  Jhall  confefs  their  fin  which  they  have 
+done.  The  fame  is  prefcribed  in  the  New  Tefta- 
+ment,  James  v.  v.  16.  Confefs  your  faults  one  to 
+another  -,  that  is,  to  the  Priefts  or  Elders  of  the 
+Church,  whom  the  Apoflle  had  order'd  to  be  call'd 
+for,  v.  14.  And  this  was  evidently  the  Practice 
+of  the  firft  Christians.  Afts  xix.  v.  18.  Many  that  be- 
+lieved, came  and  confeff'ed,  and'Jhew'd  their  Deeds. 
+
+Q.  What  do  you  mean  by  Extreme  Unclion  ? 
+
+A.  You 
+
+
+Catholic k  Doftrine,  &:c.  23 
+
+A.  You  have  both  the  full  Defcription  nnd  Proof 
+of  it.  "James  v.  v.  14,  15.  Is  any  fuk  amo-.g  you,  let 
+him  call  for  the  elders  [the  pr  lefts)  cf  the  church  Und  let 
+them  pray  over  him,  anointing  him  ivith  oil  :n  the  na?ne 
+of  the  Lord:  And  the  prayer  of  faith  flmll  javc  thi  fuk, 
+and  the  Lord  /hall  raife  him  up  ;  and  if  he  have  com- 
+mittedfins,  they  Jhall  be  forgiven  him. 
+
+Qj  What  is  Holy  Order  ? 
+
+A.  A  Sacrament  inftituted  by  Chrift,  by  which  Bi- 
+fliops,  Priefts,  £sV.  are  confecrated  to  their  refpecYive 
+Functions,  and  receiveGrace  to  difcharge  them  well. 
+
+Q^  When  did  Chrift  injlitute  the  Sacratnent  of 
+Holy  Order  ? 
+
+A.  At  his  laft  Supper,  when  he  made  his  Apoftles 
+Priefts,  by  givi  ng  them  the  Power  of  confecrating  the 
+Bread  and  Wine  into  his  Body  and  Blood,  LukexxW. 
+v.  19.  Do  this  in  remembrance  cf  me.  To  which  he 
+added,  after  his  RefurrecYion,  the  Power  of  forgiving 
+the  Sins  of  the  Penitent,  "John  xx.  v.  22,  23. 
+
+Q.  What  Scripture  Proof  have  you  that  Holy  Orders 
+give  Grace  to  thofe  that  receive  them  worthily  f 
+
+A.  The  Words  of  St.  Paul  to  Timothy,  whom 
+he  had  ordained  Pried  by  Impofition  of  Hands,  2 
+Tim.  i.  v.  6.  Stir  up  the  gift  of  God,  which  is  in 
+thee  by  the  putting  on  of  my  hands;  and  1  Tim.  iv.  v. 
+14.  Neglecl  not  the  gift  that  is  in  thee,  which  was 
+given  thee  by  prophecy,  by  the  laying  on  of  the  bands  of  the 
+pi  ejbvtery. 
+
+Q^  JVlien  was  Matrimony  inftituted  ? 
+
+A.  It  was  firft  mftituted  by  God  Almighty  in  Pa- 
+rsclile  between  our  firft  Parents;  and  this  Institution 
+w  is  confirmed  by  Chrift  in  the  new  Law.  Matt.  xix. 
+v.  4,  $,  6.  where  he  concludes.  What  God  hath  join- 
+ed  together  let  no  man  put  afunder. 
+
+Q.  How  do  you  prove  that  Matrimony  is  a  Sacra- 
+ment f 
+
+A.  Becaufe  it  is  a  Conjunction  made  and  fanctified 
+by  God  himfelf,  and  not  to  be  dnTolv'd  by  any 
+
+Power 
+
+
+24  ^he  Grounds  of 
+
+Power  of  Man ;  as  being  a  facred  Sign,  or  myfteTious 
+Reprefentation  of  the  indifibluble  Union  of  Chrift 
+and  his  Church.  Ephef.  v.  ^.31,  32.  For  thistaufe 
+Jhal  a  man  leave  his  father  and  mother ;  andfhall  be  join- 
+ed to  his  wife,  and  they  two  fi all  be  one  flejh.  This  is  a 
+great  my  fiery  [a  Sacrament}  but  I  jpeak  concerning 
+Chrift  and  the  church,   (in  Chrift  and  in  the  church.) 
+
+Q.  Why  does  the  church  not  allow  of  the  Marriage 
+of  the  Clergy  ? 
+
+A.  Becaufe  upon  their  entering  into  Holy  Orders, 
+they  make  a  Vow,  or  folemn  Promife,  to  God  and  the 
+Church,  to  live  continently;  now  the  Breach  of  fuch 
+a  Vow  as  this  would  fee  a  great  Sin ;  witnefs  St.  Paul, 
+1  Tim.  v.  v.  11,  22.  where  fpeaking  of  Widows 
+that  are  for  marrying,  after  having  made  fuch  a  Vow 
+as  this,  he  fays,  they  have  damnation  becaufe  they  have 
+caft  off  their  fir  ft  faith,  that  is,  their  folemn  Engage- 
+ment made  with  God. 
+
+Q.  But  why  does  the  Church  receive  none  to  Holy 
+Orders,  but  thoje  that  make  this  Vouo  ? 
+
+A.  Becaufe  fhe  does  not  think  it  proper,  that  they, 
+who  by  their  Office  and  Functions  ought  to  be  wholly 
+devoted  to  the  Service  of  God,  and  the  Care  of  Souls, 
+lhould  be  diverted  from  thefe  Duties  by  the  Diftra&i- 
+ons  of  a  married  Life,  1  Cor.  viii.  v.  32,  33.  He  that 
+is  unmarried  careth  for  the  things  that  belong  to  the 
+Lord,  how  he  may  pleafe  the  Lord.  But  he  that  is  mar- 
+ried, careth  for  the  things  that  are  of  the  world,  how  he 
+may  pleaje  his  wife. 
+
+Q^  Why  does  the  Church  make  ufe  offo  many  Cere- 
+monies in  admihi/lefing  the  Sacraments  ? 
+
+A.  To  m  1  up  Devotion  in  the  People,  and  Re- 
+verence to  the  facred  Myftenes ;  to  inftrucl  the 
+Faithful  concerning  the  Effe&s  and  Graces  given  by 
+the  Sacraments  ;  and  to  perform  Things  relating  to 
+God's  Honour  and  Salvation  of  Souls  with  a  becom- 
+ing Decency. 
+
+Q^  Have 
+
+
+C  A  T  H  o  lick  Doctrine,  &c. 
+
+Q.  Have  you  any  Warrant  from  Scripture  for  the 
+Ufe  ofjucb  Ceremonies  ? 
+
+A.  Yes  :  We  h:ive  the  Example  of  Chrijl,  who 
+frequently  ufed  the  like  Ceremonies.  For  inftance, 
+in  curing  the  man  that  was  deaf  and  dumb,  Mark 
+vii.  v,  33,  34.  h\  curing  him  that  was  born 
+blind,  John  ix.  v.  6,  7.  In  breathing  upon  his 
+Apoilles  when  he  gave  them  the  Holy  Gh oft,  John 
+
+XX.    V.    22,    &C. 
+
+
+#©@€>€>$#&###€>i 
+
+
+CHAP.     IV. 
+
+Of  the  Real  Prefence  and  Tranfubftantiation.  ' 
+
+Q^TT/'H  AT  is  the  Doelrine  of  the  Catholick 
+*  *       Church  in  relation  to  this  Article  f 
+
+A.  We  believe  2nd  profefs,  That  in  the  me  ft  holy 
+Sacrament  of  the  Euchariji^  there  is  truly,  really  and 
+fubflantially  the  Body  and  Blood,  together  with  the  Soul 
+and  Divinit)  of. pur  Lord  Jeius  thrift.  And  that  there 
+is  a  Converfton  (or  Change)  of  the  whole  K'ubflanee  of 
+the  Bread  into  his  Body,  and  of  the  whole  Sub  fiance  of 
+the  Wine  into  his  Blood:  Which  Ccnverjicn  (or  Change) 
+the  Catholick  Church  calls  Tranjubjiantiatjsn, 
+
+Q.  What  Proofs  have  you  for  this  ? 
+
+A.  if,  Mstt,  xxvi,  v.  26.  As  they  were  eating, 
+Jefus  took  bread  and  blefjed  it,  and  break  it,  and  gave  it 
+to  the  difciples,  and  /aid,  Take,  eat;  Thjs  is  my 
+body.  And  he  took  the  cup.  and  gave  thanks,  and 
+gave  it  to  them,   laying,    Drink  ye  ail  of  it.     For. 
+
+THIS  IS  MY  BLOOD  OF  THE  NEW  TESTAMENT 
+WHICH  IS  SHED  FOR  MANY  FOR  THE  REMIS- 
+SION OF  sins.  Mark  xiv.  v.  22,  24.  Take,  eat  j 
+This  is  my  body— -1  his  is  my  blood  of  the  new  tcjlament 
+which  is  jhed  for  many.  Luke  xxii.  v.  19  This  is  my 
+which  isgivc  n  for  you :  this  do  in  n  e  of  me, 
+
+C  ■         --77- 
+
+
+The  Grounds  of 
+
+— Thii  cup  is  the  neiv  teflament  in  my  blood  which  is 
+t  for  ycu.  i  Cor.  xi.  v,  24,  25.  Take,  eat ; 
+Tbis'is  my  blood  which  is  broken  for  you— -This  cup  is 
+the  netv  teflament  in  my  blood.  Which  Words  of 
+Chrijl,  repeated  in  fo  many  Places,  cannot  be  verified, 
+without  offering  Violence  to  the  Text,  any  other 
+Way  than  by  a  real  Change  of  the  Bread  and  Wine 
+into  his  Body  and  Blood. 
+
+idly,  1  Cor.  x.  v  j  6  TJ?e  cup  of  bleffmg  which 
+zve  blefs,  is  it  not  the  communion  of  the  blood  of  Chrifl  ? 
+7 he  bread  which  we  break,  is  it  not  the  communion  of 
+ihe  bodv  of  Chrifl?  Which  Interrogation  of  the  A- 
+poftle  L  certainly  equivalent  to  an  Affirmation  ;  and 
+evidently  declares,  that  in  the  bleffed  Sacrament  wc 
+really  receive  the  Body  and  Blood  of  Chri/l. 
+
+ylly,  1  Cor.  xi.  v.  27,  29.  JVhofoever  fiall  eat 
+this  bread  or  drink  the  cup  of  the  Lord  un worthily , 
+flsall  be  GUILTY  OF  the  body  and  blood  of 
+the  Lord— He  that  eateth  and  drinketl  unworthily , 
+eateth  and  drinketh  damnation  to  hivfelf,  not  dis- 
+cerning   THE    BODY    OF  OUR  LoRD.      Now  hOW 
+
+mould  a  Perfon  be  guilty  of  the  Body  and  Blood  of  the 
+L:rd,  by  receiving  unworthily,  if  what  he  received 
+were  only  Bread  and  Wine,  and  not  the  Body  and 
+Blood  of  our  Lord?  Or  where  mould  be  the  Crime  of 
+not  decerning  the  Body  of  our  Lord,  if  the  Body  of  our 
+Lord  were  not  there  ? 
+
+tfhly,  John  vi.  v.  51,  &c.  The  bread  that  I  will 
+give  is  my  flejh,  which  I  will  give  for  the  life  of  the 
+world.  The  Jews  therefore  prove  amongji  themf elves, 
+Joying,  How  can  this  Man  give  us  his  fieft)  to  eat  ? 
+Then  J  ejus  faid  unto  them,  Verily,  verily,  I  fay  unto 
+you,  except  ye  eat  the  flefi  of  the  Son  of  man,  and 
+drink  his  blood,  ye  have  no  life  in  you.  Whofo  eateth 
+my  flejh,  and  drinketh  my  blood,  hath  eternal  life,  and 
+1  will  raife  him  up  at  the  lafl  Day.     For  my  flesh 
+
+IS     MEAT    INDEED,     AND     MY    BLOOD     IS    DRINK 
+
+jndeed.     He  that  eateth  my  fiejb%  and  drinketh  my 
+
+blood, 
+
+
+Catholick   Doftrine,  &c.  27 
+
+./,  dwells th  in  we,  end  I  in  him.  As  the  living  Fa- 
+tter hath Jent  me,  and  I  live  by  the  Father:  fo  he  that 
+eatcth  me\  even  he  Jhall  live  by  me.  This  is  that  bread 
+ivbich  came  fawn  from  heaven,  not  as  your  fathers  did 
+c  at  manna  and  are  dead :  he  that  eateih  of  this  bread 
+Jhall  live  for  ever. 
+
+Hence  the  Proteflants3  in  their  Catechifm  in  the 
+Common -Prayer-Book,  are  forced  to  acknowledge 
+that  the  Body  and  Blood  of  Chr'ift.  are  verily  and  indeed 
+taken  and  received  by  the  'Faithful  in  the  Lord's  Supper. 
+Now  how  that  can  be  verily  and  indeed  taken  and  re- 
+ceived which  is  not  verily  and  indeed  there,  is  a  greater 
+Myttery  than  Traniubitantiation. 
+
+The  literal  Senfe  is  hard  to  Flefi  and  Blood  : 
+But  Nonfenfe  never  can  be  under  flood. 
+
+Dryden  Hind,  and  Panth. 
+
+Q.  Are  ive  not  commanaed,  Luke  xxii.  v.  19.  to 
+receive  the  Sacrament  in  remembrance  of  Chrifl  t 
+
+A.  Yes,  we  are :  And  St.  Paul,  1  Cor.  xi.  v. 
+26.  lets  us  know  what  it  is  that  is  to  be  the  Object 
+of  our  Remembrance  when  we  receive,  when  he  tells 
+us,  Ye  do  Jhew  (or  /hew  forth)  the  Lord's  Death  till 
+he  comes.  But  this  Remembrance  is  no  ways  oppofite 
+to  the  real  Prefence  of  Chrifi's  Body  and  Blood  : 
+On  the  contrary,  what  better  Remembrance  can  there 
+be  of  Cbri/l's  Death  and  Paflion,  than  to  receive  un- 
+der the  facramental  Veils  the  fame  Body  and  Blood 
+in  which  he  fuffered  for  us  ? 
+
+Q.  Why  then  do  you  blame  Proteftants  for  taking 
+this  Sacrament  in  Remembrance  ef  Chrift  ? 
+
+A.  We  don't  blame  them  for  taking  it  in  Remem- 
+brance of  him :  But  we  blame  them  for  taking  it  as 
+a  bare  Remembrance,  fo  as  to  exclude  the  Reality  of 
+his  Body  and  Blood.  That  is,  we  blame  them  for 
+taking  the  Remembrance  and  leaving  out  the  Sub- 
+ftance;  whereas  the  Words  of  Chriji  require  that 
+they  mould  acknowledge  both. 
+
+C  2  Q.  But 
+
+
+2  8  tfbe  Grounds  of 
+
+Q.  But  how  is  it  pojfible  that  the  Sacrament  Jloould 
+contain  the  real  Body  and  Blood  */' Chrift. 
+
+A.  Becaufe  nothing  is  impoflible  to  the  Almighty ; 
+and  it  is  the  higheft  Ramneis,  not  to  fay  Blafphemy, 
+for  poor  Worms  of  the  Earth  to  difpute  the  Power 
+of  God. 
+
+CHAP     V. 
+
+Of  Communion  in  one  Kind, 
+
+Q.   JJ/'H  A  T  is  the  Doclrine  of  the  Church  as  to 
+
+"  ™       this  Point? 
+
+A.  We  profefs,  that  under  either  Kind alone. Chrift 
+is  received  whole  and  entire \  and  a  true  Sacrament. 
+
+Q.   What  Proof  have  you  for  this  ? 
+
+A.  Becaufe,  as  we  have  feen  in  the  foregoing 
+Chapter,  the  Bread  by  Confecration  is  truly  and 
+really  changed  into  the  Body  oi  Chrift  y  and  the  Wine 
+into  his  Blood  :  Now  both  Faith  and  Reafon  tell 
+us,  that  the  living  Body  of  the  Son  of  God  cannot 
+be  without  his  Blood,  nor  his  Blood  without  his 
+Body  :  Nor  his  Body  and  Blood  without  his  Soul 
+and  Divinity.  'Tis  true,  he  (bed  his  Blood  for  us 
+in  his  Paflion  ;  and  his  Soul  at  his  Death  was  part- 
+ed from  his  Body  :  But  now  he  is  rifen  from  the 
+Dead  immortal  and  impaflible,  and  can  (bed  his  Blood 
+no  more,  nor  die  any  more.  Chr'jt  being  raw  dfrom 
+,  fays  the  Apoftle,  Rom.  vi.  v.  9.  dieth 
+1  ;  death  hath  no  more  dominion  over  him.  There- 
+fore whofoevcr  receives  the  Body  of  Chrift*  receives 
+'ft  himfelf  whole  and  entire ,  there  is  no  receiving 
+him  by  Parts. 
+
+Q^  But  does  not  Chrift  fay,  John  vi.  v.  53.  Ex- 
+cept ye  eat  the  flefn  of  the  Son  of  man,  and  drink: 
+bis  blood,  ye  have  no  life  in  you  ? 
+
+A.  True. 
+
+
+Catholick  Dotirine,  Sec.  29 
+
+A.  True.  But  according  to  the  Catholick  Doc- 
+trine we  do  this,  tho'  we  receive  under  one  Kind 
+alone,  becaufe  under  either  Kind  we  receive  bo'h 
+the  Body  and  Blood  otChri/l ;  Whereas  our  Adver- 
+saries that  make  this  Objection  receive  neither  one 
+nor  the  other,  but  only  a  little  Bread  and  Wine, 
+ides,  this  Objection  does  not  found  well  in  Pro- 
+Ufiant  Mouths,  becaufe  they  fay  thofe  Words  of 
+Cbrift  were  not  fpoken  of  the  Sacrament,  but  only 
+of  Faith. 
+
+Q^  Are  not  ^//Chriftians  commanded  to  drink  of  the 
+Cup,  Mat.  xxvi.  v,  27.  Drink  ye  all  of  it. 
+
+A.  No  :  that  Command  was  only  addrefs'd  to 
+the  twelve  Apoftles,  who  wTere  the  all  that  were  then 
+prefent,  and  they  all  drank  of  it,  Markxiv.  v.  23. 
+
+Q^  How  do  you  prove,  that  theje  Words  are  not  to  be 
+underjlccd  as  a  Command  di reeled  to  all  Christians  ? 
+
+A.  Becaufe  the  Church  of  Chrift%  which  is  the 
+beft  Interpreter  of  his  Word,  never  underftood  them 
+fo ;  and  therefore  from  the  very  Beginning,  on  many 
+Occafions,  (he  gave  the  Holy  Communion  in  one 
+Kind,  for  inftance,  to  Children,  to  the  Sick,  to  the 
+Faithful  in  Time  of  Perfecution,  to  be  carried  Home, 
+with  them,  &c.  as  appears  from  the  moft  certain 
+Monuments  of  Antiquity. 
+
+Q.  But  are  not  the  Faithful  thus  deprived  of  a  great 
+Part  of  the  Grace  of  this  Sacrament. 
+
+A.  No;  becaufe  under  one  Kind  they  receive  the 
+fame  as  they  would  do  under  both  v  infomuch  as 
+they  receive  Chrifi  himfelf  whole  and -entire,  the 
+Author  and  Fountain  of  all  Graces, 
+
+Q^  Why  then  Jhould  the  Prieji  in  the  Mafs  re- 
+ceive in  both  Kinds  any  more  than  the  re/i  of  the 
+Faithful? 
+
+A.  Becaufe  the  Mafs  being  a  Sacrifice,  in  which, 
+
+by  the  Inftitution  of  our  Lord,  the  fhedding  of  his 
+
+Blood  and  his  Death  was  to  be  in  a  lively  Manner 
+
+C  3  reprefented^ 
+
+
+3°  The  Grounds  of 
+
+reprefented  ;  it  is  requiiite  that  the  Prieft,  who  as 
+the  A4inifter  of  Cbriji  offers  this  Sacrifice,  mould, 
+for  the  more  lively  reprefenting  of  the  Separation  of 
+Cbrift's  Blood  from  his  Body,  confecrate  and  receive 
+in  both  Kinds,  as  often  as  he  fays  Mafs.  Whereas 
+at  other  Times,  neither  Pried,  nor  Bifhop,  nor  Pope 
+himfelf,  even  upon  their  Deathbed,  receives  any 
+otherwife  than  the  reft  of  the  Faithful,  viz.  in  one 
+Kind  only. 
+
+Q.  Have  you  any  Texts  of  Scripture  that  favour 
+Communion  in  one  Kind? 
+
+A.  Yes.  ijl,  All  fuch  Texts  as  promife  ever- 
+lafting  Life  to  them  that  receive,  tho'  but  in  one 
+Kind;  as  John  vi.  v.  51.  The  bread  that  J  wilt 
+give  is  my  flejh,  which  1  will  give  for  the  life  of  the 
+world.  V.  57.  He  that  eat eth  me,  even  he /ball  live 
+by  me.  V.  58.  He  that  eateih  of  this  bread,  ./hall 
+live  for  ever. 
+
+idly,  All  fuch  Texts  as  make  mention  of  the 
+Faithful  receiving  the  Holy  Communion,  under  the 
+Name  of  Breaking  cf  Bread,  without  any  mention 
+of  the  Cup;  as,  Ads  ii.  v.  24.  They  continued 
+Jledfaftly  in  the  apo files  dofirine  and  feltowjhip,  and 
+in  breaking  of  bread  and  in  pfayers.  V.  46.  Conti- 
+nuing daily  with  one  accord  in  the  temple,  and  breaking 
+bread  from  houje  to  houfe.  Acts  xx.  v.  7.  Upon  the 
+fi'fl  lay  of  the  iveek,  when  the  di'ciples  came  together  to 
+brink  bread.  Luke  xxiv.  v.  3c,  31.  He  took  bread 
+and  bleffed  it,  and  brake*  and  gave  to  them,  aid  their 
+eyei  were  opened,  and  they  knew  him,  and  he  vanified 
+out  of  their  fight.  1  Cor.  xi.  ^.17.  We  being  many, 
+arc  one  bread,  and  one  body,  for  we  are  all  partakers 
+cf  that  one  bread. 
+
+^dly,  1  Cor.  xi.  v  27.  Where  the  Apoftle  de- 
+clares, that  whofoever  receives  under  either  Kind 
+unworthily,  is  jnulty  bo'h  of  the  Body  and  Blood 
+of  Ghrifi,     Whomever  /hall  eat  this  tread,  or  drink 
+
+
+Catholick  Doftrine,  &c.  31 
+
+(*i  #hv)  this  cup  of  the  Lord  univortkily,  jliall  be  guilty 
+of  the  body  and  blood  of  our  Lord.  Where  the  Prote- 
+Jlant  Translations  have  evidently  corrupted  the  Text 
+by  putting  in  and  drink  inftead  of  or  drink,  as  it  is 
+in  the  Original. 
+
+Q^  What  are  the  Reafotts  why  the  Church  does  not 
+give  the  Communion  to  all  her  Children  in  both  Kinds  f 
+
+A.  1/?,  Becaufe  of  the  Danger  of  fp.iling  the 
+Blood  of  Chriji,  which  could  hardly  be  avoided,  if 
+all  were  to  receive  the  Cup.  2dly,  Becaufe,  confi- 
+dering  how  foon  Wine  decays,  the  Sacrament  could 
+not  well  be  kept  for  the  Sick,  in  both  Kinds.  ^dlyr 
+Becaufe  fotrie  Conftnutions  can  neither  endure  the 
+Tafte  nor  Sine'!  ot  Wine.  4.thly,  Becaufe  true 
+Wine  in  fome  Countries  is  very  hard  to  be  met  with. 
+$tbfyi  In  fine,  in  oppofition  to  thofe  Hereticks  that 
+deny  that  Chriji  is  received  whole  and  entire  under 
+either  Kind. 
+
+^  *$••$>•§>•$*•$•%->$  •$••$•  &#4^  •$"$••$••$••$•«$•  •$••$* 
+
+CHAP     VI. 
+
+Of  the  Mafs. 
+
+Q.    JjrH  AT  is  the  Catholick  Doclrine  as  to  the- 
+W     Mafs* 
+
+A.  That  in  the  Mafs  there  is  offer9 d  to  God  a  true, 
+proper  and  propitiatory  Sacrifice  for  the  Living  and  the 
+Dead. 
+
+Q^  What  do  you  mean  by  the  Mafs  P 
+
+A.  The  Coniecration  and  Oblation  of  the  Body 
+and  Blood  of  Chriji  under  the  facramental  Veils  or 
+i\ppcaran  es  of  Bread  and  Wine:  So  that  the  IVIafs 
+was  initituted  by  Chriji  himfelf  at  his  laft  Supper : 
+Cbrifl  himfelf  laid  the  fii  ft  Mafs  ;  and  ordain'd  that 
+his  Apoftlcs  and  their  SuccefTors  (hould  do  the  like, 
+Do  this  in  remembrance  of  me,  Luke  xxii.   19. 
+
+Q^  What  do  you  mean  by  a  propitiatory  Sacrifice  ? 
+
+J.  A 
+
+
+3  2  The  Grounds  of 
+
+A,  A  Sacrifice  for  obtaining  Mercy,  or  by  which 
+God  is  moved  to  Mercy. 
+
+Q.  How  do  you  prove  that  the  Mafs  is  Jucb  a  Sa- 
+crifice ? 
+
+A.  Becaufe  in  the  Mais  Chrift  himfelf,  as  we  have 
+feen,  chap.  iv.  is  really  prefent,  and  by  Virtue  of  the 
+Confecration,  is  there  exhibited  and  presented  to  the 
+eternal  Father  under  the  facramental  Veils,  which, 
+by  their  feparate  Confecration,  reprelsnt  his  I 
+Now  what  can  more  move  God  to  Mercy,  than  the 
+Oblation  of  his  only  Son  there  really  prefent,  and 
+under  this  Figure  of  Death  reprefenting  to  his  Fa- 
+ther that  Death  which  he  fuffered  for  us  ? 
+
+Q^  JVhat  Scripture  do  you  bring  for  this  r 
+
+A.  The  Words  of  Confecration,  as  they  are  rela- 
+ted by  St.  Luke,  Chap.  xxii.  v.  lq,  20.  This  is  my 
+body,  which  is  given  for  you—This  cup  is  the  new  iefia- 
+ment  in  my  blood  which  (Cup)  is  Jhed  for  ytu.  For 
+if  the  Cup  be  (hed  for  us,  that  is,  for  our  Sins,  it 
+muft  need  be  Propitiatory,  at  leaft  by  applying  to 
+us  the  Fruits  of  the  bloody  Sacrifice  of  the  Crofs. 
+
+Q.  IVhat  other  Text  of  the  Scripture  do  the  Fathers 
+gpply  to  the  Sacrifice  of  tbe  Mafs  ? 
+
+A.  iff,  The  Words  of  God  in  the  firft  Chapter  of 
+the  Prophet  Maiach.  v.  10,  11.  where,  rejecting  the 
+Jewijb  Sacriiices,  he  declares  his  Acceptance  of  that 
+Sacrifice,  or  pure  Offering,  which  mould  be  made  to 
+him  in  every  Place  among  the  Gentiles,  idly,  Thofe 
+Words  of  the  Pfalmift,  Pf.  ex  v.  4.  Thou  art  a 
+priejffor  ever,  according  to  the  order  ^/"Melchifedech  : 
+Why  according  to  the  Order  of  Melchifedeck,  fay  the 
+holy  Fathers,  but  by  Reafon  of  the  Sacrifice  of  the 
+tucharift  prefigur'd  by  that  Bread  and  Wine  offer'd 
+by  Melchijedech,  Gen.  xiv.  v.  18. 
+
+Q.  lVh\  does  the  Church  celebrate  the  Mafs  in  the 
+Latin,  which  the  People,  for  the  mojl  Part  do  not  un- 
+derjland  t 
+
+A.  \ft. 
+
+
+C  a  t  h  o  1. 1  c  k  Dctfrine,  &c.  33 
+
+y^.    1//,   Becaufe  it  is  the  ancient  Language  of  the 
+Church  uferi  in  the  publick  Liturgy  in  all  Ages  in 
+the  weftcrn  Parts  of  the  World.     2dly}  For  a  greater 
+Uniformity   m    the  publick   Worfhip  ;    that  lb   a 
+Chrijiia?:,  in  whatsoever  Country  he  chances  to  be, 
+may  frill   rind  the  Liturgy  performed   in   the  fame 
+tanner,  and  in  the  fame'Language,  to  which  he  is 
+accuftomed  at  Home.      rdly,  To  avoid  the  Changes 
+which  all  vulgar  Languages  are  daily  expofed  to. 
+^thly,  Becaufe  the  Mafs  being  a  Sacrifice  which  the 
+Prieft,  as  Minifter  ofCbrjft,  is'to  offer,  and  the  Pray- 
+ers of  the  Mais  being  moftly  fitted  for  this  End,  it 
+is  enough  that  they  be  in  a  Language  wh;ch  he  un- 
+*  derftands.     Nor  is  this  any   ways  injurious  to  the 
+People,  who  are  inftru&ed  to  accompany  him  in  eve- 
+ry Part  of  this  Sacrifice,  by  Prayers  accommodated 
+to  their  Devotion,  which  they  have  in  their  ordinary 
+Prayer- Books. 
+
+Q^  What  is  the  heft.  Manner  of  hearing  Mafs  f 
+A.  The  Mafs  being  inftituted  for  a  ftanding  Me- 
+morial of  Chrift'%  Dt  ath  and  Paffion,  and  being  in 
+-  Subftance  the  fame  Sacrifice  as  that  which  Chri/}  of- 
+fer'd  upon  the  Crofs,  becaufe  both  the  Prieft  and  the 
+VicTm  is  the  fame  Jefus  Cbrift ;  there  can  be  no 
+better  Manner  of  hearing  Mafs  than  by  meditating 
+on  the  Death  and  Paffion  of  Ch  rift  their  reprelented; 
+and  putting  one's  felf  in  the  fame  Difpofitions  of  Fai  th> 
+Love,  Repentance,  csV.  as  we  fhould  have  endea- 
+voured to  excite  in  ourfelves,  had  we  been  prefent 
+at  his  Paffion  and  Death  on  Mount  Calvary  f 
+
+Q.  What  are  the  Ends  for  which  this  Sacrifice  is 
+offered  to  God  f 
+
+A.  Principally  thefe  four,  which  both  Prieft  and 
+People  ought  to  have  in  View.  1.  For  God's  own 
+Honour  and  Glory.  2.  In  Thankfgiving  for  all  his 
+Bleffings  conferr'd'  on  us,  thro'  Jejus  Chrift  our  Lord. 
+3.  In  Satisfaction  for  our  Sins,  thro' his  Blood.  4.  For 
+obtaining  Grace  and  all  necefiary  Blefimgs  from  God. 
+
+CHAP, 
+
+
+34  W*  Grounds  of 
+
+CHAP.     VII. 
+
+Of  Purgatory., 
+
+Q.   TJT'H  A  T  is  the  Dotlrine  of  the  Church  as  is 
+"       this  Point  f 
+
+A.  We  confiantly  hold  thfit  there  is  a  Purgatory, 
+find  that  the  Souls  therein  detained  are  helped  by  the 
+Suffrages  of  the  Faithful :  That  is,  by  the  Prayers 
+and  Alms  offered  for  them,  and  principally  by  the 
+holy  Sacrifice  of  the  Mafs. 
+
+Q^  What  do  you  mean  by  Purgatory  ? 
+
+A.  A  middle  State  of  Souls  which  depart  this  Life 
+in  God's  Grace,  yet  not  without  fome  lefTer  Stains 
+or  Guilt  of  Punifhment,  which  retards  them  from 
+entering  Heaven.  ISutastotheparticular Place  where 
+thefe  Souls  fufrer,  or  the  Quality  of  the  Torments 
+which  they  fuffer,  the  Church  has  decided  nothing. 
+
+Q.  What  Sort  <?/ Christians  then  go  to  Purgatory  f 
+
+A.  i/iy  Such  as  die  guilty  of  lefTer  Sins,  which  we 
+commonly  call  Venial-,  as  many  Chriftians  do,  who, 
+either  by  fudden  Death,  or  otherwife,  are  taken  out 
+of  this  Life  before  they  have  repented  for  thefe  or- 
+dinary Failings,  idly,  Such  as  having  been  formerly 
+guilty  of  greater  Sins,  have  not  made  full  Satisfac- 
+tion for  them  to  the  divine  Juftice. 
+
+Q.  Why  do  you  jay  that  thofe  who  die  guilty  of 
+lejfer  Sins  go  to  Purgatory  ? 
+
+A.  Becaufe  fuch  as  depart  this  Life  before  they 
+have  repented  for  thefe  venial  Frailries  and  Imper- 
+fections, cannot  be  fuppofed  to  be  condemn'd  to  the 
+eternal  Torments  of  Hell,  fince  the  Sins  of  which 
+they  are  guilty  are  but  fmall,  which  even  God's 
+beft  Servants  are  more  or  lefs  liable  to.  Nor  can 
+they  go  (trait  to  Heaven  in  this  State,  becaufe  the 
+Scripture  allures  us,  Revelat.  xxi.  v.  2j.  There 
+I  in  no  uife  enter  thither  any  thing  that  defileth. 
+
+Now 
+
+
+C  A  t  h  o  l  i  c  k  Vicclrine,  &c.  3  5 
+
+Now  every  Sin,  he  it  ever  fo  frnail,  certainly  de- 
+fileth  the  Soul.  Hence  our  Saviour  afTure.s  us,  that 
+we  are  to  render  an  Account  even  for  every  idle  word. 
+Matt.   xii.   T.   36. 
+
+Q_  Upon  what  then  do  yen  ground  xcur  Belief  of 
+Furgaior 
+
+A.   Upon  Scripture,  Tradition,  and  Reafon, 
+
+Q.  Mow  upon  Scripture  r° 
+
+A<  Becauie  the  Scripture  in  many  Places  a  flu  res 
+us,  that  Go  J  will  render  to  every  one  according  to  his 
+wcrh,  Pf.  Ixij.  v.  12.  Matt.  xvi.  v.  27.  Rom.  ii. 
+v.  6.  Revel,  xxii.  v.  12.  Now  this  would  not  be 
+true,  if  there  were  no  fuch  Thing  as  Purgat-jry  j 
+for  how  would  God  render  to  every  one  according 
+to  his  Works,  if  fuch  as  die  in  the  Gui't  of  any, 
+even  the  leaft  Sin,  which  they  have  not  taken  care 
+to  blot  out  by  Repentance,  would  neverthelefs  go 
+f trait  to  Heaven  ? 
+
+Q.  Have  you  any  other  Text  which  the  Fathers  and 
+Ecelefialtical  Writers  interpret  of  Purgatory  ? 
+
+A.  Yes,  1  Cor.  iii.  v.  13,  14,  15.  Everyman's 
+work  Jh  all  be  made  manifeft.  For  the  day  fall  declare 
+it,  becaufe  it  fall  be  revealed  by  fire.  And  the  fire  fall 
+try  every  man's  work,  of  what  fort  it  is.  If  any  mail's 
+work  abide  which  he  hath  built  thereupon  [that  is,  upon 
+the  Foundation,  which  is  Jehus  Chrif,  v.  11  I  he 
+fall  receive  a  reward.  If  any  man's  wo^k  fall  be 
+burnt,  he Jhall fnffer lofs :  But  he  himself  shall 
+be  saved,  yet  so  as  by  Fire.  From  whieh 
+Text  it  appears,  that  fuch  as  both  in  their  Faith, 
+and  in  the  Practice  of  their  Lives,  have  (hick  to  the 
+Foundation,  which  is  Jefus  Chrifl,  fo  as  not  to  for- 
+feit Ins Grace  by  mortal  Sin;  tho'  they  have  other- 
+wife  been  guilty  of  great  Imperfections,  by  building 
+Wood^  Hay,  and  Stubble,  (v.  12.)  upon  this  Founda- 
+tion ;  it  appears,  I  fay,  that  fuch  as  thefe,  according 
+to  the  fiportle,  mult  pafs  thro'  a  fiery  Trial,  at 
+the  Time  that  every  man's  work  Jhall  be  made  mam- 
+
+Mi 
+
+
+3  6  <tbe  Grounds  of 
+
+fc/l ;  which  is  not  till  the  next  Life ;  arid  that  they 
+(hall  be  !eed,  yet  jo  as  by  fire,  that  is,  by 
+
+paffing  firft  thro'  Purgatory. 
+
+idy,  Matt.  v.  v.  25,  26.  Agree  with  thine  adver- 
+fary  quickly,  ;  u  #r/  /«  r£*  z:<t>'  h>/'/;  ^/w:  £{/? 
+
+at  any  time  the  aclverjory  deliver  thee  to  the  judgey 
+and  t  deliver  thee  to  the  officer,  and  thou  be  caji 
+
+into  prijm  Verily,  I  Jay  unto  thee,  thou  /halt  by  no 
+means  come  out  thence  till  thou  hajl  paid  the  uttermofl 
+farthing.  Which  Text  St.  Cyprian,  oneofthe  moft 
+antient  Fathers,  underftands  of  the  Prifon  of  Pur- 
+gatory, Epijl.  52.  ad  Antonianum. 
+
+ydy,  Matt.  xii.  v.  7,2.  Whofoever  [peaketh  aga'wft 
+the  Hcl\  Gh:p,  it  fall  not  be  forgiven  him,  neither  in* 
+this  world,  neither  in  the  world  to  come.  Which  laft 
+Words  pla  niy  imply,  that  fome  Sins  which  are  not 
+forgiven  in  this  Worjd  may  he  forgiven  in  the  World 
+to  come  :  Otherwise,  why  mould  our  Saviour  make 
+any  Mention  of  Forgivenefs  in  the  World  to 
+come  ?  Now  if  there  may  be  Forgivenefs  of  Sins 
+in  the  World  to  come,  there  muft  be  a  Purgato- 
+ry; for  in  Hell  there  is  no  Forgivenefs,  and  in  Hca-  - 
+ven  no  Sin. 
+
+Befides,  a  middle  Place  is  alfoimply'd,  1  Pet.  iii. 
+v.  18,  19,  20.  where  Chrift  is  faid  by  his  Spirit  to 
+have  gone  2nd  preach' d  to  the  fpirits  in  prifon  which 
+fome  time  were  dijobedient,  he.  Which  Prifon  could 
+be  no  other  than  Purgatory  :  For  as  to  the  Spirits 
+that  were  in  the  Prifon  of  Hell,  Chrift  certainly  did 
+not  go  to  preach  to  them. 
+
+Q.  Hew  do  yen  ground  the  Belief  of  Purgatory  upon 
+Tradition  ? 
+
+A.  Becaufe  both  the  Jcwi/h  Church,  long  before 
+our  Saviour's  Coming,  and  the  Chrijlian  Church, 
+from  the  very  Beginning,  in  all  Ages  and  all  Nations, 
+have  offer'd  Prayers  and  Sacrifice  for  the  Repofe  and 
+Relief  of  the  Faithful  departed  :  As  appears  in  regard 
+to  the  Jews  from  2  Maccab.  xii.  where  this  Practice 
+
+is 
+
+
+Catholick  Dcttrine,  &c.  37 
+
+is  approved  of,  which  Books  of  Maccabees,  the 
+Church,  fays  St.  Augujtin,  L.  18.  de  Civ.  Dei,  c. 
+36,  accounts  canonical,  tho'  the  Jews  do  not.  And 
+in  regard  to  the  Chrijiian  Church,  the  fame  is  evi- 
+dent from  all  the  Fathers,  and  the  moft  ancient 
+Liturgies.  Now  luch  Prayers  as  theie  evidently  im- 
+ply the  Belief  of  a  Purgatory  :  For  Souls  in  Heaven 
+ftand  in  no  Need  of  our  Prayers,  and  thofe  in  Hell 
+cannot  be  bettered  by  them. 
+
+Q^  How  do  you  ground  the  Belief  of  Purgatory  up- 
+on Reafon  ? 
+
+A,  Becaufe  Reafon  clearly  teaches  thofe  two 
+Things :  1/?,  That  all  and  every  Sin,  how  fmall 
+foever,  deferves  Punimrnent.  idly^  That  fome  Sins 
+are  fo  fmall,  either  through  the  Levity  of  the  Mat- 
+ter, or  for  want  of  full  Deliberation  in  the  Action, 
+as  not  to  deferve  eternal  Punimrnent.  From  whence 
+it  is  plain,  that  befides  the  Place  of  eternal  Punim- 
+rnent, which  we  call  Hell,  there  muft  be  alfo  a 
+Place  of  temporal  Punifhment  for  fuch  as  die  in 
+little  Sins,  and  this  we  call  Purgatory. 
+
+
+CHAP.     VIII. 
+
+Of  the  Veneration  and  Invocation  of  Saints. 
+
+Q.  ffTH  A  T  is  the  Catholick  Dofirine  touching 
+'^  the  Veneration  and  Invocation  of  Saints  ? 
+A.  We  are  taught,  1/?,  That  there  is  an  Honour 
+and  Veneration  due  to  the  Angels  and  Saints.  2dly9 
+That  they  offer  up  Prayers  to  God  for  us.  %dly, 
+That  it  is  good  and  profitable  to  invoke  them,  that 
+is,  to  have  recourfe  to  their  Interceflion  and  Prayers. 
+j^thfy,  That  their  Relicks  are  to  be  had  in  Venera- 
+tion. 
+
+D  Sect. 
+
+
+$8  The  Grourds  fff 
+
+Sscjr.  .i-  Of  the  Veneration  of  the  Angels  and 
+
+Saints. 
+
+C^  How  do  you  prove  that  there  is  an  Honour  and 
+feneration  due  to  the  Angels  and  Saints  f 
+
+A.  Becaufe  they  are  God's  Angels  and  Saints : 
+That  is  to  fay,  moft  faithful  Servants,  Courtiers, 
+Friends,  and  Favourites  of  the  Xing  of  Kings : 
+Who,  having  highly  honoured  him,  are  now  highly 
+honoured  by  him,  as  he  has  promifed,  i  Sam.  ii.  p, 
+30.  Them  that  honour  me  I  will  honour. 
+
+idly,  Becaufe  they  have  received  from  their  Lord 
+molt  eminent  and  fupernatural  Gifts  of  Grace  and 
+Glory,  which  make  them  truly  worthy  of  our  Ho- 
+nour and  Veneration,  and  therefore  we  give  it  them 
+as  their  Due,  according  to  that  of  the  Apoftle,  Rom. 
+xiii.  v .  7.  Honour  to  whom  honour  is  due. 
+
+3<//v,  Becaufe  the  Angels  of  God  are  our  Guar- 
+dians, Tutors,  and  Governors;  as  appears  from  ma- 
+ny Texts  of  Scripture,  Pf.  xci.  v.  11,  12.  He  Jhall 
+give  his  angels  charge  over  thee,  to  keep  thee  in  all  thy 
+ways :  the^  Jhall  bear  thee  up  in  their  hands,  left  thou 
+Jajh  th>y  foot  againft  a  /tone.  Matt,  xviii.  ^.10.  Take 
+heed  that  ye  de/pife  not  one  of  thefe  little  ones ;  for  / 
+fay  unto  you,  that  in  heaven  their  angels  do  always 
+behold  the  Jace  of  my  father  that  is  in  heav£».  Heb. 
+i.  v.  14.  Are  they  not  all  mini  firing  fpirits,  Jent 
+forth  to  mini  ft er  for  them  who  Jhall  be  heirs  ofjalvation, 
+'Tis  therefore  evidently  the  Will  of  God,  that  we 
+ihould  have  a  religious  Veneration  for  thefe  heaven 'y 
+•Guardians.  Exodus  xxii.  v.  20,  21.  Behold  I J  end 
+an  angel  before  thee  to  keep  thee  in  the  way,  and  to 
+bring  thee  into  the  place  which  I  have  prepared :  beware 
+of  him,  and  obey  his  voice,  provoke  him  not,  for  my 
+name  is  in  him. 
+
+fifthly,  Becaufe  God  has  prom  fed  to  his  Saints  a 
+jpower  over  all  Nations,  Rev.  ii.  v.  26,  27.     He 
+
+that 
+
+
+Catholick  Doftrine*  &c.  39 
+
+that  overcometh  and  keepeth  my  words  unto  the  end,  to 
+him  will  I  give  power  over  the  nations ,  and  he  Jhall 
+rule  them  with  a  rod  of  iron-— even  as  1  received  of  my 
+Father.  Rev.  v.  v.  1  o.  Thou  haft  made  us  unto  our 
+God  kings  and  priefts,  and  ive  Jhall  reign  on  the 
+earth.  Therefore  all  Nations  ought  to  honour  the 
+Saints,  as  having  received  from  God  this  kingly 
+Power  over  them. 
+
+$thly,  Becaufe  we  have  Inftances  in  Scripture  of 
+Honour  and  Veneration  paid  to  the  Angels  by  the 
+Servants  of  God  :  See  Jojhua  v.  v.  14,  15. 
+
+6th/y9  Becaufe  the  Church  in  all  Ages  has  paid 
+this  Honour  and  Veneration  to  the  Saints,  by  erect- 
+ing Churches,  and  keeping  Holidays  in  their  Me- 
+mory :  A  Practice  which  the  Englijh  Proteftants  have 
+alio  retained. 
+
+Q.  Do  you  then  worjhip  the  Angels  and  Saints  as 
+God>  or  give  them  the  Honour  that  belongs  to  God  alone? 
+
+A.  No,  God  forbid  :  For  this  would  be  a  high 
+Treafon  againft  his  divine  Majefty. 
+
+Q.  What  is  the  Difference  between  the  Hdnour  which 
+you  give  to  God9  and  that  which  you  give  to  the 
+Saints  ? 
+
+A,  There  is  no  Comparifon  between  the  one  and 
+the  other.  We  honour  God  with  a  fovereign  Ho- 
+nour, as  the  fupreme  Lord  and  Creator  of  all  Things, 
+as  our  firft  Beginning  and  our  laft  End :  We  believe 
+in  him  alone  5  we  hope  in  him  alone ;  we  love  him 
+above  all  Things.  To  him  alone  we  pay  our  Ho- 
+mage of  divine  Adoration,  Praife,  and  Sacrifice: 
+But  as  for  the  Saints  and  Angels,  we  only  reverence 
+them  with  an  inferior  Honour,  as  belonging  to  him, 
+for  his  Sake,  and  upon  Account  of  the  Gifts  which 
+they  have  received  from  him, 
+
+Q.  Do  you  not  give  a  particular  Honour  to  the  Vir- 
+gin Mary  ? 
+
+A,  Yes,  we  do,  by  reafon  of  her  eminent  Dignity 
+
+of  Mother  of  God,  for  which  all  generations  Jhall  eall 
+
+D  2  her 
+
+
+4Q  The  Grounds  of 
+
+her  bleffed,  Luke  i.  v.  48.  As  alfo  by  reafon  of 
+thatFulnefs  of  Grace  which  fhe  enjoyed  in  t  is 
+Life,  and  the  fublime  Degree  of  Glory  to  which 
+fhe  is  raifed  in  Heaven.  But  ftill  even  this  Honour 
+which  we  give  to  her  is  infinitely  inferior  to  that 
+which  we  pay  to  God,  to  whom  (he  is  indebted  for 
+all  her  Dignity,  Grace,  and  Glory. 
+
+Sect.  2.  That  the  Saints  and  Angels  pray  t* 
+God  for  us. 
+
+Q.  How  do  you  prove  this  t 
+
+A.  1/?,  From  Zechariah  i.  v.  12.  wherethe  Pro- 
+phet heard  an  Angel  praying  for  Jerujalem  and  the 
+Cities  of  Judah,  The  Angel  of  the  Lord  anfwered 
+and  f aid,  O  Lord  of  Ho  ft  s,  hoiv  long  wilt  thou  not  have 
+mercy  on  Jerujalem  and  on  the  cities  of  Judah,  againjl 
+which  thou  haft  had  indignation  thefe  three] core  and  ten 
+years  ? 
+
+idly,  From  Revel,  v.  v.  8.  The  four  and  twenty 
+elders  fell  down  before  the  Lamb,  having  every  one  of 
+them  harps  and  golden  vials  full  of  odcurs,  which  are 
+the  prayers  of  faints.  And  Rev.  viii.  v,  4.  The  fmokt 
+of  the  incenje,  with  the  prayers  of  the  faints,  afcended  up 
+before  God  out  of  t  e  angel's  hand.  From  which  Texts 
+it  is  evident,  that  both  the  Saints  and  Angels  offer 
+up  to  God  the  Prayers  of  the  Saints,  that  is,  of  the 
+Faithful  upon  Earth. 
+
+^dly,  Becaufe  we  profefs  in  the  Creed  the  Commu- 
+nion of  Saints ;  and  St.  Paul,  Heb.  xii.  v.  22,  23-, 
+24.  fpeaking  to  the  Children  of  the  Church  of  Chrijl, 
+tells  them  that  they  have  a  Fellowfhip  with  the 
+Saints  in  Heaven  ;  You  are  come  unto  mount  Sion,  and 
+unto  the  city  of  the  living  God,  the  heavenly  Jerujalem  y 
+and  to  an  innumerable  company  of  angels,  to  the  gene- 
+ral afjembly  and  church  of  the  firft  born  which  are 
+written  in  heaven,  and  to  the  fpirits  of  juft  men  made 
+perfeel,  and  to  Jefus  the  Mediator,  &c.  Therefore 
+the  Children  of  the  Church  of  Chrifl  upon  Earth 
+
+are 
+
+
+Catholic k  Dnflrine,  cVc.  41 
+
+are  Fellow- members  with  the  Saints  in  Heaven  of 
+the  fame  Body,  under  the  under  Head,  which  is  Cbn/I 
+J  ejus.  Hence  the  fame  Apoftle,  Galat.  iv.  v  26. 
+calls  the  heavenly  Jerujalem  our  Mother  ;  and  Ephef 
+ii.  v.  19.  tells  us,  that  we  wet  fellow  citizens  with  the 
+faints.  Therefore  the  Saints  in  Heaven  have  a  Care 
+and  Solicitude  for  us,  as  being  Members  of  the  fame 
+Body,  it  being  the  Property  of  the  Members  of  the 
+fame  Body  to  be  folicitous  for  one  another,  1  Cor, 
+xii.  v.  25,  26.  Consequently  the  Saints  in  Heaven 
+pray  for  us. 
+
+4^/v,  Becaufe  according  to  the  Doctrine  of  the 
+Apoftle,  1  Cor.  xiii.  v.  8  it  is  the  Property  of  the 
+Virtue  of  Charity  not  to  be  loft  in  Heaven,  as  Faith 
+and  Hope  are  their  loft  ;  Charity,  faith  St.  Pauly 
+never  faileth.  On  the  contrary,  this  heavenly  Virtue 
+is  perfected  in  Heaven,  where,  by  'eeing  God  Face  to 
+Face,  the  Soul  is  inflamed  with  a  moft  ardent  Love  for 
+God,  and  for  his  Sake  loves  exceedingly  his  Children, 
+her  Brethren  here  below  :  How  then  can  the  Saints 
+in  Heaven,  having  fo  perfect  a  Charity  for  us,  not 
+pray  for  us,  fince  the  very  firft  Thing  that  Charity 
+prompts  a  Perfon  to  do,  is  to  feek  to  fuccour  and 
+afliit  thofe  whom  he  loves  ? 
+
+5^/v,  Becaufe  we  find,  Luke  xvi.  v.  27,  28.  the 
+rich  Glutton  in  Hell  petitioning  in  Favour  of  his  five 
+Brethren  here  upon  Earth :  How  much  more  are  we 
+to  believe,  that  the  Saints  in  Heaven  interceed  for 
+their  Brethren  here  ? 
+
+bthly,  Becaufe,  Revel,  vi.  v.  10.  the  Souls  of  the 
+Martyrs  pray  for  Juftice  agamft  their  Perfecutors,  who 
+had  put  them  to  Death :  How  much  more  d  >  they  pray 
+for  Mercy  for  the  faithful  Children  of  the  Church  ? 
+
+Jthly,  In  fine.  Becaufe  our  Lord,  Luke  xvi.  v.  9. 
+tells  us,  Make  to  your felves  friends  of  the  mammon  of 
+unrighteoufnefs ;  that  when  ye  fail,  they  may  receive 
+you  into  ever  la  fling  habitations.  Where  he  gives  us  to 
+tmuerrtand,  that  the  Servants  of  God,  whom  we 
+D  3  have 
+
+
+4a  ¥be  Grounds  of 
+
+have  help'd  by  our  Alms,  after  they  themfelve  have 
+got  to  Heaven,  help  and  aflift  us  to  enter  into  that 
+everlafting  Kingdom. 
+
+Sect.   3.  Of  the  Invocation  of  Saints. 
+
+Q^  What  do  you  mean  by  the  Invocation  of  Saints  f 
+
+A.  I  mean  fucli  Petitions  or  Requefts  as  are  made 
+to  defire  their  Prayers  and  InterceiTions  for  us. 
+
+Q^  Do  Catholicks  pray  to  Saints  ? 
+
+A.  If  by  praying  to  Saints  you  mean  addrefling 
+ourfelves  to  'hem  as  to  the  Authors  or  Difpofers  of 
+Grace  and  Glory,  or  in  fuch  Manner  as  to  fuppofe 
+that  they  have  any  Power  to  heip  us,  independently 
+of  God's  good  Will  and  Pleafure,  we  c'o  not  pray  to 
+them,  but  condemn  all  fuch  Addrefles  as  luperftitious 
+and  impious.  But  if,  by  praying  to  Saints,  you 
+mean  no  more  than  defiring  them  to  pray  to  Go<  or 
+us,  in  this  Senfe  v\e  hold  it  both  good  and  profitable 
+to  pray  to  the  Saints. 
+
+Q_  Hoiv  do  you  prove  that  it  is  good  and  profitable 
+to  deftrc  the  Saints  and  Angels,  in  Heaven  to  pray  t» 
+God  for  us  ? 
+
+A.  Becaufe  it  is  good  and  profitable  to  defire  the 
+Servants  of  God  here  upon  Earth  to  pray  for  us  : 
+For  the  prayer  of  a  righteous  man  availeth  much9 
+James  v.  v.  16.  Mojes  by  his  Prayers  obtained  Mer- 
+cy for  the  Children  of  Ifrael,  Exod.  xxxii.  v.  11, 
+14.  And  Samutl  by  his  Prayers  defeated  the  P!  i- 
+li/iines,  1  Samuel  vii.  v.  8>  9-  jo.  Hence  St.  Paul, 
+in  almoftall  his  fcpiftles,  defires  the  Faithful  to  pray 
+forhm,  Rom.  xv.  v.  30.  Eph.  vi  v.  18,  19.  i.Tbeff. 
+v.  v.  25.  Heb.  xiii.  v.  13^  And  God  himielf,  Job 
+xliii.  v.  8.  commanded  Eliphaz  and  his  two  Friends 
+to  40  to  Job,  that  Job  fhould  pray  for  them,  promi- 
+fing  to  accept  of  his  Prayers.  Now  if  it  be  accept- 
+able to  God,  and  good  and  profitable  to  ourfelves, 
+to  feek  the  Prayers  and  Imerceflion  of  God's  Ser- 
+vants here  on  Earth}  muft  it  not  be  much  more  fo 
+
+to 
+
+
+Catholick  Do  firing  &c.  43 
+
+to  feek  the  Prayers  and  Interceflion  of  the  Saints  in 
+Heaven;  fince  both  their  Chanty  for  us,  and  their 
+Credit  and  Intereft  with  God,  is  much  greater  now 
+than  when  they  were  here  upon  Earth  ? 
+
+Q,  But  does  it  not  argue  a  Want  of  Confidence  In  the 
+infinite  Goodnefs  of  God,  and  the  fuper abounding  Merits 
+of  Jefus  Chrift  our  Redeemer,  to  addrcfs  ourjelves  to  the 
+Saints  for  their  Prayers  and  Inter cejfion  ? 
+
+A.  No  more  than  to  addrefs  ourfelves  to  our  Bre- 
+thren here  below,  as  Prottii  ants  do  when  they  defire 
+the  Prayers  of  the  Congregaiton;  fince  we  defire  no 
+more  of  the  Saints  than  what  we  defire  of  our  Bre- 
+thren here  below,  viz.  that  they  would  pray  for  us,, 
+and  with  us,  to  the  Infinite  Goodnefs  of  God,  who  is 
+both  our  Father  and  their  Father,  our  Lord  and  their 
+Lord,  by  the  Merits  of  his  Son  Jefus  Chrift,  who  is 
+both  our  Mediator  and  their  Mediator.  For  tho'  the 
+Goodnefs  of  God  and  the  Merits  of  Chriji  be  infi- 
+nite, yet  as  this  is  not  to  exempt  us  from  frequent 
+Prayerforourfelves,  fo  much  recommended  in  Scrip- 
+ture, (o  'tis  no  Rcafon  for  our  being  backward  in 
+feeking  the  Prayers  of  others,  whether  in  Heaven  or 
+Earth,  that  fo  God  may  have  the  Honour,  and  we 
+the  .Benefit,  of  fo  many  more  Prayers. 
+
+Q.  But  is  there  no  Danger,  by  acting  thus,  of  giving 
+to  the  Saints  the  Honour  ivhich  belongs  to  God  alone? 
+
+A.  No;  'tis  evident,  f-at  to  defire  the  Prayers  and 
+Interceflion  of  the  Saints  is  by  no  means  giving  them 
+an  Honour  which  belongs  to  God  alone:  So  tar  from 
+it,  that  it  would  even  be  a  Biafphemy  to  beg  of  God 
+to  pray  for  us ;  becaule  whofoever  defires  any  one  to 
+pray  for  him  for  'he  obtaining  of  a  Grace  or  Biefling, 
+fuppofes  the  Perfdn  to  whom  he  thus  addrefles  him- 
+felf  0  be  inferior  and  dependent  of  fome  other  by 
+whom  this  Grace  or  Biefling  is  to  be  beftowed. 
+
+(^  Have  you  any  Reajon  to  think  that  the  Saints 
+mid  in  gel  have  am  Knowledge  of  your  Addreffes  or  Pe- 
+titions made  10  them  ? 
+
+A.  Yes, 
+
+
+44  ?&*  Grounds  of 
+
+A.  Yes,  we  have,  \fi,  Becaufe  our  Lord  affures 
+us,  Lukexw.  v.  10.  That  there  is  joy  in  theprefence  of 
+the  angels  of  God,  over  cue  /inner  that  repent  eth.  For 
+if  they  rejoice  at  our  Repentance,  confequently  they 
+have  a  Knowledge  of  our  Repentance;  and  if  they 
+have  a  Knowledge  of  our  Repentance,  what  Reafon 
+can  we  have  to  doubt  of  their  knowing  our  Petitions 
+alfo  ?  And  what  is  here  faid  of  the  Angels  is  alio  to  be 
+underftood  of  the  Saints,  of  whom  our  Lord  tells  us, 
+Luke  xx.  v.  36.  that  they  are  equal  unto  the  angels. 
+
+idly,  Becaufe  the  Angels  of  God,  who,  as  we 
+have  already  feen,  are  our  Guardians,  are  always 
+amongft  us,  and  therefore  cannot  be  ignorant  of  our 
+Requefts  j  efpecially  iince,  as  we  have  aifo  feen  from 
+Rev.  v.  v.  8-  and  viii.  v.  4.  both  Angels  and  Saints 
+offer  up  our  Prayers  before  the  Throne  of  God,  and 
+therefore  mult  needs  know  rhem. 
+
+%dly,  Becaufe  it  appears  from  Rev.  xi.  v.  15. 
+and  Rev.  xix.  v.  1  and  2.  that  the  Inhabitants 
+or  Heaven  know  what  pafTeth  upon  Earth.  Hence 
+St.  Paul,  1  Cor.  iv.  v.  9.  fpeaking  of  himfelf  and 
+h'S  Feilow- A poftles,  faith,  fVe  are  made  a  jpeclacle 
+unto  the  world,  and  to  an,  els,  and  to  men 
+
+\thly,  We  cannot  fuppofe  that  the  Saints  and  An- 
+gels, who  enjoy  the  Light  of  Glory,  can  be  igno- 
+rant of  fuch  Things  as  the  Prophets  and  Servants 
+of  God  in  this  World  have  often  known  by  the 
+Light  of  Grace,  and  even  the  very  Devils  by  the 
+Light  of  Nature  alone:  Since  the  Light  of  Glory  is 
+fo  much  more  perfect  than  the  Light  of  Grace  or 
+Nature,  according  to  the  Apoflle,  1  Cor.  xiii.  12. 
+For  noiv  we  Jee  through  a  giafs  darkly ;  but  then  face  to 
+fa  e :  now  I  knew  in  part  j  but  then  /hall  I  kn.w  even 
+at  alfo  I  am  knoivn :  That  is,  by  a  moft  perfect 
+Knowledge.  Hence,  j  'John  iii.  v.  2.  it  is  written,, 
+Wefhall  be  like  him  ( God)  for  we  flail  fee  him  as  he  is. 
+Now  it  is  certain,  that  rhe  Servants  of  God  in  this 
+World, by  4  fpecial  Light  ot  Grace,have  often  known 
+
+Things 
+
+
+Catholick  Doffrine,  &:c.  45 
+
+Things  that  pafs'd  at  a  great  Diftance:  As  Elifra, 
+2  Kings  v.  knew  what  pafs'd  between  Naamau  and 
+his  Servant  Gehazi;  and  2  Rings  vi.  what  wasdoneby 
+the  King  of  Syria  in  his  private  Chamber.  'Tis  alfo 
+certain,  that  the  Devils,  by  the  mereLght  of  Nature, 
+know  what  pafTes  amongft  us,  as  appears  by  the  Cor- 
+refpondence  they  hold  with  Magicians,  and  by  their 
+being  our  Accufers,  Rev.  xii.  v.  10.  Therefore  we 
+cannot  reasonably  queftion, but thatthe  Saints  in  Hea- 
+ven know  the  Petitions  which  we  addrefs  unto  them. 
+
+$thly,  In  fine,  becaufe  it  is  weak  Reafoning  to 
+argue  from  our  corporal  Hearing  (the  Object  of 
+which  being  Sound,  that  is,  a  Motion  or  Undulation 
+of  the  Air,  cannot  reach  beyond  a  certain  Diftance) 
+to  the  Hearing  of  Spirits,  which  is  independent  on 
+Sound,  and  confequently  independent  of  Diftance  : 
+Tho'  the  Manner  of  it  be  hard  enough  to  explicate 
+to  thofe  who  know  no  other  Hearing  but  that  of  the 
+corporal  Ear. 
+
+Q.  Have  you  any  other  Warrant  in  Scripture  for 
+the  Invocation  of  Angels  and  Saints  ? 
+
+A.  Yes;  we  have  the  Example  of  God's  beft 
+Servants.  Thus  Jacob,  Gen.  xlviii.  v.  15,  16. 
+begs  the  Blefling  of  his  Angel  Guardian  for  his  two 
+Grandfons,  Ephraim  and  Manaffeh.  God,  before 
+whom  my  father  Abraham  and  IJaac  did  walk,  the 
+God  which  fed  me  all  my  life  long  until  this  day,  the 
+angel  which  redeemed  me  from  all  evil,  blefs  the  lads. 
+The  fame  Jacob,  Hofea  xii.  v.  4.  wept  and  made 
+Jupplication  to  an  angel.  And  St.  John,  Rev.  i.  v.  4. 
+writing  to  the  kven  Churches  of  Afia,  petitions  for 
+the  I  ntercefllon of  thefeven  chief  Angels  in  their  Fa- 
+vour. Grace  be  unto  you,  and  peace  from  him,  whichis, 
+and  which  was,  and  which  is  to  come,  and  from  the  je- 
+venjpirits  which  are  before  his  throne. 
+
+Sect.  4.    Of  Relicks. 
+Q.  What  do  you  mean  by  Relicks  -? 
+
+A.  The 
+
+
+46  The  Grounds  of 
+
+A.  The  Bodies  or  Bones  of  Saints  j  or  any  Thing 
+elfe  that  belong'd  to  them. 
+
+Q.  V/hat  Grounds  have  you  for  paying  a  Veneration 
+to  the  Relicks  of  the  Saints  ? 
+
+A.  Befides  the  ancient  Tradition  and  Practice  of 
+the.  fir  ft  Ages,  atteftcd  by  the  beft  Monuments  of 
+Antiquity,  we  have  been  warranted  to  do  fo  by  ma- 
+ny illuftrious  Miracles  done  at  the  Tombs  and  by 
+the  Relicks  of  the  Saints  (fee  St.  Jug:t/liney  L.  22. 
+Of  the  City  of  Gca\  cap.  8.)  Which  God,  who  is 
+Truth  and  Sanctity  itfelf,  would  never  have  effected, 
+it  this  Honour  paid  to  the  precious  Remnants  of  his 
+Servants  were  not  agreeable  to  him. 
+
+Q.  Have  ycu  any  Injiances  in  Scripture  of  Mira- 
+cles done  by  Relicks  ? 
+
+,4.  Yes,  we  read,  2  Kings  xiii.  v.  21.  of  a  dead 
+Man  rais'cl  to  Life  by  the  Bones  of  the  Prophet 
+Elijha:  And  Acls  xix.  v.  12.  From  the  body  of  Paul 
+were  brought  unto  the  ftck  handkerchiefs  or  aprons,  and 
+the  difeajes  departed  from  them,  and  the  evil  fpir  its 
+went  out  of  them. 
+
+
+CHAP     IX. 
+
+Of  Images, 
+
+Q.   TlfH  A  T  is  your  Doclrine  as  to  Images  t 
+
+^*  A,  We  hold  that  the  images  or  Pictures 
+of  Chrift,  of  his  blefled  Mother,  ever  Virgin,  and  of 
+other  Saints,  are  to  be  had  and  retain'd ;  and  that  due 
+tJonour  and  Veneration  is  to  be  given  them. 
+
+Q.  Do  ycu  not  worjlnp  Images  ? 
+
+A.  No,  by  no  means,  if  by  JVorJhip  you  mean 
+divine  Honour ;  For  this  we  don't  g".ve  to  the  higheft 
+Ani'i'  or  Saint,  no,  nor  even  to  the  Virgin  Mary, 
+much  lefs  to  Images. 
+
+Q^  Do  you  not  pray  to  Images  P 
+
+A,  No, 
+
+
+Catholick  Doflrine,  &c.  47 
+
+A,  No,  we  don't:  Becaufe  as  both  our  Catechifm 
+and  common  Senfe  teaches  us,  They  can  neither  fee, 
+nor 'hear,  nor  help  us.     Doway  Catechifm. 
+
+Q.  Why  then  do  you  pay  before  an  Image  or  Cru~ 
+cifix? 
+
+A.  Becaufe  the  Sight  of  a  good  Picture  or  Image, 
+for  Example,  of  Chrifl  upon  the  Crofs,  he  ps  to 
+enkindle  Devotion  in  our  Hearts  towards  him,  that 
+has  oved  us  to  <har  Excels,  as  to  lay.down  his  Life 
+.for  the  Love  of  us. 
+
+Q_  Are  you  not  taught  to  put  your  Truft  and  Confi- 
+dence in  Images,  as  the  Heathen:*  did  in  their  Idols : 
+as  if  there  mere  a  certain  Virtue,  Power  or  Divinity 
+refuting  in  them  f 
+
+A.  No,  we  are  exprelly  taught  the  contrary  by  the 
+Counfe!  of  'Trent,  Seflion  25. 
+
+Q.  How  do  you  prove,  that  it  is  lawful  to  make  or 
+keep  the  Images  ofC drift  and  his  Samts  f 
+
+/i.  Becaufe  God  himfelf  commanded  Mo/es^xod, 
+xxv.  v.  18,  19,  20,  21.  to  make  two  Cheruhims  of 
+beaten  Gold,  and  place  them  at  the  two  Ends  or  the 
+Mercy-feat,  over  the  Ark  of  the  Covenant  in  the  very 
+Sanctuary.  And  there,  fays  he,  v.  12..  .will  I  meet  with 
+thee,  ana  I  will  rommune  with  thee  from  above  the 
+mercy-feat,  from  between  the  tivo  Cheruhims  which  are 
+upon  the  <ark  of  the  tejhmony,  of  all  things  which  I  will 
+give  thee  in  commandment  unto  the  children  of  IjraeU 
+God  alfo  commanded,  Numb.  xxi.  v.  8,  q.  a  Ser- 
+pent of  Brafs  to  be  made,  tor  the  healing  of  rhoie  who 
+were  bit  by  the  fiery  Serpents  :  Which  Serpent  was 
+an  Emblem  of  Chrifl,  John  iii.  v.  14.,  15. 
+
+Q^  But  is  it  not  orbiddcx,  Exod  xx  v.  4.  to  make 
+the  Likenefs  of  any  thing  in  Heaven  above,  >r  m  the 
+E  <rth  beneath,  or  in  the  Waters  under  the  Earth? 
+
+A.  It  is  forb-dden  to  make  to  ourfehes  any  fu:h 
+Image  or  Likenefs  j  that  is  to  fay,  to  make  it  our  God, 
+or  put  our  Truft  in  it,  and  give  it  the  Honour  w  hich 
+belongs  to  God :  Which  is  explain'd  by  the  follow- 
+ing 
+
+
+4$  The  Grounds  of 
+
+ing  Words,  Thou  fialt  not  bow  down  thyfelfto  them9 
+(that  is,  thou  Jhalt  not  ad«te  them,  for  fo  both  the 
+Septuagint  and  Vulgate  tranflate  it)  nor  Jerve  them. 
+Otherwife,  if  all  LikeneiTes  were  forbid  by  this 
+Commandment,  we  (hould  be  obliged  to  fling  down 
+our  Sign- pofts,  and  deface  the  King's  Coin. 
+
+Q^  What  Kind  of  Honour  do  Catholicks  give  to  th* 
+Images  of  Chnft  and  lis  Saints  P 
+
+A.  A  relative  Honour. 
+
+Q.  JVkat  do  you  mean  by  a  relative  Honour  ? 
+
+A.  By  a  relative  Honour ,  I  mean  an  Honour  which 
+is  given  to  a  Thing,  not  for  any  intrinfick  Excellence 
+or  Dignity  in  the  Thing  itfelf,  but  barely  for  the  Re- 
+lation it  has  to  fomething  elfe;  as  when  the  Courtiers  . 
+bow  to  the  Chair  of  State,  or  Chriftians  to  the  Name 
+of  Jejus,  which  is  an  Image  of  Remembrance  of  our 
+Saviour  to  the  Ear,  as  a  Crucifix  is  to  the  Eye. 
+
+(V.  Have  you  any  Inflames  cf  this  relative  Honour 
+allow* d  by  Proteftants  ? 
+
+A.  Yes;  in  the  Honour  they  give  to  the  Name  of 
+Jefusy  to  their  Churches,  to  the  Altar,  to  the  Bible,  to 
+the  Symbols  of  Bread  and  Wine  in  the  Sacrament. 
+Such  alfo  was  the  Honour  which  the  Jews  gave  to 
+the  Ark  and  Cherubims,  and  which  Mofes  and  Jojhua 
+gave  to  the  Land  on  which  they  ftood,  as  being  holy 
+ground,  Exod.  hi.  v.  5.  Jo/b.  v.  v.  15,  &j. 
+
+Q^  How  do  you  prove  that  there  is  a  relative  Honour 
+due  to  the  Images  or  Piclures  of  Chnft.  and  his  Saints  ? 
+
+A.  Erom  the  Dictates  of  common  Senfe  and  Rea- 
+fon,  as  well  as  of  Piety  and  Religion,  which  teach 
+us  to  exprefs  our  Love  and  Efteem  for  the  Perfons 
+whom  we  honour,  by  fetting  a  Value  upon  all  Things 
+that  belong  to  them,  or  have  any  Relation  to  them; 
+Thus  a  loyal  Subject,  a  dutiful  Child,  a  loving 
+Friend,  value  the  Pictures  of  their  King,  Father  or 
+Friend;  and  thofe  who  make  no  Scruple  of  abufing 
+the  Image  of  Chrijl,  would  leverely  punim  the  Man 
+that  would  abufe  the  Image  of  his  King. 
+
+Q.  Dees 
+
+
+Catholick  Doftrine,  &c.  49 
+
+Q^  Does  your  Church  allow  of  Images  of  God  the 
+Father ,  or  of  the  bhffed  Trinity  f 
+
+A.  Our  Profeflion  of  Faith  makes  no  Mention  of 
+fuch  Images  as  thefe:  Yet  we  don't  think  them  un- 
+lawful, provided  that  they  be  not  underftood  to  bear 
+any  Likenefs  or  Refemblance  of  the  Divinity,  which 
+cannot  be  exprefs'd  in  Colours,  or  reprefented  by 
+any  human  Workmanftiip.  For  as  Proteftants  make 
+no  Difficulty  of  painting  the  Holy  Ghoft  under  the 
+Figure  of  a  Dove,  becaufe  he  appear'd  fo  when  Chrifl 
+was  baptiz'd,  Mat.  \\.  v  16.  fo  we  make  no  Dif- 
+ficulty of  painting  God  the  Father  under  the  Figure 
+of  a  Venerable  Old  Man,  becaufe  he  appear  d  in  that 
+Manner  to  the  Prophet  Daniel,  chap.  vii.  v.  9. 
+
+
+CHAP     X. 
+
+Of  Indulgences. 
+Q^   TnrrH AT  do  you  ?nean  by  Indulgences? 
+
+*"  A,  Not  Leave  to  commit  Sin,  nor  Pardon 
+for  Sins  to  come :  But  only  a  Releafing,  by  the  Power 
+of  the  Keys  committed  to  the  Church,  the  Debt  of 
+temporal  Punilhment,  which  may  remain  due  upon 
+Account  of  our  Sins,  after  the  Sins  themfelves,  as  to 
+the  Guilt  and  eternal  Punifhment,  have  been  already 
+remitted  by  Repentance  and  Confeflion. 
+
+Q.  Can  you  prove  from  Scripture,  that  there  is  a 
+Punijhment  often  due  upon  Account  of  our  Sins,  after 
+the  Sins  themfelves  have  been  remitted  ? 
+
+A.  Yes,  this  evidently  appears  in  the  Cafe  of  King 
+David,  2  Sam.  12.  where,  altho'  the  Prophet  Na- 
+than, upon  his  Repentance,  tells  him,  v.  13.  The 
+Lord  hath  put  away  thy  fin,  yet  he  denounces  unto 
+him  many  terrible  Punithments,  v.  10,  11,  12,  14. 
+which  mould  be  inflicted  by  reafon  of  this  Sin ;  which 
+accordingly  afterwards  enfued. 
+
+(^  What  is  the  Faith  of  your  Church  touching  In- 
+dulgences? E  A.  'Tis 
+
+
+5©  The  Grounds  of 
+
+A.  'Tis  compris'd  in  thefe  Words  of  our  Profcffion 
+of  Faith  :  /  affirm  that  the  Power  cf  Indulgences  was 
+left  by  Chrift  in  the  Church,  and  that  the  U/e  of  them 
+is  mojt  whohfome  to  Chriftian  People. 
+
+Q;  Upon  what  Scripture  do  you  ground  this  P 
+
+A.   The  Power  of  granting  Indulgences  was  left 
+
+by  Chrift  to  the  Church  ;  Matt.  xvi.  v.    19.  I  will 
+
+give  unto  thee  the  keys  of  the  kingdom  cf  heaven  :  And 
+
+whatfoever  thou  Jhalt  hind  on  earth,  Jhall  be  bound  in 
+
+Heaven:    And  whatfoever  thou  [hait  loofe  en  earth, 
+
+Jhall  be  loos' d  w  Heaven.     And  we  have  an  Inftance 
+
+in  Scripture  of  St.  Paul's  granting  an  Indulgence  to 
+
+the  Corinthian  whom  he  had  put  under  Penance  for 
+
+Inceft  :  iCor.  ii.  v.  10.  To  whom  ye  forgive  any  thing 
+
+(he  fpeaks  of  the  Inceftous  Sinner  whom  he  had  de- 
+
+fired  them  now  to  receive)  I  forgive  alio  :    For  if  I 
+
+forgave  any  thing,  to  whom  I  forgave  it,  for  your  Jakes 
+
+forgave  I  it  in  the  Perfon  of  Chrift  :  That  is,  by  the 
+
+Power  and  Authority  receiv'd  from  him. 
+
+
+CHAP.     XI. 
+
+Of  the  Supremacy  of  St  Peter  and  his  Succeffors, 
+
+Q.  TJT^i  A  T  is  the  Catholick  Doclrine  as  to  the 
+""  ''       Pope's  Supremacy  ? 
+
+A.  It  is  compnfed  in  thefe  two  Articles  ;  1.  That 
+St.  Peter  by  divine  Commiflion  was  Head  of  the 
+Church  under  Chrift.  2.  That  the  Pope,  or  Biftiop 
+of  Rome,  as  SuccefTor  to  St.  Peter,  is  at  prefent  Head 
+of  the  Church,  and  Chrift's  Vicar  upon  Earth. 
+
+Q.  Hw  do  you  prove  St.  Peter'5  Supremacy  ? 
+
+d.  Firjt,  From  the  very  Name  of  Peter  or  Cephas, 
+which  fignifies  a  Rock,  which  Name  our  Lord,  who 
+does  nothing  without  Realon,  gave  to  him,  who  be- 
+fore was  call'd  Simon,  to  fignify  that  he  fliould  be  as 
+the  Rock  or  Foundation  upon  which  he  would  build  his 
+Church.  According  to  what  he  himfelf  declared, Mat. 
+
+
+xvi, 
+
+
+Catholick  DoBrine,  Sec.  51 
+
+xvi.  v.  18.  when  he  told  him,  Thou  art  Peter  (that 
+is,  a  Rock)  and  upon  This  Rock  will  I  build  my 
+Church,  and  the  Gates  of  Hell /hall  not  prevail  agamfl  it. 
+
+id'y,  From  the  following  Words,  Matt.  xvi.  v. 
+19.  1  will  give  unto  thee  the  keys  of  the  kingdom  of 
+heaven,  and  whatfoever  thou  flmlt  bind  on  earthy  Jhall 
+b£  bound  in  heaven  :  And  whatfoever  thou  /halt  loc/e 
+on  earth,  /hall  be  loos' 'd  in  heaven.  Where,  under 
+the  Figure  of  the  keys  of  the  kingdom  of  heaven,  our 
+Lord  enfureth  to  Peter  the  chief  Authority  in  his 
+Church :  As  when  a  King  gives  to  one  of  his  Officers 
+the  Keys  of  a  City,  he  thereby  declares  that  he 
+makes  him  Governor  of  that  City. 
+
+3^/v,  From  Luke  xxii.  v.  31,  32.  The  Lord /aid, 
+Simon,  Simon,  behold  jatan  hath  defired  to  have  pu, 
+that  he  may  fift  you  as  wheat.  But  1 have  pray 'd  for 
+thee,  that  thy  faith  fail  not,  and  when  thou  art 
+tonvertedflrengtben  thy  brethren.  In  which  Text  our 
+Lord  not  only  declared  his  particular  Concern  for 
+Peter,  in  praying  for  him,  that  his  Faith  might  not 
+fail  i  but  alfo  committed  to  him  the  Care  of  his  Bre- 
+thren the  other  Apoftles,  in  charging  him  to  confirm 
+or  ftrengthen  them. 
+
+4-thly,  From  John  xxi.  v.  15,  &*.  J efus  faith  to 
+Simon  Peter,  Simon  Son  of  Jonas  lovejl  thou  me 
+more  than  thefe  ?  He  faith  unto  him,  Tea,  Lord,  thou 
+knoweft  that  I  love  thee.  He  faith  unto  him,  Feed 
+my  Lambs  :  He  fa  id  to  him  again  the  fecotid  tune, 
+Simon  Son  of  Jonas  lovejl  thou  me?  He  Jaith  unto 
+him,  Yea,  Lord,  thou  knowejl  that  I  love  thee.  He  jaith 
+unto  him,  Feed  my  Sheep.  He  faith  unto  him, 
+the  third  time,  Simon  Son  of  Jonas  lovejl  thou  me? 
+Peter  ivas  griev'd  becau/e  he  faid  unto  him  the  third 
+time  lovejl  thou  me  ?  And  he  /aid  unto  him,  Lord, 
+thou  knowejl  all  things,  thou  knowejl  that  I  love  thee  : 
+Jefus  faith  unto  him,  Feed  my  Sheep.  In  which 
+Text  our  Lord  in  a  moft  folemn  Manner  thrice 
+committed  to  Peter  the  Care  of  his  whole  Flock,  of 
+E  2  all 
+
+
+52  the  Grounds  of 
+
+all  his  Sheep  without  Exception,  that  is,   of  his 
+-whole  Church. 
+
+Q^  How  do  you  prove  that  this  Commiffion  given  to 
+Peter  defends  to  the  Pope  or  Biftcp  /Rome? 
+
+A.  Becaufe  by  the  unanimous  Confent  of  the  Fa- 
+thers, and  the  Tradition  of  the  Church  in  all  Ages, 
+the  Bifhops  of  Rome  are  the  Succefibrs  of  St.  Peter, 
+who  translated  his  Chair  from  Aniioch  to  Rome,  and 
+died  Bifhop  of  Rome,  Hence  the  See  of  Rome  in  all 
+Ages  is  call'd  The  See  of  Peter,  the  Chair  cf  Peter, 
+and  abfolutely  the  See  Apoftolick  :  And  in  that  Qua- 
+lity has  from  the  Beginning  exercis'd  Jurisdiction 
+over  all  other  Churches,  as  appears  from  the  beft 
+Records  of  antient  Church- Hirtory. 
+
+Befides,  fuppofing  the  Supremacy  of  St.  Peter, 
+which  we  have  proved  above  from  plain  Scripture; 
+it  muft  confequently  be  allowed  that  this  Supremacy 
+which  Chrifl  eftablifhed  for  the  better  Govern- 
+ment of  his  Church,  and  maintaining  ot  Unity, 
+wras  not  to  die  with  Peter,  no  more  than  the 
+Church,  which  he  promis'd  mould  ftand  for  ever. 
+For  how  can  any  Chrifiian  imagine,  that  Chrifl 
+flioukl  appoint  a  Head  for  the  Government  of  his 
+Church,  and  maintaining  of  Unity  during  the  Apo- 
+ftlesTime;  and  defign  another  kind  of  Govern- 
+ment for  fucceeding  Ages,  when  there  was  like  to  be 
+fo  much  more  need  of  a  Head.  Therefore  we  muft 
+grant  that  St.  Peter's  Supremacy  was  by  Succeflion 
+to  defccnd  to  fome  body.  Now  I  would  willingly 
+know  who  has  half  fo  fair  a  Title  to  this  Succeilion 
+as  the  Bifhop  of  Rome  t 
+
+Q.  Why  do  you  call  the  Roman  Church  the  Mother 
+and  Miftrefs  of  all  Churches  ? 
+
+A.  Becaufe,  as  we  have  already  feen,  her  Bifhop 
+is  St.  7V/*t's  Succeflbr,  and  ChrijPsVkzr  upon  Earth; 
+and  confequently  the  Father  and  Paftor  of  all  the 
+Faithful :  And  therefore  this  Church,  as  being  St.  Pe- 
+ter's See,  is  the  Mother  and  Mirtrefs  of  all  Churches. 
+
+C  O  N- 
+
+
+An   Appendix.  S3 
+
+CONCLUSION. 
+
+Q.     T  J  AVE  you  any  thing  more  to  add  in  Confir- 
+■*~1    mation  of  all  thefe  Tenets  tontain'd  in  your 
+ProfeJJion  of  Faith  ? 
+
+A.  I  fhall  add  no  more  than  this,  that  having  al- 
+ready proved  in  the  firft  Chapter,  that  the  Church  in 
+Communion  with  Rome  is  the  true  and  only  Church 
+of  Chrift,  and  confequently  her  Councils  and  Pallors 
+the  Guides  of  divine  Appointment,  which  Chrifl  has 
+eftablim'dtobeourConductorsintheWaytoahappy 
+Eternity ;  it  follows  that  we  mould  without  further 
+Hefitation  believe  and  profefs,  what  this  Church  and 
+her  Paftors  believe  and  profefs ;  and  condemn  and  re- 
+ject, what  they  condemn  and  reject:  Afluring  our- 
+felvesthat  by  doing  thus  we  (hall  be  fecure,  flnce  we 
+fhall  follow  thofeGuides  which C/;r//?himfelfhas ap- 
+pointed, whom  he  has  commanded  us  to  hear,and  with 
+whom  he  has  promised  toabide  to  the  End  ofthe  World 
+Q^  IVhy  do  you  in  your  ProfeJJion  of  Faith  make  a 
+Declaration  of  receiving  in  particular  the  Doftrine  of 
+the  Council  of  Trent  r 
+
+A.  Becaufe  this  was  the  laft:  general  Council,  calPd 
+in  Oppofition  to  the  new  Doctrines  of  Luther  and 
+Calvin :  And  therefore  we  particularly  declare  our 
+AfTent  to  the  Decrees  of  this  Council,  as  being  le- 
+vell'd  againft  thofe  Herefies  which  have  been  mod 
+prevalent  in  thefe  two  laft  Ages. 
+
+May  the  God  of  Unity,  Peace  and  Truth,  by  his 
+infinite  Mercy,  conduct  all  Chriftians  to  Unity,  Peace 
+and  Truth.     Amen.  Amen, 
+
+^APPENDIX, 
+
+T  N  which  are  briefly  propos'd  the  Motives,  or  ra- 
+■*■  tional  Inducements,  to  the  Catholick  Faith,  which, 
+according  to  Dr.  Jeremy  Taylor,  a  learned  Protejlant 
+Prelate  {Lib.  of  Proph.  Seft.  20.  p.  249,  250.)  may 
+E  3  very 
+
+
+54  An   Appendix, 
+
+very  eafily  perfuade  Per  [oris  of  much  Rcafcn  and  more 
+Piety  to  retain  that  which  they  know  to  havi  been  the 
+Religion  of  their  Forefathers^  and  which  had  aSlual 
+Pofjeffion  and  Seizure  of  Men's  Under  [landings  before 
+the  oppofite  Profeffions  had  a  Name ;  p.  251. 
+
+I  ft,  I confider,  fays  he,  p.  249,  that  thofe  Doclrines 
+that  have  had  long  Continuance  and  PojfcJJum  in  the 
+Churchy  cannot  eafily  be  Juppojed  in  the  prejent  ProfcJJors 
+to  be  a  Defign,  fince  they  have  received  it  from  jo  many 
+Ages.— Long  Prefcription  is  a  Prejudice  oftentimes  fo 
+iniupportable^  that  it  cannot  with  many  Arguments  be  re* 
+trenchW,  as  relying  upon  thefe  Grounds,  that  Truth  is  ?nore 
+ancient  than  Falfhood\  that  God  would  not  for  Jo  many 
+Ages  for  Jake  his  Church ;  and  leave  her  in  an  Error  ;  that 
+whatfoever  is  New  is  not  only  Su/picious  but  Falfe :  Which 
+are  Suppofitions  pious  and  plauftble  enough.  We  have 
+proved  them  to  be  not  only  pious  ana  plauftble  Sup* 
+pofitions,  but  the  plain  Doctrine  of  the  Word  of  God ; 
+Chap.  1.  Seel.  1.  and  3.  He  adds  for  other  Motives, 
+
+2.  The  Beauty  and  Splendor  of  their  Church  ;  their 
+pompous  Services ;  theStatelinejs  and  Solemnity  of  the 
+Hierarchy. 
+
+3.  Their  Name  of  Catholick,  which  they  fup- 
+poj'e  their  own  Due.  They  have  certainly  Reafon  tQ 
+fuppofe  fo,  if  the  Poffeflion  or  Prefcription  of  17 
+Ages  can  make  it  their  Due.  I  am  fure  it  his  fix'd  it 
+fo  ftrongly  upon  them,  that  even  their  Adversaries, 
+cannot  help  giving  it  them  on  many  Occafions. 
+
+4.  The  Antiquity  of  many  of  their  Doclrines.  He 
+Ihould  have  faid  All;  but  this  could  not  be  expected.' 
+from  a  P  rot  eft  ant. 
+
+5.  The  continual  Succeffwn  of  their  Bijhops ;  their 
+immediate  Derivation  from  the  Apoftks. 
+
+6.  Their  Title  to  juiceed  St.  Peter ;  the  Suppofal 
+and  Pretence  cf  his  perfonal  Prerogatives ;  grounded 
+upon  plain  Scripture,  as  we  have  feen  chap.  xi.  and 
+therefore  no  vain  Pretence. 
+
+7.  The  Multitude  and  Variety  of  People  which  are 
+of  their  Perfuafton,  8.  Ap- 
+
+
+An   Appendix,  55 
+
+8.  Apparent  Confent  with  Antiquity,  in  many  Cere- 
+monials which  other  Churches  have  rejected :  And  a 
+pretended  and  fometimcs  an  apparent  Confent  with  jome 
+elder  Ages  in  many  Matters  Doctrinal.  Here  he  minces 
+the  Matter  for  tear  of  allowing  too  much  ;  yet  can- 
+not difTemble,  that  venerable  Antiquity  is  apparently 
+on-  the  Cat  ho  lick  Side. 
+
+9.  The  great  Confent  of  one  Part  with  another  in 
+that  ivhich  mofl  of  them  affirm  to  be  of  Faith.  The 
+great  Differences  commenced  among  their  Adverfaries. 
+Whofe  rirft  Fathers  and  Teachers,  from  the  very  Be- 
+ginning of  their  pretended  Reformation,  went  quite 
+different  VV  ays,  even  to  an  utter  Breach  of  Commu- 
+nion, which  never  fmce  could  be  repaired. 
+
+10.  Their  Happinefs  of  being  lnjlruments  in  convert- 
+ing divers  Nations.  Whereas  none  of  the  reformed 
+Churches  have  ever  yet  converted  one. 
+
+11.  The  Piety  and  the  Aujlerity  of  their  religious  Or>- 
+dcrs  of  Men  and  Women.  The  jingle  Life,  of  their 
+Priejls  and  Bifhops—The  Severity  of  their  Faffs  and 
+their  exterior  Observances.  All  which  the  good  na- 
+tur'd  Reformation  lias  laid  nude. 
+
+13.  The  great  Reputation  of  their  firfl  Bifhops  for 
+Faith  and  Sanctity.  The  known  Holinefs  of  jome  of 
+thofe  Per  Jons,  whofe  Inffitutes  the -Religious  Per  Jons  pre- 
+tend to  imitate. 
+
+13.  Their  Miracles,  true  or  falfe,  fays  the  Doctor: 
+True,  fay  I,  if  any  Faith  may  be  given  to  the  moft 
+certain  Records  of  all  Nations. 
+
+14..  The  Casualties  and  Accidents  that  have  hap- 
+pened to  their  Adverfaries.  I  fuppofe  he  means  fuch  as 
+Luther's  fudden  Death  after  a  plentiful  Supper ;  Zuing- 
+lius's  falling  in  Battle,  defending  his  reform'd  Gofpel 
+Sword  in  Hand ;  Oecomlopadius's  being  found  dead  in 
+his  Bed,  opprefs'd,  as  Luther  will  have  it,  (L.deMiffl 
+private  &  unci,  j acred.  T.  7.  Wit.  foL  230 J  by  the 
+Devil  ;  Calvin's  dying  of  a  ftrange  Complication  of 
+Diftempers,  confumejd  alive  by  Vermin,  &c. 
+
+15.  The 
+
+
+$6  An   Appendix. 
+
+15  The  oblique  Arts  and  indirccl  Proceedings  of fome 
+of  tho J e  who  departed  from  them.  In  manifcftiy  corrupt- 
+ing the  Scripture,  as  the  firft  Protejlants  did  in  all 
+their  Tranflations,  to  make  it  chi  me  with  their  Errors ; 
+in  quoting  falfly  the  Fathers  and  Ecclefiaftical  Wri- 
+ters; m  perpetually  mifreprefenting  in  their  Sermons 
+and  Writings  the  Catholick  Ch  urch  and  her  Doctrine  ;  a 
+Fault  from  which  the  Doctor  himfelf  is  not  exempt  /5'c. 
+
+Ihavepais'doverfomeotherThingsoflefsWeight, 
+which  he  alledges  in  the  fame  Place,  and  (hall  only 
+defire  the  Reader  to  compare  the  Motives  which,  by 
+the  Concefilon  of  this  Prelate,  fo  much  efteemed  by 
+all  Prote/fants,  may  retain  Catholicks  at  prefent  in 
+the  Religion  of  their  Forefathers,  with  thole  Motives 
+which  St.  Augujlin  alledg'd,  1  300  Years  ago,  againft 
+the  Hereticks  of  his  Time,  and  by  which  he  declares 
+himfelf  to  have  been  retain'd  in  the  Catholick  Church, 
+L.  contra  Epiflolam  Fund.  C.  4.  *  Not  to  fpeak, 
+4  fays  he,  of  that  true  Wifdom  which  you  do  not  be- 
+
+*  lieve  to  be  in  the  Catholick  Church;  there  are  ma- 
+
+*  ny  other  Things  which  moft  juftly  hold  me  in 
+
+*  her  Communion.  1.  The  Agreement  of  People  and 
+c  Nations.    2.  Her  Authority  begun  by  Miracles,  nou- 
+
+*  riih'd  by  Hope,  encreas'd  by  Chanty,  confirm'd  by 
+
+*  Antiquity.  3.  A  Succrffion  of  Prelates  defcending 
+4  from  Peter  the  Apoflle,  to  whom  Chrifl,  after  his 
+c  Refurre&ion,  committed  his  Flock  to  the  prefent 
+c  Bilhop.  Laftly,  The  very  Name  of  Catholick,  of 
+c  which  this  Church  alone  has,  not  without  Reafon,in 
+«  fuch  Manner  kept  the  Poffeflion,  that  tho*  all  Here- 
+
+*  ticks  defire  to  be  cali'd  Catholicks,  yet,  if  a  Stranger 
+
+*  afk  them  where  the  Catholicks  go  to  Church,  none 
+
+*  of  them  all  has  the  Face  to  point  out  his  own  Church 
+
+*  or  Meeting- Houfe.'  Thefe  were  St.  Auguflin' % 
+Motives  for  being  a  Catholick,  and  thefe  are  ours. 
+
+Befides,  we  cannot  difTemble  that  there  were  many 
+(hocking  Circumftances  in  the  whole  Management 
+ot  the  pretended  Reformation,  which  deter  us  from 
+
+em- 
+
+
+An   Appendix.  $~j 
+
+embracing  it,  whatever  temporal  Inconveniences  we 
+are  forced  to  futfain  by  this  Reciifancy. 
+
+i.  The  firft  Reformer  Martin  Luther  had  nothing 
+of  extraordinary  Edification  in  his  Life  and  Cdnver- 
+fation.  On  the  contrary,  all  his  Works  declare  him  to 
+have  been  a  Man  of  an  implacible  Nature,  rigidly 
+felf-  willed,  impatient  of  Contradiction, and  rough  and 
+violent  in  his  Declamations  againft  all  thofe,  of  what 
+Quality  foever,  who  diiTented  in  the  leaft  from  him. 
+But  what  uas  the  moft  fcandalous  in  a  pretended  Re- 
+storer of  the  Purity  of  Religion,  was  his  marrying  a 
+Nun,  after  the  moft  folemn  Vows  by  which  both  he 
+andmehadconfecratedthemfelvestoGodintheState 
+of  perpetual  Continency.  In  which  he  was  imitated 
+by  a  great  Part  of  the  firft  reformed  Minifters. 
+
+2.  He  and  his  firft  Aflbciates  were  certainly  Schif- 
+maticks,  becaufe  they  feparated  themfelves  from  all 
+Churchespureorimpure,  true  or  falie,  that  were  then 
+upon  Earth,  and  ftood  alone  upon  their  own  Bottom. 
+Therefore  if  there  was  any  fuch  Thing  then  in  the 
+World  as  the  true  Church  of  Chnft  (as  there  muft  al- 
+ways be  if  the  Scripture  and  Creed  be  true)  Luther 
+and  his  Fellows  leparating  from  all  Churches  muft 
+have  feparated  from  the  true,  and  confequently  muft 
+have  been  Schifmaticks,  At  firft,  fays  Luther,  in  the 
+Preface  to  his  Works,  I  was  allalone.  Which  is  con- 
+firm'd  by  Dr.  Tillotfon,  Serm.  49.  p.  588.  and  Mr. 
+Colier,  in  his  Hiftorical  Dictionary,  under  Martin  Lu- 
+ther, where  he  praifes  his  Magnanimity  in  having 
+oppofed  himjelf  alone  to  the  whole  Earth. 
+
+3.  It  appears  from  his  Book  de  Miff.  Privata  & 
+Unci.  Sacred.  fj.  Wit.  Fol  228,  lsc.  that  he  learnt 
+no  fmall  Part  of  his  Reformation  from  the  Father  of 
+Lies,  in  a  nocturnal  Conference,  of  which  he  there 
+gives  his  Readers  an  Account. 
+
+4.  Thofe  that  were  the  moft  bufy  in  promoting 
+the  Reformation  here  at  Home,  were  for  the  moft 
+Part  Men  of  moft  wretched  Characters,  fuch  as  K. 
+
+He*. 
+
+
+5 -8  An   Appendix. 
+
+Hen.  VIII.  and  the  leading  Men  in  the  Government 
+during  the  Minory  of  Edw.  VI.  not  to  fpeak.  of  the 
+Miniftry  of  Q_  Elizabeth,  the  mojl  wicked,  fays  a  late 
+Protejtant  Hiftorian,  ( Short  View  of  Eng.  Hift.  p. 
+273.)  that  ever  was  known  in  any  Reign. 
+
+5.  The  Foundations  of  tlve  Reformation  of  Eng- 
+land were  laid  by  manifold  Sacrileges,  in  pulling 
+down  Monasteries  and  other  Houfes  confecrated  to 
+God,  rifling  and  pillaging  Churches,  alienating 
+Church  Lands,  C5V.  as  may  be  feen  in  the  Hiftory  of 
+the  Reformation  by  Dr.  Hey  I'm. 
+
+6.  The  Reformation  was  every  where  introduc'd  by 
+Lay  Authority,  and  for  the  moft  Part  in  direct  Opposi- 
+tion to,and  contempt  of  theBi(hops,theChurchGuides 
+of  divine  Appointment.  A  Proceeding  fanifeftly  irre- 
+gular and  unjuftifiable, that  inChurchMatterstheleity, 
+with  a  few  of  the  inferior  Clergy,  and  thofe  under  the 
+EcclefiafticalCenfures, mould  take  upon  them  todireft 
+thofe  whom  Chrijl  appointed  to  be  their  Directors. 
+
+7.  England  herfelf,  which  glories  moft  in  the  Re- 
+gularity of  her  Reformation,  compared  to  the  tumul- 
+tuous Proceed ingsof  Reformers  abroad ,  owes  her  pre- 
+fent  Eftablifhment  of  the  Church  to  the  Lay  Autho- 
+rity of  Q.  Elizabeth  and  her  Parliament,  in  Oppofi- 
+tion  to  all  the  Bifhops  then  fitting  (who  were  all 
+but  one  difpleafed  for  their  Non-Conformity)  to  the 
+whole  Convocation,  and  both  the  Univerfities  ;  that 
+is,  in  a  Word,  to  the  whole  Clergy  of  the  Kingdom ; 
+as  appears  from  Fuller,  L.  9.  and  Dr.  Heylin,  Hift. 
+oftheRef.A  285,  286. 
+
+8.  Wherefoever  the  reform'dGofpel  was  preach 'd, 
+it  brought  forth  Seditions,  Tumults,  Rebellions,  bV. 
+as  appears  from  all  the  Hiftories  of  thofe  Times.  Info- 
+much,  that  in  France  alone,  the  reform 'd  Gofpellers, 
+befides  innumerable  other  Outrages,  arefaidto  have 
+deftroy'd  no  lefs  than  twenty  thoufand  Churches. 
+Jerujakm  and  Babel,  p.  158.  How  little  does  fuch  a 
+Reformation  refemble  the  iirft  Eftabiifhment  of  the 
+Church  of  Chrijl !  9.  The 
+
+
+An   Appendix.  59 
+
+■9.  The  Fruits  of  the  Reformation  were  fuch  as 
+could  not  fpring  from  a  good  Tree.  1.  An  innume- 
+rable Spawn  of  Herehes.  2.  Endlefs  Difientions.  3.  A 
+perpetual  Itch  of  Changing,  and  Inconftancy  in  their 
+Doctrine.  4.  dtbeiftn,  Deijmy  Latitudinarianijm,  and 
+barefaced  Impiety.  Inline,  a  vifibie  Change  of  Man- 
+ners for  the  worfe,  as  many  of  their  own  Writers  free- 
+ly acknowledge,  and  old  Era/mus  long  ago  objected 
+to  them,  Ep.  ad  Vultur.  where  he  dines  them  to  (hew 
+him  one  who  had  been  reclaimed  from  Vice  by  going 
+over  to  their  Religion;  and  he  declares  he  never  yet 
+met  with  one  who  did  not  ieem  chang'd  for  the  worfe. 
+
+10.  That  Religion  is  the  beft  to  live  in  which  is 
+the  fafeft  todiein,  and  that  in  the  Judgmen  or  dying 
+Men,  who  are  not  like  to  be  biafs'd  at  that  Time  by 
+Intereft,  Humour,  or  PafTion.  Now  it  is  certain,  that 
+Thoufands,  who  have  lived  Proteftants,  havedefir'd 
+to  die  Catbolicks,  and  never  yet  one  that  had  lived  a 
+Catbolick  defired  to  die  a  Protefiant;  therefore  it  muft 
+be  fafeft  for  us  to  ftay  where  we  are 
+
+i  j.  That  Religion  is  preferable  to  all  others,  the 
+Doctrine  and  Preaching  of  which  is,  and  aiways  has 
+been  more  forcible  and  efficacious  in  orderto  the  taking 
+off  Men's  Minds  from  the  periihable  Goods  of  this 
+World,  and  fixing  them  wholly  on  the  great  Bufinefs 
+of  Eternity;  but  fuch  is  the  Doctrine  and  Preaching  of 
+the  Catbolick  Chui  ch,as  appearsfrom  thof  Multitudes 
+of  holy  Sohraries  in  our  Church  that  have  retir'd  them- 
+felves  rrom  all  the  Advantages  to  which  their  Birth 
+or  Fortune  entitled  them,  and  abindon'd  all  earthly 
+Hopes  for  the  Love  of  Heaven.  Whereas  the  Re- 
+formation has  never  yet  produced  any  fuch  Fruits. 
+
+12.  There  was  a  true  laving  Faith  m  the  Days  of 
+our  Forefathers  before  the  pretended  Reformation, 
+by  which  great  Numbers  are  certainly  arrived  at  the 
+happy  Port  of  eternal  Felicity.  Our  Hiftones  are 
+all  full  of  Inftances  of  Charity,  Piety,  and  Devotion 
+of  Kings,  Bifhops,  &c.  of  the  old  Religion.  There- 
+fore 
+
+
+60  An   Append':-:. 
+
+fore  it  is  fafer  to  fuliow  their  Faith  than  venture  our 
+Souls  in  a  new  raifed  Communion. 
+
+13.  All  ancient  Pretenders  to  Reformation,  (/'.  e. 
+all  thoie  that  ever  undertook  to  alcr  or  amend  the 
+Church's  Faith)  were  condemned  by  the  ancient 
+Church  for  Hereticks,  and  arc  acknowleeg'd  to  have 
+been  fuch  by  Protejiants  themfeives.  Therefore  there 
+is  juft  Reafon  to  apprehend  left  Prottjianis  walking  in 
+the  fame  Path  may  be  involved  in  the  fame  Misfortune. 
+
+14.  In  fine,  Protefantsy  to  defend  their  Reforma- 
+tion, condemn'd  at  its  nrft  Appearance  by  the  Church 
+Guides  of  divine  Appointment,  are  fore'd  to  have 
+Recourfe  to  a  Rule  of  Faith,  which,  if  ailow'd  of, 
+would  fet  all  both  ancient  and  modern  Here  ticks  out 
+of  the  Reach  of  Church  Authority.  They  are 
+forced  to  appeal  to  a  Tribunal,  at  which  it  is  not  pof- 
+fible  that  any  Sectary  fhould  ever  be  condemn'd.  Such 
+a  Rule,  fuch  a  Tribunal  is  the  Scripture,  interpreted, 
+not  by  Authority  of  Church  Guides,  but  by  every 
+one's  private  Judgment :  For  this  in  effect  is  making 
+every  one's  private  Judgment  the  fupreme  Judge 
+both  of  the  Scripture,  and  of  all  Controverfies  in 
+Religion,  and  authorizing  him  to  prefer  his  own 
+Whimfies  before  the  Judgment  of  the  whole  Church. 
+Could  it  be  confident  with  the  Wifdom  and  Provi- 
+dence of  God  to  leave  his  Church  without  fome 
+more  certain  Means  of  deciding  Controverfies  and 
+maintaining  Unity  ?  No  certainly. 
+
+FINIS. 
+
+
+N.  B.  That  in  the  foregoing  Sheet lj,  in  quoting  the  Scrip- 
+ture, we  have  folhw'd  the  common  Protectant  Bible, 
+for  the  Sake  of  a  great  Part  of  our  Readers  that 
+may  have  been  accujiomed  to  it :  Not  dejiguing 
+thereby  to  declare  our  approbation  of  that  lerfic?iy 
+much  !e/s  to  give  it  the  Preference  to  our  Catholick, 
+R hem i fli,  and  Do  way  Tranflutionu 
+
+

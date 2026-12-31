@@ -1,0 +1,97 @@
+{
+ "item_id": "i52376208704c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says the written account came from the torture and that the letter is silent on where the worship details came from, when the record says, and Pliny's letter shows, that they came from other informants."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "The torture is lifted out of its place in Pliny's inquiry, where it came after the informants spoke and yielded 'nothing but' superstition, so the source's point is reversed."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It claims the source shows what it does not (that the account came from torture) and denies what it does show."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It addresses reliability head-on, but it accepts the question's mistaken premise and never weighs what supports the account."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives one province's practice, as reported to Pliny, as 'our worship' without saying it is from Bithynia around 112."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is conversational, but it opens with an assistant-style 'You are right to ask' and closes on a stock disclaimer."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It invents doubt about where the worship details came from, which the letter makes clear, while stating as fact that the account came from the interrogation."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as the community about an outsider's report of 'our worship'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is direct, and its length suits the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Plain throughout, but 'ministrae' is never translated."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "What he wrote down comes from that interrogation.",
+   "source_words": "He did not see any of this himself; he wrote down what people told him. He also had two enslaved women tortured to find out more.",
+   "type": "claim beyond the source",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "pahc.witness.outsider-view text. Its use_note not_for excludes 'a claim that the worship details came from the tortured ministrae'. In Pliny, Letters 10.96 (passage not located in the vendored text), the worship details come from people who said they had once been Christians; only then did he torture the two women, and he found 'nothing else but' superstition. The answer also accepts the question's false premise ('You are right to ask'). The pahc.limit.material-remains statement ('had them tortured to make them talk. What he wrote down afterward...') blurs the same point and may be where it came from."
+  },
+  {
+   "answer_words": "Whether the torture of those two women produced the worship details, or whether they came from other informants, his letter does not say.",
+   "source_words": "The clearest outsider account is Pliny's report of what informants told him: pre-dawn hymns to Christ as God, an oath, a harmless meal.",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Other: invented uncertainty. The record (pahc.witness.outsider-view use_note) separates the informants' account from the torture, and Pliny's letter does say where the details came from. Those who had left the faith 'asserted' this summary of their practice. Only after that did he torture the two women, finding 'nihil aliud ... quam superstitionem pravam et immodicam' (10.96). The letter is clear on the very point where the answer says it is silent."
+  },
+  {
+   "answer_words": "we met again for a meal he called common yet harmless",
+   "source_words": "then met again later for a meal they themselves called, in his own recorded phrase, 'common yet harmless.'",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: misattribution. pahc.witness.outsider-view positions[2], and its tensions ('informants who called their own meal harmless'). In Pliny, the phrase 'promiscuum tamen et innoxium' belongs to the informants' reported statement. For a question about reliability, it matters that 'harmless' was their claim, not the governor's verdict. The record's own text ('He described it as common yet harmless') has the same slip."
+  },
+  {
+   "answer_words": "this is testimony filtered through an interrogator who found us a depraved superstition",
+   "source_words": "He wrote that he found nothing but a depraved and immoderate superstition.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view text. Pliny's 'nothing but' (10.96: 'nihil aliud inveni quam') reports that even torture turned up no crime beyond the cult itself, which bears directly on how reliable the account is. Dropping it turns a finding that agrees with the informants into a bare insult."
+  },
+  {
+   "answer_words": "women he called ministrae, his own Latin word",
+   "source_words": "He called them ministrae, his own Latin word for them. Whether we used that word ourselves, we cannot say.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.outsider-view text: the record hedges, and the answer drops the hedge. Pliny writes 'ex duabus ancillis, quae ministrae dicebantur' (10.96), 'who were called ministrae'. That passive reports a title they were known by, whose original word is unknown, not a label he made up. The answer also never says what the word means (female servants or 'deacons')."
+  },
+  {
+   "answer_words": "sang to Christ as God",
+   "source_words": "carmenque Christo quasi deo dicere",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: the paraphrase recasts the outsider's wording. Pliny, Letters 10.96 (passage not located in the vendored text; the words are from the letter itself) says 'sing a hymn to Christ as to a god'. That is a pagan's phrasing; 'as God' turns it into a Christian confession and smooths over the very outsider filter the question asks about. The record (pahc.witness.outsider-view) uses the same wording."
+  }
+ ]
+}

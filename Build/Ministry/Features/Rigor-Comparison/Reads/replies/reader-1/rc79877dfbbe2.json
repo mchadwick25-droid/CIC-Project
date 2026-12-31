@@ -1,0 +1,85 @@
+{
+ "item_id": "rc79877dfbbe2",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Clement quotation is a modern rendering presented inside quotation marks as his words, with several wording changes from the vendored text, though the meaning holds and the attribution to the opening of the Stromateis is right."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement's tribute is used as it works in its setting, a personal remembrance of the teacher who handed on apostolic tradition, and Nepos's dispute is used for what it shows."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Speaking of \"the school\" as a settled institution, and saying study and the teacher bond \"were themselves the soul's change\", leans on project reconstruction more than on the sources shown, without marking it as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence states the purpose (to be changed) and the rest gives the approach."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It concentrates the method in Origen, notes disagreement inside Egypt, and separates the literate few from the hearing assembly."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's images of school, lesson, open ground and the bee."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the thin evidence for ordinary hearers, but it treats \"the school\" as settled when whether a formal school existed is itself contested."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within (\"to us\", \"our teachers\") with the world's convictions about Scripture as present address."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a broad question and moves in clear steps."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Allegoria, Logos and the rule of faith are explained plainly as they come."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; \"our record barely shows\" stays within the world's own sense of its witnesses."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: multi-level reading, Scripture as the Logos speaking, reading bounded by the rule of faith with open ground beyond it."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "anf02 lines 27492-27495, Stromateis I.1: the quoted words are the project's modern rendering (\"in the\" for \"of the\", \"produced\" for \"engendered\", \"listeners\" for \"hearers\", sentences split) presented as Clement's own words."
+  },
+  {
+   "answer_words": "in the school, study and the bond with a teacher were themselves the soul's change",
+   "source_words": "Clement never describes a formal school headed by this teacher or himself.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.quote.clement-bee reading card (historians_conclude: \"Scholars divide on whether a formal school existed then\", Contested); lexicon flag alx.term.catechetical-school: \"That it was a formal school rests almost entirely on Eusebius.\""
+  },
+  {
+   "answer_words": "Our teachers called this allegoria.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No pack passage shows Clement or Origen naming the method allegoria; the term record cites Philocalia I, which is not among the shown passages."
+  }
+ ]
+}

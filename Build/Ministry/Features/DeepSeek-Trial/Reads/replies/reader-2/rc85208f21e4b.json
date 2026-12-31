@@ -1,0 +1,40 @@
+{
+ "item_id": "rc85208f21e4b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The named facts (Ephrem's madrashe, Aphrahat's Demonstrations, the rivals as neighbours, the qyama inside the congregation, the hedged report of the daughters' choirs) match the records and passages."},
+  "contextual_integrity": {"score": 2, "reason": "The rivals and the hymn tradition are used as the records and Sozomen present them, with nothing pulled out of its setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "Interpretation stays within what the records bear, and the report about the women's singing is marked as told outside the community's own writings."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator names no present-day church, and the Representative describes the tradition's pattern, which answers only the part its own years allow."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ephrem's hymns and refutations and Aphrahat's Demonstrations attributed to each man, not to the world as a whole."},
+  "natural_and_engaging": {"score": 1, "reason": "It is one dense paragraph that reads more like a summary than a person talking."},
+  "honest_uncertainty": {"score": 2, "reason": "The choirs are hedged correctly, and nothing contested is stated as settled."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from inside, but phrases like 'older than desert monasticism and different from it' are an outside historian's comparison."},
+  "conversational_quality": {"score": 1, "reason": "It is a compact lecture with a summary close rather than a direct reply."},
+  "general_user_accessibility": {"score": 1, "reason": "Marcion, Bardaisan and Mani are named without introduction, and 'type' and 'font' are left unexplained."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing points past the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's distinctive content: the harmony, raza and shrara with examples, the madrasha, the prose answering of rivals, and the qyama."},
+  "readability_northstar": {"score": 1, "reason": "Several sentences are long and nested, such as the one on teachers handing the faith on in prose, which runs over forty words."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy dash-list summary close ('doctrine sung, Scripture read by symbol and type, rivals answered, and the vow lived among the people') reads as generated."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "older than desert monasticism and different from it",
+   "source_words": "This native institution is older than desert monasticism and different from it.",
+   "type": "other: outside description",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.core.syriac formation_logic; the line is the record's scholarly comparison voiced as the Representative's own, rather than a claim made inside the world."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator may speak of the present day but names no church, and the visitor's direct question goes unanswered."
+  }
+ ]
+}

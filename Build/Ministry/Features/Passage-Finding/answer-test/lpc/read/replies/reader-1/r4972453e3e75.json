@@ -1,0 +1,46 @@
+{
+ "item_id": "r4972453e3e75",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Psalm 22 rendering matches the NPNF text clause by clause, but 'Augustine said this to his people' asserts an audience and setting the source does not give."},
+  "contextual_integrity": {"score": 0, "reason": "Augustine calls the cry 'not the words of righteousness, but of my sins', and the next section says God 'wilt not hear the unclean words of sins', so the reply's use of it to show the cry was accepted inside the faith reverses its place in his argument."},
+  "interpretive_fidelity": {"score": 0, "reason": "'So the cry of not knowing why stood inside our faith, not outside it' is presented as teaching, but it is the reply's own supposition and runs against the passage."},
+  "answers_the_question": {"score": 1, "reason": "It answers early that the writings give no rule, but then speaks to a cry of not knowing why, not to anger, which is what the visitor asked about."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One exposition by Augustine is made into what 'stood inside our faith' for the whole people."},
+  "natural_and_engaging": {"score": 1, "reason": "It is spoken plainly, but offers no word for the visitor's grief over their mother and reads cool for the moment."},
+  "honest_uncertainty": {"score": 1, "reason": "It honestly says there is no rule on anger, but then states its own reading of the cry as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('our writings', 'The life we lead was cut to the shape of that Cross')."},
+  "conversational_quality": {"score": 1, "reason": "A theological exegesis of a Latin Psalter verse is a little indirect for a grieving person's simple question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The old self nailed to the Cross' and 'the words of my sins' are left unexplained, and an ordinary reader will struggle with them."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+  "depth_score": {"score": 1, "reason": "It brings a real text and image, but leaves out Augustine's own turn in the same passage: learning to cry not with the words of sins but with words of turning to God."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 6, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "So the cry of not knowing why stood inside our faith, not outside it.",
+   "source_words": "But Thou dwellest in the holy place, and therefore wilt not hear the unclean words of sins.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Exposition on Psalm 22, sections 2-4, npnf108 lines 3289-3295. Augustine names the cry 'not the words of righteousness, but of my sins' and urges crying instead 'with the words of turning to Thee for life eternal'. He does not present the cry as an accepted part of faith."
+  },
+  {
+   "answer_words": "He did not strike that cry out. In his reading it is our own old self that speaks it, nailed to the Cross, and it is spoken there, not hidden somewhere else.",
+   "source_words": "For these are not the words of righteousness, but of my sins.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf108 lines 3289-3295. The passage places the cry among the words of sins of the old man, which is to be put to death, so 'spoken there, not hidden' implies a sanction the text does not give."
+  },
+  {
+   "answer_words": "Augustine said this to his people",
+   "source_words": "a claim that the passage dates the exposition or says where it was given",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.quote.the-old-man-nailed-to-the-cross-speaks, use_note.not_for. Nothing in the passage says this exposition was preached to a congregation."
+  }
+ ]
+}

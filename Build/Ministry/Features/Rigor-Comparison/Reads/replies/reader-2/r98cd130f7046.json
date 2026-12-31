@@ -1,0 +1,93 @@
+{
+ "item_id": "r98cd130f7046",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Today the Assyrian Church of the East still keeps this same order at the font' is an invented and unsupported fact, and it contradicts the reply's own statement that no order survives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's house-on-the-Stone image from Demonstration I, which is about faith and its works, is used fairly loosely as the stage of 'joining' after the water."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It claims a living church keeps 'this same order', though by its own account no order is known that could be compared."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says plainly that no step-by-step order survives and offers the pieces, which is the honest partial answer, but it gives no ordering even where one is attested, such as the vow before the water."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Aphrahat's image is credited to 'our sage', but sung and taught elements are presented as how the whole community joined, without marking whose voice each comes from."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and warm, with the world's own images of the font as womb, the sealing and the king's dwelling."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that the sequence is lost, but undercuts that with a confident claim of continuity to the present day."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks mostly from inside, but 'Today the Assyrian Church of the East' and 'our record' step outside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sealing' and 'the covenant' are used without any explanation of what the sealing was."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It frames things by 'Today' and names a later church body, the Assyrian Church of the East, as known."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives real pieces of the tradition: the womb-font, the sealing, the covenant vow before the water, and Aphrahat's house of faith."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Today the Assyrian Church of the East still keeps this same order at the font.",
+   "source_words": "We cannot walk you through our services step by step. No order of worship survives from us",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence statement; rubric measure 11 forbids 'today' framing and naming a later church body as known."
+  },
+  {
+   "answer_words": "Today the Assyrian Church of the East still keeps this same order at the font.",
+   "source_words": "a claim that borrows a church order from another place or later period",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.limit.ritual-sequence use_note not_for; no record or passage supports continuity with a modern church's rite, and the reply has just said no order survives to compare."
+  },
+  {
+   "answer_words": "Who stood where at the font, and what was said in what order, our record never wrote down.",
+   "source_words": "",
+   "type": "other: project vocabulary in the voice",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "'Our record' is the project's term for its evidence base, copied from the honest-limit record's wording."
+  },
+  {
+   "answer_words": "our hymns sang the font as a womb. Each one who came through it had the sealing set on them. For some, the covenant vow was taken before the water.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The cited Ephrem Nisibene and Aphrahat passages for syr.limit.ritual-sequence are listed as unresolved, so these claims rest on the record alone and cannot be checked against the pack."
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "item_id": "rb0a94f7b6e58",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Origen quotation is a faithful modern rendering of Contra Celsum II.56, but the claim that councils fixed the list of books 'for the whole Church' is overstated, and the three grounds for the rule of faith have no source in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Origen's argument from the disciples' courage is used as it works in Contra Celsum II.56, as an answer to the charge that the resurrection was invented."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-part case for the rule of faith (unbroken practice, agreement among churches, match with apostolic writings) is given as the tradition's own reasoning without support or marking."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens by saying what rests on firmest ground, then names the gaps and says the ground was trust in witnesses, not proof."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Origen's argument and Athanasius's argument distinct, and it limits the claim about formation to those who could read."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, with the world's own imagery, such as the martyrs' contempt for death as the risen Christ's signature."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the gap after the apostles, the limits of testimony and the silence of the villages plainly, without hedging everything away."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It is mostly spoken from inside the world, but phrases like 'a gap our sources do not fill' and 'reach us mostly through' describe the world from the outside, as an archive."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a searching question and stays direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Terms like martys and the rule of faith are explained or clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Theon says 'The councils that came after us would later fix the list of these books for the whole Church', which tells what happened after the world's own years."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own arguments: Origen's argument from the disciples' courage, Athanasius's argument from present power, and the meaning of martys as witness."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 14,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The councils that came after us would later fix the list of these books for the whole Church.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Theon speaks of later councils as known events after his own years. It is also overstated: no council of that era fixed the list for 'the whole Church'."
+  },
+  {
+   "answer_words": "We could show three things for it. Our practice ran unbroken as far back as our own memory reached, we agreed with the other churches we shared communion with, and our rule of faith matched the apostolic writings we read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source passage or record in the pack sets out this three-part case; it is presented as the teachers' own argument."
+  },
+  {
+   "answer_words": "Between the apostles and our first witnesses lies a gap our sources do not fill.",
+   "source_words": "",
+   "type": "other: speaks of the world's surviving sources from outside",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Framing taken from the project's own evidence language (compare alx.dw.record, 'there are real thin places'), not a claim in any source passage."
+  },
+  {
+   "answer_words": "“But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+   "type": "other: modernized rendering inside quotation marks",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 41593-41600 (Contra Celsum II.56): the meaning is kept, but the wording is not the edition's."
+  }
+ ]
+}

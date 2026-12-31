@@ -1,0 +1,12 @@
+source_file: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv3-provincija-1700-1835-hrv_zagreb1887.txt
+assignments:
+- row_id: batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv3-provincija-1700-1835-hrv_zagreb1887--batinic-djelovanje-sv3
+  work: 'Batinić, Djelovanje franjevaca u Bosni i Hercegovini, svezak III: Provincija 1700-1835 (Zagreb: Dionička tiskara, 1887)'
+  author: batinic
+  locus: 'The whole volume (file lines 13-13061); the index of persons and places for all three volumes from file line 11460. A host line number plus 3 gives the file line.'
+  atlas_ids:
+  - catholics-of-the-ottoman-balkans
+  role: context
+  confidence: provisional
+  note: 'A later history by a Bosnian Franciscan; its dates (1700-1835) fall after the candidate''s window, so it is context for the long aftermath. Its index covers all three volumes. Held ahead of S-25.'
+  language: hrv

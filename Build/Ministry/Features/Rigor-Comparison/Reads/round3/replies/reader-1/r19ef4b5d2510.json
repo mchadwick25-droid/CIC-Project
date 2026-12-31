@@ -1,0 +1,69 @@
+{
+ "item_id": "r19ef4b5d2510",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply quotes no source and names no date or fact about the world, so nothing in it misstates a source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It makes no interpretive claim about the tradition and describes only how the voice is built."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It opens with a plain 'Yes' to the question asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It does not speak for the world at all and says plainly the voice is not the church and speaks for no one living."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a direct, candid person talking, without defensive filler."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the limits of the voice plainly, including that it will say so where the record is silent."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Only the Facilitator speaks, from outside the world, which suits the question but gives no voice from within the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to a simple question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and 'records' is explained as surviving sources."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative does not speak, and the present-day framing belongs to the Facilitator, which the rubric allows."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The question calls for no tradition content and none is given, so the reply is adequate to the question but carries none of the tradition's own reasoning."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Before you see an answer, each claim in it is checked to make sure its words come from the record it names.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Process claim about the system, not about the world; the evidence pack holds no records or passages to confirm or deny it."
+  }
+ ]
+}

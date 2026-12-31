@@ -1,0 +1,46 @@
+{
+ "item_id": "r88b5cfa74fd1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "'So every teacher in Alexandria was trained by Pantaenus himself' is an invented fact that no source supports, although the Clement bee passage is rendered faithfully from Stromateis I.1."},
+  "contextual_integrity": {"score": 2, "reason": "Clement's tribute is used as a personal memory of a teacher, not as evidence of a formal school, and Gregory's account is placed correctly in Caesarea."},
+  "interpretive_fidelity": {"score": 0, "reason": "It draws an unsupported conclusion ('So every teacher ... was trained by Pantaenus') and states the post-Demetrius shift toward the bishop as fact."},
+  "answers_the_question": {"score": 1, "reason": "It concedes early that the formal school is held open, but it never says directly whether this undercuts the community's self-understanding."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps Clement's personal tribute separate from Eusebius's succession scheme, but the Pantaenus sentence turns one teacher into the source of all teachers."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking and uses the world's own image of the Sicilian bee."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the institutional question openly, then undercuts that by asserting a sweeping, certain claim about Pantaenus."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside ('A teacher among us', 'Origen left us')."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to the challenge and stays on the point."},
+  "general_user_accessibility": {"score": 2, "reason": "Didaskalos is explained, and the names are introduced in a way an ordinary adult can follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "It does not name van den Broek or any later scholarship as known, and frames the question through its own sources."},
+  "depth_score": {"score": 1, "reason": "It gives the distinction between teaching tradition and institution, with Clement's own words, but little of the tradition's reasoning about why the teacher-student bond mattered more than an office."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "So every teacher in Alexandria was trained by Pantaenus himself.",
+   "source_words": "Clement names no one; the editor and Eusebius take him to be Pantaenus. Scholars divide on whether a formal school existed then.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No source or record supports it; alx.quote.clement-bee reading card and use_note; Stromateis I.1 (anf02 lines 27483-27495) names several teachers in several lands, and the 'last' is unnamed."
+  },
+  {
+   "answer_words": "it weakened after the break between Origen and Demetrius, as the weight of formation moved toward the bishop's teaching",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage states this shift; it is the speaker's reconstruction, presented as fact."
+  },
+  {
+   "answer_words": "In our teaching tradition, study, questions and the bond between teacher and student were themselves the path of the soul's change.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on records (alx.core.alexandria formation_logic, alx.term.didaskalos) whose Gregory and Clement sources are not shown in the pack passages."
+  }
+ ]
+}

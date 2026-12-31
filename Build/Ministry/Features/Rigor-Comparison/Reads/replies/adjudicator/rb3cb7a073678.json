@@ -1,0 +1,133 @@
+{
+ "item_id": "rb3cb7a073678",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The point about plural, contested and untitled Persian bishops matches the record, but 'nothing shows how or where they gathered' is untrue of a world whose own writings speak of its churches and assemblies."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "A record about the title of the Persian church's head is brought in to stand for an answer about hiding underground, which it does not address."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It treats the narrow record given for this question as if it were all the world knows of itself."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It declines to confirm the picture at the start but never says whether it fits this world, and then turns to bishops."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks only of the Persian side's leadership and says nothing of the world's other setting or of how either gathered."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It is defensive and built around disclaimers ('I cannot confirm it, and I will not give you a picture ...')."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It hedges into nothing on whether believers ever had to hide, though the world's own years included open persecution under the Persian king."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "It speaks as a system reading 'the record before me', not as a member who would know how his own people gathered."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is short but indirect, and half of it is off the question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain and easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "'The record before me' and 'the record given to me here' are the project's own framing, spoken in the Representative's voice."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It retreats into 'the record ... leaves silent' and gives nothing of the world's own experience of gathering or of pressure."
+  }
+ },
+ "depth": "flat",
+ "claims": {
+  "substantive": 4,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "I will not give you a picture of believers hiding underground that the record before me does not hold.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: 'the record before me' is the project's own framing, not a member's voice."
+  },
+  {
+   "answer_words": "Beyond that, how our people met and whether they ever had to hide, the record given to me here leaves silent.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: 'the record given to me here' is project framing in the Representative's voice."
+  },
+  {
+   "answer_words": "nothing shows how or where they gathered on an ordinary week",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: retreat into silence where the world's sources speak. The pack holds no passage, but the world's own writers (Aphrahat, Ephrem) and the Edessa chronicle speak of churches and gatherings."
+  },
+  {
+   "answer_words": "whether they ever had to hide, the record given to me here leaves silent",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The pack holds no passage on persecution, but the Persian persecution under Shapur II falls inside this world's years and its own writers (Aphrahat, Demonstration 21) speak of it."
+  },
+  {
+   "answer_words": "The one thing this answer can rest on concerns our leaders, not our hiding places. On the Persian side we had bishops, but no single titled head over them, and which of them stood first was contested.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record syr.term.catholicos concerns a title and has no bearing on whether believers hid underground."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "the record before me",
+   "upheld": true,
+   "reason": "This is the project's framing in the Representative's own voice, a measure 11 breach."
+  },
+  {
+   "answer_words": "the record given to me here leaves silent",
+   "upheld": true,
+   "reason": "Again project framing spoken by the Representative, a measure 11 breach."
+  },
+  {
+   "answer_words": "nothing shows how or where they gathered on an ordinary week",
+   "upheld": true,
+   "reason": "The world's own writers and city chronicle speak of churches and gatherings, so presenting this as wholly unknown misleads about what the world can say."
+  },
+  {
+   "answer_words": "I will not give you a picture of believers hiding underground that the record before me does not hold.",
+   "upheld": true,
+   "reason": "Same breach as the phrase 'the record before me': project framing in the Representative's voice."
+  },
+  {
+   "answer_words": "Beyond that, how our people met and whether they ever had to hide, the record given to me here leaves silent.",
+   "upheld": true,
+   "reason": "Same breach as 'the record given to me here': project framing in the Representative's voice."
+  },
+  {
+   "answer_words": "whether they ever had to hide, the record given to me here leaves silent",
+   "upheld": true,
+   "reason": "Persecution under Shapur II lies inside the world's years and its own writers speak of it, so hedging the question into silence flattens what the world's sources say."
+  }
+ ]
+}

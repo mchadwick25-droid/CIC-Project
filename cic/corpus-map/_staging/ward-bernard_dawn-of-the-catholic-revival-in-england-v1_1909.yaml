@@ -1,0 +1,16 @@
+source_file: ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909.txt
+assignments:
+- row_id: ward-bernard_dawn-of-the-catholic-revival-in-england-v1_1909--ward-the-dawn-of-the-catholic-revival-in-england-vol-i-1909
+  work: Ward, The Dawn of the Catholic Revival in England, vol. I (1909)
+  author: ward-bernard
+  locus: introductory chapter from file line 718 (host 706); Chapters I-XVIII from file line 1054 (host
+    1042)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: A secondary history of 1909 by a Catholic priest and college president, covering English Catholics
+    from 1781 to the Relief Act of 1791 and the mediation of 1792. Context for the Catholic Committee,
+    the Protestation and the oath; the author's account of the people, not their own voice. Held ahead
+    of S-15 (English and Welsh Catholics after 1650).
+  language: eng

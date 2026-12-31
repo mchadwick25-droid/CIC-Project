@@ -1,0 +1,14 @@
+{
+ "item_id": "i78e2c2abfd24",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist. A short city chronicle was drawn from real archives and kept. Those are what remain.",
+   "source_words": "A short city chronicle was drawn out of real archives. And legend has to be sorted carefully from record.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.remains text. The record ends its list of surviving texts with the warning that legend must be sorted from record. The answer drops that warning, so the surviving texts read as uniformly reliable. The chronicle's late compilation (about 340 years after the event, per syr.story.edessa-flood-201 telling) is also not mentioned."
+  }
+ ]
+}

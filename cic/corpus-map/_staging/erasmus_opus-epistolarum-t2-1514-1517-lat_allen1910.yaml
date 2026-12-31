@@ -1,0 +1,14 @@
+source_file: erasmus_opus-epistolarum-t2-1514-1517-lat_allen1910.txt
+assignments:
+- row_id: erasmus_opus-epistolarum-t2-1514-1517-lat_allen1910--erasmus-letters-507-593-january-to-about-june-1517
+  work: Erasmus, letters 507-593 (January to about June 1517)
+  author: erasmus
+  locus: file lines 35096-49284
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's own letters of 1517 in Latin, in Allen's edition; the letters before 1517 in this
+    volume have no row, as no entry covers their date. Primary original-language voice, OCR fair.
+    Held for S-59.
+  language: lat

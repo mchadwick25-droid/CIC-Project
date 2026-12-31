@@ -1,0 +1,85 @@
+{
+ "item_id": "r7e07747266bf",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "\"He also tells of common prayer, thanksgiving over bread and wine, and a collection for those in need\" reads as the governor's report, but these are Justin's details from Rome, which the reply never names, so the attribution is wrong."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "It treats the governor's letter mainly as a record of the tortured women and never says that his account of worship came from Christians who had left the faith, not from the women under torture."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"can show one meeting's shape and no more\" understates a report that describes a custom across those questioned, and the reliability judgment is not tied to what the letter actually says about worship."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives a direct first sentence but never says what the outside record reports of worship, so the question of its reliability is answered only partly."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Rome's order distinct from the churches the governor questioned and shows the variety of the table from house to house."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member weighing a hostile witness."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly what cannot be known about the women and about whether the Roman order held elsewhere."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as \"us\" and \"our own accounts\", from within."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The last two paragraphs drift from the reliability question into the variety of the meal."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Clear and short, with ministrae explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It misses the core content for judging the source: what the governor reported (a fixed day before dawn, a hymn to Christ as God, an oath, a common and harmless meal), who told him, and that torture yielded only 'superstition'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 11,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "He also tells of common prayer, thanksgiving over bread and wine, and a collection for those in need.",
+   "source_words": "Then we all rise together and pray, and, as we before said, when our prayer is ended, bread and wine and water are brought ... And they who are well to do, and willing, give what each thinks fit",
+   "type": "other: misattribution",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml lines 16502-16507 (Justin, 1 Apology 67): these details are Justin's, not the governor's; 'He also' in the reply points back to the governor, and Justin is never named."
+  },
+  {
+   "answer_words": "An outsider's report, however it was obtained, can show one meeting's shape and no more.",
+   "source_words": "They were accustomed to come together on a fixed day before daylight, and to sing responsively a song to Christ as God.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record pahc.story.pliny-interrogation text (Pliny 10.96, not resolved in the pack): the report describes the habitual custom of those questioned, not one meeting."
+  },
+  {
+   "answer_words": "whatever reached his page passed through his hands and his questions",
+   "source_words": "What his witnesses told him was this.",
+   "type": "other: omission of context that changes the reliability answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.story.pliny-interrogation telling: the worship details came from 'some of the accused' who 'had once been Christians but had given it up'; the torture of the women yielded only 'nothing but a depraved superstition'. The reply leaves the visitor thinking the worship record came from the women under torture."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: erasmus_epistles-v2_nichols1904.txt
+assignments:
+- row_id: erasmus_epistles-v2_nichols1904--erasmus-epistles-english-by-nichols-vol-2-chapters-xxxiv
+  work: Erasmus, Epistles, English by Nichols, vol. 2, chapters XXXIV-XXXVIII (January to August 1517)
+  author: erasmus
+  locus: file lines 19837-26634
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: Erasmus's letters of 1517 in English; Allen's Latin is the original. The letters before 1517
+    in this volume have no row, as no entry covers their date. Held for S-59.

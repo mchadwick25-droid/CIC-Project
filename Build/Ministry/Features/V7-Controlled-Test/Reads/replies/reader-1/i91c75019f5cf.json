@@ -1,0 +1,121 @@
+{
+ "item_id": "i91c75019f5cf",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Athanasius rendering and the Clement and Origen statements match their passages, but the healing fire and the community dispute rest on no cited source."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Clement's words to the rich become a general rule, a term for mystery in Scripture is applied to the bread and cup, and a faith-and-works record is used to answer a question about outsiders."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'They said his fire heals' and 'the dispute stayed open' are presented as the community's teaching and history, without any source."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "Most of the answer covers the fall, formation, apostolic practice and internal tensions; the fate of those outside gets one unsourced line at the start and two at the end."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "Athanasius's account of resurrection and the literate circle's path of formation are both given as what 'we held', against the records' own limits."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "It reads as record summaries stitched together, with runs of 'We held...' and 'One was... Another was...', rather than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly that there is no settled map and that the faith-alone quarrel came later, but it states the healing fire as settled teaching and invents a dispute."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly in the community's voice, but it slips into an analyst's register ('The tradition also held tensions it did not resolve')."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "It is a long, wandering lecture for a focused question, and it turns to that question only in its last paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 0,
+   "reason": "Logos, catechesis, the rule of faith and Nicaea are used without explanation, so key turns need specialist knowledge."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "But our teachers said something about God's severity that set us apart from the harder voices. They said his fire heals.",
+   "source_words": "healing framed medicinally (the Word as physician) more than juridically",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.dw.original-sin positions[2]: the physician frame concerns the fall and its healing. No cited record or passage mentions judgment, fire or 'harder voices'. The nearest lexicon entry treats Origen's restoration of all as his own open question ('He raised it as an open question, and how firmly he held it cannot be fixed'), not as settled teaching of 'our teachers'."
+  },
+  {
+   "answer_words": "But our deepest way of speaking about God's response was the physician's, not the judge's.",
+   "source_words": "The doctor's imagery outweighed the courtroom's.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.original-sin text ('outweighed') and positions ('more than juridically'): the record weighs one image against the other, but the answer drops the courtroom altogether, after opening with 'God judges'. The located passage (Clement, Paedagogus I.1, anf02 lines 18661-18731) is about the Instructor healing believers' passions, not about God's response to those outside."
+  },
+  {
+   "answer_words": "Athanasius put it this way: death itself was trampled down:",
+   "source_words": "depriving him of all his power in each one of them that hold His faith and bear the sign of the Cross.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "On the Incarnation 29 (npnf204 lines 17442-17450). Athanasius argues from believers' contempt for death, and he sees the victory 'in each one of them that hold His faith'. The long quotation says nothing about the fate of those outside, which is what was asked, and the answer's lead-in restates his 'if' argument as a flat claim."
+  },
+  {
+   "answer_words": "As for those outside: we cannot give you a settled map of their fate. Our teachers spoke of both faith and works.",
+   "source_words": "The Alexandrian teachers said faith already holds life and lacks nothing, and also that love of God and neighbor and doing God's will are needed, and none of the texts read sets faith against works as a contest.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.limit.faith-alone-later-frame use_note (means); its not_for also excludes 'a verdict on any person's standing'. The faith-and-works material concerns how believers are saved, not the fate of those outside. The next two paragraphs (participation, formation, apostolic practice, internal tensions) do not touch the question either. The answer signals this itself with 'As for your specific question about eternal fate' in its last paragraph."
+  },
+  {
+   "answer_words": "He also said that trusting you will be saved does not itself save you - you must love God and your neighbor and do the Father's will.",
+   "source_words": "Let it teach the prosperous that they are not to neglect their own salvation ... nor is by any means saved by trusting and believing that he shall be saved",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Clement, Who is the Rich Man that shall be saved? 27 (anf02 lines 56873-56945). The sentence is about the rich man and is addressed to the prosperous, as the record's locus and statement both say ('He also told the rich...'). The answer drops the audience and turns it into a general rule for 'you'."
+  },
+  {
+   "answer_words": "We held that formation was a real turning of the whole person toward that share, done step by step: catechesis, purification, illumination, knowledge, wisdom.",
+   "source_words": "This is the primary gravity only for the part of the community that literate sources attest. Whether it is primary for the whole community is left open.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.soul-transformation description; its use_note not_for excludes 'claiming it is Primary for the whole community'. The answer says 'We held' for the whole community."
+  },
+  {
+   "answer_words": "The bread and the cup were not puzzles to solve but a depth known from inside.",
+   "source_words": "Mysterion meant a depth known only from inside through formation, neither an unsolved puzzle nor a secret reserved for an inner circle.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.mysterion use_note. Its evidence is Clement and Origen on Scripture and formation ('Clement treats mystery as the movement from surface to depth in both Scripture and formation'), not the Eucharist. The eucharistia record says only that Clement read the bread as the Word's flesh 'and gave no account of how'. The sentence also has nothing to do with eternal fate."
+  },
+  {
+   "answer_words": "And we held that death had been reversed - not the body left behind, but the body truly transformed.",
+   "source_words": "this claim is sourced to Athanasius alone, and the Clement side is left thin/unsupported rather than asserted.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "alx.term.anastasis senses.evidential, and its use_note ('in Athanasius's account'). The same field notes that Clement's Stromateis IV.26 has the soul 'willing rather to be absent from the body, and present with God'. The answer twice gives Athanasius's account as what 'we held' (also 'The Logos entered human nature to heal it from within - to reverse death in both soul and body')."
+  },
+  {
+   "answer_words": "Whether that healing reaches all, or only some, we disputed among ourselves. And the dispute stayed open.",
+   "source_words": "The restoration of all things: Origen's hope that in the end all may be brought back to God. He raised it as an open question, and how firmly he held it cannot be fixed.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon entry alx.term.apokatastasis, the only place this request touches the question. It frames the restoration of all as one teacher's open question, of uncertain firmness. No cited record documents a community dispute about it, and the answer never names Origen or the idea."
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "item_id": "i37fd82c91328",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The answer follows the record closely, but it turns the record's 'our favorite name for him' into a frequency claim ('what we called him most often') that no cited passage supports."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The physician and sinful-woman sources are about the penitent sinner, and the answer stretches them to cover someone who cannot believe, though the welcome-through-repentance frame survives."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Not believing yet is not the same as being shut out' and 'the door stands open while you live' go further than texts on repentance can bear, and they are not marked as the community's own application."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers the visitor's situation at once and directly with the Physician image and the open door."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "By dropping the record's 'The sage taught', it folds Aphrahat's teaching and one Ephrem homily into an undifferentiated 'we'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a warm, plain-spoken person using the world's own physician and open-door imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly what it cannot do ('We cannot make you believe') and what it cannot promise, without inventing doubt."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions about the Physician and repentance."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct and sized to a personal question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "There are no specialist terms, though the opening sentence has an ambiguous 'him'."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "we would call him what we called him most often: the Physician",
+   "source_words": "we answered with our favorite name for him: the Physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician text. The record claims 'favorite', not 'most often'. Neither resolved passage gives frequency, and the only vendored passage (Ephrem, Nativity Hymn I, npnf213 lines 17524-17753) uses 'Shepherd' and 'Medicine of Life', not 'Physician'."
+  },
+  {
+   "answer_words": "We can tell you what we held: that not believing yet is not the same as being shut out.",
+   "source_words": "God does not reject the penitent - concealment, not sin, is what blocks healing",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.physician positions and locus 'VII (the physician of penitence; God does not reject the penitent)'. The sources speak of the penitent sinner. The answer presents an application to unbelief as something 'we held'."
+  },
+  {
+   "answer_words": "But the door stands open while you live.",
+   "source_words": "Her story was told among us again and again, because in her we saw the door standing open. Whoever comes is received.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.physician text. The time limit 'while you live' appears in no record or passage given. The Aphrahat VII passage is unresolved, so it cannot be checked."
+  },
+  {
+   "answer_words": "Her story was told among us again and again",
+   "source_words": "locus: On the Sinful Woman",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.physician sources. One homily is cited, and its passage is unresolved. Repeated telling 'among us' is asserted, not shown, and the homily's attribution to Ephrem is not flagged."
+  },
+  {
+   "answer_words": "To the one who cannot manage to believe, we would call him what we called him most often: the Physician.",
+   "source_words": "To the one who wants to believe and cannot, or who fears Jesus would want nothing to do with them, we answered with our favorite name for him: the Physician.",
+   "type": "other: craft - ambiguous pronoun; 'call him' can read as naming the unbeliever the Physician",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.physician text, compared with the answer's reworded first sentence"
+  }
+ ]
+}

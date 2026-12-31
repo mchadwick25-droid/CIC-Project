@@ -1,0 +1,101 @@
+{
+ "item_id": "r199951ead03a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misquoted and the Corinth dismissal matches 1 Clement 44, but 'Rome sent no order' is at odds with 1 Clement 57's direct command to the authors of the sedition to 'submit yourselves to the presbyters'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "1 Clement is used in its own occasion, but its imperative and Spirit-backed tone is softened into pure pleading, which loosens how the letter actually works."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'no power to make Corinth listen and no claim to any' and 'settled by letter, or not at all' claim more than the sources establish and are not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once who settled disputes (the bishop locally, no one between churches) and names its evidence (the letters, especially Rome's letter to Corinth)."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It keeps the bishop-led order local, which is good, but it leaves out the world's own record of the faithful across Asia meeting together in many places to examine and reject the New Prophecy, so the picture of between-church settlement is flattened."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, using the world's own images of the table, the household and the letter read aloud."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest that Corinth's response is unknown, but it presents Rome's lack of any claim to authority, which is a disputed reading, as settled."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Speaks from inside the household ('under our roof', 'we read them aloud') rather than describing it from outside."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout; no unexplained technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or later church bodies."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real case and a clear principle, but none of the tradition's own reasoning (Clement's appeal to apostolic appointment, Ignatius's one-bishop, one-eucharist argument) and no synodical example."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Between churches, it was settled by letter, or not at all.",
+   "source_words": "For when the faithful throughout Asia met together often and in many places of Asia for deliberation on this subject, and subjected those novel doctrines to examination, and declared them to be spurious, and rejected them as heretical, they were in consequence of that expelled from the Church and debarred from communion.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf07 line 11308 (anti-Montanist Anonymous; record pahc.quote.asia-rejected-new-prophecy; pahc.witness.god-and-argument says churches in Asia 'did meet, often and in many places'). Gatherings across many churches within the world's window are a second means of settlement that the reply rules out."
+  },
+  {
+   "answer_words": "Rome sent no order.",
+   "source_words": "Ye therefore, who laid the foundation of this sedition, submit yourselves to the presbyters, and receive correction so as to repent, bending the knees of your hearts.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 1 Clement ch. LVII, lines 2335-2337; ch. LIX, lines 2395-2399 (messengers sent, word of restored order requested). The letter does issue direct commands, even if it has no means of enforcing them."
+  },
+  {
+   "answer_words": "with no power to make Corinth listen and no claim to any",
+   "source_words": "submit yourselves to the presbyters, and receive correction so as to repent",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "anf01 1 Clement ch. LVII, lines 2335-2342. What authority Rome's letter claimed is a disputed question; the text's imperatives and its warning about being 'cast out from the hope of His people' do not support 'no claim to any' as settled."
+  },
+  {
+   "answer_words": "Under our roof, the bishop guards the table, and a teacher he will not have does not break bread with us.",
+   "source_words": "Nothing we hold records a specific member actually doing this - refusing a rival's table, insisting on the bishop's own. The instruction survives; whether or how consistently it was followed does not.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.story.one-eucharist-under-bishop, absent_detail and not_for ('a record of a member actually doing this'). The reply gives Ignatius's instruction as lived household practice, though it does limit it to 'households that keep the same order'."
+  },
+  {
+   "answer_words": "We know this because the letters themselves came through our doors and we read them aloud.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows letters between churches being read aloud in the assembly; Justin 67 names only 'the memoirs of the apostles or the writings of the prophets'. Plausible, but unsupported here."
+  }
+ ]
+}

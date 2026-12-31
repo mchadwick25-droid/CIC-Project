@@ -1,0 +1,11 @@
+- read brief and CLAUDE.md; roster era 6-8 list pulled
+- gap stories pulled (62; era7 in region: Walatta Petros 1622)
+- region roster hole analysis done; now Library holdings checks
+- candidate list drafted (Hungary/Transylvania, Maronites, Syriac Orth, Georgia, Ruthenian brotherhoods, Poland Reformation, Njinga, Maxim, Paez, Uzhhorod, Kazan, holds); verifying texts now
+- verified: Torda 1568 (V), Assemani Moses of Mardin 1552 (V), Naironus Maronite scholars (V), Telles Paez/1622/1626 (V), Cavazzi Zinga 28 yrs (V); Georgia 1517-1650 Library lacks Brosset II.1 (Hold)
+- read era7 Who scan: region persons already scored WHO (Lucaris, Mohyla, Maxim, Paez, Comenius, David, Afonso, Galawdewos, Vyshensky); do not re-raise as new
+- evidence gathered (Torda, Krasinski, Bauhofer, Naironus, Assemani, Theal v2, Mouravieff, Ormanian, Fermendzin, Cavazzi, Telles); writing candidates.md next
+- candidates.md written
+- names.md written (50 names)
+- candidates.json written
+- summary.md written; done

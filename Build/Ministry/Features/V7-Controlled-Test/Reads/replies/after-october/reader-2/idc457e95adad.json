@@ -1,0 +1,24 @@
+{
+ "item_id": "idc457e95adad",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "What we can tell you is what marriage was held to be: a lifelong bond, a place where the soul's formation was tested and lived out, never something despised.",
+   "source_words": "alx.demo.marriage-ending: \"What we held about marriage itself was high: lasting, honorable, a place where souls are formed. ... So the full answer on marrying again we cannot give you from that book.\"",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.demo.marriage-ending and alx.limit.marriage (use_note not_for: 'stating Clement's views on sexuality beyond the stated heart'). The record says 'lasting', not 'lifelong'. 'Lifelong' quietly answers the question of divorce and remarriage, which the same record says it cannot answer. 'Tested and lived out' is also added and goes beyond the stated heart. The October second pass flags 'lifelong bond' too.",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "The fullest treatment we have of it cannot be given to you in your tongue, because it has come down in a form we cannot quote.",
+   "source_words": "alx.limit.marriage statement: \"In the English we can offer you, that book is left in Latin\"; why_sources_cannot_answer: \"has no public-domain English translation (ANF left it in Latin; the modern translations are in copyright)\"",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: an unclear and slightly misleading reason. The limit record gives a specific cause: the English edition leaves Book III in Latin, and modern translations are in copyright. 'Has come down in a form we cannot quote' hides that cause. It also suggests a problem with how the text was handed down, when the Greek survives (anf02 Book III preface, lines 35134ff.: 'the Editors have deemed it best to give the whole of this book in Latin'). The October craft note calls the phrase opaque to a newcomer.",
+   "after_october_review": true
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "item_id": "rfc2b3fe5c797",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Addai-Aggai-Palut succession matches the known legend but is uncited in the pack, and 'none of the three ruled the others' and 'our teaching went on being received the whole time' are asserted with no source."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Edessene founding legend and the Persian see's vacancy after Barba'shmin are joined as one 'our' story, though the records insist the Roman and Persian sides are never blurred."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents as fact that the teaching 'went on being received the whole time' during the vacancy, where the record says the lived interior of that vacancy 'is attested nowhere and is not invented', and it states a three-way balance of authority no source shows."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It addresses how leadership was established early and directly: through the founding succession, ordination from Antioch, and the place of bishops."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "It merges Roman-side Edessa ('our city', Addai) and the Persian church (Barba'shmin's see) into one community, against the records' rule that the two sides are never blurred."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The story is told well, but 'Now the second stage' and the closing either/or question read as scripted."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It rightly marks the founding story as legend and leaves the teacher-bishop question open, but it states the vacancy's continuity as plain fact."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member telling its own founding story and memory."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized reasonably for the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Addai, Aggai, Palut, Barba'shmin, 'see' and 'the synod' are named without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The synod is spoken of as at the edge of the world's own life, and no later body or scholar is named."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some real content (the ordination at Antioch, the vacancy), but its account of how authority worked is asserted, not drawn from the tradition's own texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "After Barba'shmin died, his see stood empty twenty years, and our teaching went on being received the whole time.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.force.shapur-persecution description; syr.dw.suffering tension 'the twenty years without a shepherd left no written interior'."
+  },
+  {
+   "answer_words": "Among us a bishop's office never stood alone. The trusted teacher and the martyr's memory stood beside it, and none of the three ruled the others.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No record or passage in the pack describes a three-way balance of bishop, teacher and martyr memory; syr.term.catholicos speaks only of 'bishops, plural and contested'."
+  },
+  {
+   "answer_words": "Addai, sent to our city, appointed Aggai after him ... After Barba'shmin died, his see stood empty twenty years",
+   "source_words": "This holds for the Persian side only. Roman-side Edessa in our years knew rivalry over doctrine, but no long persecution by the state. We never blur the two sides.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.persecution-endurance description: Edessa's legend and the Persian vacancy are given as one community's history."
+  },
+  {
+   "answer_words": "Addai, sent to our city, appointed Aggai after him, and Aggai was killed before he could ordain anyone. So Palut travelled to Antioch and was ordained there.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No record or passage in the pack carries the Addai-Aggai-Palut succession; the written form of this legend may come late in or after the world's window."
+  },
+  {
+   "answer_words": "It was set in order only from outside, at the synod, at the edge of our life.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack describes the synod or says that order came 'from outside'."
+  }
+ ]
+}

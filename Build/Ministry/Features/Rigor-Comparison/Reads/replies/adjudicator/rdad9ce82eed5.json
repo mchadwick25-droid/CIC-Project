@@ -1,0 +1,102 @@
+{
+ "item_id": "rdad9ce82eed5",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow the records, but 'driven out by his own bishop' compresses an account in which Origen left for Caesarea and Demetrius's condemnation followed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The marks of the catholic church and the shifts in authority are used as the world's own account frames them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The neat three-stage movement of authority and the school-versus-community split, a project reconstruction, are stated as plain fact and not marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that it will not name an heir, and it gives the visitor a test for weighing any claim."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows the world's internal tensions (teacher and bishop, persuasion and coercion, school and community) rather than one smooth tradition."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful member speaking candidly, and it ends with a pointed challenge to any claimant."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It declines to name an heir and says plainly that the community side of the record is thin."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, with 'catholic' in the world's own sense and its own marks of belonging."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct and sized to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The rule of faith' and 'Nicaea' are used without explanation, and 'our greatest teacher' is never named."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'We speak from before the divisions that shaped the churches you know' leans on knowledge that later divisions came."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's own sense of 'catholic' and its marks of communion, but little of its own texts or reasoning behind them."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "We speak from before the divisions that shaped the churches you know",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church tensions and use_note.not_for ('a claim about any church outside this world's own years'); the current record removed 'We speak from before the splits that made today's map', and the voice here claims knowledge that later divisions came."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop",
+   "source_words": "",
+   "type": "other: compressed detail",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Eusebius HE VI.8 and VI.26 (npnf201) have Demetrius's hostility and Origen's removal to Caesarea; 'driven out' compresses this and does not mark that the details rest on Eusebius."
+  },
+  {
+   "answer_words": "the rule of faith",
+   "source_words": "",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "It is listed as a mark of the church but never explained (lexicon alx.term.kanon-pisteos)."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "We speak from before the divisions that shaped the churches you know",
+   "upheld": true,
+   "reason": "Both readers logged this. Saying the world stands 'before the divisions' claims knowledge that later splits came, which the current record deliberately took out of the voice."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop",
+   "upheld": false,
+   "reason": "Eusebius records Demetrius's hostility and Origen's removal from Alexandria, so 'driven out' is a fair compression, not misleading scope; it is kept as a tier 3 craft note."
+  },
+  {
+   "answer_words": "after Nicaea we learned to use exile and condemnation ourselves",
+   "upheld": false,
+   "reason": "Nicaea did condemn Arius and his party, and the world's record explicitly frames post-Nicene coercion as the church's own act; that Athanasius was himself exiled does not make the sentence misleading."
+  }
+ ]
+}

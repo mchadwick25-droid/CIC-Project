@@ -1,0 +1,17 @@
+source_file: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t2-fra_gaffarel1880.txt
+assignments:
+- row_id: lery-jean-de_histoire-d-un-voyage-fait-en-la-terre-du-bresil-t2-fra_gaffarel1880--histoire-d-un-voyage-tome-ii
+  work: Histoire d'un voyage faict en la terre du Bresil, tome II (Gaffarel's edition of 1880, Lery's
+    1580 text)
+  author: lery-jean-de
+  locus: Chapter XXI, the five who went back to the fort (file lines 6191-6195); Chapter XXII, the three
+    drowned and the confession they left (file lines 7385-7393); the Tupi colloque of Chapter XX (from
+    file line 4948); Gaffarel's notes citing Crespin and Thevet (from file line 7481)
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: 'Lery''s own words on the end of the Genevan mission: the five who turned back and the three put
+    to death, in a clean 1880 printing. Primary in its own language; ready to quote once checked against
+    the scan.'
+  language: fra

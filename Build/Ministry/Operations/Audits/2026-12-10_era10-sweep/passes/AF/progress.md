@@ -1,0 +1,13 @@
+- start: brief read
+- inputs read: brief, 2026-11-09 sweep (sections 2, 3), gate ruling, census African rows (era 9, 10), 62 gap stories, search names, named-no-source, era 10 Who scan, CFT-Wants era 10 batches 1, 2, 2b
+- census check: none of C3, C5, C6, C10, C13 has a row; no Bazin, AFM, Fifohazana or Deeper Life file vendored
+- network: archive.org refused by this session's proxy (403); no online item opened; pass rests on cic/texts
+- held-file reads done: IRM 1914-1930 (Kikuyu 1913, Nyasaland rising 1915, Braid 1916-17, Thuku 1922, Loram 1926 on Israelites and separatist churches, Ravelonjanahary 1929, Foucauld review 1924), Gollock 1928 (Harris, Malaki, Braid, Kibangu, Aggrey), Mikhail 1911 (Coptic Congress)
+- more held reads: Lerrigo 1922 (Kimbangu), Allegret 1923 and Marty 1922 (Harris), Christian East 1926 (Meletios of Alexandria) and 1929 (the Abuna), IRM 1921 (Kenya labour memorandum), IRM 1922 (Schweitzer notice), IRM 1928-30 Catholic survey lines
+- Who scan cross-check done: none of the new people is scored; Harris, Kimbangu, Kivebulaya are WANTED there
+- standard read: L3B Step 0 methodology (Section A, B1 to B5, tiers)
+- candidates.md written: river table, 22 candidates ranked (AF-01 to AF-22), notes for rows, areas with no coverage, wants
+- candidates.json written (22 candidates; parses)
+- names.md written (44 names: 20 told, 24 not told)
+- summary.md written
+- DONE 2026-12-10. Sources for the outputs are in _build/ (data1.py, data2.py, build.py and the .md parts); rerun: python3 _build/build.py <this folder>

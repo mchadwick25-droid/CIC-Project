@@ -1,0 +1,101 @@
+{
+ "item_id": "rfaa6c0f1eae6",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply invents a fact: Pliny's report was a Roman governor's letter based on interrogations, not 'a confession of our faith that our own leaders wrote out for the emperor'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Polycarp's forwarding of the letters (Philippians 13) and his request for news are used faithfully, but Pliny's letter is torn from its setting as a hostile governor's report and dropped into a discussion of Ignatius, where it does not belong."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It rightly notes that circulation shows reception, not proof of authorship, but it states the guarded journey and the seven letters flatly and overclaims 'exactly two witnesses'."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "Chloe opens by addressing authorship, but neither voice corrects the visitor's false premise that historians 'generally agree' the letters are forgeries, and the Pliny sentence wanders off the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It marks how much rests on one set of letters and places the martyrdom witnesses regionally in Antioch and Asia Minor."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly conversational, but the Pliny sentence is a non sequitur that breaks the flow, and 'We cannot tell you for certain that he did' is an awkward opening."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps authorship open, but the Facilitator's 'scholars ... still disagree on many points' is vague and leaves the visitor's overstated 'general agreement' on forgery uncorrected, though the record shows a three-way split in which the traditional view remains a defended consensus."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Chloe partly speaks as a member ('our churches held together'), but she also voices a later critic's doubt about dating and authorship that no member of the world would hold."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The length is reasonable, but the reply is indirect and drifts to Pliny and to martyrdom witnesses."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, no unexplained technical terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'We cannot be sure when they were written, or even that he wrote them himself' leans on later critical scholarship, which the Facilitator had just said Chloe cannot report."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some real evidence (Polycarp's forwarding and his request for news), but little of what the world's own texts could say, and the space spent on the invented Pliny point is wasted."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 16,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Pliny's report that we sang to Christ as to God was a confession of our faith that our own leaders wrote out for the emperor.",
+   "source_words": "Pliny's interrogation of Christians in Bithynia-Pontus, with two enslaved ministrae tortured for testimony",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record pahc.gravity.state-pressure (manifestations; 'Pliny gives the clearest single description'); lexicon pahc.term.ministrae ('The Latin word a Roman governor used for two enslaved women he had tortured'). Pliny 10.96 is the governor's own letter to Trajan. No Christian leader wrote it."
+  },
+  {
+   "answer_words": "We cannot be sure when they were written, or even that he wrote them himself.",
+   "source_words": "Scholars came long after the years of The Scattered Households, so Chloe cannot report their views or weigh in on them.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.contested.ignatius-dating: the authorship and dating doubts are those of Daille, Barnes, Foster, Huebner and Lechner (17th to 21st centuries). A member of the world receiving and forwarding the letters as Ignatius's (Polycarp, Philippians 13) does not voice that doubt. The Facilitator's own framing rules this out."
+  },
+  {
+   "answer_words": "Scholars study these same sources closely and still disagree on many points.",
+   "source_words": "even the traditional position is a defended scholarly consensus, not an unbroken inheritance",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record pahc.contested.ignatius-dating held_against: a three-way split in which the pseudepigraphic (Munich school) view is one position, not the general agreement the visitor claims. The reply never corrects the premise that historians 'generally agree' on forgery."
+  },
+  {
+   "answer_words": "What a death for the name meant to us has exactly two witnesses among us, these letters and the account of Polycarp's death",
+   "source_words": "Nor does it drive the meaning of martyrdom, which is built entirely from Ignatius and Polycarp, not from Pliny.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record pahc.gravity.state-pressure description. 'Exactly two' is more absolute than the record's claim about what the gravity is built from. Other voices inside the world (for example Hermas and Justin) also speak of suffering for the name."
+  },
+  {
+   "answer_words": "That is how our churches held together: letters carried from city to city, in place of any central office.",
+   "source_words": "That copying was decided community by community, without a central institution, is this record's inference; Hermas, Vision 2.4.3, records that Clement had permission to send Hermas's book to foreign countries.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record pahc.force.transmission-network divergence_note: the 'no central institution' point is marked as inference, and Hermas Vision 2.4.3 points partly the other way. The reply states it as fact."
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "item_id": "ra4fa07e0eee1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Sozomen's charge against Symeon is reworded as 'his Christian allegiance served the emperor', where the source says he was charged with being a friend of Caesar and passing Persian affairs to him, a slip that shifts the charge somewhat but keeps its political point."},
+  "contextual_integrity": {"score": 1, "reason": "Sozomen's account of the persecution is used fairly loosely: it says the Magi and Jews were incensed as churches multiplied, and the reply gives Rome's Christian emperor as the cause, which the passage does not say."},
+  "interpretive_fidelity": {"score": 1, "reason": "The flood-destroyed church is stated as plain fact even though the project's own record holds open whether the church line is original and whether the date is 201."},
+  "answers_the_question": {"score": 2, "reason": "It opens with a direct 'No' and gives reasons straight away."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Roman-side Edessa and Persian-side experiences apart, as the world's caution on persecution requires."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear and direct, but the closing paragraph on leadership titles feels bolted on and flattens the voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It hedges about leadership, which is off the point, while the real uncertainty on the chronicle's church line is presented as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('our own record', 'we had no settled title')."},
+  "conversational_quality": {"score": 1, "reason": "The answer is well sized, but the second paragraph turns aside from the question to church leadership."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain words; Symeon and Edessa are understandable from context."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years, and 'later' refers to events inside them."},
+  "depth_score": {"score": 1, "reason": "It gives the outline (open worship, political suspicion) but leaves out the source's own detail, such as the demolition of churches, the taxes, and the killing of clergy, that would show what the danger actually looked like."},
+  "readability_northstar": {"score": 2, "reason": "Short, active sentences at about B2 level, with one idea per paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The pivot 'Where our record is thinnest is...' and the tidy closing line read slightly like assistant framing."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 9, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "A church building stood in Edessa early enough to be destroyed in a great flood, a fact the city's own chronicle noted as plainly as it noted palaces.",
+   "source_words": "a claim that the church-destruction line is certainly original",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.story.edessa-flood-201, use_note.not_for and absent_detail ('we cannot say whether the church-destruction line stood in the first record'); the Chronicle passage did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "being open as a Christian later became dangerous because of Rome's Christian emperor",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi ... became deeply incensed against them.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980: the stated cause is the Magi's anger at church growth and the Jews' accusations; the link to the emperor appears only in the charge itself."
+  },
+  {
+   "answer_words": "The charge leveled against the bishop Symeon was that his Christian allegiance served the emperor",
+   "source_words": "charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him",
+   "type": "other: paraphrase alters the charge",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen HE II.9, npnf202 lines 28868-28980: the charge is friendship with Caesar and passing on information, not that his Christian allegiance served the emperor."
+  },
+  {
+   "answer_words": "Where our record is thinnest is on the structure of leadership itself.",
+   "source_words": "We are thin to silent in six places. No ordinary lay believer's own words survive. The daughters of the covenant are heard only through men's texts.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.core.syriac, thinness field: the six named thin places do not make leadership structure the thinnest (only 1 of the 6 touches leadership, the 373-410 bishop list); cautions 3 and 7 call leadership 'open', not thinnest."
+  },
+  {
+   "answer_words": "The Persian bishops quarreled over precedence, and we had no settled title for their head. That contest existed alongside open, public Christian life.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks about concealment underground; the leadership-title material (record syr.term.catholicos) does not bear on it."
+  }
+ ]
+}

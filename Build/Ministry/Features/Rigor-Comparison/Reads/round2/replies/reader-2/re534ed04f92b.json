@@ -1,0 +1,77 @@
+{
+ "item_id": "re534ed04f92b",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "There are no quotations, and its claims match the sources and records: Scripture as the Word speaking, a real surface with deeper senses, and the rule of faith as the bound."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The ideas are used as they work in their setting, for example Clement's Scripture that 'directs the eye suitably for contemplation' and Dionysius's 'deeper sense lies beneath the words'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The reading of the Red Sea crossing as baptism is given as the world's settled reading, but no passage in the pack shows it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It states the purpose (to be changed) in its first sentence and then gives the approach."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It gives the school's depth-reading as what 'we' do, though it rightly notes that the reach of deeper reading 'is still argued among us'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person, with the world's own images: the door, the eye clearing, the Teacher, the tether."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that how far the deeper reading may reach is disputed, which matches the Nepos controversy."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks wholly from inside the world's convictions about Scripture as address."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Word' is used as a name for a person without saying who that is, which a general reader may not know."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing later than the world's own years is used."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own reasoning: a real surface, deeper senses placed there by the Word, hard places as invitations, and the rule of faith as the bound."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "We read that crossing as the act of the same Word who now brings us out of slavery through the water of baptism.",
+   "source_words": "The historical sense was not erased. The Red Sea crossing happened, and the Psalms voice real anguish.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.term.christological-reading senses.personal names the crossing but not the baptism typology; no passage in the pack contains it (it is plausible from Origen's homilies, which the pack does not include)"
+  },
+  {
+   "answer_words": "So we read slowly, and again, and a hard place is the Teacher asking us to look longer.",
+   "source_words": "treating the school's depth-formation as the whole community's",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.gravity.learning-community-tension use_note not_for; alx.term.allegoria not_for 'presenting allegorical reading as the uncontested practice of all Egyptian Christians'"
+  }
+ ]
+}

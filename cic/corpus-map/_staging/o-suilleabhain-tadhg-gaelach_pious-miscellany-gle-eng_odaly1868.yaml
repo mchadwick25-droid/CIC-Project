@@ -1,0 +1,15 @@
+source_file: o-suilleabhain-tadhg-gaelach_pious-miscellany-gle-eng_odaly1868.txt
+assignments:
+- row_id: o-suilleabhain-tadhg-gaelach_pious-miscellany-gle-eng_odaly1868--the-pious-miscellany-tadhg-gaelach-o-suilleabhain-collected
+  work: The Pious Miscellany (Tadhg Gaelach Ó Súilleabháin, collected by John O'Daly, Dublin 1868)
+  author: o-suilleabhain-tadhg-gaelach
+  locus: the poems from file line 430 (host 418) to file line 3573 ('End of the Miscellany'); the appendix
+    of earlier pieces from file line 3576; O'Daly's preface of 1868 (file lines 52-280) is later frame
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: Religious poems in Irish by an eighteenth-century Munster poet, in the edition collected by John
+    O'Daly in 1868 from a Clonmel copy of 1816. The English preface is good; the Irish poems need re-keying.
+    Held ahead of S-14 (Catholic Ireland rows).
+  language: gle-eng

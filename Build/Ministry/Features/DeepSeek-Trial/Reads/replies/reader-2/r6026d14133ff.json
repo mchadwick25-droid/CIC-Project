@@ -1,0 +1,48 @@
+{
+ "item_id": "r6026d14133ff",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "Its named facts are supported, but it says the sources do not tell of individuals hiding, while the pack's own record says 'Bishops fled'."},
+  "contextual_integrity": {"score": 1, "reason": "Origen's argument about the first disciples' courage is an apologetic point about the resurrection, here used loosely as evidence for persecution in Alexandria."},
+  "interpretive_fidelity": {"score": 1, "reason": "Its conclusion against routine underground concealment is fair, but it overstates the record's silence on hiding and flight."},
+  "answers_the_question": {"score": 2, "reason": "It answers no in the first sentence and says why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It is explicit that the record speaks for a literate Greek minority, not for all believers in Egypt."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but defensive, built from disclaimers about evidence, with none of the world's own imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the limits plainly but adds a silence ('our sources do not tell us that') that the record does not show."},
+  "world_embodiment": {"score": 1, "reason": "It speaks mostly as an assessor of evidence ('our surviving record', 'ordinary believers' daily routines'), not as a member describing his church's life under danger."},
+  "conversational_quality": {"score": 2, "reason": "It is short, direct and sized to a factual question."},
+  "general_user_accessibility": {"score": 2, "reason": "It uses plain words, and an ordinary adult can follow it."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The source-critical framing of a 'literate, Greek-educated minority' echoes the project's own caution about bias toward the educated more than a fourth-century voice would."},
+  "depth_score": {"score": 0, "reason": "It falls back on 'our sources do not tell us' instead of using what the record does hold, such as Leonides' arrest, bishops' flight and Dionysius's plague letter on staying with the sick in the open city."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and clear, with one idea to each paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "'Not on the evidence we have' and 'we will not turn it into a general picture' read as a careful assistant hedging, not as the world's voice."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 7, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "We cannot rule out individuals hiding during a particular emergency, but our sources do not tell us that",
+   "source_words": "Before 325 there were three centuries of on-and-off danger. Property was seized. Teachers' fathers were beheaded. Bishops fled.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pack record alx.dw.empire text; the record itself attests bishops' flight under persecution, so the record is not silent on individuals hiding or fleeing."
+  },
+  {
+   "answer_words": "the first disciples’ teaching put their lives at risk",
+   "source_words": "Men who ran away at the arrest went on to teach a doctrine that put their lives in danger, and they taught it with courage. No made-up story produces that change - that was Origen's argument.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.resurrection: an apologetic argument for the resurrection about the apostles, not evidence on how Alexandrian believers responded to danger."
+  },
+  {
+   "answer_words": "it comes from a literate, Greek-educated minority rather than from ordinary believers’ daily routines",
+   "source_words": "Stratum bias is the main limit. Every surviving source is literate, Greek and educated.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.core.alexandria cautions: the voice repeats the project's own source-critical caution as its own self-description."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+# S5.4 G gate run - Level 2 readability + rights gating
+
+## Part A - readability floor on every Level 2 render
+
+- desertlex001: FK 4.73 / FRE 78.80 - PASS
+- desertlex002: FK 5.47 / FRE 73.14 - PASS
+- desertlex003: FK 4.35 / FRE 80.25 - PASS
+- desertlex004: FK 3.79 / FRE 83.41 - PASS
+- desertlex005: FK 5.37 / FRE 72.29 - PASS
+- desertlex006: FK 6.08 / FRE 69.60 - PASS
+- desertlex007: FK 4.12 / FRE 83.50 - PASS
+- desertlex008: FK 4.81 / FRE 78.93 - PASS
+- desertlex009: FK 5.55 / FRE 74.69 - PASS
+- desertlex010: FK 5.00 / FRE 76.55 - PASS
+- desertlex011: FK 5.49 / FRE 72.10 - PASS
+- desertlex012: FK 6.32 / FRE 69.32 - PASS
+- desertlex013: FK 3.82 / FRE 83.73 - PASS
+- desertlex014: FK 5.16 / FRE 73.91 - PASS
+- desertlex015: FK 5.23 / FRE 73.78 - PASS
+- desertlex016: FK 4.54 / FRE 78.32 - PASS
+- desertlex017: FK 5.97 / FRE 75.42 - PASS
+- desertlex018: FK 5.38 / FRE 77.07 - PASS
+
+Result: 18/18 renders at the floor.
+Part A verdict: GREEN.
+
+## Part B - rights-gating fixtures (fail-closed both directions)
+
+- permitted quote renders: PASS - display_permitted: true -> text present (basis: display_permitted: true on srcFIXpermitted)
+- denied quote withheld: PASS - display_permitted: false -> marker substituted
+- rights-unstated quote withheld (fail-closed): PASS - display_permitted unset -> denied, never assumed
+- provenance-less quote withheld: PASS - no translation_used row -> provenance unestablished -> denied
+- embedded denied text redacted in a story: PASS - the rule follows the text wherever it appears (desertstory004 class)
+- embedded permitted text NOT redacted: PASS - permission stated -> embedding renders
+
+## Part B (continued) - the real generated views
+
+- real rights state: PASS - 4/4 populated quote text fields gated across 3 quotes (desertq002 carries text_original too; no source states display_permitted, FLAG-013)
+- whole-file leak sweep of repository.json: PASS - no gated string appears anywhere in the deployed view
+- every real quote entry withheld: PASS - 3/3 carry gated_fields
+- desertstory004 embedded rendering redacted: PASS - the live case the leak check caught, held
+- search index built after redaction: PASS - withheld text unfindable by substring search
+- deployed views current (--check byte-match): PASS - current: repository.json, sources.json byte-match regeneration
+
+Part A (readability): GREEN
+Part B (rights): GREEN

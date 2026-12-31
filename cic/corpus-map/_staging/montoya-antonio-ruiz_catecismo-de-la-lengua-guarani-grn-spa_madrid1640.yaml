@@ -1,0 +1,15 @@
+source_file: montoya-antonio-ruiz_catecismo-de-la-lengua-guarani-grn-spa_madrid1640.txt
+assignments:
+- row_id: montoya-antonio-ruiz_catecismo-de-la-lengua-guarani-grn-spa_madrid1640--catecismo-de-la-lengua-guarani
+  work: Catecismo de la lengua guaraní (Madrid, 1640, the record's year)
+  author: montoya-antonio-ruiz
+  locus: the table of chapters (about host line 600); the doctrine in Guaraní and Spanish (host lines
+    748-19026); the confession manual (host line 704 in the table)
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: Montoya's Guaraní catechism with the Spanish alongside, a primary source in its own languages
+    for what the reductions taught; the OCR is fair and the Guaraní forms need the page image before they
+    are quoted. Held ahead of S-28 (the Paraguay river missions to 1650).
+  language: grn

@@ -1,0 +1,93 @@
+{
+ "item_id": "r87acf2b40077",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The famine account matches Palladius and the house image matches Aphrahat I, but the women's singing is stated as fact although it rests only on later accounts."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Palladius's famine story is used as a remembered later telling, which is how it works in its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'it does not say how the work ran from day to day' understates Palladius, who describes partitioned porticoes, 300 beds, nursing, burying and daily provision."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that no single day can be described and gives fragments, but it never assembles even a hedged picture of a day."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the covenanters, ordinary believers, Aphrahat and the Ephrem tradition distinct."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is clear, but opens defensively, and the reply ends abruptly after promising 'two silences' and giving one."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states the limits plainly, but the women's singing is treated as settled where the record marks it as later report only."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, naming 'our sage' and 'our vowed order'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The answer is fragmentary and visibly cut off at the end ('Two silences matter here' followed by only one)."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The qyama is explained when it is introduced, and the language is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's years; Palladius is described without being named as a later source the speaker knows."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the covenant life and the house image but retreats from the rhythm of prayer, fast and assembly that the sources do speak to."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 14,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "The women who sang our teaching left not one line of their own",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note and statement ('It is told, though none of our own writings says so ... If so'): the reply drops the hedge."
+  },
+  {
+   "answer_words": "and it does not say how the work ran from day to day.",
+   "source_words": "and he raised money, and partitioned the porticoes and made up some 300 beds, and so nursed the sufferers from the famine, burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: it understates the source. Palladius, Lausiac History XL.3 (palladius_lausiac-history_clarke1918.txt line 471) does give some day-to-day particulars."
+  },
+  {
+   "answer_words": "Two silences matter here. The women who sang our teaching left not one line of their own, so their days come to you only through men's praise.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the reply is incomplete. It announces two silences and gives one; the second (the enslaved, syr.limit.f5-enslaved) is missing."
+  },
+  {
+   "answer_words": "They did not leave for the desert but stayed in town among their own kin",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama rests on non-vendored studies; Aphrahat Demonstration VI in the pack does not show 'among their own kin'."
+  }
+ ]
+}

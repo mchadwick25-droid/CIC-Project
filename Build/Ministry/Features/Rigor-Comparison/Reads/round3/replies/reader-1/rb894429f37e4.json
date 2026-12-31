@@ -1,0 +1,93 @@
+{
+ "item_id": "rb894429f37e4",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Clement quotation has been changed at its central image: the source calls the teacher 'the Sicilian bee', but the reply quotes it as 'the true Athenian owl'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement passage is placed correctly as his praise, at the opening of the Stromata, of the last teacher he found, but the swapped image breaks the bee-and-meadow metaphor the passage depends on."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The school/community tension is properly marked as thin on one side, but the named stages 'purification, illumination, knowledge and wisdom' are stated as the tradition's set path with no source in the pack."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked whether [question wording withheld]; the Facilitator says only that churches 'tell that story in its own way' and Theon describes the tradition, so neither part answers the question asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The reply keeps Clement's view as Clement's and shows the school-versus-community tension and the Origen-Demetrius rupture inside the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It speaks in a natural voice, but the points are loosely joined, and the quotation's mixed image (an owl gathering from flowers) reads oddly."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the thin evidence for the community side, but the Facilitator's claim that the years ended 'long before any church now living' flattens a matter that some living churches would dispute."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Theon speaks as a member of the world, of 'our teachers', 'our greatest teacher' and what 'we held'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The reply is long and indirect for a question shaped like yes or no."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos is glossed before use and the sentences are plain enough for an ordinary adult to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Theon's own words stay inside the world's years and claim no later church or event."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some of the tradition's own content (the teacher-to-student line, the fixed-versus-open distinction), but only in outline, and its central text is corrupted."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "“He was the true Athenian owl. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27492-27495 (Stromata I.1): the source has 'Sicilian bee', not 'Athenian owl', and the rest of the wording is re-rendered."
+  },
+  {
+   "answer_words": "A person was led through teaching for baptism, then purification, illumination, knowledge and wisdom, as a real turning of the whole self toward God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage or record names this sequence of stages; it is presented as the tradition's settled path."
+  },
+  {
+   "answer_words": "those years ended long before any church now living",
+   "source_words": "",
+   "type": "other: over-claimed historical framing (Facilitator)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source speaks to it. The church of Alexandria itself lived through these years, and present-day churches, such as the Coptic Orthodox, claim unbroken continuity with it. The statement settles a disputed continuity question by assertion."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's question about present-day continuity gets a generic deflection; no church and no claim of continuity is named."
+  }
+ ]
+}

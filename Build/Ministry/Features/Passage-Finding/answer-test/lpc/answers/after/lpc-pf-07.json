@@ -1,0 +1,666 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+   ],
+   "sentence": "Augustine says: “So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.”"
+  },
+  {
+   "record_ids": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+   ],
+   "sentence": "He named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+   ],
+   "sentence": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know."
+  }
+ ],
+ "citations": [
+  "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Why does God allow suffering like this?"
+   },
+   {
+    "order": 2,
+    "text": "Where was he when it happened to your people — and to mine?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Why does God allow suffering like this?"
+    },
+    {
+     "order": 2,
+     "text": "Where was he when it happened to your people — and to mine?"
+    }
+   ],
+   "kind": "why",
+   "premise": null,
+   "premise_record": null,
+   "register_note": "witness-before-answer licensed",
+   "suspend_register_statement_1": true
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "personal_wound",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "medium",
+   "dynamic_tags": [
+    "DISTRESS_ADJACENT"
+   ],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-07",
+ "net_sentences": [
+  {
+   "draft": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore.",
+   "sentence": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "Writing to the readers of The City of God, Augustine said: [[quote:lpc.quote.one-principal-reason-why-the-good-are-chastised]]",
+   "placed_quote": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+   "sentence": "Augustine says: “So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.”",
+   "tags": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "He named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].",
+   "sentence": "He named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included.",
+   "tags": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].",
+   "sentence": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+   "tags": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  }
+ ],
+ "offered": [
+  "lpc.limit.womens-own-voice",
+  "lpc.witness.violence-commanded-not-cruel",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.term.the-flock",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+  "lpc.force.confessors-claim-to-grant-peace",
+  "lpc.limit.411-gesta-unread",
+  "lpc.quote.o-blessed-people-of-the-church",
+  "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+ ],
+ "raw_text": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore. The reason our writings give for why the good suffer comes from Augustine, in a chapter on why correction falls on the bad and the good together [[lpc.quote.one-principal-reason-why-the-good-are-chastised]]. Writing to the readers of The City of God, Augustine said: [[quote:lpc.quote.one-principal-reason-why-the-good-are-chastised]]\n\nHe named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included [[lpc.quote.one-principal-reason-why-the-good-are-chastised]]. Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].\n",
+ "reply_shape": {
+  "placed": [
+   "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+  ],
+  "removed": [
+   {
+    "draft": "The reason our writings give for why the good suffer comes from Augustine, in a chapter on why correction falls on the bad and the good together [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].",
+    "sentence": "The reason our writings give for why the good suffer comes from Augustine, in a chapter on why correction falls on the bad and the good together.",
+    "why": "quote record's speaker named without its placed quote"
+   }
+  ],
+  "repaired": [
+   {
+    "draft": "Writing to the readers of The City of God, Augustine said: [[quote:lpc.quote.one-principal-reason-why-the-good-are-chastised]]",
+    "lead_in": "Augustine says",
+    "unresolved": [
+     {
+      "detail": "Writing",
+      "kind": "name"
+     }
+    ],
+    "why": "lead-in stated a detail no source document supports; replaced by code's"
+   }
+  ]
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore. Augustine says: “So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.”\n\nHe named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included. Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+ "voice_call_count": 2,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": true,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "sentence": "Augustine says: “So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal.",
+      "label": "City of God, City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together' — Augustine, our bishop at Hippo",
+      "means": "Augustine gives one reason the good suffer along with the wicked: they too love this present life too much.",
+      "original": [],
+      "record_id": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+         "year": 1886
+        },
+        "locus": "City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together'; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1888-1926",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-city-of-god",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml",
+          "label": "English",
+          "lines": "1888-1926"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "sentence": "He named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included.",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal.",
+      "label": "City of God, City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together' — Augustine, our bishop at Hippo",
+      "means": "Augustine gives one reason the good suffer along with the wicked: they too love this present life too much.",
+      "original": [],
+      "record_id": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+         "year": 1886
+        },
+        "locus": "City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together'; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1888-1926",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-city-of-god",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml",
+          "label": "English",
+          "lines": "1888-1926"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "sentence": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal.",
+      "label": "City of God, City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together' — Augustine, our bishop at Hippo",
+      "means": "Augustine gives one reason the good suffer along with the wicked: they too love this present life too much.",
+      "original": [],
+      "record_id": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+         "year": 1886
+        },
+        "locus": "City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together'; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1888-1926",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-city-of-god",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml",
+          "label": "English",
+          "lines": "1888-1926"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life."
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+       "year": 1886
+      },
+      "locus": "City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together'; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1888-1926",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-city-of-god",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+       "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml",
+        "label": "English",
+        "lines": "1888-1926"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 100
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore.",
+       "tags": [
+        "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+       ],
+       "verdict": "withhold",
+       "why": "tagged claim sharing no content word with its own tagged records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "placed": [
+     "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+    ],
+    "removed": [
+     {
+      "draft": "The reason our writings give for why the good suffer comes from Augustine, in a chapter on why correction falls on the bad and the good together [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].",
+      "sentence": "The reason our writings give for why the good suffer comes from Augustine, in a chapter on why correction falls on the bad and the good together.",
+      "why": "quote record's speaker named without its placed quote"
+     }
+    ],
+    "repaired": [
+     {
+      "draft": "Writing to the readers of The City of God, Augustine said: [[quote:lpc.quote.one-principal-reason-why-the-good-are-chastised]]",
+      "lead_in": "Augustine says",
+      "unresolved": [
+       {
+        "detail": "Writing",
+        "kind": "name"
+       }
+      ],
+      "why": "lead-in stated a detail no source document supports; replaced by code's"
+     }
+    ]
+   },
+   "sentences": [
+    {
+     "draft": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore.",
+     "sentence": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "Writing to the readers of The City of God, Augustine said: [[quote:lpc.quote.one-principal-reason-why-the-good-are-chastised]]",
+     "placed_quote": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "sentence": "Augustine says: “So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.”",
+     "tags": [
+      "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "He named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].",
+     "sentence": "He named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included.",
+     "tags": [
+      "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].",
+     "sentence": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+     "tags": [
+      "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "why",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.violence-commanded-not-cruel",
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "force": [
+    "lpc.force.confessors-claim-to-grant-peace"
+   ],
+   "honest_limit": [
+    "lpc.limit.womens-own-voice",
+    "lpc.limit.411-gesta-unread"
+   ],
+   "quote": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+    "lpc.quote.o-blessed-people-of-the-church",
+    "lpc.quote.all-the-merit-or-demerit-is-acquired-in-this-life"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces"
+   ],
+   "term": [
+    "lpc.term.the-flock"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "placed": [
+    "lpc.quote.one-principal-reason-why-the-good-are-chastised"
+   ],
+   "removed": [
+    {
+     "draft": "The reason our writings give for why the good suffer comes from Augustine, in a chapter on why correction falls on the bad and the good together [[lpc.quote.one-principal-reason-why-the-good-are-chastised]].",
+     "sentence": "The reason our writings give for why the good suffer comes from Augustine, in a chapter on why correction falls on the bad and the good together.",
+     "why": "quote record's speaker named without its placed quote"
+    }
+   ],
+   "repaired": [
+    {
+     "draft": "Writing to the readers of The City of God, Augustine said: [[quote:lpc.quote.one-principal-reason-why-the-good-are-chastised]]",
+     "lead_in": "Augustine says",
+     "unresolved": [
+      {
+       "detail": "Writing",
+       "kind": "name"
+      }
+     ],
+     "why": "lead-in stated a detail no source document supports; replaced by code's"
+    }
+   ]
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "I do not know what happened to your people, and I will not set it on a scale beside what ours bore. Augustine says: “So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.”\n\nHe named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included. Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 512,
+     "char_start": 16,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.”",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 142,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "record_type": "quote",
+     "repeat": true,
+     "sentence_index": 2,
+     "surface": "He named that as one principal reason, not as the whole answer, and that chapter passes no judgment on any one person's grief, yours included.",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 130,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "record_id": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "record_type": "quote",
+     "repeat": true,
+     "sentence_index": 3,
+     "surface": "Where God stood on the day a particular suffering came, to our people or to yours, it does not say, and we will not claim to know.",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "Accordingly this seems to me to be one principal reason why the good are chastised along with the wicked, when God is pleased to visit with temporal punishments the profligate manners of a community. They are punished together, not because they have spent an equally corrupt life, but because the good as well as the wicked, though not equally with them, love this present life; while they ought to hold it cheap, that the wicked, being admonished and reformed by their example, might lay hold of life eternal.",
+     "label": "City of God, City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together' — Augustine, our bishop at Hippo",
+     "means": "Augustine gives one reason the good suffer along with the wicked: they too love this present life too much.",
+     "original": [],
+     "record_id": "lpc.quote.one-principal-reason-why-the-good-are-chastised",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+        "year": 1886
+       },
+       "locus": "City of God, Book I, chapter 9, 'Of the Reasons for Administering Correction to Bad and Good Together'; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 1888-1926",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-city-of-god",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml",
+         "label": "English",
+         "lines": "1888-1926"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "So this seems to me one main reason why the good are punished along with the wicked. It happens when God chooses to visit the depraved ways of a community with punishments in this life. They are punished together, but not because they have lived equally corrupt lives. It is because the good, like the wicked, love this present life, though not as much as the wicked do. Yet the good ought to hold it cheap. Then the wicked, warned and reformed by their example, might lay hold of eternal life.",
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 99,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 612,
+     "text_start": 100
+    },
+    {
+     "index": 2,
+     "text_end": 756,
+     "text_start": 614
+    },
+    {
+     "index": 3,
+     "text_end": 887,
+     "text_start": 757
+    }
+   ],
+   "unverified_claims": {
+    "count": 0,
+    "sentence_indexes": []
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": []
+ },
+ "voice_set_aside": false
+}

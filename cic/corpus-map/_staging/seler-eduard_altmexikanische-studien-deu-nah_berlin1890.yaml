@@ -1,0 +1,15 @@
+source_file: seler-eduard_altmexikanische-studien-deu-nah_berlin1890.txt
+assignments:
+- row_id: seler-eduard_altmexikanische-studien-deu-nah_berlin1890--sahagun-nahuatl-chapter
+  work: Ein Kapitel aus dem Geschichtswerk des P. Sahagun, in Seler, Altmexikanische Studien (Berlin, 1890)
+  author: seler-eduard
+  locus: the Nahuatl chapter on the array of the gods with German, file lines 100 to 10355 (host lines 88-10343)
+  atlas_ids:
+  - new-spain-and-andes-mission-born-christianity
+  role: tradition
+  confidence: needs-ruling
+  note: The Nahuatl of Sahagún's Nahua informants, printed and translated into German by Seler from the Madrid
+    manuscript; primary in its own language for the Nahua account the friar gathered, read through Seler's
+    edition. It does not hold the Tepeyac passage. OCR good; quotations need the page image for the Nahuatl.
+    Held ahead of S-40.
+  language: nah

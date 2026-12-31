@@ -1,0 +1,14 @@
+{
+ "item_id": "icb04b7e3ed05",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "What we actually argued about, letter after letter, was two things. One was who should lead us: one bishop, or a council of elders. The other was whether Christ truly suffered in the flesh. Those were our real fights.",
+   "source_words": "the synodical opposition of Asia Minor's churches, near this world's own closing edge",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.witness.god-and-argument cites the anti-Montanist fragments for a third dispute, and the answer itself goes on to describe the New Prophecy meetings. Outside referee (Justin, 1 Apology 26 and 58; Irenaeus, Against Heresies 1.27; Irenaeus in Eusebius, HE 5.24.16; Epistle of Barnabas; Justin, Dialogue): the disputes of the period also included Marcion's separation of the creator from the Father of Jesus, Valentinian teaching, the Easter date, and relations to Judaism. Marcion's dispute bears directly on the question about God's nature. Narrowing the world's arguments to 'two things' misstates their scope. My filed errors covered the bishop-versus-council framing and 'never in doubt', but not this narrowing."
+  }
+ ]
+}

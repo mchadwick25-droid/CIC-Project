@@ -1,0 +1,17 @@
+source_file: hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670.txt
+assignments:
+- row_id: hughes-john-1615-1686_allwydd-neu-agoriad-paradwys-cym_1670--allwydd-neu-agoriad-welsh-catholic-devotional-book-1670
+  work: Allwydd neu agoriad (Welsh Catholic devotional book, 1670)
+  author: hughes-john-1615-1686
+  locus: prefatory leaves from file line 64 (host 52); morning prayers from file line 2332 (host 2320);
+    night prayers from file line 3223 (host 3211)
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: tradition
+  confidence: needs-ruling
+  note: A Welsh-language Catholic devotional book of 1670 (the text names the 'Eglwys Lan Gatholic', host
+    lines 274 and 351), attributed in the host record to John Hughes (1615-1686). The title page is not
+    legible, so the attribution rests on the record alone. The OCR is poor and the text needs re-keying
+    or a second scan before any passage is quoted. Held ahead of S-15 (English and Welsh Catholics after
+    1650).
+  language: cym

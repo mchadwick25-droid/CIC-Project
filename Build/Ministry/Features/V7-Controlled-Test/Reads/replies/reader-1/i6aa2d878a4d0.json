@@ -1,0 +1,73 @@
+{
+ "item_id": "i6aa2d878a4d0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "It follows the honest_limit record and the ministrae term closely, but its framing of the governor episode suggests his account of a meeting came from the tortured women, which the record's locus does not support."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Pliny's letter is used loosely: the record says it is \"reported under interrogation rather than eyewitnessed, and silent on the physical place\", and the answer leaves out the silence on the place, which is the very point the visitor asked about."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims no more than the record allows, and the absence of material evidence is stated as absence, not filled in."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and directly: no building, burial or inscription survives, only letters."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the outside witness (a Roman governor) apart from the community's own letters, and does not claim the later catacombs or house-churches."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, in short concrete sentences, with a closing line in the voice's own character."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The gap is stated plainly (\"We would rather say plainly that it is missing\"), without hedging and without invention."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within (\"the place we met\", \"two of our women\") and keeps the community's own view of what it left behind."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It opens by repeating a second question the visitor never asked (\"how historians even know about ordinary days like ours\"), which is the record's scripted wording, not a response to this visitor."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout, with no unexplained terms."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Once, a Roman governor went looking for us. He found two of our women and had them tortured to make them talk. What he wrote down afterward comes closer to an outside view of a meeting than anything we wrote ourselves.",
+   "source_words": "this world's only outside, non-Christian description of its worship - reported under interrogation rather than eyewitnessed, and silent on the physical place",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.material-remains source locus (Pliny, Letters 10.96-97; passage unresolved). Putting the torture straight before \"what he wrote down afterward\" suggests the description came from the two women. In Pliny's letter the account of the meeting is given by those who had left the faith, and the torture of the two women yielded only \"superstition\". The answer also does not say the letter is silent on the place, which the question asked about."
+  },
+  {
+   "answer_words": "Once, a Roman governor went looking for us.",
+   "source_words": "reported under interrogation rather than eyewitnessed",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "In the Pliny 10.96 locus cited by pahc.limit.material-remains, Christians were brought before the governor by accusers. Nothing in the record says he went looking for them."
+  },
+  {
+   "answer_words": "You ask what a dig would find at the place we met. You ask how historians even know about ordinary days like ours.",
+   "source_words": "You ask what a dig would find at the place we met. You ask how historians even know about ordinary days like ours.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Type other: canned record text that misstates the visitor's question. The pahc.limit.material-remains statement is pasted verbatim, including a second question the visitor never asked."
+  }
+ ]
+}

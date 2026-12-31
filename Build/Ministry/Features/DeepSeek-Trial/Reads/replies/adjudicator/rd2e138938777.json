@@ -1,0 +1,89 @@
+{
+ "item_id": "rd2e138938777",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It puts the twenty-year vacancy directly after Simeon bar Sabbae's execution, but the record places it after Barba'shmin, two martyred successors later, and it turns the record's bishops who 'prayed for it' into ones who 'prayed on its walls'."},
+  "contextual_integrity": {"score": 1, "reason": "The Demonstration VI exhortation to visit the sick is quoted correctly but dropped into an answer about authority, where it does little work."},
+  "interpretive_fidelity": {"score": 1, "reason": "It states as fact that bishops' authority 'came from their place in a line of succession', which no pack passage establishes; Demonstration X grounds the pastor in watchful care of the flock."},
+  "answers_the_question": {"score": 2, "reason": "It names the paths to authority in the first sentence and develops each one."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Roman and Persian sides distinct, but it moves the 'trust earned over time' that the record gives to teachers onto the covenant."},
+  "natural_and_engaging": {"score": 1, "reason": "It mostly reads as a person speaking, but the quotation arrives as a bolted-on fragment with a lowercase 'the', and 'two tracks' turns into three paths."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that Persian authority was contested, that Aphrahat's office is unknown, and that the ranking of the paths was never settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, in the world's own terms: covenant, ihidaye, the sage."},
+  "conversational_quality": {"score": 1, "reason": "Its length suits the question, but the mercy quotation is a detour."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catholicos' and 'the Persian sage' come in unexplained, and the sage is named as Aphrahat only later."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The voice brings up 'Catholicos' unprompted, a later title the world's own term record treats as the visitor's word, not its own."},
+  "depth_score": {"score": 1, "reason": "It gives real distinctions, the remembered bishops, the vow, ihidaya and the sage's synodal letter, but little of the tradition's own reasoning about pastoral authority, such as Aphrahat's shepherd teaching in Demonstration X."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly short and active, but the first paragraph packs many separate ideas together."},
+  "no_ai_tells": {"score": 1, "reason": "The bolted-on 'the Persian sage says:' and the tidy closing summary read as assembled rather than spoken."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "After Simeon bar Sabbae was executed, his seat stood empty for twenty years because to take it meant near-certain death.",
+   "source_words": "Simeon bar Sabbae and his clergy executed, bishop after bishop martyred, and after Barba'shmin a primatial seat that stands empty for some twenty years",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Record syr.force.shapur-persecution, description and manifestations (Shahdost, Barba'shmin); no pack passage puts the vacancy directly after Simeon."
+  },
+  {
+   "answer_words": "the ones who prayed on its walls",
+   "source_words": "as the city's fathers and the ones who prayed for it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.authority-lived text; 'on its walls' draws on siege legend that the record does not carry, and the Nisibene Hymns passage did not resolve."
+  },
+  {
+   "answer_words": "Through that long vacancy, no single title like Catholicos was settled for the head of the Persian church.",
+   "source_words": "A caution more than a word of ours: we had no settled title for the head of the Persian church. If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.catholicos: the title is a later one, anachronistic before the fifth century, and the visitor did not use it; the record also dates the primacy contest to c. 315, long before the vacancy."
+  },
+  {
+   "answer_words": "Their authority came from their place in a line of succession.",
+   "source_words": "Pastors are set over the flock, and give the sheep the food of life. Whosoever is watchful, and toils in behalf of his sheep, is careful for his flock",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration X.1, npnf213 lines 26853ff., grounds pastoral office in care; no record or passage grounds bishops' authority in succession."
+  },
+  {
+   "answer_words": "Their authority was not tied to office but to their promise and to the trust they earned over time.",
+   "source_words": "Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.authority-lived text: 'trustworthy over time' names the teacher's path, separate from the vow."
+  },
+  {
+   "answer_words": "This work of mercy was the covenant's own service, commanded in our letters.",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand.",
+   "type": "other: relevance (quotation does not bear on authority)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration VI, npnf213 lines 25658-25659: verbatim and correctly framed as commanded, but it says nothing about how authority was established."
+  },
+  {
+   "answer_words": "Leadership among us rested on two separate tracks that ran side by side",
+   "source_words": "",
+   "type": "other: internal inconsistency (two tracks, then three paths)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The reply's own close names three paths: 'office, vow, or trusted teaching'."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "After Simeon bar Sabbae was executed, his seat stood empty for twenty years because to take it meant near-certain death.", "upheld": true, "reason": "The record places the twenty-year vacancy after Barba'shmin, with Shahdost and Barba'shmin succeeding and dying in between, so tying it to Simeon is false."},
+  {"answer_words": "the ones who prayed on its walls", "upheld": true, "reason": "The record says the bishops 'prayed for' the city; 'on its walls' imports siege legend that no pack source carries."},
+  {"answer_words": "Through that long vacancy, no single title like Catholicos was settled for the head of the Persian church.", "upheld": true, "reason": "The voice brings up the later title unprompted, which the world's own record marks as the visitor's word, and it misplaces a contest that began c. 315 into the vacancy."},
+  {"answer_words": "no single title like Catholicos was settled for the head of the Persian church", "upheld": true, "reason": "Same finding: the later title enters the Representative's speech unprompted."},
+  {"answer_words": "Their authority came from their place in a line of succession.", "upheld": true, "reason": "No record or passage grounds the bishops' authority in succession, and Demonstration X grounds the pastor in care for the flock."},
+  {"answer_words": "This work of mercy was the covenant's own service, commanded in our letters.", "upheld": false, "reason": "The sentence presents the line as a command, which matches the exhortation in Demonstration VI, a work addressed to the covenanters; its weakness is relevance to authority, a tier 3 craft matter."},
+  {"answer_words": "Their authority was not tied to office but to their promise and to the trust they earned over time.", "upheld": true, "reason": "The record gives the vow and earned trust as separate paths, the second belonging to teachers, so the reply blurs whose authority rested on what."}
+ ]
+}

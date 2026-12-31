@@ -1,0 +1,54 @@
+{
+ "item_id": "r27d4088a8da0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The colophon quotation matches the record's rendering of Chronicle line 59, and the church line is in the year-513 entry (line 53), but 'the one outside record we can show' is false given the Persian martyr acts that Sozomen II.9 draws on."},
+  "contextual_integrity": {"score": 2, "reason": "The archive colophon is used for what it is, a civic scribes' record of a flood and a royal command."},
+  "interpretive_fidelity": {"score": 1, "reason": "After granting that the church line may not be original, it still says flatly 'It tells us a church stood in Edessa'."},
+  "answers_the_question": {"score": 1, "reason": "It implies the premise does not fit by calling the chronicle 'not a confession', but it never says plainly that it knows no such record, and it does not consider the martyr interrogations, the obvious candidate."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It does not let one author speak for the world, and it keeps the civic record distinct from Christian voices."},
+  "natural_and_engaging": {"score": 1, "reason": "The opening reads like an inventory of evidence types rather than a person talking."},
+  "honest_uncertainty": {"score": 1, "reason": "The doubt about the church line is stated, but the claim that this is the only outside record is overstated."},
+  "world_embodiment": {"score": 1, "reason": "The voice weighs its own world's sources as a historian would rather than speaking as a member."},
+  "conversational_quality": {"score": 1, "reason": "It is sized reasonably but answers the reliability question indirectly."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain and easy to follow, and the archivists gloss is explained."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It names and quotes 'The Chronicle of Edessa', a compilation made centuries after the speaker's years, and adopts a later textual-critical doubt about whether a line 'stood in the first record'."},
+  "depth_score": {"score": 1, "reason": "It explains the chronicle's archival chain but says nothing about how testimony under torture (as in the martyr acts) should be weighed."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The Chronicle of Edessa closes its flood entry this way:",
+   "source_words": "A chronicler three centuries later copied it out of that archive, and his copy is what survives.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.quote.the-scribes-and-the-prefects-over-the-archives modern_lens_note and syr.story.edessa-flood-201 modern_contrast ('an archival compilation made about 340 years later'); the Representative's years end by 410, so he cites as known a work compiled after his time."
+  },
+  {
+   "answer_words": "though we cannot be sure it stood in the first record",
+   "source_words": "a claim that the church-destruction line is certainly original, since Bauer disputes it",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.edessa-flood-201 earlier wording not_for; the doubt is a modern scholar's textual dispute, voiced here as the community's own."
+  },
+  {
+   "answer_words": "That chronicle is the one outside record we can show",
+   "source_words": "The source for chaps. 9–14 must be some early translation of Acta Persarum, which the Syrians, especially those of Edessa, made",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sozomen II.9 note (npnf202 lines 28868-29030) and the record syr.story.simeon-martyrdom; the martyr narratives include Symeon 'led away to the torture', so they are an outside record that fits the visitor's premise better than the Chronicle does."
+  },
+  {
+   "answer_words": "It tells us a church stood in Edessa, and nothing of what was done inside it.",
+   "source_words": "a claim that the church-destruction line is certainly original",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.edessa-flood-201 not_for; the reply has just granted that the line may not be original, then states its content without qualification."
+  }
+ ]
+}

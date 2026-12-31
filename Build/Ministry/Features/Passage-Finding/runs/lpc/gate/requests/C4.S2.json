@@ -1,0 +1,34 @@
+{
+ "item_id": "C4.S2",
+ "reader": "R4",
+ "work": {
+  "title": "On Marriage and Concupiscence (De nuptiis et concupiscentia)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "Augustin Not the Deviser of Original Sin.",
+ "text_before": "the old covenant, “which gendereth to bondage;” not the law, which was not so given as to be able to give life; but the grace of God through Jesus Christ our Lord. For as we believe that Christ has come in the flesh, so they believed that He was to come; as, again, we believe that He has died, so they believed that He would die; and as we believe that He has risen from the dead, so they believed that He would rise again; whilst both we and they believe alike, that He will hereafter come to judge the quick and the dead. Let not this man, then, throw any hindrance in the way of its salvation upon human nature, by setting up a bad defence of its merits; because we are all born under sin, and are delivered therefrom by the only One who was born without sin.",
+ "passage": "Chapter 25 [XII.]—Augustin Not the Deviser of Original Sin. “This sexual connection of bodies,” he says, “together with the ardour, with the pleasure, with the emission of seed, was made by God, and is praiseworthy on its own account, and is therefore to be approved; it, moreover, became sometimes even a great gift to pious men.” He distinctly and severally repeated the phrases, “with ardour,” “with pleasure,” “with emission of seed.” He did not, however, venture to say, “with lust.” Why is this, if it be not that he is ashamed to name what he does not blush to praise? A gift, indeed, for pious men is the prosperous propagation of children; but not that shame-producing excitement of the members, which our nature would not feel were it in a sound state, although corrupted nature now experiences it. On this account, indeed, it is that he who is born of it requires to be born again, in order that he may be a member of Christ; and that he of whom he is born, even though he be already born again, wants to be freed from that which exists in this body of death by reason of the law of sin. Now since this is the case, how is it he goes on to say, “You must, therefore, of necessity confess that the original sin which you had devised is done away with”? It was not I who devised the original sin, which the catholic faith holds from ancient times; but you, who deny it, are undoubtedly an innovating heretic. In the judgment of God, all are in the devil’s power, born in sin, unless they are regenerated in Christ.",
+ "text_after": "Chapter 26 [XIII.]—The Child in No Sense Formed by Concupiscence. But as he was speaking of Abraham and Sarah, he goes on to say: “If, indeed, you were to affirm that the natural use was strong in them, and there was no offspring, my answer will be: Whom the Creator promised, the Creator also gave; the child which is born is not the work of cohabitation, but of God. He, indeed, who made the first man of the dust, fashions all men out of seed. As, therefore, the dust of the earth, which was taken as the material, was not the author of man; so likewise that power of sexual pleasure which forms and commingles the seminal elements does not complete the entire process of man’s making, but rather presents to God, out of the treasures of nature, material with which He vouchsafes to make the human being.” Now the",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, writing in his own voice",
+   "to_whom": "Julian, whose words he quotes and answers",
+   "occasion": "A written reply in On Marriage and Concupiscence to a Pelagian opponent who said Augustine invented original sin.",
+   "answers": "Whether original sin is Augustine's invention and whether people are born in sin."
+  },
+  "claim": "The passage shows that Augustine held original sin to be the old catholic faith and said all are born in sin unless regenerated in Christ."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

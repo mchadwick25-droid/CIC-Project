@@ -1,0 +1,12 @@
+source_file: volumina-legum_t2-pol-lat_1859.txt
+assignments:
+- row_id: volumina-legum_t2-pol-lat_1859--volumina-legum-tom-ii
+  work: 'Volumina legum, Tom II (Petersburg: Ohryzko, 1859)'
+  author: volumina-legum
+  locus: 'The General Warsaw Confederation: file lines 19268 (heading CONFOEDERATIO GENERALIS WARSAVIENSIS) to about 19345; the religious-peace clause at file lines 19326-19340 (host lines 66102-66116 minus 46776); the running head at file line 19343. Whole volume: file lines 13-77233. Rule: host line minus 46776.'
+  atlas_ids:
+  - anti-trinitarian-currents-servetus-polish-brethr
+  role: context
+  confidence: needs-ruling
+  note: 'A state act, not a church''s voice: the law that protected the dissidents, in Polish with Latin formulae. The OCR is good, but the confederation''s year is not stated in the clause and the running head misreads it, so check the year on the page image before quoting. Held ahead of S-05.'
+  language: pol

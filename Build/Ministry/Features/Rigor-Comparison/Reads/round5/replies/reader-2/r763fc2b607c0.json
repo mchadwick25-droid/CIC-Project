@@ -1,0 +1,54 @@
+{
+ "item_id": "r763fc2b607c0",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It invents the claim that 'the Coptic church in Egypt still reads Origen this way', which no record or source supports, and it puts the project's modern rendering of Origen in quotation marks as his own words."},
+  "contextual_integrity": {"score": 2, "reason": "Contra Celsum II.56, Clement's 'handed down' story and Dionysius's style argument are each used for what they do in their own settings."},
+  "interpretive_fidelity": {"score": 2, "reason": "It calls Origen's argument 'reasoning from what the disciples did', just as the source frames it, and does not claim it proves the event."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once ('Most of it would hold where it rests on our own books') and then sorts what is strong from what is thin."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Origen's, Clement's and Dionysius's practices distinct and names the gap between literate teachers and the silent majority."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a candid member weighing his own record."},
+  "honest_uncertainty": {"score": 2, "reason": "It names the thin places plainly: Eusebius's selection, the lost synod documents, interested translators, and the silent women and countryside."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but its talk of what 'survives' and of what anyone 'can still check' looks back on the record from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, and the full block quotation of Origen stretches it."},
+  "general_user_accessibility": {"score": 2, "reason": "The sentences are clear and the names are given enough context to follow."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It frames things by 'Today', naming the present-day Coptic church, and it treats Rufinus's translations of Origen, made after the world's years, as already known."},
+  "depth_score": {"score": 2, "reason": "It gives the world's own critical habits and its own argument for the resurrection, with real examples."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Today the Coptic church in Egypt still reads Origen this way, as we did.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No record or passage says this. Record alx.core.alexandria cautions 4: 'Stay inside our own years.' The Representative speaks of a present-day church as something it knows."
+  },
+  {
+   "answer_words": "Today the Coptic church in Egypt still reads Origen this way, as we did.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source or record in the pack supports a present-day Coptic reading of Origen, and the claim is doubtful in itself, since Origen was later condemned and is not read as a church authority there."
+  },
+  {
+   "answer_words": "Some of our greatest teacher's works come to us only in translations made by men with a stake in the outcome.",
+   "source_words": "Writings on the Origenist controversy (about 399 to 553) sit among the texts, but they do not exist for this world's voice.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria cautions (earlier wording); the Latin translations meant (Rufinus, Jerome, per alx.term.apokatastasis) were made around 398-400, after the world's years, which end in 373."
+  },
+  {
+   "answer_words": "Origen of Alexandria pressed this against Celsus: “But I hold that a clear and unmistakable proof of the fact is what his disciples undertook. They gave themselves to teaching a doctrine that put human life in danger.",
+   "source_words": "But a clear and unmistakeable proof of the fact I hold to be the undertaking of His disciples, who devoted themselves to the teaching of a doctrine which was attended with danger to human life",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record alx.quote.a-doctrine-they-would-not-have-taught text vs modern_rendering; Contra Celsum II.56, anf04 lines 41593-41600. The reply puts the project's re-wording in quotation marks as Origen's own words. The meaning is kept."
+  }
+ ]
+}

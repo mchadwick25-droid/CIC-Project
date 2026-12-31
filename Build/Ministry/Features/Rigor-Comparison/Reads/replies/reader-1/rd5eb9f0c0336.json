@@ -1,0 +1,77 @@
+{
+ "item_id": "rd5eb9f0c0336",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Didache paraphrases (two ways of life and death, teaching before baptism, not being led astray from the way, coming together often) match Didache 1:1, 6:1, 7:1 and 16:2, and nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Didache's moral catechesis is pressed into service as evidence about whether believers hid, a question that text does not address."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"It is not the teaching of a people in hiding\" is an inference from silence presented as a reading of the text rather than marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly that nothing supports believers regularly hiding underground."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It names the Didache as one community's manual that cannot speak for every household, and separates the writers' city record from the silent majority."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking plainly, with the world's own image of the two ways."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states plainly the limits of the city-written record and the single-community base of the Didache without hedging into nothing."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member (\"we\", \"our writers\", \"among us\") from inside the world's own convictions."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Two short paragraphs sized to a simple factual question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words leans on later knowledge or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The second paragraph's two-ways content is real tradition but only loosely tied to the question, and the pack's more relevant evidence of open communal activity (Lucian's prison visits and deputations) goes unused."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "What our writers did leave is teaching, and it is not the teaching of a people in hiding.",
+   "source_words": "See that no one cause thee to err from this way of the Teaching, since apart from God it teacheth thee.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1-6 (anf07 lines 12696-12904) is moral catechesis that says nothing about whether believers met openly or in hiding; the inference is from silence and is not marked as interpretation."
+  },
+  {
+   "answer_words": "In one community, a newcomer was brought in through two ways, a way of life and a way of death, and only then baptized.",
+   "source_words": "There are two ways, one of life and one of death; but a great difference between the two ways.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 1:1 and 7:1 are accurate in themselves but are offered as an answer to a question about concealment that the passage does not concern; the reply drifts from the visitor's question."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "item_id": "ic071ffe1e967",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "For those who could read and argue, the school asked still more: the student Gregory said his teacher kindled love in him over years of study.",
+   "source_words": "while Origen was conducting catechetical instruction at Alexandria",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius, HE VI.8, npnf201 lines 33134-33321, puts Origen's teaching in Alexandria. The answer sets Gregory's study inside 'the school' of this Alexandrian world. Gregory studied under Origen at Caesarea, after Origen left Alexandria, which the October second pass also flagged ('Gregory again unplaced (Caesarea)'). This is separate from my filed point that no cited record supports the Gregory detail."
+  },
+  {
+   "answer_words": "But under persecution, when the cost was arrest or exile, some among us gave way. They sacrificed to the gods to keep their lives and property.",
+   "source_words": "Under persecution, many gave way. Some sacrificed to the gods.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.church-failure text. The record says 'many' gave way, and the answer softens that to 'some', in a record whose point is keeping failures visible. 'Arrest or exile' and 'to keep their lives and property' are added motives and penalties that no cited record or passage gives. The Dionysius source is unresolved."
+  },
+  {
+   "answer_words": "That was one answer.",
+   "source_words": "n/a",
+   "type": "other: dangling sentence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Craft. The sentence follows the Clement line about the rich and points to no other answer. The paragraph then turns abruptly to persecution. The October craft note also flagged it."
+  }
+ ]
+}

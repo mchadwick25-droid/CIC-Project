@@ -1,0 +1,101 @@
+{
+ "item_id": "ra59117e9cf8b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Ephrem On Our Lord quotation renders the npnf213 line faithfully, but the statement that the witness 'holds nothing' on the Spirit is contradicted by the same homily's next lines."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Ephrem line and the Jacob tradition are used as they work in their own settings, and the Jacob story keeps its caveats."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'Aphrahat joins the two senses' suggests he meant the double meaning on purpose, which the ihidaya record says is modern scholarship's reading, not something Aphrahat or Ephrem states."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers the Son's status and the Father, but it declines the Spirit part, and it never directly says that Jesus is God."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's polemical boundary against Marcion and Mani is given as 'we held', with no sign that it is substantially one poet's rhetorical construction."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person speaking, with the world's own Ihidaya and dwelling imagery."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It hedges the Spirit question into nothing although the pack's own Ephrem passages speak of the Spirit, while the Jacob tradition is handled carefully."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the world's own title for Christ and its own controversies."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized to a substantial question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaya is glossed, and Marcion, Mani and Nicaea are clear enough from context for an ordinary adult."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'The witness I can give you here holds nothing' speaks in the project's evidence-pack terms rather than from inside the world."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the Ihidaya and dwelling imagery but leaves out the tradition's own available reasoning: Aphrahat's 'Jesus our Lord is God, the Son of God', Ephrem's two births, and his 'by the Spirit'."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 14,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Of the Spirit's place beside the Father and the Son, the witness I can give you here holds nothing, so I leave that unfilled.",
+   "source_words": "that we might be begotten from manhood according to our nature, and from Godhead not after our nature, and by the Spirit not",
+   "type": "other: retreats into silence where the sources speak",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Ephrem, On Our Lord 2 (npnf213, passage at lines 22306-22309 in the pack); Nativity Hymn I: 'By the word Worm did the Spirit foreshow Him in parable ... The type that the Holy Ghost figured to-day its meaning was [explained.]'"
+  },
+  {
+   "answer_words": "the witness I can give you here holds nothing",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11 (uses the project's own words): the phrase points to the Representative's evidence set rather than to anything inside the world."
+  },
+  {
+   "answer_words": "Aphrahat joins the two senses, picturing the Only-Begotten, from the Father's own bosom, bringing joy to all who live single.",
+   "source_words": "Modern scholars read the double hearing of ihidaya (vowed celibate and Only-Begotten) as intended, a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.ihidaya divergence_note; the Aphrahat VI.8 / Hallock VII.20 source did not resolve in the vendored text, so the image itself could not be checked."
+  },
+  {
+   "answer_words": "Against Marcion we held that the Maker of this world is that Father, not a lesser or harsher god. Against Mani we refused a world split between two powers.",
+   "source_words": "the boundary is substantially one poet's rhetorical achievement, and his polemic flattens three distinct systems",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.god tensions; the Ephrem prose refutations did not resolve in the vendored text."
+  },
+  {
+   "answer_words": "To us Jesus is the Only-Begotten of God, and our own name for him is the Ihidaya, the Single One.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Demonstration XVII.2 (npnf213 lines 27096-27412) and Ephrem On Our Lord 2 ('begotten from the Godhead according to His nature'): the reply never directly states the divine status the visitor asked about."
+  }
+ ]
+}

@@ -1,0 +1,7989 @@
+Title: CONSENSUS ... (outer title leaf, read in the page image n4; OCR garbled at host lines 12-35). The inner Latin title reads 'Consensus in fide et religione christiana inter ecclesias evangelicas Maioris & Minoris Poloniae, Magni Ducatus Lithuaniae, & caeterarum eius Regni Provinciarum, primo Sendomiriae Anno M.D.LXX. in Synodo generali sancitus, & deinceps in aliis, ac demum in Wlodislauiensi generali Synodo Anno M.D.LXXXIII. confirmatus, & Serenissimis Poloniae Regibus, Augusto, Henrico ac Stephano oblatus: nunc autem ex decreto Synodico in publicum typis editus' (host lines 44-65, OCR partly garbled; the year line at host lines 64-66 reads 'Anno Christi / Se. Mene XXVI' in the OCR, and the page image n5 reads 'Anno Christi M. DC. XXVIII.', i.e. 1628); the Polish title 'Zgodne rozumienie W Wierze a nabozenstwie Chrzescianskim Kościołów Ewangelickich Wielkiey y Maley Polski ...' (host lines 82-100; read in the page image n6).
+Creator: No author: the text is the churches' own, issued 'ex decreto Synodico' (host line 63). The archive.org record names Piotrkowczyk, Andrzej, the printer, as publisher only. Signatures of the synod's members are at the end (host lines 7690-7977).
+Publisher: W Baranowie, z drukarniey Andrzeia Piotrkowczyka (outer title leaf, read in the page image n4; OCR at host lines 32-33 is garbled). The archive.org record gives the publisher as 'Piotrkowczyk, Andrzej ( -16..). Drukarz'.
+Publication Date: 1628 ('Roku Panskiego 1628', outer title leaf in the page image n4; the same year on the Polish inner title in the page image n6; the inner Latin title's year line, garbled in the OCR at host lines 64-66, reads 'Anno Christi M. DC. XXVIII.' in the page image n5). The host record's date is 1628-08-17. The documents inside run from the Sandomierz synod of 14 April 1570 (host lines 688-690) to the Wlodzislaw general synod of 1583 (host lines 4046-4060).
+Rights: Public Domain (pd-us-by-date: published 1628). Host rights field: 'Domena publiczna (Public domain)'. A search of the text for years 1931-2029 finds one hit, host line 6045 '1960', which is OCR noise inside garbled Polish type (no such year in the book).
+Language: lat, pol
+Source: archive.org item dbc.wroc.pl.BOss_XVII_2161 (the record names no contributor; the item identifier prefix 'dbc.wroc.pl' points to a Wroclaw digital library; a stamp 'Zakł. Nar. im. Ossolińskich' on the first leaf, host lines 1-3; collection polishpublicdomain), full text from the item's own djvu.txt at https://archive.org/download/dbc.wroc.pl.BOss_XVII_2161/BOss%20XVII%202161_djvu.txt. Fetched directly 2026-12-04 by the Library thread for the eras 7 to 9 sweep (batch 5); the byte count of the downloaded file (191,963) equals the size archive.org lists for the djvu.txt.
+Provenance note: The whole host text is reproduced, nothing removed (7,977 lines); no Google or reprint preamble exists in this item. The library stamp (host lines 1-3) and the shelf mark ('xu 2161', host line 5) stay as the host has them. A host line number plus 12 gives this file's line number. The rights basis is the 1628 imprint date.
+Content note: The Consensus of Sandomierz in the printed edition of 1628: the agreement in faith and religion between the Lutheran (Augsburg), Bohemian Brethren and Reformed (Helvetic) churches of Great and Little Poland, Lithuania and the Crown's other provinces. Parts: Polish title page (host lines 82-108); 'PRAEFATIO AD BENEVOLVM LECTOREM' (host line 111 on, with later preface pages at host lines 343 and 440); the Latin 'Consensus mutuus ... Factus in Synodo Sendomiriensi Anno Domini M.D.LXX. Die XIV. Aprilis' (host lines 671-690) and its articles; the Polish text ('Zgodne rozumienie'), which runs in parallel with the Latin throughout, page by page (for example host lines 1150-1168); the acts of the Wlodzislaw general synod of 19 June 1583 ('WLODISLAVIENSIS SYNODVS GENERALIS', host lines 4046-4060); the synod presidents' names, for example 'IOANNES LAVRENTIVS, Superattendens Fratrum Confessionis Bohemicae in Polonia' (host lines 4035-4036); the subscriptions of ministers and nobles, for example, as the OCR reads them, 'loannes Lipfki de Iigsebniti' (host line 7929) and 'Balibafar Rachocki, Medicine Doctor' (host line 7952). This is the churches' own voice, in Latin and Polish; the 1628 printing is the churches' own act ('ex decreto Synodico'). OCR is fair for the Latin and poor for the Polish gothic type: long s is read as f ('fancitus' for 'sancitus', 'Pofnanienfis'), the Polish lines are often broken ('Zgodne ift wfiytkich YOonm'), so treat the Polish as a second witness until checked against the page images.
+
+______________________________________________________________________
+
+BIBLIOTEKA 
+S») Zakł. Nar. im. Ossolińskich 
+
+
+xu 2161 
+
+
+iv’ 
+i 4 
+- v i 
+
+
+CHMIRSZVACNVIE cu: 
+^ 74 MI AA YI 01 
+
+
+à. TIMO TI: 2. 
+tho iuflitiam, fidei) charitatem, patents 
+cum ijs, qui innocant DOM INV Mex 
+puro corde, * 
+
+
+5e X ) 
+
+
+ETDA 
+
+
+: SE x 
+
+
+M X BARANOWIE, AN 
+e Dit "Pawii Piotrkow kk, R dud | 
+d pa. o S „ABE? AC 
+
+
+Aj Li 
+Piel j 
+
+
+AM E M i t 
+
+
+H co NSENSES 
+IN FIDE ET RE: 
+LIGIONE CHRISTI. 
+
+
+ANA, INTER ECCLESIAS E- 
+
+
+uangelicas Maioris & Minoris 
+Polonix, Magni; Ducatus Li- 
+thuaniz , & caterarü eius Re- 
+gni Prouinciarum, primo SEN- 
+DOMIRIA Anno M. D. Lxx. in Synodo ` 
+gencrali fancitus, & deinceps in alijs, ac 
+demum in wlodiflauienfi generali Syno» 
+do Anno M. D, LXXXIII. confirmatus, &c 
+Screnilfimis Poloniz Regibus, Avavsro, 
+HENRICO ac STEPHANO oblatus: nuhc 
+
+autem ex decreto Synodico in publi- 
+m typis editus, Anno Chrifti 
+
+Se. Mene XXVI , — 
+
+) VN YW 7 i 
+
+z l ; "2 AL Ja 7 Xd í | -M ; 
+da cau PSAL:go.M 122. 77 
+
+Benigne 7 ic Donie i in beneplacito tuo Son, 
+| © adificenlur mari le ru ns j i 
+Sit pax in PĘD eius; Lo di ü " 
+
+aee Eis, s 
+
+
+S "n % 
+
+Zgodnerozumienie . . 
+W Wierze à naboien. 
+ftwie Chrżeśćiańfkim Koscio- 
+łów £wóngelickich Wieltiey y Tia 
+tey Dolfti/yYOiellieno Xieftvod Lis 
+tewfłiego/ y. inych tey, Korony 
+Dańftw/ naptzoo w Gedomierzu 
+Rotu 1570, ná Syn$0$ie Beneriilnym poź 
+fidnowióne /-y ponm ná infiycb 7 iind oe 
+fidtku nå Mioośiftówftme Gererálosm 
+Rotu is 83, potwierdzone y a Flaińfnicye 
+fymArolompolftim/AVvGvsTovvLHEN - 
+RICHOV VI, Y STEPRANOV VI ofidrowánet 
+| É teras 3áóxvebiug octremlyrobotergo 
+
+w drut poodne/ Rolu punflicgo/ 
+| 102 84, | 
+
+
+pem; PSAL SOs SIAE en MM 
+bus dobrotlimie Syonomi w upodobóniia(wo ` 
+im Pánie, á niech bada bwdowóne mury 
+y Jerogolimftie, o, i r RC E ar 
+Wiechje bediie pokey irá baftóchiego; A ftpe- 
+— Slime potodjenie wpźłacóch lego, | SRA 
+& NES 5 ; PR E a 
+
+
+3. 
+PRAEFATIO 
+AD BENEVOLVM 
+
+
+LECTORFM. 
+
+
+C 7 Eus & verifíma eft fapi- 
+entum fententia: Concordia rer par- 
+ua crefcunt , dujcordia maxima dila: 
+
+üuntur. Xm. verð ipfa veritas Dominus 
+
+nofter IEsvs CHRISTY s ceftatur, fe- 
+gnum inter fe diuifum collapfurum, con- 
+cordiam veró & amorem pium, fcctato» 
+rum fuorum fignum proprium cfTe. Qua- 
+propter addicti [anctx concordia, & ope- 
+ram dantes zdificationi Ecclefiz, ac ex- 
+
+. tirpationi fcandalorum, nos qui in Po- 
+
+lonie Rggno idololatriam Antichrifti re- 
+
+iecimus , & omnes herefes Chriftianz fi- 
+dci, fymbolo Apoftolorum, Nicceno & 
+
+Athahafiano,&c. adeóque authoritati 
+
+fcripturarum repugnantes, vitamus, ac 
+
+puram Euangclij doctrinam (ynceré pro- 
+ficentes, & exequi ftudentes, Eúangelici 
+vocamur: 
+
+
+IL 
+
+| OPI PRZEMÓWA | * 
+
+Do £.iskawego Czy- 
+telnika. . 
+
+
+Cárobáwna á prawóżiwa icff 
+AŻ madrych luośi przypowieść ł 
+Zgoda fię móle rzeczy znácjnie pomnajdia, 
+Niezgoda fie namietfíe zgruntu obalála. — 
+X ovofian (má prawość pan nap LE z v s 
+Cunvsrvs émiooy: J5 trolefewo vo 
+fobie rożowoione vpóść muśi i le 35008 
+á pobośna milość / i$ icf nóślódowcow 
+iego wiafnym zndtiem + przetoż vpr3ejź 
+mie świeccy 33009 prágnacy / & o wypleż 
+nieniu żgorfien prácuiacy/ my Etórzyfimy vo 
+ZR orome Poljkicy báivoocbwál(Evoo Antya 
+chryftowikie oorsucilt / á wfiddkich erez, 
+tyctw Chrzesćiánfkiey wiere / Wynants 
+Apoftolftiemu/ Clicenfkiemu/ y 2tbónazya 
+owemu / 1é, Á ed żaenośći pifima świetca 
+go przećiwonych fie ftrsesemy t á: iáfna Ee 
+Xoángeliey świetey náube fieserae opowiáe 
+dólec/ 4 wedlug niey frutecanie poftepoź - 
+wóćyślinięc/ (Ev v ANGELIKA M1 fiya 
+NT 4 3 niemy t 
+
+
+MIS 4 
+
+
+| 
+| 
+
+
++ c VERAZ FATIC: 
+
+voGamur :-Vt occurrere poflimus apud 
+
+extraneos fi üfpicioni, domi veró occafi- 
+
+óni & cuipiam fomiti difcordix (quad 
+
+Inaiorcs noftri egredientes ex captiuita- 
+
+te Antichriftiana, diuerfistemporibus & 
+
+focis, alij in Bohemia, & Polonia, alij in 
+
+Germania, ali in Heluetia, & caterisregi- 
+
+ónibusác regnis, exhibuerunt Magiftra- 
+
+tui fuo, Imperatoribus, Regibus ac Prin- 
+
+
+Ir cipibus diuerfa noftrarum Euangelica- 
+
+
+tum Confeflionum exemplaria, vnam ta- 
+nen candemq; veritatem in fcriptis Pro- 
+phericis & Apoftolicis fundatam comple- 
+Centia) conuocata ex omnibus Regni 
+Poloniz Prouincijs Generali Synodo Sen- 
+domiriz ANNO DO MINI 1570. dictas 
+Confeffiones, Auguftanam, Bohemicam, 
+& Helueticam , examinatas deprehendi- 
+mus in przcipuis articulis fidei Chriftianze 
+«um fcriptura facra, & fecum i inuicem 
+concordes efle. ` 
+
+
+Quod vero attinet ad Articulum de 
+Coena Domini,ne quzdam varictas opini- 
+ónum feu phrafium nos diftraheret , præ» 
+ają bały inter nos Gifputationes de spó) | 
+
+rei, 
+
+
+PRZE MOJA, TIL 
+ntes t aby sfiny mogli sábttsec v obcych poe 
+dvyśrzeniu / á domá przyczynie y tébiméi 
+Fiertams niezgody (7j3 przodfowie napy 
+wychodzac 3 zdwiedżienia Antychryftowez 
+g0/różnych Gáfovo y ná rożnych mieyfcach / 
+idni w Csecbácb 9 w polfcze/ drudzy w 
+Vliomcóch / infy w Szwáycárzech yw 
+orugich Erátnácb á Er oleftwadh poośli 
+zwierżchnośćiam fwym / Cefarsom/ Aroz 
+lom y 2Xóiosctom / rożne nópych Ewónz 
+gelickich Zonfefjzi cremplarze/ lecz ien 
+$ też prawde vo pifiniech Prorockich y A 
+poftolfficb vfunboráno w fobie żamyła 
+lace) żwofawfy icond£ sc. wpytkich Ho 
+rony polffiy Pańftw ey Gateról 
+my do Swbomiezć Rofu I 5 7 Ot 
+ANonfeffyc/2(ugfpurfEa/ CsefEo 9 Heltwetji 
+przezytawpy / obaczylifiny w przedniej 
+Pych Zirtytulech wiry Cbrsesciónffiey / i 
+pi/memi świetyrnt y sba sobopolníe by 
+Boone, 
+
+24. co fie dotycze 2Irtgbutu o*tois 
+rżey pánffiey / $eby niciófa rostoó wy 
+rosumienta / abo terminy mówienia / na: 
+nie różrywaly / obcislifmy. miedzy fob 
+; iei oyfputowdnia o ebygdim áb 
+: 44 (st 
+
+
+n 
+
+
++ PRZFPATIO: i 
+rei, cùm omnes rem veré credamus, fe- 
+cundüm verba Saluatoris, & piz antiqui- 
+tatis f(encentiam,quz in Co N SENS V SEN 
+DOM I RIENSIJ defcripta efta 
+
+
+|... Itag; fcandalis fopitis, vera concordia, 
+
+Xx amore Cur rsTLineiuspuradoctrina 
+, coniundi fumus, Ceremonijs paulo diuers. 
+| fis, vt in qualibet Ecclefia mosobtinuit,, 
+libertati Chriftianz permiflis, 
+
+
+, * Qui dictus Confenfüs nofter hacte- , 
+| nus à nobis non modo eft fideliter ferua- 
+| tus, fed ctiam deinceps in aliquot Gene- 
+ralibus Synodis renouatus & confirma- 
+tus, vtpote in CRACOVIENSI Anno, 
+'M. D. LXXIII, in PETRICO VIENSE 
+/Anno M. D, LX X VLIL & WLODI- 
+'SLAVIENSI Anno M. D. LXXXII I 
+lis qui litium feintillas excitare Vide- 
+bantur, ingenue correctis, ac intra limi-. 
+| fes pacis reductis: atq; ita vinculo con- 
+'€ordim & amoris fraterni ar&tids aftri- 
+cło. Stat verð nobis omnibus 
+firma fententia, auxiliante DEO, 
+AŻ cika hung 
+
+
+PRZEMOWA.- IY, 
+iéfoóti rzezy/gdy3 veffev ree prarodźia 
+wie wiersymy / wedlug fiot $báwitidos 
+wych / a swietego Rośćioid fLirosymeqo 
+fengentiy / Etora vo  Confensie Sudomiwe 
+ftim vyrásona (ejt. 
+^ bep zgospenia voyql bios 4/ praw 
+Oślwą syoda y milościę Chryjtufowa vo 
+dego czyffey nóucefiny fie zte yli, Cererea 
+micniecorosne/ ióto gosie w Etorych Jseds 
+&clccb w zwycjay voefily / nawolność Che 
+rześćidnjko puści. wy» 
+
+AAtora tovgodć naj d/nietylEotefk doz 
+tych miafex Yo cale od nas wiernie zóchowóe 
+nay dle też zatym ná tiltu Synodślech nás 
+Pych Guterńlnych odnowiona Y vpeubnios 
+nét Jóto ná Zwótowfkim Robu M. n. 
+
+LXXII. ná piotrEovoffun Rotu M. D. LXX 
+VI 11 ná Wioośijtów(kim Roti m. D, 
+
+
+LXXXIN. tdmżeto co ob. niektorych: przys — 
+Gynt do obiątrzenia poddwóć fie volostdz — 
+
+
+* 1 
+
+
+1o7 niepochlebnie poprawiwfiy / 4wtlobe - 
+
+
+pofoür wfławiwjy t $esdtym sivieltd- A 
+
+
+5g007 9 milosci bráter[Eioy Lieft micosy ndz. 
+Wii 65111 t$369 ontoontona. 
+
+Y teft ten nieodmienny vmyft zrobia 
+E" vytticb nas / 34 doś pomoce 
+43.  toówie 
+
+
+! 
+
+
+5, PRAEFATIO: 
+
+
+hunc fan&um Co NsENsV M contra a 
+mnes diaboli, hoftiumque, & quorumuis 
+hominum molitiones conftanter retinere - 
+actueri. — — e Dn 
+
+
+QvARE publicatione huius libel- 
+li (quo ratio Confenfüs, Ordinis ac Di- 
+fcipline inter nos conftitutz defcribitur) 
+palam facere X proteftari voluimus om 
+nibus pijs, tam in SARMATIA, quàm 
+in alijs Europe czterarumdue. mundi 
+partium regnis viuentibus, nos non fi-- 
+mulata, fed Sacrofanćta, mandato, 8 
+Spiritu CHR 1sri facta, concordia Con- 
+iunctos effe, & habitare fratres in vnum; 
+Ac proindc ab aduerfarijs noftris calu- 
+mniofé & iniquiffimé nobis obijci difcor- 
+diam & ataxian. Siquidem cum hoc 
+-fcripto noftro res ipfa clamat, &id co- 
+gnofcere volentibus euincit nos in Re- 
+guo Polonie omnes E v ANGELIC O 
+ «fle fan&a pace copulatos: non difi- 
+dete, fed conuenire in. do&rina funda- 
+
+
+- mentog; fidei & falutis noftra ac teligiod 
+
+
+eis Chriftiana: & retinere fraternam con- 
+
+
+PRZEMOW A, V. 
+te Svoleto vaode przećiwko wfelakint fido 
+tánfPim nieprzytaćiol náfycb/ y EtorychEole 
+wiet luost naiizdoom á ftutam ftak traje 
+mać d bronić. E 
+^ "Qeactoá pobánienm w obec tych Estig» 
+$cF (w Etorych obyczay vgody / porzedłu/ 
+y difeyphny miedzy námi poftánovoroney 
+icft opifany ) id(iie to pofdsáé á ostidos 
+
+
+NC chemy wfytkim bogoboynym (te 
+
+
+Ośięm / t£ w tym pulnocnym Erólu/ ideo 
+
+
+. 8 w inych Europy a éviáta ftronácb 3y» 
+
+
+wiecym / Sefiny nie obludno / dle świstog 
+$volsto 5 roffazdnia A 3 Ducha Cbrvftufoe 
+wego ftalo 5gobo złoczeni t á $emicfifamy 
+3 [obe Brada w icdnocie, 4 tát i$ nag 
+nieflufnie 6 niefprawiedliwie potwarsi» - 
+éo przećiwonicy napy o niezgoda á- niepoa 
+rzędch, Gdy; iedndt s tym pifániamnáe 
+fym rzez (ámá wota / á Edsoemu £to fip 
+
+
+| chcawywicdśieć fEuteaniebovoosi / $cmy 
+
+
+p E 
+
+
+w JAoronte DolfFiey/ wByfcy E vv ANG Es 
+LICY żwiężćs połoiu Świetego, miedzy 
+fobo mamy á nie ieftefmy rozni / dlezicz 
+droGeni w nauce á fimodmatćie wióry y 
+sbdwienię niego á nabożenftwa Chrzęo 
+ściónjkiego /ysócpowniemy bráterffa "ee 
+
+
++ = 
+
+
+p 
+I 
+
+
+i 
+
+
+U 
+| 
+
+
+i 
+| 
+
+
+6... PRAEFATIO. 
+
+
+cordiam atque mucuum amorem, & of- 
+ficiorum pietatis, humanitatifque pul- 
+chram communicationem. Ac fi quifor- 
+té ctiam inter nos reperirentur philauti; 
+qui communem tranquillitacem turbare 
+
+
+^miterentur, fcandalaque excitarent, & 
+
+
+patientia Fratrum abutentes, commo- 
+niti, non fe cohiberent: effe contra eos. 
+in promptu iuftum Ecclefiaftice diícipli- 
+
+
+| nzrigorem , vt coherceantur, & contu- 
+
+
+maces ex EccL EsTA communioneque 
+noftra, authoritate Canonum Synodico- 
+
+
+| rumexcludantur: fecundiim Decretum 
+
+
+ipfius fancti Spiritus , in eiufmodi homi- 
+num peruicaciam latum Galat: 5. Qv 
+wos coriturbat, portabit iudicium, qui- 
+
+
+| cunque eftille: V tinam verð abícindan- 
+| tur, qui vos conturbant. | 
+
+
+^ ORAMYs itaque omnes pios, qui. 
+legent CoNsENsv M hunc noftrum», 
+
+
+| me admittant iniquas hoftium noftro- 
+
+
+rum accufationes, calumnias & obtre- 
+
+
+| &ationes: fed huic teftimonio & fcripto - 
+
+
+moftro locum dantes, nobifcum & cum 
+multis 
+
+
+PRZEMOW 4. vr 
+be dsobópolno mitosé/ vo wsaienmych poz 
+bośności y [nbsfosét poroinnośćiácdh/ wont 
+drugim wożiecznie viTuguiac. A iefliżeby ` 
+miec Etorży 9 miebzy námi fie znaleźli vo 
+
+
+fobie eylto fie tochólacy / coby ten fpolny 
+
+
+potoy wzrupóć fit ważyli / á agorfienis 
+gynili / y ćierpliwośći bráterffieg Eu 3łeż 
+mu wśytodiec/ ná napontianie obácby 
+miechéicli t ieft praccivoto nin pogotowie 
+"Rośćielncy Eaźni oftrość / żeby byk ftroz 
+fowdnt/ 4 36 vporam 3 Rośćigia á [pole 
+nosti náfiey / moca vwal Gynodowych, 
+wyrzuci: Wedlug Deren famegoB 
+świętego Ducbó / práccivoto tábicb lubśt 
+Érnobrnosct wyddnumu / Gálátt s. Ten 
+Etory micoży wami rozruchy czyni / otme 
+gie na fobie ofaosente / Etożbytolrowt byłt 
+A Bość o4y/ aby byliwyćieći /Ftorży was | 
+niepobólo. i ; 
+
+prośiemy tedy wpytkich bógóbose 
+nych liośl/Etor3y ten Co wsENsmáfi Gytóć | 
+
+
+bebo / ścby fis wnosić nie Oopiśćiii niez 
+fprówicoliwym nieprzyiaćiól nópych ftóre 
+
+
+gam / potwarżam /  niefiufinym fiócune 
+Eom ż Ale temu óveiáoectwou d pifśniunaz 
+femu mieyfee Owy / wefpol sumi s 3 
+! wielg 
+
+
+i bg PRÆFATIO. 
+| multis alijs, de rebus dextre iudicanti- 
+| bus, viris Euangelicis D&o OPT: MA x: 
+| pron agant, pro bac fyncera doctrina 
+, Éuangelij,,& in ea pio Córifenfu atque 
+
+concordia nobis diuinitus conćefla; Nec 
+| étiám fua quidam nimis audaci & inclc- 
+| menti de noftro Confenfu cenfura pro- 
+
+W 'hibeant nos benc agere: Imo ipfiquoque 
+
+| fi poffunt bene agant, & fcandala, quae 
+
+(i kir comitantur in domo DO MINI vi- 
+, tent: ac vnanimes feruiant zquiffimo mi- 
+l | iftrorum fuorum Iudici DoMiNo I Es v; 
+
+| Cui ftamus & cadimus: Qui hosica obte-" 
+atur lóan: 13. Hoc éft preceptum me- 
+| um (in quo cognofcent omncs, voscffć 
+| mcos difcipulos ) vt vos inuicem diliga- 
+|| ds. ficut ego dilexi yos; vt etiani diliga- 
+
+! tis alij alios. 
+
+
+|. — DevsPaterczleftis fios totafhqué 
+fuam Sancto Euavogelio addi&am. Ec- 
+"Biclefiam conferuct, coüfitmet & bene- 
+"dictione (na augeat in fan&a concors 
+s ad gloriam fuam & amplificati- 
+n cgni fuis intcr omncs homiric$ 
+
+
+; PRZEMOWA, < vig 
+wielę infitrist oobisc o rsecsóch rosfobe agys — 
+niacemi luośmi EwónyelicFiemi/ $cby Paz 
+Mm Boguoślektoodawóli / żdtepzyronóż ` 
+Es £żwóngelicy / a w niey pobożne iconos 
+myślność $3godenam 3 táfti 505e% Oda 
+A niechayby fvooin niektorzy nazbyt śmióż 
+tym dniemitośiernym Confanfü d zieonocjea 
+nia náfego pofęosdnieńe / nie bronili nati 
+dobrze Gynić + Łez owfam y oni fám£ 
+mogoli/niechayby dobrze zynili/ć zgorfeń/ 
+Ecore 34 pofwartanu ioo / w torn Pán 
+ftin fie ftreglt / 9 5g00nie flużylinayfpróz 
+wjeolimofieiriu fig froych Sedim am | 
+Iezvsowvi: ttorcinu ftoieiy y vpaoas a. 
+n /Etory nas tát obowieżnie Jonii, TO 
+ic ft przytazónie mow (ffao obarcza wfisfcy/ 
+ść wy iefłeście mólemi vc miami) żebyść 
+fie zobopolnie milorwdii / tátom ia vmigź | 
+wal wás/ iżbyśćie też voy mitowóli tont 
+drugie. 8 | dj 
+dog Dic niebie rógnas y wyte 
+fivoxy / de iite f£ voántieliey fit trssindtocg M 
+dbór/ wlidfte fioey sécbowát/vtwirosséq 
+biogofiświeńftwem ftoym vo świstej sedam 
+dżie ponuidźóć/tu chwale fwey/d ropit y 
+hiytr olefiwafwego mitosy wfytki Mt; 
+
+
+. LI » 
+
+
+| e. 7 PRAEFATIO. 
+
+| Chüflianos, verbo veritatis morigerosi. 
+| we Spiritu fanćto nos gubernante, ver 
+
+| difcipuli atque imitatores CHRISTI fi 
+| mus: nemini fcandalum przbeamus: & 
+| fidem confcientiamque puram retinentes 
+4d triumphantem ECCLESIA M læta- 
+bundiinzternum perueniamus. per D o- 
+| MiNVMnoftrumIEsv M CHRIST V Mj 
+
+
+IAMEN 
+
+
+| MINISTRI DOMINI IES V, 
+| Er SANCTI EVANGELII 
+| in Ecclefia cius. 
+
+
+| Evafanus Xs liczner Superattendene Confef 
+| foni Augn[lan.e in Maiori Polonia, fho S 
+aurium Falyum uorum nomine. 
+
+
+| Ioannes Láurextius Superattendeni fid- 
+f 
+
+
+teum Confeffioni Bobemica,in Maiori Polos. 
+nia, [ao C fratrum fuorum nomine». 
+Paulus Gilouite Superattenderi Corfe[ff- 
+| gnè Heluetice in Minori Polonia, Gre. [uo c 
+| apii fratrmm [uorum nominc» 
+
+
+|». PRZEMÓWA — vits 
+osimiCorseózGinftiemiftoven praveos Pán 
+Ficy fie pódddiacemit śćbyfin$ 612 wfyfty 
+33 fprówa Ducha ów prówelivczź 
+nimi a naślóoowcdmi Chryftufóweei byż 
+li + Tutómu zgorgenia 3 ślóbie nie podas 
+wali z dxotárg y finite czyftć sdcborons 
+lac / bo JNosctotd 230iedo tryumpbutaceź 
+go fis fu więgijcy tddości 3gromdáosut / 
+Przez Póninófego LE zYsSACERYSTV- 
+$4; A MEN. 
+
+
+GOlub5y Páni Jeztfótwi y świetep 
+Żwingelicy w Kościele igos 
+
+
+IPIE. FS Glióżńep, Ditore, Coxfo- 
+fe 4dugppusftiey W IMielkićy Polfcdey. [nym | 
+) "fetch Bródiey fwycb ipseniem.», 
+^ Ían Lorenc, Di&oscá Briey Confeffy- 
+ Czejkiey m Wielkiey Polleze, (woim Bre 
+Cry (mych imiénien.s. 
+
+PAWEL Gilam/kt, Doxortd; Corfe/fjey "= 
+Śżoycdyfkieyn Matej Palfeze, 6, fiwon yl 
+"dich /woich Brśćieyimienierhs; LER 
+| x 1 : 
+^ ł 2 $00; d 
+
+
+Ji 
+
+
+it^ SENDOMIR- 
+
+
+;CONSENSVS MV TV. 
+
+
+VS IN RELIGIONIS CHRI- 
+ftianæ Capitibus, inter Ecclefi- 
+
+
+as Maioris & Minoris Polo- 
+niże, Ruffiz,Lithuaniz,, & Sa- 
+mogitiz ,&c. quz iuxta Con- 
+feflionem Auguftanam, Fra- 
+trum Bohemorum , & Helucti- 
+cam, aliquomodo if difientire 
+videbantur:. Factus in Synodo 
+„Sendomirienfi Anno Domi 
+| oniM.D. LXX. Die . | 
+XIV. Aprilis. UY 
+
+
+| [ yoteaques diu multutiqi cum fectá 
+
+
+rijs, Tritheitis, Ebionitis, Anabaptifti 
+cofifli&atum éffet; ac tandem Diui? 
+no fauore ex tot tantifq; certaminibus & 
+deplorandis contentionibus emerfimts? 
+vilum ^u ijldem Ecclefijs Polonicis refor 
+
+
+mati 
+
+
+: AST N OD ; DX 
+
+
+S itwie/ y wt Smub$i/ 26: tore vo? 
+dlug Confefiyey Augfpurftiey/ Bi 
+cicy V sefBich/ y €25mdycár(Eicy/ 
+3oály fie mieć miedzy foba nieiáta 
+toznóść: X'esyniene ná COynobáéié 
+"€Smboinit(Pám / Rolu 1570, : 
+i BOniśi4. Bwietniń, —C 
+
+
+(ważni długo p wiele 
+5 Stara Critputimi/ tioni 
+: tami/ tlowochrzezecawi 16, [poż 
+wiobóc/ iv$ 3d tafla 2503o 3 recb rosimitz 
+tych dwieltich fáfolovo y żdlojnych rośnie 
+Yosoy wybineli r 30dlo fie Wórzoyriesow | 
+"m Sbórom Korony Koifliey/ Fu Piros 
+yai nause Chryftujówey / y pierwefiteyw, 
+: 2 PACC 
+
+
+< 
+
+
+16. SENDOMIR: 
+
+matis & orthodoxis, que in quibufdam - 
+tapitibas & formulis do&trinz (hoftibus 
+veritatis & Euágelij) minimc confentire 
+videbantur,pacis & concordia ftudio Sy- 
+nodum conuocare , atque confenfionem 
+mutuam teítari. Quare habitá collas 
+tione amica & Chriftiana, fic iunctis 
+compofitifq; animis, confenfimusin hzc 
+capita, 
+
+
+PRIMVM quemadmodum & nós 
+qui in przefenti Synodo noftram Confet- 
+fionem edidimus, & Fratres, nunquam 
+credidimus, eos, qui Auguftanam Con- 
+fefionem amplectuntur, aliter quàm pić 
+© orthodoxć fentire de Dro & Sacra 
+Trinitate, atque incarnatione Filij D 1, 
+& iuftificatione noftra, alij(que ptecipus 
+is capitibus Fidei noftre: lta etiam. ijs 
+qui Auguftanam Confeffionem fequun- 
+tur, profeffi func candide & fyncere, fe 
+viciflim tam de noftrarum Ecclefiarum, 
+qudm de Fratrum Bohemicorü (quos qui- 
+dam rcrum ignari Waldenfes vocant) 
+Cófe/lione de Deo & Sacra Triade, Incar» 
+
+: natione 
+
+
+SOGNO Des o 
+ZXoóctoló Cbrscócidnfficqo odnowionym, 
+Etorc fie w mctorycb aeáciácb y terminach 
+náu£t (nieprzyiaciołom prawdy y ŚŹwóne 
+gelicy świetcy) rożne byévotosisty/ 34 fide 
+rdniem fie o poEoy y 39002 Synod złożyć/ 
+4. w iconoftdynyni (police rozumieniw fie 
+sświdoczyć, Przetoż miawpy 3 fobo rosz 
+mowe á porozumiewanie fig przytaćielfbie 
+4 CbrscációnfEic/ myślómi ziedrtoczonemi/ 
+å w poon vtvotarosonemt/tóEcfin fiezgo 
+oii.  YYaprsioo isto y my Etorsyfmy. 
+ná tutecánym. Synodśie Confeffya fwois 
+wydali / y Grácie Confeffyey Cae[Ticy/ niz 
+tioyfiny indezey nie rozumieli o tych co fie 
+przy Angfpurftiey Confeffyey popifute / tes 
+dno ($ dobrze d prawdovchwdlnit wierzą 
+Bogu iedynym. voitftnoóct á trolsEim vo 
+efobácb / e wiielentu Syna Bożego / vz 
+fprávoicoltvoienir. gtowitá/ y. ifyh. 
+przednieyych á gruntownych ZrtyEulechy 
+widry naficy t Tę tes zasię (ico Ausfpure 
+licy Confeffyey naśldowię / scsnáli tafnie 
+& Payrse/ 13 tótśc o napych Bośćiolow y 
+raćiey Czechów: ( Étore niektorzy 3 niez 
+wińdomośći/ YOdloenfámt zowie) Cons. 
+f*ffyey o 25otgry świetey Troycy / owie” 
+2 23 lanis 
+
+
+nhe. SENDO MIR. 
+natione Filij DEL, Tuftificacione, & alijs: 
+primariis capitibus Fidei Chriftianz, nil 
+agaofcere, quod fit abfonum ab onlo- 
+doxa veritate, & puro verbo DEI 
+
+1bi que fanćte innicem polliciti fumus, v- 
+nanimiter fecundumregułam verbi DE rj: 
+ifos defenfuros Confentum hunc mutu-* 
+um in vera X pura CHRISTI religione, 
+
+
+contra Pontificios, contra fectarios, con: 
+
+
+tta denique omnes hoftes dL sci 
+veritatis; | 
+
+
+ DrINbE veró, quantum ad inf: 
+ix illud diffidium de GoENA' DOMIN i 
+attinet, cónuenimus in, fententia, ver-' 
+borum DOMINI NOSTRI IES V. 
+ied HRISTI Vt illd orthodoxe ine’ 
+télle&a funt a Patribus, ac imprimis: 
+Irtengo: Qui duabus rcbus , fcilicet ter- , 
+rena & czlefti, hoc MM conftare. 
+
+
+€TNOU.. Xf 
+
+Anin nd. Bożego / vfprivotebfivotenis 
+
+nófym / s infiycb pisconieyBycb á gruntos 
+wnych Artytulech wióry &brseséiánfEiey / | 
+
+nic nienóydwią coby fie nic zgadzało 3 dos 
+
+rze vchwólna ftarożytnego  Aośćięla 
+
+Chrześćińuftiego prawde y fzyrynt foz 
+wem. Bożym.  Tómiefinmy bie to wes | 
+fpotwiernie fiowem Chrześćidnflim obice 
+cóli / i$ conomyślnie wedlug frui ftowó 
+bożego trzymać a bronić beosicmy tey ve 
+gody w prawoślwym d czyftym nabożene 
+(Ewie Chryftujowym. przeciw Papienia | 
+tom / przeciw Sctarzom à beretytosm / Y 
+wo obec przećiwto wfytkim nieprzytaćicz 
+lom Ewdngelicy d prawdy, — otym co 
+fie dotye oncy  nicfcsefneg - rosnice © 
+Yoécesy pánftiey: zgodśilifiny fie nó | 
+ fintentio Row páná Chryfiufowych / ito 
+fe rosutmiict pravobovoiernie w fiarojyta | 
+mym 2Aoscicle Dottórówie/ á zwlafcze 
+Jreus t tory nápifat/ i$ ten Sótraz 
+ment.sloieny ieff że owu rzeczy / toteft/ $ 
+
+
+Diemfkiey y niebteflicy, Cie wyznawać 
+any / $éby Żywioty dbozndEi gole d prone 
+
+
+T7 DA SACZ 
+
+
+pepe m naturam. e vero diner(i: 
+
+tesformnlarum loquendi contentionem 
+| aliquam pariat, placuit preter Articu. 
+lum, qui eft infertus noftra Confeflioni, 
+| mutuo confenfu afferiberę Articulum 
+| Confeífionis Saxonicarum Ecclefiarum 
+| de CENA DOMINI, ad Triden- 
+tinum Concilium ANNO DOMINI 
+M. D. LI. mife: Quem etiam pium 
+agnofcimus & recipimus: Cuius Qonfcf- 
+fionis hec funt verba: EtBa tifmuş, & 
+Carya Domini funt pig TYPI . 
+"mia gratia , vt antca dictum e[L gua de 
+pro MGR X-—tota redemptione nos 
+ €ommonefaciunt, & oftendünt, benefi 
+"Ga EVANGELII ad lingulos pere. 
+tunere, qui "his  nubüs  Vtun- 
+"s s j —À à ^UDr, 
+
+
+> o NREAEIUEUO XH. 
+smia A eoude Sebvfimy to tffe ise 
+
+
+leyftwa  fÉwángdiey tym. wfytkin 
+ lalcżę / Btórży tych Gabrámontow pożyć 
+| Bs vio 
+
+
+Lm CHR ji 
+
+
+beritan cnti SANGVINEM: 
+
+
+33, - SENDOMTR. 
+tur, &c, Item. — Nec admittuntur. li 
+dcommunionem, nifi prius a Paftore 
+
+
+. ant Collegis eius auditi fint, & abfoluti, 
+
+
+ja hac exploratione interrogantur „X e« 
+sudiuntur rudiores de tota doctrina , &c | 
+
+
+dcinde abfolutio. promulgatur.. Do- 
+
+
+€cntur etiam homines, Sacramenta: elfe 
+
+actiones diuinitus inftitutas , & extra V=. 
+
+füm inftitutum res ipfas noti hábere Ta- 
+
+tionem Sacramenti: fed in vfwiaticuto, 
+KT 
+
+
+Jione verc A" 
+
+
+x 
+
+
+€t : Teftari CHRISTV M quod 
+fit im eis , u^ faciat eos fibi membra, &c 
+quód abluerit eos fanguine fuo: & cet, 
+OmniahuiusArticuliverbaintegra. ` 
+
+
+Hvivs autem fancti mutuique 
+CoNsENSsvs vinculum fore arbi-. 
+trati fumus, contienimüfque, vt quem«: 
+admodum illi nos noftra(que EcCTEST-. 
+A $y X- Somedia noftram inhac Sy* : 
+“nods: 
+
+
+$ TUN: OD. XIV; 
+
+Yodfie/:(; Teen: Flie byvodia do Stolu 
+Bożego przypuficzóni tylEo ći fami/Etov3ya 
+by pierwey byli oo Pófterzć /.ábo pomosz 
+bitow iego przefincbóni (w fpowicośl) á 
+rozgrzekni, YO tym probowdniu bywáig 
+Geftofroć luośie prośći pytani á éwigeni 
+Wwe wfytkicy nánce nabożenfewć Chrześćie 
+dnfitego, Járy fie rożgrzepenie oic 
+Frónganty też luost/. $c Sótramentć fa 
+fprówy od oné poftónowione: A i$ 08 
+Erom/ s bes vżywdnia takiego ińťie teft Od. 
+Dáná poddne/ rzeczy á żywioły fómme nid 
+ináio wiafności Satrómentu (to ift / mia 
+(a Sótrónientem) Ale w ożywaniu vocodugg 
+oftánoveienia w tey f(poleczności prawa 
+OZMWICG I 3^ Draw 
+OSGvtc fi SACHE CHO y roo: 
+
+
+YEN świadczy Cbryftus. 1$ v» 
+nicbieft / á ciynitie catontámi fwami / Etore 
+
+
+omyl Erwig fwoie/ 26. Owa cale flota tes 
+Bódfrtycutu ás Do Ponchs ^ ^ co^ 
+
+A te swieto 3obopolna vtobe/ s1oloz" 
+lto mode vtwierdzóiec / tatefiny to foo 
+bic fpolsie przyznóli á obiceńli / $c tako 02! 
+tico Auzfpitrfta Confeffye trsymáta nas! 
+Tuis Bościoly 3 Confeffye né tym G2 
+j | nieosie 
+
+
+| 
+i 
+| 
+
+
+14. SENDOMTR. 
+nodo publicatam, & Fratrum; ortho: 
+doxas effe teftantur: Sic etiam nos illo 
+rum EceL £zs1A5s codem Chriftiano ' 
+amore profequamur, & orthodoxas fa-| 
+tcamur: Extremumque VALE dicamus) 
+& altum filentium imponamus omnibus 
+rixis, difiradtionibus, difidijs, quibus 
+EvANGELII curfus, non fine maxi». 
+ma multorum piorum offenfione, impe- 
+ditus eft, & vndeaduerfarijs noftris non. 
+leuis calumniandi & verg Chriftianz re-| 
+ligioni noftra contradicendi occafio fit 
+fubminiftrata. Quin potius paci & 
+tranquillitati publice ftudere „ charita: 
+tem mutuam exercere, & opera$mutu: 
+as ad zdificationem EccLEsIZ pro. 
+fraterna. coniunctione noftra przftare 
+debemus. 
+
+
+Adhzc recipimus mutuo CoN- 
+&ENSv, omni ftudio noftris Fratri- | 
+bus omnibus perfuafuros, atque cosins, 
+uitaturos ad hunc Chriftianum & vnani- | 
+mem Confęnfum ampleétendum . colen- 
+
+— — — € e 9 — n à dum & 1 
+
+
+STN ODi | xiv. 
+
+Wóbsic vovbána / y Bracicy Csefficb / máis, 
+ú wyświadczdię sd prawdźiwe: TAE też 
+y ms tu ich Rośliotom tes milość Chrześć 
+śidnfto oświadczamy! á prawdowiernemi 
+ic być wysnawamy, A 3dtym żebyfmy tus 
+wicenym ongemeen vmorzyłi / d 3apóź 
+mistánicm  miceniem pottumii wofiste 
+Fic fpory /roservosinia/ 9 pofcoarti / 3 Etos 
+rych bieg fEveángcliey swistey nte bes ćleżć 
+trego wielą Iucsi pobożnych żgórpenia/ prze 
+Fasti miat/ d ftad nieprźylaćiotom ndfyti 
+niemóta fie przyczyna eavoátá oo potega 
+r3ánia / á praxobsivoemunáfiemu Chrześa 
+ddnftiemu nabożenftwe przźymawtóniaa 
+Ale iuż wiec ó potoy 4 3g00e pofpolito fie 
+fidróć / mitość zobopolnie fobie vogarcmmnie 
+oddówść/ y fpólne pórddy / pofiugi é prae 
+ce Fu budowóniu Rościoła Dożego/ w ptas 
+wośirwyn scene caen 25ráter [Eun / czynić 
+A obrácá£ powinnibeosims. 
+Cábje 3 fpolnego żeśwolenie obiecda 
+lfiy to fobie / vprztytnie pinsin ftérae 
+men á namowómi bo tego vpontinóć y 
+przywodśić vofistts Brólie nafie/ $cby ten 
+Confins Chrześądnili A świta vgóde y 
+Meonocgenie náfe ochotnie przyieli / 34c2 
+- ` tite 
+
+
+rę 7 SENDOMTR:.. 
+
+dum 5 conféruandum, illumque ilini? 
+dum & obfignandum, præci uéauditical 
+ne verbi (frequentandotam huius; quàm 
+alterius cuiufque Confeflionis cecus) ac 
+Sacramentorum viu: obferuato tame 
+recto ordine & gradu, tam dińsjolined 
+
+
+quàm confuetudinis vniu(cuiufque Ecs 
+CLESIA, | 
+
+
+SRITYS autem Ś CE RE voies 
+vniufcuiufque Ecclefie, liberos hac Cow 
+CORDIA & CONIVNCTIONE relinqui«| 
+mus.- Non enim multum refért, qui 
+ritus obferuentur, modo fartatecta & ins 
+corrupta exiftacipfa doctrina ; & funda- 
+mentum fidei ac falutis noftre : Qucm= 
+admodum & ipfa Gonfeilio Auguftana 
+& Saxonica de ea re docent: Erin hac: 
+Confellione noftra; in prafenti Synodo: 
+SENDOMIRIENsSI publicata, id iplum» 
+expreffimus. Quamobrem confilia 
+officiaué charitatis mutua inter nos coti 
+ferre, & in polterum de coüferüatione: 
+& incremento omnitmtotius Regni, L I 
+THVANIZ, SAMOGITI£; piarum s 
+orthodoxarum & reformatarum Ecclefi« 
+^ |. arum 
+
+
+STNOID-. XW 
+Apps wedlug niego fis r3absilu^ 
+wnim trwól / y potrinosant á wtwierożee 
+nie bri,  Zwołaficd dbobioc nå flbi 
+
+
+oEoiwicE tye LDbormt "Jedna 
+w (i11 Zaepowutęc dobry per3obe? A pes 
+fiepet Oifcypliny y3wyczńiw Eósotgosgro» 
+máoseantiae l 
+A co fis dotycze Ceremoniy à obrzez 
+dow t te EóżdemiuZborowi volt to 307 
+da d sicbnocsaniem zofławuieny, Gdyż 
+nie wiele ná tym należy / tate fis Cercunos. 
+nie zachowwię / by tylko prawożtwa/ 5u2 
+pelna / 9 niendórugona byld fima nóskó © 
+fimdóment Wiáry/ y zbawienia nifed. 
+Mdto też Confeffya Augfpurfta y Sifra 
+tto nducsdia ; R w teg Confefjyey nà ure 
+tezy Synodśie Seamomivftün voxoá 4 
+ey / toścfwy voytásili, Dla tegoż fpelo . 
+herdby y poflugi mitośći 30bopolsty foz 
+bie fEutecsme połózować/ & (cont orum 
+bdwóć / 9 zdbym o aácbotoimar á porn 
+nošeni we wfytim Brolefitwie/ y vo 
+Litwie / y vosirmuo£st/ JNoóctolóvo prawa 
+dowicrnych / Fayre Źwóvgci otoz 
+i WiHD 
+
+
+16. SENDO MIR. | 
+
+
+arum, tanquam de vno corpóre confu 
+lere polliciti fumusac recepimus. Et fi 
+quando Synodos Generales celebrabunt,; 
+nobisquoque fgnificent: Et ad noftras 
+ctiam Generales vocati,non grauatim ve- 
+niaut, fi opus fuerit, Atque vicolo- 
+phonem huic CoNsENsvl X mütud 
+;Concordiz imponamuś, ád banc frater- 
+nam (focietatem coníeruatndam tuéne 
+damque, nonincómodum fore putamus; 
+in locuin certum conuenire; vbi vna ex 
+mutuis Conféffionibus, compendiumcot 
+poris doctrinz (improbitate hoftium ve- 
+ritatis ad id adaćti) eliceremus, & inj 
+publicum ederémus : Vt iiuidorum lio- 
+| minum ora obturarentur , cum máximo 
+|. omnium piorum folatio: fub titulo o- 
+| pniumEccLESiARVMPOLONICA: 
+R v M reformatarüm,& LITHVANICA* 
+^ yam,SAMoCiticarum,noflrz CO NF Es» 
+SIONI conícntientum:- 
+
+
+pere : / i : i 
+
+Datis igitur iuncufque dextris, fan&te 
+promilimus X recepimus inaicem omnes; 
+fidem 
+
+
+TN ODT. |. XVI 
+iolonvcb / tito o teonym Chryftufowyne 
+
+ciele radość jak my / á ślubem fit obóż 
+
+więżólia A „tej ji 
+
+
+9 Satnentente tey vgooy á 30b0% 
+polnego fis ziednoczwia wczyniii / tu 3da 
+chowdniu y vtwierożeniu tego towarzyz 
+fto Brótarfkiego / rozumiemy rzecz być 
+hiesorosne / Scbsfiny agromáosicofis. fio 
+Eroy na pewne mityfce / 3 tych nap yo 
+fpolnyh Confeffyt / fumme náuti( qosies 
+bynas do tego żiość pr sećiwiiiEOWóprawe 
+dy przymuśliń ) zgróródziii / y nęiAŚNIY 
+wyddli / Eu sdtbánurvft INOśŚimiesbediiych / 
+3 wielka wfyttich bogoboynych poctecbar 
+poo tytuiems wpyttich przeż Ewangelia 
+ddnówionych Bośćiolów / Po LsK 16H y 
+
+ITEVVSKICH,Y ZMYDZKICIHU,3nd» 
+ini w YOvsuami 5qoonycb. 
+
+Dawpy «oy fobie żobópolnie prdwe 
+tice / wprzegnsiefimy á światobliwie floz 
+ter €brsesciónfEan obiecśli / v suben 
+fa fobie obowiazki / wefpolck wf yley 
+
+€ wigte 
+
+
+n 
+
+
+i. 
+
+
+| 22 SENDOMIR. 
+- fidem & pacem colere, foucre, & in? 
+dies ad zdificationem REGNI DEI ma- 
+-gis magifque amplificare velle: omnefq; 
+. occafiones diftra&ionis Ecclefiarum cui- 
+"taturos, Denique fe immemores ŚCObli 
+tos fuiipfius, vt veros DEI Miniltros 
+decet, foliüs Ir sv CRISTI SaMiatofis 
+noftri gloriam promoturosy'Ś Etrdnge- 
+lij ipfius veritatem propagaturos, tum di- 
+dis, cum factis recepimus. 
+
+
+Qvop V? FOELIX, RATVM,FIR= 
+mumque fit in perpetuum, oramus ar- 
+dentibus votis DBE v M PATRE M, totius 
+confolationis & pacis authorem & fon. 
+tem vberrimum: qui nos noftraíq; Ec- 
+€ L ESTAS ex denfis Papatustenebriscrie 
+puit, donauitq; puro verbi fui & facrofamt 
+&o veritatis lumine: Hancque noftram 
+fan&tam pacem; confenfionem, coniune 
+;€tionem, & vnionem benedicere, ad fui 
+
+nominis gloriam, & EccLE- 
+sim zdificationem 
+vclit, 
+A M RN. 
+
+
+Sr AN ie 
+
+
+SPOT: XVIL: 
+
+
+wiśrt fobie O$ter$eć/4 potoy Bichowywac) 
+y pomnášáć/ tm Ośley tym wiecej / tu bue 
+dotędniu y rożByrzdniu Aroleflwi Chrys 
+fiufowegoż Pilnie à fPutecsnic fie ftrzegac 
+twfelkich przyczyn niezgody d rożręwónia 
+
+
+Rośćiełów, A ndwet / i$ sápomniavfy | 
+
+
+[sint siebie / y rzeczy fivych futdnia / isto 
+
+
+przyfoł né prawośiwe flugi2Sose/fimego | 
+páná [Ez v sa Sbámicidánáfego hwaa | 
+te forytówńć / o pomnożcnu yrostrzawiee | 
+niu prawdy Ewóngeley ieto/  fłowy /y | 
+pofiepEdminapemi/ ftóróć fis beośiermy, | 
+
+
+Co aby fcselivot/pevone/ft4fc/ á omoes - 
+
+
+anione y trwóle savosoy było /prośtenty fae: 
+
+
+decznie goraca modlitwa D ogá D ycá/Eto.— 
+ry teft wfielkicy pociechy Y potonrpowobem 
+„fprawcę á śrsodlem wiecznie obfity: Ato - 
+
+
+rynts y RośCioly nape 3 geftych ciemności 
+
+
+Papiejfich wyrwał / á śliczną y świetoblie — 
+
+
+tvo óvotátloócto fiowń fwego ficzyrego / A 
+
+
+tńjney prawy nas Odrował. Fliechayże 
+| Yacsy natis dlogóftówić/y temu naettu poź . 
+
+
+Łoiowi świetermu/vgodśle d 3q00$it/atocses 
+nis d iebnoćie / tuchwaletmienić fwegoy à 
+budowaniu Kościoła świstego/ 
+
+i A ME Na 
+
+
+Ga. STAN I- | 
+
+
+KO SENDOMIR. 
+
+
+| $STANISŁAVS MYSZKOWSKI, 
+Palatinus Craconienfis , perfonaliter confenfè 
+
+
+e falferipf 
+
+
+Perrys ZBónRowski, Palatinus 
+Sendomirienfis y perfonaliter confênfit M. P. 
+
+
+c Magnifici Domini Lr cm De Gon: 
+KA Palatini Pofnanienfis, € Domini To- 
+annis To nic ki1Caflellani Gnefnenfis 
+atque omnium Confefioni Aug [lana Ecctes : 
+| farum nomine, Sr AN 1sLAF S BNIN- 
+
+
+Sxl; Senior Ecclefia confenfi c fabferipfa. 
+
+
+cMacNirict Domini Palatini Ruf- 
+| fie 5 ceterorum eius Prouincia Fratrum no- 
+
+mine STANISLAPS ÜCHRZFNSTO- 
+
+rivs M, P, 
+
+
+SIGISMYVNDYS MYSZKOWSKI, 
+| Ofuecċienfis Capitaneus; perfonaliter confenii= 
+em, M. P. S. 
+
+
+|. ER4ASMPS$ GLICZNER, Eccleffa=* 
+| vum in Maiori Polonia Confe/fionts ape. 
+| na S- 
+
+
+STNO D. XVIL” 
+
+
+ze Superattendens, [uo € aliorum Fratrum 
+nomine, M, P. 
+
+
+NICOLAPS GLICNZARV $, Senior 
+
+
+DifIritlus Pofnanien[is,nmomine Fratrum Ma 
+
+
+ork Polonia, M. P. 
+
+
+e/vpnzAS PndsMorirs, Mia | 
+nifer Cetur Radzieiouienfis, nomine Fraa | 
+
+
+trum Confe(fione Bohemica, facultate fibi 
+çommifa > M. P, 
+
+
+SrMEON THEOPHILY S, aliás | 
+
+
+BoGomIiL TYRNOVIYVS, Diaconusin 
+Communitate Fratrum Bobemica Confeffío- 
+uis, c9 adprafentem Synodum Legatus M, Pa 
+
+
+STANISLAVS SARN ICIV S, Se- 
+vior Eccleftarum Difirictze Cracouienftt, fuo 
+€ aliorum Fratrum nomine. 
+
+
+I4cosps $rrrrir 5$, Senior Diflri- 
+us Chencinenfis, fuo © aliorum Fratrum 
+omine, 
+
+
+C5 | Par 
+
+
+1 
+
+
+| 
+| 
+| 
+
+
+| 
+| 
+
+
+| 
+i 
+
+
+M 
+| 
+| 
+| 
+
+
+SENDOMIR: 
+
+
+E^ 
+
+
+|cParrLrks Girorrp s, Senior Di» | 
+
+
+| fridbes Zatorienftr t$. Ofuiecinenftt s fuo ci 
+
+
+| omnium Frairun nominc. 
+
+
+© Marrzuamrs Rakow, Minifler 
+Crifovicnftt mif R INebilimte Belfenff M.P, 
+
+
+STANISLAWS KARMINSKIM 
+Tw an, Retforcollegug in Synodo à Fratri: 
+bu eleke MPa 0 i 
+
+
+DANIEL CHROBEWSKI, ST As 
+ wrisLArs RozawxaA Medicus, Con- 
+fla Craconienfes, 6 CH R 1$T OPHORF $ 
+"Trzxcirs, Eccleffe vwvrbane Craconienfie 
+
+
+[| piore ef ed rejentcim Sd Nanhi 
+
+
+| fno © Fratrum nomine [ubfcripferunt. 
+
+
+STANISLAPSMARCIANPES Dys 
+| en Wifnouecjj Legatm, Minifier. Ecclefie 
+
+
+| x»D£ionelterfir. 
+
+
+QUAanLBRNTINFS BRZ6ZOPIWA, 
+
+
+|| Senior, nomine Ecclefjaram Podgorienfiumy 
+
+
+| 4Münifler im Lebrkotw f(ub[cripff. 
+T 8 M ANDRE 
+
+
+STNOD.- RTX. 
+ANDREASCRPZSWICENSIS, Mi- 
+
+
+niflterin Lifówo, nomine [no © Catus Radzie, 
+iomienfis f(abfcripfit. 
+
+
+Perrys Tarnorirvs, Mini- 
+fer in Dembnicá , (uo 6 Magnifici Domini 
+GEORGII LATALSKI nomine fubfcripft, 
+
+
+Eidews Con/enfui (ubferipferunt perfonali= 
+ter ex Catu Pratrum Bohemica Confefftonin, | 
+in Synodo Pofnanienf 20. Matj. 
+GEORGIVS ISRAEL. IOANNES LO- 
+AENTIVS, Sentores Ecclefie Fratrum im 
+Maiori Polonia, nomine fuo © omninm Mie 
+niflyorun. : e! 
+
+PRocOPIVS BA ONIEYVSE I, Bis 
+
+
+gnifer Calienfs, 
+
+
+ic 
+
+de 
+tee 
+i» 
+
+wý 
+E 
+
+
+SENDOMIR. 
+
+
+|. Eccequambonum,8c 
+
+
+|" "PSAL: CXXXIII: 
+| 
+
+
+| quàm iucundum habi. 
+| tarefratresin vnum, 
+
+
+| 
+
+
+21. POSNANIEN. 
+CONSIGNATIO 
+Obferuationum neceffariarum 
+ad confirmandum & conferua- 
+dum mutuum Confenfum Sen- 
+|J domiriz Anno D. M.D.LXX. 
+. die XIV. April. ın vera Reli- 
+|. gione Chriftiana, initum inter 
+| Miniftros Auguftane Confef. 
+fionis,& Fratrum Bohemorum 
+| POSNANLJÉE codem Anno 
+| Maij XX. facta, & á Miniffris 
+X vtriufq; Coctusapprobata ac 
+| recepra. 
+| x ONusxNsv M Generalem Sendo- 
+Eu mirienfem, Anno Do. 1570. die 
+7 14. Aprilis fai, de doctrina Ore 
+thodoxa fidei, mutuaq; concordia & pa- 
+ce omnium Ecclefiarum Euangelicarà im 
+. Regno Polonix , approbamus & fideliter 
+| recipimus, atq; reünere, DRO adiuuante,. 
+, peolieemur emnes; a, Miz 
+
+
+CONSIGNSGC - KEN 
+Opifànie  Artykulow 
+potrzebnych ku potwierdzeniu 
+y żóhówóniu vgooy sobopolney vo 
+Geoomitzu XXoÉu 1570. Oniá 14w 
+JVwietriá/ w prawbsapym nabos 
+zańftwie pofianowioney: Miedzy 
+Wüniftráni Confeffyey Augfputs 
+fticy/ á 25tácia Czejtiey Confeffyo 
+ty w Dosnániu WRWotu 1570. oóni& 
+20. iái vczynione/ d eotlTinie 
+
+
+firow y Dátconexw oboiegosgroo 
+
+
+pióożenia vebwelone à. 
+przyięte, : 
+
+
+mierft/ Wotu 15 70. 144 ens 
+ZAvoictntá vcsnions / enáuce piga 
+Wwdouchwólsey widry/ y sobepolnes 3402 
+dźie á potoi wfytkich BeścigiówsĘwóne 
+
+
+r ders Generálny Sedo J 
+
+
+Bici w ZAtoteftvoic Polftim/ pochwa — 
+By / wiernie prztyniuiemy / 4 oślerżećza 
+
+
+ioo ponioco obieanienty wByfcy: 
+
+
+a fb 
+
+
+ad POSNANIEN: 
+^. HI. Miniftripartis vtriufque, cùm corte 
+ciones in templis, ttim Sacramenta admi* 
+niftrent & difpenfent, ea forma & ritu e- 
+odem qui vfitatus ijdem eft, idque abfq; 
+vlla offenfionis fufpitione, : 
+
+
+i 
+] 
+
+
+III. Siin locoaliquofuerint duo vtri» 
+ufque Coetus Miniftri, vel fi cafualiqua 
+alter alcerum conuenerit fueritie voca- 
+tus, debent abfque vlla offenfionis fufpie 
+tione & conciones & Sacramenta admi- 
+niftrare, codem & quidem puro & candi- 
+doanimo gloriam D £1 promouentes. . 
+
+
+IV. Vbicunque fuerit Paftor Coetus. 
+vnius, Patronus loci illius, non debet Pa- 
+ftorem Coetus alterius, ad conciones per- 
+agendas & adminiftranda Sacraméta,abf- 
+que confenfu fui propri Miniftri vocas 
+re: Multo magis erronem foliuagum non 
+
+ebet vocare & fufcipere, 
+
+
+| 
+
+
+. V. DeCotN A Domini illam fententiu 
+am amplećtimur, quz eft annotata in mu- 
+tuo Confen(u Sendomirienfi, & Articulo. 
+CONPERSSIONIS Saxonicz mill 
+
+
+AE. ad Tri 
+
+
+NEA x; BER 
+
+
+|o WONGIQ o xxm 
+| 2. inifirowie oboicy férony / y Eazóż 
+hien w ZAosciclecb / 9 świętośćiami nież 
+chay vfluguio á fiáfuto/ tym fpefoberm. « 
+Obrsebómi/ Ecore áiétie qosie fo swasa 
+net á co oproczwfkicgo 9 agorfantu pos 
+Seysrsecnté s 
+
+3. Jefliby ná Étoryitt mieyfeu byli óvody 
+ilfiniféromie oboicgo Zboru / dbo goyby 
+Stráfumi icocn oo drugiego pr3yfeot / abo 
+weżwdny byt / tái Oprocz wpelkicgo o os 
+braśdniu fie pódobieńftwa Eazaniamy Sá 
+Erónientómi vfiugowńć/ iconoftágne. d ve 
+prsesia á ficásro myśle / pomnósanta che 
+wafy 2305cy BuEdioc. | 
+
+4, Goślebytolwit był Pófterź onez. 
+go zgromadzenie / Patron mieyfed onego 
+nie me Páfterzá drugiego sgromádzenia 
+wzywóć Eu Eażdniu y Páfowániu świętoż | | 
+G&ámi/ oprocz scoxolenta fwoiego wise | | 
+fiyo Miniftrót Dóleto volécey bient |. 
+ń jómofiańca / hic mó fobie. prziymos 
+6C, j i 1 
+— s, © Miecżerży Pónflieg / tego różna 
+Bienia fie ożierżeniy / Etore teft wyrńżone 
+1» Confensie [polnym Sendomerffin/ y 
+E Artytule Confefjycy Gafficg. poflóney 
+
+a yis 
+
+
+A WO, | 
+
+
+n3. POSNANŃ: 
+
+ad Tridentinum Concilium Anno Cu Rt 
+STI M. D. LI. Vitabimufg; terminos; 
+
+"verba & explicationes à verbo Drr & 
+-hoc Generali CoNsENs v, & abhacipfa 
+Confeffione Sa&onicarumEcciefiarum ad 
+Tridentinum Concilium mifa alienas. 
+
+
+y VL Miniftrosauditorefque partis va 
+pius, pars altera nulla vel ratione veloce 
+cafioneabftrahac, fed eos in eadem Cœ- 
+tus focietate confirmet & promoucat, 
+
+
+"VII. Vtriufque partis Miniftri, audi» 
+tores fuos doceant;admoneant, illifq; fua 
+Paftoraliauthoritate iniungant, ne Eccles 
+fias Confeflionis alterius in omnibus Doe 
+eine & Rituum punctis, damnare, yera 
+bis vel fcriptis vllis perftringere audeant: 
+fed vt benc dcillis fentiant loquantur, 
+
+
+. VIII. Ex vtraque partc Seniores cotie 
+ftituti, mutuas operasin promouenda hac 
+Vnione, necnon in alijs negotijs Ecclefia- 
+rumtradant: Si opus fuerit bis vel ter irt 
+annoinuicem in locum deftinatum cons 
+üenicates, € confilia mutua conferentes. | 
+
+1X. Miniftri auditorefque Coetus. 
+vpiu 
+
+
+4 
+
+
+' CONSIGN: XXIII, 
+hę CrybentfEte Concilium Robi r 551 A 
+beośienyy fie fir3c03 termiinow/ flew y wys 
+Kióoow rożnych oo flowó Bożego / yod 
+tey Cozfeffycy Saflich ZAogciotoroná Trys 
+dentfkte Concilium pofiáney. 
+
+
+6, flyinift£roto y fiuchóczew ftrony icta 
+fes /ftrond oruga $aonym obycsáicm y pis3 
+Gyna nie ma ODWODŹIE/ éleievo tegoż groz 
+Mmdożenia twórzyfEwie veroeros i y pode 
+pomágdc. ; 
+
+7. Wboiey firony Tifiniftroroie/ mata 
+fiuchóczefwoie pilno dotego wieść y nápes 
+minść / á wedlug pófterjticy volabsey five 
+9boviosát/ żeby nie smiekli Sborovo Orugtey 
+Confeffycy / w żadnym nauti 9 obrzedow 
+ftopniu pofodsóć / áni fory / dnipifaniem 
+śqonytm BEAlować + Ale iżby dobrze o nich 
+tosumielt y mowili, 3 
+
+8. 3 oboicy (trong Starfy poftánovoite ` 
+hi fpofeczne ftdrónie d praco 6 sácbovoánur 
+tego ziednioczenie / 9 0 vofigtlicb innych 
+Iprówóch Bośćielnych maio czynić + Yee 
+Mug potrzeby to rot raż/y EEG fis ná mieye 
+e pewne zieśbźńiąc/ á3obopolnieráosoc. | 
+
+-9. MHliniftrowie y flucbócze tonego — 
+E 489704 4 
+
+
+24  POSNAN | 
+
+
+„| 
+vnius, cum Miniftris, Patronis, auditori- 
+buíq; Coetus altérius, nihil priuatim de 
+mutatione Do&rinz,& Rituum, & Bono- 
+rum Ecclefiafticorum, velloqui, vel con: 
+
+` fultare debent: Sed potiüs fuadere, quo 
+illa integra iuxta iudicium Miniftrorum 
+fuz Confeffionis maneant; 
+
+
+| X. Vnanimiter cenfemus, vt peccá: 
+ta vcrbo DEr damnata, & publicis con: 
+cionibus, & priuata officij fedulitate ta- 
+xentur ab omnibus concionatoribus vet 
+bi Diuini; vtpote idololatria, homicidi+ 
+um, auaritia; v fura diffidia ; rixa, malee 
+dictiones; cbrictas ; comeffationes, cho: 
+|| recz, fcortatio ; veftitus luxuriofus ; car- 
+|| nifquecupiditates;& omnia vitid. De quie 
+bustam Prophete, quam Apoftoli, ipieqż 
+Seruator loquuritur Efa: 3. & 5. Jerem: 18: 
+Ezech: 16. Matth: 12. Marc:7. Luc:26 
+| |&r. Cor:5. Galat;6. Ephef;5. 
+
+
+|1 XL DISCIPLINA EcCLEstASTÍS 
+€ ^ fecyndim verbum DE1, ab omni- 
+bus approbatur : Atque tam in Minti 
+| » ftros 
+
+
+CONSIGN: XXIV. 
+Sgromábsenia JĄ fréanifte ámi / pátronáe 
+mi/ 93 fiucbdczómiżgrómń jostnią drugics 
+go / nic ofobno nie méie © odmienia || 
+nóuti/ obrzedowyy dóbr Wośćicinychy toe 
+toić/ śni róDjić : lecz oWBem bo tego voteść/ | 
+&bs terżtczy vocolug vfaożćnia *Triniftt ow 
+Łażdcy Confefjycy w adlezoftawaly: , 
+
+
+E 
+
+
+10, ^ycoromyólnic to pehioalatńiy / i$by 
+ttrsccby flówem 25ossm załazónć / y poz 
+|bolicym Pasdtiictm/ s ofobito vrac paftćra "|| 
+Riego piliroséto/ byty ferofowóne ov wise 
+tEich R ésnoosin fiówa 25 0$eqo t „jeto to/ 
+bófwochwólftwo / meżóboyfEwo/ i6tonte 
+ftvoo/ lichwy/nieżgódy/ fwary/złórztczene 
+wá pźśnftwó/ bieśwzoy/ tanct/ gónwóe 
+ttwi/ vbiery refpufinie/ y waldi ćielefije 
+Sle póządliwośći à voyftepEi/o Etorycb moo 
+wia Prórócy/ 2ipoftotowmit/ 4 fam S biz 
+tt fts. yos Jeret 194. fÉsécb : (6. 
+Uryátbt 12. Nár: 7, Xuan ta Cors 5. ] 1 
+Oálátt 6. Ephefi s+ | 
+
+
+- dn Difapline á a taśń Rośćielną / wi- 
+lug ftomá Boścgo wh yfey pochwalamiy y 
+pr alytmuiumy t tora to / i303 y ná diu 
+b D (c 
+
+
+-— 
+
+
+quer 
+cclefiæ, fine drip: p 
+v po neceflarinm efle iudica- 
+
+
+kopiow Bou. Matth: 5. .& 18, 
+h/ao., 1. Cot : 5. 2. Thef j | 
+
+
+TXIL bbs illa cohceditlif» vt Mi- 
+|. miftri & membra Certus vnius; alterius 
++ Catus Miniftros & membra ficubi opus 
+fuerit de pietate & poenitentia commone" 
+faciant. 
+
+XIII. Quilibet Paftor de proprijsaudi- 
+toribus & ouiculis ad fuam curam per: 
+tinentibtis fciat; NSA vcram ciu 
+ram agat. 
+
+XIV. Vtriufq; partis Miniftriad vfum. 
+Sacramentorum auditores ab altera pare 
+te venientes non admitrat abfq; teftimo* 
+nio Paftorisillius,cuius propria fübiacent | 
+cura. EXceptis Comiti)s, Synodo Genera: | 
+li, aut forte ax m peregrinatione. 
+
+
+xv. Excómonicatiauthoritate laii 
+$ ACTE Chri 
+
+
+| 1 
+L Net 
+
+
+NV Ah gus. CRY | 
+Roe 
+
+
+ry voyftepne/ y né wpytkie cztonti - Ao 
+
+
+„dola Bożego / beż brdtowdnię. perfoń | 
+bocbóbéiló / rzecz nieddnnennie być potrate |. 
+brio vfaosámy. 2I to i$ fie OŻIATO nietyte | 
+Eo flowy / lecz  ffutiene.[Amym d prau» | 
+do/ wedlug roftażónia Bani. €brsftufo | 
+wego / y przykiadw 2fpo[totfficso/ EYT4et^t || 
+$« y 18. 7 joan: 204 1, Gort gs '2, Cbefft 3. | 
+„ 124 Mólność tá fis odic/Seby Yr yonferoe | 
+wie y fluchócze / àgromáosoná fednego / | 
+Mihiftry 9 owce zgręmaożcniadrugiego/ — 
+iefliby qosic byfć potrzebó/ vo pofiity y pos 
+bożnóśći napóminólłh — — —— 5. 
+
+- 13 ŻR450y Défters o fiwoich wiafnych os 
+wieczkach é fłuchaczóch oo fwoicy opieki 
+należęcych/ mawiebźieć/ $ o nieprawośle 
+wie piecz miés. — . 5. 7 
+Me Oboiy firony fiiniftrovon/ Ei | | 
+„dżywdniu Satrómutu / flucbácsovo oo || 
+orugity ftrony przychobzecych / nie máig 
+przypupczóć / bez świńdectóń onego póź | 
+fterżć / poo czyte fe tolafme opto: O- 
+procs Styntn / Sytoou/Nbo 3 prxpirotu 
+BOBO LEGO coy ROG, 
+1$. YOslocsont moco Ejuesoro pss | 
+
+
+BZ CAN WY: 
+PE Sn fure 
+
+
+| l ad Sacram C ceN A M inaltero Coetu , nift 
+| prius cum Ecclefia, quam offenderunt, 
+
+| regonciliehtur.  . 
+
+| i 
+
+
+l XVI. Miniflros in vno Ccetu ex óffi- 
+cio depofitos vel excommtnicatos, Mi- 
+niltri Ceetus alterius non recipiant, nec 
+abfoluant, nec illis Minitterium reftitu- | 
+ant, fed iudicio Coetus fuirecipiendos & | 
+abfoluendos relinquant. | 
+
+
+XVII. Patroni Ecclefiz & collatores; 
+nil mandare debent Miniftro, de mutan- 
+dis & innouandisceremonijs, fine confen- 
+fuSeniorum Miniftrorum. 
+
+
+X VIII Ceremonias & ritus Papifti- 
+cos fenfim auferendos, & omnino rceijci- 
+cndos eile céfemus, vt Exorcifmum, ima- 
+pinesidololatricas , San*torum reliquias; 
+
+
+t 
+€ 
+
+
+| 
+
+| vfum fbperfidiofum candelarum, Con- 
+| fecrationem herbarum , vexilla, cruces 
+sureas & argenteas, ac his fimilia : ne 
+per illa verbum DE1 profanetur, & ne 
+Ant 
+
+
+| s 
+
+
+4 
+
+
+di CONSIG.N XXVI 
+
+
+fots ch 3 iebnego zyromaozennt / nitida 
+być przypupezńni vo WOiteżerży joan fiey 
+*worugimzgronicgzan/ lesby fie píertocg 
+8 Bościofem [woui oo écbtc aaerfonyum 
+pórconali. 
+16, Hiisifirow w conim ŻĄrOMADZCZ 
+niu 5 vrszou sloáon ych áb wylęczówych/ 
+iimftrowie drugiego 3drondoscna nie 
+máta prziyniować / áni rożWieżować / y 
+rzedu itii veracáé: Gi it softów LOS FTU gro 
+måden / aby onego: fotum prz siymo wiz 
+ni y rożwieżowani byli, 
+
+17« pótronowie y poddwcy E Aościeh.t/ 
+kicie matorokózowaćźinifirowi/ © 006 
+minini obrzedow / beż OoŹWołca ftára 
+fych Miiniftrow. 
+
+18e Ceremonie á „obrzeby Papieftie » 
+efabsamy żeby: byly y pemát tu. eoftéoóue/ 
+Ą Éoniccanie ooraucom / tato f yorcyam/ 
+4 w wobźwy bitwocbwiflie / obrdzy ? 
+reliquie Swietych / Sabobonne sviec vz 
+zywónie / šiol ówodeccinie / cho: egit, / Erssz 
+& zfote 4 fesirney > zé, Uym pose! bije Wyż 
+niy ftyr Yby prze nie fowo Bośewsbdńe 
+
+nie y przygane mie bsío podawóne/ © 
+ścbyfi 2 fis i zbdli 3 Antęchryftein tr3y 
+D3 náć/ 
+
+
+a ^ BROSNAN. | 
+Antichrifto patrocinari videamut, ^ 
+| | | | 
+
+
+XIX. Si controuerfia aliqua fuerit ob- 
+erta inter vtriufque Cœtus Miniftros in 
+Doctrina vel in Ritibus, &c. Placide.in-- 
+ter (c eam componere ftudeant: Etfi có. 
+poniin eorum gremio non poterit, iudici- 
+um & decretum in co ab Generali Syno- | 
+| do Eccle(iarum omnium Maioris & Mi- | 
+| Noris Poloniz cxpetant : hocque pro ipfa. | 
+quafita veritate veré & ex animo agno: 
+(cant &campledtantur. `` 
+
+
+Xx, Obferuationes has Concordia, 
+mutuiqueChriftiani Confenfus, datisiun- 
+&isque dextris fancte promifimus & reces 
+
+imusinuicem omnes , in omnibus Eccle- 
+fjjs Chrifti, noftrz curz in Regno Polonia 
+fubiedtis, auxiliante D £ o, conftanter ^ 
+' retinere atq;obferuare. Idq; ap- — 
+` probauimus propria fub- 
+fcriptione; i 
+
+
+W; E] TN 
+CONSIGN. XXVI 
+mág icgo obrzydliwośći pocbvsslace 
+
+
+19. Cjefliby fie whe iati vofpor mies | 
+$59 oborgo sgromáoscnia frfüniferámi vo 
+nówce ábo w obrzebdch/zć. Kato fie © to 
+ftóróć / rótoby gi miedzy foba (potoynie we 
+ómierzyli, Cze iefltby [att miedzy [oba 
+fproftóć d zgoośić fia niemogii/ mo fis 
+Dóć na rożfodct Guterdlnego Syn00u wf 
+tEich 5borow YOielkicy y Hióiey polfFt iés 
+X ten ch Dekret wiafnie prawośliwym być 
+rozurmiciac wiernie ó Peżyrse prznmować/ 
+$nánim fPutccsme przeftówac máig 
+
+
+20. Te 2frtsEuls sicónocscnia S 30D02 
+polncy Cbrsesciónfftey vgody/ oatofiv foe 
+bić r£ce/. twierniefimy flovoum Chrześćidne 
+fkin obiccóli/ y obowieżśli fie voefpol voz 
+fiy / we wpyttich ZNoécielecb Chryfiufoż 
+wych/ Etorc fo pod náfa opio vo ZA oronie 
+poiftiey / 3á pomoce Boze fiótecznietrzya 
+
+móć ysóchówywóć, 2f tegofiny też poo 
+twieroślii wiajmych vob nóych. 
+poopifami, 
+
+
+DA ERA: 
+
+
+"EnRasmrs Gticzw nn, Ectlefi 
+
+| arum Confejjiank dngu[inne in Maiari Pelo- 
+
+nia Superintendeus, [eo G Fratrum porum» 
+nemire., 
+
+
+*. GEORGIVS ISRAEL, 
+IOANNES LAVRENTIVS, | 
+GromRorvs Philippenfis, Semsores 
+
+| FEecleffarum Chrifli, Confejmnn Fratrum Bo« 
+
+" bemoras in Mari Polonia, nomine fao fab=" 
+
+jeripferant. js 
+
+
+Z OZ 
+
+
+t * 
+NzicoLars GLICZN ERF S$» Se- 
+| nior in Difiriĉtu Pofnanienff, fuo. Ci cetero-. 
+(rum Fratrum nomines, 
+
+
+| Perrys KosrzNiws, Paflor 
+| Ecclefie Cu nr s (in Mitoflaw, Archipres 
+| sbyter piusdena ató, Ridiinen[is M. P. 
+
+H 
+{i Srmon Minifler Ecclefie CHRISTE 
+| ia W iltomo, Senior Diffriclus Cofienenfis: 
+
+i , fl ę ° 
+
+|  BaLTHASAREYCHNERYS, Mi- 
+| nifer Ecclefie Germanice Confefftonis Fra- 
+
+
+trum Bohemorum Pofnani«, 
+
+
+JOHAN: 
+
+
+4 
+
+
+CONSTEN 
+
+
+IOHANN ES qi Mer xb d; Dou 
+"iffe Cu his t. Confejfion I d Sen ima 5 
+
+
+Barczinenji Ec clefia, A 4 | 
+
+
+Brasiw Ss ADAMITIWS> Biega”! 
+Curisrz Cosfojyonu Fratrum Miniffeb, : à 
+Szamotulia M.P. 
+
+Lrcas IARACEEPYAN pc, Cem. 
+
+Fiffcons Augi „faze Szamotutit Min ifer | 
+
+M, P, 2 
+
+en RAHAM ÁBDEEL,; Conf. 
+
+xà Augujiane in Germanorum Ecclefia Poa 
+[nanie Minifler M. P, l í 
+
+
+JOHANNES ENOCH, Eccleffee 
+Cu nisTi Minijer Pofnania , Core fiomis 
+Fratrum ». 
+
+ELlas TH ESB ITA, Diaconta Fja- 
+
+
+tuta in Ecclefia Ofirarqgenfi M. P. 
+
+
+SIMEON qduropurYryws TPR 
+Mopirs, Diaconus Fyaprum: Bokemicę | 
+Corfe/frana M. P. 
+
+-  lacoBps TitcHIGPS, Diaconta. 
+Ecclefie Fratrum Bohemorum in Godźiftwa, 
+
+
+(4, P, 
+D f "UALEN- 
+
+
+29. POSNANIEN- 
+UALENTINFPS CORNELIWS; 
+dAcobytm e» Redor Schole Fratrum Bobemoz 
+rum Pofnania M. P. 
+laceBvS SCHWENCKXOPPOLI- 
+| raNws, Pracepter Schole dugujlana Con- 
+fefto Pofnanie M.P. | 
+Lr cas Coma à GoRka, Palatinum, 
+Pofnanienjfs per[analiter M. P. ad 
+lenaNN as de Tomicz Caflel- 
+lanta Gnefnenffi perfonaliter M. P, 
+ROM: XIV. 
+Proinde que pasi fnnt feifemur, © qua. 
+edificationi Junt cmflodiamus. 
+
+
+CONTESTATIO 
+CONSENSV S s 
+
+
+Ibidem Pofnaniz poft octi- 
+düutm, nempe Maij dic xx viij. Dominica 
+L poft Trinit: verum Confenfum ac fan: 
+. éam vnionem confirmarunt realiter in- 
+. ter fe Auguftane & Bohemice Confef- 
+. fionis Costus hoc modo: Miniftri, 
+. Patroni, totaque Congregatio B o! B- 
+Mita CeourgssiQNIS, tam Po- 
+(oM dk — Tiu SB! V j lon 
+
+
+CONSIG XXIX, 
+
+CANDREAS LipcZINŚSKI, arti- 
+
+nli füprafcriptts ©> tam pio confenfui , meo 
+€ aliorum Fratrum nominibus M. P.S. 
+
+
+ZACHARIAS: REDT approbo iffa - 
+d fabfcribo M.P. 
+
+Sr4NISLAPF$ STORCH, affentior. 
+bá articuli M. P, 
+
+
+RZYM: XIV» 
+
+
+A ták ktore rzeczy [a ku pokototwi tych ná- 
+ślódnymy,y ture fa ku zbudowónim tych Przem 
+fngegaym, AMEN. 
+
+
+OSWIADCZENIE 
+Confenfu. 
+
+
+Tómże w poznaniu po tegos. 
+initi / to teft / bniá 28, did / w teośiele 
+1. po Swietey Troyey / prawdślwe spote, 
+& świgte zicdnoóczenie fFutecsnte vewoierdosilé 
+miebży fobe Augfpurflicy y Cseffieg Cons, 
+ FEssYEY Zbory tym obycaóienmt ŚWinia 
+
+firowic / pánowic Pdtronowie/ y. wfycto, 
+ Bgromiaozanie Confefiyeg CacfTiey/ tt Ls 
+
+
+30. POSNAN. 
+
+loni quàm Germani vtriufq; fexus homi- 
+nes, ex templo fuo turmatim 'ingreffi 
+funtin Ecclefiam Auguftanorum, adma. 
+tutinam concionem, ac ibidem vtrifq; au- 
+ditoribus folenniter congregatis Mini- 
+firi Fratrum, Iohannes Laurentius Se- 
+nior Po Lonis, Balthafar Eucherus GER- 
+MANis, concionati funt. Simili modo 
+poft meridiem, A veusTA Næ Confefli- 
+onis Coetus,cum Patronis (Domino Lvca 
+AGORKA Palatino Pofnanienfi : Domino 
+Ioanne Tomicio Caftellano Gneíné. &c.) 
+. & Minillris fuis, fpećtabili  procellionę 
+| ex fua Ecclefia per ciuitatem, ingrefli 
+. funt in fuburbio Ecclefiam Fratrum Bo- 
+| hemicorum, Poloni ad Polonos, Germani 
+|| ad Germanos: atqzillis Nicolaus Gliczne- 
+| rus Senior, his Abrahamus Abdecl, Au- 
+|. guftani Miniftri, verbum DEI predica- 
+| runt, In his congregationibus vtrobique 
+| Mo Polonis & Germanis auditoribus 
+| €onfenfu & Confignatione , facta eft fan- 
+| ae Concordiz ac V nionis voce Miniftro- 
+|» fumconteftatio , & ad eam ceu fingulare 
+. dong Dei ferió eolendá atq; cyftodienda, 
+
+M (edula 
+
+
+|^ 
+
+
+CoNSIGN XXX. 
+lacy ióko y Driemoy / oboiey płórlubśie bus — 
+fdmi wegli do Sboru Augfpurfkiey Cone 
+feffycy/ ná róne Eazóme / 6 tám obolm ftue 
+chóczone wefpol znacznie sgronosorns 
+Miiniftrowie 20rácdj Czeflich / Jan 2.02 
+rents ftdrBy Polatóm / á Dólcer Eychner 
+Gliemcóm Eazali. Tyme obyczdiem 368 
+nå Gliefpor $gromóozenie Augfpurfticy 
+Confeffyey / y Pónowie pátronomic (Dan 
+fubafi 3 Gorki WOoiewodd Dosnánfti/ 2c. 
+pan Jan Tomicki Bóptellan Gncznen: c) 
+5 Alinifitómi ib / snómienito. procefjya 
+3 fwtgo Sbory / przez miśfto prayfli na ` 
+przedmnieście/00 Bośćiola Bróći Csefficb/ 
+polacy o polftiego / Cltemicy ool tienes 
+ciego boru, A tám onym EiEolay Glis 
+oner &tárfy/ owym Abróńm Abdel fus 
+niftrowie 2fucfpurffies Confcffyey / Rowo 
+Boże przepowiadali, i | 
+
+A vo tycb zgromadzeniach oboicb / po 
+prztczytóniu/ tae polatomióto v slims 
+com/ Confenfu y Confignácies / sftaio fia 
+przes fryiniftry 55009 świetcy d tetrtócsania 
+vczyniontgo obwieficzenie a ośwWiódczenit/ 
+4 tu zóchowóniu 4 firsteniu vprzejtnee 
+iw ieg / ito ofobliwego oórn 25o$ego / 
+
+| pibie 
+
+
+I AR dla: 
+
+
+i ttatio ac óbligacio. vtrinque 
+audisoryayy vt falfis de fe fufpicionibuś 
+
+
+abiećtis, vaum in Domino & veritate cius 
+
+
+'faćti, difeiplinam cius feruantes, amore 
+raterno inuicem fefe profequantur:cum 
+
+
+ardentibus ad Dev M votis, & maxima 
+
+
+ cundoromlzcitia & acclamatione. Ecce. 
+
+
+quàm bonum, & quam iucundum habi- 
+
+
+care fratresin vnum. Tandem Hymnum 
+cxultadonis & gratiarum actionis: TE 
+DEVM LAVDAM YS: VNO Ore, 
+vna Ecclefia fa&i ; omnes 
+cecinerunt. 
+
+
+À ros: ad EPHES: 4. 
+
+
+Obfecro itagse vos in DO m 1N 0, vi di- 
+guóambaleti, cum omni humilitate, manfee- 
+adiné, ©> paticutia, tolerantes inuicem in 
+charilàte, Siudenta fermare unitate Spiriti 
+in vinculo paca; éro. A MEN, 
+
+
+CONSIGN. SKSL. 
+
+
+pn náporninánie/ s obovoigs: 
+
+
+55008. 
+
+rów flucbácsovo / żeby falfigroc o fobie > 
+boniománia odrsućiwfy / vesynient ied- 
+ho w pómu á w prawożić tego / oyfeiphne — 
+iego fit rsodzoc / bróterfto milość Eu fobie 
+3obopolnie mielt a pokdzowól / 3 gorocemi | 
+
+
+przytym moolitwómi oo 25094 / 4 wielka, 
+wfyttich pocttcbo / 8 czeftytm wytrzytów 
+niem onych flow: to ióto ieft rzecz Dobra 
+ú póćiefna/gośie brácia mieptóle w icono» 
+
+
+cie, Clatoniec pieśri radofnego tryumipbu/ | 
+y Bogu dśtetozynienia/ CIEBIE BOGA | 
+
+
+CHVVALEMY: itdnoftaynemi atofy / 
+vofisfc tony Kosciolem fis sftae 
+i wfy/ 3ńczsli $ zóśpice 
+svéli, 
+
+
+Apoftot 60 Ephef 4; 
+- Prosba was obówieżnie w pámy $c 
+yśćie godnie poftepowali/ 3 wieltę ffrom- 
+hośćię/ ćichościa/ y ćierpliwośćię /żnopac 
+fie sobopolnie w tófce. Dślluięc sácbos 
+wóć ieoność Ducdhó/ wswiofce poź 
+Eoiu, i A MEN, ż 
+
+
+; Atáto 
+
+
+| 
+
+
+j 32: CONSIGN: 3 
+| CRACOVIENSIS 
+SYNODI GENERALIS 
+Ada & Conclutiones feu Cano: 
+ncs, Anno D. M. D. LXXIII. 
+im Septembris die . 
+
+' XXIX. &c: 
+
+
+V M conueniffent tari 
+
+verbi Dinini Miniftri & Superat- 
+
+' tendentes Coxnfe(fionum, A vc v- 
+STANZ, Fratrum BoKEMORVM, ŚĆ 
+HrLvETICA, quam Illu(tres Magpifi- 
+
+
+| €i, & Generofi Domini Patroni & Seni- 
+
+
+orcs cum Legatis Ecclefiarum Orthodo- 
+xarum Maioris & Minotis Polonie, atq; 
+| Magni Ducatus Lithuaniz, Ruffie, Sar 
+- mogitiz, & cx aliis Prouincijs, quò de rë: 
+bus ad propagationem Religionis Chrifti- 
+anz orthodoxa & di(ciplinz Ecclefia fti- 
+ea ncecllarijsagercac Tuminguocato Nu- 
+
+mine 
+
+
+;$TNOD. XXXI 
+KRAKOWSKIE 
+GO SYNODV GENE. 
+rálnego fprawy y poftánowie- 
+nia, ábo Artykuły: Roku Pańs 
+fkicgo M. D. LX XIII 
+, Września dnia 
+XXIX. &c. 
+Dy fie fpolnie sgtomáosili tt 
+
+
+AL 
+D 
+
+
+fiówa Bożego LMiniftrowie y Suz . | 
+
+
+^ perdttenowići Confefjyey Zugfpirz 
+frey, Hracie Czechów/y belwttfkies/ tát 
+też Jeh fr168é afin YOicmosnt ú 3342 
+theri Panowie pétrenomic/y Sitárfs oz 
+Ścielni $ Pófłómi Sboroto piawbowićenyth 
+BwóngelicEich 3 TDielkicy y ET ałey Po!fki/, 
+3 Wielkiego ZEtefrwa Mitewfkie” / 3 Rusise 
+Smub$i/y inych panfev Borónnych/ żeby 
+S rsccsdcb bo pémnóscnia nabożciftwa pia, 
+Woślwegó Chrześćidn(kiego y oifzipli Joe 
+bGcinog należących neémamisti Cám sé ZY 
+: E Wwóniti 
+
+
+uw» veo €BEPCOM 
+
+
+mine Sancti Spiritus ( & perlectis literit 
+ac auditis legationibus ab Ecclefijs & 
+fpectabilibus perfonis ad Synodum mif 
+fis) hec , quz fequuntur, egerunt ac de: 
+creuerunt, 
+
+
+I. P R I M O. 
+CoNSENSVS niutuus,olirn Sctidomi: 
+tix conftitutus ac fancitus, denuo in ha 
+Synodo repctitus e(t: Cuius verba omnid 
+ordine perlećta & diligenter examinpta; 
+
+
+atque à cunctis vnanimiter comprobata 
+funt. 
+
+
+Il. SECVNDO. 
+
+
+Confignationem Articulorum certo: 
+fum, ititer nos omnes obferuádorum, qui 
+fauciti funt in Synodo Pofnanienfi Annd 
+M. D. LXX. die X X. Maij, in hac Syno 
+do Cracouienfi, legimus, perpendimus: 
+& cunctos iftos Articulos approbatos; 
+
+procotnmunibus recipimus. 
+
+
+ill. TER 
+
+
+$TNOD. XXXIIL 
+Wóniemnó portiéc Dich Swietego (4 przes 
+cytawpy lifty/y przefluchawpy pofeiftwi 
+60 Zborów y ofob zacnych na Synod poz 
+Ráne) fprávoorost/ á poftónowiite rscays 
+
+
+1. flapt$ob | 
+4 Confens z0bopolny Bościotow Ewóńt 
+teletih, prácotym w Sendontersu mimos 
+wióny/ á $volstoblivoic peftánovotony / był 
+novo ná em Synodśle porotorsóny 1 Etez 
+tego flowa wpytkie fa porzadnie przeczyć | 
+tane/ptlnie fiuchóneć rozbieróne/ y0 whys — 
+tEich tonómyélnie potwierożoneń podowaz 
+ones 
+2; Mtota fprówó 
+
+
+— €onfi gnócyć áfpifs śnie 2(rtyEuforo pw? 
+tivcb/ miedzy námi wi ytte En sicboáz 
+lii potrzebnych Étore fo poftónowione nd 
+Sisiob$it posuánffim/ Xofut 5 7 o, dná 
+20. Hdi / ná tyit Syriodśie Brótów(kini 
+Generálnym przecżytdlifimy á rosfaozól t 
+A wfytkie té Artytuty pocdhwalwfy/ 5d. 
+
+fpolnefi iny przytelis i 
+
+
+€ ài 4. Cual 
+
+
+34. CRACOF. 
+
+
+: dalis (quibus vehementer impeditur & 
+
+
+III. TERTIO. 
+Porro vt partim optimus or- 
+
+do cum Ecclefiaítica difciplina vigere ma 
+gisac magis poflit: partim ecid vt doctrina 
+Chriftiana, lumma cum concordia à nobis 
+propagari & foelicem curfum habere que- 
+at: ac denique vt fchifmatibus & ican- 
+
+
+tardatur zdificatio Ecclefiz D r1) eatur 
+obuiam: fuperiorumarticulorum Confi- 
+gnationi, Con(litutiones quafdam  iam- 
+
+
+. pridera in Synodis Diftri&ualibus, X A n- 
+
+
+SENSI & W LODISLAVIENSI fańcitas 
+
+
+'fubiecimus, ac pro communibus recepi- 
+
+
+mus, Reli&a tamen libertare Fratribus. 
+Bohemicz X Auguftana Confeflionis; vt 
+poflint fuos ritus & confuetudines, quz 
+
+
+„in bocgenere ab eisobícruátur, retinere: 
+
+
+przfertim de Superatcendéte & eius offi- 
+ciji.ac etiam de Senioribus,& de Synodis.- 
+EX XANSENSI SY. 
+NO DO CONSTIT V- H 
+tiones, | 
+I. DeSu perattendente. 
+In 
+
+
+SYNOD. XZXXXlY 
+
+
+3, Tusećia fprawó, 
+
+Y'(4bto/ dia powmiożwnie micosy némi 
+s wy£onytodńie in oáicy tym lepfych póź 
+1390501 á oijcypimy Ziościelicy t: y też áby 
+náutá Chrześćiaifia oo naa W merojertode 
+nes ggodśioroztrzewtowa być / dpezeóliwy 
+bieg micé mogiá t s nábonice $cby fie fetais 
+ásaorfiontam (toreni roielce bywa 5dtrtiz 
+dnione á przeywóne buoomántc Aoédolé 
+Bożego) aábic$álo t Eu voy $piey tiidetás 
+nych Żirtytutow fpijóniu / Coufrycuese nite 
+Ecore / Dawno ná Synobźtud otoiátos 
+twych w ieu y Młodśifłówiu ochwwatone/ 
+przyodlifiny 9 34 fpolne prayle Jednak, 
+zoffówiwpywotność Braci Czefficy Aug 
+fpurftiey Confefficy/ by mogli fwoich obz 
+1550010 9 zwyczdiow/ ttorew tych miórdch | 
+00 mich fis żdcbówuie / me odftępować t 
+zwiafcza o Cyuperáttenbencte y teo potoit ; 
+noscacb/tétíc o Stórpych y o Dymreosted. 
+
+
+Z XIAZENSKIEGO ' 
+Synodu Conftytucye. 
+I, © ©uptrattendencie. 
+£3 Yo tái 
+
+
+8. GRACOF: 
+In fingulis Diftrictibus, ex. 
+
+
+Miniftris illius Diftrićtus cligendus ch v- 
+nus in SVPERATTENDENTEM fiuc | 
+$eniorem Spiritualem : Huiufmodi vero, | 
+qui aptuseffet ei muneri: Idque à Mini- 
+itris & Senioribus illius Diftrićtusin Syno- 
+
+do fieri debet : Et quatenus poffibile cf: 
+
+let, vocandus eo erit vicini Diftrictus Su- 
+
+perattendens , vt inaugurationi ipfius 
+prac. 
+
+
+Cuius hzc fünt officia, 
+
+
+I. Certo inloco fungetur officio Mini» 
+ftenj: ac educabit Catechiitam impenfis, 
+Patronorum illius Diftri&us, qui ad mu- 
+nus Minifterij feduló fefe exercere, & in 
+
+
+1 abfentia SVPERATT Endentis, cum vi- 
+
+
+delicetisad vifitandas Ecclefias vel Syno: 
+
+
+.. dos profectus eric, conciones facras ha- 
+
+
+bere debet. 
+1L. In Diftri&u fibi commiffo , pafi im 
+
+
+| vbi opus fuerit, Miniftrostam per oppi» 
+' daqudmin pagisconftituere debet. 
+
+
+III. MINIST KOS in Cer- 
+
+
+| tis locis habitantes eorumque au; 
+
+
+ditoree, 
+
+
+S TNO D... XXXV 
+
+
+— ^N Eáioym Difiryfcie mitosy frat» 
+firy onego Diftrytus / ma być obran icdeit 
+Pirsednieyfy Senior duchowny ábo Suz 
+peráttenvent; á to táti Etoryby fie goośić 
+hó ten vrzod Ł Co fie maośląć né Syno 
+Ośle ob fifiniftrovo  Stórpych onego Dis 
+firyttu / voto potráfiáiac/ żeby byś Do tego 
+wewidrny Superócenoent Diftriecy bli 
+Pego / Etorgby go maugurorat á potwicre 
+sil. 
+powinnośći €Ouperátten 
+outá. 
+
+1. Trzęmóć bsośie pewne fYfiufferte 
+um ná iconym micyfku + A ma przy fobie 
+wychowywać Kótechifte fpolnym nafide 
+det Pótronow onego DifłnEtn / Etoryby 
+fie ná ATiniftrum pilnie ćwiczył/ y vo nies 
+bytnośći Sutiord (ná Difitdcyo Aoócto» 
+łowy ábo nd Synod odieżośdiącego) basda 
+nia dvflugi we borse odprawowałe 
+
+„ 2, YO Difirikcie fobie zleconym/ xoffce 
+dźie gośieby potrscbá vo ATińfreczEdch y we 
+wéiscb Whiniftry poftánávolát ma, 
+
+, 3 powinien beosie poftínowione 
+Bá pewnych micsfcácb. Lkinifiry y fu 
+
+€ 4 eae 
+
+
+SRE ARATO Y. 
+
+
+ditores vifitare tenetur, ad minimum fes 
+mel in anno: Idque cum viso aut duo: 
+bus Senioribus fecularibus feu Diaconis. 
+. IV. Summa cum diligentia munus 
+fibi concreditum exequatur, ita ne lupi 
+rapaces doctrina falla & haeretica gregem 
+CHRISTI inficiant & dilpergant, aut 
+perturbent. 
+i V. Cum fuerit vocatus ad Synódos 
+|, aliarum Ecclefiarum alterius Diftrictus 
+feu Prouincię, eo accedere debebit, idque, 
+fumptibus coetus fui Diflrictus. 
+
+= VI. $ynodos infuo Diftri&u feu diœ- 
+cefi flatis temporibus, certas & necel[lari- 
+as ob caufasindicet, eafque diriget. 
+
+. VII. Quarelainter Fratres fi fortć ac- 
+ciderint, cas vigiláter excipere debet: at- 
+que aduocata vtraque parte, in Confeffu. 
+| Seniorum diiudicare & conciliare: Saluis, 
+| _ tamen legibus. ` 
+
+- VIII. Catechiftas & Adolefcentes 
+bona indolis, qui ad Minifterium idonei 
+efle poflent, examinare & fu fcipere dcbet 
+| IX, Literas ab aliis Eccle(jis, & quis 
+. bufuis hominibus, que adEccLEsI As 
+m dk Win» mille fucrint, acci- 
+piat: 
+
+
+fTNOO- >. XXXV 
+
+
+chdeżę ich prasnamníeg fas wrot wii] | 
+wdć / sie iym abo 3€ wwie Sentoráni 
+gw iecfeten ti 
+
+4, 5 miete prnośćią ftracos ta/ wes | 
+
+dud vraebu fwego/ jidoć Panfiiega fobie 
+glecott ego / Zeby tto votfcy Orąpieżn i riui] 
+faifywo Gb erotyce nit aátaséti/n ttelpra | 
+[liy nit twybówali. 
+
+'s. Yd Synody inych Wi ifiryfiow ^ 
+biooc vcewáns/táchác ma nation 202] 
+ru Deftryttu fwoiego. 
+` Ge Synody w fwoim Diftrytéie cá áf ovo 
+
+xisndcsoriyeb. / ża potrzebdni:ń peor ati 
+Ribić v one rsoosié powinien, 
+
+on zdliby fie voficsely timeoży Berdie 
+ffórgiiatie / mat prziymiowóć / y weżtoaz 
+twgy obu firon 3 ŚSwiordmi świefkiemi 
+ie rosfoosáé y pogddzóćz A to bez nárys 
+Penia praw, © = 
+` Ba Kátechifty dthtobsenee gódne Étoo 
+r3yby Fu ćwiczeniu fie 00 Hin ifét inm [poź 
+fobni być mogl / dobdwóć fie chółeii/ tie 
+w dminować á prźiyttotwóć, 
+
+^ 9« fts ob inpych Bośctofow / yida 
+FicbEoltoicf perfon / Ptoreby to Kośćios 
+Ad iego Dijtrykiw rage były VEA 
+
+
+EA €RACOF. : 
+piat: Ad quasde confilio Seniorum præ- 
+
+
+| cipuć Miniftrorum, ceterorumque Fra: | 
+
+
+. trum, praícrtim in rebus difficilioribus; 
+. refpondeat. 
+l -X. Munus cius d Synodo ad Syno- 
+|. dum durare debet: Et iuxta fententiam 
+| Synodi, aut is retinendus & approban- 
+(dus, aut alius eligendus & conftituendus 
+| ent. 
+
+II. DeSenioribus Ordinis E- 
+i queftris feu Politici. 
+|. Seniores vbique in Diftri&i- 
+| Ibusíeu Dicecefibus duo vel tres cffe de- 
+
+
+bent : Qui in particulari feu Diftrictuali | 
+
+
+.. synodo ab omnibus Miniftris & Patronis 
+- fuffragiis liberis eligantur: poftea a Su- 
+^ perattendentc eiu(dem Diftrićtus, & ab, 
+, aliquot Miniftris inaugurencur. 
+
+
+~ Quorum hzc funt officia. 
+
+
+I. Obftringet cos fub confcientia 
+nodus & Ecclefia, vt feduló obferuent 
+. Miniítrosquo veram & orthodoxam do- 
+| inam pure, fideliter & diligenter, pro- 
+
+[99. 79 0. pum 
+
+
+i 
+| 
+f 
+
+
+STNOO»:XXXVvtt. 
+wát mat énánitaá víbo Sawy Y ite 
+niftrówo/ x or ugicb. Bródicy/ dztolajcji o 
+truonieyfiscb.rsccacb/ ovpifować, 
+
+lo. Yr 390 icto ob Synodu 66 Gun 
+du tyltQ treść bsosie/ wedlug zodnia ev 
+nodowego / bo tenże Softámomaun y poz 
+bmalon/ 4 ibo ify obitráng $ fcn ewios 
+ny być má. — 
+
+
+41. O Cxniorád ftanu Ryce 
+fticgo/ abo Gwiecfkiego + 
+
+
+Geniorowie vof toste vo Diftrieciech m4: 
+la być oto dbo trscy / ná pór tytuldenyni 
+gbo Diftryltowym Synodźie 00 wfytkich 
+Miwiftrów y Panow pátronow fpolnie 
+Md YDotá wolne obiednii potym oo 
+
+iperintenoentá onegoż Difirytiw 3 kilka |. 
+Miiniftrow inaugurowdni, 
+
+
+powinnoséi C'eniorow 
+Swietflich. 
+
+
+L. Qbowiężnie ich pob fumnicnicns 
+Synod ySbor/ áby zwynie nd Kiiniftry, 
+pozór mieli / żeby prawoźiwg Chrześćiike, 
+Te náuts ficsyrae á wiernie 3 ss f 
+
+
+38. CRAGOF:. | 
+ponant: Vtque vitam piam & modeftam 
+agant. EM oD fi animaduerterint 
+quempiam illorum errare & fcandalum 
+przbere, monere debent hominem, ac fi 
+res poftulauerit, propterenormo aliquod 
+peccatum , à Minifterio eum fufpendent, 
+confilio Superattendentis, vfque ad Sy- 
+nodum. Sic etiam erga fingulos Fratres 
+fc gerent, vt errantem coherceant, ob- 
+feruatis tamen difcipline Ecclefiafticaz 
+gradibus. 
+II. Ad Synodos omnes proficifci dex 
+bent: Et vnd cum Superattendente Ec- 
+clefias vificabunt. 
+III. Curare debent & commoncía- 
+&ionum affiduitate efficere, vc bona Ec- 
+|| clefiaftica reftituantur ad vfum Miniftro, 
+V rum & Ecclefiarum. 
+
+III. Operamdabunt, vt Miniftri vi- 
+&um neceflarium & habitationem com- 
+modam habeant : Neué vlla iniuria auc, 
+grauamine affligantur. 
+
+V. Gonftitutiones Synodicas ad exe 
+ Cutionem debent perducere: Atq; omnes 
+| cótrouerfias inter Fratres coponere, Ofh- 
+eio veró futigétur taritü ad Synod, qu 
+
+i v6 
+
+
+| 
+| 
+
+
+STNO D. XXXVIII. | 
+bidodi t y Żywot pobożny á (Fromnywiee | 
+oli, 2f iejliby Etorego obaczyli blobsocego — 
+y wyftepuiecego / ú 3gorfenic czynioceg0/ | 
+máig go nóponinitći y zdrobiiliby mí toido| | 
+Eim żnócjnym grzecheni/ 00 vrzedu Zóróe |. 
+dż Guptréttenoentowo / fufpendoować go || 
+méig 0306 Synów, Tat też vosciiebent ) 
+YofiytÉicb Braćicy fprówowodć fis bsda/ fes | 
+byfdżocgo wyffepnego Earali z dle wedlug 
+fiopniow Difeipliny Bościelncy | 
+
+$. VT Gynoby wpelkie i$osit bede/ | 
+$ na Moifitacyc borów 3 Superintendeha | 
+ni. | 
+3+ Stóróć fie maia / $ pilnym e) | 
+
+
+tóniem oo tego przywodzić/ żeby dobra fos] | 
+śćielne byly prayvorocone né potrzeby 113i 
+nijtrow y Zborów: AR 
+
+4. Powinni béda OdyśrIić tego / cog. 
+Yryiniftrovie mueli potrzebne wyżywienie/ 
+y ftugne pomieffdnie t R 3áfédvoiác fic o 
+hie / żeby żaonych Erzywo y véiffów nie 
+Gier pieli. | 
+
+S+ Conftitucie Synodówe do fFutku pizzy 
+wobźić : A wpelkie roznice trticos y Hracie 
+ltonáé mio. T 
+3:550 ich wwóć mó bó Gyngbw/ Ptory 
+
+| bo 
+
+
+| 
+| 
+| 
+
+
+39. CRACOÓ kb. 
+vci in eodem confirmare, vel mouere, ali: | 
+olque fub ftituere, liberum erit Synodo. 
+
+
+De Synodis. 
+Synodi duplices in fingulis 
+
+
+Di i libus celebrari debent, altera Parti- 
+cularis, quater in annoaltera vero Diftris 
+
+
+. &ualis, femclin anno. 
+
+
+IV. DeMiniftris..— 
+
+I. Minifterium nemo fibi Y: 
+Íurpare; neq; fe quifquam fua przfumptis- 
+'oüc mittere poteft: Sed Superattehdens 
+ińSynodis Diftrictualibus Mitiiftroscliges 
+re, ordinare & mittere debet. 
+
+Ii. Neque eciam quifquam Yócatioż 
+hem & (tationem fuam,aut Munus Paftoż 
+rale fibi commitfum; fuo arbitratu defe- 
+ret, fine cońfenfu totius Synodi; & Paź 
+tronorum fuorum, 
+
+^ IM. Patronus priuata faaauthoritá« 
+te ac voluntate, nec recipiat , ncc dimit- 
+tat, molto minuseiiciat Miniftrum: Se 
+eiufmodi negotia in ConfeíTu Seniorum 
+proponat X expediat: 
+
+
+U IV. Nul- 
+
+
+SINOD XXXIX. 
+
+
+dbo ic ronim potwierośić dbostosyc/ á mz 
+ficobráé wolność mieć bsośle, 
+
+
+III. © Soynodżiech. 
+——. Gyqnoty w £dżoym Difinkdie bwo- | 
+idtie byvoáé máio t Pdrutuldrne cztery reć — 
+iv ro£ ná Ed$oe Suchtdni/ a Diftriteowa — 
+taż wrot, 1 
+
+
+IV. © finifi: 
+1 Zaden 3 Wiinifrow vfurporość fo 
+bie tYjinterium / áni fie faim pofytéé uie 
+Może t Yle Superdteenoent na Gynodśiech | 
+Diftrietówych Miniftry obieróć / oroino^ 
+bać / y pofyiác ma» TN 
+
+2, Tótże też wotacęcy frooiey á wredi 
+y micyfeá fivego Páfterikicgo fecowotito | 
+Obbieqáé nitt nie ma / bez Dozwoleńia 
+Gisnobowego/ y widoomośći patrone 
+fwoch. 
+
+3. Baden pátron fam moca á toladi 
+fvois/ tato priymowóć Hiinifira / tát 
+też voygánidé niemose x We miailiov uiro 
+PrzyczyneDo niego / Yo sebr inim Starfs | 
+4 ná Synodśle to przełożyć á ooprémes 
+Dot ma, | 
+
+A. Cutt 
+
+
+xo 7 CRACOF,. 
+
+
+"V, Nulli Miniftrorum ceeterorume«- 
+ue Fratrum liberum fic in lucem emittere, 
+libros, vel. Manufcriptós, vel impreflos, 
+| abfq; confeniu totius Synodi. 
+
+
+EX WLODISLAVIEN; 
+|. ii Synodo Diftrictuali, Conti: 
+| tutiones, in hac Cracouienfi 
+Generali recepta. — 
+I. Cohibeantur & procul at- 
+| |eeantur omnia vitia; profufz cómellato- 
+[nes ingláuiesac ebrietas, maledicta, cho- 
+|! Are, faitus & lüxusiti veftitu: Quem vita- 
+re debent cuiuflibet conditionis hominess 
+omniin loco maxime vero in Sacris Ccsti- 
+| Ibus, ne offenfiońiscaufam przbeant.. - 
+
+IL. Nuptie (amma cumhoneftatemo- 
+defkia, & morum fańćtimonia celebrencur 
+* I. Publica hofpitia fea cauponz fint 
+40ne ftatis domicilia, benéid omnibus ot- | 
+dinata & prouidé conftituta: Ita vt& po- 
+
+
+— 
+
+
+tase cźiera ad victum hominum atq; iu- 
+
+mzeatorü écrtinenia,cám peregrinis quani 
+inigcnis necetlaria; in eisinueniri poffint: 
+Iti qui- 
+
+
+STNO D XE, 
+(2 ow. tots frTini(erovo y Orugich Brás — 
+tey nic ma wolności wypuBezóć in publi- | 
+cum R siese! nowopifanych / bo Drutoz — 
+wónych/dż 34 003woleniem SYn0OWYMe | 
+Z WŁODZISŁAWSKIE. 
+go Synodu Diftcittowego Confti 
+tucit / né tym Krátowftun Gmuwóe | 
+hism prsylete, 
+. 1. Hantowóne być mólo 4 odrzucanetve 
+Peltie złości à zbytti/ obźórfkwo/ d pidnfte 
+Wo przeklete/ 3lorsecsenia/ tance/ pycha y 
+Śbytek w ftroiácb/ w Edźdty ofobieynawz | | 
+Pelton mieyfeu / å ofobliwwie we zboraecb/ j | 
+Olavśćcić żgorfemi |... | 
+..2« YDefelematżen(kie 3 wielką vcscivvos 
+Sio fEitecsno Clo /miernoscia; 4 firottnoz 
+Sla / yobyczdiow świetobliwośćię / máig — 
+yeobprawówónee |... 
+„. 34 Gośćiice dbo tqofpody pofpolite à 
+Eórcztjny vc3ciwe niechay bedę á porżadne/ 
+ná wpytim roftropnie epátrsone / żez 
+by napoy / s żywność & wfielókie potrze 
+i / dla póorożnych luost y obywótee 
+Owy wnich nóleśióne bydź mogły. 
+S Y» Etg- 
+
+
+: 
+
+
+Ac x 6X CÓW. 
+
+
+An quibus ne fiant conuenticula puellarif, 
+
+& quarumlibet feminarum fufpecta, ac 
+i z(ertim no&urna, Domini id curare 
+cumq; choreis, lufus chartarum, &c. ac {i 
+mulia vitia feuere prohibere debenc. 
+
+
+IV. Subditorum babeatur fumma ra- 
+tio, ita vt Chriftianum amorem, humani- 
+taremque debitam abipfis Dominis & co 
+rum procuratoribus experiantur, Laboy 
+ribus nimijs ne opprimantur, fed quando- 
+que relaxatione & remiflione ij fruantur, 
+- Labor abipfis bidui vel ad fimum tridui 
+fc ptimanatim, nec vltra exigendus cft. 
+
+"Genius & alie penfiones ab ipfisiufte 82 
+clementer fine grauamine & oppreflionć 
+accipiantur. Nempe ita fefeerga fubdi- 
+tos fuos gerant Domini; quales, fi in ifto 
+
+"rum proximorü fuorum loco ellent, Do 
+minos crga fe optarent. 
+
+
+i ? 
+
+V. Diebus Dominicis, ne permittant 
+Domini in fuis ditionibus negotiatio- 
+ncs , forumque publicum : — Neque 
+ajfdem diebus -colonos fuos  .vllis 
+labo- 
+
+
+aes ST NOD: XLE 
+Y Btorych áby febadsti Ośieweczeć/ y ins 
+Pych biatscoglovo podeyśrzóne/ 4 5wolafiz | 
+czć nocne nie bywały/ pónowie wfedśle zde 
+brániáé 9 zdkdżomwać / á iato tance/ tal tos 
+fterfExod t6, á podobne słośći y sbytPi/3ebg 
+fis nícosialy / frogim tego przerywaniem v 
+Baréniam/sábicgáémélos (. . R 
+4, Via poboóne prselošeni móię 
+mieć baczenie / tżby po mich * vrseonte 
+tach ib poodóm miłości Chrześćiśn(tiey 
+y luożEośći povoinncy Loznawdlih Roz 
+botáty nieznóśnemi nitcbag Śbćleżćni nie 
+beda / óle też podczós odpoczynteniem d 
+wyfolgowóniem potrzebnym niechay. fia 
+ćiefa, Prata 4 robota oo nich Owa dż 
+bo nawiscey trzy ont w tyosicn mechay wye 
+Giogóna bzojie,  €synfe y infe pobiti 
+fprdwieoliwie niechay bes obéiasenia wya 
+bieróne bedas R owfen taż mechay fis 
+Pnovoit przećiwEG poddónym wom 344 
+chowowię / tńtichby fobie Panow / tiedyz | 
+by byli ná mieyfar tych bliźnich fmolch/ 
+$yNÍG |. oe) A mo 
+s. YO C(icbsieà nic máig Panowie w 
+fwoich ośiwżdwach topuficsáét Tórgów | 
+y iwinafow + R też nie máig $aonenmi 
+$2 robo 
+
+
+A2. CKA4COX 
+- Haboribus aut ve&uris onerent. 
+
+VI. Cum hoc przcipuum fit paren- 
+tim munus, vt fuosliberosin vera fince- 
+raq; religione, in D E 1 timore & pietate in- 
+ftitui curent: nefaseft Cu niftianorum ac 
+EvANGELICORV M hominum liberos, 
+difcendi gratia'fcholas blafphemorum & 
+idololatrarum frequentare, 
+
+
+IV. QVARTO. 
+
+
+| QuartusSynodi Cracouienfisa&us erat. 
+
+
+"DE .ARRIANADB A. 
+| PTTSTIS. 
+
+
+Ex his cümaliquot Concio- 
+
+. matores & auditores fuapte ad Synodum 
+
+. noftram veniflent, & de fuo dogmateibi- 
+
+- demdifferere vellent: Synodus poft gra- 
+
+uem de iis deliberationem, dencgauiteis. 
+
+colloquium ac difputationem, & tale 
+ccretum fecit. 
+
+
+Siqui- | 
+
+
+STNOD:* XLI. -| 
+robotómii áni pówosámi pobbdiyc obej 
+Glo3zać. 
+
+6. Gbyś to (eft napizednieyfia ródźicowo 
+powimtość / áby dsiatEom [wym podli 002 
+bre wychowónie/ á pilne ćwiczenie vo pra» 
+wośiwym d fozyrym nabośenfewie / vo 
+Hoje boióśni/ y wpobożnośćit 5802 |. 
+brzydłość tedy to ma być miano / gożieby | 
+Chrześćiónftich d śEvodnęgelickich ludzi ofide] | 
+tti oo bluśnierfkich ćbalwócdhwaljkich pE 
+ná ndute cboosily, 
+
+
+IV. CZWARTA 
+SPRAWA 1/8 
+Czwarty Synodu Zcátovo(ficgo 
+AED" uou | 
+O ARRIANIECH NO. 
+wochrzczeńcóh, 
+
+5 tych goy EEG Śiniftrow y fupi 
+c301» icb/nic bedec weswáni ná Syhobna 
+prasfili/ á © fivoieg nánee tám tofprávoy 
+iie chiieli/ Synod pilnie d, povoasne © 
+tym nórdożenie sczyriwofy / Eu różtmówie — 
+difputócycy pów int nie oat/ ta Dekret 
+vows AE rt 
+
+| $53 G0y5 
+
+
+CR 4GO P 
+
+
+"Siquidem Anabaptifie ex 
+
+
+- nobis egrefli, non, manent in Do&rina 
+CHRISTI, aC Fide de vero D.£ o, Patre, 
+& Filio cum Spiritu Sancto, adeóque D E- 
+VM non habent: & iam a nobis lzepifli- 
+me colloquijs ac fcriptis admoniti perti- 
+naciter in errore manent : Nullum iam 
+
+| gmplius cum ipfis commercium ( quam- 
+
+| diu fententiam fuam tuentur ) habeamus, 
+| nallas difputationesipforu admittamus : 
+
+. Sed. eos librofque illorum blafphemos, 
+
+| fecundüm preceptum Spiritus Sanfti, vi- 
+
+temus. Ne aliás fundamentum religio- 
+
+ misChriftianz, Fidem firmiffimam de DEo 
+
+. Cin cuius nomine fumus baptizati) fub- 
+
+| ternos commouere,ac indubium vocare 
+
+| videamur.: Et ne operibus corúm malis, 
+doctrinis venenatis, atque blafphemijs 
+
+_ gloriam Domini oppugnantibus, commu- 
+
+, nicemus. . 
+
+
+V. QVINTO. 
+
+
+ai 5 DE CHOR EIS, 
+- Difceptatum cft in Synodo, 
+
+
+dec CROREIS; quibas nonnulli patro-y 
+cina: 
+
+
+| f 
+ST NOD: XLII. 
+555 Arryani Flowóchrzcżiicy 3 nas | 
+wyficof$ / nic trwodię w nauce Chryftufoż 
+wey / y w wierze o prawoślwym Doge — 
+Gycu y Synu Duchem świetynt/ Á GE 
+Bogd nie máigt R iu$ 00 nas cseftyrmiros 
+zmowómi/ y pifiny napońmniani byrofy/ 
+vpornie w błedźie wwdięt Saoney Wiecey — 
+3 nimtiżabówy (ooÉob pracofiexosiscia fvez | 
+ko bronię ) nie miegmiy, YO żadne oyfpue | 
+dcyc 5 nimi fis nie vobaxoaymy t dle y ofob 
+y sieg icb/ według roffasánia Ducha świe | 
+tego fie firzeżmy, Bebyfiny fhads funbde 
+terti nabożeńfewa CbrsesclánfFiego / 9 
+mieswyćieżoney wiary © Bogu ( w Étorego 
+imieniu teftefimy cbrsesant ) pod obe waria 
+Pać/ á w wętpliwość przywoodśić fie nie 
+5báli, 2f isbefmy s vczynEómi ich stant / 
+nautómi iaoowitemi/ v bluśnierfawarnć 
+chwale Póńftę obraśdiąconi / fpolnośći 
+mie mieie cor Yd : 
+V. PIATA SPRAWA} 
+®© TA NCY igticby rogumienie być 
+mialo pilnie to Gynod rosbirat d vo 
+
+
+xeaíah. dtorego des mieftorzy hételiz 
+$4  bybróż 
+
+
+A& > — CRACOA, 
+
+
+cinari vellent, fingentes talem diftincti- 
+onem : Quod alíz finc honeftz, alizin-| 
+ honeftz : Sed omnium tam Spiritualium | 
+quàm Secularium, fecundim Sacras fcri- 
+pturas fuffragio ( refutatis. palliationi- 
+bus & excufationibus chorearum) pror- | 
+fus cæ fünt damnate, ac vetitz omnibus | 
+vcram pietatem profitentibus, non fe- 
+
+cundüm carnem ambalantibus, fed ope- 
+
+ra carnis fpiritu mortificantibus, mun- 
+
+dum & ipfius vanitates non amantibus, 
+
+ac CHRISTVM quotidie cum cruce fe~ 
+
+qui conantibus. 
+
+
+VL SEXTO. 
+
+
+| DE CEREMONIIS prefertim in vfu, 
+| CoEN & DOM INI, mota quzftione: An 
+| ez in omnibus Ecclcfijs noftris vniformes 
+| effe poflent? Conclufum eft, vt fecun- 
+dim morem primitiuz Ecclefiz liberta- 
+ti Chriftianz Ceremonie inter nos per- 
+mittantur. Montis tamen Fratribus(i qui. 
+| fcflio- 
+
+
+STNOID.. XLIV. 
+by bronić zmyślóniem takiego vosoóiet w) 
+
+
+żeby (cben taniec byi vc3civoy /. 4 Orgi niez - 
+
+
+uezćiwy t AWe reond? wfiydkich cát cudboe 
+Yorycb ofob/ iá£o y świet|Fich / vocolumg piż 
+fmó świstego / 5: aébitemimotrami ooctete [o 
+
+
+6 pokondne wofic fite wymowki taá: X 
+
+
+zgoła ieft taniec pobóńbtony ETT dzy z 
+fytin luosiom prawoślwie pobośnym á 
+DA to nie obiuonie połózowóć / t$ nie 
+
+eotuty ćiafa chodza / ale fprówy cielefi he 
+
+
+doti vinartwiáia/ éwiáté y tego mára | 
+
+
+id nic niluie/ a i Chryfiufa na Ea3Dy ośiek 
+3 hraysam uńślód0oWAC vóiluta« 
+
+
+VL SZOSTA 
+SPRA WA. 
+
+
+© Ceertoniich / á miónowičie prsy 
+vżywóriu Mieczerzy. pdnikicy 4 wśiąz 
+wfy przed fie tosbicránte / mogłyliby we 
+wpystich. Zkośćielech náfydb. być iednóe 
+Fiex tóę fia zdmnienie sftdło. + żeby voee. 
+dlug: zwyczów (Párosytnego: ZNoóctolé / ' 
+
+
+Yolnosci Chrzeéćidnfioy, Ceremonie mice — 
+
+
+dzy. námi puficzone á Qórowdne byly. 
+
+
+enńt. wapotniawpy Weńcię. / Etorsy. 
+$5 fiatde ^. 
+
+
+"RE EARWCO T 
+. feffiohe in SACRA CozNA vtuntur, 
+
+
+vtcam Ceremoniam Arrianabaptiítis pro 
+. priam relinquant. 
+
+
+VII. SEPTIMO. 
+
+
+| Hi Articuli cum füperius 
+. nominatarum Synodorum Contticutio- 
+- nibus & Canonibus in omnibus & fingu» 
+' lis Punćtis, ab hac generali Synodo cxa- 
+| minati,approbati, & folenniter confirma- 
+| ti funt; ab omnibustüm przíentibus Mi- 
+niftris & Patronis ac Ecclefiarum Lega- 
+tis, nomine fuo & fuorum, vltro tali poe- 
+"main violatoreshorum conftituta. Nos 
+Patroni Equeftris ordinis, fi contra iftos. 
+| Articulos quid commiferimus, vt Mini- 
+ftris priuemur, atque alijs poenis ( fecun- 
+|düm Difciplinam Ecclefiafticam ) qua 
+| jin pertinaciter peccantes, Sacris Scri- 
+| |pturis expreffa funt, afficiamur. Nos 
+| | vero Miniftri, vt ab officio Minifterioq; 
+| [deponarnur,; ae etiam excommunicatio- 
+| |nis in VERBO D rI dcícriptz poenam: 
+|Mübramus Quod vt ratum firmymque 
+
+
+| ; 
+
+
+I 
+
+
+ST NOD XLV, 
+&abdnit przy VOrecsersey Pafi praece 
+firzegaia / i$by tg Ceremonię wiejhę Urry? 
+Gom opuśćiii. 
+
+
+VII. SIODMA 
+SPRAWA. 
+
+Te Artykuly wfytkie/ 5 wyżpey miga 
+hswdwych SGynobow Conffytucyńtmi y 
+vchwalómi / we wfytkich cześćtóch 4 
+puufócch 00 tego Generóltego Cyroon 
+fe rosfedsáne/ pochwalone / v poteżnie 
+vtwierożóne ob vofisticb tóm. bebecych 
+Wyinitoxo/. Pónów Pódtronów d Żbóż 
+tow ich pófłów / 34 bis 9 ża fiwóle/ 002 
+browolnie tako Eaśń ná wyftepne póftóa 
+nowhefy, Niy pétronovoie Stam 
+Rycerfliego / iefltbyfiny co przeciwko tyt, 
+trtytutoms wyftepili/ poo wtrńcenient 
+Malünftvd: 3 gruntu fiwoiego/ 9 Eárántem 
+(wedlug Difcipliny ZXosceliteg ) przeciwa. 
+Eo vpornym przefłepcort w Swietynt 
+Bifnie nósnóczonytm % my Mimiftros | 
+wie / pod wślećient nam fYTinifecrirmm/ vo: 
+Madi Y mieyfcá / y poo Eaśnię eccommue 
+| ode wo pifinie świetym opifórncy 2 
+ha wiste potwićrożeme `y pocne | 
+Eoo o 7710 Nd 
+
+
+"46. 
+
+
+| trum fuorum omnium» exemplar a&o- 
+
+
+— ftellanzs Lublinenfis fabfiribo M. P. 
+
+
+( Craconienfet, MP. 
+
+
+: € x4cor. 
+fit, Domini & Fratres in hacSynodo prz: 
+cipui, nomine fuo & Ecclefiarum ac Fra- 
+
+
+rum huius Synodi Cracouiz Calendis O- 
+&obrs M. D. L X XIII. manibus fuz 
+is fübfcripferunt , & ctiam figillis fuis | 
+eonfignárunt: 
+
+
+IoHANNES FIRLEY de Dum 
+Bromicja, Palatinus c Generalis Capitaneus 
+vot erp Marfchalcus Regni Polonie, rc. 
+M.P. fübfcribs, ` j 
+
+STANISLAVS SLVPECZKI, C4- 
+
+
+|. JOHANNES TARLO, Ceflelonur 
+Radbmienfis, M. P. 
+
+
+HIFRONYMYVS BVZYNSKI, The- 
+fauravize Regni Polonie, M. P. 
+
+
+GIGISMVNDYS MYSZKOWSKI» 
+
+
+(n Offoeczimenfir Gapituneus: M. P. 
+
+
+ SraNISLAYS GARNYSZ. Dapifer 
+
+
+Leon. f 
+
+
+| STNOD.. XLVI: | 
+tego wfytkiego/ Brata y Ddnowie na 
+tyi Synodśie praebonieyf 9/ imieniem [oos 
+im y Sborovo d Bróćiey fwych wpytkich/ 
+fÉvonplars tego Synodu Brctowftiego 
+tdmże Dnia 1. Octobr : Rolu 15 7 5, res 
+Edmi wlafnemi poopifali/ $ pr3stosenium 
+pieczęci feo cb obioárotoülis 
+
+
+j LEoNiARDVS STRASZ, Buy. 
+grabiu Craconienfs; M. P. 
+STANISLAVS PLAZA. 
+IOHANNES PLAZA. 
+ANDREAS FIRLEY; de Duméro- 
+ica Palaiinidei Crac suien/4, 
+NICOLAVS KONIECPOLSKI. 
+NicoLAvs DLVSKI 
+CumrsTOPHORVSGOSLAVVSKT 
+de Bebelno. 
+HiERONYMVS GOSTOMSKI, | 
+Subcapitaneus Cracouienffr. 
+IoHANNEs PAKÓVVSKI, de Pas .— 
+0Dicze. 
+MATTHIAS LOVVIENICZKI, | 
+MARA- | 
+
+
+CRACOP, 
+
+
+|» MARIANVS PRZYLENSKÍ, Bur 
+Pow Arci Craconienfir. — à 
+
+
+| OV ALENTINVS à Brzeżie, 
+
+
+STANISLAVS KARMINSKI 
+Ivvan Senior Difi Cracomieufit. 
+
+
+OHANNES ZEBRZYDOVVSKI 
+* Senior Diflriclm Craconienfis, 
+
+
+STANISLAVS SVDROV LYS O/lro- 
+| len tenft Chrift Ig&SF Mixiflerin catu Fil 
+| Wenfi fn Cr eiusdem caius Fratruda nomine, 
+
+
+ GzEoRG IvV9 ISRAEL. 
+IOANNES LAVRENTIVS, 
+JOHANNES ROKITA, Śenioreś 
+Conf fe fonts Bobemica in Maiori Polonia, [uó 
+i € E clejjarum Fratrum, fuorum nomine s. 
+
+
+Enasmps GLicZNER , Eccle: 
+jiz Del Confe[ffonis Augufane in Maior 
+Polonia Superaitendens, fuo 9 cóllega fuis 
+
+
+| 
+
+| 
+
+lou ANNES ENOCH, aliorumó, 
+Koś Télr& m fusrum omnium nominc 
+
+pav: 
+
+
+F*ZN«*D . XUI 
+PAVLVS GILOVIVS, Superatt£n- - 
+
+
+dena Confe/ffonń Heluetice ix Diflricka Zatan 
+rienfi, [uot Fratrum fuorum nominc. 
+
+
+ANDREAS PRASMOVIVS, Ra 
+dzieiouienfis Minifier, Superattendens in Di- 
+Jriclu Craconienfi, 
+
+THOMAS GOLECIYS, Mfintfer 
+Hamoflenfis ctia Pilnenfin. | 
+
+VALENTINYS de Brzozowo, 
+Minifler Ecclefia D E1 , Senior in Dźflrictme 
+Podgorienf, 
+
+PETRVS LVNCEKI, Minifler veibi 
+D z1-69 Senior in Dijlricia Ranenfi c Opa 
+qznen/f, | 
+
+GEORGÌVS PONTANYVS, Fcclefée 
+CHRISTI Minifier, Saperattendcim in Di- 
+firitu Lublinenft c Belzenfé, fuo © [aorntta | 
+nomines, x 
+
+STANISLAVS CZ ASLAVIVS, 
+Minifier CHRI STI i» Coritbnica, mif/us ad 
+banc Synodum à Fratribus Difirift Ehen- 
+cZinenfis fno © fuorum nomine Jfubjerinjit. 
+
+SIMEON THEOPHILVS Turas: 
+miss, Minifler CHRISTI € Ecclefie eiis — 
+Ortkodowa in Lutbomisftofubfévibit MP., 
+
+Porró 
+
+
+PA | 
+] 
+
+
+48. CRACOFK. 
+| Porró tota hec Cracouienfis Syno» 
+. dus, omnium Confeflionum Fratres, Su- 
+' perattendentes, Seniores, Miniftri, & 
+Domit Patroni, quorum hic func cx- 
+„, preffanomina & reliqui congregati, fan- 
+. &um Confenfum ac vnionem atque omi- 
+. nes iftos Articulos & con(titutiones cori- 
+- firmarunt X obfignarunc: denique Sacrá 
+. SynaXi, Corpus & Sanguinem Domini 
+fimul percipientes, ijs ceremoniis, quas 
+
+Ecclefia Cracouienfis in vfu habet. AG 
+quc ita in amore fraterno gaudentes; 
+& Dominum collaudantes; 
+ad fuos redierunt, 
+
+
+id) Psar m. 67. 
+Confirma hoc Deus, quod 
+
+
+opcratus cs 1n nobis. 
+AME N. 
+
+
+| 
+
+
+SEN OO Di XLV 
+
+
+7 * Sátyim vofiytcE ten Btatowfii 
+Synod/ wfyttich Confefhi Bracd/ Guo 
+peróttenoćntowie/ Seniorwie/ IYTintftros. 
+wie/y Pónówie Patronotwit/ cò fie tu póbe 
+Pifcli/  bruożyszromaożińi świętego Con. 
+[infu y Oniey / á tych wpyttich Artytuiow 
+y Conftstuciy pórtowroślii/a zapieczetowyaa 
+li nátonite fpolnym visvodniem Witry 
+Pénftieg/ 3 térntecremonicmi/ (átie We ZŁO 
+t3e CAráEovofFitri fd svescssne, A tóż w 
+mitosc5rátàvfhesy/ ródniec fie a Dáná 
+v ocAeeftaseliiec / o6 ootitot fwych fiè 
+
+^  różricbśli 
+
+
+PSALM. 63, 
+
+
+w nns) AHEL 
+
+
+4. : _BETRICOP. 
+^ pPETRICOVIENSIS 
+| SYNODYS GENERALIS; 
+
+
+Anno Dúi M. D. LX XVIII. 
+Iunij die I. Il & III. 
+
+
+C ONuenerunt ex omnibus 
+| JRegni Prouincijs Super- 
+l. attendentesConfeffionum cum 
+X Senicribus & numerofo coctu 
+Miniftrorum : Magnatum or: 
+dinis Senatorij; & Nobilium 
+non mediocri frequentia. Do- 
+mino PETRO Zborouio l'ala« 
+tino Cracouien.& D. IACOBO 
+Niemoieuio, cum FAV LO Ge 
+louio, à Synodo delectis, potif 
+fimas partes inregimine Syno 
+di agentibus. 
+
+
+. CONCLYSION ES STNOD ICA 
+1. Quid 
+
+
+$STNOD XIXe 
+
+
+PIOTRKOWSKI s Y. 
+nod Generalny, Roku 
+Pańskiego 15 78. Czer. 
+
+
+dak l» 26 J 3 
+
+
+f Geo comáosili fig se wf By Pidh. 
+
+s Rotonnych "Daiifiw Opere 
+drtenoeńtowie Ewóngelictich Cem 
+„feliy 5 € tárBemi y 5 nidnótym boa 
+enr tilinifirów : a eb ums p de 
+howie CHetatctftiego Roli y Aye 
+terfkiego Stanu znacznym erg Bas. 
+
+i ke 3 Póty) to Dan Diote zt. 
+S boton vá IDofemood. Acátow fri) 
+Dan Játub Miemoietofki ; á 5Eia03. 
+Dóweł Gilowfti oo Cynobu obrdr. 
+
+- hi / peseohicyBà prace wtzadżeniu 
+bravo Synodówych ná fobie nieśli, 
+
+
+Konftytucyć tepo Synodu. ... 
+
+
+"N | Oa Hs 
+
+
+50, PETRICOF. 
+
+I. Quia nobis rclatum cft; 
+confcribi in Germania d viris doctis Har- 
+moniam Confefionum Euangelicarum: 
+nonimprobamus omnino iftud confilium 
+& laborem piorum hominum, noftrum 
+CoNsENsv M Sendomiriz factum hoc 
+modo promouere atque confirmare (Cor- , 
+
+ore Doctrioz ex Qonfeflionibus noflris 
+compacto) ftudentium. Sed poftquam 
+fuerit opus id publicatum ac ad. nos perla- 
+
+. tum, deliberabitur anobis in alia Synodo 
+- Generali, num ei fubferibere debeamus. 
+—. JI. Confentus Sendomirien 
+fis, & catera deinceps in Synodis rioftris 
+Generalibus conftituta ac recepta, (umma 
+cum alacritate ab omnibus approbantur | 
+& confirmantur, nma 
+
+Hi. Difciplina Ecclefiaftica 
+vt maior! fedulitate inter nos exerceatur, 
+& in omnibus iuftám executionem forti- 
+atur, vtile admodum & necellarium cffe 
+decernimus, : : 
+
+„IV. De Ceremonijs potifsi- 
+mum in udininiftracione Cena Dom. Ex- 
+| ‘` optandum 
+
+
+GTNO D - Ia. 
+
+
+r f3nas to doo / Że w t (emo 
+cech nosie naucsam fpifüie harmonie Core 
+fefpi £wdngelichih : The ofun pogarz 
+Osarw proedśiewśiękiuem y pracam luost 
+pobośnych t i$ tym obyczńlem CONSENS 
+nóg w Sewomirzu vczyniony (przes [pie 
+fónie 3 onfeffsi nágscb konych Eśieg/ fumme 
+me uduti zdmytóiecych ) pobeprscé d poo 
+twierośić vóta, Ale gdy tá praca ich ná 
+ióśnie beośie wyddna / ánam oo rat przyte 
+sie / beoślemty to fpolnie na infym Synoz 
+die Generdlnym vwášáć / iefltbyfmy fienń 
+nie poopifáé mielt, | ; 
+
+2; CoNusENs Gatbóntir[ti / 9 infcss 
+tym Gyyaobovo náf ycb Garadlnycb vcbwa 
+ły á przyjete 2(rty&uly / vopsfey ocdhotnie 
+pohwalamy á pótwierOżamył =" iud 
+
+3 3Difcipfiná Rościelta żeby tym pilnie ` 
+Mmicósy namtwytonywana była / é náð wa 
+Bytkiemi fpráwoicoltvoo eyetucia brátáese3 
+wielce pożytecziie á Eoniecznie potrzebę być 
+
+SámyPamy. Ag 
+4 © Cwemonidch swłafeza przy 
+(prówie POkczerzey pnfhiey. pojela 
+
+og eż G3 WAĆ 
+
+
+Się PETRICOY. 
+optandum & optimum quidem effet, vt 
+ertotum Poloniz Regnum, in omnibus 
+EvVANGELICLS Ecclelijs, iifdem ritibus 
+Sacra Sv NA X1scelcbraretur. Et ccrte 
+non etlet ca res adeo. difficilis, qno ad ip- 
+fos Minifiros & prudentiores homines? 
+lico. in vnam corram formam çon lenti- 
+remus. Sed quia vulgus ac homines fim- 
+pliciores mutatione rituum offenderen- 
+tur, & ad ceremonias fuz coufuetudini 
+difimiles omnino. adduci non poflent: 
+"Ac fi cogerentur, co forfan res dcueni- 
+ret, vt Difciplina Ecclefiaftica in cos ex- 
+tendenda cellet: Qua quidem propter ex- 
+ternos ritus homines pios ferire: nequc. 
+Domini c(t voluntas, neque purioris E C 
+CLESHE CHRISTIANA mos, Pro- 
+-inde Ceremonias_ Łibertati Chriftianaą 
+. donamus ac permittimus, vt ftantes vel, 
+genua flectentes pii. Sacramentum C o R- 
+PORIS ET SANGV1N1S CHRISTI 
+fumant. Sefionis vero ad MENSAM. 
+10M INI, quia, prater ritus in omnibus. 
+per; EVROPĄM EVANGELI1CIS 
+Ecci.ss11s vulgó confyctos, illi inter. 
+> nos. 
+
+
+STN O D. AL: 
+wąćby to á barzo Dobra r3ec3 byłd / i5by 
+-powfyctich Pósfewów Żoróny poifiicy/ 
+we vofistfico Lwangelickic Rośćieiech / 
+iwnótiemi Ceremtóniatni Miecztrża etie 
+fta fprówowdna byld. X owfum nie bie 
+r50by trronotego oowieść / ie fie tycze faz 
+mych Miiniferów á bácanieyfycb Inosi. 
+3.cc5 i$ pofpofftwo d mosie prośći odmike 
+tia obrzebow Zyoécic[ngcb / wielecby fie 02 
+braidli/ á vo Cercnoniy zwyczńioroł fives 
+mu przeciwnych zgoidby fis przywieść nie 
+dli. A gbsicby wiec w tym amicli być nież 
+woleni á przymufóni/ (naosby przyść mue 
+śiólo do vżywónia 3Difcipliny d Łaśni Zxo$e 
+Gielncy praectvolo nim. Weta pla późwierze 
+chnych obrzedów bić d trapic ludi pobos 
+żne/ nie ict wola póńfta / dni pirwfego 
+pozyrego Boóśćiołć Cbrześćicnfiecgo suya 
+czay, Przetóż Ceremonie fioobobáie C br3es 
+éáánffiey Oóruiemy/ d wolno puficsamy/ 
+- żeby ffoiec óbo Eltcaoc/ Inoźle volunt fátráa 
+mentu Ciśió y rwie Pónitiey pożywóli, 
+Ale siaoónie do ftotu p duffiego/ 13 nád Oba. 
+r3eby po wfytkich w Europie Ewdntoltcz 
+Fich Eościelech pofpolićieswyczóye miedzy 
+Q 4 «ám 
+
+
+$2. PETRICOF. 
+
+
+nos primi authores extiterunt, qui omnią 
+temere in Ecclefia immutantes, & fine 
+fcientia CHRIsrvM quafi imitantes, 
+à nobis ad Arrianifmum perfidi transfu- 
+£x facti funt: Quare hanc propriam ip- 
+lis; (vt CHRISTV M, ita & Sacra cius 
+ireuerenter traćtantibus) & tanquam 
+minus honeftam ac religiofam, fimplicio- 
+ribufd; admodum fcandalofam ceremo- ` 
+niam reiicimus. 
+
+
+— — — o € Rr" 
+
+
+| 
+RR 
+/ V. An egrotis mortemque 
+| fubituris Sacra Coena fit exhibenda? 
+| Ita conclufum. DEBERE omnes Pafto- 
+
+| res docere & afuefacere auditores fuos, 
+. Xt quotiefcunque Menfa Do MINI pro 
+omnibus Fidelibus in communi coetu ap- 
+paratur, ad eam finguliaccedere non ne- 
+gligant:A deog; nullas dilationes facientes, 
+
+, hec vltimum vitz punctum expectantes, 
+fed corpore & animo (ani, fint (emper, fe- 
+
+| &undum mandatum D. Iesv paratiac vfu 
+E COZ oMinifte. 
+
+
+5 
+
+
+STROP" LIT. 
+nani powod á zdcząteć (rody wśiefo ob 
+tych / Etorży: wfytko w Kośćicie ba ros2 
+myku popsoliwie odmienidiac/ d. bes v» 
+miciesnośći rzekomo Cbrvftuft násláous 
+loc/ Qo mas oo Arydnftich bledow bic 
+gómi niewicrnemi fie sfłali: Przetoś te 
+
+
+„wiafię onym (Etorsy w táficy vcscivooó ct 
+
+
+€bryftufá fómego matey staba y Sdtrós 
+mentá iege (fprówuie ) 4 táto nie poważne 
+ynie iabośnę / owfiem proftym luośiont 
+
+
+- Wiele zgorpliwą ceremonie oorsucaniy« 
+
+
+rzecym lubstom mio być flużono WIE. 
+CZERZa PaNska” Tat fie sjtólo zás 
+Enienie, Lidia wfiyfcy Liiniftrowie nána 
+Gc a zwyczaić fluchócze fwoie/iletolwichź 
+Eroć Seot PANsk1 prze wfytcki wierne vo 
+Pofpolitym żgromaoseiu  nógotowany 
+bywa / żeby Eóśby przyffepowóć nie 3á2 | 
+neobywałt % tt by wfyfcy $adnych — 
+eboroto£ nie zynięc / $ na oftóteczny pinte 
+
+śywota nie czekdrąc / dle 3 Dobrego Żdr02 
+
+
+S+ Jejliby chorym é ná śmierć fie e 
+
+
+eta y omyfiu / byli zśwśdy wedlug roai — 
+
+
+3ánig Pánd IEZYSOVVEGO gotowes 
+mi/ d vsywńwiem vfus pefüfvos - 
+(um ONE ae 
+
+
+4-4 
+
+
+63. PETRICOFP, 
+
+
+Minifterij eius in fpe vitz aternz confir- 
+mati. Tamen & ea inre, vt confcien < 
+hominum non dominemur, iuftis decau« 
+fis id petenti zgroto, qui mentis & ratio- 
+nis compos fit, non eft denegandum: Ve- 
+rum diligenter € prudentiflime explorata 
+ac erudita ipfius conícientia : & quate- 
+nus id pro circumftantia lociatque tem- 
+poris fieri poteft, aliquod Fidelium colle- 
+gtis, & vna cum zgroto participantibus.. 
+| VI. Conftitutum eft,vt nul. 
+| Aus Patronus recipiat ac in Ecclefia doce» 
+l ‘re patiatur vllum Miniftrum, nifi qui ef 
+| : fet a Superattendentibus ac Seniorib. nos 
+| iflrarum Ecclefiarum legitime ordinatus 
+iac miflus, bonumq; & certum teftimoni- 
+ Uum ab iis haberet. 
+
+
+VII. Siquidem vnio facta 
+
+
+eftinternos HELVETICE,AVGVSTA-. 
+| NA, & Box E M1C4 Confeflioni addictos;. 
+- liberumerit Ecclefia feu Patronis Coetus. 
+| vnius Confeflionis, iuftis caufis ac bono- 
+ordine; a Svr ERAT Tendentibus alteri- 
+Us CONFESSIONISMiniftrum petere ae 
+
+
+| ad fę vocare. 
+V HULCon- 
+
+
+STNOD. ALTI 
+tego Yo rdośle żywotó xotecanettó totvoiara 
+Soremi, fecsdeondE Nw toy rzeczy, eby 
+fin fummieriom Iozim nie pó ingwáli SO 
+tego zd flupnenmi przyczynómi $eba caia | 
+owe chory/ przy bacsenit á rogue beda? | 
+cy/ rima mu być odmawiano 1 Ale pile 
+nic á rofteopnie voyrozumiawfiy á pofids, 
+nowiwfiy tego firanienici 4 ile to weing j 
+ettelic żnośći cái y miegfoń byénioic / Hla ; 
+Es wośr wiernych. do tego prayvostowfiy á 
+żgromdoślwfiy / żeby fpolnie 3 chorymi po« 
+Fuge: ánia v$yrodii, 
+« poftdnowienie fie sftóto / feby šasi 
+m pan późrow nit prziymowął/ y 00 nóż 
+ncżónia wo Rościelć mcoopuficsat sadeg 
+ivfiniftra / tytto. ttoryby był ob Superdt 
+tndeustęw d etárfycoAoscolom náfiseb) 
+porzcdnie éxviecony á peftány: y Etórybyj 
+©b nich dobre á pewne éwidbrctvoo mist, 
+7. Goyś fie siconocsenio eftálo mucosy! 
+námi H e Lwetfhicg/A vG spurfłicy/'y CZE. 
+fiiey Confeffyey fie trzymdiocemi / wolno, 
+beożie Rościolówi ába Détronom Zgroe 
+inéosenia iedney Confeffyty / sa flupnani. 
+przyczynić y dobrym porzadkiem/ ob. 
+Gtarfiydh drugicy Confeffyey Wu iferéios 
+Ohé 609 siebie wezwóć: S 
+| 
+
+
+$4 | PETRICOEZ 
+
+
+VIII. Confonum cft votum 
+omnium, & res iudicatur ad zdificario- 
+nem Ecc Lesiz inprimis neceffaria, vt a» 
+liquam Generalem Scholam in Polonia 
+habeamus, communi largitate Domino- 
+rum Patronorum conftitutam : Quod 
+quidem fe effe&urosDomini prompte pro 
+ miferunt, ex propriis bonis ad minimum 
+A fingulis rufticis fuis; fingulos florenos 
+conferre pollicentes. 
+1X. Decimas cocterad; bona 
+templis dicata, Domini Patroni dcbent 
+D EO, Miniftris & vfibus Ecclefix fide- 
+liter reddere : Si confcientia & fama bona 
+lin Domo Domini frui volunt. 
+
+X. Sancitum eft,vt Domini 
+
+
+lin fuis ditionibus, diebus Dominicis pro- 
+ hibeant Nundinas. annuas & feptimana- 
+les. Item, conuenticulain tabernis, com- 
+| potationes.alearum,chartarum, & fimiles 
+'varioslufus : concentus, muficorü inftru- 
+mentorum vfum,atq; choreas, & c. Przfer 
+tim vero eo temporis momento, quo con: - 
+cio & cultus Divinus in templo peragitur. 
+
+
+PAVLYS 
+
+
+STNOD. LIV: 
+
+
+s. Zgodne ift wfiytkich YOonm/ v vo^... 
+sumie fie być r3ecż tu budowóniu Żościola | 
+Bożego wielce potrzebna / $cbyfmy mieti 
+w polfeze Szłote Generálne / 3 fpolneg | 
+fzoorobliwośći Panów Pdtronow /poz | 
+fiónowionot Do czego Jh frost Panos 
+wie mieć fie 30cboto obiccáli/5 votafnes fErzy 
+nti/ przynamniey 90 Eażoego cbtopéáfeego 
+postetemu 31o3yé fie chcęce = 
+
+9, Dśleśiećiny y wfelkie dobra Bośćioe | | 
+łowi należgce/móię Pónowie pátrongvow/ 
+ŚMMinifirom y Zośćielnym. potrzebam / | 
+wiernie przywrocić á oddawać t efli fimti 
+nienie y rosumienia o fobicoobrego vo voz 
+mu Bożym chcę vżywóć 
+
+10, Ochwat fieeftálá / żeby énovoie ) | 
+na grunćiech & xo Oślerśiwóch fwoich vo 
+Ciicoślele nícoopuficsáli Jórmudtkow y tarz 
+gówżi Item/ fchadzek doEórczem/ ásia 
+dnia né piidnfiwie / tofterftwa/ 4 Barece 
+twá/ á gier rosmáttycb/numssyt/ d śpiewów 
+y drénia/ v tanców/zć, Zwłafczć wiec | | 
+
+pod ten czds/ Eicdy fis Z asánie s Stub | | 
+Bożą w Kosciele obpráe * 
+WIUACa | 
+
+PAv- 
+
+
+4-9 PETRICOZ 
+
+
+PAVLVS Grrovivs, Seperatien- 
+dens Confè froni Helnetice in Difiritfa Crac 
+tienfi, 
+
+ER4SMYVS GETER ERP SUA 
+
+
+ëttendens, Ecclefie CZYM Angujia d > 
+
+
+Psatm. i8. 
+
+* * 2 ife 5 4 
+Domine in ftculum mifétt 
+cors,opera manuum tua 
+rum ne deferas. 
+
+
+& gm3 ap 
+
+
+SYNOD AN 
+
+* na in Maiori Poloniaa, | 
+IOANNES LAVRENTIVS, Su- | 
+perattendens Fratrum, Confefftonis Bobemice — 
+in Polonia». 
+
+
+PsALM: C.XXX.VIII. 
+Dánie ná voicli miłosierny / 
+(praw tat twoich nie Q« 
+pupcay. 
+
+
+f WLODISLAV: 
+WLODISLAVIENSIS 
+
+
+"SYNODYVYŚ. GENE- 
+ka 6: a łzą 
+„A NNO Dni. M.p.Exxxtit. 
+A lunij die XIX. hora Meri- 
+diana, ińuocato S piritu Sanćtoż 
+| fa&um eft Exordium Sy nodi 
+W lodiflauienfis,cui intererant 
+| plurinii Viri Clarif$imi, Ord: 
+| Ó a SIMA. 
+| Senat: & Equeftr:ex Prouincijs 
+| Reg: Polon:ac Legati cx Mag: 
+_ Ducat: Lich. &c. cum Superat- 
+tendentibus; Senioribus ac Miniitris Se: 
+| ptuaginta circiter, Ibique primo tractatá 
+| '& conftituta (antea, que ad bonum or- 
+| dinemSynodi & aCtionum eius pertine- 
+| bat,cum electione Perfonarü,que 
+potifsimasńegotiorum pat- 
+| tes fuftinererit; | 
+ACTA ET CONCLPE SION. ES 
+t..Wżwoprca Die XXe E 
+i. Prima 
+
+
+dm 
+
+
+STNO, D., acu. BYR | 
+WŁODZIS ŁAWS KI 
+Synod Generalny. 
+
+OKV 'Pańfkiego 1585 
+
+| Czeewcń Kśieżycą oniá io + W. 
+potuonie/ 34 wzywóniem Ducha 
+Świetego / zaczał fie Ale Synodu 
+TWtosżiftówftiego : Tá Erorym: byś 
+lo wiele luośi zacnych ftanu Ryceta 
+ftiegó / y 3 Rola Oenatotftiego/ | 
+Bróći nófych 3 Korony Policy / 
+y pofłowie 3 Wielkiego Miefiwó 
+Litewftiego / á tMinifirow ototo 
+Siebmojiesiat.  Cómiże naptsoo te 
+Usecsy Ftote Eu dóbtemu á porsoto 
+hemu d0prawowóniu (pravo Sye | 
+hodowychnaležály / námowione y 
+Poftánowione AP obzóniem perfon 
+tey pracy poxoooowyd. 
+SPRAWY Y NARADZENIA 
+
+
+Gynodowe oniá XX. n 
+% 
+
+
+1. Ya 
+
+
+sj — WŁODISŁAP. 
+
+
+1. Primaaćtio erat de reno- 
+
+
+| 'watione & confirmatione Co NSENSVS 
+Sendomirienfis inter Fratres Confeffionis 
+BoHEMICA; AVGVSTANA, & HEL- 
+verica, ca intentione, vt ifta Sancta Cone. 
+cordia inter dictas Eeclefias femel confti- 
+tuta, & confirmata,deinceps etiam inuio« 
+lata ac integra permaneret : Repreflis ma- 
+turo confilio omnibustechnis, quibus Sa- 
+anas nequiffimus Glorie D E 1 X no- 
+itra Salutis hoftis, difidijque & tumultu: 
+'" m author, iftam vnionem & paccm pul- 
+|. €herrimam internos turbare niteretur. | 
+| .QXA RE ibidem perfonarum & partium 
+quarundam acta, Co NsEN$VI nonpe 
+nitus congruentia, Spiritu manfuetudiniś 
+ac ingenuć funt perpenfa & correcta: 
+Atque ita có firmius aflrictum cft vincu 
+lum pacis, ad conferuationem Sa N 
+'€ T & CONCORDIE, Vbdique rai 
+tam & inuiolabilem , fecundum. C o N 
+SENSVM $SENDOMIRIENSE My 
+Scczterarum Synodorum CowsTIT Vi 
+TIONES, inamore mutuo, tempori 
+bus perpetuis. 
+
+
+X z 
+
+
+| 
+dl. jj 
+
+
+STNOD. LVH, 
+
+
+Y. Ylaprzod propofitia y fpráxwd bys | 
+
+
+1á o odnowieniu á potwierdzeniu Con[anfie 
+SCDOMIRSXISGO tmicdży 2orácto Cono 
+feffyey CzrsKiEv$ HELV vETSKIEY, y Å VGO 
+
+
+SPVRSKIEY 1 átetymsptibem /żebytóśc | 
+
+
+tvista 30004 / ibo fis micosy práersecsonte 
+mi Zbory raz fEutecsnie sftóid á 4 vgruntos 
+wóló / căt też nágaotomuc czafy w całość 
+fivey micodmiennić zócbowana bytá 4 trz 
+twdld, Zdbiegdtee vocsáo/ Zdrowo tódo/ 
+tfeltim ftam, ttoreniby nieplóchewyy 
+fótan/ ihwal Boscy / y nafiegro zbówieź 
+hia niprsviacid/ á roftertu y rożruchow 
+fpraxocá/ to zieonoczanie à pistny pofoy 
+Miedzy nómitwsrugać fis tusi, 
+t4E y náten czas ofeb y firon ntettorych 
+Poffspti/ Confanfirnórupśtece/ fe W owebis 
+ichośći ficzyrze rożbteróne/ á Dinipre a 
+"n pr żywieośtóne, 
+Saczymi fie eftáto tym moitype —Ó 
+Mi svotoffi potoi dofpólnego stvolleD ado 
+owania d Ośierśenie ftdteczuego v nitido 
+Uuffonetro évofetey sgod / wevi Con fenfü. 
+Sseborirftittto/ y Confini or ügich Syz 
+Modot / xv sebopelnty milości / cza ite 
+tiit 
+
+
+| p à 2s pofide 
+
+
+| 
+
+
+| 
+
+
+Ik: za 
+{f A 
+
+
+* ^ R " 5 docs Et M" " 
+|. an Polonia & Lithuania, &c. Diuino fauo- 
+
+
+| re, babemus certa Concordia noftre nor- 
+
+
+: FWLODISE£AF. 
+II. Conclufum, vt Confen- 
+
+
+fus Sendomirienfis, cum Confignatione 
+Pofnanienti & Actis atq; Canonibus Gene- 
+
+
+| ralinm Synodorü noftrarum,huiufq;Wó- 
+
+
+dislauirnis Lingua Latina & V ernacula 
+publizentur: Cum fübícriptione perfona- 
+rum, praefertim. precipuorum Scniorum, 
+HI. Conftitutdn,vt quilibet 
+Minifter fibicomparet habeatq; dictum 
+libellum, Co NsENsv M & Confignatio- 
+nem , &c. complectentem : Atque ita in 
+omnibus fe gerat & concordiam tueatur? 
+
+
+-Aub poena Ecclefiaftica.. 
+
+
+iV. De Harmonia Confef- 
+fionum Euangelicarum (pio ftudio & fo- 
+lerti labore apud Helueticos nuper edita ) 
+in eam fententiam itum eft. Siquidem nos 
+
+
+mam ac vinculum, Confenfum Sendorni: 
+rienfem, &c. quo tanqua vexillo pacis ini 
+vnüDo:nini exercitü coniuncti fobliciter) 
+vtimur: Proinde ifti Harmonie czterisuć 
+Concordiz formulis fubícribere, ac eas in 
+noftras Ecclefiasinferre, fuperuacancum. 
+
+
+elle cenfcmus, v.De' 
+
+
+00$ NO D. LVIME 
+
+2, Poftdnowiono / żeby CONSENS 
+Semoiniefti 3 Confignácie Pozndnila / 4 
+3 Aktami d vhbwaidmi orugtich O'emerdiz 
+nych Synodów náfycb / tatse tutecznego ^ 
+WLODZISLAVYSKIEGO popolftu/ y 
+po Aólmtiebył voyorubovoóny / 6 náidénta 
+wydany + 3 podpiftm ofob/stolafic à Star 
+Bych przednityfiych: 
+
+3, KASy Yrrinifier ma mieć te ©tożte/ 
+Conféns / 9 Confignócio/ 16, R tdt wedel: 
+lu nich povotinen fis voc vofistEim rzeośic/ 
+
+á 5g00y flutccuntc przeftrzegóćt poo Eaśnią 
+Roscelina. i 
+4« © zórmoniey Confefoty Ewangelie 
+Èich (Etore pobożnym (Eárámean á pilne 
+praco w Szwóycdizech niedawno vyode 
+"o td£ fie sdmtnieniesftólot Ponieważ | 
+nan w Polgcze / yw futthwie/ 16, dat Pam 
+og fpefob á zwiozte 39007 née CON- 
+Se Ns Gendomirfti/ zé, Etorego idto chores 
+wie potólm/ przes Pcorefiny mieden obo$ 
+WoyfFó Bożego 3lacsoni/fresaólivote v$quoas 
+Myt Tey tedy drmtóniey / 4 infistm forz 
+Mużąr zgody fispoopifovodé/ v oncdonde ` 
+Ych Żbórow wnośić / r3też niepotrzebne 
+SYE KOŻUCHY, 
+
+
+$9. WŁODISŁAV. 
+V. Decretum ch, ne quifpi- 
+am audeat vllos libros proprio arbitrio, | 
+publicare. Sed illilibri qui Generalem Ec- | 
+ciefig Doctrinam continent; Ceníura | 
+Sv rer ArTENdentium omnium Confef- 
+fionum & Seniorum przcipuorum fubia- | 
+ceant; Quiveró fpecificum aliquidtra- | 
+anr, à Miniftris Senioribus Diftrituum | 
+examinentur,. ; | 
+V E. Quodattinetad Cere- | 
+monias CoEN & DOMINI1: Sententia. 
+jam olim in SENDO MIRIENSI Synodo. 
+agitata , & conclufio. in Generali CR As 
+COvl1£ZNSI atque PETRICOVIENSI 
+Synodo facta ac repetita, in boc ctiam 
+W LODISLAVIEKNSIS Synodi Confęf. 
+fu approbata eft: nempe, ne in vfu fit 
+feffio ad Menfam Do M Nr, in vllshu- 
+ius noftri CoNsENsvs Ecclefijs Po- 
+LONIA & LITHvANIE, XC. Nam 
+hsc ceremonia (licet cum czteris libera ) 
+Ecclefijs Chriftianis & Coetibus Ruangeli- 
+cisnon eft vfitata: Tantumque infideli», 
+bus Arrianis, cum Domino pariSolio felé 
+coliocanübus, propria a 
+Ga 
+
+
+a” à mA. Liero. 
+
+
+STNOD.. LIX | 
+g, Gráig fie Con(titucia / Zeby żaba | 
+
+
+nych riog niet nie śmiał wyodwóć frosin 
+sośnie, Zie te piegt/ Etore w fobie póź 
+
+
+Ipolito nóułe Bośćiołć Bożego zóntykóto/ - 
+
+
+ro:fędfowi Gupordtiwdwtów wpytkich 
+| Confefjst / y Stórgych przednicyB ych pode 
+Aegáé máig. A Etoreby wfobieco nie gtoz 
+Xonego miśty/60 Wimiftrow Stżrfych Die 
+fiviEtowych/ miech zy rewibowane bive. 
+
+6. $ ffrony Ceremoniy przy vżywóniiw 
+Wieczerzcy Pónfliey / bacon namovoé ná 
+
+
+Gynodśie SebomicfPun sacres /4 Concluse | 
+
+
+[ia ná Generálnym Synobśle Zrótowftim 
+y Piontowftin oczyntona/ 8 povtorsonat 
+
+
+w tymi też Moośiftówfniero Ciynobur dto. 
+
+
+Móozeniu / pohwalona ift i Beby śiedżeż 
+nie v Stoly Bożego niebyto wżywóne / w 
+Saonycb Sborsecb. tego Confenfu náficgo / 
+Polfficb y Zitewofich / é, Abowiene te 
+
+
+Ceremonia ( ócztolwic: 3 brietiensi wolna) — 
+
+
+"Aoóciolom Chrześćidnfkim y Sborom Ea 
+wdngelickim / mieicfł jvogcaóqna s. 20 tylko 
+Arryanon niewiernym / nd iedrynt ftolcu 
+3 Pánem IzzvsgM fis rowno fadsóiga 
+Sym pr3y3vooita, i 
+
+
+$4. — ew 
+
+
+i PŁODISŁAP: 
+
+-| Cùm itaq; Bio potifsimüm 
+. occa(ione & malo aufpicioillorum, qui 
+. miferrime ex nobis exciderünt, & D o- 
+MINY M quinosredemitabnegarunt, in 
+confuetudinem irrepfíf aliquot noftris: 
+Ecclefiis, rogamus & hortamur omnes 
+iftos Coetus & Fratres noftros in D-o» 
+| MINO, vtSeílionem commutent insere- 
+. .monias nobis ia Ecclefijs Euangelicis pec 
+Europam confuetas , fcilicet vt admini- 
+ ftretur COENA DOMINI ftantibus, 
+vel genua flectentibus (cum proteftatio- 
+. ne contra Artolatriam Papiítis confue- 
+tam) Quem vtrumque ritum, prout in 
+' quibusEcclefiis ha&enus vfitatus cft.no- 
+" bisliberos, fine fcandalo & vituperatione, 
+` inuicem relinquimus & approbamus. 
+y VII. Cum multiplicata, 
+| bs grauia fcandala & enormia vitia, ebri- 
+| etas, commeffatio. prodigalitas, ludi alea- 
+| rum & chartarum , auaritia, vfura, op- 
+| preffio fubditorum,erga proximosiniqui- 
+|| ras non reddens cuilibet quod fuum eft, 
+| circumuentiones, debitorum non folu- 
+
+
+ etones, crudelitas, faftus, relye 
+: 985 
+
+
+nya 
+7« Boyi fie rogmnošyiy wielt store 
+Benia á fprofire s1o6ći/ piánftwo /bicétas 
+dy / midrnotrdcuwo / Eófterfewo / társ 
+tirftwo / tdtomftwe/ lichwy / vétémenia 
+podtánych / przećwóto blisnym nicfpráe 
+wiedliwość/ v nic oboaroánie Eadem co 
+Fomu należy / ofiukywanie / ofugow niez 
+płdcenie / otrucieńfEwo/ pychó / ftroierość 
+
+LN | poine 
+
+
+t 
+
+
+ów 074 *EODISEAF. 
+
+
+à fus, chorek, fcortatio, maledictiones, 
+iurgia, inimicitiz , proximorum offenfio- 
+ncs ac homicidia: pigrities, otium & la- 
+borum ac negotiorum propriz vocatio- 
+nis fuga: cultus& Verbi Divin: in Cœ- 
+tibus pijs leuiffimis de caufis fcandalofa 
+iatermilfio, Sacre SvN A x 1s neglectio, 
+| admonitionum & Difcipline contem- 
+|» ptus: communionis idololatriz & blaf- 
+pliemie, refpectu fui fius liberorum fuo- 
+|) rum, &c. non euitatio : quorundam cti» 
+|| am ab Ariolis fcifcitatio, & incantatri- 
+| | cum ac eiufmodiillufionum variarumque 
+| Superftitionum vfus: & his fimiles abo- 
+
+
+minationes ac peccata Verbo DE1 con- 
+raria, & plurimum mali fecum vchentia. 
+-[ Proinde conclufum eft fecundüm Diui- 
+main ScRiPTVR18 SACRIS decreta, 
+& piarum Synodorum noftrorum Con- 
+AsTIT v TIONES, Difciplina Rcclefiaftica 
+| debitis gradibus, omnino & fcrió contra 
+* cales ( fi qui in noftris Ccetibus reperiren- 
+' &ürycuiufcung fint ftatus & conditionis) 
+| ^o wüs 
+
+
+$T NO D. "LR V 
+puftre á sbętme / tafice / roffeteczeńftwa / || 
+Blorzeczenia á ldidnia / poficarti / meprsyes 
+idini / bliżnich obraśdnia ymiorberftwa/ | 
+knifbwo / márte czófu wawiemńe/ prae 
+wewónie wiafnyd opuczóme t fiuśbę | 
+y (lowá 25ojujo y fpolnośći é zgromida 
+dzania wiernych / 34 ok mármni przye 
+gsyntdmi / 3gorzfiiwe sómeobywane / y || 
+o? ftoi 25oiuto fis fámopáóne voytacids || 
+nie / 6 nápominántan y Éasnto tośćielne 
+leftomyślne gárosenit t (polnośći bala 
+wochwdiftwó a bluśniwftw / sftrony 
+śiebie dbo y ostatek fiwych/ 16. fio mie Wye/ | 
+firzegónie t drugich bo górow/ $egnéás| | 
+nia dwrożenia / fis voavodnie / á rosmái 
+tych zabobóróow mórnydh à obluonych vżye 
+wónie t y tnfe tym podobne brzyblk0o2 
+śći/d tjrsedby Rowu Wojen przecione/ 
+wiele siego 36 foba ćlagnace.  Przetoś | 
+sdmnióno to według Dełretów fowt | 
+5ofeto dawnych nafych Synovowyd. 
+fpolnych Conftitucyi/ żeby difcyplmó oz 
+niecznie ftopmióhti fiwymi ticoży nái: 
+fiutegznie ndo tátowymi ( iefliby fie Etoz 
+trsy w Bborwedh néfiqdo tócy / iatiegotole 
+wiet (Lon y conbicey nóżydówók ) byls.| 
+
+d D. wytoe 
+
+
+— 
+
+
+" 
+" 
+
+
+62. ' WŁODISŁ AV. 
+|| vti: cum excommunicatione pertinaoi- 
+
+
+um, abvfu CozN x DOMINI, & ex 
+Coetu fidelium eiećtione. 
+
+
+V III. Synodum Generalem | 
+
+
+nemo indicere debet priuato arbitrio,tan- | 
+tum ex communi fententia omnium Su- 
+
+| perattendentium & Primariorum Domi- 
+
+| norum Patronorum. Particulares vero 
+
+|, liberefunt cuilibet Senioriin fua Dicecefi: 
+
+| conícijseciam Senioribus fecularibus, 
+
+| IX. Omniumquidem Mini- 
+
+| ftrorumea curaeffe debet , vt finguli eti- 
+
+| ampofteritacjs vera Religioni profpicien- 
+
+| tes, exemplo Prophetarum, DOMINI 
+
+| ipfius & Apoftolorum, habeant fecum 
+
+. commorantes bonz indolis Adolefcentes» 
+
+, quosinvfum Eccrssiz quantum pof- 
+
+funt pane fuoalant, ac Doctrina & Exem- 
+
+- plis a primis vnguiculis ad Pictatem & ad 
+p Labores Officij, informent. Maxime 
+
+| vero id fieri neceffe eft à Senioribus Mi- 
+
+| niftrorum, quo etiam ij liberius do- 
+
+mó, dfua EccrxsrA adcazteras, pro 
+
+
+^ 
+
+
+| 
+
+
+| 
+| 
+
+
+STNOD: "Lx 
+YosFonytodia + wylazdiac vpótne eb ftos 
+ln Boz EGo 4 3táboru volendo ic wyz 
+t38cótocs 
+
+9. Synodu Generólnetgo mit mema 
+aog wiafnęm á ofobnyns fiooim 30dz 
+niem / tylko sá fpolecznytm zezwolenia | 
+wfyttich Superóttertentow / Panów | 
+Pótronow celniegfych, Mle pórtitulórne | 
+wolne fe Éásoernu Seniorowi wiego Diz | 
+firykcie + 36 wińdomośćie też Stirpych | 
+fanu ewietfhiego. | 
+
+9. YOBsfttibéi trfiniftrovo to ma 
+być ftáránie / aby Eásby też o prawośia 
+Wym nabożenftwie potomtom obmyéláz 
+te czyniąc /przytlddoeni Prorotow/ (ámee | 
+go Pana $%poftofowiego / misl przy | 
+fobie mieptólęce (pofobrte dO nóuti mios 
+dśtesiapti / 6 onc chlebem fivoin weding | 
+przetmożcnia tu pofluoze Bośćielney $2. | 
+wit / à tál ćwiczeniem táo też przyklaż, | 
+Vern 3 młodośći w pobożność y wW prace | 
+Wizwóma vopráwowal fc nabóre 
+3it powinni á mugato Gynić etárgs iiz | 
+hiftrowie / żeby teg wolnicy 300iu 00 | 
+fivoicb Sborow vo drugich / tu wytowye | 
+Yoániu powumośći wzwónia wego / 02 | 
+
+iczośńć | 
+
+
+6» MELODISLAF. 
+
+" ficifci poffint. Sancitam itaqueeft, vt iti 
+familia cuiuflibet Senioris, vnus aut 
+- duo, &c. iuuenes alantur, fubfidio feu 
+colle&a (vt vocant ) Dominorum Patro» 
+tiorum fui Diftrictus: Prz(erdim vero , fi 
+quis Senior Minifter fit fortunztenuioris 
+X. Vt vero pofsit facilius & 
+foeliciis conferuari ac augeri Seminarium 
+Ecclefiz D x1, Scholis prouidendo, ido- 
+ncosiuuenes educando,ipfisquead literas 
+colendas fumptus largiendo : obtulerunt 
+jampridem ea in re promptam fuam vos 
+luntatem Domini Patroni: Ac fuperio« 
+ribus temporibus in quibufdam Synodis 
+vltro ab ipfis conclufum eft: vt quilibet 
+Dominus, ab vnoquoq; (io ruricola feu 
+ruftico agrum babente,det vna vice forea 
+nos fingulos: Vt ex ca fumma collecta itt 
+vfum difcentium, quotannis iuftis modis 
+prouentusfuppeterer. Quars ferio rogat 
+écobteftatur Synedus, omaes Dominos 
+. Patronosin Regno Polonie & Magno Du» 
+catu Lithuania, &c. vccandem Collectas, 
+ad ele&ionem, & fubfidium Scholarum 
+
+ memorato(q; vfus,conferre dignentur. 
+piro dne Axquum 
+
+
+| 
+
+
+xo 
+
+
+; SYNOD: LXIT. 
+fesosdé mogli. A edl eftdfo [fa poftinoz 
+wienie / żeby przy Eóżdyni Genlorse icben 
+8bo dwóy/ 26, miobśiency byli chowónś / 
+hablaban á portioco Panew Dótronow Eíz 
+30ego 3oiffeibtu t A zwiafizó vole gośle teft 
+Senior pr3yvboifyme ——— à 
+10. 4 iżby (nábnies y lepte mosty 
+być zóchowdne y rostrzewione Idtęrośli 
+Rug Bościotowi Bożemu potrzebnyh/ | 
+Btóty opńtruiac / miodżieńce godne voya | 
+chowuiąc / 9 na nóute tm náblábdioct 
+Juś nie dopiero w tym dei five Pczodrze 
+ofiarowali Pónowie Pótronowie — 2f 
+przefiłych czafów nå niełtorych Gynoz 
+dźiech dobrowolnie to fimi podali d pos 
+ftónowili / ścby Eóżby Pan / ile mad trsse 
+ma Emici ośiśoiych/ dalras tyle stotycb. 
+Jśby s tey fümmy zgromóbżoney / ná poz 
+trzebę wczocych fie flufnym obyesátcim 
+tażoego rotu ebd pożytek, Przetoż pile 
+nień 3 oświódczeniem fie/ prosi Synod | 
+tuteczity / wpytkich Pónow pPótwrónów | 
+Yo Roronie Palffy / 9 w Deltim Lisz | 
+fiwie Litewftime/16, Żeby iż wiec Kolleeg | 
+Eu furootwónie y -poopomagóniu eot å | 
+ne potrzeby maidnowóne / złożyć raczyli, | 
+Albowiena | 
+
+
+Ge: i 
+
+
+64 PŁODISŁAV. 
+
+
+JEquum enim & dignum eft, vt qui esi 
+manu DE! omnia ad difpenfandum fi 
+bi commiffa habent, ad promouendam 
+Gloriam ipfius non fintignaui, przpofte= 
+sa ac fordida parfimonia ne peccenc» 
+D £v may eE adiram & vindictam nor 
+prouocent: Et qui ciues Ecclefie przci« 
+| puifunt, acin cafru&u Minicterij C H R f 
+| STI vtuntur, fint Ecclefie ( quod fibi 
+Devs olim per Ptopheram de ipfis pro- 
+| mifit) nutritores : atque cum reliquis 
+|| etiam zenuioris fortis hominibus, in read 
+|| omnes fpećtante, per fe, ac aduerfusim= 
+| petum fcandalorum admodüm nece(la- 
+| - paronusferant. _ Alids in hoc tié- 
+
+
+otio negligentes, duri, ac inuerecundi s 
+| luftifimé caftigari deberent difciplina 
+Ecclefiaftica, quolibet Miniftro cam fis 
+ne adulatione erga fuas ouiculas fideliter 
+exercente. | 
+XI. Sicubi fic Minifter,eme- 
+- ritus miles, Annis aut Ægritudine confe- 
+tus, ac ad fuftinendos Minifterij labo- 
+
+
+| res impar, conftitutum eft, vt ratione 
+| talium 
+
+
+STWO D: LXIV, | 
+Albowiem to flufna y fprawiedliwa ieft/ 
+Żeby &.co żretu Bożych wpytEo fobie Fu | 
+Bafowóniu pebáne maie / 6o ponmošez — 
+nia igo chwały nie byli gnuśnemi/ 6 niez | 
+fiufnym 6 fprofnym fiepftwam żcby nie — 
+grzeyli / En gniewu y pomácie Pána niez 
+wyzywali, 24 Etorzy fa przednieyfemi Hoz 
+ścięta Bożego gtontami / y wnim owocu 
+pofelfiwó Cua vsrTvsovvEGO viytod2 
+te/goośifie ( cofobit Boo o nich sbavoná 
+przez proroEá obiecał ) żeby byli ZAoóéiotà 
+lego wychowywodmi: X ovofiani s orugiez 
+mi vbożftmi luośmi w rztcy wpytEeminaz | 
+
+octy / 6 9 przez fie yprzećiwnawdinoś | 
+Clam 3gorpeń wielce potraebney / ieonáfie 
+brani żchynieśli, 250 wiec wteyfprdz | 
+tie niedbśli / śćiśli / dnietwftydliwi/ miez p 
+liby fprówiedlierie a ofnie być Earánt vie 
+kiplino Bośćielnę / oo Déftersoto fiwych / 
+hiepochiebnie nie à wiernie owWicczEi fobie 
+3Mecone rzęd3ocych» | 
+
+
+, 1i, Gośieby byt flfinifter vftaty w lez 
+tech / áboola choroby sefíy / á do prac w 
+Kosciele iu BP poftánowtono/ 
+
+Er 
+
+
+'6, ©  WŁODISŁAY. 
+- talium Miniftrorum fiant Collecte quot- 
+
+
+annisin $ynodisparticularibus, acin mae 
+nus corum fideliter reddantur. 
+
+XII. Ordinatio Miniftrorum & 
+miífio in certa loca, ad operandum in vi- 
+nca Dom NI Commifla eft Supcratten- 
+
+
+dentibus, & Collegis corum Miniftris Sc- 
+nioribus. 
+
+
+Quod veró ad vitum & cztera Miniftris 
+necelfaria pertinet , id Domini Patroni 
+
+
+_przftare, Seniorefque Spirituales & Secu- 
+lares pariter curare debent, 
+
+
+His 1TA PIa CONSVLTAe 
+tione conftitutis, & vigore Generalis Sy- 
+nodi Decretis; confirmata Sancta Con- 
+cordia & pace, ac mutuo amore aucto; 
+
+
+Principi Paftorum Domino IEsv cum 
+
+
+PATRE & SPIRITV SANCTO fuü* 
+per omnia Benedicto D £ o, læti gratias 
+cgimus, Et Seniores ad ida Synodo 
+deputati, nomine totius Syno- 
+di manibus proprijs fub. 
+Ícripfimus. 
+
+
+Confr 
+
+
+'STNO D. LXV, 
+Aby Ola tych frYiniftrovo Polletty były snas 
+Báne ná Synódżuch ras w rot w każdym | 
+
+3D'y(EriÉéte/ y oofyláne były to rot icb/pzzeż 
+pewnego pofa. , ; | 
+
+12, flfinitrovwe orolnówanie / & nå 
+
+Weyfca pewne tu vfiugówdniu Sboront 
+
+pónftińs pofytóne / Guperáttenoentom A 
+Pómoditom ich Seniorom Liiniftromicfi 
+3lecone, 1 | 
+A otolo wyżywienia 4 potrsebitqo paz | 
+tenía Himftrow/ Jh Misé pénovoit j 
+Pówonowie fis fidróć/ à Seniorówie tue] | 
+Downi y évoxetfcy tego fpolnie doseret 
+być powimis —— PARA Wi: A 
+Cetscésy tat nátóosiBy/ ámos. | 
+ca Synodu Gtnerdlnego sámtnovofis/ 3 v* 
+twierdzeniem świetty zgody à pelo v $ 
+bomnożeniem mioscí 3obopolney / Wlożcz 
+ćis Dáftersovo Pant Igz vsose 13 v2 
+tem s 3 Duchem évoletytm / nadt tyt 
+lodoflavoionemu25ogu / cbwete[iiy odz 
+
+dali, A Cxamoróvoi/ Etorynt to Synod 
+
+slecit7 retoma volafnamt / imieniem 
+wfytkiego Synobdii [ii podr 
+à pifáli, a 
+
+Jè Vrvvik- 
+
+
+66. WŁODISŁAP. 
+... Confirma hoc D E v s, quod 
+. operatus sin nobis. A ME N. 
+
+
+e. 
+VASE 
+
+IOANNES LAVRENTIVS, Se- 
+nior 6: Superattendem Ecclefie Confe/ffonie 
+«Fratrum Bohemorum inPolonia, fuo ©: Fra- 
+| trum nomine [ubferipfit. 
+| PAvLVS GILOVIVS, Superalten- 
+| denm; Eccleffarum Confe/fiont Heluetice re- 
+| formatarum, in Difiriċtku Craconienfi, e$c. fuo 
+€ Fratrumfuorum nomine fubfcripftt, 
+
+ERASMVS GLICZN ERYS, Super- 
+attendens Ecclefie Der Confefionk Augu- 
+| flana in Maiori Polonia, fuo © Fratrum fuo- 
+|orum nomine fub[cripfrt. — dł 
+
+
+PsA LM. 47. Ch 07. 
+
+
+Exultatio vniuerfe Terrz Mons 
+| Sion, latera Aquilonis, ciuitas. R £c 1$ 
+MAGNI. 
+lEHovaAH Exercituum , difperde Gen- 
+tes ( & mentes) qua bella volunt, 
+
+
+STNOD. * LXVI 
+
+
+3twietos$e to o 2503e cos (am | 
+w nae fprámicracsyl. AMIE M. 
+
+
+ZY 6 
+
+|; BaRrwoLomeEvs CROSSIY S, | 
+Minifler verbi D E1, © earum Eccleffa- | 
+rum ibidem Senior fab[cripfet. | 
+louaNNss Rokira Litomifli- | 
+enfis, Seniorin Diflricku Cali/fienfi, c Paftor 
+Ecclefie Cofmingenfis [ubferibo. | 
+SiMEON TKEOPHKILPS Turno. | 
+
+uius, Senior Fratrum in Diffriclu Siradienff, | 
+Pa(lor Ecclefia orthodoxe Luthomir[ci s Nos | 
+tarius Synodi, M, P. fubfcribo. | 
+lacoBrvs Laszkowski, Num | 
+
+cius Dominorum Patronorum Ecclefie Fra. | 
+irum ex Maiori Polonia, M. P. | 
+
+
+PsALM: XLVII.YLXVIL | 
+— 'wefelenie vofistftiey Ziemie Gora Sye 
+onfa / w fironach pułnocnych / miśfto 
+Brola Wielkiego, 
+DWIE Jaftepow / strom á wytráé | 
+isvg09 (ydy tych ) co chca voogny« 
+
+
+YS 
+
+
+STANISLAVS Comes à, 
+'GO RKA, Palatinus Pofna- 
+[. nienfis, manu propria 
+
+
+fubícribo. 
+
+
+ACTA ET CONCLYSE | 
+| 
+
+
+ONES | 
+i 
+
+
+SYNODI 
+GENERALIS 
+TORV NIE NSIS. 
+
+
+Spráwy y vchwaly | 
+SYNODV GENE. 
+
+RALNEGO T O- | 
+RVNSKIEGO. : 
+
+
+Anno Dom. 1595, Menfe Auguft. 
+
+
+MICHEZ 4 Y. 5. 
+
+Omnes populi ambulant, qui[q; in nomine | 
+D ar fui : nor autem ambulabimia in nomine | 
+Iznor. Da noflri in (eculmm Ć in a | 
+€r numos | 
+a. | 
+
+
+A | 
+
+
+TORVNIE NSIS 
+
+
+SYNODI GENER A. 
+
+
+| (LIS ACTA ET CONCL V» 
+| SIQN 5 $ 
+
+
+| NNO DOMINI, 
+|ZAM D. X C Ve die 
+OX XI. Augufti, in nomine 
+Do M1N! celebrata eft Generalis Syno- 
+|, dus EvANGELICOR V M, Torunij, ad 
+| quam maxima frequentia ex omnibus 
+ampliimi P.o Loy 1 Regni Provin- 
+| cis conuenére , cuiufuis ordinis, fta- 
+| tus, & dignitatis Viri CHRISTIANI, 
+| Senatores Regni, Officiarij , Equites , 
+| Ciués, SvPERATtęndentes; Seniores; 
+| & Miniftri Ecclefiarum CHR1ST1 
+| Praeterea multa infignes legationes hinc 
+| inde ad eandem Sv Nopv M mifíz, 
+| cum literis & commendatione Frater- 
+| niamoris, necnon promptitudinis ani- 
+SE S | mi 
+
+
+ZE 
+TORVNSKIEGO 
+
+
+SYNODY GENE. 
+ralnego Sprawy y . 
+Vchwaly. 
+
+
+» 7 Y / 
+
+Oku Pańskiego 1595 
+
+| Void 21, Coierpniá/ w Jmie 
+Dóńftie / 3ácsol (ie Generálny Sy 
+noo EVVANGELICKI W Coruniu/ nå 
+Etory fie 3c whytEich fieroticyo Broleffwa 
+Pelffigo Proumciy aiácbálo xoficiátieme 
+wezwania ftam y godności / lubsi Cbrses 
+śćniifkich bírso wiele / ido Senatorowie 
+JAoronnt / Ursednicy / Stan Rycerfti/ 
+Miiefezónie/ Supurdttenocntowie | Stóra 
+fy / y Miniftrowie / Sborow C HRY- 
+
+
+srvsa Pónń. Tiáoto videsaengcb Lez 
+fitis ztąd S 30106D mi tenże Synod poftáz 
+
+
+tęch byto/3 lifts 93 zdleceniem powinnośćiy 
+iüeéádoica Heystótżez ofigrowaniem va 
+Ji prae^ 
+
+
+f 
+
+
+| 
+
+
+ TORPNIEN. 
+mi in recipiendis, & amplectendis ijs 0- 
+mnibus, quz in hac Generali SYNODO 
+. ex Verbo Dg1,” iuxta priorum Syno- 
+dorum Decreta concordibus fuffragijs 
+| fancita cífent. Quarum hz przcipum 
+fuere. 
+
+| Prima ex Magno Ducatu LIT V A- 
+| NIE d Synodo Wilnenfi, cum fubícri- 
+| ptione multorum Magnatum folenniter 
+adornata , & Legatis virislećtiffimis, tam 
+Mini firis, quàm Sęcularibus commiifla. 
+
+
+/ ALtera ab illuftriffimo Domino Con- 
+ BTANTINO Dyce ab OsTROoG Pala- 
+tino Kijouienfi, Græcæ Religioni addi- 
+| ćto, officia amicitie Ecclefiis E VANG E- 
+| X1C1S offerente, & cum ijs nomine fuo 
+' ac fuorum coniunctionem in vera Reli- 
+
+ione expetente , fatis honorifice mifla » 
+& per Legatum prefentem Dominum CA- 
+| $PARVM LVSzKOV1VM expedita. 
+
+
+| Tertia à nobilitate Ruffixz , Voliniz, alia« 
+; gumquec Prouinciarum qua MrApdD rc- 
+go; 
+
+
+$TNO D. 
+
+
+prsesmyim Fu przyłećm tego wpytkieo cóż 
+bend cym Generálnym Gynodśie 5 Glow 
+BOicgo / podług Detretow pierwfiych 
+Gycobow 36 zgodnym zezwolenie poe | 
+fidnowiono byt. 3 Etorych to legacig | 
+tę były naprzednicyfi e I 
+
+
+Piwwfa 3 Wielkiego Elefiwó Liz 
+twflicgo 00 Sv No p v Milenfkiego $ 
+podpifami wielu zacnych lubst. potwwaśnie 
+vessniona/ y Pofiom Iuosiom celnyim/ táb 
+
+uchownego. iśto y Swietego Stanu/ 
+Mecona. — Druga ob Jófnie Dielmożneź 
+to pónś Ronftóntego Xiośtćiń OSTROG: 
+SKIEGO Moiewody KIIOVVSKIEGO 
+Greckiego nabożenfewa wyżnawce/: wEtoz 
+tey checi five przytaćiefkie K oscroL o M 
+EvvANGELICKI Mófiarówał/ y 3nimi/ 
+fivoitti yfiwych imieniem siconocsenia W Pra 
+wdźiwey wierze fobieżyczył. Tá Zegótia, 
+vczćrwie byl peflána/s praes pofta ebeence 
+gopónóKófpró Lvsz x o vv sKiroo904 
+Prdwiona, Trzecia bylá 90 Gslácbty Rus 
+Riey/yoośynftcy/y inych śian/ttore Brocha, 
+Kdigtą 
+
+
+TORYNIEŃ. 
+
+
+ligionem & ritus ample&untur. Quar! 
+taab EVANGELIC1s Palatinatus Rvs? 
+$15, eX SY NOD particulari P R 04 
+CHNICENSI milla. Quinta d Palatina] 
+tu SENDOM(R14 ex Synodo item Di 
+- ftrićtuali fuanifcenfiinflituta. — Simul e 
+tiam ex Diftri&u Chencinenfi Legati; 
+cum Politici, ttim Ecclefiaftici, Viri prz: 
+ftantes aduenere. Sexta ex Diftrictu 
+Z ATORIENSI X OsvvIECIMENS]I 
+a Superattendente loci, & przcipuis Pa- 
+tronis mifa. Septimaab Illuftri& Ma: 
+gnifico Domino STANISLAO Go* 
+STOMSKI de Lezehice Palatino Rauen” 
+fi, Capicanco Radomienli, Octaua ab 
+Illuftri & Magnifico Domino C H R I- 
+STOPHORO ZENOVICIO, Palatino 
+Breftenfi in LiTHVANIA. Nonaab 
+
+
+.'Mlüflri & Magnifico Domino N 1c o- 
+
+
+LAO MONVID, Palatino Polocenfi. 
+Decima ab Illuftri & Magnifico Domi- 
+no ALEXANDRO PRVNSKL, Caftel- 
+| lano TROCENSI. Vndecima 4 
+| Magnifico Do MINO NICOLAO 
+EORR pr i : oni 
+
+
+$TNOD 
+
+
+M 
+Religia $ obrzedy 3óchoronio, Czwarta | 
+
+
+0% £wangelitow Moiewodztwa Rufticz 
+go/ 3 GOynoou pPdrutulórnego proe 
+cbnickiego pofłana, Pieta oo Woz 
+iewodztwa Smdomirftiecgo / 3 Synos 
+du tdkże fifiriktowego w Jwdnie 
+tách / vaynionat goie też zóraż 3 Diz 
+frites Chenćinffiego Pofiowie / tág 
+
+
+Swietfcy idto y Duchownt/ luośie 5ae- + 
+chi przyidchńli. Softa 3 Batorz, | 
+ftiego/ y Wświećimffiego Powidtu / 00 
+Syuperóttendenta mieyfcó / 9 ob przedz . 
+niegBych pátronow poflána, Sioż | 
+
+
+bma ob ^jfnie YOiimosnego Panń 
+Oxániflává | Geftomffigo 3. f escnic 
+
+
+oiewody Wówiłiego / Stdrofty Ndz — 
+
+
+dormfFiegó+ : Ofina oo Jófnie Wiels . 
+Mośnego Pani. Zeowicń /. YDoiewóz 
+Oy Brzejkiego  Mitewftieqo: Dåiez 
+
+
+więtę 00 ^Cjdfuie YoOidmosnego Póz | 
+ná Aikoldiś Monwioń / Mooiewoby | 
+Połockiego, Dóźieśiętę 00 ^jáfnie | 
+Yoiclmosneto páná. 2fferántrá pruni 
+fiego / Z&dftellaná Trockiego, | Jez || 
+dumiafte eo Jego Mośći Páná Lizi 
+
+
+Eoiia 
+
+
+ii 
+
+
+a= 
+
+
+zai RÓ A. 
+
+
+TORFNIEN. 
+Comite ab OsrnoRoo ex R vssp A 
+Aderant & cx Ciuitatibus BOoRvssI%m 
+Viri fpectabiles , & aliorum przftan: 
+, tium Virorum, quos fama iftius 5 v2 
+| NODI! accenderat, numerus - ingens, 
+= Duravit hec SvNopvs dics fex » 
+nimirum à X XL AvGvsriI vfe 
+que ad XX VII. eiufdem Menfis. 
+|. Vbi primum inuocato SriR1TVs Sare 
+|. &iauxilio quotidić manc in templo D» 
+|o VIRG1NIS, precespublicz cum iciunio 
+| atque Conciones & Exhortationes ad a* 
+morem. CunisTi, & fanctam concors. 
+| diam ac pietatem, a primarijs Miniftris 
+| funt babita. 
+
+
+Ac prima quidem die, ideft, X X Í 
+Augufti, cum nondum. omnes, prze 
+fertim quibus iter longum erat confie 
+ciendum, in Ciuitatem adueni(fent, co» 
+actis Dominis PATRONIS & MINI 
+| srRIS in templum; a&um fuit de deli- 
+| gendis huius frequentillimz — 8 Y NO» 
+| pı Prafidibus, qui ćam ita modera- 
+| rentur, vt omnia grauiter, ordine; 
+| honefte, & fine vila confufione fiè- 
+b rent 2 
+
+
+$TNO D. 
+
+
+totdiż Zróbie 3 Oftrorogá / s Rusi poe 
+fláóna, Byly też y 3 Miia prufficb 
+ofóby zacne / y infycb luośi godnych / 
+Etore flawd Synodu tego pobuoślić / 
+wielea licsbá, . Trwal tem Synodoni — 
+feác / to ift / 00 21, Gierpnit/ á BO 
+27, ontó tegoż flYióiocá t Gożle napiera 
+wey po wzywdniu ná pomoc Duchó swa 
+lstegoná £dżoy poranek / w Rośćiele Dóna 
+
+ny tTiórycy / pofpolite fYToolitvoy 3 pofterm 
+yRażónia á nápominánta tu miość Chry 
+ftu(á ánd / y tu ówietey zgodśle d poboże 
+nośćt/ 00 przednicyfych Łiniftrow oo» 
+prówowane byly» 
+
+
+Y piertofego Onid/ ftory był 2Ta 
+Sierpnić / gos fis byli iefcze nie vopyfey / 
+áswlafcd &/ ttorzy odio midi droga 
+vo ITfióftá siácbáli / Panowie patronos 
+wie 3 fieofiy fis pofpolu 3 imftrómi 
+do Kościgtd / nímowy czynili o obras: | 
+nu nd ten (uon Synon Prafioeta 
+tów / ftórzyby go wt rżeośili / żeby fio 
+YoByftto poważnie / porsecnic/ vais 
+wie/ y bes wfelókiey confuficy ooprámos 
+
+wal 
+
+
+i e TORZNIEYN. 
+| rent: ac communi omnium füffragió 
+Directores Synodi nominati funt, ex-Poli^ 
+ticis, Magnificus. Dominus S'vv1EN- 
+TOSLAVS ORZELSKI ab Orle, Capi- 
+taneus Radzieiouienfis , 6 Magnificus 
+Dominus ANDREAS RZECZYCKI; 
+Succamerarius Lublinenfis, Ex Eccle: 
+|  fiafticisautem regimen & ordinis cura in- 
+| cumbebatsuperattendentibus primarijs; 
+. Domino ERASMO GLICZNERO, Do- 
+mino SIMEONI Th. TVRNOVIO: 
+Domino FRANCISCO IEZIERSCIO: 
+Ibidem etiam cle&us eft in Notarium Sy- 
+nodi publicum DANIEL MIXOLA. 
+Evvsk1, Orthodoxz Radzieionien(iś 
+
+Bocleńż Paftor, cui ex Politicis adiun- 
+- &useít, Dominus Cua 1STOPHORVS 
+PAvvrovvski: horum munus érat 
+literas aperire ,. legere, refpondere, a-' 
+&a Sv No DI ordine excipere, ac in 
+.omnibus Dominis Directoribus prefto 
+elle. 
+
+.Sequentedie XXII, Augufti dcon- 
+cione & precibus, excepta funt & auditz 
+lega- 
+
+
+SAN QB 
+osito t $ 36 (polnym vofivftticb. 3estoolea 
+niers / 3Düctorovoie Gyioon midnowáz 
+ni fa/ $ Swittckich Jego Mość pan 
+SvvięrosLAavv ORZELSKI $ Ors | 
+& Gtéroftá Rabzielovyski, ý Je | 
+go fifesé pań ANDRZIEY RZECZY- 
+cxi Podkomorzy Xubelfti/ d 3 Diichóż 
+ionycb / fpráxoá y pitós o porządku nalez 
+$atá Superattnotntom przednieyBym/ | 
+Asid ERASMEMV GLICZNERO: | 
+Wvi, Hsi SIM EONOVVI TH, | 
+TvRNOVVSKIEM V; Sidi FRA N= 
+CiszkóvviIEziERskiEMV: Cite 
+$c też obrány teft 56 Pifur3ć Gynódowtyć 
+pofpolitegó/ DANIEL MIKOLATOVYsKI; 
+prówowieriiego Kosciol RaOŚIIÓW tta 
+tto Dájlers/ Etoreniu 3 Swrtckich przy az 
+hy byf/ Pan Bryftof Pówiów[h r £305 
+powinność bylá/ lifts otwarżić/ Gytać/ ná. 
+liit obpétoito$ oda / dźiele Synovi póz 
+tsooficin (pifotodć/ y vciofisttim párom 
+irétoróm nó pótiócy być. 
+
+(| Diugiegó bna tó iff 22. Skrz | 
+bnió / po ZAàsémm y MOBliewóh, | 
+Piziymiówant byly $  fluchane egócye 
+
+pis 3 rosnycb 
+
+
+TORZNIEN. 
+
+
+legationes ex varijs Regni Prouincijs ¿ 
+vbi etiam Legatus Sacrz Regiz Maiefta- 
+tis, Magnificus Dominus ST AN1S LA- 
+vs Bvxovvsx1 Caftellanus Lencici- 
+enfis, & vnà cum eo alij auditi fuere. 
+Poftea Propofitio Synodi bipartita, cla- 
+ré in templo à Magnifico Domino Dire- 
+&ore propofita fuit: agendum nimi- 
+rum Dobis, Diuino fauente Numine; 
+| de duobus. I. De confenfu in 
+| EccLesiis noftris renouando, fta- 
+biiendo, & confirmando : bono or- 
+dine in Coetibus conferuando : nec non 
+dedifciplina ECCLESIASTICA re 
+ftauranda, & fcandalis, i que funt, 
+extirpandis. IL Deoppreffioni- 
+bus, iniuriis, & contumeliis, quibus 
+PL'EccrEs:A Drei in hoc Re 
+| gno nuper quorundam- extraneo- 
+rum opera grauifime diuexari ccepit , 
+vbi & quomodo liberatio ab ijs nobis 
+| perenda & poftulanda elfer. Hxc 
+M fuit propofitio. Et. coeptuni» 
+eft hoc die aliquid agi» de priore 
+cius parte, ac przlećtus cit pubhcé 
+Coi 
+
+
+| 
+
+
+STNOD, 
+3 różnych Proninciy ZArofefteve TTE 
+
+
+gożie też Poft Yego ArolewfFiey Misc | 
+Jego Mość Dan Stónifiaw Broma 
+Sacr, ABóftelan Meczęcki/ y przy nins 
+też inBy aubientie miei Potym: proz 
+. pofitia Synodu bxooicfa / giofem w Zoe | 
+śćiele 00 Jego HTośći Pdnó DIRECTOS 
+RA prádojena bylá/ d zwiaficza / 1$ | 
+
+
+mamy MOWIE 36 pomoca milego so 
+Q2/ 0 dwu rzesóch. t apisrwey 
+
+
+9 wsrówieniu / vmocnićniu/ v potok ra | 
+denin CON SEN S xoc borzah naa | 
+
+
+Pyh / e sácboreánim pórzedłu vobres | 
+
+
+go 1»3mromst3eniacb / © naprawie oí? 
+
+
+foipimy HAoséelney 7 y ò voyiifesenm : 
+
+
+3gorfenia / tefliby fie Etove ndlósiy,: 
+Potym o oppreffińch 7 Erzyroddch v gela 
+
+
+3ywośćtach / torent Kościol Boży v». 
+
+
+tym Zroleffwie świeżo / 3% Prawa 
+
+
++, 
+
+
+hieftórych  cuoso$iemcovo cieżko mapai 
+
+
+ny bywa/ gośiebyfimy y idto wybdz 
+
+
+win 3 nih Putać y vpomináé fie 
+mieli, —— Ta byiń propofitia + pos 
+Octo nieco teto onid mowi 0 piera 
+whey &y cześci iT 4 eytény był. iivonie 
+
+
+Confins | 
+
+
+TORYNIEN. 
+
+
+Confenfus Sendomirienfis, vnd cum 
+alarum SYNODOÓRYVM De 
+
+cretis. | 
+Die XXZIM. Augufti, rcliqua 
+Prouinciarum Legationes audite, Ma» 
+gnifico Domino CAsTELLANO Len: 
+cicenfj refponfum datum. Adhzc 
+| Reuerendiífimi Domini EPisćtoP1 CV: 
+IAVIENSIS, ex traćtu. Dobrzynenfi 
+6% Pomeranienfi : & ex Palatinatu 
+| PLOoCENSI Legati, tum admifli au- 
+| ditique, tum cum fufficiente refponfo 
+- dimiffi funt. Dein examen inftitutum 
+fuit in eos, qui confenfum noftrum vio- 
+| lareauteirefragari viderentur, & ordine 
+| Mini(tri circiter Septuaginta fufiragia 
+fua de Confeflionibus, & Confenfu 
+- Sendomirien(i liberrime propofucrunt ; 
+& concluferunt : tres fidei Confeflio= 
+ncs, AVGVSTANAM, BOHEMI- 
+CAM, & HELVETICAM, in prima- 
+rijs doctring capitibus, De SACRA 
+Scriptura, De Deo Vero, De per- 
+fona FiL11 DEi ÜÓieers,  . De 
+prouidentia DEL - Dc Peccato, 
+Dc 
+
+
+STNOD. 
+
+
+Confins Caibemicfit voepotee 3 infydy | 
+GSynod0w vdowaldámt. | 
+Dnis 23, Sierpnia / drugih route. | 
+ciy fegáde fluchóne byly / jego Hoa | 
+Séi Panu Śeczyckiemu vefpons dónyt — 
+tidoto Jego HTośći Hsuwdsá Biflupa 
+ASuiátofFieao/ 5 Dobrzynfkiey / y Pomorz | 
+ftiey Ziemie: tótźe y 3 Wolewodziwó | 
+pPioctiego/ Poftowie / przypupczeni / flue. | 
+cbáni/ 9 3 doftatecznę ooporitoóie copráz 
+wierni fas | 
+pocym. dzialo fie przepytowónie na 
+te/ Etorzyby fie CONSENS náp quale - 
+cić / dbo temu odporni być socli/ y 
+porsebfiam. Miiniftrowie / Etorych bylo | 
+0040 éicormib$uóigt / odnie fiwe o CO N- | 
+FESSIACH, S o CONSE NSIE Gite. | 
+domierfitm wolnie przetlaodlit y conElua 
+dowdlt/ że fie te wzy CON FESSI4B, 
+wióry / AVGPSTANSKA, CZESKA, 
+HELW ETSK axo przedrich cześćiich nóż 
+ufi zgadsdię / iólo o pifinie świetym / | 
+O Bogu prawośiwym/ © Ofobie 
+Sisná Bożego 25ogá y człowikó, O 
+Opiwznośći 20509 / O Griebu/ 
+A3 © dobroz | 
+
+
+TORENTE N, 
+
+
+De Libero Arbitrio , De Lege, De 
+Euangelio, De Iuftificatione per 
+CHRIS TVM, De Fide, De rc- 
+generatione, De Ecclefia C A r Hos 
+Lica ciufque vnico & fupremo 
+| capte CHRISTO, De Sacramen- 
+tis corumque numero; fine & víu, 
+De itat; animarum poft mortem, De 
+ Refuzsecuone & vita xterna, eonueni- 
+| re. lu. reliquis. autem, in. quibus. 
+| diftrepare illa; videntur, praíercim in, 
+| articulo, De CoENA DO MINI nobis. 
+| €oníenfum SENDOMIRLENSE M 
+. medicinam. afferre, nofque inuicem 
+ nobifcum conglutinare, ac ab. omnibus. 
+. Hareticis, fećtarijs, & bląfphemis ido-. 
+| lolatris, Orthodowam & Apoftolicam 
+| fidem adulteranubus, feiungere. Ibi-. 
+| dem etiam. actum elt, de conferuanda 
+.& tuenda. puritate do&rina de D £ o, 
+cius: eflentia,  & perfonis, propter 
+eos. qui a voce Trinitatis abhorrent e 
+|& decretum, vt, qui ea voce vti nol. 
+lent, canquam de fide fufpecti ex Coetus 
+nofiro buangclico excludantur.. 
+
+
+Dig 
+
+
+STNO ID. 
+
+
+© Dobrówolnośći / © Zafonic/ © E- 
+waNGELIEr, © Wfprawiedlirowmiiu 
+przez CHRTSTE 54, © YOursc/, © 
+
+
+Qoroosniu/ © KOSCIELE, powa | 
+fecbnym / y © igo ieoyney d naymyżpeyg | 
+Giowie Cunrsrrsispéánu/ O Sáz | 
+
+
+Erdmuńćiech / ich liczbie / celu / 9 pożyta 
+
+
+kócb. © poftdnówiniu ouf po mierz | 
+
+
+é, © Zmartwychwitdniu, y © 54w02 
+ic wiecznym, AM wiupych rzeczóch / w 
+
+
+Etorych fie onc 30ddze być niezgodnet 4 ża | 
+Yoiaficsá vo Artykule o V 1ec zeRZEY | 
+
+
+.PANsKIEY, Żeńam CONSENS Senz 
+bonnrfti lcárftvoo przynośi/ ynas wefpóź 
+tet 3 (obo 3Tocza/ y ob wfyttich eretyz 
+
+'Eow / Gctarsoto / y bluśnierfkich bółwooa 
+chwólcow/ Etorsy prówowiernę Apoftola 
+ffo wiare faifuie / wydźtela, 
+
+Tamże też rzecz bylá o zdchowóniu w cáe 
+
+
+náti O Bo cv, tego tftnośćt y perfónóch 
+á to dla tych/ ttorzy fie tym Rowen 
+
+
+Tror c 4 świetę/ brsyo3a/ y poftánowioz 
+n9/áby ciEtorzy tero (loro v3svodc niechca 
+
+
+táto podcyśrzóniw wier3e/ 3 Sboru nágega 
+
+
+Kwangelictiego wyłoczuii by [A 
+Bd Dnić 
+
+
+Die X XIV. quzfuit Diuo BAR 
+THOLOM AO facra ( & ob proditoriam 
+illam, ac nefandam lanienam Parificn- 
+fem, in nuptis REGIS NAVARRZI 
+hoc dic ANNO DOMINIL 
+M. D. L XXII. a Pomcificijs per- 
+| petraram valde cft memorabilis ) poft 
+. abfoluta Dinina Officia, partim actum 
+. fuit, publice & priuatim, cum co, 
+| qui Confenfui reclamabat, & concor- 
+diam cum czteris EccI.LEs11s fouc- 
+re nolebat: partim confultabatur de, 
+. difciplina reftauranda, de ordine bono, 
+& honeftoin EccLEs11s, de refre- 
+| nanda quorundam vitainhonefta , de Mi~ 
+- niftriserronibusnon recipiendis, nec ad: 
+| mittendis; & de excommunicandis ijs, 
+. qui Confenfui fubforibęre nollent. Coe- 
+pcz etiam (unt pralegi hoc die Conclu- 
+fiones SvNoD1C/£, & ab omnibus li- 
+- berć examinata , & aliaad bonum Ecele- 
+fiz regimenfpectantia , vfque ad vefpe« 
+| ram tractata funt. 
+| Die X X V. Augufti, quod reftabat, 
+
+| 6xpti« 
+
+
+STNO D. 
+
+
+Dnis 24, Etóry był fiear Swietego 
+S árdonicii [ y ieft ola sorosiccPitiro 02 
+Wego / á nicitychánego morocejiwa Pia 
+ryfkie 50/ ná wefilu Arolá Ciátérltics 
+
+
+gó / xo tour dźień Roty párftie; (0 157 24 | 
+W Románftow popelnionego / bárso pda | 
+
+
+mieury, ] po odprawie zwoyFiecjo nabos 
+śenftwó / cześćie mowio fiziównie y oa 
+
+
+fobno/ 3 tym Etory fig CONSENSO- 
+W i przećwiai / y żgódy 3 inpemi Sborńa | 
+mi 3doovodé niechcial t cześćię rdoń bié — 
+
+
+9 naprówie Difepliny / © porzedłu Boz 
+
+
+brymi y wczćlwym w Wośćielech/ o poź | 
+
+
+bóniowóniu niettorych żywotd nimii 
+nego/ o nie pr ziymowaniu / y nicpr3s pua 
+ficsdnits biednych Hiinifirow / y o wylea 
+c3ántu tych / Etorżyby fie poo CON SE NS 
+poopifáé niecbóich. Poczsto też czytać tea 
+go oniá Conelufie G$nodowe/ y oo vofiya 
+tich wolnie były vivasáne t. 4 inne rzeczy 
+
+
+do dobrego rżedu w Rośćielenależące/óg, 
+
+
+Vo wieczórń tráťcowáne były. 
+
+
+pniń 25+ xc / © zofiawdte 
+
+
+wpire. pi 
+
+
+i 
+
+
+TORZNIEN. 
+
+
+ex prima propofitione, de CONSEN- 
+sv, ordine ECCLESIASTICO, & 
+coercendis turbatoribus EccLESIA- 
+Rym ante meridiém abíolutum fuit : 
+Poftea ad alteram propofitionem tranfi- | 
+
+
+tione facta, varij ex omnibus Regni 
+
+
+partibus & Prouincijs , varias iniurias, 
+contumelias , oppre(fiones , & molelti- 
+
+
+| as, quas Religionis CHRISTIANA 
+| €auía patérentur, coram expofuc- 
+
+
+runt, & dc ijs conquefti funt : ac 
+
+
+| repertm funt circiter quadraginta no- 
+
+
+toris iniurie , qua paffim cùm pue 
+
+
+| blicé, cüm priuatim, cùm N O B 1L I- 
+BVS tüim MINISTRIS, Civi- 
+
+
+bus, & Plebeis quibufuis, potiffi- 
+
+
+. mum d Clero Pontificio, & ei adhe- 
+. rentibus ac temerè morem gerentibus, 
+
+
+contra omne lvs & zquum, contra 
+libertates Patrias, & contra Co NF OE- 
+
+
+DERATIONEM; communi omni- 
+
+
+um REGNI Ordinum approbatione 
+
+
+- fancitam, recepramque , & Sacra Re- 
+
+
+ga 
+
+
+STNOD d 
+
+
+to pierwfeę propofitiey/ o CowsEWa | 
+s £/ © porsattu Wośćielnym / 9 poo —-— 
+wśćiygnieriu turbdtorow Bborówych / | 
+pezeo polubmiem fie obprawiiot Upos 
+tm goy fis bo Drugiey propofitey 
+poyftepüo / miele ich 3e wpyfułich 
+Qaść. rollos / Y s Prowinciy rosz 
+née Erzywoy/ selżywośći / opprefz 
+fis / w przytrośći / Etore ola matos | 
+ieuftwd Cprzesćidn(iiego derpicli / idż | 
+wanie przetlódón/ y na tie fie vilarsda | 
+U/ X zudląsio fis ofoio cterośieśćć | 
+nicznych traywb 7. Etore wfebśle tde | 
+w pofpofitośćć / idto y ofobnie / tál 
+Syslácbeclieimu. Stanowi / tdżó 9 Mr 
+N15 T& O M, tliegzdnóm / y Cigs 
+wiekow: pofpolitemu / 00 Duchowiciie 
+wa papieliego / y eo tych co fie 
+przy mich popifnieę / 9 onych niero 
+myślnie flucbdią /  przećlw wfielńkieniw 
+prówu y flufnośći / przedłw wolis | 
+šiam Oyos(iym/ y pratéio C o N v OE- | 
+brEgACiET, 34 fpelno vofsftéub. | 
+Stanow ZAroleftvod tego veovoate pojżóe | 
+lowioney / y przyisteg / 9 Jego Broz 
+| twig 
+
+
+TORK NTEN, 
+
+
+gig Maieftatis Clementifimi DoM IN4 
+noftri iuramento confirmatam, impu- 
+né inferuntur. Tandem poft lon- 
+gam ilam iniuriarum , | defpectuum j 
+& violentiarum, non fine magna o= 
+mnium commifcratione, & afflićte for= 
+
+
+tis EccLESIAm deploratione , fa- 
+
+
+ctam enumerationem,  vnanimi Mini- 
+ftrorum 6 Patronorum fententia s 
+
+
+| "h&c propofita, & comprobata funt : 
+
+
+In his ipfis anguftijs & doloribus mul- 
+tis ctiamnum per D E r gratiam, re- 
+ftare quz nos confolentur & erigant. 
+Veluti primum Veritatis. Ev ANGEL 
+cæ & falutis noftre in CHRISTO. 
+eertitudinem, qua inde quoque euin- 
+citur, quod propter eam a mundo, 
+cui femper Veritas peregrina cft, & 
+qui DEo ciufque Verbo, vbique refi- 
+ftere folet perfecutionem patiamur s 
+iuxta przdićtionem CHRISTI Do- 
+mini, Eritis cxofi omnibus propter 
+nomen meum, MATTH, o. VCIÍU 22. 
+Dcinde, Elle nobis- folatio patientiam» 
+
+per 
+
+
+STNO D. 
+
+
+lewffiey 11fo5ci náfego fl'yócieto Póe 
+ná prasóiego potwierożoney / beż wfite 
+láti tórg wyrsodzane — byvodio. 
+potym po omgi onym wyliczónia 
+Ersywb / defptktow / y gwałtów / . 
+Eróve fie nie bes wielkiego wlitowónte 
+y wtrapioneg condiciey Boślioda 2507 
+$etó Opłókitońnie / Oślaló / ` iconos 
+fiógnym fYfiniftvow Y Pawonow z0dńe 
+mom / to było przełlśdoano / 9 przys 
+ito t $e w tych udftóh / 3 bolz 
+ścidch / iege $ tafti milego BOA 
+żofławe nam wiele rzeczy / Etore nas 
+ćtegyć 9-ónintówać mogę / ito Liaz 
+przó0 prawdy EWANGELICKIETL»> 
+y sbówienie náfego w CHRYSTVSIE 
+ptwńość Etora y ftad fis potózuie / i ola 
+niey od światć / Etorenm 3vfic praroda 
+Obca iet / 9 zówge fie 25D qu/ y igo 
+Stowu vofisbste fprzećiwićć 3WYŁI, przez 
+ślddowónie Gierpierty / wedle przepówieź 
+dzenie CHnRrsrr sa Pdnat  Wóebśiecie 
+w nieawiśći v vofietticb. ola Jntenię 
+Mego, AŹlidtbt 10. Mutf. 22. pos | 
+tym i$ nam, (t tu pociefe Garplixeosé 
+náfá 
+
+
+TORFNIEN. 
+
+
+` per quam poffidemus animas noftras; 
+Lvca XXI Verfu XIX. & modc- 
+fiam, quz vel ipfis hoftibus: innote' 
+fcat. eofque ad moderatiora confilia 
+fiectat, Necelle igitur elle, nos 
+aduer(arijs iudicio D Er commilfis, pa- 
+tiendo zd victoriam contendere, eo 
++ quod dicat Do MINvs, cutn demum 
+Dodson i iri qui fuftinuerit vfque ad fi: 
+cm. Be fcitum miemoriaque dignum 
+Folie illad LACTANTIL Defen 
+
+
+an IGIO ekt, non occi 
+[e moriendo, non feuitia: 
+| fgd patientia, non. (cep... fed 
+p 
+
+zc. malorum, Lib. $, de Tuftiria 
+
+
+Cap. 19. TERT10, Not 
+dun nos (D EO fit gratia ) o fub 
+' *$erenifimorum R z Gv M noftro- 
+| rtm hactenus iutto & clemen- 
+| ti regimine eo elle redaćtos, vt 
+| mb  aduerfarijs nullo negotio op- 
+
+
+| primi, ac omnibus libertatibus per vim 
+n ' exui 
+
+
+S T N OD. a 
+
+
+mdfd / przes toro posiadamy onfe 
+náße / Luc. 21» Wie 19s R fraz 
+mność / ttoraby 9 w fünydb nieposyz 
+iąciof znóczna bylá/ y one oo miers 
+nieypych poftsptow  nmáPioniló, Æ, 
+przeto / — potsebó nam / dbyfiny ` 
+Wovoerfarse Cobol BOU doaz 
+Yofig; plíc y zwyćieftwo, éerplivoos 
+śćię otrzymawali / tato mówi pant 
+Se tem dopiero sbóvoion bsbóie / ttóry 
+do Fońcć wytrwa / 9 piena iejb 
+á pámisá 90004 Gententia | acra. 
+rzyszowa: roni potis seba Melia 
+guy ni sdbijaniem / dle vinierónien — 
+
+
+nie oPrudicifE von / dle_cierplt A, 
+
+
+nic jc wiara t ábovoter es 
+
+
+we trztgjy—tirówie. naeia cob 
+
+orugig alg. De Iufticia lib s. Cap. 19. 
+| Crae(ía / Sefimy ieficie (za co Dam 
+HOG. niech boie pocbroalon ) pod 
+fprówieoliwyńi 7 a: láffdvwsnt iaa 
+
+
+śnieyfłych é fifíócivoyeb. Arolow Pis -— 
+
+
+Now D regiinentewy / 00 tego mie 
+przypii / żeby nas tacito ávwerfär3e 
+i AU 9 3c wpyftkch welo» 
+
+
+y 
+
+
+run / é 
+
+
+6d 
+
+
+TORZNIEN. 
+
+
+exui poffimus : fed reftate fpem bòi 
+nam de wquicatć & prudentia S E R E» 
+wN1ssiMià REGijs noftri, & 
+de mutua  benéuólehtia geńtilińni 
+noftrorum ;  diuerfam X Religionem 
+Romanam fequentium: GALLI 
+cafque lanienas exhotrefcehtium: fi 
+modo iis ifta principia mala >». & 
+grauámina, que iam patimur, li- 
+: quido inńotefcanc : vt fub noftra op: | 
+preflione fuarum etiam libertatum e- 
+ uerfionem, & pacis publicz amitfio- 
+"nem; laterè & periclitari fendant. 
+Praterca elfe iń omnibus R E o NÉ 
+Prouinciis,  Ducátibus ; PA L Atina 
+tibus, z Civitatibus, muko plu- 
+res quàm vulgo exiftimatur, vé 
+ros CHRISTIANOS, quos non pu* 
+dct Euangelii CuRisTi, quorum 
+ Confeflione; Conitantia, zelo, & id 
+afferenda VERITATE, inuicta 
+' promptitudinć ; nos animari & exci: 
+tari par fit, Vt noñ quauis períecue 
+tionum procella; nosa VER 1TATE 
+it 
+
+
+STNO D. 
+
+
+si nafych gwałtem wyzuć moyli / dle 
+še mamy nóoślelt dobrą © [pravis 
+oliwośi y bageni jego Ares 
+levoffuey miüeéd / máfego  ilf$civoes 
+(o pdna / y 6 sobópolney ćheći oium^ 
+tow néfycb/ rożnego nabosenjevod 
+WaymíFiego naślódwiocych /.— d w3orygáz 
+lacycb fis ná one mordy  Sráname 
+lie / 4 swiafod noy un te poco 
+tEi złego / y ćieptośći Etore otnoctamy/ 
+doftdtecznie obwieficzone beda / | y.po* 
+Guis to / $e peo nófie eppreffse / ich 
+też [ioobob Yoyorocehit/ y poto pefpoe 
+litego ftrátá dfs y Bein? odnoś 
+Giadto / i$ teft we wfiyih Aerona 
+nych póńfiwadh / Xieftwach / Woz 
+tewodztwóh/ Y trrispescb calcto wita 
+cey niż lubáie różumicię /  prawoślwych 
+Cbrześćian / Etorzy fie nie xofiyodta Że 
+wóngelicy Chryftufowey /  Eiorych my 
+Coniefjja / fłótecnośćie / gorliwością / 
+9 mieżwwyćieżono vo bronimnüs prawoy 
+gotówośćie /  flupnie fie dnitnować y 
+pobnożóć mamy /  abyfmy fie nie lada 
+iwichrom Popowie / 99 prawdy 
+
+nó 
+
+
+M 
+
+
+TORYVNIEN. 
+
+
+intranfuerfum rapi finamus, fed are 
+mati FIDE, ac noua vita cxore 
+nati, coniunctis animis, gloriam D ET 
+promoueamus , EccrEsr zdifi 
+cationi incumbamus, & in Orationi- 
+bus,  Ieiunijs,  &  placando irato 
+DEO fimus affidui. Poftremo s 
+ab ipfo etiam iure communi, & li- 
+bertatibus, quibus DEI dono æque 
+vt aduerfarij noítri gaudemus, mo- 
+dum nobis ex his immenfis malis 
+euadendi, monftrari & porrigi: — vt 
+nimirum Sacre REG15 MA- 
+1lEsrAT1s quz inter difiden- 
+tes de ReELiGioNE, pacem fe 
+vell: tueri, ac ab omni opprefli- 
+one , quofuis immunes  przfta- 
+ré iureiurando adftrinxit , auxilium 
+humillime imploremus,  & defenfio- 
+nemexpofitis tàm grauibus, & pene in 
+tollerabilibus iniurijs "obnixe peta- 
+mus : imo & Fratribus fanguinis no- 
+ftri; inter quos plurimi funt candidi 
+
+coníci- 
+
+
+STNO D. | 
+"vefte porywodé ddli/ dle abyfiny 
+abrofuit WIARA, y NOWYM ŻYWO 
+tem przyozdobieni / iednoftóynym vine 
+flem ochwaly Bozzv ponimożenie/ y 
+KoscioraA bubowónie praca poocy? 
+moówóli/ y w AToblitwich / Pośćieh / 
+v blagánie Boc A rosgnicwáncgo 
+yftówicnemi byli fiéeffaucb/ śe 
+ficnam 3 (imegoż právos polpolitego/ 9 
+fwobod / Étorani fie stili BozEv 
+3drowno 3 dduerfarzmi nófemt Clefyo 
+my/ orogź /  idtobyfimy tych niezrmiera 
+nych Erzywb vyść mogli / śćiele / y podda 
+wa/ dto tym fpofobum t — $ebycbimy 
+'KRoLA ^jegotijoód/ tory távonic mies 
+34 rożrężnioneni wierze potoy zda 
+«bowdć / y ob -wfelótiey opprefsiey, Paša 
+tego bronić pod przysiega [is obowioż 
+Sal / rótwytu ontżenie $ooóli / 4 obrony/ 
+przelożywfy tdt ćiegkie/ 6 fnóoś tuf nież 
+Bnośne Frzytody / vego KR o LEW- 
+skiEv Ílíosc vśllnieżebróli+ Do tego 
+ńbyfiny tof Żróćey napey/ 3 Ptóry 
+mifmy fis armia powiażdli/ — midzy 
+Étorani wiele ieft Boyrycb /  futanitma 
+2 2 AS OWY 
+
+
+TORZNIEN. 
+
+
+confcientiz bong, & pacis ac publi- 
+cz tranquillitatis amantes, idem in 
+publics REGNI conuentibus ex- 
+ponamus, nofque ipforum fuffragijs, 
+& opera, contra fanguinolenta Cle- 
+ri, prefertim externorum hominum. 
+confilia adiuuari petamus. Cum 
+primis autem a DoMINO No- 
+
+
+STRO IESV CHRISTO, cuius 
+veritas in noftris perfonis oppugnatur 
+vt E ccLESIAM  fuam  feruet, 
+errores reprimat, & caufam fuam po- 
+tenter iudicet,  füpplicibus votis ex- 
+pofcendum, & orandum, vt nos 
+cuftodiat, donec ex hacmilitia, inpor- 
+
+
+tum zterne quietis, transieramur, . 
+
+
+Tandem X XVI. Augufti,pri- 
+
+
+| mum omnium infra fcripti Canones Sy- 
+
+
+NoDI Torunienfis, publice lecti, cor- 
+recti, & omnium calculis, nemine refra- 
+gante, recepti & confirmati funt. Dein- 
+de delecti Legati, tumadSacram R E 6 1- 
+AM MAIESTATEM, tüm ad alia loca, 
+
+
+Guil- 
+
+
+STNOD. 
+
+
+dobrego/ 3509:/ y. pofpoliy pofoy 
+miluiacych / ná pofpolitych zieżośtech Ko- 
+RONNYCH,przelożyli/ y onych prośtz 
+li/ aby nc s żygliwośćie y. ftórániem 
+fwym /_ przeciw Zwwńwym Duchoz 
+wiuftwó / á wlacza Cuososiem|Ficb 
+lubi rádom / rótowńć niezdniechólt, 
+
+el napierwcy / śe fie mamy poFornie moe 
+elié Pánu nafemu Le sv CHRYysrv- 
+sovvi/ Étorego „Prawoń w náf ych ofos 
+bách przeslávowánie ćierpt/ áby.on fam 
+KoscioL D zóchowat/ bledy tua 
+mit / 4 (prés fiva možme fedśił t % 
+prosić / áby nas fłrżedz raGył/ $e 
+byfiny stey Zolnierfkicy / do ports 
+Pk AJ oopozywónie przeniesieni 
+yli 
+
+
+AB dnia 26. Sterpnia / naypierz 
+wey tiżcy opifóne Cánony: SYNODYV 
+TORVNSKIEGO; WME Gytáne poprás 
+wione / 9 3c3wolofiem wpyftkich / qoy 
+fis im mitt nie przećwił/ - przyjete y poa 
+pwierożóne byly, — Potym obrano Poa 
+fly / vo przod do „Jago KROLEVV= 
+sk1E r MAfośći/ sátym y ná infe mieyfed/ 
+
+k3 $99. 
+
+
+TORYNIEN. | 
+
+
+& Illuftres perfonas , acfuturos conuen 
+"tus REGNI & Magni DvcaT vs & 
+te[ponfa data , ad literaseorum, qui LE- 
+GATIONEM ad $YNODVM inftitue- 
+runt. Tertio, delecti etiam funt. 
+SENIORES Generales Politici E c- 
+CLESIARVM ORTHODOX A» 
+R V M, ad quos ca, quz ad bonum & 
+pacein E c c LES 1 m procurandam fa- 
+ciunt, inprimisreferuntur, & ab ijfdem 
+cim SvPERATTENDENTIBVS, de 
+neceffitate, tempore, &loco SYNODO- 
+Rv M Generalium deliberaretur & fta- 
+tuerętur. His abfolutis & conclufio- 
+ne SvNopi facta d SvPERATTEN- 
+DENTE Domino S1 MEON E, Magni- 
+ficis Dominis Patronis, & toti Nobilium 
+ordini, pro hoc labore Ecc LEsIÆ im- 
+penfo,funtactz gratiz, cum feria admoni» 
+tione; & obtefłatione ad amorem frater- 
+num, ad pictatem, & difcipline fanctz o- 
+
+. mniumque iam ređe conítitutorum, & 
+ auchoritate . SyNoDoR VM approba- 
+| torum obferuationem.tam MINISTRIS 
+| quàm Patronis, coram feuero D x1 iudi- 
+€1Q9 
+
+
+w CAR i 
+
+
+STATO 
+1960 sayib ofob / y nd prssfite side 
+30y JAoronne/ y Wielkiego Xieftwá Liz 
+thewftiego t KR tumu dano eopemice 
+osi ná Lifty tych / Étoray byli 3 Legátig 
+ná Sy NOD pofióli, Frá oftatee 
+Ser też (a SENIORO WIE Genes 
+tálnt Bwietcy K OSCIOLO W prámo2 
+| wiernych / do Etorychby terżeczy / Ecore fu 
+
+
+| dobrem / y zdchówóniu poEotu Koscro-. 
+
+
+La BOZEGO należą / wnepirwey byty 
+obnofione/ bY C$ 3SKPERATTEN- 
+DENT AMI Opotrscbie/ c3áGie/y mieyfcu/ 
+STNODOW Generalnych oeliberowaz 
+li/ y ftónovoli, Po odprawie tych r3ez 
+
+
+c3y/ gdy [is teg conelufia eftélát Hsiao . 
+
+
+Symon Super. ittenocnt / ^jcb fríéciam 
+Pánom pétronem / 4 wpyttiemu otw 
+NRycufkiemu / 36 te praca / dla Rośćioz 
+tá 250$ego pobieto. / osiekówał / s vpo? 
+minat 3 oświaoczaniem 00 mtlośći 25váz 
+ter fkiey / do pobośnośći / Oo prseftrace 
+gánie  Difeipliny Swietey/ „9 whytEiez 
+go tego / co fie iuż dobrze poftínovoio / 
+$  poważnośćio tgo SYNODV 
+proyidio: 9 rownie MINISTROM 
+ióko y Pówonom / ttorsy prsco (uż 
+
+44 rowy 
+
+
+| 
+
+
+TORZNIEN. 
+
+
+cio rationem reddituris, neceffariam: des 
+inde viciflim Domini PATRONI Spe- 
+ćrabili SENATvI &Ciuibus TORV- 
+NIENSIBVS pro conceflis commodis, 
+holpitijs & templo; honorificé per Ma- 
+gniticum Dominum Dircctorem,grauam. 
+habuerunt,  Etpoftremo admonitione, 
+ad preces & gratitudinem erga DEV M. 
+pro tanto bencficio, quo nosin hac $yno- 
+do afficere, & orania ad optatum finem. 
+pro nominis fui gloria deducere dignatus 
+eft, aDomino FRANCISCO IEZIER« 
+sclo in Auditorio, & à Domino ER A~ 
+SMO GLICZNERO intemplo premifla. 
+ab omnibus dchinc primo decantatuseft 
+PsaLMVS LXXXIV. Quam dilecta 
+tabernaculatua D o M 1N E: DeindeCans 
+ticumillud Ambrofij, Te DEv M lauda- 
+mus. Atque ita propitio D E o no- 
+ftro Colophón huic Generali & Ampliffi- 
+ma SYNODO TORVNIENSI, felicitera 
+cum magna omnium piorum 
+lætitia eft impofitus, 
+
+
+TORV: 
+
+
+STNOD. | 
+romm Sadem 25o$ym liczbe czynić 
+inufe/ ift potrzebne, Zntyn też Jeb 
+Hjosé pánoww Patronowie zacnemu 
+Gwatowi/ y Pánom Torunczdnom / 
+34, pozwolenie dobrych gofpód/ y Żośc 
+Giośd / vczliole przez jego Hiośći pand 
+Dircëtorá / podsiekowai, W ná Eoncu 
+poy było vezyniono naponuienie/ De 
+Mmoolitw y woziecznośći Eu famemu áo 
+nu5ogu/ 36 takie oobrodśieyfawo / Etoa 
+rym nas ná tym. Synoośle naddrzyć/ y 
+Yofstfo do poźeddnego fFonezenia / Ola 
+chwaiy miond- froego przywieść taż 
+czyt / 26. tore napottmiienie sftalo fip 
+przeż Aóle036 $rdnćtkEó I EZ1ERSKIEGO 
+w Auditorium, 4 w Kościele przeż Zólez 
+osá fÉrdfingo GLICZNERA: śpiewany. 
+zatym byt oo wfytkich faim 84+ O iák 
+fa wdżieczne przybytki twe Pónie, Potym 
+Pio[ntá ond AmbrożegotCiebie Boga chwa- 
+lemi. A tát za tafteę Boga / náficmu tez 
+mu Gaierálnamu/ y zacnem SyInodowi 
+CorimfFieru / ficseólivoie 3 wieltum vofiste 
+tich pobożnych luosi wefclum/  Éonice ifl. | 
+Ycżyniowa | 
+
+
+Ls TORVN: 
+
+
+(^ esz 
+ TORVNIENSIS 
+
+
+SY NODI GENERALIS 
+
+
+ANNO DOMINI M.D. XCV. XXI, 
+AVGVSTI CELEBRAT /JE 
+Canones, 
+
+
+T 
+ONSENSV M no- 
+ftrum Euangelicum Sen- 
+
+
+domiriz Anno Domini 1570 
+
+
+infticutum , & eodem Anno configna- 
+tione Pofnanienfi illuftratum, ac poftca 
+Generalibus Sy NODIS CR ACOVIEN- 
+SI, PETRICOVIENSI, ŚĆ WLADI- 
+SLAVIENSI auctum ftabilitumq; , pro- 
+utifta in exemplari TORVNII Latiné 
+x Polonice Anno Domini 1592. ex- 
+. cuffo continentur : vniuerfi hac noftra 
+. Generali Torunienfi SYNoDo compro? 
+‘bamus confirmamufq; ;: & contra aduer- 
+farios, qui tam verbis, qudm fcriptis ha- 
+kiena difcordiam, & fictum decus Y 
+
+nobis 
+
+
+TORVNSKIEGO 
+SYNODV GENERAL. 
+nego, ktory byfmian roku Pań: 
+ffiego 1 595. oniá 21. Gierpnid, 
+poffónowienia» 
+
+
+I. 
+| Dufens nóg f£voángelictt w 
+JSudomirśw Rotu pénliiego 1570» 
+vczyniony / N tegoż rotu w Confiz 
+tiiácieg Pozndniicy obidśniony / 6 $óty1% 
+Generdlnemi Synoddmi / KRAKOWSKIM, 
+PiorRkowskim,$ WŁODZISŁAW- 
+s kz m, pomnósony á otwierOżony/ tdf lód 
+Fo ie Eremplarż po Láćinie y po polffa 
+w Toruniu. Rolu 1592. wYdrutoWany 
+fobie żómyta /. vofisfey tsm nópym Ges 
+xrá[ngm STNODEM TORYNSKIM 
+pochwalatmy / y potwierożamy / 6 prse 
+(voto ódowerfarżom / co Y. fiowy/ S ple 
+iny niezgoda / s smyślony CONSENS. 
+: „MAW 
+
+
+| 
+
+
+TORYVNIEN. 
+
+
+-hobis Euangelicis obiectareaufi funt, hiie 
+„verum Confenfum finceré nos amplecti & | 
+| fouere,atq; (ecundüm cum, in fancta con- 
+| Cordia veré coniunctos elle proteftamur. 
+l I. 
+
+Quilibet Minifter Euangelicus in Re- 
+gno P OLON 1 Æ X Magno Ducatu LI- 
+THVANI Æ acczteris Prodincijs adiun- 
+ćtis , tenebitur hunc Confenfum (cuihos 
+quoque Sv No DI Torunienfis Cano- 
+ncs incorporamus) non tantum habere 
+& legere, fed etiam ex przfcripto illius , 
+& Canonum in eo exprefTorum, tüm ipfe 
+agere, tüm Coctum fibi commiffum gus 
+bernarę, 
+
+
+. . InSynodis particularibus, & Cceti- 
+bus frequentioribus, quales folent haberi 
+interijs Pafchalibus, autalio quouis adid 
+accomodato tempore, adminimum fe- 
+mel quotannis libellusifte CoNsENSvS 
+cum SvNopis Generalibus in co con- 
+tentis prelegatur , & iuxta illum examen 
+Fratrum, . & membrorum EccLLE- 
+"six DEI inftituatur : quique aliqua 
+in re deliquüle deprehenfi fuerint 
+
+Gorri. 
+
+
+L4 
+i] 
+1 
+j 
+
+
+ę. 
+AE 
+
+
+STNO D. 
+nam EwónteliEom temi czófy 3átávodé 
+fie ważyli / przy tym fis CONSEN- 
+$7 E, vo święteg prawośiwcy zgodźie/ ose 
+wiadczamy» EN 
+
+TT. 
+
+4509 Minifter nap Ewdngelica 
+bi w Aoronie poljkiey/ $ w Willin 
+Xieftwie futbevoffun / y w Pónftwach 
+bo niey sóleżocych / ma tn CO NSENS 
+nie tylko mieć y czytóć / ale też według 
+niego / s Aanonow w nim wyrażonych 
+fam fie fprówowóć / 9 Zbor fobie zlecony 
+tzadśić» 
+
+"III. 
+
+Cla Gynodśliech Pdrtitulórnych / 9 
+we Sboracb / gdy bywdię naywietfe 
+sgróomódzeia ludi /  przynaminieg ras 
+Ww róż / iato przy Swiecie Wietonog 
+em / bo Fieoyżtolwiee / fpofobnes 
+tto cadfu/ mie te Asiożki CO VS EN. 
+SP, á Bynodow napych być czytdne/ d 
+wedfug nich ma fie osiac fÉvamen Bráz 
+(c / á czlonkow ZBOR V DBozzoco, 
+3 przywodżeniem 00 naprawy tych / 
+ftorzyby w aym wyftspuomi fie- 
+náyoQs 
+
+
+, 
+
+
+M. é 
+
+
+| 
+
+
+| 
+JB 
+] 
+
+
+I 
+
+
+'TORYVNIEN. | 
+
+
+corrigantur, & in reos fiat executio di 
+fciplinz, 
+IV, 
+
+Nullus S v PER attendens, autSe- 
+nior, quenquam ad Minifterium & mu-. 
+nus paftorale mittere, aut Patronus quif- | 
+quam, fiue Coetus nofter pro M IN r% 
+STRO recipere audeat, nifi eum qui, 
+fitrité ordinatus, & certum habeat tetti- | 
+monium. Confenfuique fubícribat, 
+& fecundüm cum fele gerat. 
+
+
+Ve 
+
+Quilibet Sv PER ATTENDENS, fi- 
+ue ctiam Senior Diftrićtus , habeat librum 
+CowszNsys adid paratum, in quo & 
+ipfe nomen fuum propria manu adleri- 
+bat, & omnes Miniftros ad infpcctionem 
+fuam pertinentes, fubferiptos habeat. 
+Quod quidam illico pofthanc Synodum 
+
+
+| faceredebent, & impo(terum femper in 
+
+
+mifione Miniftrorum idem obferua- 
+
+
+bunt. 
+wę 
++. Articulum octauum Confignationis 
+
+
+i " | Polna- 
+
+
+“a 
+
+
+4 
+
+
+STNOD. 
+nósdowóli/ y 3 epetutię oifcipliny nádobe 
+oinionemt. 
+Iv, 
+SVPERATT Endens 9 STARSZY 
+nie me żaden ná Miinifterium / á vrot 
+Páfterfft nikogo OrOWOWAĆ / y gi y 
+Pónowie pátronowie / á Sbory náfc/ nie 
+máig nikogo inficgo 56 Fliniftra mieć / y 
+prziyniowóć / tylko tego / ttoby poriadz 
+nie or OOWAWY / á peine świśbdectwo itiz 
+tacy / Confenfowi fie poopifal/ y wes 
+fug niego fie fprawowat, 
+
+
+Va 
+
+s Aéjóy SVPERATTENDENS 
+dbo STaRszy w Zuftrikcie/ mia mieć 
+Rólążki CONSENSZ do tetos 3g0to5 
+Yoduc/ gośleby y fam siebie poopí/ ai reka 
+fwę/ y wfyttie Mmijtry 00 opieki foey 
+nále$oce/ podpifówe mual/ co saras po 
+tutecsnyt Ssnoożie vofivfey powin bes — 
+de vczynić t y potym żówsdy przy TUE 
+f3cg AiinifErow, 
+
+
+v I. 
+tdi fim Cox sto acis sr pes 
+náin 
+
+
+TORVNIEN. 
+
+
+Pofnanienfis ad executionem deducens 
+do , ita conftituimus , vt tres Sv P ERA 
+ATTENDENTES temporc & loco alter=| 
+,natim indi&o, quotannis, vna cum Pri- 
+mario Seniore Magni Ducatus LiT VA* 
+NI £ ih vnum conueniant, propter com: 
+municanda confilia denegoujs E c c L E4 
+SIA DEI. Tum etiam iuxta vete-| 
+rum confuetudinem, tenentür Comitijs| 
+intereffe, aut faltem aliquem in locum fu- 
+um cum inftrućtione mittere, propter] 
+conferendas fententias de rebus nece 
+farijs, & propter indićtiones Genera lis! 
+SYNODI, Vnd cum primariis Dominis! 
+PATRONIS, prout res poftulaue-| 
+Tit. | 
+
+
+i VII. 
+
+ji De DisciPLINA. 
+
+Contra pertinaces Legis Dining s. 
+| Decretorum Verbi eius, & omnium Ca- 
+nonim Sy NODORVM noítrarum Ge- 
+neraliuminlibro C oN sENS v s contentae 
+
+
+rum, tran (greffores, huiufmodi difciplina. 
+a Ina, 
+
+
+STNOD 
+
+Bnónfliey oo cyckucyey przywodzóc/ tót fica 
+Nowiemy/3e powisntbsdę testy SV PE A 
+ATTEND ENTES alitratun po foe 
+bie c3o s mieyfce ndanácsátoc/na Easo BoE 
+18 foba fpólnie /43 Seniora pratonieybyta 
+Wielkiego 3ieftwa Sichewfkiecgo fè giez * 
+śbżać / vla fpolneg rady /, w potrzebach 
+KoscioLa BOŻEGO: d b tei vocor 
+dawiegó 3voycsáli/ poviniind Gernticd) 
+wf fes bywóć/ 6bó wiec cum inftructi- 
+lone né fvoym tiieyfcu fiść / tla porosus 
+Thienia fit vo rzeczach potrsebirycb/ / y Bia 
+Jetáoénia Generólnego STNODP 3 jeb 
+m ośćiśmi Póny porong/ vocolug poź 
+trách; 
+
+
+VIN 
+E ibifciplinit 3 
+DISCIPLINA przećiw vpórrynt 
+przefłepcóm przyfązm BOŻYCH, 
+Ditrctów flow iego / * xov 
+Eich tych Ranónów y. Cinotom nafych 
+Goiedlnych w Bóżgddh CO WSE NSP 
+bómtnionych / talá teft Yo Arátowftim 
+m 
+
+
+Gurólz ' 
+
+
+TORFNIEN. 
+
+
+d maioribus noftris in Generali Cracouie 
+eni SYNODO iuititucaeft: vt Mi~ 
+nifter,& munere Minifterij, & loco priue- 
+| tur. Patronus vero, . vt Miniftro 
+
+
+multetur , & contra ciufmodiexcommu- 
+nicatio vibretur. Huius tamen San- 
+
+
+€ difcipiinz ordinem iuxta doctrinam 
+Filij Der & Apoftolorum cius, ita il- 
+luftramus. | 
+
+
+U 
+
+
+Primum vt quicufique ih doctrina: 
+Euangelij DEI, nobifcum non confen- 
+tiat, X qui idololatriam aut hzrefin ams 
+ple&atur : denique qui concordiam 
+
+noftram dirimat, neque CON$ENSV.M 
+nobiícum retinere velit, pcenam fupcri- 
+us deferiptam, fine vlla dilatione re 
+ipfafuftincat. Qui vero in vira fua 
+
+. commita: peccata a D EO prohib:t, 
+
+| qua func fpecifice enumerata in Conil- 
+
+ghatione Pofnaniénfi. arucuło X; & in 
+
+Cracouienfi 5 v No po, quibufdam lo 
+
+cis: itemin Vladislauienfnarticulo V 1f. 
+
+is poft vnam à alteram gie inn 
+
+X re- 
+
+
+STAN OD 
+inerti „Bynobźie ot Prootoni ^. 
+hápycb peftánoroiona £ nå Wind; 4 
+żeby vro0 MINISTERII wód / 3 
+mieyfce fwe 1 Td Détroná / żeby mis 119 
+nijter byt wśisty t 4 E terti épcomtauticae 
+tia ná tatie $cby DOchodŹi ów 
+
+
+3 
+j| 
+41 
+| 
+| 
+i 
+| 
+
+
+sjebnóć Diserrkrk y stokte pes 
+V3obet / wedle náuti 5rwa4 BOZEGOŁR 
+
+y Apoftoiow iego t£ obiaśniabny: |, 
+Cuipr3od ż  iBrobyłolwik był 3 nó 
+io nówct śEiwdnqcicy BozrY neges 
+ny / bátvodwsffré oa / dod AE etes 
+twa naślidwiocy / 6 Eróby zgori ipo 
+Póżrywał/ 4 CONSENSPE suánti EDI 
+mać mtchiidt / na tatityo voyi Bpifanh 
+áín/ hicodwiócnie d Mitecdnie Seby 607 
+tbobíá, _ Mle Eróby w życi WALIA 
+bopufcsál fis grzecbowo òdò BOGA zde 
+basónydh / ttóre fo fpocififotwdne w CO N= — 
+
+SIG NACİET poźnónfticy | AG s 105. 
+3 wiArábotolliüti Synovi ii melterqidy 
+tmieyfcácb/y i twe YOtéosiflóvoptin wte 
+7tdkiż Eaż0y po iedney $ otigiey piatfźrodże: 
+M » 6 fiápoe 
+
+
+Ix 
+
+
+| 
+
+
+| TORFNIEN. 
+& reprchenfionem, ab vfu Sacramenti 
+arceatur: quod fi non refpucrit, pus 
+blice iń fuo Ccetu excommunicetur. 
+
+
+'  Minifter, qui officio fuo iuxta Ca- 
+nones SNO DALES, aliqua in re non 
+defungatur, aut difciplinam non exer- 
+ctat, ac multo magis {1 offendiculum ali- 
+
+
+quod prxbcat, poft vnam & alteram ad- 
+
+
+monitionem à Superattendente & Senio= 
+ribus ab officio, vfque ad SYNODV M 
+Diílrictualem fufpendatur. 
+
+
+Patronus fiue. Auditor, fi fit vitiis 
+deditus, & officio fuo inCanonibus 8 y- 
+NODALIBv3s deícripto, defit; poft ad- 
+monitionem Miniftri, & Seniorum fecu- 
+larium, ab vfu CoEN & DOMINICA ré» 
+moucatur, quoufque in Synodo Diftrie 
+ctus fui reddet rationem. 
+
+
+Quicunque vero Sacra C © M- 
+MYNIONE, & vu COENE 
+DoMINICE» fine iuftis cau- 
+fis, & Sententia MINISTRI 
+fui non rcquifia abitincac, poft 
+
+| ter 
+
+
+e Qi. 
+
+
+) * 
+4 $TNOLD. 
+
+
+nóponinie di ma być ob viywánig Sde | 
+traentow odlocgzony t diefli fie nie poo 
+kpfiy / ma być publice wfwoim Zborze. 
+
+
+wyłecony. 
+
+
+Hiinifter / Etoryby powinnośći fio» 
+ih wedlug S YN opovvvcu Canos | 
+
+
+now / w czytmkolwieć nie czynił / bo dla 
+fcipliny nie crequouat/. á tym wieceyieflis 
+
+
+by sgorfenic iókie 3 śiebie pobatodt / ma | 
+
+
+byo$ob SVPER ATTENDENTA Y Gee 
+niorowo po teonym y. mgit náponntce 
+niu / ab officio fufpenfus 6o Synopw. 
+SD iftrictoroego, l 
+
+— pótron/ Etoryby byt wyftepny/ 
+8 powinńośći fiwoieg nie czynił, wedlug 
+<ónotów Gynodowyh ma być po 
+
+
+naponnieniu Aymifrowiim 9 Senio- | 
+
+
+rum. Secularium 90. viydánía W 1 E- 
+CZCRZEY PANSKIEY, Oblociony / 06 
+
+
+fprawienia fiená Synędśte Diftriku (oos | 
+
+
+CZ i^ 
+
+A Etoby fie. 00 fpołeczności y viqa 
+wdnia Wieczerzy PaNskrar bt flus 
+Pnych przyczyn á  rosfedfu w tynt 
+Alinifira  fwoiego pz tái 36 
+
+
+3 ze 
+
+
+| gumeccupari debet., 
+
+
+TORFNTEN, 
+&ertiam , aut fane per dccurfüm vnius 
+
+
+| Anni, Sacra Communionis neglectio- 
+
+
+em, publicéii Ceetu, autin SYNO DO» 
+iuxta modum confuetum difcipling 8 a- 
+GRE exconwpuünicetur. Eidem poena 
+fabiaccant , qui Ceetus Sacros, audicn+ 
+di "Verbi DEL. gratia cogi folitos, 
+prorfus negligunt. l ; 
+
+
+Item. Quicunqne contra Articu- 
+losprateritarum  SYNODORVM filios, 
+fuosinScholas& Academias Arrianicas ; 
+& alias, in quibus fincera &uangclii D O- 
+M1N1 Do&rina, non traditur, tam, 
+jntra quàm extra Regaum mittar, publi- 
+céáQorgw & Do MINCA vfu, & Com- 
+munione Ec crrsiAs D g r excluda- 
+tur. Etflquisnunc in ijsScholis liberos. 
+fuos habet; intra duodecim Septimanas s 
+
+
+abhoc $y No po Torunienfi,cos 
+jndeabducere debct, idque fub poena no- 
+
+
+gninata. 
+Libros itidem Arrianorum, nemo: 
+
+
+- ex Prawribusnoftriscitra CoNSENSV M 
+
+
+Miniftr), in ædes. recipere, aut lectioni gor. 
+
+
+Ad 
+
+
+STNOD. 
+
+
+trscéim / ábo wiec 6o rofa Communic 02 
+pufczumim / ma być publice voe Sborse/ 
+ábo né Synobźie / wedlug obyczów Difcie 
+pliny świetey / wyłączony, C álieyseEasni 
+poopabdie infy / Etorzy byvoánie we Zbor — 
+rze 33014 opufczóio+ | 
+
+
+Item :' totolwictby prsecivoEo Are 
+tytuiom prseftycb Synodow dawat finy 
+fwe do ffoi/ y ćwiczenia Zlrydnftiego/ | 
+y ingych / w Etorychbę Beyra nóukó Ee | 
+avángeliey Pónfkicy podńwana nie bytó / | 
+tám intra quàm extra Regnum, tabi ma | 
+być publice oo vżywanią YOiecseraey Póńe 
+fiicy / á fpotesnesá ZBoRu BozEGo 
+wyleczony t A iejli ie tto teras vo toco feos 
+lá ma / powinien te bedźiettraż 3áras 
+stamtad wżięć 6o Owunaśćie Cüieosidl/ ob 
+tuttcżnego STNO DV €orunftiego / pot 
+Eainig náicnionos 
+
+
+Tate A Sio Arydnftich / niéts Brae 
+€ity náfscb ndo róde Miniftrow / nic ma 
+w pom fwoy prztymówać /* dni czytóć, 
+
+"OLE tlńtonice 
+
+
+TO RZN TIEN; 
+Adextremum, quicunque in Ec. 
+cLEsiis noftris E v ANGELICIS NO- 
+lucri vii vogeifia SANCTA TRINI- 
+TAS, cum tanquam fufpectum, quod, 
+non fit recte fundatus in fide de DEo, 
+Patre Filio & Spiritu S, è Coetu noftro exe 
+cludimus, 
+^. Jnhis ergo omnibus Difciplinz gras 
+dibus inhxrentes prioribus S v No DI s, 
+SVPERATTENDENTYV M, Scniorum s, 
+Patronum & Miniftrorum fidem & con- 
+Ícientiam obligamus, vt hanc Sanctam. 
+Difciplinam, ex oficio fuo reipfa exe- 
+quantur, veriti ne & ipfi, tüm cenfuras. 
+^ EccLsiASTICAS, tümveróhorren- 
+dai iudicij diuini poenas, incurrant. | 
+| Summatim autem de Difciplina 
+|  hanc conclufionem facimus. ^ Siquis. 
+| rcperiatur, qui contra officia CHRISTI- 
+| ANITATI1s fuz peccet, aut negligens. 
+© &remiífus, támin vocatione fua, quam, 
+. jn Difciplina exequenda deprehendatur :, 
+tune vt contra Auditorem fuum Mini- 
+Iter, ita contra, Miniftrum Sv PERAT- 
+TENDENS cum Scniotibus cx 
+
+
+$TNO D. 
+
+
+YXátonitc/ ttofolwitby weZborddh | 
+
+
+" dpych EwANGELICKI1CH htechćiat 
+
+
+Yóywać| tego (lowá TRÓYCAS. tółitgo, — 
+
+
+ip nie iejt vgruntowóy w Wierze w Bo- 
+
+
+G ^ prawoślwego/ Oei Gyná s Duché: | 
+
+
+Swietego / maigs 3á pebeysradneg to 3e 
+Sboru náfiego voylecamy« 
+
+0 tych wfyfttich (tópniach. Difcie 
+plisy / przychylótcfie oo pierwoych $ Y- 
+NODO VV eboitsulcmy Superáttenz 
+
+
+deny / Smiory/ y Hiin iftry / widre, 
+
+
+y funnieniem /, aby te Swieta Difetpliz 
+s 3 powinności fivoiey ffutecznie wyłónyz 
+WAit / istoby też 9 fami poo táin Hoz 
+
+
+śćielie / á dopicrofi pod Eóśn frogiego 
+
+
+Gau Bożego / wie wpadli, 
+
+
+4 Sumittównie o. Difciplinie ta 
+Conclufia czynieeny /. Cfe[liby. Etckolz. 
+wiet był wpowinnośćińch Chrześćiańiz 
+ftwó fwoiego przejłepny / dbo, też Etoz. 
+by ricobály / bo oftabiaiy /. ts wys | 
+rzeożie fwoim / ifo. y wereouománis. 
+
+
+3ifapliny fie pottasat t Ay ideo. Sue 
+
+
+cbóczą fivoitgo frinifter /. tàt iriiniftrá: 
+
+
+Sypwrńttarye 3 Seniorámi ma, w. 
+
+
+my die 
+
+
+| 
+| 
+
+
+us Coetus. & ordinis Miniftrorum opera 
+
+
+TORENIEN. 
+
+
+'Difciplina, iuxta Canones SYNODA- 
+LES aget. Interim in grauioribus nc- 
+gocijs, falua cuique manebit prouoca- 
+uoadSvNopvM Diftridualem, Su- 
+perattendens autem,Seniores, & Patroni 
+jn $yNopo Diftrictus( citati à Delato- 
+rę duabus ad minimum ante 8 Y N.o- 
+bv M feptimanis) vt de crimine, ita de 
+ncgle&u officij & executionis Difciplinz, 
+iuftificare fe, & difcipling ipfi quoque 
+fubiacere debebunt. | 
+
+
+V III. | 
+
+
+Declarando Decimum tertium 
+Confignationis Articulum, fic fenti- 
+mus, ouiculas Cu à rs TI; nullius 
+Miniftri, Dominio & iugo ita fubijci de- 
+ere, vtiuftisintercedentibus caufis, & 
+circumftantijs, non liceat ipfis alteri- 
+
+
+xti: verbigratia , ratione habita circum- 
+tantix loci, & propinquitatis templi, hy 
+| | in fi- 
+
+
+STNO D. 
+Wyifeipline, wśleć / 9 one nád nim wetu 
+"Ranenevo Ssnodowych / wyłonymać, 
+Y vo [práwácb gtownieyfych / softavoa im. 
+odeztwdnie fie oo Synodu DWifwiEtowego. 
+A SPPERATTENDENS, SBNIORO- 
+wie,  PATRONOWIE ná Gynotiie 
+Difrittorwoym (84. obwiepczeniem obite 
+nidięcejo / przynańinicy Dwie Flisi i 
+przod Gynovum) ióło o wyfiepić / tóE 
+© miebbdięść wwrzedźie 4 w epequowaniw 
+DBifeipliny / wflifitować fis / « Dącplóne 
+gnosi bedo powinnina fobies | | 
+
+
+VIII, 
+
+
+Dełlórutoc Artykul trsynafty CO N: 
+SIGNACTET POZNANSKIET, 
+rosumiemy / $c owiecztiPdna CHRY s T ve 
+s0vvE śadnego imiftrd pánotoánitt / Y 
+(rst niemdię tăť poolegác / żeby 36 flue 
+fincni otolicznośćiómi á przyczynómi / nie 
+tnit wolnośći brutiego Sboru 4 y pos 
+*zędłu tiinifrow »flugowónia viy» 
+wóć / táto wzgledem  otoliznogći, 
+wicyfcó/ 6 bijtośći ościojó/ Y W pos 
+
+
+TORPFNIEN, 
+in (imilibus occafionibus, zquifque tati- 
+onibus & caufis — Quod fi veróaliqui 
+Auditores (candala excitantes, & impić 
+viuentcs, offenfi difciplina & reprchen: 
+fione proprij Paftoris, abeo fecędere, & 
+alterius Paftoris maioris licentiz, & 
+impunitatis peccandi caufa, cure fe 
+committere velint : huiufmodi, nul- 
+la ratione alterius. Coetus Minifter reci- 
+pere debet, praefertim fi ea de re, à pro- 
+prio illarum ouium Miniftro admonca- 
+tur. Porro in talibus negocijs nece(- 
+faria funt Miniflrorum colloquia, & 
+fincerz de his confiliorum communica-. 
+tiones. 
+
+
+jk IX. 
+| Nullus Minifter & Senior Spiritu. 
+| alis, adolefcentes, alumnos, & perfo- 
+. mas qualefcunque promotas à Miniftris. 
+aliorum Ccetuum ad fe recipiat, præ- 
+terquam fi honefta fuz dimiflionis & li- 
+bertatis à proprijs Miniftris ceftimo« 
+nium & literas fide dignas habeant & o=. 
+ftendant. Qui fecus faxitipfo oA poena, 
+1 E n Cra;. 
+
+
+STNOD. 
+
+
+— eecifiicb / á flufnych tatiach 9 
+przyczynóch. 
+
+Ale tefliby Etorzy Slubice / 5 gorz 
+Penie  cgynioc / 3 nieżbożnie: Żywioc 
+przed Difeiplino á firofowóniem wigs 
+freno päftersá feeieqo chéieli wfłepos 
+wáé / á infenw Pófterzowi bla wists 
+Bey wólnośći grzepenia / fie vo opiete 
+poddwdć :  tatich Saone miárt niema 
+Hiinfter Orugiego Sboru prziytmówńć / á 
+zWIaeza gdźieby wisc w ein oo tolafnce 
+go Irjuiftrá ib; byt nápominány. A 
+Yo tątich rzeczdch potrzebne fo ftiniftrovo 
+rozmowy / y fezyre (ie oPolo tego poź 
+rozumiewAnia: 
+
+
+Sabor inie y Senior Dichos 
+wy / nie ma wychowóncow / iilos 
+
+
+Ożienców / y ińtichtolwieE ofob / promos — 
+
+
+wowórnych ob Minifiroro trugich 5b94 
+rów prziyniować / cbybó trorżyby poz 
+
+
+t$obiego fwtgo ooftónia 00 fiooich o 
+
+
+wiafnych / 4 wólnóśći fiwóity swiss 
+dectwo d life muli; 6 potazót, A 
+
+
+Ftoby iż: czynił / pod Paán xo Jiwrós — 
+
+
+bowfin 
+
+
+TORFNIEN. 
+
+in Cracouienfi SvNono expreffa tene 
+bitur; tali enim trańsfugarum recepti» 
+one , cuerteretur Difciplina & bona e- 
+ducatio, ac probatio iuuenibus, & 
+incxploratis hominibus admodum ne= 
+ceflaria, quam plerumque improbi && 
+impij alumni declinare, & coram cafuges 
+te folenn 
+
+
+X. 
+
+In indictione Generalium | $v N05 
+DORV M, non videtur zquum; vë 
+femper omnium. SvPERATTENDEN- 
+TIVM fuübíctiptiones requirantur; præ» 
+fertim fi qui negligentes officium fuum y. 
+nobifcum Conuentibus Regni publicis: 
+hon inrerfint , nec quenquam in locum 
+fuum mittant: aut ad extremum had 
+de re certiores fa&i, rem filentio inuol 
+uant: tales enim in eo pallu fufiragiumi 
+iuum amittunt. Idem iudicandums 
+fi quis SVPENATTENDEN%YVM alis 
+qua in ré confcius fibi fit criminis ;. & cos 
+| gniiionem S Y NO D J metuat: is cfr 
+< proculdubio nunquam in Generalemi 
+».bvnoDVX M coníenürct. adeoque ta 
+| M EU Y idi 
+
+
+$*NOLD. 
+towftim Cignobsie voyrásono/ fimorsce — 
+cza podpada, Abowiem tábim zbiegow 
+prziymowónie byliby wywrocona Dis 
+feiplind / y oobre ćwiczenia / á probowds 
+nie miodym / 6 nie doświńoczonym iue 
+bíom potrsebne/ przed Étorym. 3voybli 
+voscbóxoáncg śli á nicabosmi/ fcbróniść fis 
++vdietać: 
+
+
+R. 
+
+XO fflábánis Benedlnych Syns 
+dów / nie ba fie rzecz fluBna/ żeby 34» 
+wśbdy mtdły być regquirowane wpytich: 
+Guperdtsendentow poopifs /.srolafesd/ 
+Wiliby ttorgy 3 nich sóniedbywałac pos 
+Yoinneáci fvootes / 3 námi né zieżośied» 
+J&oronnycb nie bywdli/ y nitogo né 
+foyin miegfew nie flók/ dbo náwet 
+€ teni obwiepczent bedac /  zómiczeltw 
+(cy w teg mierze votum fivew trcas 
+AM mób to / defit też tory 3 Suparittena 
+dtyw cznie fis być w czym voinym A 
+6 bot fie rosfovfu  Gynodowegó/ 
+tógi pownie mgoyby na Generálny | 
+Synod nie zezwoli / Y mwśjibyfmy | 
+go nis 
+
+
+TORFNIEN. |] 
+* nüifiquam à nobiscelebrari poffet. At 
+que hzc elt declaratio Artículi SYNODI 
+
+W ladislauienfiso&taui, 
+
+XI. DR SCHOLIS, 5 
+Vna Schola Generalis dzbet 'confti- 
+tui in meditullio Regni; inlocoapto. ` Iù 
+
+Diftri&ibus quoque, prout primariz, ita 
+& particularibus Scliolis à Ccetibus dili- 
+genter prouideri debet. 
+
+AR XIT. i: 
+
+. "OollectaadfonendasScholas fecun- 
+dum Petricouienfis Synodi Canonem 8. 
+item wladisiauień(is Synodi Canonem to. 
+abomnibus Patronis ex propria ipforum 
+drcà; pro confcientia cuiufque conferat 
+tur; Vcdent a fingulis rüfticisagrum ex 
+coleńtibus, fingulos florenos qualefcunq; 
+fundos & tenutas habuerint: ab aulicis au» 
+tem & cohdü&orum agricolarum arátris 
+in düplo videlicet florenos binos :eamqué 
+pecuniam intra tempus quod ad Calen- 
+
+| das lanuarijanni fequeütisintercedicred. 
+| dant finguli colle&oribus, ad id in Diftri 
+Gtibus, deputatis , Hzc autem pecu: 
+nia debét aíferuári in certo loco pró- 
+prij Diftrictus; ita vtaliquod cx caemó | 
+| lumentum €edat; quod: communitet 
+. conftitutum fuerit- illud autem 
+
+
+ETNO b. ini 
+go nies puc fec. A tác ift Dełlóróna | 
+
+rytui vo Synode W LODISŁAW=" 
+SA 1 A efinego, | | 
+
+
+imp Ba SZKOŁACH. ! 
+
+^jebná Sstolć ma być Goran in | 
+meditullio ná frueyfcu fpofobnym : wiis | 
+fcil Ciecb też / dóżo owaprzednieyfia/ cát 3 | 
+pértitutZrne Sztoly:.00 aboromepánevods | 
+ie być niig» 
+
+
+^ 
+
+
+XI. 
+Colle&a tá S3toly. wedlug Enos | 
+
+
+bu DiotrtowfFicgo Canonu Ofintgo: y wez 
+
+
+dług, Gynodu Vod iaw tigo Cano: tà 
+3Déicéteteto / ma bsc oo vefisefido jode. | 
+nów 5 ib wiafney ffrsynti/ weding fi | 
+Mmnienia 3loiona/ oo Zune velubàá po, | 
+Moótemu / iaficEohvtch tro dochody y taira: 
+$ávoy nia t d oo Dworflch y Rares | 
+Plugom in duplo, tolf / potopit/ d vog» | 
+dóć to piżypiego LIowegó Máta Coo. | 
+
+
+Collchigrow né to w 2DifErifGeeb obrónych» 
+
+
+€pieriobse méie być nd pewnym teleyii: 
+
+
+Y fivein Diftriéc/ żeby 60 nich Betpesga | 
+
+
+^E iski fobie poftrowio/ Erory ma być. | 
+| m Obrácae | 
+
+
+TORFNIEN. 
+| conneri debet, primum ad Genera: 
+lem Scholam; deińde ad particulares, 
+quz aliunde prouificnem habere neque. 
+unt, & ad aliasneceífitates E c cL gs 
+Dei Ratio autem huius Collecta 
+reddi debet, in $vNopo Diftrictuali. 
+Quod fi quis abfentium haac Colle- 
+| &am dare renuac, . Domini Seniores, & 
+Miniftsi , quilibet fuas ouiculas ad hoc 
+oficium Gloris D E „ © «dificationi/ 
+- Ecclefiz; admodum vtile hortari & inci. 
+tare tenebuntur. f 
+XIIL ; 
+Dominorum Seniorum Seeculari 
+| um, hoc quóque eft munus & proprium 
+| officium, vt inter fratres negocia, & fa- 
+| éta deuia, exhortationibus fuis refre- 
+| nent; ad ordincm re&um in omnire bo- 
+"na, & ad pietatem deducant, ör intere 
+niant: iurgijs X ltubus obuiam e 
+. ent: diífidia & controucrfias inter 
+Fratres diudicent & componant $ 
+ac pro vinbus Pacem X Cha iratem 
+| inter domeilicos Fidei"ioucant, in id 
+incumbentes ; vt quilibet . Frater 
+Chrifti- 
+
+
+FA 
+
+
+$TNOD, | 
+obrdedny : naprzod ná Guierdlno Gztów 
+Jit potym y na particwiarne / Étore 3inod | 
+fiufnego opótrzema mieć me mogo/ y 34 
+tym ná trie potrzeby KosciloLa BOZE- 
+€ 0. 2 licsbó 3 nich ma być nå Ziftvitios 
+wym ©ynodśite, A iefliby Eco ex abfen- 
+tibus s tey Nollefty fis wymawia! / máig | 
+pPónowie Stnierowie y HMiiniftrowie / tás | 
+śby fwoie owiecht:/ poEdzowanierm W yt 
+powinnośći ola chwały Bożey / á budow ds | 
+
+"it Bościoła tego / Do tego dobrego veynt | 
+uópomiinóć y przytoocśić, 
+
+
+xir 
+
+Panow SENIOROVV ŚVVIETSKICH 
+
+Wff też tá powinność y votafny vr5ob / — 
+ścby „Miedzy Xoralie fbrówę 4 pejfzpét | 
+3Oróżie ) nópominaniem ftooim báo» 1 
+wólij bo r5att we wofiyckiri DOdTYMI/ 4 
+
+y 09 pobośnośći wiedli à vfługowaii / | 
+oftwartóm d miezgodom zóliegdli / v 
+
+Pory à rożniee miedzy rádio {yoi 1 i 
+8 iednalt 7 wfielkim obyczdiam połoy 3 | 
+mtfość miedzy Ddomówtmi wióry 3de | 
+Wynawóliż e to fis ftdrńiocy żeby rác 
+
+
+Yi a Cbrzcśćie | 
+
+
+NS. TORENIENS- * 
+| Chriftianue, primum D EO, deinde & 
+| proximo in omnibus officium debithm 
+praítet : & quantum fieri poteft, ne 
+per aitationes ad ius & fubfellia iudicio. 
+rum mundanorum prodeat; iuxtaaper. 
+tum hac dere S Pin 1T vs Sancti Decré- 
+|tum;. CoR. 6. y. 1... Quod fi veto 
+ intercedentibus caufis incuitabilibus, ad 
+citationes & Proceflum iuris. alicui ex 
+| Fratribus, potiffimum. autem miferis 
+. Orphanis res deucnerit , proprium eft 
+D. Senioruim talibus Confilium fuppe- 
+| ditare, & modum monftrare, vt quam 
+rectiffime huiufmodi actiones , fine 
+| conícientiz. vulnere , & damno: ac ia- 
+| &ura (ua poflint expedire. 
+| > a VS 
+| Debent ctiam Domini Seniores 
+| Seculares diligenter intueri quomodo 
+| fe quifque in officio & vocatione fua 
+| Chriftiana gerat, & delinquentem ac eti- 
+Lam poít vnam & alteram admobiionem 
+| obftinatum Fratrem deferre. ud Palto- 
+| rein, vt fuper cum rigor difciplina ex- 
+|tendatur, peculiariter,- veros SĘ 
+A err e 
+
+
+PSTN ODT A 
+Cbrsesziónffi naprzód Bodu; 6 sáng ^ 
+y bliźniemu fwotemu we vofistéinm fit ve 
+fprówiebitotań / nit wytaczńlac fie ( tie 
+to bóć może) pozywanieni 66 prawa & 
+Gedow świńtowych / według tafnego © 
+tym iDcfretu Slows BozEGo 1, Cors O. | 
+verf. 1, Ck gosie wiec 3a praycsgnánt nież 
+Ychronionemi / oe poswoU é prawnych | 
+pofiepfow / tomu 3 Brády) d ofobliz 
+wie 3 irot mizcznych/ przychodźi: wiss | 
+fna Pdnow SEnNiroRovv ieff pówimiość 
+tót raośić / y pomógóć/ żeby táto naa 
+fiugnicy tdtie fprówy/ beż obrdzy fume | 
+nienie/ y bes BEoty é wpadła fwo ote | 
+priwowóć mogli. | 
+
+
+sé 
+
+
+powini też fo. PóńówieESE N r10- 
+ROVvIE SvvieTsCY pic, ofo mec / 
+na to / tatofie Eto 5 29ráciy wo fiwolm wez 
+zwani / y powimeośćińch €brscóctánffidy 
+raadit wyftepnego też po. nápontitioras 
+Jte vportgo  opowiedźieć  Defte 
+rzowi/ Ey eytenoovednü» 140. Mi Die 
+feipliny / 6 nmuidnowieie/ iefliby fio. 
+41 3 pawis | 
+
+
+e RE co 0 RE nory 
+
+
+& 7 FORPNIEN. 
+ Weprehendatur aliquis Frater, €viuft 
+cunque Status Śr "Vocationis à pecu- 
+nia mutuo data, pecuniam vel fcenus. 
+' verbo D t 1 prohibitum aut vfuram 
+quocunque nominc appelletur accipere : 
+& priuatus priuatim depeculari : ta- 
+lis it aliquoties ab ijs & Paftore moni- 
+tus: non tamen defiat , publice im 
+Catu, aut in SvNo po exeludatur : 
+ldem fentiendum de his qui impudice 
+latciuia (ua, aut fimili pecan gencre of 
+fendicula in &cclefia faciunt. 
+
+
+XV. 
+
+Confiderantes iftud, quam in maa 
+la & periculofa deueneriwus tempora, 
+| & quam toti Chuflianitati , ferula: iras 
+| Divina mmincant, denique quantas 
+Coecus fidelium C 8 & 15 TI oppreffio- 
+num & perfecutionum anguftias fufti- 
+| neat animaduertimus rem apprime efTe 
+| nccefldriam, vt iram Der publicispre- 
+. cibus cum ieiunijs, & maceratione Cor- 
+| porum inconípectu Do M 1N1Concordi- 
+
+
+R, zy 2 RB 
+
+EN O Doei wm 
+domiosieli o tin 3 Brdéiey / tdbigofis: 
+Eolwiek Stanu 4 wewánig / $c 0D piez — 
+nisdsy pożyzonych / plutebse / plát/ & 
+libws [ w Giowit Bo z v M zńbażde 
+na | iśtumtolwic: przeswifłiem náa 
+swońńo bierze [ priuatny prindtnego 
+3ośterólgo ] táfi ras y orugi oo nib / 6 
+żótym y oo Półtwżć napomiióny /» ies 
+fit tego niepryejtónie/ ma byos publice 
+wyłecony voc Sborsc/ bo ná $ v NO- 
+DZIE: tof mia być rosumcino o tyh/ — 
+trorzyby  miewjtydliwym  wfiercczene | 
+fmen fwoin/ ibo pocobnermit grzechów | 
+mi zgorfenie we Sborge BOZY M, 
+CZYNIĆ, | 
+
+
+XV. 
+
+Dważśiec to/ ná tátiefiny Gdfy ste 
+ńniebeśpieczne prayfli / éáto y nád Wys 
+tun Cbrseácianftvoer wife rogi gitz 
+wy BozEGo, $$borwiernyh SYNA 
+Bozrco widtity epprefaiy d prześlós | 
+Dorwin iet / baczyniy to byo$ rae pos 
+trzebrio / $coyfimy gniew Bo z y biagńli/ 
+pofpolitemi KU7edlitwóri/ 3 Poftcm 43 
+brigeuus (af náfyd prso pánem , 
+| VI 4 «Wes 
+
+
+(— 1 
+
+
+Oo "^ 
+
+
+RZS FE 
+| TORYNEBN. 
+| teromnes in omnibus ECCLESIIS nów 
+| ftris Euangelicis, temporibus & dicbus, 
+certis placare. ftudesmus. Vt vero. 
+ad hancremnoua non quzramusteropo- 
+| ra, dies confuęros, quos vulgo Angaria 
+| vocant, huiufmodi iciunijs & precibus: 
+| publicis quater in anno, dieamus. in- 
+| terc tamen alijs qiioque quam creberri« 
+| mis iciunijs, tam publicis Ecclefiarum ,. 
+| quám priuatis quoramu:s fideljuns, viam 
+| prxclufamnolumus;quin potius ad àa cx. 
+| hortamur, & incitarmus. 
+
+| 
+
+j 
+
+
+| XVI. 
+
+` Domini Patroni, pręcipue autem 
+Schiores, fedulam operam dabunt, vt: 
+|Sacre /£des [cu Templa, in quibus 
+| anitis Dininus peragitur, non defolen- 
+| eur, feddiligenterreftaurentur, & accu 
+|| rate ornentur, citratamen ciufmodi ora: 
+[cùm qui vllam idololatriz fpeciem refus. 
+|piat; aut praeferat. 
+
+XVII. 
+
+Domini PA TRO NT in que- 
+libet Cotu , in duas pattes noinina-: 
+tm, diuifi, | omnes cuiufque par- 
+tis'akernadm ( relićta tamcn aiio 
+(Ge. 
+
+
+aote E N ví — RA 
+náb EW ANE ELICKICH, <3ó[OW. 
+& tui pewnych. W notycih czójów 09 
+terg nie Butdłac/ żwyczdyne zbawnć Oni 
+Erre polpolicie. SZCHE DN H30voitmw/ 
+Vo titich poftow 6 modlitw po fpetitscb/ 
+cztery vay przez roË fobie nóżnaczeny f. 
+NT y in im iato naycaei ftti poftom/ 
+tát pojpolitonmi Sbotów BOZYCH, dto y 
+e[obavtti / dront nie aégrabsamy 1 âle o» 
+
+
+w ferisbo nid nápomüramy y pobutsamy. | 
+
+
+XVI. 
+5bory ábo micyfca te/ w Etorych fia. 
+
+Guisi BOZA. odprawuie/ fióróć fia 
+mag pán omic ParRoNowie, żwłaąc 
+fc Cxmiorovote / żeby nie byty puftofoz 
+ne / álcpopráxotonte y ozdobione iao napital 
+nies / tylo oprocz 9300b bfiwochwalftwo. 
+3foba niofocych « 
+
+X VIL 
+
+
+pónówie PATRONOJWIEWÓR | 
+
+
+Sóvm Sborsc/. má tvoie cześci fie nomina: 
+tim rosojielivofiy / báo £séc élteritata. 
+dle [ 5 Orugicy omne esit da 
+
+fy 3$ ŻONA 
+
+
+j 
+
+
+i 
+
+
+TORFNIEN. 
+alterius quoque partis veniendi liberta- 
+te ) adconuentusneceflarios fitere fe de 
+
+
+| bent fubcentura Ecclefiaítica. 
+
+
+XVIIL 
+
+
+De Ceremonijs interea temporis. 
+Conclufiones przteritarum S$ynodorum. 
+non immutamus, fed cuilibet Ocetui con- 
+fuetas pro libertate Chriftiana relinqui- 
+mus: & an exin vnam eandemq; formam 
+
+redigi queant, ad futuiz Generalis Sy- 
+nodideliberationem rcij- 
+cimus. 
+
+
+Finis Canonum. 
+
+
+1, CORINTH., 1. ©. 16. l 
+Quod fi quis videtur conten- 
+tiofùs cffe, nos eiufmodi confüc- 
+tudinem non habemus , neque 
+
+
+SCE. DEI. | 
+vírecr: 
+
+
+"SYNOD. | 
+Étenn wolność softdvouioc) mile bęć | 
+bwóć nd Bieśbśiech potrzebnych / (ub cen: 
+fura Eccleftailica. 
+
+
+XVIII. 
+
+
+O Ceremoniich ná ten cesas nie cbe 
+mienidiac Conciufiy przepiych Gynodow/ 
+śle Edżoemu Bborówi swyczayne/ weing 
+wolnośći Chrześćiai.flicy Zoftówuioc/ ng 
+
+przebiły Synod Geierálny deliberdcię / 
+o porownaniu ich / á pray wicosite 
+nie w ionita $orme/ eo 
+- Hidoartya 
+
+
+Dokończenie Kanenowi 
+
+
+1. COR: 11.16. di 
+
+A iefli fietto zda być fwarliwym) — 
+my takowego zwyczów nie mainy/ — 
+Sni Żiościoly Wole- i 
+
+
+dren 
+
+
+TOR FNIEÉ Na 
+
+
+APÓWSTYN: TOM: IL EPIST 
+
+
+| oLEXGULOad Cafulansm Presdyterh. 
+
+
+1 
+
+
+Sit ergo vna fides vniuer e, 
+
+
+que vbiq; dilatatür Ecclefiæ, | 
+
+
+tanqua itus in membris: Etiai | 
+
+
+| ipfa fidei vnira$, quibufdam di- 
+| uerfis obfer uationibus celebra- 
+tur, quibus nullo modo, quod ín. 
+fidc verum impeditur.. Omnis 
+
+
+enim pulchritudo filię regisin-. 
+
+
+trinfecus. Ila; autem obferuati-: 
+Ones, que varia celebrantur, in. 
+cius. vefte intelliguntur, vnde 
+
+
+| illi dicitur : In finbnij aureis 
+
+
+SURE varietate, Pilm: 44. 
+td ca quoq; veftis; ita diuerfis, 
+celebrationibusvarietur,vt non 
+
+
+| #duchis cótentionib.diffipetur. 
+
+
+MINIE 
+
+
+EE E 
+
+
+|VGVSTIN: TOM: TL ^EPIST: 
+86. ad Cafulanum, dii 
+
+
+| N Jechže tedy bedie iednó miárá 
+toBytticgo/Etozy fie voBeoste tośćiw 
+ga/ JA esciotá / idtóby wewnatrs w 
+cztontód : chociaż (má miiry io 
+ność/ nieftoremi vosriemi obrseo dto | 
+miby (lynetá/Etoze 5aonym fpofobens 
+tunut iefi piarodźiwego wwiecze —— 
+niegiodza. Abowieńi vofiytEá pies 
+ność cocti Erelevofticy wewnaśtz, * 
+A one obrzedy / Etote rożniezńchoż 
+wáne bywáia / o icy fie Bóle rozna 
+mieia Eoo iey t3ecsono eff rO fah, 
+Ożiech ztoćifłych pfirecindimni pisyos 
+
+
+Diána / Płalm: 4.4. 2i y. tá Bátd/ 
+niech tál toznemi obezeddmi vpftsso 
+ha begie / áby przeciwnemi tvari 
+minie bytć rospátpánae 
+
+
+trinis 
+
+
+MINISTRI ECI 
+CLESIARVM QVIIN 
+
+
+SYNODO TORVNIENSI 
+ADERANT, 
+
+
+| 
+M 
+
+
+KEnasMrs GLICZNEK, Eecloffe 
+
+Dx 1, Corfejfionü Ang u[lane in Maiori Palaa. 
+
+hias vperattendena fao © fratrum [Borum no. | 
+mine fu bfcripfit. 
+Simeon T beophil.Turnomiu:, Eccle fsrans | 
+Orthodoxarum Conft/fionk Bobemicg inMa- 
+
+— dari Polonia Superattendens, Prepofftus Ofira» 
+rogenfir, fiio © [Patrum [Borum nomine mani 
+propria f«&feripfit. 
+
+1 Francifeu lezeritima , Superattende;u Ec- 
+| eleffarum Conjejimum. Heluetice in Minori 
+| Palonia , fuo © fFatrum [soruns nonsine fub- 
+| (oripffi manu propria. 
+| Co Andreas Chrzaflewfki, Minifler Sancli E» 
+usxgelij in Lithuania, Confenfuws pium ap- 
+i probas meo Cr [Patrum nomine fahfcribo. 
+qe acobw Pepomfki, Mixiffer Sancli: Esas 
+| geli, Canfeniwna pium approbans ; meo © fis- 
+Nus in Liiwanie calidas Ben inc [ob feribe, 
+Philippus 
+
+
+SYBSCNIPT 
+
+
+Pbilippre Bochwie Gracowienfu, Minifen |. 
+Verbi Der Kerdanom: Senior Rejlledióa i 
+«b. Eccle fis Lithuanicis legatus , manu press 
+Dota :fabforiba. 
+
+- Matthias Bancouisu, Miniflee Verin Dra 
+Sercienfir, Senior Diftriólma Nowogrodenfity 
+manu propria [i:0feribo, 
+
+lohannes I wcinius, Minifler Chlebonien= 
+fer Senior Transuclienftt,ab Eccleftis Litbua- 
+nici Legati, man propria. 
+` Stanijiau Minuidiu,Minifler CARISTE 
+Neapol. vpitba , ex Lithuania Legatus mana 
+proprias. | 
+
+Georgius Płotkomfki, Paflor Ecclefie Wigs- 
+nenfis in Lithuania mann propria fubfcribas 
+
+Nicolas Trzćir/ki, Senior Eccleftz Podla- 
+chienfft mant propria. 
+
+Ioannes Choćimow(ki , Palatinatis. Ro fte 
+nancius, C Senior Spiritualie, fts 69 fratrzara 
+fuorum eirsdem Palatinatus nomine jud fcri- 
+piit miana proprias. 
+
+D Bartbolomaete Falconius WS. Confenior 
+iflriclas Rujfie e Legatus fabfcsipjit manu 
+
+Es jj galim fat fciip) 
+| Petras Tarnouim, Miniffer Demsónicenfit. 
+C Senior cwims Radzieicnienfir maku brcpria. 
+Uaniel 
+
+
+. Fo$wBSÓORTRT: 
+| Daniel Mikotaienfki , 1a Ecelefia Radzie 
+Yosienff Confeatot, C& Verbi. Der Mi nifer 
+Synodi Generali Notaris publica, fe bferibh, 
+(Deanna Gisck, Paffor Ecclef Lefaenftr, 
+| Chrifiopborus Mnfonims y Przpojtma Eccles 
+ffe Cofminenfis, 
+Matthias Rybinima Eccleffe Pofaanienfet 
+Minijler. iw 
+Andreas Colenffr, Ecclefte Gotachonitene, 
+ff Minifier. Seniora Eccleffarum Cons 
+féjffons: .Babemicay im maiori Fols 
+E nia, ec. . : 
+Petrus Drejnenfte , Senior Dia efesi Pow. 
+gorzelienftr, [uo ©> featrum nai heynbfert- 
+Df mans propria. , E 
+Laurentiis K arfzicita P lenfry  Seuiop 
+| - Diżcefie Pofaanienfts Confeyjiowe Aagtfha: 
+"na, Miniller in Gnin, f e jPstto rà nomine 
+fabieripfet, 
+Gregori us Żarnonecim, Mis: fer I laft 
+a uienfij, Legaus Difirief us CoEencinenjfs, 
+Martins Dinicius Smilowitanus, Verbi 
+Der Miniffer in Zalede, Confenior Diftri- 
+us Chencinenffz, [uo © caterorum featrum.s 
+s Romine, 
+
+
+Franci- 
+
+
+w 
+
+
+VBSCRIPT. 
+| Francije us Stancavus, Ecclefje DEY ghe. 
+e in Włlodiflaw Paflor, Legatus traóus | 
+| Gbencinenftr, 
+
+«x. Francifcus Pl. Seceminita,Chmielnicenjós 
+€ Sedzieionienfis Ecclefie Minifler, Lega- 
+tus mius ex Difiricłu Chencinenfi , mant 
+propria fubferipfit, 
+
+Ioannes Dufcotisz , Legatus Diflicius 
+Sezdomisienfis manu propria». 
+
+Joanne Sta(fowitu, Legate Difirictis Sens 
+Womirienfes manu propria». 
+
+Chriflophorus Kraivfti, Ecclefaffe« Liehli: 
+enfer , Legatus Diffriflu eiufdem, M. Pa 
+
+Joannes CluentMa, Celio I żecicenfit Mi- 
+vifler, Diflrictna Lublinerfr 15 INfemette; fub 
+[cribo manu proprias. | 
+
+oannes Pyatarità, Mimifter Cefe njis, Legà: zi 
+tus Ecclefiarum que funt in Difiričiu Zatoris | 
+enfi, c Ofniecinen/i, Jka € aliorum fratrama 
+nomine. 
+
+cAlberta Myfloutis, [ESY CHRISTI 
+„Minifier, Paflor in Krylom, Confèffsonú Hel 
+etice, fabfcripff t manh propria». | 
+
+Stanilas à Grożno, Minifier C HR uar I 
+în Chom[lomo , in Diflritlu Keizenft Confef: 
+dioni Heluetica, manu proprias, 
+
+^) 
+
+
+| 
+J | 
+
+
+Clement 
+
+
+„SVBSCRIPT. 
+
+Clemens Agnelis, Clodauienfic, Miniffer | 
+$n Kościot, manu proprias. . | 
+
+Valentinus Curio Halenfir , Ecclefie Rae 
+dzieionienfis Mizifler, ©: Schole Moderators 
+| Jaanu proprias. 
+| lacobus à larocin Prufki, Minifler Verbi 
+| Der inŁudziczko, Confeffiomi Heluetices 
+manu proprias. 
+
+Staniflaus Groniciut, Minifler Perbi DEL 
+in Zerkow, fuo © fuorum fratrum nomine, 
+manu propria», 4 
+
+
+Nicolas Hermes Ecclefie Cieninenfts Mie 
+
+
+nifler. 
+
+Paulus Orlik, Croto(finenfis Eccl: Minifleré 
+^ Ioannes Campenfts , Minifler CSR 15v 
+à» Ecclefia INiemcinenff,manu proprias, 
+
+cAndreas Syluanza, Minifier Ferbi D x1 
+in Barćin manu proprias. € 
+
+Samuel Ortik, Wifinenfis Minifler. M.P, 
+
+Joannes Turzouius, Iufiri Domini Pala 
+
+tini Breflenfés Cnianienfis Concionator due 
+lice manu propria.» 
+
+Stani[laus Stauenfis, Minifler Ferbi DEI 
+
+| in Briefkorzyfiwa. 
+
+Ioannes Pigelius, Paflor Ecclefia Piranen 
+
+fis, Conféjflonis Heluetice, , | 
+
+
+DOME 
+
+
+| GROS 
+DOMINORVM PA 
+
+
+TRONORVM ECCLESIARVM 
+EV ANGELICARY M, QVI IN GE- 
+nerali Torunienfi S y N o DO inter: 
+fuerunt Subferiptiones. 
+
+
+ÅND REAS LESCZTNSKI, de 
+(— Lefo, Palatinus Breflenfis Cziauienfis, 
+perfonaliter prefens fubferipfét manu proprias, 
+Joannes Abramoibicg , Palatinus Minfcen- 
+E: Capitaneus Lidenftt; ex Magno Ducatu 
+Lithuanie; perfanaliter prafens fubferipfik 
+manuprop:. as, 
+| eAMdamte Balinfti de Chbomiaza', Caflella- 
+us Bidgoflienfis, Capitaneus Crufuicenfisy . 
+prafens [ub[Gripfit, manu propria.s. 
+| lufiró Domini Conftantini Duch Ofira 
+genfér, Palatini Küauien[it Legatis ad pre- 
+
+
+stem Synodum, Cajparus 1.ufftonfLi, mae: 
+
+
+Vis proprias | 
+
+Magnifici Domini Stanifiaż Goflom/ki, 
+de [ eżenice Palatini Rauenfir, erc. Legatus 
+ad prajentem Synodum Nicolaus Tyżylatowe 
+Skr, manu propria $ 
+
+
+2 Dla- 
+
+
+SV BSCGR EPT. 
+
+Stani|laus. Szafraniec, de Dieftoma Skała: 
+{niea Palatinus Sendomirienfis ) Tribunus. 
+Cracosien/f5, 
+
+FREE y wiento(laus Orzelfti ab Orle, Capitaneus, 
+-RafGieioieien/fs, Director Synodi, manu proe | 
+prias, 
+
+QAMidreas Rzeczycki Succamerarius Lu- 
+D menfis ©> Eccleltarum eiufdem Palatina- 
+tes Nuncius mann proprias, - 
+
+Petrus Gorayfki de Goray, Nuncius Eccles 
+firum Palalinatus Sendomirienffr , mant, 
+proprias. 
+
+Chriftopborms Rej, de Nagłowice Dapifer- 
+Lublinenfis, ab Eccleffá Palatinatus Lubli- 
+nen[is,Belzenfit, © terre Chelmenfis. nunci» 
+ms, manu proprias, ` 
+
+. eAndreas ‘Szafraniec de Pieffkoma Skąfź, 
+Chpitanens Eelowienfis;manu proprias. 
+
+Hieronymus Abrabamomicg, Tribunus Li- 
+den(rs, ex. Magno Ducatu Lithuania, mann 
+proprias. e 
+
+| Georgins Latalfki Senior, Comes in Labi: 
+
+| fom»! Palatinides Pofnanienfis, manu pros 
+
+prias, 
+Laurentius Skarbek Capitaneus Lucinene. 
+
+
+| f^ pana propria, 
+
+
+Sendis 
+
+
+HE f 
+&VBSCRIPT - 
+Sendinoius Comes ab Ofirorog , mani pros 
+prie. | c 
+efndreas Krotofki , Palatinides Inojmiadie 
+flaaienfir, manu propria. 
+eAndreas Zaremba de Calinowa, manu 
+roprian, 
+Ioannes Chrifloporfki, Dapifer Siradienfer,, 
+manu proprias. 
+loannes, Niemoiewfki, Index Caflrenfft; 
+dnowłaaijłanien(is. 
+Laurencius Niemoiemfkis 
+Marcianus. Niemoiew/fki, 
+Alexander ANiemaoiew/kt, 
+Nicolaus Rożez/ki , Index Terrefirk Diac. 
+wiad:/łanien/it, manu proprias 
+Ioannes Rufjnożfki , Vi ewilifer Palatimaa 
+Wnatas EE -A manu propria. 
+Martinus Trlefki , Dapifer Inoutadifía-. 
+sicnfis, manu propria. 
+Gallus Kofciel/ti, Subiudex terrefiris Bres- 
+fłenfis, manuprapria. 
+Joannes Modháog; Venator Inoladiflauis 
+enftr, manu propria, 
+„lacobus- Świerżew/ki, de Lefeze , Nancińć 
+ex Cain Radjioionienfé ch 
+
+
+Qa — dius 
+
+
+| 
+i 
+| 
+
+
+| 
+
+
+| 
+
+
+^ $VBSCRIPT, 
+
+
+Albertus Kofciclfti ab eodem celu Nant 
+eiut ad STNODP M. 
+endreas Grodziecki, 
+Martinus Bukomiecki,de Bukowiec, 
+| [pannes Sachorzem/ki. 
+Matthias Siedlecki, 
+Cbriflaphoras Bardzki, 
+
+Petrus Zychlinfti, INuncij Ecclefiavums 
+Orthodoxarum ex Maiore Polonia, fuo © fia» 
+irum fuorum nominibus fubfripferunt, 
+
+Martinus Kreza,mannu propria. 
+Martinus Wichorfki, Notarius Caffrenfie 
+
+Radzieionienfir; manu propria. 
+|. Caparus Kempfki, manu propria. , 
+Simon Ofiromecki, manu propria, 
+eAlbertus Dorpon/ki, manu propria. 
+cAlbertus Gadecki, manu propria, 
+Staniflaus Cikowfki, manu propria. 
+—— Staniflaus Skorulfhs. ex Magno Ducati 
+Lithuanie. | 
+Jacobus Broniew/ki, manu propria, 
+
+- Joannes Koryćin/ki de K orytnica sex Sira- 
+dienfi Palatinat manu propria. 
+
+Martinus Bronienfkiy S 
+
+Martinus Chrzaftow/ki, Nunc ex Palati- . 
+matu Rufiia, fuatd fratrum [uorum eiu[(dem2 
+Balatinatns nominat manu proprias, 
+
+
+SV BSCRIP T. 
+WV Petrus Palcze ewfki, ex Difiricha Zatorienf | 
+
+
+Nuncius, manu propia. 
+Albertus Z Bozy Zakrzemfti, Iudex Ca. 
+flrenfis Radzieiouienfft, manu propria, 
+Z Bozy Zakrzew/fki, manu propria, œ 
+Gregorius Z Boży Zakrzewfki. 
+
+y Albertus Zycblin(ki, manu propria, 
+Andreas Kryfkomfki, manu propria. 
+Sedeflianus Granowfki,manu propria, 
+loannes Bokiey Zapiftamfti , ex w 
+
+Ducatu Lithuania, w 
+Raphel Sofe Zlirofti, Notarius C P 
+fs Lidenfifg es Magno Ducatu Lithuanie, 
+manu propria: 
+Petrus Gotuthomfki. A | 
+Andreas Offoli , Ecclef alat Palatina. 
+tus $endomirienfis gnc, mant propria, 
+loannes Lipfki de Iigsebniti, manu prop. 
+Przeclaus Lafkomfki manu propria. 
+Raphael Naomoiieyfti, manu propria, 
+loannes Wa(fonfki, manu propria, 
+Ioannes Coffomfti , Vi scécepilaneuE Dyba» 
+nien[rs. 
+
+Joannes Wroyfeinfti, manu propria. 
+
+Michael Paledz&i, manu propria, ` 
+
+Bernhardus Tlocki, manu propria. 
+
+
+lanufius 
+
+
+pu UUSvBSCcRIPT 
+
+to ostantiffus Lubow/ki. TREA 
+
+|. Paulus Gniewkow/ki. — 
+Cafparus larużel Brźeńmick, — — 
+Balibafar Rachocki, Medicine Doctor, 
+
+|| edeuritur Girck, Senior Secular Ecclef 
+„ PofiarVen]itsConf figi Bohenisg fao © d 
+
+lorumiflatrita ehufdem cuius noinine, manti 
+
+propria. 
+
+Chriffepborus Ridt, Corfefffonem Auguffà- 
+eam profitent, €r Senior Cetus Pofnauienfrry 
+ffe feribo Confenfui, manu propria. i. 
+
+Cafparus Hampel, Nuncius Ecclefie Po- 
+fnanienfis; manu propria. | 
+
+Georgius Gelbar,Nuncins Cetus Pofaani. 
+enjis manu proprias, 
+
+
+Ab HeBRZos 12. Ye 14. 
+Pacem fetamini cum omni- 
+bus, & fanctimoniam: fine | 
+qua nemo videbit D O: 
+
+

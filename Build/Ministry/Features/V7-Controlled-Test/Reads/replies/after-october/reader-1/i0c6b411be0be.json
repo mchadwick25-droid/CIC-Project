@@ -1,0 +1,14 @@
+{
+ "item_id": "i0c6b411be0be",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "When Athanasius wrote that the Word became man that we might be made God, what he meant was that the Logos entered human nature to heal it from within.",
+   "source_words": "salvation is participation in God's own life (theosis), not only pardon",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.jesus positions and text ('he was made man that we might be made God'). The formula's own claim is deification: sharing in God's life. The answer states as fact that 'what he meant' was healing, and so puts its own gloss in place of the formula's point. The gloss is not marked as interpretation. The cited Athanasius passage (De Incarnatione 8-10, 54) is unresolved, so nothing in the supplied texts supports this reading of his intent. The lexicon alx.term.theosis also ties the formula to sharing in God's life, not to healing."
+  }
+ ]
+}

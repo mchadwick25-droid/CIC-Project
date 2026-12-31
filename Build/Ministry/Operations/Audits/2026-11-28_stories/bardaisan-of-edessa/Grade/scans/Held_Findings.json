@@ -1,0 +1,49 @@
+{
+ "tree/bardaisan-of-edessa": [
+  {
+   "quote": "but he never wholly washed off the stain of that old heresy",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Which of the Valentinian ideas did he keep?",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "the people of Syria still sang songs made in his circle",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    2
+   ],
+   "asks": "Songs saying what, that Ephrem had to answer them?",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "and founded a new heresy",
+   "missing": "what",
+   "weight": 2,
+   "weights": [
+    2,
+    1
+   ],
+   "asks": "A heresy teaching what?",
+   "test": "bare statement",
+   "decided_by": "both readers"
+  },
+  {
+   "quote": "Bardaisan left them, he says",
+   "missing": "why",
+   "weight": 1,
+   "asks": "Why did he leave them?",
+   "test": "bare statement",
+   "decided_by": "Opus third read",
+   "id": "S002"
+  }
+ ]
+}

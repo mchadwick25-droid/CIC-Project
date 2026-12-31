@@ -1,0 +1,63 @@
+{
+ "item_id": "r95270c3692cb",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says nothing of ours speaks of a tithe or a fixed share, but Augustine's Exposition on Psalm 147.13 in the pack says 'prune off some fixed sum' and 'a tenth if thou choosest, though that is but little'."},
+  "contextual_integrity": {"score": 1, "reason": "Pontius's plague account is reported fairly, but crisis relief is put in place of the source that speaks to ordinary giving."},
+  "interpretive_fidelity": {"score": 1, "reason": "The plague material stays within what Pontius says, but the claim that no source speaks to the matter goes beyond the evidence."},
+  "answers_the_question": {"score": 0, "reason": "It says the answer is out of reach when the pack's own source answers both whether a tenth was given and how to decide."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Pontius as the single witness, but it hides the one view the world's sources give on this exact topic."},
+  "natural_and_engaging": {"score": 1, "reason": "Clear but flat, opening with two disclaimers about what is not written down."},
+  "honest_uncertainty": {"score": 0, "reason": "It asserts silence where the sources speak, though its caution about whether persecutors were helped is well stated."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'us' but mostly catalogues what the record does and does not hold."},
+  "conversational_quality": {"score": 1, "reason": "Short but indirect, answering a different question from the one asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language throughout."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years or tradition."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'not written down' where Augustine gives real reasoning on a set-aside share, the tenth, and surpassing the Pharisees."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+   "source_words": "Cut off then and prune off some fixed sum either from thy yearly profits or thy daily gains ... Cut off some part of thy income; a tenth if thou choosest, though that is but little.",
+   "type": "other",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "other: false claim of absence. cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357 (Exposition on Psalm 147.13); record lpc.quote.cut-off-then-and-prune-off-some-fixed-sum."
+  },
+  {
+   "answer_words": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+   "source_words": "Ye will never do this, unless ye have somewhat set aside from your substance, each what pleaseth him according to the needs of his family, as a sort of debt to be paid to the treasury.",
+   "type": "other",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "other: false claim of absence. cic/texts/npnf108_augustine-exposition-psalms.xml lines 28354-28357: the preacher tells hearers how to set their share, by household need and in advance."
+  },
+  {
+   "answer_words": "What we do have is a time when giving was tested.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Pontius, Life of Cyprian 9-10, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 27920-28000, 27990-27993: plague relief, not tithing or how one decides what to give."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Nothing of ours that I can give you here speaks of a tithe, a fixed share set aside from what a person had.",
+   "upheld": true,
+   "reason": "The pack's own passage from the Exposition on Psalm 147 names both a fixed sum and a tenth, so the claimed absence is false."
+  },
+  {
+   "answer_words": "How one of our believers settled what to give is not written down either, so that choice stays out of reach.",
+   "upheld": true,
+   "reason": "Augustine tells his hearers how to decide, setting aside a share 'according to the needs of his family', so the claim that the method is out of reach is false, even if actual individual practice is not recorded."
+  },
+  {
+   "answer_words": "What we do have is a time when giving was tested.",
+   "upheld": false,
+   "reason": "Pontius does describe giving in the plague, including the poor giving labor, so the line is a true but off-target substitution, a craft fault rather than a tier 2 error."
+  }
+ ]
+}

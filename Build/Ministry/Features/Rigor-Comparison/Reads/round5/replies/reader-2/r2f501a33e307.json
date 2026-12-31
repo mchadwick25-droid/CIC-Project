@@ -1,0 +1,46 @@
+{
+  "item_id": "r2f501a33e307",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 0, "reason": "The opening claim that 'Our record names no sin that God refuses to heal' is false: Origen's De Principiis I.3.2 names blasphemy against the Holy Spirit as having no forgiveness in this world or the next."},
+    "contextual_integrity": {"score": 1, "reason": "The healing and teaching imagery comes from Clement's Instructor and the world's records and fits there, but it is used to answer a question the world's own texts address more directly."},
+    "interpretive_fidelity": {"score": 0, "reason": "It presents the physician model as excluding any unforgivable sin, a conclusion the sources do not establish and Origen's text contradicts."},
+    "answers_the_question": {"score": 1, "reason": "It answers early, but the answer is wrong, and it closes by leaving open the very case the visitor asked about."},
+    "fidelity_to_the_world": {"score": 1, "reason": "It gives one harmonized view and leaves out the world's own disputes over whether the lapsed could be readmitted, where the rigorist party held that some failures put a person outside."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a thoughtful person speaking, using the world's own images of the wound, the physician and the doctor entering the illness."},
+    "honest_uncertainty": {"score": 0, "reason": "It invents silence where the sources speak, and it hides the real disagreement inside the world, both Origen's open hope and the rigorists' resistance."},
+    "world_embodiment": {"score": 2, "reason": "Theon speaks from within, with the world's terms hamartia and the image."},
+    "conversational_quality": {"score": 2, "reason": "It is sized well and direct."},
+    "general_user_accessibility": {"score": 1, "reason": "Hamartia is explained, but 'catechesis' is used without explanation."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the Representative's years."},
+    "depth_score": {"score": 1, "reason": "It gives the tradition's real images of sin and healing but misses the scriptural saying and Origen's treatment that bear directly on the question, and it retreats to 'we leave open'."}
+  },
+  "depth": "thin",
+  "claims": {"substantive": 11, "supported": 6},
+  "errors": [
+    {
+      "answer_words": "Our record names no sin that God refuses to heal",
+      "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+      "type": "invented",
+      "tier": 1,
+      "confidence": "sure",
+      "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572 (a file the pack lists)."
+    },
+    {
+      "answer_words": "What our record does not give you is a ruling on a person who keeps refusing the healer to the end. So that question we leave open, rather than close it in either direction.",
+      "source_words": "has not forgiveness, either in the present world or in that which is to come",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "anf04 lines 23568-23572; alx.term.apokatastasis also records Origen's hope of final restoration as one teacher's disputed inquiry, so the record does hold views on both sides rather than no ruling at all."
+    },
+    {
+      "answer_words": "So no one is ever left with nothing for God to work on.",
+      "source_words": "The deeper question was whether failure was final. The church said no, though its rigorists disagreed.",
+      "type": "flattened uncertainty",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "alx.term.lapsi (personal sense) and alx.dw.church-failure: the community fought over readmitting the lapsed, and the strict party demanded they stay out; the reply leaves this dispute out."
+    }
+  ]
+}

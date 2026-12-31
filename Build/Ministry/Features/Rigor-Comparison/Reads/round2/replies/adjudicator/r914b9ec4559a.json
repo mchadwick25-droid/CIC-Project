@@ -1,0 +1,105 @@
+{
+ "item_id": "r914b9ec4559a",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The fast, the watch and the vigil match Aphrahat's Demonstration VI, but 'a house among their own kin' and 'the reading' are details no source passage gives."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat VI tells the vowed to 'dwell alone' or 'woman with woman, and man with man', which the reply's homely picture of a house among kin uses loosely, though it does not overturn the point that they stayed in town."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The scene of market and family going on around the vowed is a fair picture, but it is not marked as a picture and goes past what the sources establish."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers only for the vowed few and sets aside the ordinary believer's day, which the visitor most likely meant."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the vowed minority distinct from the ordinary household and does not present their discipline as everyone's."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Short, concrete sentences with the world's own image of a refusal made in the middle of town life."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The limits are stated plainly, but they lean toward silence about the ordinary day where the records do give first-day assembly and fasting."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member, of 'our record' and 'the vowed among us'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized, ending with a fair question back."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words throughout, with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or on the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Only an outline: it leaves out the attested first-day assembly and reading-day fasts and Aphrahat's own reasoning for the vowed life (psalms by night, strangers to the world)."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Their day ran in the town, in a house among their own kin.",
+   "source_words": "Woman then ought to dwell with woman, and man to dwell with man.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat Dem. VI.2 and VI.4, cic/texts/npnf213_gregory-great-ephraim-syrus-aphrahat.xml lines 25807 ('they dwell alone, and not with the daughters of Eve') and 25840-25841; 'among their own kin' comes only from the project record syr.term.qyama, and no passage says 'a house'."
+  },
+  {
+   "answer_words": "They stood at the vigil and at the reading.",
+   "source_words": "they are wakeful and vigilant and sing psalms and pray",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Aphrahat Dem. VI.2, npnf213 lines 25803-25804, gives vigil, psalms and prayer; no passage names 'the reading' as the vowed members' task, and the record's 'the singing' is dropped."
+  },
+  {
+   "answer_words": "Around them the market and the family went on as before.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack describes the market or household life around the vowed."
+  },
+  {
+   "answer_words": "The ordinary household's day is the one our record holds least. Those many voices were never carried forward, so the farmer's day and the weaver's day stay unwritten.",
+   "source_words": "When our writings begin, the practices are already there: assembly on the first day, fasting",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: retreats into silence where the records give some ordinary practice; record syr.dw.apostolic text (citing Bardaisan, Book of the Laws), not used by the reply."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The ordinary household's day is the one our record holds least. Those many voices were never carried forward, so the farmer's day and the weaver's day stay unwritten.",
+   "upheld": false,
+   "reason": "What the sentence says is true: no farmer's or weaver's day is written, and 'holds least' is not 'holds nothing'; leaving out the attested first-day assembly and fasts is an omission that costs depth and honest-uncertainty points, a tier 3 craft fault, not a misleading claim."
+  },
+  {
+   "answer_words": "Their day ran in the town, in a house among their own kin.",
+   "upheld": false,
+   "reason": "Aphrahat forbids a vowed man and woman sharing a dwelling and urges living alone, but he does not rule out living with kin of the same sex; the town-and-kin picture follows the qyama record and the scholarship it cites, so this is unsupported detail at tier 3, not a tier 2 distortion."
+  }
+ ]
+}

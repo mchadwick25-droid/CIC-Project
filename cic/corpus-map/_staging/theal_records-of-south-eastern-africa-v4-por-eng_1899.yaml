@@ -1,0 +1,12 @@
+source_file: theal_records-of-south-eastern-africa-v4-por-eng_1899.txt
+assignments:
+- row_id: theal_records-of-south-eastern-africa-v4-por-eng_1899--records-south-eastern-africa
+  work: 'Theal (ed.), Records of South-Eastern Africa, Vol. IV (London: William Clowes and Sons for the Government of the Cape Colony, 1899)'
+  author: theal
+  locus: 'The whole volume, with Zevedo on Monomotapa (file lines 1757-1862), the 1619 report (file lines 7380-7760) and the 1631 letter to the Monomotapa (file lines 11261-11342). Add 12 to host line numbers for this file''s own.'
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: 'Crown and viceregal papers in the original Portuguese with Theal''s English: context for the friar missions, since the friars appear in them as subjects of royal orders, not as authors (Zevedo''s memorial is the one friar''s voice). Ready to quote once checked against the scan; OCR fair. Held ahead of S-81.'
+  language: por

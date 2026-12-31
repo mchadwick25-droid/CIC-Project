@@ -1,0 +1,81 @@
+{
+ "item_id": "ib0d0e29d4f5c",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The 1 Clement 42 chain and the Justin 67 reading match their passages, but the Papias saying is given as his own words although no Papias source is cited, and the cited record only says he is 'remembered for holding' that value."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "In the answer itself, Justin 67 is used as the Sunday reading it describes and 1 Clement 42 as the chain of sending it lays out; the loose citation of 1 Clement for writings beside testimony is the record's, and is logged as a tier 3 reading-note error rather than scored here."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The Papias inference is properly marked ('That is our reading. He does not say so himself.'), but 'Whether it holds up ... we cannot close it for ourselves' puts a modern doubt about the apostolic line into a world whose source states it 'with full assurance'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It names the sources (apostolic preaching, memoirs, prophets) and the path (handed on, successors appointed, read aloud) at the start."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The reading practice is scoped to Rome, and Justin and Papias are named as individuals rather than made to speak for the whole world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly plain and concrete, but stacked disclaimers ('we cannot close the question for you', 'We should say plainly, too') make it a little stiff and defensive."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It handles the thinning chain well, but it invents an in-world doubt about the apostolic line and states 'none of us claims to have known an eyewitness' more flatly than the Papias evidence allows."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within the assembly, but 'Whether it holds up the way we said it does is a real question' is a modern historian speaking."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Three short paragraphs suit a two-part question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain terms throughout, with 'Old Testament' anchoring what 'the prophets' meant."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Whether it holds up the way we said it does is a real question. So we can show you the claim; we cannot close the question for you, because we cannot close it for ourselves.",
+   "source_words": "Having therefore received their orders, and being fully assured by the resurrection of our Lord Jesus Christ, and established in the word of God, with full assurance of the Holy Ghost, they went forth",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42, anf01 lines 1840-1870. Clement states the chain with full assurance. The Contested rating in pahc.witness.how-we-know concerns personal contact with an eyewitness, not whether the apostolic line of appointment 'holds up'. Having the world say it 'cannot close it for ourselves' projects modern historical doubt into its voice. The second reader's finding is upheld at tier 2."
+  },
+  {
+   "answer_words": "We should say plainly, too: none of us claims to have known an eyewitness ourselves.",
+   "source_words": "Contested/Inferential-Thin on whether any of this world's own primary voices had personal contact with an actual eyewitness - none claims to",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.how-we-know divergence_note (project-authored; the reading note shares the error). The answer then calls Papias 'one of us'. In the fragment Eusebius preserves (Church History 3.39.4), Papias reports what 'Aristion and the presbyter John, the disciples of the Lord, say', in the present tense, and Eusebius (3.39.7) reads him as their hearer. The matter is contested, so it should not be stated flatly, still less supported with Papias. Both readers found this at tier 2 'unsure'; upheld at tier 2, raised to 'fairly sure' because the conflict is internal to the answer's own named witness."
+  },
+  {
+   "answer_words": "One of us, Papias, said he valued the living and abiding voice above what he could get from books.",
+   "source_words": "a value this world's own figure Papias is remembered for holding",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: attribution with no cited source. pahc.witness.how-we-know tensions; neither cited source (1 Clement, Justin) contains Papias, and no passage is supplied. The words do match Papias in Eusebius, Church History 3.39.4, so the attribution is true but unsupported within the item."
+  },
+  {
+   "answer_words": "We read what the apostles wrote alongside the apostolic testimony still handed on among us - no settled edge yet.",
+   "source_words": "And thus preaching through countries and cities, they appointed the first-fruits [of their labours], having first proved them by the Spirit, to be bishops and deacons of those who should afterwards believe.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 42 (anf01 lines 1840-1870) is cited by the project-authored pahc.witness.scripture-and-testimony for 'apostolic testimony as the measure of legitimacy, alongside Scripture'. The passage is about church order and says nothing about apostolic writings beside oral testimony. The second reader's tier 2 is reduced to tier 3: the claim is sound in substance and has partial support in the supplied Justin 67 (memoirs read) and in the record's Papias value (the living voice). The fault is the record's loose citation, not a misleading claim in the answer."
+  }
+ ]
+}

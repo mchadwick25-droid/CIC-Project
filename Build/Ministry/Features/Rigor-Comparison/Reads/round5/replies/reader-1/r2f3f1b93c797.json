@@ -1,0 +1,38 @@
+{
+ "item_id": "r2f3f1b93c797",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "Nothing it states is false: the covenant's service and the reconstructed Nisibis morning match the records, and no quotation is used."},
+  "contextual_integrity": {"score": 2, "reason": "The reconstructed morning is offered openly as built from pieces, as its record requires."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the morning as reconstruction and claims nothing about feelings or daily trades."},
+  "answers_the_question": {"score": 1, "reason": "It answers the breakfast question only with silence, and it leaves out the covenanters' morning fast and their return to 'their work in town', which bear directly on both halves of the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the covenant's day apart from the unrecorded day of ordinary neighbors, and does not stretch one into the other."},
+  "natural_and_engaging": {"score": 1, "reason": "It is correct but spare, opening and closing on what cannot be told, with little of the world's imagery."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the gaps plainly, but leans on silence where the records do give something (the fast after the vigil, work in town, the Edessa famine and its porticoes)."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' and 'our record', from inside the community."},
+  "conversational_quality": {"score": 1, "reason": "It is a little thin for a concrete everyday question and ends with a choice back to the visitor."},
+  "general_user_accessibility": {"score": 1, "reason": "'the covenant', 'the watch' and 'the one woven Gospel' are used without plain explanation."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing outside its own years is used."},
+  "depth_score": {"score": 1, "reason": "It gives only the outline of the covenant's service and the reconstructed morning, and passes over material in the pack (the fast, the return to work, Palladius's famine account) that would give the everyday life asked about."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "Of an ordinary working day, our record is just as silent",
+   "source_words": "When the light is full, the covenanters keep their fast and go back to their own households and their work in town.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.story.qyama-morning text and telling; Palladius, Lausiac History XL (palladius_lausiac-history_clarke1918.txt line 471) describes the famine in Edessa, the rich, and the porticoes. The pack carries more on daily life and the morning fast than the reply uses."
+  },
+  {
+   "answer_words": "It opens with the covenant's vigil and teaching hymns sung aloud.",
+   "source_words": "Among them, so it is told outside our own writings, stands the choir of the daughters of the covenant.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record syr.story.qyama-morning telling: the sung madrasha at the vigil rests partly on later accounts of the choirs. The reply flags the whole morning as reconstruction but not this layer."
+  }
+ ]
+}

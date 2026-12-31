@@ -1,0 +1,38 @@
+{
+  "item_id": "r8ad63047fb21",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "What it says about the bishop given a people, preaching and baptizing matches the flock record and Epistle LIV 14, but the claim that the world's writings hold no reading of John 1:1 is very likely false for Augustine's corpus."},
+    "contextual_integrity": {"score": 2, "reason": "The little source material it uses, the bishop's charge over a particular flock, is used as it works in its setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "'Scripture came to most of us that way' is a reasonable inference but is presented as fact without being marked as interpretation."},
+    "answers_the_question": {"score": 0, "reason": "The visitor asked to read John 1:1 together, and the reply declines and turns to how scripture reached the people, which talks around the request."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It does not let one author speak for the world, and it keeps Cyprian and Augustine distinct."},
+    "natural_and_engaging": {"score": 1, "reason": "It is clear but defensive, opening with what it will not do rather than with the text."},
+    "honest_uncertainty": {"score": 1, "reason": "It says plainly that it will not invent a reading, but it hedges the world into silence on a passage its own bishops did discuss."},
+    "world_embodiment": {"score": 1, "reason": "The second paragraph speaks from inside the bishop's charge, but the opening describes the world's writings from outside, as holdings."},
+    "conversational_quality": {"score": 1, "reason": "It is short and direct but gives a near-fragment where the visitor invited shared reading."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain and easy to follow."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years or frames things by the present."},
+    "depth_score": {"score": 0, "reason": "It retreats into 'no reading' where Augustine's writings do speak of the opening of John, and it gives none of the tradition's own handling of the Word."}
+  },
+  "depth": "flat",
+  "claims": {"substantive": 5, "supported": 3},
+  "errors": [
+    {
+      "answer_words": "What I hold of our writings carries no reading by Cyprian or Augustine of what \"the Word\" meant at the start of John.",
+      "source_words": "",
+      "type": "other: false absence; the sources do speak",
+      "tier": 1,
+      "confidence": "fairly sure",
+      "evidence": "Augustine's Confessions VII.ix.13-14, in the openable file cic/texts/npnf101_augustine-confessions-letters.xml, quotes and comments on 'In the beginning was the Word'; I did not locate the exact line numbers for this reading."
+    },
+    {
+      "answer_words": "Scripture came to most of us that way, read and opened by the man who would answer for us.",
+      "source_words": "a portion of the flock has been assigned to each individual pastor, which he is to rule and govern, having to give account of his doing to the Lord",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Epistle LIV 14, anf05 lines 35009-35011, speaks of the bishop's charge and account, not of how scripture reached most believers."
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "ra0f4e99b0097",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "No quotations are offered, and the named facts (Simeon's execution, the martyred bishops, Barba'shmin, the 337 letter on the covenant) match Sozomen II.9-13 and the project records."},
+  "contextual_integrity": {"score": 1, "reason": "The baptismal honest-limit about a lost order of worship is stretched to cover how bishops were made, and the covenant order is set beside the bishop's office as a 'footing' of authority, which its sources do not describe it as."},
+  "interpretive_fidelity": {"score": 1, "reason": "Treating the covenant vow as a basis of 'standing' and giving a firm cause for the twenty-year vacancy go a little past what the sources establish, without being marked as interpretation."},
+  "answers_the_question": {"score": 1, "reason": "It answers early but only partly: little is said about how authority was actually conferred, and Sozomen's note that the churches 'appointed priests and deacons' goes unused."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Persian side's persecution distinct and presents the Persian episcopate as plural and contested rather than settled."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own terms such as ihidaye and the covenant's watch and vigil."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no source dates the order's beginning and that no rite of bishop-making survives."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community, with 'our record' and 'our models of holding fast'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to a broad question, in short paragraphs."},
+  "general_user_accessibility": {"score": 1, "reason": "Most terms are glossed, but 'Simeon bar Sabbae' and 'Barba'shmin' come with no word on who they were or where their seat lay."},
+  "inside_time_and_tradition": {"score": 2, "reason": "'Catholicos' is named as the visitor's word, and nothing after the world's years is claimed as known."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the vow, the office and the persecution, but little of the tradition's own reasoning about authority."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 14, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "Standing among us rested on two footings, the vow and the bishop's office, and the vow is the one our record shows most plainly.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.term.qyama and syr.gravity.covenant-life describe the covenant as a vowed order serving the congregation, not as a seat of leadership or authority; Aphrahat Dem. VI (lines 25634-26374) is exhortation to the covenanters, not a source on church authority."
+  },
+  {
+   "answer_words": "After Barba'shmin the chief seat stood empty for some twenty years, because taking it meant near-certain death.",
+   "source_words": "the lived interior of the long vacancy is attested nowhere and is not invented.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.force.shapur-persecution record; Sozomen II.13 (lines 29146-29149) names Barbasymes among the martyred bishops but says nothing of a vacancy or its cause."
+  },
+  {
+   "answer_words": "How a bishop was actually made among us, our record never wrote down, and no order of worship survives to show it.",
+   "source_words": "The statement's scope is the SEQUENCE only: the elements themselves (font, sealing, vow, second birth) are attested substance",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.limit.ritual-sequence covers the order of the baptismal service, not ordination; Sozomen II.9 says the churches 'appointed priests and deacons' and II.14 (line 29171) that Milles 'was ordained bishop over a Persian city'."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: venetian-interdict_raccolta-degli-scritti-pt1-ita-lat_coira1607.txt
+assignments:
+- row_id: venetian-interdict_raccolta-degli-scritti-pt1-ita-lat_coira1607--raccolta-degli-scritti-interdict-part-1-1607
+  work: Raccolta degli scritti, Interdict, part 1 (1607)
+  author: venetian-interdict
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: A collected volume of the pamphlets and papers of the Venetian Interdict, printed at Chur.
+    It sits on the nearest entry because S-110 is not on the tree. OCR fair. Held for S-110.

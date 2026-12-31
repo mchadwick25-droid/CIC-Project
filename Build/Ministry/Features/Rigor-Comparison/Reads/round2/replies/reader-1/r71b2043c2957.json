@@ -1,0 +1,77 @@
+{
+ "item_id": "r71b2043c2957",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "What it says of Nicaea, 'of one substance with the Father' and not a creature, matches the Creed passage (npnf214 line 2412)."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The record's point that only a divine Son makes sharing his life a share in God's life is narrowed to 'the bread and cup' without a source for that step."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'All we teach about how a soul is changed rests on that' makes the Nicene settlement the base of a formation teaching that the world held long before 325."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first line says plainly that Chalcedon is past its life and that it has nothing to tell of it."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It shows the relief-and-burden tension well, but it reads the whole world's teaching through Nicaea, against the record's caution about the years before Nicaea."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with 'that settlement with its cost showing' as a vivid line."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It does not invent a view of Chalcedon, and it admits the cost of Nicaea to the freedom to explore."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside: 'our house', 'our most loved teacher', the bread and cup."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, direct, and turns sensibly to what the world can speak to."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Of one substance with the Father' is used without being explained, and 'our most loved teacher' is not named."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It refuses to speak of Chalcedon, names it only as the visitor's council, and claims no knowledge of what came after."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the world's core reason for Nicaea, but it does not draw on the texts that show the world's own way of settling disputes, such as Athanasius's account of what the council did or Dionysius at Arsinoe."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "All we teach about how a soul is changed rests on that.",
+   "source_words": "Do not read the anti-Arian writings back over the years before Nicaea.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 5; alx.term.son-of-god use_note.not_for ('projecting Nicaea's settlement onto Origen's earlier language about the Son'). The formation teaching (Clement, Origen) comes before 325."
+  },
+  {
+   "answer_words": "Only if he is God can the bread and cup be a real share in God's own life.",
+   "source_words": "Only if the Son is genuinely God does sharing his life mean sharing God's own life, and not nearness to an exalted creature.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.son-of-god personal sense speaks of formation in general, not of the Eucharist; no source passage in the pack ties the Nicene argument to the bread and cup."
+  }
+ ]
+}

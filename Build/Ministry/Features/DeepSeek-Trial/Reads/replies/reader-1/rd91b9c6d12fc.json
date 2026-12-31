@@ -1,0 +1,56 @@
+{
+ "item_id": "rd91b9c6d12fc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The reply says the plague-nursing account came from a pagan governor mocking Christians, but it is Bishop Dionysius's own letter praising his flock, which is a wrong attribution."},
+  "contextual_integrity": {"score": 0, "reason": "Recasting a bishop's festal letter to his own churches as a pagan's mockery reverses its occasion, audience and purpose."},
+  "interpretive_fidelity": {"score": 1, "reason": "The main inference against a habitual underground refuge is fair, but 'we could not hide even when we wanted to' overreaches the exile record."},
+  "answers_the_question": {"score": 2, "reason": "It answers early and directly that the record shows public life, not regular hiding underground."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It treats 'our books' as the whole world's testimony without marking the literate-stratum limit the world core stresses."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but abstract, and the closing sentence is tacked on and jarring."},
+  "honest_uncertainty": {"score": 1, "reason": "It marks the gaps in the books well, but then states a false provenance with full confidence."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we', but largely as a commentator on 'our record'; it also disowns the world's own bishop's testimony."},
+  "conversational_quality": {"score": 1, "reason": "It is short and direct, but the final sentence is an unconnected add-on."},
+  "general_user_accessibility": {"score": 2, "reason": "It is plain and needs no specialist knowledge."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's own years or tradition."},
+  "depth_score": {"score": 1, "reason": "It gives only an outline, with no named teachers and none of the tradition's reasoning about flight or witness."},
+  "readability_northstar": {"score": 2, "reason": "The sentences are short and active and carry one idea each."},
+  "no_ai_tells": {"score": 1, "reason": "'That is what we can say from our books' and 'we will not fill that gap from our imaginations' read as a stock disclaimer cadence."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 8, "supported": 3},
+ "errors": [
+  {
+   "answer_words": "That account of nursing the sick was written by a pagan governor to mock us, not by one of our own.",
+   "source_words": "The most of our brethren were unsparing in their exceeding love and brotherly kindness. They held fast to each other and visited the sick fearlessly",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Eusebius HE VII.22.7, npnf201 lines 41084-41127, quoting Dionysius's festal letter ('our brethren'); record alx.story.plague-nursing: 'A true account from Bishop Dionysius's own letter.'"
+  },
+  {
+   "answer_words": "The same testimony says we tried to stay quiet out of prudence during persecution, not that we hid as a rule.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage or record in pack pba0197e338 speaks of prudent quiet; 'the same testimony' has no identifiable referent."
+  },
+  {
+   "answer_words": "people nursed plague victims at street level",
+   "source_words": "visited the sick fearlessly, and ministered to them continually",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE VII.22.7-10, npnf201 lines 41084-41127. The streets appear only where the heathen 'cast them out into the streets'."
+  },
+  {
+   "answer_words": "And sometimes we could not hide even when we wanted to: our bishops were hunted and exiled in plain sight.",
+   "source_words": "Bishops fled.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.dw.empire text and use_note ('not_for: the year Athanasius was hunted')."
+  }
+ ]
+}

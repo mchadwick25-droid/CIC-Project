@@ -1,0 +1,75 @@
+{
+ "held": {
+  "tree/bardaisan-of-edessa": [
+   {
+    "quote": "but he never wholly washed off the stain of that old heresy",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Which of the Valentinian ideas did he keep?",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "the people of Syria still sang songs made in his circle",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     2
+    ],
+    "asks": "Songs saying what, that Ephrem had to answer them?",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   },
+   {
+    "quote": "and founded a new heresy",
+    "missing": "what",
+    "weight": 2,
+    "weights": [
+     2,
+     1
+    ],
+    "asks": "A heresy teaching what?",
+    "test": "bare statement",
+    "decided_by": "both readers"
+   }
+  ]
+ },
+ "third": [
+  {
+   "id": "S001",
+   "key": "tree/bardaisan-of-edessa",
+   "test": "bare statement",
+   "f": {
+    "quote": "the same writers named Bardaisan among the teachers the church condemned",
+    "missing": "what",
+    "weight": 2,
+    "asks": "Condemned for what?"
+   },
+   "weights": [
+    2
+   ]
+  },
+  {
+   "id": "S002",
+   "key": "tree/bardaisan-of-edessa",
+   "test": "bare statement",
+   "f": {
+    "quote": "Bardaisan left them, he says",
+    "missing": "why",
+    "weight": 1,
+    "asks": "Why did he leave them?"
+   },
+   "weights": [
+    1
+   ]
+  }
+ ],
+ "hearts": {
+  "tree/bardaisan-of-edessa": "Around 200 at Edessa, Bardaisan argued in a dialogue with his pupils that people are free and not ruled by the stars, and that the good they do is their own. Later church writers praised that argument, yet counted Bardaisan himself among the condemned teachers."
+ }
+}

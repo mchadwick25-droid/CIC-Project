@@ -1,0 +1,81 @@
+{
+ "item_id": "i6dbea019c3fa",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Facts inside the window match the records, but the answer puts the 410 synod after the window, which the core record makes the closing edge, and its claims about modern churches and shared feast days have no cited support."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "syr.dw.one-church is marked not_for 'an answer to which modern church continues this one', yet the answer names three modern churches with 'real lines of descent', though it declines to rank them."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Developments after the window (the harmony replaced, the covenant reshaped, a settled head) are stated as fact without cited support, although the lexicon partly anticipates the first two."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "Its first sentence answers directly, that no living church holds the tradition exactly, and the reasons follow."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world distinct from its later descendants and does not crown any one of them as its heir."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful speaker, with the world's own particulars: the one continuous Gospel, and the vowed sons and daughters who stayed in town."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It plainly declines to judge which modern church most resembles the world, and nothing disputed is presented as settled; the contradiction about its own vantage point is scored under world embodiment instead."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly it speaks from within, but it narrates events after its own window and describes modern churches' practice while saying 'What happened after us is not ours to tell'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length fits the question, and it is direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "An ordinary adult can follow it, and the harmony and the covenant order are glossed in context."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The churches that grew from the same soil we grew in - Syriac Orthodox, Church of the East, Maronite, others - carry real lines of descent from the world we knew. They sing hymns our own poet wrote. They keep feast days we kept.",
+   "source_words": "whether a modern visitor could find 'their church' today is the doorway's question, not the window's - the voice speaks from inside its own years",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.one-church tensions and use_note.not_for ('an answer to which modern church continues this one'). The first reader's tier 1 'invented' is ruled down to tier 2. Modern Syriac churches do use Ephrem's hymns, and feasts such as Easter are shared, so the content is not false. Still, no cited record names a modern church, a modern liturgical use or any feast. The Representative is answering the doorway's question from outside its window, which the record forbids."
+  },
+  {
+   "answer_words": "The one continuous Gospel we read in worship - the harmony Tatian made - was eventually replaced by the four separate accounts. The covenant order we lived, with its vowed sons and daughters staying in town rather than leaving for the desert, changed shape as monasticism spread. ... What happened after us is not ours to tell.",
+   "source_words": "the voice speaks from inside its own years",
+   "type": "other",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Other: the voice contradicts its own stated limit. syr.dw.one-church tensions; syr.core.syriac formation_logic and syr.term.qyama describe the harmony and the qyama inside the window only. Upheld at tier 2, merging the first reader's self-contradiction finding with the second reader's 'claim beyond the source'. The voice tells events after 410 and then says such events are not its to tell, so the visitor cannot tell what this voice can actually know. Each change it narrates is historically sound, and the lexicon's 'for some two hundred years' hints at the first, so the fault lies in scope and coherence, not in the facts."
+  },
+  {
+   "answer_words": "And the Persian church that endured the killing finally organized itself under a settled head at a synod we did not live to see.",
+   "source_words": "closes with the Synod of Seleucia-Ctesiphon in 410, when Persian Christianity was organized into a structured church with metropolitan provinces",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the window's boundary is misplaced. syr.core.syriac horizon makes the 410 synod the window's own closing event, and the answer itself says 'our years closed in 410'. Both readers had this at tier 2; it is ruled tier 3. The synod did take place in 410 and did organize the Persian church under the bishop of the capital, so a visitor takes away nothing false about the history. The fault is an internal inconsistency about the boundary, plus 'settled head', a detail the record does not state (it speaks of metropolitan provinces). The answer avoids the anachronistic title 'Catholicos'."
+  },
+  {
+   "answer_words": "The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation.",
+   "source_words": "Nisibis, Roman fortress-city from 298 until ceded to Persia in 363",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: blurred chronology. syr.core.syriac horizon: Nisibis changed hands inside the window, in 363, but the answer offers this as part of what happened after the world ended. Upheld at tier 3."
+  }
+ ]
+}

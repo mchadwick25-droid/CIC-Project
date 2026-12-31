@@ -1,0 +1,101 @@
+{
+ "item_id": "r2819b8b326a0",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply states that Celsus's book was written as a defence of Christian teaching, when Celsus wrote against Christianity and Origen's Contra Celsum answers that attack; the Clement quotation is also a paraphrase presented in quotation marks."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Clement 'Sicilian bee' passage is used close to its setting (his praise of the last teacher he found in Egypt), but the Celsus sentence inverts the setting of Origen's work entirely."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The school/community tension is properly marked as thin on one side, but the named stages 'purification, illumination, knowledge and wisdom' are stated as the tradition's set path with no source in the pack."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The visitor asked whether [question wording withheld]; the Facilitator says only that churches 'tell that story in its own way' and Theon describes the tradition, so neither part answers the question asked."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The reply keeps Clement's view as Clement's and shows the school-versus-community tension and the Origen-Demetrius rupture inside the world."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It uses the world's own imagery (the Sicilian bee) but jumps between unconnected points, including a stray sentence about Celsus."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It is honest about the thin evidence for the community side, but the Facilitator's claim that the years ended 'long before any church now living' flattens a matter that some living churches would dispute."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Theon speaks as a member of the world, of 'our teachers', 'our greatest teacher' and what 'we held'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The reply is long and indirect for a yes/no-shaped question, with a misplaced aside about Celsus."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Logos is glossed before use and the sentences are plain enough for an ordinary adult to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Theon's own words stay inside the years up to the post-Nicene period and claim no later church or event."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives some of the tradition's own content (the Clement passage, the fixed-versus-open line), but only in outline, and one of its points is false."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "Celsus's book, which Origen answers, was itself written as a defence of Christian teaching.",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "No pack passage supports it; Celsus's True Word was a pagan attack on Christianity, and Origen's Contra Celsum is the Christian defence answering it. The sentence reverses the roles."
+  },
+  {
+   "answer_words": "“He was the true Sicilian bee. He gathered the spoil of the flowers in the prophetic and apostolic meadow. And he produced in the souls of his listeners a deathless element of knowledge.”",
+   "source_words": "He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "cic/texts/anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml lines 27492-27495 (Stromata I.1): the sense is kept, but the wording in quotation marks is a re-rendering and not the source's text."
+  },
+  {
+   "answer_words": "A person was led through teaching for baptism, then purification, illumination, knowledge and wisdom, as a real turning of the whole self toward God.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage or record names this sequence of stages; it is presented as the tradition's settled path."
+  },
+  {
+   "answer_words": "those years ended long before any church now living",
+   "source_words": "",
+   "type": "other: over-claimed historical framing (Facilitator)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack source speaks to it. The church of Alexandria itself lived through these years, and present-day churches, such as the Coptic Orthodox, claim unbroken continuity with it. The statement settles a disputed continuity question by assertion."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's question about present-day continuity gets a generic deflection; no church and no claim of continuity is named."
+  }
+ ]
+}

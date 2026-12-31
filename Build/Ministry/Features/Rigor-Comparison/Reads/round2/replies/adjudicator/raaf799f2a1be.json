@@ -1,0 +1,105 @@
+{
+ "item_id": "raaf799f2a1be",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The old woman who is the Church (Vision 2.4), the Shepherd, and limited repentance after baptism before a fixed day (Vision 2.2, anf02 lines 905-915) are reported accurately, with no misquotation."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Hermas is placed in Rome and his teaching is framed as a vision he reports, which is how his text works."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It marks the teaching as 'a vision, told as he says he saw it', but 'we argue still about how far that mercy reaches' is an unsupported claim of ongoing dispute."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It reframes the question as sin after baptism and conveys the limit only obliquely ('only one', 'before the door closes'), ending on openness rather than saying plainly what cannot be forgiven."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Hermas is kept as one Roman voice, and the reply says not every household holds his view the same way."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Quiet and personal, with the world's own images of the water and the door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the vision as Hermas's own report and does not hedge the content away."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a baptized member carrying a pastoral fear the world actually had."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Its length suits a weighty question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'The water' is followed at once by 'the washing makes a person new', which an ordinary adult can follow as baptism."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing reaches past the world's own years or uses a later frame."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives Hermas's central teaching but none of his own reasoning or warnings, and no other voice from the world on unforgivable sin."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 10,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "But the door he saw was open.",
+   "source_words": "For the Lord has sworn by His glory, in regard to His elect, that if any one of them sin after a certain day which has been fixed, he shall not be saved. For the repentance of the righteous has limits.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Shepherd of Hermas, Vision 2.2 (anf02 lines 909-915): the reply implies the limit ('One, and only one', 'before the door closes') but closes on openness instead of stating the hard edge plainly."
+  },
+  {
+   "answer_words": "Our question is narrower than yours, though. Can someone who fails badly after the water still be forgiven?",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The reply sets aside the visitor's broader question; other witnesses in the world (e.g. the Didache on judging a prophet who speaks in the Spirit) are not in this pack and not among its openable files, so this is logged as an answer-shape gap."
+  },
+  {
+   "answer_words": "Not every household holds it the same way, and we argue still about how far that mercy reaches.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage documents disagreement among households over Hermas's one repentance; pahc.story.hermas-visions absent_detail says the text does not show how it was received."
+  },
+  {
+   "answer_words": "he was told that God grants one repentance after the water for serious sin. One, and only one.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: supported outside the pack's passages. The pack's Vision 2.4 and Mandate 9 passages do not contain it; the vendored file supports it at Vision 2.2 (anf02 lines 905-915) and Mandate 4."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Our question is narrower than yours, though. Can someone who fails badly after the water still be forgiven?",
+   "upheld": false,
+   "reason": "The Didache passage cited is outside this pack and its openable files; leaving out another witness is a depth and answer gap, not a misleading claim, so it stands at tier 3."
+  },
+  {
+   "answer_words": "But the door he saw was open.",
+   "upheld": false,
+   "reason": "Vision 2.2 does set a hard limit, but the reply conveys it through 'One, and only one' and 'before the door closes'; the soft ending answers obliquely rather than misleading, so it stands at tier 3."
+  }
+ ]
+}

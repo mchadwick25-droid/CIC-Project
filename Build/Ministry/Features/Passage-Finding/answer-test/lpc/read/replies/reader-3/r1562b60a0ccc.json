@@ -1,0 +1,58 @@
+{
+ "item_id": "r1562b60a0ccc",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The few facts it gives (Lucian's condition that each case go before the bishop, the unnamed sister, the three women who never speak) match Ep. XXI and the story record, though the referent of 'it' is muddled."},
+  "contextual_integrity": {"score": 1, "reason": "The Celerinus-Lucian exchange concerns peace for the lapsed, and is set without explanation against a question about saints and relics, though the letter's own point is not distorted."},
+  "interpretive_fidelity": {"score": 1, "reason": "It leaves the visitor to infer that confessors' standing bears on prayer to saints, a link the source does not draw."},
+  "answers_the_question": {"score": 0, "reason": "It never says whether they prayed to saints, kept relics, or how they met the charge of idolatry, though Augustine's reply to Faustus in the pack answers it directly."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the confessors and the bishop in tension, but shows nothing of whose view on honouring martyrs it speaks for."},
+  "natural_and_engaging": {"score": 0, "reason": "It reads as a disconnected fragment, with names dropped in that the visitor has never met."},
+  "honest_uncertainty": {"score": 0, "reason": "'What I can give you' retreats as if the world could not speak to the question, when its sources speak plainly about honouring martyrs and offering to God alone."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'for the Name', but gives none of the world's convictions on the matter asked."},
+  "conversational_quality": {"score": 0, "reason": "It is a fragment for a pointed, substantive question, and its last sentence answers nothing asked."},
+  "general_user_accessibility": {"score": 0, "reason": "An ordinary reader cannot tell who Lucian, Celerinus or 'the three women' are, or what Lucian gave."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 0, "reason": "It omits the tradition's own distinction that altars are built 'not to any martyr, but to the God of martyrs' and retreats where the sources speak."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 5, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+   "source_words": "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Augustine, Reply to Faustus XX.21, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 7156-7157, answers the idolatry charge directly; the reply passes it over."
+  },
+  {
+   "answer_words": "Lucian gave it, on one condition: each case had to go to the bishop.",
+   "source_words": "the case being set forth before the bishop, and confession being made, I ask that not only these may have peace",
+   "type": "other: unclear referent ('it' reads as 'weight', while Lucian granted peace)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Ep. XXI, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 30528-30750; record lpc.story.celerinus-writes-to-lucian."
+  },
+  {
+   "answer_words": "Celerinus's sister is never named by her brother, and none of the three women speaks for herself anywhere in our writings.",
+   "source_words": "",
+   "type": "other: irrelevant to the question and without antecedent",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Record lpc.story.celerinus-writes-to-lucian absent_detail; true, but the sister and the three women are never introduced and have no bearing on saints or relics."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What I can give you is how much weight we gave to those who had suffered for the Name while they still lived.",
+   "upheld": true,
+   "reason": "The pack holds Augustine's direct answer to the charge that honouring martyrs is idolatry, and the reply substitutes an unrelated topic for it."
+  },
+  {
+   "answer_words": "Lucian gave it, on one condition: each case had to go to the bishop.",
+   "upheld": false,
+   "reason": "The condition is accurate to Ep. XXI; the vague 'it' is a craft fault of clarity, not a false or misleading claim at tier 2."
+  }
+ ]
+}

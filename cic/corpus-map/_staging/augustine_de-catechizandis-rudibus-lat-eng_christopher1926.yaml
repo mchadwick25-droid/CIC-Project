@@ -1,0 +1,18 @@
+source_file: augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt
+
+assignments:
+  - row_id: augustine_de-catechizandis-rudibus-lat-eng_christopher1926--christopher-s-aureli-augustini-de-catechizandis-rudibus
+    work: "Christopher, S. Aureli Augustini De catechizandis rudibus (Latin, English and commentary, 1926)"
+    author: augustine
+    locus: "whole file"
+    atlas_ids:
+      - latin-pastoral-congregational-christianity
+    role: context
+    confidence: provisional
+    locus_ids: [whole-file]
+    language: lat-eng
+    date: {start: 400, end: 400, source: "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml div2 4.3 introductory notice: about the year 400; P1 gives 400", formation_confidence: Widely Accepted}
+    note: >
+      A 1926 edition with an English translation and commentary: modern scholarship on a work
+      already in the map, so context, not tradition. Registry row 221. Which Latin text it
+      prints has not been checked.

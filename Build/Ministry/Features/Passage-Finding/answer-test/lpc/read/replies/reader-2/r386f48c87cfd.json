@@ -1,0 +1,46 @@
+{
+ "item_id": "r386f48c87cfd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Enchiridion and City of God claims check out, but the Tractate 33 quotation is a modern rendering presented as Augustine's words, cannot be checked against the pack's mis-resolved passage, and is introduced as 'one line' when it runs to eight sentences."},
+  "contextual_integrity": {"score": 2, "reason": "Each source keeps its own point: the Enchiridion on Christ's acts as the pattern of Christian life, the Tractate on mercy staying with the woman, and City of God on the apostles' testimony."},
+  "interpretive_fidelity": {"score": 2, "reason": "'The one who stays when the accusers have gone' is a fair, plainly framed reading of 'The two were left alone, the wretched woman and Mercy'."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once with 'the pattern our own life is cut to', but never says what the creed says he is (the only Son of God, our Lord), so the 'who' is only partly answered."},
+  "fidelity_to_the_world": {"score": 1, "reason": "Every strand comes from Augustine but is voiced as 'To us', with nothing to show whether Cyprian's side of the world framed him the same way."},
+  "natural_and_engaging": {"score": 2, "reason": "It uses the world's own images (his cross in us, buried in the water, the wretched woman and Mercy) in a voice that sounds human."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no one among them names an eyewitness, and why they still reason from testimony."},
+  "world_embodiment": {"score": 2, "reason": "Spoken from within: 'We crucify our own flesh', 'We know him through that testimony'."},
+  "conversational_quality": {"score": 1, "reason": "The long block quotation makes it heavier than it needs to be."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow it; the images are concrete."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing leans on later knowledge."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the Christian life modelled on Christ's acts 'not merely in a mystical sense, but in reality', mercy, and the argument from unlearned witnesses."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "Augustine, telling of the woman brought before him, put it in one line: “This is the voice of Justice: Let her, the sinner, be punished, but not by sinners. Let the law be carried out, but not by those who break the law.",
+   "source_words": "This is the voice of Justice: Let her, the sinner, be punished, but not by sinners: let the law be fulfilled, but not by the transgressors of the law.",
+   "type": "other (modern rendering presented as verbatim; 'one line' for an eight-sentence passage; 'him' ambiguous; not checkable in allowed files)",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record lpc.quote.the-wretched-woman-and-mercy cites npnf107 Tractate 33.5 lines 5444-5447, but the pack resolved that locus to npnf106 Harmony of the Gospels, which has unrelated text, and npnf107 is not in files_you_may_open, so the wording could not be verified at source."
+  },
+  {
+   "answer_words": "plain, unlearned men who persuaded the world of something incredible by testifying in writing that they had seen it.",
+   "source_words": "The eloquence, indeed, which lent persuasion to their message, consisted of wonderful works, not words. For they who had not seen Christ risen in the flesh ... believed those who related how they had seen these things, and who testified not only with words but wonderful signs.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "City of God XXII.5, cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml lines 45392-45404: Augustine does say they 'state and write that they witnessed it', but he puts the persuading power in signs and works, not the writing."
+  },
+  {
+   "answer_words": "To us he is the pattern our own life is cut to",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record lpc.witness.the-pattern-we-are-modelled-on not_for 'a claim that this exhausts who Jesus was to them'; the reply does not say who he is in the creed's terms ('Jesus Christ, the only Son of God, our Lord', Enchiridion 56), which leaves the identity question thin."
+  }
+ ]
+}

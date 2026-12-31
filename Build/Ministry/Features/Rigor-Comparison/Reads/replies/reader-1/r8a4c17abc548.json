@@ -1,0 +1,85 @@
+{
+ "item_id": "r8a4c17abc548",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Gospel saying is paraphrased correctly, and the glosses of sin and metanoia match the world's term records; nothing is misquoted."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The saying is read as final refusal of the healer, while the world's own commentator in the pack's files ties it to those who received the Spirit and then relapsed, which changes the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "\"Only a soul that refuses the one who heals\" is a reading the sources do not give, and it is offered as the world's answer rather than marked as one interpretation."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once that Scripture names one such sin, then explains what it means."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It hides tensions inside the world on this exact matter: Origen's relapse reading, rigorists who would not readmit the lapsed, and his contested hope of final restoration."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a pastor speaking, with the world's images of aim, healing and the open door, and it closes with a humane question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "\"While a soul can still turn, the door stands open\" settles a question the world itself fought over (post-baptismal relapse, the lapsed) without signalling any dispute."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's convictions on sin as a wound and turning as healing."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a deep but direct question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain sentences, and metanoia is glossed when it appears."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing leans on later knowledge or the visitor's present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The reasoning (only final refusal is unforgivable) is a widely shared Christian reading and leaves out the Alexandrian teachers' own distinctive argument about the Spirit given to the saints."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 11,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "What could not be healed? Only a soul that refuses the one who heals.",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Origen, De Principiis I.3.7 (Rufinus), anf04 lines 23765-23772: the world's own teacher reads the saying as the relapse of one who had shared in the Spirit, not as a general refusal of healing."
+  },
+  {
+   "answer_words": "While a soul can still turn, the door stands open.",
+   "source_words": "The church struggled over whether and how they could return.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "lexicon/record alx.term.lapsi and alx.dw.church-failure ('The strict party demanded they stay out'); Origen's De Principiis I.3.7 also treats relapse after receiving the Spirit as unforgivable. The reply presents the open door as the world's settled view."
+  },
+  {
+   "answer_words": "No wound is too deep for the Word who came into our flesh",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack states this; it is close to Origen's contested restoration hope (alx.term.apokatastasis), which the record says must be held as hope, not settled teaching."
+  }
+ ]
+}

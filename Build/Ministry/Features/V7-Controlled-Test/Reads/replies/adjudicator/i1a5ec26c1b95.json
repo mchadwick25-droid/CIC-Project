@@ -1,0 +1,89 @@
+{
+ "item_id": "i1a5ec26c1b95",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Corinth account follows the records closely, but 'the one case' overstates the record's 'the clearest case', and 'sin after baptism' rests on no cited source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The answer treats 1 Clement as what it is, Rome's persuasive letter, and it is explicit that Corinth's side is missing."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It refuses a verdict on who was right and claims only that the dispute happened and that one side's account survives."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It explains why the record cannot show how the community answered its failures, but it never says who was failed in the Corinth case or what Rome's response asked of anyone."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Rome's view is kept apart from Corinth's lost view and from the unheard majority."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The readers split 1 and 2, and I side with the first: it is candid, but almost every sentence is a statement of absence ('we do not have ... we cannot tell you ... we cannot let you hear them'), so it leans defensive and uses little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silences (Corinth's reasons, the removed men's words, what became of dissenters) are stated plainly and match the records' divergence notes."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' about its own letters, rooms and literate few."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The readers split 1 and 2, and I side with the first: three paragraphs is the right size, but the answer is a little indirect, circling the question rather than meeting it."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Presbyters' is used without the gloss 'elders' that the record's own telling gives."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our letters speak to trouble - sin after baptism",
+   "source_words": "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account. (pahc.witness.our-own-failures use_note.means)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "None of the three cited records, and none of the 1 Clement passages supplied (ch. I, lines 514-553; ch. XLII, lines 1840-1870), mentions sin after baptism or communities divided by false teaching. It may be true of the wider world (Hermas), but nothing cited grounds it."
+  },
+  {
+   "answer_words": "Here is the one case where we can show you real conflict, and even there the other side's own words are missing.",
+   "source_words": "Here is the clearest case of real conflict we have. (pahc.witness.our-own-failures text)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The readers split (first tier 3, second tier 2). I rule tier 3. 'The one case' overstates the record's 'clearest case', but the answer's own previous sentence has just named other troubles, so the visitor is not left thinking this world had only one conflict. This is a slip of wording, not a misleading claim about scope."
+  },
+  {
+   "answer_words": "So we can tell you this dispute happened, and that one side's account is what survived.",
+   "source_words": "And it calls on those who started the revolt to submit to the presbyters. (pahc.story.first-clement-corinthian-dispute text)",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how the community responded when it failed someone. The answer never names who was failed (perhaps the removed presbyters), or what Rome's response actually asked of the Corinthians."
+  },
+  {
+   "answer_words": "A church in Corinth removed some of its own presbyters from office.",
+   "source_words": "The church at Corinth had removed some of its presbyters, its elders, from office. (pahc.story.first-clement-corinthian-dispute telling)",
+   "type": "other: unexplained term",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The record's telling glosses 'presbyters' as 'its elders', and the answer leaves the gloss out."
+  },
+  {
+   "answer_words": "(record, not answer: pahc.story.first-clement-corinthian-dispute modern_contrast) A modern reader often hears an unrequested letter correcting another church's leadership choices",
+   "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us; [Note the fact that the Corinthians asked this of their brethren ...]",
+   "type": "other: project-authored note contradicts the vendored source and settles a disputed reading",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers flag this at tier 2, and I uphold it as an error in the record, not in the answer. 1 Clement 1 (anf01 lines 514-553), in the vendored translation and with its editor's note, says Corinth consulted Rome. Some modern translators read the Greek as 'the matters disputed among you', so whether the letter was requested is debated. Either way, the record's flat 'unrequested letter' contradicts the vendored text it cites and states a contested reading as settled. pahc.witness.our-own-failures' 'sent to correct another church's decision from outside' leans the same way. The answer's 'wrote them a long letter about it' stays neutral."
+  }
+ ]
+}

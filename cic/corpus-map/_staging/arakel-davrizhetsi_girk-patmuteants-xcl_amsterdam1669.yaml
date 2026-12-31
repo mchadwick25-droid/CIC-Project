@@ -1,0 +1,22 @@
+source_file: arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669.txt
+assignments:
+- row_id: arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669--girk-patmuteants
+  work: 'Arakel of Tabriz, Girk'' patmut''eants'' (Amsterdam, 1669)'
+  author: arakel-davrizhetsi
+  locus: 'Whole volume (no passage can be cited by line: the OCR is too noisy). For host lines 42-26076, subtract 29 for this file''s own.'
+  atlas_ids:
+  - armenian-apostolic-church-era-8
+  role: tradition
+  confidence: needs-ruling
+  note: 'An Armenian vardapet''s history from 1605, printed at Amsterdam in 1669, within this entry''s window by its printing; the date of writing within that is not read from the file. Second witness only: the OCR is very noisy, so every passage is read in the page images before use.'
+  language: xcl
+- row_id: arakel-davrizhetsi_girk-patmuteants-xcl_amsterdam1669--girk-patmuteants-new-julfa
+  work: 'Arakel of Tabriz, Girk'' patmut''eants'' (Amsterdam, 1669)'
+  author: arakel-davrizhetsi
+  locus: 'Whole volume (no passage can be cited by line: the OCR is too noisy). For host lines 42-26076, subtract 29 for this file''s own.'
+  atlas_ids:
+  - armenian-christianity-new-julfa
+  role: context
+  confidence: needs-ruling
+  note: 'The same history, printed after this entry''s window closes in 1650, for the years from 1605 it covers. Second witness only: the OCR is very noisy, so every passage is read in the page images before use.'
+  language: xcl

@@ -1,0 +1,13 @@
+source_file: salesbury_testament-newydd-1567-cym_denham1567.txt
+assignments:
+- row_id: salesbury_testament-newydd-1567-cym_denham1567--salesbury-testament-newydd-1567-with-davies-s-epistol-at-y
+  work: Salesbury, Testament Newydd (1567), with Davies's Epistol at y Cembru
+  author: salesbury
+  locus: whole file
+  atlas_ids:
+  - the-english-reformation-and-elizabethan-settleme
+  role: tradition
+  confidence: needs-ruling
+  note: 'The first Welsh New Testament (1567), made under the Act of 1563, with Bishop Davies''s letter
+    to the Welsh people. Second witness: the black-letter OCR is poor. Held for S-44.'
+  language: cym

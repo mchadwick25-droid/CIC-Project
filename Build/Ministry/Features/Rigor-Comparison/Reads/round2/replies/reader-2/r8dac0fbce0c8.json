@@ -1,0 +1,85 @@
+{
+ "item_id": "r8dac0fbce0c8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It says Celsus's book was written as a defence of Christian teaching, when Origen's preface calls it 'false charges brought by Celsus against the Christians'."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Contra Celsum's whole setting is reversed: the book Origen answers was an attack, not a defence."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The three-way sorting is fair, but its first example is false and other claims (the Mark founding, the clothes story) are asserted without their grounds being shown."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It opens by saying it cannot judge another age, then gives only a partial sorting, without the world's own grounds for checkability such as public books and critical habits."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the teacher, the bishop and the received traditions distinct and does not make one voice speak for all."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as a person speaking, but it is clipped and cryptic, and the false Celsus line sits oddly as a non sequitur."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It marks the clothes story, the Mark founding and the tidy succession as lighter-held, which matches the contested record."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member ('the teacher we love most', 'our bishop', 'an eye that has been cleared')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Short and sized well, but its allusive references leave the visitor guessing."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "An ordinary adult cannot tell who 'the teacher we love most', 'our bishop' or 'the boy' are, or what the clothes story is."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It speaks of 'another age' without claiming modern scholarship or later events."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of categories but little of the tradition's own reasoning, such as Origen's public answer or Dionysius weighing authorship by style."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Celsus's book, which Origen quotes, was itself written as a defence of Christian teaching.",
+   "source_words": "why you wished me to write a reply to the false charges brought by Celsus against the Christians, and to his accusations directed against the faith of the Churches in his treatise",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, Against Celsus, Preface 1, anf04 lines 35870ff"
+  },
+  {
+   "answer_words": "The father of the teacher we love most was killed for the faith, and the teacher was tortured in old age.",
+   "source_words": "",
+   "type": "other: unnamed referents leave the visitor unable to identify Origen or Leonides",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "No source passage in the pack covers this; the facts match Eusebius HE VI.1-2 and VI.39, but the reply does not name anyone"
+  },
+  {
+   "answer_words": "We cannot say what another age would make of us",
+   "source_words": "the world's confidence in its testimony vs the modern library's stricter tests - a gap the voice states, never bluffs across",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.record tensions; the reply opens by declining the question instead of stating the gap"
+  }
+ ]
+}

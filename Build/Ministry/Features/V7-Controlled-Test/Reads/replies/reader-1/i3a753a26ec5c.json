@@ -1,0 +1,105 @@
+{
+ "item_id": "i3a753a26ec5c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'Our teachers never expected anyone to start certain' and 'the one who struggles is not the same as the one who quits' are given as teaching with no source, and Aphrahat's actual reply to the taunt is replaced."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's teaching on penitence for sin and his reply in a persecution dispute are both turned into a welcome for doubters, which changes their point."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "Suppositions such as 'A building is not finished in a day. Neither is a believer' are presented as the community's teaching."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Yes' at once and stays on the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One author, Aphrahat, is presented as 'our teachers' and 'what we held'."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It is vivid but aphoristic and choppy, and the wound and fighter images arrive with no setup."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It gives a settled 'Yes' and 'Space for the struggle was there' where the cited records do not speak to doubt about belief at all."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, with the physician, the persecution and the sage."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'the wound', 'the physician' and 'the fallen fighter ... goes back into the line' are metaphors left unexplained for a reader who does not know the source."
+  }
+ },
+ "depth": "thin",
+ "errors": [
+  {
+   "answer_words": "Our teachers never expected anyone to start certain.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage says anything about certainty or the starting point of faith. syr.dw.penitence-prayer concerns penitence for sin, and the Hallock Demonstration VII passage was not located."
+  },
+  {
+   "answer_words": "The only fatal mistake is hiding the wound until it gets worse. Confess, to one who can help. The physician must not turn you away, or tell others what you show him.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.penitence-prayer use_note. The wound in Aphrahat VII is sin, confessed by a penitent. Here it is applied to a struggle to believe, which changes the teaching's subject."
+  },
+  {
+   "answer_words": "The fallen fighter, healed, goes back into the line.",
+   "source_words": "Our teachers talked like field surgeons. Everyone in this war gets wounded.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "syr.dw.penitence-prayer text. With the setup sentences cut, 'the wound' and 'the fallen fighter' have no frame (other: unanchored metaphor)."
+  },
+  {
+   "answer_words": "People taunted us to our faces that our prayers had not stopped the killing. We kept praying anyway.",
+   "source_words": "So apparently there is in all your people not one wise man, whose prayer is heard, and who asks of God that your persecutors should cease from you.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXI.1 (npnf213 lines 27414-27992). It is a reproach in a public dispute under persecution, not an account of believers' doubt being given room, and 'We kept praying anyway' is not in the passage. The passage's own inner struggle ('darkness more exceedingly has thickened upon me') goes unused."
+  },
+  {
+   "answer_words": "We answered that God's faithfulness is longer than one generation's rescue.",
+   "source_words": "Thus there is not one righteous and good and wise man out of all your people, who could pass through the sea and live and not be drowned",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XXI.2 (npnf213 lines 27414-27992). In the passage, Aphrahat answers by turning the same argument back on his opponent. The 'longer faithfulness' reply comes from the record, not the source."
+  },
+  {
+   "answer_words": "Our own sage taught that faith is like a building: it sits on one foundation stone and goes up slowly, piece by piece - prayer, fasting, love, each added over time. A building is not finished in a day. Neither is a believer.",
+   "source_words": "Christ was the foundation stone, and faith rested on him. On faith the whole house was raised: fasting, prayer, love, almsgiving, meekness.",
+   "type": "beyond the author's intent",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.adam-grace text and use_note ('works rise on faith'). Aphrahat's image is about faith and works joined, resting on Christ, and Christ is left unnamed here. Slow growth as a comfort for strugglers is the answer's own unmarked addition, and Demonstration I is not among the source passages."
+  },
+  {
+   "answer_words": "What we held is that the one who struggles is not the same as the one who quits.",
+   "source_words": "unanswered prayer was a lived, named question - met with endurance, not explanation",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No cited record or passage states this distinction. It is presented as the community's held teaching."
+  }
+ ]
+}

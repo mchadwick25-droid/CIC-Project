@@ -1,0 +1,50 @@
+{
+ "item_id": "ra4018b30a5dd",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The ransom details and the Pontius rendering match their sources, but the opening claim that the bishops give no reason why God allows suffering is false: the very letter cited says Christ 'suffers these things to happen for this reason, that our faith may be tried'."},
+  "contextual_integrity": {"score": 1, "reason": "Pontius praises the crowd at Cyprian's beheading for longing to share his martyrdom, and the reply uses it, without that setting, as a picture of standing with sufferers in general."},
+  "interpretive_fidelity": {"score": 1, "reason": "The ransom letter is read fairly, but 'We looked for him with the suffering' is the reply's own summary drawn from a martyrdom passage and not marked as its reading."},
+  "answers_the_question": {"score": 1, "reason": "It answers 'where was he' with Christ seen in the captives, but declines the 'why' half that its own sources address."},
+  "fidelity_to_the_world": {"score": 2, "reason": "Cyprian, Pontius and the bishop's office are each given as their own voice, without one author standing for the whole world."},
+  "natural_and_engaging": {"score": 2, "reason": "It is humane and concrete, using the world's own images of Christ in the captives and the ransom money."},
+  "honest_uncertainty": {"score": 0, "reason": "It declares a silence on why God allows suffering where both Cyprian and Augustine give reasons, though it is honest that the ransom's outcome is unknown."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member of Cyprian's church ('our bishop', 'leaving Carthage') from within its practice."},
+  "conversational_quality": {"score": 1, "reason": "The long Pontius quotation, unexplained, makes the reply a little long for a raw personal question."},
+  "general_user_accessibility": {"score": 1, "reason": "'Sesterces', Pontius and the occasion of the quotation (Cyprian's execution) are not explained, so 'longed to suffer' is hard to follow."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge or the visitor's present."},
+  "depth_score": {"score": 1, "reason": "It gives real content on where Christ is found, but leaves out the world's own reasoning on why: faith tried, the good loving this present life, Job's proving."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence.",
+   "source_words": "who suffers these things to happen for this reason, that our faith may be tried, whether each one of us will do for another what he would wish to be done for himself",
+   "type": "other (false claim that the sources are silent)",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Cyprian Ep. LIX.2, anf05 lines 36006-36090; City of God I.9, npnf102 lines 1899-1907 ('one principal reason why the good are chastised along with the wicked'; 'another reason ... which Job's case exemplifies')."
+  },
+  {
+   "answer_words": "We looked for him with the suffering, and we did not stand apart from them.",
+   "source_words": "O blessed people of the Church, who as well in sight as in feeling, and, what is more, in outspoken words, suffered with such a bishop as theirs",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Pontius, Life of Cyprian 18, anf05 lines 28267-28276: the passage is about the crowd at Cyprian's execution longing to share his martyrdom, not about seeking God among sufferers."
+  },
+  {
+   "answer_words": "A bishop among us is given a particular people, and their wounds are his to carry, not a problem to manage from a distance.",
+   "source_words": "a portion of the flock has been assigned to each individual pastor, which he is to rule and govern, having to give account of his doing to the Lord",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ep. LIV.14, anf05 lines 35009-35011, supports the assigned flock; the 'wounds' image rests on De Lapsis 4, unresolved in the pack."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "Why God allows it, we cannot tell you in our bishops' own words, and we will not invent a reason to fill that silence.", "upheld": true, "reason": "Cyprian's own letter, cited two sentences later, gives the reason outright, and City of God I.9 gives two more, so the claimed silence is false."},
+  {"answer_words": "We looked for him with the suffering, and we did not stand apart from them.", "upheld": true, "reason": "Pontius's lines concern the crowd longing to share Cyprian's martyrdom, and turning them into a general picture of seeking God among sufferers shifts their point, at tier 2."}
+ ]
+}

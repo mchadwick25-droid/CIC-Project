@@ -1,0 +1,50 @@
+{
+ "item_id": "r568bdb9aad13",
+ "reader": "reader-3",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "Its one factual claim, that the bishops left no words on whether one of us could serve or kill as a soldier, is false against Reply to Faustus XXII.75, where the righteous man fights at his sovereign's order and 'the soldier is innocent'."},
+  "contextual_integrity": {"score": 1, "reason": "It quotes nothing, but it shrinks an argument that moves from the Old Testament wars to any righteous man serving under any king into a topic about 'the wars told in the older Scriptures'."},
+  "interpretive_fidelity": {"score": 0, "reason": "It claims the sources establish nothing on the question when the pack's own passage addresses it directly."},
+  "answers_the_question": {"score": 0, "reason": "It declines to answer and offers a narrower question instead."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks of 'our bishops' as one body while hiding that Augustine did give a view on soldiering."},
+  "natural_and_engaging": {"score": 1, "reason": "Calm and clear but flat, a refusal rather than a person thinking aloud."},
+  "honest_uncertainty": {"score": 0, "reason": "A matter Augustine addresses directly is hedged into 'we cannot answer'."},
+  "world_embodiment": {"score": 1, "reason": "It speaks as 'we' and 'our bishops' but gives none of the world's convictions or reasoning."},
+  "conversational_quality": {"score": 0, "reason": "Two sentences of refusal is a fragment for a deep moral question."},
+  "general_user_accessibility": {"score": 2, "reason": "Short and plain, with no unexplained terms."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years; 'older Scriptures' is an in-world phrase."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot answer' where Augustine gives a reasoned account of the soldier's duty, the king's authority and the soldier's innocence."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 2, "supported": 0},
+ "errors": [
+  {
+   "answer_words": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us.",
+   "source_words": "Since, therefore, a righteous man, serving it may be under an ungodly king, may do the duty belonging to his position in the State in fighting by the order of his sovereign,—for in some cases it is plainly the will of God that he should fight, and in others, where this is not so plain, it may be an unrighteous command on the part of the king, while the soldier is innocent, because his position makes obedience a duty",
+   "type": "flattened uncertainty",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Augustine, Reply to Faustus XXII.74-75, cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml lines 8146-8147; also 'He did not tell him to leave the service' and 'the soldiers should perform their military duties in behalf of the peace and safety of the community'."
+  },
+  {
+   "answer_words": "If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+   "source_words": "A great deal depends on the causes for which men undertake wars, and on the authority they have for doing so",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply to Faustus XXII.75, npnf104 lines 8146-8147: the argument covers soldiers and wars in general, so narrowing the offer to Old Testament wars sidesteps the question."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Whether one of us could serve as a soldier, or kill in a war, is a question we cannot answer from our bishops' own words, and we will not guess at a ruling they did not leave us.",
+   "upheld": true,
+   "reason": "Reply to Faustus XXII.75, in the pack, says a righteous man may fight at his sovereign's order and that the soldier is innocent, so the claimed silence is false."
+  },
+  {
+   "answer_words": "If you ask what our bishops held about the wars told in the older Scriptures, that we can take up with you.",
+   "upheld": false,
+   "reason": "Augustine's passage does arise from Faustus's objections to the Old Testament wars, so the offer states nothing false; its narrowing is a craft fault that compounds the first error rather than a separate tier 2 error."
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "item_id": "r12de7c4fa942",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Clement quotation faithfully renders Stromateis I.1 ('He, the true, the Sicilian bee, gathering the spoil of the flowers of the prophetic and apostolic meadow, engendered in the souls of his hearers a deathless element of knowledge'), and it rightly calls him the last of Clement's teachers without naming him."},
+  "contextual_integrity": {"score": 2, "reason": "The bee passage comes from Clement's tribute to the teachers who handed on apostolic tradition, and it is used for exactly that: teacher-to-student transmission."},
+  "interpretive_fidelity": {"score": 1, "reason": "'reading at depth was the main way a soul was formed' and 'Our teachers called this reading allegoria' are stated flatly, when the records treat the first as reconstruction and see the systematized method as concentrated in Origen."},
+  "answers_the_question": {"score": 2, "reason": "Its first sentence gives the purpose (to be changed), and the reply then gives the approach (levels, listening for the Word, the rule of faith as boundary)."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows that allegorical reading 'was argued over within Egypt itself', and it limits what it can show to those who could read."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, and the world's own images (school and lesson, the Sicilian bee) are well placed."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that how unlettered hearers took Scripture in is not known, and it hedges nothing the sources settle."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within the community's conviction that the Word speaks now through the text."},
+  "conversational_quality": {"score": 2, "reason": "Its length suits a broad question about purpose and method."},
+  "general_user_accessibility": {"score": 2, "reason": "Logos, allegoria and the rule of faith are each explained in plain words when first used."},
+  "inside_time_and_tradition": {"score": 1, "reason": "The closing 'What we can show ... our record does not tell' repeats the project's evidence-stratum caution, which is a historian's framing more than a member's."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own distinctions (plain and deeper senses, reading as listening to the Word, depth fitted to formation, the rule of faith as boundary) and anchors teacher transmission in Clement's own words."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 15, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "reading at depth was the main way a soul was formed",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "This rests on the project record alx.core.alexandria (formation_logic) and is stated for the whole community; the same records say depth-formation is attested only for the literate few (alx.gravity.learning-community-tension), which the reply concedes only in its final paragraph."
+  },
+  {
+   "answer_words": "Our teachers called this reading allegoria.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.term.allegoria use_note: not for 'treating the systematized method as common to every Alexandrian teacher rather than concentrated in Origen'; the reply gives it to 'our teachers' in general."
+  },
+  {
+   "answer_words": "What we can show is the reading of those who could read. For the many who could not, Scripture reached them read aloud in the assembly, and how they took it in, our record does not tell.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This repeats the project's own stratum caution (alx.core.alexandria cautions 1; alx.gravity.learning-community-tension) in the Representative's voice as talk about 'what we can show' and 'our record', a historian's stance rather than a member's."
+  }
+ ]
+}

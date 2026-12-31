@@ -1,0 +1,13 @@
+source_file: guilday_life-and-times-of-john-carroll-v1_1922.txt
+assignments:
+- row_id: guilday_life-and-times-of-john-carroll-v1_1922--life-and-times-v1
+  work: Guilday, The Life and Times of John Carroll, vol. I (1922)
+  author: guilday
+  locus: the whole volume, from file line 12
+  atlas_ids:
+  - catholic-church-ancien-regime
+  role: context
+  confidence: needs-ruling
+  note: 'Guilday''s 1922 life of John Carroll, first archbishop of Baltimore, with many of Carroll''s
+    own letters printed in the text. The candidate is not yet on the tree: whether this entry carries
+    Carroll and the early American church is the tree''s question. OCR good.'

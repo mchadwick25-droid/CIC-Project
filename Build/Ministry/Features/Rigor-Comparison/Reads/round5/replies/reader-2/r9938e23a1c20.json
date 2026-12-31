@@ -1,0 +1,54 @@
+{
+ "item_id": "r9938e23a1c20",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The opening claim that 'Our record names no single sin that God will never forgive' is false for this world's own texts: the Didache says of testing a prophet who speaks in the Spirit that 'this sin shall not be forgiven', and Hermas denies repentance to apostates and blasphemers."},
+  "contextual_integrity": {"score": 1, "reason": "Mandate 9 is about asking God in prayer without doubting, and the reply moves it a little loosely into an answer about forgiveness."},
+  "interpretive_fidelity": {"score": 1, "reason": "Calling double-mindedness 'the danger' answers the question with a lesser warning, while the sources' own statements on sin without forgiveness go unmentioned."},
+  "answers_the_question": {"score": 1, "reason": "It answers at once and directly, but the answer it gives is wrong on what its own record says."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It flags that Hermas's reception is unknown, but then says 'we were taught the same', extending one Roman text to the whole community."},
+  "natural_and_engaging": {"score": 2, "reason": "It is told as a story, with the world's own images: the old woman who is the Church, and the closing door."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about how far Hermas reached, but it states the absence of any unforgivable sin with a confidence the sources do not support."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the community's own concern with sin after the water."},
+  "conversational_quality": {"score": 2, "reason": "Short, direct and sized to the question."},
+  "general_user_accessibility": {"score": 2, "reason": "'After the water' is set beside baptism and the terms are plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing later is invoked, and Hermas falls inside the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives Hermas's second repentance and his teaching on doubt, but it misses the tradition's own direct statements on sins without forgiveness."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 13, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "Our record names no single sin that God will never forgive.",
+   "source_words": "And every prophet that speaketh in the Spirit ye shall neither try nor judge; for every sin shall be forgiven, but this sin shall not be forgiven.",
+   "type": "other: a false claim about what the world's own record says",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Didache 11.7 (anf07, Teaching of the Twelve Apostles ch. XI); Hermas, Similitude 9.19 (anf02), where apostates, blasphemers against the Lord and betrayers of God's servants are told repentance is not open to them. Neither is in this pack's passages; checked from knowledge of the vendored editions, not by line."
+  },
+  {
+   "answer_words": "The danger he was warned about was the divided soul, the doubter, who is saved only with difficulty.",
+   "source_words": "For every double-souled man, even if he repent, will with difficulty be saved.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Mandate 9 (anf02 2377-2431) gives this as a warning about prayer, not as Hermas's statement on unforgivable sin; presenting it as 'the danger' in answer to this question misleads about where Hermas draws that line."
+  },
+  {
+   "answer_words": "Hermas was also taught not to hold back from asking, even after sinning badly, because God does not keep score of evils the way people do.",
+   "source_words": "Put away doubting from you and do not hesitate to ask of the Lord ... For He is not like men, who remember evils done against them",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Mandate 9 (anf02 2377ff.) is about making requests in prayer without doubting; in an answer about forgiveness it reads as a statement that forgiveness is always available."
+  },
+  {
+   "answer_words": "He was told to master that doubt through faith, and we were taught the same.",
+   "source_words": "This teaching comes from one Roman visionary text ... it does not claim to speak for how every member in every household handled doubt",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.doubt-and-asking tensions; the reply itself says in its next sentence that his reception is unknown."
+  }
+ ]
+}

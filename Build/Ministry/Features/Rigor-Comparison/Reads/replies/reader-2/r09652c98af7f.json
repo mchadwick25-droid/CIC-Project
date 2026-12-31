@@ -1,0 +1,77 @@
+{
+ "item_id": "r09652c98af7f",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is made, and the named facts (Nicaea, 'of one substance with the Father', the bishop of Alexandria guarding the Nicene line) agree with the records and the period, with nothing misattributed."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is pulled out of its setting; the soteriological reason matches Athanasius's argument in On the Incarnation that the one who saves is the Word who made all things."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It states as the community's settled experience that Nicaea 'came to us as relief', which the records give only as a project characterisation and no passage establishes."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once that Chalcedon lies outside what it knows, then offers the council it does know, which is the honest answer from this horizon."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks of Nicaea as 'relief' for 'us' without noting that Egypt itself was divided, since Arius was an Alexandrian presbyter and the fight was among 'brothers' inside the church."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Short, direct and in a believer's voice, with the relief and burden image and a real question back."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The boundary on Chalcedon is stated plainly, but the internal contest over Nicaea, which lasted for decades, is smoothed into a settled answer."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, as one who lives under the bishop's guarding of the Nicene line."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for a question that the Representative cannot answer directly."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; 'of one substance' is glossed by the following sentences about who the Son is."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It declines to speak of Chalcedon, a council after its years, and claims no later knowledge."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives one real line of the tradition's reasoning (only God can give a share in God's life) but little else about what Nicaea decided or why the word was chosen."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 6,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "It came to us as relief and as burden together. Relief, because the question of who the Son is had been answered.",
+   "source_words": "This time the danger came not from outside but from within. Brothers contested the very confession of the Word.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.force.arian-controversy describes the controversy as internal and ongoing c. 318-381; the reply presents Nicaea's answer as settled relief for the whole community and leaves out the Egyptian opponents of Nicaea."
+  },
+  {
+   "answer_words": "The gathering of bishops we carry is Nicaea",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack; the world's bishops also met in local synods (the force record names 'synods' as instruments of authority), so presenting Nicaea as the only council carried is slightly narrow."
+  }
+ ]
+}

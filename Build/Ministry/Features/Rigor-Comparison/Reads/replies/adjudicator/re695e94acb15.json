@@ -1,0 +1,100 @@
+{
+ "item_id": "re695e94acb15",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "What it says of Pliny's letter (an unsure governor, two enslaved women tortured, ministrae, a letter to the emperor) matches the project records, and nothing is quoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Pliny's letter is used as what it is, an outsider's report made under torture, not as the women's testimony."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It refuses rightly to invent her inner life, but 'What the record does hold about enslaved women among us comes through a stranger's hand' is too exclusive, since the world's own writers also speak of enslaved women."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that her own voice does not survive, then gives the nearest real evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the outside witness distinct from the community and names the gap between the literate leaders and the members who left no words."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "A grave, humane refusal rather than a disclaimer."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The absence of her words and the open meaning of ministrae are stated plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member: 'the people who filled our rooms', 'among us'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short, direct, and sized to a question whose honest answer is a refusal plus the nearest evidence."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ministrae is explained where it is used, and the prose is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'What survives is only what he chose to set down of what they were made to say under torture' closely follows the project record's absent_detail, an archival vantage."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "The refusal is right, but it offers nothing of what Pliny reported learning, and nothing the community's own writers said to or about enslaved members."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 8,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What the record does hold about enslaved women among us comes through a stranger's hand.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Epistle to Polycarp 4 (anf01) instructs the church about male and female slaves from within the world; it is not their own voice, but it is not a stranger's hand, so the reply's framing is too exclusive."
+  },
+  {
+   "answer_words": "What survives is only what he chose to set down of what they were made to say under torture.",
+   "source_words": "what survives is only what Pliny chose to record of what they, under torture, were made to say.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.story.pliny-interrogation absent_detail: the project's own audit wording, near verbatim, spoken from a later archive's vantage of what 'survives'."
+  },
+  {
+   "answer_words": "He called them ministrae, his own Latin word, for women in some known service among us.",
+   "source_words": "two female slaves who were called deaconesses (ministrae)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.term.ministrae source locus (Pliny 10.96): 'were called' leaves open whether the word reports how they were known or is purely Pliny's label."
+  },
+  {
+   "answer_words": "the enslaved among us",
+   "source_words": "",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Pliny's Bithynia-Pontus may lie outside this world's own regions; the reply places his ministrae 'among us' without noting where they were."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What the record does hold about enslaved women among us comes through a stranger's hand.",
+   "upheld": true,
+   "reason": "Ignatius's counsel to Polycarp about male and female slaves is an in-world text about enslaved women, so 'comes through a stranger's hand' overstates the record's exclusivity."
+  }
+ ]
+}

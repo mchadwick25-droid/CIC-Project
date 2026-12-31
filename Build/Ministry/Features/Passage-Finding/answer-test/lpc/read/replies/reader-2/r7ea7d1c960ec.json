@@ -1,0 +1,46 @@
+{
+ "item_id": "r7ea7d1c960ec",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The sermon words in quotation marks are a modern re-rendering ('But it is a strange thing ... the truthful Teacher'), not the vendored text ('But wonderful it is ... from the True Master'), even though the record defends the changes from the Latin."},
+  "contextual_integrity": {"score": 2, "reason": "The Sermon 81 passage and the creed sermon are used for what they say in their own setting, and the reply does not make the sermon explain why one hearer rises."},
+  "interpretive_fidelity": {"score": 1, "reason": "'No one arrived at the water already sure' is a supposition that no passage supports, presented as fact."},
+  "answers_the_question": {"score": 2, "reason": "It speaks to the visitor at once: don't force it; faith is given, and the way in begins with being taught."},
+  "fidelity_to_the_world": {"score": 1, "reason": "'We never held' and 'For us, grace means' make Augustine's anti-Pelagian teaching the whole world's, though the records place it in his phase and in one voice."},
+  "natural_and_engaging": {"score": 2, "reason": "It is warm and direct, and ends on the concrete picture of being taught, saying the creed back and going down to be washed."},
+  "honest_uncertainty": {"score": 2, "reason": "It says plainly that the sermon does not explain why one hearer rises and another does not."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member describing how 'a person came to us'."},
+  "conversational_quality": {"score": 2, "reason": "It is sized to the question, with one quotation and a short practical close."},
+  "general_user_accessibility": {"score": 2, "reason": "'Grace' is explained before it is used, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches beyond the world's years."},
+  "depth_score": {"score": 1, "reason": "It gives the core of the grace teaching, but misses the same sermon's own pastoral answer to this very person: 'Believe, and thou comest; love, and thou art drawn', a drawing that is 'gentle' and 'sweet'."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 9},
+ "errors": [
+  {
+   "answer_words": "“But it is a strange thing. When Christ crucified is preached, two people hear. One scorns it, and the other rises. Let the one who scorns blame himself. Let the one who rises not claim it for himself. For he has heard the truthful Teacher say,",
+   "source_words": "But wonderful it is, that when Christ Crucified is preached, two hear, one despiseth, the other ascendeth. Let him that despiseth, impute it to himself; let not him that ascendeth, arrogate it to himself. For he hath heard from the True Master;",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Sermon 81 §3, cic/texts/npnf106_augustine-sermon-mount-harmony-gospels-homilies.xml line 19899; the reply puts the record's modern_rendering inside quotation marks as Augustine's words (record lpc.quote.two-hear-one-scorns-one-rises notes the rendering follows the Latin)."
+  },
+  {
+   "answer_words": "we never held that faith is something a person makes by his own strength. For us, grace means that no effort of ours is enough on its own",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.gravity.grace-and-human-incapacity: 'Nearly all we know of it comes from one voice, Augustine'; use_note not_for: 'a claim that it spans both phases'; record lpc.term.grace not_for: 'a claim that Cyprian taught it as an organizing concern'."
+  },
+  {
+   "answer_words": "No one arrived at the water already sure.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "On the Creed §1 (cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml lines 30467-30478) and On the Catechising of the Uninstructed §1 (lines 24020-24028) describe teaching before baptism but say nothing about whether candidates were sure."
+  }
+ ]
+}

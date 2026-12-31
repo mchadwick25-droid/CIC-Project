@@ -1,0 +1,13 @@
+source_file: nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853.txt
+assignments:
+- row_id: nitzsch_urkundenbuch-der-evangelischen-union-deu_bonn1853--nitzsch-ed-urkundenbuch-der-evangelischen-union-1853
+  work: Nitzsch (ed.), Urkundenbuch der Evangelischen Union (1853)
+  author: nitzsch
+  locus: whole file
+  atlas_ids:
+  - confessional-lutheran-revival-emigrations
+  role: context
+  confidence: needs-ruling
+  note: Documentary collection on the Evangelical Union including the royal declaration of 27
+    September 1817. It sits on the nearest entry because S-105 is not on the tree. OCR poor (fraktur
+    garbled), page images good. Held for S-105.

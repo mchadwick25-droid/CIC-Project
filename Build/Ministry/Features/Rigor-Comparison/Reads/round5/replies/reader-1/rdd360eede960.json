@@ -1,0 +1,70 @@
+{
+ "item_id": "rdd360eede960",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The paraphrases of Romans 5 and Polycarp, Philippians 13 match their passages, but the delegations from Ephesus, Magnesia and Tralles are placed under Polycarp's outside witness when they come from Ignatius's own letters."},
+  "contextual_integrity": {"score": 1, "reason": "Polycarp 13 is used fairly, but the reply blends internal Ignatian details into the 'word from outside the letters', so the external testimony looks broader than it is."},
+  "interpretive_fidelity": {"score": 1, "reason": "It is generally measured ('nothing in our own record proves otherwise, but nothing in it closes the question'), but its closing lines first say there are two witnesses and then call them 'one man's voice', which muddles what the evidence can bear."},
+  "answers_the_question": {"score": 2, "reason": "The Facilitator corrects the premise at once (scholars do not 'generally agree' on forgery), and Chloe then answers from the world's own evidence."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's voice distinct from Polycarp's and flags that the one-overseer and martyrdom material lean on one corpus from one region."},
+  "natural_and_engaging": {"score": 1, "reason": "Chloe's part reads well, but the Facilitator's opening is procedural and repetitive ('from outside every tradition', 'source cards', 'The view we start from here is this')."},
+  "honest_uncertainty": {"score": 1, "reason": "It states the dispute plainly, but the Facilitator's 'Some scholars see it another way' is vague where the records name concrete positions (a redating to the 130s-140s; pseudepigraphy c. 160-180)."},
+  "world_embodiment": {"score": 1, "reason": "Chloe speaks as one who received the letters, but she also talks about the project's evidence base ('a great deal of what we say ... leans on this one set of letters'; 'we have only two witnesses of our own') from outside."},
+  "conversational_quality": {"score": 1, "reason": "It is a little long, with two layers of framing before the substance."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain language; place names and the journey are explained by context."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'whether every line in them is his own, we cannot settle ... for ourselves' brings the modern recension and authenticity debate into the voice of a community that, by its own first sentence, 'received them as his'."},
+  "depth_score": {"score": 1, "reason": "It gives some internal evidence (the guard, Troas, the deacon to Antioch) and Polycarp's letter, but leaves out the strongest in-world point, Polycarp's sending of Ignatius's collected letters to Philippi 'as you requested' (Philippians 13), which is in the pack."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "The strongest word from outside the letters themselves comes from Polycarp. ... Ephesus, Magnesia and Tralles had also sent people to meet Ignatius at Smyrna.",
+   "source_words": "Ephesus, Magnesia and Tralles sent delegates to meet him at Smyrna.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.force.roman-mediterranean-world cites the delegations to Ignatius, Ephesians 2, Magnesians 2, Trallians 1, not to Polycarp; Polycarp, Philippians 13 (anf01 lines 3603-3632) does not mention them. Placing them in the 'outside' paragraph makes the evidence circular."
+  },
+  {
+   "answer_words": "we have only two witnesses of our own, his letters and the account of Polycarp's death, both from Antioch and Asia Minor. That is real testimony, but it is one man's voice, not many agreeing.",
+   "source_words": "Inside this world there are exactly two witnesses: Ignatius's own letters and the Martyrdom of Polycarp.",
+   "type": "other (internal contradiction)",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.gravity.martyrdom-meaning: two witnesses; the reply calls them 'one man's voice' in the next sentence."
+  },
+  {
+   "answer_words": "When these letters were written, and whether every line in them is his own, we cannot settle for you, because we cannot settle it for ourselves.",
+   "source_words": "The middle recension's own authenticity was itself a two-century critical dispute before any of this (Ussher 1644/Vossius 1646/Pearson 1672 ...)",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating: the doubt about date, recension and authorship is a modern critical dispute; the voice takes it on as the community's own uncertainty, which leans on later knowledge."
+  },
+  {
+   "answer_words": "And a great deal of what we say about one overseer, and about what a death for the name meant, leans on this one set of letters.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This is the project's evidential assessment (pahc.contested.ignatius-dating 'concedes'), voiced as if a member were weighing a source base; it is the record's framing, not a member's."
+  },
+  {
+   "answer_words": "Some scholars see it another way.",
+   "source_words": "Barnes and Foster argue for a redating to the 130s-140s CE ... Huebner and Lechner (the 'Munich school') argue the corpus is pseudepigraphic altogether - composed c. 160-180 CE",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.contested.ignatius-dating held_against: the Facilitator, who may speak of modern scholarship, gives only a vague nod where the record names the actual alternatives the visitor asked about."
+  },
+  {
+   "answer_words": "The strongest word from outside the letters themselves comes from Polycarp.",
+   "source_words": "Contested is the letter's own unity and precise dating - some scholars (following Harrison) read Philippians as a composite of two originally separate letters.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.story.polycarp-forwards-letters divergence_note: Polycarp's letter has its own unity and dating dispute, which the reply does not mention when it calls it the strongest outside word."
+  }
+ ]
+}

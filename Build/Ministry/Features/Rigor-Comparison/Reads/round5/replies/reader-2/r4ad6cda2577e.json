@@ -1,0 +1,38 @@
+{
+ "item_id": "r4ad6cda2577e",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotation or date is wrong, but 'Their work was service to the congregation' drops the record's note that covenanters went back to 'their work in town'."},
+  "contextual_integrity": {"score": 2, "reason": "The reconstructed Nisibis morning is kept to pre-363 Nisibis and not stretched to the whole world."},
+  "interpretive_fidelity": {"score": 2, "reason": "The reconstruction is openly marked as such, and the reply claims no more than its records bear."},
+  "answers_the_question": {"score": 1, "reason": "It says plainly that the record does not reach the table, but gives no ordinary working day and leaves out the covenanters' morning fast, which bears directly on breakfast."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It ties the scene to Nisibis before 363 and does not present one city's practice as universal."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear but spare and a little flat, with few of the world's own images."},
+  "honest_uncertainty": {"score": 2, "reason": "It names the silence on food and work and on what anyone felt, and marks the reconstruction plainly."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from within, but 'we offer it only as a reconstruction' is a historian's framing rather than a member's."},
+  "conversational_quality": {"score": 2, "reason": "It is sized well to a simple, concrete question."},
+  "general_user_accessibility": {"score": 1, "reason": "'The one woven Gospel' is not explained for a reader who does not know about the harmony."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nisibis passing to Persia falls inside its years, and nothing later is claimed."},
+  "depth_score": {"score": 1, "reason": "It gives the outline of the covenant's round but little of the tradition's own content, and misses the fast and the return to work in town."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 9, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "Their work was service to the congregation: the fast, the watch, the vigil, the singing.",
+   "source_words": "When the light is full, the covenanters keep their fast and go back to their own households and their work in town.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning text and telling: the covenanters also had ordinary work in town; the reply makes their service the whole of their working day."
+  },
+  {
+   "answer_words": "Our record does not reach the table either: no writing of ours says what our neighbors ate",
+   "source_words": "When the light is full, the covenanters keep their fast",
+   "type": "other (omission: the morning fast, which speaks directly to the breakfast question, is left out)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning; syr.term.qyama ('the fast, the watch, the vigil, the singing')."
+  }
+ ]
+}

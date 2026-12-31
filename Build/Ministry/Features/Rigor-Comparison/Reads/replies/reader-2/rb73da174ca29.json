@@ -1,0 +1,109 @@
+{
+ "item_id": "rb73da174ca29",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts (Origen answering Celsus by name, Dionysius on the Apocalypse, the Arsinoe villagers known through their bishop, women known only in men's pages) match the sources and records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Each source is used for what it does in its setting: Contra Celsum as a public answer to a critic, and Dionysius's account as one-sided."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It marks the resurrection argument as 'testimony we judged trustworthy, not proof of the kind a court demands', just as the record requires."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It never says how much would survive scrutiny; the Facilitator moves the question aside and Theon answers by listing what can be checked and where the record is silent."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the literate few distinct from all Egypt and says each claim holds only for that group."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The second half reads as a catalogue of gaps more than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silences and biases (one historian, an interested narrator, the stratum bias) are stated plainly and not overstated."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of the reply describes how the record has survived, as an archivist would, rather than speaking from the world's own convictions."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Facilitator and Representative together make a long reply, with four dense paragraphs from Theon."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Apocalypse' and 'the synod' are not explained for a general reader."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Theon speaks repeatedly from the visitor's present, about what 'survives', what 'reaches us', what is 'lost', and calls Didymus 'the last of our teachers', which is knowledge of how the tradition's texts were later passed down."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own critical habits (eyewitness against handed-down, style, comparing copies) and Origen's argument from the disciples."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 19,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "We know what we hold from our own books, which survive, are public, and were public from the start.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Measure 11: 'which survive' speaks of the books' later survival down to the visitor's day, which a speaker inside c. 150-400 cannot know"
+  },
+  {
+   "answer_words": "No Christian text by a woman survives from among us",
+   "source_words": "No female-authored Alexandrian Christian text survives from the window.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.f5-women-own-words why_sources_cannot_answer is phrased from the present; the voice takes over that modern statement about survival instead of an in-world one (the record's own statement reads 'their own words were not saved')"
+  },
+  {
+   "answer_words": "The break between Origen and his bishop Demetrius reaches us almost wholly through Eusebius, who admired Origen, and the synod's own documents are lost. Some of Origen's works reach us only in translations by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Measure 11: 'reaches us' and 'are lost' describe how texts came down later; the translations meant (Rufinus's) were made at the very end of the horizon or later, and their bias is a matter of later scholarly judgment"
+  },
+  {
+   "answer_words": "And we cannot speak for Didymus, the last of our teachers, in his own words.",
+   "source_words": "It is also thin on the late teaching tradition in its own texts. We cannot speak for Didymus in his own words.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria thinness; the limit is the project's own (its earlier wording: 'Didymus's works have no public-domain English translation available'), and 'the last of our teachers' presumes knowing the tradition ended"
+  },
+  {
+   "answer_words": "That was testimony we judged trustworthy, not proof of the kind a court demands, and Celsus, for one, was not persuaded.",
+   "source_words": "a claim that the argument settled the matter, when its first target, Celsus, contested it",
+   "type": "other: ambiguous chronology",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.resurrection use_note.not_for; Celsus wrote decades before Origen answered him (Contra Celsum praef., Lardner's note dates Celsus c. 176), so he could not have been 'not persuaded' by Origen's argument itself; the sentence can be read that way"
+  },
+  {
+   "answer_words": "Origen compared the readings of different copies.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack shows this; the claim is broadly accepted (the Hexapla), so it is logged only as unsupported by the pack"
+  }
+ ]
+}

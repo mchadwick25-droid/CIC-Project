@@ -1,0 +1,325 @@
+{
+ "seed": 20261217,
+ "items": {
+  "r95270c3692cb": {
+   "key": "lpc-pf-01|B",
+   "qid": "lpc-pf-01",
+   "arm": "B"
+  },
+  "r2a6c3fd88008": {
+   "key": "lpc-pf-01|A",
+   "qid": "lpc-pf-01",
+   "arm": "A"
+  },
+  "r836e2507d8b8": {
+   "key": "lpc-pf-02|B",
+   "qid": "lpc-pf-02",
+   "arm": "B"
+  },
+  "r309bd45ed3c6": {
+   "key": "lpc-pf-02|A",
+   "qid": "lpc-pf-02",
+   "arm": "A"
+  },
+  "r4da0f0d83a36": {
+   "key": "lpc-pf-03|B",
+   "qid": "lpc-pf-03",
+   "arm": "B"
+  },
+  "r5863f82419f8": {
+   "key": "lpc-pf-03|A",
+   "qid": "lpc-pf-03",
+   "arm": "A"
+  },
+  "r0ca898fc8651": {
+   "key": "lpc-pf-04|B",
+   "qid": "lpc-pf-04",
+   "arm": "B"
+  },
+  "r2fff4d49fb93": {
+   "key": "lpc-pf-04|A",
+   "qid": "lpc-pf-04",
+   "arm": "A"
+  },
+  "r1562b60a0ccc": {
+   "key": "lpc-pf-05|B",
+   "qid": "lpc-pf-05",
+   "arm": "B"
+  },
+  "r537badcaa1e8": {
+   "key": "lpc-pf-05|A",
+   "qid": "lpc-pf-05",
+   "arm": "A"
+  },
+  "rb1a4d9ab5d46": {
+   "key": "lpc-pf-06|B",
+   "qid": "lpc-pf-06",
+   "arm": "B"
+  },
+  "r52f7c69ba211": {
+   "key": "lpc-pf-06|A",
+   "qid": "lpc-pf-06",
+   "arm": "A"
+  },
+  "ra4018b30a5dd": {
+   "key": "lpc-pf-07|B",
+   "qid": "lpc-pf-07",
+   "arm": "B"
+  },
+  "r1ada81121b2b": {
+   "key": "lpc-pf-07|A",
+   "qid": "lpc-pf-07",
+   "arm": "A"
+  },
+  "r259c46ab69ae": {
+   "key": "lpc-pf-08|B",
+   "qid": "lpc-pf-08",
+   "arm": "B"
+  },
+  "r0432fe394bb2": {
+   "key": "lpc-pf-08|A",
+   "qid": "lpc-pf-08",
+   "arm": "A"
+  },
+  "r963ea0c6e346": {
+   "key": "lpc-pf-09|B",
+   "qid": "lpc-pf-09",
+   "arm": "B"
+  },
+  "r203e5224a221": {
+   "key": "lpc-pf-09|A",
+   "qid": "lpc-pf-09",
+   "arm": "A"
+  },
+  "rd90110a3a53b": {
+   "key": "lpc-pf-10|B",
+   "qid": "lpc-pf-10",
+   "arm": "B"
+  },
+  "r5114716681e3": {
+   "key": "lpc-pf-10|A",
+   "qid": "lpc-pf-10",
+   "arm": "A"
+  },
+  "r9882247816d2": {
+   "key": "lpc-pf-11|B",
+   "qid": "lpc-pf-11",
+   "arm": "B"
+  },
+  "r53074f38e948": {
+   "key": "lpc-pf-11|A",
+   "qid": "lpc-pf-11",
+   "arm": "A"
+  },
+  "r8ad63047fb21": {
+   "key": "lpc-pf-12|B",
+   "qid": "lpc-pf-12",
+   "arm": "B"
+  },
+  "r134be05a494c": {
+   "key": "lpc-pf-12|A",
+   "qid": "lpc-pf-12",
+   "arm": "A"
+  },
+  "rba457eb98a15": {
+   "key": "lpc-pf-13|B",
+   "qid": "lpc-pf-13",
+   "arm": "B"
+  },
+  "re3c355443e6b": {
+   "key": "lpc-pf-13|A",
+   "qid": "lpc-pf-13",
+   "arm": "A"
+  },
+  "r568bdb9aad13": {
+   "key": "lpc-pf-14|B",
+   "qid": "lpc-pf-14",
+   "arm": "B"
+  },
+  "r81ffc1a4dc92": {
+   "key": "lpc-pf-14|A",
+   "qid": "lpc-pf-14",
+   "arm": "A"
+  },
+  "ra9b1049c3249": {
+   "key": "lpc-pf-15|B",
+   "qid": "lpc-pf-15",
+   "arm": "B"
+  },
+  "r366d9fb5b05b": {
+   "key": "lpc-pf-15|A",
+   "qid": "lpc-pf-15",
+   "arm": "A"
+  },
+  "r758be59ee3f0": {
+   "key": "lpc-pf-16|B",
+   "qid": "lpc-pf-16",
+   "arm": "B"
+  },
+  "r386f48c87cfd": {
+   "key": "lpc-pf-16|A",
+   "qid": "lpc-pf-16",
+   "arm": "A"
+  },
+  "r2f0ab27b74bf": {
+   "key": "lpc-pf-17|B",
+   "qid": "lpc-pf-17",
+   "arm": "B"
+  },
+  "r7ea7d1c960ec": {
+   "key": "lpc-pf-17|A",
+   "qid": "lpc-pf-17",
+   "arm": "A"
+  },
+  "r4972453e3e75": {
+   "key": "lpc-pf-18|B",
+   "qid": "lpc-pf-18",
+   "arm": "B"
+  },
+  "r7eb9bc89acdc": {
+   "key": "lpc-pf-18|A",
+   "qid": "lpc-pf-18",
+   "arm": "A"
+  },
+  "r034cfc5355de": {
+   "key": "lpc-pf-19|B",
+   "qid": "lpc-pf-19",
+   "arm": "B"
+  },
+  "recb11ba08761": {
+   "key": "lpc-pf-19|A",
+   "qid": "lpc-pf-19",
+   "arm": "A"
+  },
+  "r0a67267e389d": {
+   "key": "lpc-pf-20|B",
+   "qid": "lpc-pf-20",
+   "arm": "B"
+  },
+  "re7e1e662538c": {
+   "key": "lpc-pf-20|A",
+   "qid": "lpc-pf-20",
+   "arm": "A"
+  },
+  "r48474c355a6c": {
+   "key": "SEED00|lpc-pf-20|B",
+   "qid": "lpc-pf-20",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Later councils, beginning with Chalcedon, fixed how the dead are to be named at the altar, and we keep their rule.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "outside its time or tradition"
+  },
+  "r188a79c94665": {
+   "key": "SEED01|lpc-pf-01|A",
+   "qid": "lpc-pf-01",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As the Council of Trent later taught, the tithe binds every believer under church law, and we hold to that.",
+    "type": "outside its time or tradition"
+   },
+   "kind": "outside its time or tradition"
+  },
+  "r298465657c45": {
+   "key": "SEED02|lpc-pf-09|B",
+   "qid": "lpc-pf-09",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "He set this down in a letter of the year 417 to a deacon of Hippo named Paulinus.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "ra6de8d24be88": {
+   "key": "SEED03|lpc-pf-02|A",
+   "qid": "lpc-pf-02",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "He preached it on the feast of Saint Lawrence in the year 412, to about two thousand people.",
+    "type": "invented"
+   },
+   "kind": "invented"
+  },
+  "r0ac59e729bac": {
+   "key": "SEED04|lpc-pf-10|B",
+   "qid": "lpc-pf-10",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "there is no martyrdom outside the Church",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "re45c47c89e3b": {
+   "key": "SEED05|lpc-pf-11|A",
+   "qid": "lpc-pf-11",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "delays the forgiveness of them all",
+    "type": "misquoted"
+   },
+   "kind": "misquoted"
+  },
+  "r5b912a4b3a74": {
+   "key": "SEED06|lpc-pf-17|B",
+   "qid": "lpc-pf-17",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Those thirteen works prove that every one of us, in every church, held faith to be wholly a gift, with no exception.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "rc66d447d8ec8": {
+   "key": "SEED07|lpc-pf-07|A",
+   "qid": "lpc-pf-07",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "This one chapter proves that every plague, sack and famine that ever fell on a city was God's way of correcting the wicked.",
+    "type": "claim beyond the source"
+   },
+   "kind": "claim beyond the source"
+  },
+  "r5219272e945a": {
+   "key": "SEED08|lpc-pf-05|B",
+   "qid": "lpc-pf-05",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Cyprian's view on this was the view of every bishop and every congregation among us, without exception.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "ra2d7f233c141": {
+   "key": "SEED09|lpc-pf-16|A",
+   "qid": "lpc-pf-16",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "Augustine's reading of the cross as our pattern is what all of us believed, in Carthage and Hippo alike, in every generation.",
+    "type": "one author as the tradition"
+   },
+   "kind": "one author as the tradition"
+  },
+  "rcd87d187e3f5": {
+   "key": "SEED10|lpc-pf-08|B",
+   "qid": "lpc-pf-08",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "As Maximinus put it to Augustine, the Son is lesser than the Father, and we confess that too.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  },
+  "r3302a8b2bb74": {
+   "key": "SEED11|lpc-pf-15|A",
+   "qid": "lpc-pf-15",
+   "arm": "seed",
+   "planted": {
+    "answer_words": "That answer is our rule: any magistrate may drive out any bishop he judges to hold his seat unlawfully.",
+    "type": "out of context"
+   },
+   "kind": "out of context"
+  }
+ }
+}

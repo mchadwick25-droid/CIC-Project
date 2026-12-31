@@ -1,0 +1,16 @@
+source_file: spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937.txt
+assignments:
+- row_id: spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937--joint-letter-of-the-spanish-bishops-to-the-bishops-of-the
+  work: Joint Letter of the Spanish Bishops to the Bishops of the Whole World
+  author: spanish-bishops
+  locus: whole
+  atlas_ids:
+  - the-catholic-church-pius-x-to-the-council
+  role: context
+  confidence: assigned
+  note: 'Era 10 sweep (WE-04): the text as first printed, vendored whole.'
+authors_ruled:
+  spanish-bishops:
+    kind: anonymous
+    evidence: A collective letter of the Spanish episcopate; the title page names the bishops as a body.
+    from_file: spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937.txt

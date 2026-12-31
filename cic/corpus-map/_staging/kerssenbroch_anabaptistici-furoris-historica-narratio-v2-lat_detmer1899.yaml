@@ -1,0 +1,13 @@
+source_file: kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899.txt
+assignments:
+- row_id: kerssenbroch_anabaptistici-furoris-historica-narratio-v2-lat_detmer1899--kerssenbroch-anabaptistici-furoris-historica-narratio-second
+  work: Kerssenbroch, Anabaptistici furoris ... historica narratio, second half
+  author: kerssenbroch
+  locus: whole file
+  atlas_ids:
+  - the-anabaptist-movements
+  role: tradition
+  confidence: needs-ruling
+  note: The second half of Kerssenbroch's history, with the reign of John of Leiden, in Latin. Hostile
+    witness; primary, OCR good. Held for S-76.
+  language: lat

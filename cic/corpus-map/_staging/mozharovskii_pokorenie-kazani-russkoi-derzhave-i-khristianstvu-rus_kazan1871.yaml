@@ -1,0 +1,12 @@
+source_file: mozharovskii_pokorenie-kazani-russkoi-derzhave-i-khristianstvu-rus_kazan1871.txt
+assignments:
+- row_id: mozharovskii_pokorenie-kazani-russkoi-derzhave-i-khristianstvu-rus_kazan1871--pokorenie-kazani
+  work: 'А. Можаровскій, Покореніе Казани русской державѣ и христіанству (Казань: Типографія и Литографія М. А. Гладышевой, 1871)'
+  author: mozharovskii
+  locus: 'The whole essay (file lines 51-1548); Gurii chosen by lot at file lines 743-753 and his foundations at file lines 1136-1153. Add 12 to OCR line numbers for this file''s own.'
+  atlas_ids:
+  - russian-church-stoglav-to-nikon
+  role: context
+  confidence: needs-ruling
+  note: 'A nineteenth-century Orthodox retelling of the conquest of Kazan and the mission under Archbishop Gurii; later history, so context, not a primary witness. The OCR is fair. Held ahead of S-42.'
+  language: rus

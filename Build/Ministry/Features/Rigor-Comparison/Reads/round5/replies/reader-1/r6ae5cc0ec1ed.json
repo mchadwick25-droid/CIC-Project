@@ -1,0 +1,54 @@
+{
+ "item_id": "r6ae5cc0ec1ed",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "No quotation is misrendered and the attributions to Ignatius, Clement, Hermas and Polycarp hold, but 'The question we fought over most' overstates even the project record, which ranks leadership as important but not central."},
+  "contextual_integrity": {"score": 1, "reason": "Polycarp's letter is used as evidence for a church with no single bishop, without the counterweight that Ignatius addresses Polycarp as bishop of Smyrna, which the record treats as a live two-way reading."},
+  "interpretive_fidelity": {"score": 1, "reason": "'show no sign that anyone missed one' is an argument from silence presented as an observation, and 'Both patterns stood in the same years' assumes a dating the sources leave open."},
+  "answers_the_question": {"score": 1, "reason": "It signals that there was no all-church gathering and that it cannot answer, but it never says plainly that this council lies beyond its own years, and it turns to leadership, which the visitor did not ask about."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Ignatius's push for one bishop distinct from the Roman and Philippian pattern of plural elders and shows the tension between them without letting either speak for the world."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person talking, with the image of letters carried from one household to another."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest that it cannot judge a gathering it never knew, but it states the contemporaneity of the two patterns and the reading of Polycarp as settled."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as 'we' from inside a world of letters and household churches, without stepping outside to describe it."},
+  "conversational_quality": {"score": 1, "reason": "It is short, but its middle paragraph answers a different question from the one asked."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain sentences, with episkopos glossed and elders named in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative never names the council, its decisions or anything after its own years, and keeps the later event as the visitor's frame."},
+  "depth_score": {"score": 1, "reason": "It gives an outline of the two leadership patterns but little of the tradition's own reasoning (Ignatius's harp image, Clement's chain from God through Christ to the apostles) that would show how this world settled disputes without a council."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "The question we fought over most in those letters was who should lead.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No source passage ranks leadership as the chief dispute. The project record pahc.gravity.authority-consolidation itself says 'it is an important pattern, but not a central one'."
+  },
+  {
+   "answer_words": "Clement's letter, Hermas and Polycarp's letter name no single bishop over a church and show no sign that anyone missed one.",
+   "source_words": "being subject to the presbyters and deacons, as unto God and Christ",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Polycarp, Philippians 5 (anf01, lines 3356-3396) supports the subjection to presbyters. But record pahc.term.presbyteros notes that Ignatius addresses Polycarp as Smyrna's bishop, and that 'both readings stay live'. 'show no sign that anyone missed one' is an argument from silence."
+  },
+  {
+   "answer_words": "Both patterns stood in the same years, and neither was called wrong.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The records note a three-way dispute over the dating of Ignatius's letters (pahc.gravity.authority-consolidation divergence_note) and a broad date range for 1 Clement, so whether the patterns were simultaneous is not settled."
+  },
+  {
+   "answer_words": "The question we fought over most in those letters was who should lead. In Antioch and the cities of Asia Minor, some churches had one overseer",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked about the council's decisions. The reply turns to church leadership rather than saying plainly that it knows nothing of such a council or its decisions."
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+source_file: makarii-hieromonk_zapiski-berezovskom-okruge-tobolskoi-eparkhii-1832-rus_strannik1866.txt
+assignments:
+- row_id: makarii-hieromonk_zapiski-berezovskom-okruge-tobolskoi-eparkhii-1832-rus_strannik1866--makarii-zapiski-v-berezovskom-okruge-1866
+  work: Makarii, Zapiski v Berezovskom okruge (1866)
+  author: makarii-hieromonk
+  locus: whole file
+  atlas_ids:
+  - russian-church-synodal-century
+  role: tradition
+  confidence: needs-ruling
+  note: A hieromonk's mission journal of 1832 printed in Strannik in 1866. It sits on the nearest
+    entry because S-118 is not on the tree. OCR fair. Held for S-118.

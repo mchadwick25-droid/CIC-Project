@@ -1,0 +1,31 @@
+# Machine-corrected TEI/EpiDoc of Commodian's Carmen apologeticum (CSEL 15, Dombart 1887), from the
+# Open Greek and Latin csel-dev repository. A new work entry in latin-apologists (no English twin),
+# matched to the Instructiones in role and confidence.
+source_file: commodian_carmen-apologeticum-lat_dombart1887-csel-tei.txt
+
+assignments:
+  - row_id: commodian_carmen-apologeticum-lat_dombart1887-csel-tei--carmen-apologeticum-commodian
+    work: "Carmen apologeticum (Commodian)"
+    author: commodian
+    locus: "file line 101 (start of the TEI <body>, the poem follows)"
+    atlas_ids:
+      - latin-apologists
+    role: tradition
+    confidence: provisional
+    note: >
+      Commodian's Carmen apologeticum in the University of Leipzig's machine-corrected TEI
+      transcription of CSEL 15 (Dombart, 1887; OCR corrected by the project, not a fresh human
+      edition). NO English twin is vendored (ANF04 carries only the Instructions), so this is a
+      new work entry in latin-apologists, matched to the Instructiones in role and confidence
+      (tradition, provisional; the date is disputed). PRIMARY ORIGINAL per cic/texts/INTAKE.md
+      ; ready to quote once each quote is verified verbatim against this
+      file, with the raw CSEL 15 scan (commodian_carmina-lat_dombart-csel15.txt) as the check on
+      the printed page. CC BY-SA 4.0, so attribution and share-alike travel with any quotation.
+    locus_ids:
+    - CTS urn:cts:latinLit:stoa0096.stoa004.opp-lat2
+    - no textpart divisions in the file; verse lines are carried by <lb n="..."/> (n=1 to 955 where numbered)
+    language: lat
+    date:
+      formation_confidence: unknown
+      checked: 'date window as first recorded: mainstream: mid-third century to 313; Harnack: not before c. 260 and probably after the persecution of Diocletian; minority: fifth century (Brewer); source: Dombart 1887 preface; Harnack 1904; Monceaux 1901 III; Sub-claim: that he used Cyprian, Tertullian and Minucius (so is later than they) is Widely Accepted.; first recorded confidence: Contested'
+

@@ -1,0 +1,125 @@
+{
+ "item_id": "rfa9d24f9567a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Polycrates quotation is faithful to the source (anf08 lines 72578-72623), but the Ignatian overseer is placed over 'a household' when Ignatius's bishops head city churches such as Ephesus and Magnesia."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The Polycrates letter is about the Passover date and is used fairly loosely as proof that one church 'could not simply command another', which leaves out that Victor's threat was real."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "A project reconstruction ('One day was built around a single, named bishop') and the claim that 'neither is called wrong' are given as fact, though the sources do not establish them."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It describes the two shapes of leadership, but says it 'cannot lay out' how leaders were chosen and installed, which is the heart of the question."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the Antioch/Asia Minor pattern and the Roman pattern distinct and names whose letters show each."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is clear, but a long block quotation takes over the middle and flattens the conversation."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The Corinth silence is stated honestly, but Rome's leaderless council is presented as settled though contested, and a silence is invented about how leaders were appointed."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly a member's voice, with some outside description of the record ('Both patterns appear in the same letters')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, padded by a quotation that adds little to the question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Episkopos and presbyteroi are glossed, but the Passover-date dispute and 'the day when the people put away the leaven' are left unexplained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Phrases like 'Only Rome's letter survives' and 'Everything we left behind' look back on what has survived from a later vantage point."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of two patterns but leaves out the tradition's own reasoning about appointment: apostolic appointment and succession with the consent of the church (1 Clement 42, 44) and 'Appoint, therefore, for yourselves, bishops and deacons' (Didache 15)."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 15,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "The step-by-step way a man was chosen and set in office I cannot lay out for you here.",
+   "source_words": "they appointed those [ministers] already mentioned, and afterwards gave instructions, that when these should fall asleep, other approved men should succeed them in their ministry ... appointed by them, or afterwards by other eminent men, with the consent of the whole Church",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "1 Clement 44 (anf01 lines 1911-1945) and 42 (lines 1840-1870); Didache 15:1 (anf07 lines 13106-13127): 'Appoint, therefore, for yourselves, bishops and deacons worthy of the Lord, men meek, and not lovers of money, and truthful and proved'. The sources do describe how leaders were set in office."
+  },
+  {
+   "answer_words": "In Antioch and the cities of Asia Minor, a household had one overseer, the episkopos, with the elders beside him.",
+   "source_words": "the will of the bishop who by God's appointment rules over you ... your justly-renowned presbytery ... is fitted as exactly to the bishop as the strings are to the harp",
+   "type": "other: misstated scope",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862) and Magnesians 6 (lines 5847-5886): the bishop presides over a city church with its presbytery, not a single household."
+  },
+  {
+   "answer_words": "Both patterns appear in the same letters, and neither is called wrong.",
+   "source_words": "Let no man do anything connected with the Church without the bishop. Let that be deemed a proper Eucharist, which is [administered] either by the bishop, or by one to whom he has entrusted it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Smyrnaeans 8 (anf01 lines 8269-8311): Ignatius treats acts done without the bishop as invalid, so 'neither is called wrong' smooths over a real tension; the wording is taken from the project record pahc.gravity.authority-consolidation."
+  },
+  {
+   "answer_words": "In Rome, a council of elders, the presbyteroi, held the whole trust with no one over them.",
+   "source_words": "you will send the one to Clemens ... And Clemens will send his to foreign countries, for permission has been granted to him to do so ... the presbyters who preside over the Church",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hermas Vision 2.4 (anf02 lines 991-1027) shows plural presiding presbyters but also a Clemens with a distinct role; the record marks the regional difference as 'exactly the disputed part' (formation_confidence Contested)."
+  },
+  {
+   "answer_words": "How a member lived depended on that answer. One day was built around a single, named bishop; another was built around a council of long-serving elders.",
+   "source_words": "Both pictures are reconstructions of what it would have meant to live inside each of our own answers.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "pahc.story.day-under-bishop-and-presbyters is narrative_tier 4, Inferential-Thin, and self-described as a reconstruction; the reply gives it as fact."
+  },
+  {
+   "answer_words": "One church also could not simply command another.",
+   "source_words": "am not frightened at the things which are said to terrify us",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Polycrates to Victor (anf08 lines 72614-72623); the record's lens note says Victor did threaten to cut Asia out of communion and then did so, so the episode shows contested authority rather than a plain inability to command."
+  },
+  {
+   "answer_words": "Only Rome's letter survives, so we cannot tell you Corinth's reasons or what became of those who still disagreed.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "A statement about which texts survived is made from a later archival standpoint; 1 Clement 1 (anf01 lines 514-553) shows Corinth had in fact 'consulted us', i.e. written to Rome."
+  },
+  {
+   "answer_words": "Everything we left behind was written by the few among us who could write, and mostly by those who already led.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "pahc.limit.ordinary-majority: an audit of the surviving corpus seen from after the world's years; 'mostly by those who already led' is also an addition the record does not make."
+  }
+ ]
+}

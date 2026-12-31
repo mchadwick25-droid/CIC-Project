@@ -1,0 +1,12 @@
+source_file: roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740.txt
+assignments:
+- row_id: roe_negotiations-embassy-ottoman-porte-1621-1628-v1_richardson1740--negotiations-vol-i
+  work: 'Sir Thomas Roe, The Negotiations in his Embassy to the Ottoman Porte, 1621-1628, vol. I (London: Samuel Richardson for the Society for the Encouragement of Learning, 1740)'
+  author: roe
+  locus: 'title page at file lines 336-401; table of contents at file line 1894; the Arundel letter at file lines 71782-71938 (the bible at file lines 71905-71909); the Archbishop of Canterbury letter at file lines 112522-112574 (the Bible at file lines 112538-112549). Add 12 to the OCR line numbers for this file''s own.'
+  atlas_ids:
+  - orthodoxy-under-the-ottomans-parish-millet-and-n
+  role: context
+  confidence: needs-ruling
+  note: 'An English ambassador''s letters from Constantinople, with two letters of 1624 and 1626 on the Greek Bible that Patriarch Cyril Lucaris gave for the King. The ambassador is an outsider to the Greek church, so this is context; the volume''s front matter is the eighteenth-century editor''s. OCR fair, with long-s errors; check wording against the page image. Held ahead of S-116.'
+  language: eng

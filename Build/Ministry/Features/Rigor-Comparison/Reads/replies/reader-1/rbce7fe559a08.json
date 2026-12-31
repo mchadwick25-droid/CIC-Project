@@ -1,0 +1,101 @@
+{
+ "item_id": "rbce7fe559a08",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The reply invents an occasion for Demonstration VII, saying it was written to the Persian king's court to defend Christian healers against the magi, which nothing in the source supports."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's 'physicians' are the clergy who give penitence ('ye who hold the keys of the gates of heaven'), but the reply turns them into literal healers defended at court, so the point of the passage changes."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The wound-and-physician teaching is read fairly, but the opening sentence claims more than Aphrahat says about there being only one fatal mistake, and 'no sin that God will never forgive' is asserted without marking it as an inference from silence."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers in its first two sentences, but obliquely, and then a misplaced sentence about the king's court breaks off the answer."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "One author, Aphrahat in Demonstration VII, is presented as 'our teachers' in general."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The battlefield imagery is vivid and comes from the world itself, but the out-of-place sentence about the court and the magi makes the flow jarring."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It limits its claim to 'the writings we can speak from', but it does not raise the Gospel saying about blasphemy against the Spirit, which the visitor's question plainly evokes, and it leaves out Aphrahat's own warnings that a second wound is hard to heal and that some refused repentance."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world, using the world's own images of conflict, wounds and physicians."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a suitable length, but the order is confused: the attribution comes before the quotation it introduces, with the explanation in between."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language that an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in it refers to anything after the world's years or to a later church body."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the medicine-of-penitence image and the confidentiality rule, but not Aphrahat's scriptural reasoning (Ezekiel, David, Peter, the prodigal son) or the limits he sets."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 7
+ },
+ "errors": [
+  {
+   "answer_words": "Aphrahat wrote these words about physicians to the Persian king's court, to defend Christian healers against the magi.",
+   "source_words": "Hear again also ye who hold the keys of the gates of heaven and open the gates to the penitent",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt lines 39-48 (VII.2-11): the physicians are 'disciples of our wise Physician', the clergy who administer penitence; the Demonstration addresses penitents and clergy, and there is no court, no magi and no defense of healers."
+  },
+  {
+   "answer_words": "The one fatal mistake our teachers named was not a sin of a certain kind, but hiding the wound until it got worse.",
+   "source_words": "the healing of him who has been smitten a second time will be difficult for a skilled physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Hallock VII.3 and VII.5 (lines 40, 42) support the danger of the hidden wound, but VII.6, VII.8 and VII.17 (lines 43, 45, 54) also name a second wounding and refusing the offered repentance (Cain, the generation of Noah), so 'the one fatal mistake' over-claims."
+  },
+  {
+   "answer_words": "our teachers",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The only source behind this teaching is Aphrahat, Demonstration VII (Hallock lines 38-60); no other teacher is shown."
+  },
+  {
+   "answer_words": "Beyond that, the writings we can speak from name no sin that God will never forgive.",
+   "source_words": "",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The world's Gospel contains the saying on blasphemy against the Holy Spirit, which this question evokes; the reply does not engage it, and the pack's Aphrahat passages do not address it. The claim is stated more flatly than the evidence allows."
+  },
+  {
+   "answer_words": "there is healing when a skilled physician finds them. And for those who have been wounded in our conflict",
+   "source_words": "there will be healing when a skilled physician shall have found them. And for those who have been smitten in our conflict",
+   "type": "other: modernised rendering presented as a direct quotation without marking it",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Hallock VII.2, line 39; the wording matches the record's modern_rendering, not the vendored translation."
+  }
+ ]
+}

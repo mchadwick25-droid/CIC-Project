@@ -1,0 +1,93 @@
+{
+ "item_id": "r9a362bb0b45f",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Didymus details match Palladius IV, but the claim that rural people reach us 'only through what their bishops wrote' has no source in the pack."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Didymus story is used as Palladius tells it, and Clement's account of prayer is marked as the teachers' account, not the farmer's."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says the Paschal fast was 'kept by the whole community' and formed everyone 'readers or not', which goes past what the literate, urban sources can show, against the record's own caution on stratum bias."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that the farmer's inner experience cannot be recovered, then offers what can be said."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It credits the definition of prayer to 'our teachers' in general, though it rests on Clement alone."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads clearly but rather flatly, and misses the world's own image in Clement of believers who 'cultivate our fields, praising'."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silence of the sources on illiterate rural believers is stated plainly and is not hedged into vagueness."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Much of the reply talks about 'our record' and 'what survives' like an archivist describing the evidence, rather than a member speaking from inside the world."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized: a direct refusal followed by three short pieces of what can be given."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language; terms such as 'thanksgiving' and 'Pascha' are given in a form an ordinary adult can follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "The opening speaks from a later vantage about the surviving record ('thinnest part of our record', 'not in what survives', 'reach us only through'), echoing the project's thinness notes rather than a voice inside the world."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the outline of the community channel and a one-line definition of prayer, but not the tradition's own reasoning, such as Clement's picture of praying through ordinary work."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The villages and the Coptic-speaking countryside are the thinnest part of our record, and their people reach us only through what their bishops wrote about them. His inner life, hour by hour, is simply not in what survives.",
+   "source_words": "It is thin or silent on several groups, by the nature of the record. ... Others are rural and Coptic-speaking Egypt.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria thinness field (project-authored). The Representative takes on a later archival view of 'what survives' and the project's own 'thin record' framing."
+  },
+  {
+   "answer_words": "their people reach us only through what their bishops wrote about them",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No passage or record says rural people are known only through bishops' writings. The core record says only that the record is thin or silent on them."
+  },
+  {
+   "answer_words": "The Paschal fast was kept by the whole community, training the soul's wanting through the body's hunger, to make ready for the feast.",
+   "source_words": "Never turn what the sources show into what all Egypt was.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions 1. The Festal Letters passage was not located. Clement Paedagogus II.1 (lines 21205-21670) is about plain eating and says nothing of the Paschal fast or of a whole community keeping it."
+  },
+  {
+   "answer_words": "We can also say what our teachers meant by prayer: converse with God, spoken or silent, the soul turned toward him without distraction.",
+   "source_words": "he who always holds uninterrupted converse with God by knowledge, life, and thanksgiving",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Stromata VII.7 (anf02 lines 50695-51139). The alx.term.prayer record says 'this claim rests on Clement alone'. Clement is also describing the advanced Gnostic, not believers in general."
+  }
+ ]
+}

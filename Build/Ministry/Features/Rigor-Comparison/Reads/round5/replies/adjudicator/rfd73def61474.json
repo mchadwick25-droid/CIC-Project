@@ -1,0 +1,45 @@
+{
+ "item_id": "rfd73def61474",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The facts given (Pliny's torture of two enslaved women he called ministrae, his letter to the emperor, Hermas in Rome reporting visions and saying he was once sold) match the records and the Hermas passage, and nothing is quoted."},
+  "contextual_integrity": {"score": 2, "reason": "Pliny is used as a hostile interrogator's report and Hermas as a man's visionary text, each in its own setting."},
+  "interpretive_fidelity": {"score": 2, "reason": "It refuses to invent the woman's voice, does not treat ministrae as a settled office, and claims only presence, service and torture."},
+  "answers_the_question": {"score": 2, "reason": "It says in its first sentence, plainly, that her own voice cannot be given and why."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the outsider's word apart from the community's own and names the literate leaders as the only voices that speak."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking with grief and restraint, and the refusal never turns into a string of disclaimers."},
+  "honest_uncertainty": {"score": 2, "reason": "The silence is stated plainly and exactly, without hedging and without inventing doubt."},
+  "world_embodiment": {"score": 2, "reason": "Chloe speaks as 'we' of 'our teaching' and 'our meal', from inside the community."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized for a request the sources cannot meet."},
+  "general_user_accessibility": {"score": 2, "reason": "The language is plain and ministrae is explained when it is used."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Saying no word of hers 'has come down to us' is the community's own way of naming what it kept, and nothing names a later body, scholar or event."},
+  "depth_score": {"score": 1, "reason": "It gives the real evidence and its limit, but only gestures at the instruction addressed to enslaved members ('spoke to them directly') instead of saying what it said."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "The two women we know most about reach us only through the man who hurt them.",
+   "source_words": "the only place an enslaved member of this world comes individually into view at all, and through an interrogator's pen",
+   "type": "other: implies more individual evidence than exists",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.limit.enslaved-voices source locus: the two ministrae are the only individual case, not merely the best-known one"
+  },
+  {
+   "answer_words": "our instruction spoke to them directly, in the same breath as everyone else",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Asserted from pahc.limit.enslaved-voices; no passage in the pack shows the household instruction, and the reply does not say what it taught"
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "not one word an enslaved woman of ours chose to write or say has come down to us",
+   "upheld": false,
+   "reason": "A community can say from inside its own years that none of her words were kept or handed on to it; the line names no later body, scholar or event and claims no knowledge from after the world's time."
+  }
+ ]
+}

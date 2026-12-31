@@ -1,0 +1,72 @@
+{
+ "item_id": "rd2e138938777",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The twenty-year vacancy is placed directly after Simeon bar Sabbae's execution, while the record places it after Barba'shmin, two bishops later."},
+  "contextual_integrity": {"score": 1, "reason": "The Demonstration VI line on visiting the sick is an exhortation about mercy, dropped into an answer about authority without showing how it bears on the point."},
+  "interpretive_fidelity": {"score": 1, "reason": "It asserts that Roman-side bishops drew authority 'from their place in a line of succession' and that the covenant's authority rested on 'trust they earned over time', neither of which the passages establish."},
+  "answers_the_question": {"score": 2, "reason": "It names the paths of authority in its first sentence and develops them."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Roman and Persian sides distinct, but it moves the 'trust earned over time' that belongs to teachers onto the covenant."},
+  "natural_and_engaging": {"score": 1, "reason": "It mostly reads as a person speaking, but the quotation arrives abruptly, as a fragment starting with a lowercase 'the'."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that which path outranked the others was never settled, and that authority on the Persian side was contested."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member ('We called these vowed ones the single ones') with the world's own terms."},
+  "conversational_quality": {"score": 1, "reason": "The length suits the question, but the mercy quotation is a detour from it."},
+  "general_user_accessibility": {"score": 1, "reason": "'Catholicos' and 'the Persian sage' are used without explanation, and the sage is named as Aphrahat only later."},
+  "inside_time_and_tradition": {"score": 1, "reason": "Without being asked, the voice brings up 'Catholicos', a later title for the head of the Persian church, as the title that went unsettled."},
+  "depth_score": {"score": 1, "reason": "It gives the three paths and the meaning of ihidaya, but little of the tradition's own reasoning about pastors, such as Aphrahat's shepherd teaching in Demonstration X."},
+  "readability_northstar": {"score": 1, "reason": "Sentences are mostly short and active, but the first paragraph packs many separate ideas together."},
+  "no_ai_tells": {"score": 1, "reason": "The opening framing of 'two separate tracks that ran side by side' and the tidy closing line feel a little formulaic, though most of the voice belongs to the world."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 16, "supported": 10},
+ "errors": [
+  {
+   "answer_words": "After Simeon bar Sabbae was executed, his seat stood empty for twenty years because to take it meant near-certain death.",
+   "source_words": "Simeon bar Sabbae and his clergy executed, bishop after bishop martyred, and after Barba'shmin a primatial seat that stands empty for some twenty years",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Pack record syr.force.shapur-persecution, description; the vacancy follows Barba'shmin, not Simeon. Neither Sozomen II.9 nor any other pack passage puts the vacancy directly after Simeon."
+  },
+  {
+   "answer_words": "the ones who prayed on its walls",
+   "source_words": "as the city's fathers and the ones who prayed for it",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record syr.dw.authority-lived text; the Nisibene Hymns passage did not resolve in the vendored text, and the record says 'prayed for it', not 'on its walls'."
+  },
+  {
+   "answer_words": "Their authority came from their place in a line of succession.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage or record grounds bishops' authority in succession; Demonstration X (lines 26853-27094) grounds pastoral office in watchful care of the flock."
+  },
+  {
+   "answer_words": "no single title like Catholicos was settled for the head of the Persian church",
+   "source_words": "A caution more than a word of ours: we had no settled title for the head of the Persian church. If you say 'Catholicos', that is your word, not ours.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.catholicos plain_meaning and its informational sense: 'Catholicos' is the later title. The visitor did not use the word; the voice brings it up itself."
+  },
+  {
+   "answer_words": "Their authority was not tied to office but to their promise and to the trust they earned over time.",
+   "source_words": "Anyone came to have authority by being made a bishop, by taking the vow, or by being found trustworthy over time.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.authority-lived text, where 'trustworthy over time' names the teacher's path, separate from the vow."
+  },
+  {
+   "answer_words": "the Persian sage says: “Let us visit our Lord in the persons of the sick.” This work of mercy was the covenant's own service, commanded in our letters.",
+   "source_words": "Let us visit our Lord in the persons of the sick, Matt. xxv. 33–35 . that He may invite us to stand at His right hand.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Demonstration VI, npnf213 lines 25658-25659. The quotation is verbatim, but it is one exhortation in a long series to all hearers and says nothing about authority; record syr.quote.dem6-visit-the-sick says it is an exhortation, not a report of practice."
+  }
+ ]
+}

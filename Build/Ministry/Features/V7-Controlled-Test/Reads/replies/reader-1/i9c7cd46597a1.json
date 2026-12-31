@@ -1,0 +1,113 @@
+{
+ "item_id": "i9c7cd46597a1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "Aphrahat's words are given accurately, but the Basil passage is quoted in a wording that matches neither the source nor its approved rendering, and the claim of one creed shared with modern churches is invented."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "Aphrahat's confession is lifted out of his reply to Jewish objections, and Basil's own argument is passed off as the Syriac world's reading."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "A way of naming that the records say must not be upgraded is presented as the Trinitarian creed of modern Catholics and Protestants."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers on divine status at once and touches the Spirit, but the Son's relation to the Father is thin, and it never gives the world's own title for him, the Only-Begotten (Ihidaya)."
+  },
+  "fidelity_to_the_world": {
+   "score": 0,
+   "reason": "The Roman-side church's Nicene stance is given as the whole world's, and the world is then merged into one creed with later churches."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It uses the world's own imagery (the font, Sheol, the brooding bird), but the jumps from Nicaea to Marcion to Basil feel stitched together."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It keeps 'tradition remembers' for Jacob at Nicaea and leaves the Syrian unnamed, but it states the shared-creed claim as settled."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from inside, but measuring the world against 'modern Catholics and Protestants' is an outside, modern view."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It runs somewhat long for the question, with a detour through death and resurrection and a long block quotation."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Sheol is explained, but Marcion, Nicaea and the unnamed 'teacher' and 'poet' are left for the reader to work out."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our teacher put it plainly: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.1-3 (npnf213 lines 27096-27412). The syr.dw.was-jesus-god use_note excludes 'a claim that the confession stands free of its anti-Jewish disputational frame'. In context, Aphrahat grants 'that He is man' and defends the title God by noting that Scripture called Moses God. The answer presents the line as a plain statement standing on its own, and later upgrades it to a shared creed."
+  },
+  {
+   "answer_words": "each one a title the prophets had already given",
+   "source_words": "Creator and Counsellor, and Guide, and the Way, and Redeemer, and Shepherd, Gatherer, and the Door, and the Pearl, and the Lamp",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration XVII.2. His list goes on to Gospel images (the Way, the Door, the Pearl, the Lamp) and includes 'Light of light', which no prophet used as a title. He claims only that these are not 'a novel name, which they themselves did not employ', and he sets out to prove just two of the titles ('the Son of God, and (is) God')."
+  },
+  {
+   "answer_words": "and that he entered our world by ordinary birth",
+   "source_words": "For a wonder it is that God as a Babe should show Himself. ... because His generation was without marriage.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ephrem, Nativity Hymn I (npnf213 lines 17524-17753); syr.dw.jesus has him 'made his home in the Virgin'. The record's 'born as we are born' means a real human birth. 'Ordinary birth' drops the Virgin and contradicts the hymn's 'wonder', in an answer about his divine status."
+  },
+  {
+   "answer_words": "We stood with the great council's faith.",
+   "source_words": "the world's Roman-side church stood inside the Nicene communion (Jacob at the council)",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: one part of the world given as the whole. syr.dw.was-jesus-god positions[3] limits the Nicene stance to the Roman-side church, and its use_note excludes 'a claim that the Persian-side church formally received Nicaea in this window'. The answer says 'We' for the whole world, Aphrahat's Persian side included. (For Jacob himself, the answer rightly keeps 'tradition remembers', since syr.story.jacob-nicaea notes that no fourth-century document confirms he attended.)"
+  },
+  {
+   "answer_words": "In that sense we were early Trinitarians of the kind modern Catholics and Protestants alike would recognize, holding one creed with them across the centuries.",
+   "source_words": "the idiom is early and eastern: Aphrahat especially argues by naming, not by essence-language, and his register must not be silently upgraded to later creedal formulas",
+   "type": "modern projection",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.dw.was-jesus-god tensions[0]; also syr.dw.jesus tensions[0] ('its confession must not be recast as a Greek formula'). No cited source supports a creed shared with modern churches. The Syriac churches later divided from the Greek and Latin churches over the councils of Ephesus and Chalcedon, so 'one creed with them across the centuries' is false as well as anachronistic."
+  },
+  {
+   "answer_words": "Because it was closer to the Hebrew term, it came nearer to the meaning of Scripture.",
+   "source_words": "He said, then, that the Syriac word was more expressive, and that being more analogous to the Hebrew term it was a nearer approach to the scriptural sense.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739), and the record's modern_rendering ('He said too that, being closer to the Hebrew term...'). The quotation matches neither. Dropping 'He said too that' turns the Syrian's reported claim into Basil's own. 'gives them life' replaces 'impart to them vital force'. 'who knew little of this world's wisdom but much of the knowledge of the Truth' rewords the approved rendering."
+  },
+  {
+   "answer_words": "once credited an unnamed Syrian with a reading of Genesis that struck him as truer than his own",
+   "source_words": "The explanation that I am about to give you is not an original one, but that of a Syrian",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739). Basil adopts the Syrian's explanation and says it is not his own; he sets no reading of his own against it. The record's modern_lens_note calls the ground he gives 'narrow'."
+  },
+  {
+   "answer_words": "That is how we read: the Spirit was not an impersonal force.",
+   "source_words": "Does this spirit mean the diffusion of air? ... or rather, that which is truer and confirmed by the authority of the ancients, by the Spirit of God, he means the Holy Spirit.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Basil, Hexaemeron II.6 (npnf208 lines 16726-16739). The argument that the Spirit here is not air but the Holy Spirit, 'the Spirit which completes the divine and blessed Trinity', is Basil's own, made in Greek before he brings in the Syrian. The Syrian's reported point is only about one verb (brooding). The answer makes Basil's reasoning the Syriac world's reading of the Spirit's status."
+  }
+ ]
+}

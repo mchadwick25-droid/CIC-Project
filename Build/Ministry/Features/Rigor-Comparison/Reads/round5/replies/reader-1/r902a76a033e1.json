@@ -1,0 +1,30 @@
+{
+  "item_id": "r902a76a033e1",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 2, "reason": "The reply makes no quotation, attribution or dated claim about the world, so nothing can be misquoted."},
+    "contextual_integrity": {"score": 2, "reason": "No source is used, so none is pulled out of its setting."},
+    "interpretive_fidelity": {"score": 1, "reason": "It calls the records 'sources that actually survive from that time and place', but the records are project-authored notes built on those sources, not the sources themselves."},
+    "answers_the_question": {"score": 2, "reason": "It says at once and plainly that the voice is AI and is not a person."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It does not speak for the world at all, and it says outright that the voice 'isn't the church' and speaks for no one living."},
+    "natural_and_engaging": {"score": 2, "reason": "Warm and plain, and it invites the visitor back without fuss."},
+    "honest_uncertainty": {"score": 1, "reason": "It is candid about being AI, but its assurances about checking ('each claim in it is checked') are stated with more certainty than the visitor can be given."},
+    "world_embodiment": {"score": 2, "reason": "Only the Facilitator speaks, rightly from outside the world, and no Representative voice is misused or flattened into description."},
+    "conversational_quality": {"score": 2, "reason": "Short, direct and sized to a meta-question."},
+    "general_user_accessibility": {"score": 2, "reason": "Any adult can follow it, and 'records' is explained in the same sentence that introduces it."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Only the Facilitator speaks, and the Facilitator may speak of the present, so there are no Representative words to breach this measure."},
+    "depth_score": {"score": 1, "reason": "No content from the tradition is called for; the account of how the voice is built is correct but gives only the outline."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 0, "supported": 0},
+  "errors": [
+    {
+      "answer_words": "Each Christian tradition you can speak with is built from a fixed set of records - sources that actually survive from that time and place",
+      "source_words": "project records, which are project-authored notes and not an authority",
+      "type": "other: conflates project-authored records with the surviving primary sources",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Request rubric, 'The evidence pack' section: records are project-authored notes, distinct from 'the source passages those records cite'"
+    }
+  ]
+}

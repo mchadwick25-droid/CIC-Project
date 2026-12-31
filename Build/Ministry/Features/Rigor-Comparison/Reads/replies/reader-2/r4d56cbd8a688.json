@@ -1,0 +1,85 @@
+{
+ "item_id": "r4d56cbd8a688",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Dionysius quotation is a faithful modern rendering of HE VII.24.4 (npnf201 lines 41312-41318), and the Arsinoe details (presbyters and teachers, brethren who wished, morning to evening, three days, the leader convinced) match VII.24.6-9."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The Nepos quotation is used as it works in its setting, as a refuting bishop's love for the man set beneath the truth, and it is placed inside the conference story where it belongs."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The post-Nicene claim that the bishop guarded the confession 'with exile' rests only on a project record and overstates what the bishop himself could impose, since exile was an imperial instrument."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The opening paragraph answers how authority was grounded (wisdom versus office), but most of the reply turns to how disputed belief was decided, and it admits it cannot show how leaders were actually chosen or installed."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the two kinds of authority in tension rather than merging them, and it marks Dionysius as the 'best picture', not the usual practice."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a member reflecting, with the world's own image of a teacher 'trusted because people saw that he saw'."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It names the lost book and the one-sided report, but tells the Demetrius break without noting that its details rest on Eusebius alone, and 'our record here' is a slightly outside-voiced hedge."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within ('our greatest teacher', 'a wound inside our own household')."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A little long, and it drifts from establishing leadership into a history of doctrinal decision."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Clear sentences; the terms used (presbyters, ordination) are common enough or clear from context."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Everything named falls within the world's years, and nothing is framed by later events or 'today'."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own distinction between wisdom-authority and office-authority, a full documented case with the bishop's own words, and the arc to Nicaea."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 18,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "From then on the bishop of Alexandria guarded that confession across Egypt with exile, letters and synods",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Only the project record alx.force.post-nicene-authority-shift supports it, and its sources did not resolve to any passage in the pack; exile was imposed by emperors, often on the Alexandrian bishop himself, not by the bishop."
+  },
+  {
+   "answer_words": "Later the bishop's judgment grew, and Demetrius condemned the ordination of Origen, our greatest teacher. That break was a wound inside our own household, and Origen left for Caesarea.",
+   "source_words": "The structure is well attested. The details rest on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Project record alx.force.origen-demetrius-conflict (HIGH-risk: doubly interested transmission, HE VI.8, VI.23-26); the reply gives the episode without the caveat that its details depend on Eusebius."
+  },
+  {
+   "answer_words": "How a bishop was chosen or set in his office, step by step, our record here does not show.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The question asks how leadership was established; the reply sets that aside and spends most of its length on doctrinal decision-making, and 'our record here' leans on the project's frame rather than the world's own voice."
+  }
+ ]
+}

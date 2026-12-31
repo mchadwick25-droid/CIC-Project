@@ -1,0 +1,97 @@
+{
+ "item_id": "i881c0f064a84",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims trace closely to the cited records, but the bee image, Clement's 'guardian' and 'that spark' rest on nothing cited or supplied, so they cannot be checked."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's 'guardian' (pedagogue) image appears with no setting, so the reader cannot tell what Clement applied it to; the other records are used in their own sense."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "It says learning 'prepared the soul for faith', which the learning-formation record rejects ('not preparation for it') and which the answer itself contradicts later."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The opening paragraph gives the approach and purpose directly: Scripture as the Logos addressing the soul now."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Allegory is tied to Origen and marked as contested in Egypt, and the school's depth-reading is kept apart from the whole assembly's hearing."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "There are strong passages, but images are referred to before they are introduced ('That image', 'that spark') and the both-poles point is repeated."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that the non-literate majority's inner experience cannot be known and that allegory was contested; 'The school never disappeared' is only a minor overstatement."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but 'The world held a real tension here', 'poles' and 'the episcopal and doctrinal channel' are the record's analytic voice, not a member's."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "The question is broad, but about 750 words with repeated points, drifting into the institutional history of formation, is longer than it needs to be."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Logos' gets a short gloss, but 'depth-formation', 'the episcopal and doctrinal channel', Demetrius and the unintroduced images make several stretches hard going."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "That image - the bee gathering from many flowers - meant wide reading made one's own and planted in those who listened.",
+   "source_words": "He points out that the word that is sown is hidden in the soul of the learner, as in the earth, and this is spiritual planting.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: a reference to an image never introduced, with no support in anything cited. Ruled tier 3 (first reader) over tier 2 (second reader). 'That image' has no antecedent, and no cited record or supplied passage has a bee. The supplied Stromateis I.1 passage (anf02 lines 27261-27665) is trimmed and holds only the sowing image. The bee image probably comes from later in Stromateis I.1, where Clement applies it to his teacher, so the content is likely not invented. The defect is that it is unanchored and cannot be checked against what was cited."
+  },
+  {
+   "answer_words": "Clement had already set the template. By 'guardian' he meant the household attendant who walked a child to school and kept him in line - not a teacher, but the one who got the child safely to the teacher.",
+   "source_words": "Clement's faith-knowledge-wisdom progression (Stromateis)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Both readers agree; upheld at tier 2. alx.gravity.learning-formation manifestations and alx.term.scripture-as-address cite only Stromateis I, V and I-II. No cited record or supplied passage mentions a 'guardian' or the pedagogue. The answer also never says what Clement called a guardian (philosophy, the Word, or Scripture), so the reader cannot place the image, and the next sentence builds a claim on it."
+  },
+  {
+   "answer_words": "He saw truth as one. So learning, rightly used, prepared the soul for faith.",
+   "source_words": "In the school tradition, learning IS formation - study, inquiry, and the teacher-student relationship as the very path of the soul's transformation, not preparation for it.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Both readers agree on tier 2; upheld. alx.gravity.learning-formation description rejects 'preparation', and the answer's own later paragraph says 'these were not preparation for the soul's transformation. They were the very path of it.' The supplied Stromateis V.1 passage (anf02 lines 40876-44869) holds faith and knowledge together ('neither is knowledge without faith, nor faith without knowledge'). 'Truth as one' is in no cited record. The answer therefore gives the reader two incompatible accounts of what learning was for."
+  },
+  {
+   "answer_words": "Reading under a teacher was where that spark could land.",
+   "source_words": "In the school tradition, learning IS formation - study, inquiry, and the teacher-student relationship as the very path of the soul's transformation, not preparation for it.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: 'that spark' has no antecedent anywhere in the answer. No cited record or supplied passage, including Gregory's Address XIII (anf06 line 3661), has a spark image. The image belongs to Gregory's story, which this answer does not cite."
+  },
+  {
+   "answer_words": "The world held a real tension here: depth for the few, breadth for the whole community. Both poles were real. Neither was given up.",
+   "source_words": "One pole is the depth-formation the school could give the few. The other is the breadth-formation owed to the whole worshipping community. The poles are separated by population. Both are real. Neither is given up.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Other: the record's analytic register leaks into the member's voice. The answer copies alx.gravity.learning-community-tension description almost word for word, including the analyst's 'the world' and 'poles', and restates the point at the close ('Both were real')."
+  },
+  {
+   "answer_words": "The school never disappeared.",
+   "source_words": "Strongly operative early/mid horizon; SIGNIFICANTLY ATTENUATED late (the persistence test's partial failure is the classification's own basis)",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Ruled tier 3 (first reader) over tier 2 flattened uncertainty (second reader). alx.gravity.learning-formation speaks of attenuation and makes no claim of continuity. The answer's next sentence ('no longer as central as it had been') does match the record. The cited records themselves speak of 'the school' and 'the school tradition', so the lexicon flag on a formal didaskaleion (alx.term.catechetical-school) is only lightly engaged. The added claim of continuity is a minor overstatement, not misleading scope."
+  }
+ ]
+}

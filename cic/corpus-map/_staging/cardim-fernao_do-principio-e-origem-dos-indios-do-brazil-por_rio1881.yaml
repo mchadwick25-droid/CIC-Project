@@ -1,0 +1,14 @@
+source_file: cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881.txt
+assignments:
+- row_id: cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881--cardim-do-principio-e-origem-dos-indios-do-braz
+  work: Do principio e origem dos indios do Brazil (Rio de Janeiro, 1881)
+  author: cardim-fernao
+  locus: the treatise after the editors' note, the whole file to file line 4264
+  atlas_ids:
+  - the-society-of-jesus
+  role: tradition
+  confidence: needs-ruling
+  note: 'Primary in its own language: the Jesuit Fernão Cardim''s treatise on the origin, customs and worship
+    of the Indians of Brazil, first printed in Portuguese in 1881. OCR good, so ready to quote once checked
+    against the scan. Held ahead of S-82.'
+  language: por

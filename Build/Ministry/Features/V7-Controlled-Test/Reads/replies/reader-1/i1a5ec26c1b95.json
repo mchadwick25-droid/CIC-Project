@@ -1,0 +1,81 @@
+{
+ "item_id": "i1a5ec26c1b95",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Corinth account matches the cited records, but the opening list ('sin after baptism') is not in any cited record or passage."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "1 Clement is used as Rome's own persuasive letter, and the answer is explicit that Corinth's side is missing."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It refuses a verdict on who was right and claims only that the dispute happened and one side's account survived."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It answers indirectly: it never says who was failed in the Corinth case or what the community's response actually asked of anyone."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Rome's letter as one church's view and names the absence of Corinth's and the ordinary members' voices."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Honest and plain, but the run of 'we do not have ... we cannot tell you' lines leans defensive."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The limits of the evidence are stated plainly and match the records' own divergence notes."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the world about its own letters and rooms."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Sized reasonably, but it circles the question rather than meeting it head on."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Presbyters' is used without a gloss, though 'elders' earlier gives a hint."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our letters speak to trouble - sin after baptism",
+   "source_words": "Rome's letter rebuking Corinth for deposing its presbyters is this world's clearest institutional conflict, preserved only in the intervening party's account.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "None of the three cited records or the supplied 1 Clement passages (ch. I, lines 514-553; ch. XLII, lines 1840-1870) mention sin after baptism; the claim may be true of the world (Hermas) but is unsupported here."
+  },
+  {
+   "answer_words": "Here is the one case where we can show you real conflict, and even there the other side's own words are missing.",
+   "source_words": "Here is the clearest case of real conflict we have.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.our-own-failures text and use_note.means ('this world's clearest institutional conflict'); 'the one case' also contradicts the answer's own opening list of troubles."
+  },
+  {
+   "answer_words": "So we can tell you this dispute happened, and that one side's account is what survived.",
+   "source_words": "And it calls on those who started the revolt to submit to the presbyters.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "pahc.story.first-clement-corinthian-dispute text; the question asks how the community responded when it failed someone, and the answer never names who was failed or what Rome's response asked of the Corinthians."
+  },
+  {
+   "answer_words": "The church at Rome wrote them a long letter about it.",
+   "source_words": "we feel that we have been somewhat tardy in turning our attention to the points respecting which you consulted us",
+   "type": "other: record conflicts with source on whether the letter was requested",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "1 Clement ch. I, lines 514-553 (with the editor's note 'Note the fact that the Corinthians asked this of their brethren'). The answer itself stays neutral, but the cited story record's modern_contrast calls it 'an unrequested letter' and the witness record says it was 'sent to correct another church's decision from outside'; the translation of this phrase is debated."
+  }
+ ]
+}

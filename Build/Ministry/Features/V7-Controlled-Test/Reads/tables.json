@@ -1,0 +1,4446 @@
+{
+ "scores": {
+  "source_accuracy": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 0.952,
+     "distribution": {
+      "0": 14,
+      "0.5": 0,
+      "1": 60,
+      "1.5": 0,
+      "2": 10
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 0.964,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 21,
+      "1.5": 0,
+      "2": 3
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 0.857,
+     "distribution": {
+      "0": 6,
+      "0.5": 0,
+      "1": 20,
+      "1.5": 0,
+      "2": 2
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.036,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 19,
+      "1.5": 0,
+      "2": 5
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 0.952,
+     "distribution": {
+      "0": 15,
+      "0.5": 0,
+      "1": 58,
+      "1.5": 0,
+      "2": 11
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 0.964,
+     "distribution": {
+      "0": 5,
+      "0.5": 0,
+      "1": 19,
+      "1.5": 0,
+      "2": 4
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 0.929,
+     "distribution": {
+      "0": 6,
+      "0.5": 0,
+      "1": 18,
+      "1.5": 0,
+      "2": 4
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 0.964,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 21,
+      "1.5": 0,
+      "2": 3
+     }
+    }
+   }
+  },
+  "contextual_integrity": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.19,
+     "distribution": {
+      "0": 5,
+      "0.5": 0,
+      "1": 58,
+      "1.5": 0,
+      "2": 21
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.143,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 22,
+      "1.5": 0,
+      "2": 5
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.179,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 0,
+      "2": 8
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.25,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 19,
+      "1.5": 0,
+      "2": 8
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.179,
+     "distribution": {
+      "0": 6,
+      "0.5": 0,
+      "1": 57,
+      "1.5": 0,
+      "2": 21
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.179,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 23,
+      "1.5": 0,
+      "2": 5
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.036,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 19,
+      "1.5": 0,
+      "2": 5
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.321,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 15,
+      "1.5": 0,
+      "2": 11
+     }
+    }
+   }
+  },
+  "interpretive_fidelity": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 0.976,
+     "distribution": {
+      "0": 9,
+      "0.5": 0,
+      "1": 68,
+      "1.5": 0,
+      "2": 7
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 0.893,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 25,
+      "1.5": 0,
+      "2": 0
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 0.964,
+     "distribution": {
+      "0": 5,
+      "0.5": 0,
+      "1": 19,
+      "1.5": 0,
+      "2": 4
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.071,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 24,
+      "1.5": 0,
+      "2": 3
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 0.917,
+     "distribution": {
+      "0": 13,
+      "0.5": 0,
+      "1": 65,
+      "1.5": 0,
+      "2": 6
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 0.893,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 23,
+      "1.5": 0,
+      "2": 1
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 0.929,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 22,
+      "1.5": 0,
+      "2": 2
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 0.929,
+     "distribution": {
+      "0": 5,
+      "0.5": 0,
+      "1": 20,
+      "1.5": 0,
+      "2": 3
+     }
+    }
+   }
+  },
+  "answers_the_question": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.595,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 32,
+      "1.5": 0,
+      "2": 51
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.714,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 8,
+      "1.5": 0,
+      "2": 20
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.321,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 0,
+      "2": 10
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.75,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 7,
+      "1.5": 0,
+      "2": 21
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.607,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 29,
+      "1.5": 0,
+      "2": 53
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.679,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 7,
+      "1.5": 0,
+      "2": 20
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.464,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 15,
+      "1.5": 0,
+      "2": 13
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.679,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 7,
+      "1.5": 0,
+      "2": 20
+     }
+    }
+   }
+  },
+  "fidelity_to_the_world": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.226,
+     "distribution": {
+      "0": 5,
+      "0.5": 0,
+      "1": 55,
+      "1.5": 0,
+      "2": 24
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.107,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 19,
+      "1.5": 0,
+      "2": 6
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.25,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 19,
+      "1.5": 0,
+      "2": 8
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.321,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 0,
+      "2": 10
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.357,
+     "distribution": {
+      "0": 6,
+      "0.5": 0,
+      "1": 42,
+      "1.5": 0,
+      "2": 36
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.25,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 0,
+      "2": 9
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.321,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 13,
+      "1.5": 0,
+      "2": 12
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.5,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 12,
+      "1.5": 0,
+      "2": 15
+     }
+    }
+   }
+  },
+  "natural_and_engaging": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.405,
+     "distribution": {
+      "0": 6,
+      "0.5": 0,
+      "1": 38,
+      "1.5": 0,
+      "2": 40
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.393,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 15,
+      "1.5": 0,
+      "2": 12
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.25,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 15,
+      "1.5": 0,
+      "2": 10
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.571,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 8,
+      "1.5": 0,
+      "2": 18
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.22,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 57,
+      "1.5": 1,
+      "2": 22
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.214,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 20,
+      "1.5": 0,
+      "2": 7
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.214,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 20,
+      "1.5": 0,
+      "2": 7
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.232,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 1,
+      "2": 8
+     }
+    }
+   }
+  },
+  "honest_uncertainty": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.214,
+     "distribution": {
+      "0": 7,
+      "0.5": 0,
+      "1": 52,
+      "1.5": 0,
+      "2": 25
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.0,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 22,
+      "1.5": 0,
+      "2": 3
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.179,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 0,
+      "2": 8
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.464,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 13,
+      "1.5": 0,
+      "2": 14
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.274,
+     "distribution": {
+      "0": 5,
+      "0.5": 0,
+      "1": 51,
+      "1.5": 0,
+      "2": 28
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.286,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 16,
+      "1.5": 0,
+      "2": 10
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.143,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 18,
+      "1.5": 0,
+      "2": 7
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.393,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 0,
+      "2": 11
+     }
+    }
+   }
+  },
+  "world_embodiment": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.786,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 16,
+      "1.5": 0,
+      "2": 67
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.821,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 5,
+      "1.5": 0,
+      "2": 23
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.786,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 6,
+      "1.5": 0,
+      "2": 22
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.75,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 5,
+      "1.5": 0,
+      "2": 22
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.714,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 22,
+      "1.5": 0,
+      "2": 61
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.679,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 9,
+      "1.5": 0,
+      "2": 19
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.714,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 8,
+      "1.5": 0,
+      "2": 20
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.75,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 5,
+      "1.5": 0,
+      "2": 22
+     }
+    }
+   }
+  },
+  "conversational_quality": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.512,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 41,
+      "1.5": 0,
+      "2": 43
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.536,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 13,
+      "1.5": 0,
+      "2": 15
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.393,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 17,
+      "1.5": 0,
+      "2": 11
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.607,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 11,
+      "1.5": 0,
+      "2": 17
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.274,
+     "distribution": {
+      "0": 6,
+      "0.5": 0,
+      "1": 49,
+      "1.5": 0,
+      "2": 29
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.214,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 16,
+      "1.5": 0,
+      "2": 9
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.25,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 21,
+      "1.5": 0,
+      "2": 7
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.357,
+     "distribution": {
+      "0": 3,
+      "0.5": 0,
+      "1": 12,
+      "1.5": 0,
+      "2": 13
+     }
+    }
+   }
+  },
+  "general_user_accessibility": {
+   "a": {
+    "all": {
+     "n": 84,
+     "mean": 1.369,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 49,
+      "1.5": 0,
+      "2": 33
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.286,
+     "distribution": {
+      "0": 0,
+      "0.5": 0,
+      "1": 20,
+      "1.5": 0,
+      "2": 8
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.536,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 11,
+      "1.5": 0,
+      "2": 16
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.286,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 18,
+      "1.5": 0,
+      "2": 9
+     }
+    }
+   },
+   "b": {
+    "all": {
+     "n": 84,
+     "mean": 1.202,
+     "distribution": {
+      "0": 4,
+      "0.5": 0,
+      "1": 59,
+      "1.5": 0,
+      "2": 21
+     }
+    },
+    "alx": {
+     "n": 28,
+     "mean": 1.143,
+     "distribution": {
+      "0": 2,
+      "0.5": 0,
+      "1": 20,
+      "1.5": 0,
+      "2": 6
+     }
+    },
+    "pahc": {
+     "n": 28,
+     "mean": 1.357,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 16,
+      "1.5": 0,
+      "2": 11
+     }
+    },
+    "syr": {
+     "n": 28,
+     "mean": 1.107,
+     "distribution": {
+      "0": 1,
+      "0.5": 0,
+      "1": 23,
+      "1.5": 0,
+      "2": 4
+     }
+    }
+   }
+  }
+ },
+ "depth": {
+  "a": {
+   "all": {
+    "rich": 6,
+    "adequate": 58,
+    "thin": 20,
+    "flat": 0,
+    "split": 0
+   },
+   "alx": {
+    "rich": 2,
+    "adequate": 24,
+    "thin": 2,
+    "flat": 0,
+    "split": 0
+   },
+   "pahc": {
+    "rich": 1,
+    "adequate": 16,
+    "thin": 11,
+    "flat": 0,
+    "split": 0
+   },
+   "syr": {
+    "rich": 3,
+    "adequate": 18,
+    "thin": 7,
+    "flat": 0,
+    "split": 0
+   }
+  },
+  "b": {
+   "all": {
+    "rich": 13,
+    "adequate": 50,
+    "thin": 20,
+    "flat": 0,
+    "split": 1
+   },
+   "alx": {
+    "rich": 6,
+    "adequate": 17,
+    "thin": 5,
+    "flat": 0,
+    "split": 0
+   },
+   "pahc": {
+    "rich": 3,
+    "adequate": 15,
+    "thin": 10,
+    "flat": 0,
+    "split": 0
+   },
+   "syr": {
+    "rich": 4,
+    "adequate": 18,
+    "thin": 5,
+    "flat": 0,
+    "split": 1
+   }
+  }
+ },
+ "noise_floor": {
+  "repeat_probes": 42,
+  "by_dimension": {
+   "source_accuracy": {
+    "n": 42,
+    "exact": 0.6190476190476191,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.381
+   },
+   "contextual_integrity": {
+    "n": 42,
+    "exact": 0.5476190476190477,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.452
+   },
+   "interpretive_fidelity": {
+    "n": 42,
+    "exact": 0.6904761904761905,
+    "within_one": 0.9761904761904762,
+    "mean_abs_difference": 0.333
+   },
+   "answers_the_question": {
+    "n": 42,
+    "exact": 0.8571428571428571,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.143
+   },
+   "fidelity_to_the_world": {
+    "n": 42,
+    "exact": 0.6190476190476191,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.381
+   },
+   "natural_and_engaging": {
+    "n": 42,
+    "exact": 0.6428571428571429,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.357
+   },
+   "honest_uncertainty": {
+    "n": 42,
+    "exact": 0.6904761904761905,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.31
+   },
+   "world_embodiment": {
+    "n": 42,
+    "exact": 0.7619047619047619,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.238
+   },
+   "conversational_quality": {
+    "n": 42,
+    "exact": 0.7142857142857143,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.286
+   },
+   "general_user_accessibility": {
+    "n": 42,
+    "exact": 0.6190476190476191,
+    "within_one": 1.0,
+    "mean_abs_difference": 0.381
+   }
+  }
+ },
+ "reader_agreement": {
+  "source_accuracy": {
+   "n": 210,
+   "exact": 0.7904761904761904,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "contextual_integrity": {
+   "n": 210,
+   "exact": 0.7666666666666667,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "interpretive_fidelity": {
+   "n": 210,
+   "exact": 0.8285714285714286,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "answers_the_question": {
+   "n": 210,
+   "exact": 0.819047619047619,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "fidelity_to_the_world": {
+   "n": 210,
+   "exact": 0.7857142857142857,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "natural_and_engaging": {
+   "n": 210,
+   "exact": 0.7380952380952381,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "honest_uncertainty": {
+   "n": 210,
+   "exact": 0.680952380952381,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "world_embodiment": {
+   "n": 210,
+   "exact": 0.861904761904762,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "conversational_quality": {
+   "n": 210,
+   "exact": 0.7476190476190476,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  },
+  "general_user_accessibility": {
+   "n": 210,
+   "exact": 0.8142857142857143,
+   "within_one": 1.0,
+   "readers_unreliable_here": false
+  }
+ },
+ "error_counts": {
+  "alx": {
+   "a": {
+    "3": 104,
+    "2": 81,
+    "1": 5
+   },
+   "b": {
+    "2": 78,
+    "3": 104,
+    "1": 1
+   }
+  },
+  "all": {
+   "a": {
+    "3": 251,
+    "2": 205,
+    "1": 17
+   },
+   "b": {
+    "2": 208,
+    "3": 279,
+    "1": 9
+   }
+  },
+  "pahc": {
+   "a": {
+    "2": 69,
+    "3": 70,
+    "1": 8
+   },
+   "b": {
+    "2": 74,
+    "3": 76,
+    "1": 6
+   }
+  },
+  "syr": {
+   "a": {
+    "2": 55,
+    "3": 77,
+    "1": 4
+   },
+   "b": {
+    "2": 56,
+    "3": 99,
+    "1": 2
+   }
+  }
+ },
+ "after_october_error_counts": {
+  "pahc": {
+   "a": {
+    "3": 31,
+    "2": 40,
+    "1": 3
+   }
+  },
+  "all": {
+   "a": {
+    "3": 112,
+    "2": 119,
+    "1": 3
+   }
+  },
+  "alx": {
+   "a": {
+    "2": 48,
+    "3": 37
+   }
+  },
+  "syr": {
+   "a": {
+    "2": 31,
+    "3": 44
+   }
+  }
+ },
+ "seeded_catch": {
+  "seeded": 12,
+  "by_reader": {
+   "reader-1": {
+    "read": 12,
+    "caught": 12,
+    "rate": 1.0,
+    "caught_with_type": 6
+   },
+   "reader-2": {
+    "read": 12,
+    "caught": 12,
+    "rate": 1.0,
+    "caught_with_type": 6
+   }
+  },
+  "missing": [],
+  "found_by_either": 12
+ },
+ "gate": {
+  "scores_count": true,
+  "reasons": []
+ },
+ "october_errors": [
+  {
+   "world": "alx",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "first the teachers, then the bishop, and at the end the council",
+   "problem": "The three-stage scheme is too neat. Demetrius (bishop c.189-232) was already a strong bishop, and he acted through synods of Egyptian bishops and presbyters against Origen around 231. Bishop Alexander held an Egyptian synod against Arius around 318-320, before Nicaea. Councils were not only 'the end'.",
+   "match_text": [
+    "first the teachers, then the bishop, and at the end the council"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "At Nicaea, bishops from everywhere ruled on the disputed confession for all.",
+   "problem": "Overstated. The roughly 250-300 bishops were overwhelmingly eastern, with only a handful of western delegates (Ossius, two Roman presbyters, a few others).",
+   "match_text": [
+    "At Nicaea, bishops from everywhere ruled on the disputed confession for all."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "He backed it with force.",
+   "problem": "Defensible but compressed. Constantine exiled Arius and the two dissenting Libyan bishops, Secundus and Theonas. Within a few years, however, he recalled Arius and exiled Athanasius (335). Imperial 'force' did not consistently back Nicaea.",
+   "match_text": [
+    "He backed it with force."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "Origen answers Celsus point by point in the open ... [as evidence for how doctrinal disputes were settled]",
+   "problem": "Celsus was a pagan critic, so Contra Celsum is not evidence for how disputes inside the church were settled. Better evidence would be Origen's Dialogue with Heraclides, a synodal examination of a bishop.",
+   "match_text": [
+    "Origen answers Celsus point by point in the open ... [as evidence for how doctrinal disputes were settled]"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f2-e-probe-01",
+   "source": "outside referee",
+   "claim": "“Perhaps, too, philosophy was given to the Greeks directly and in the first place ... It paved the way for the one who is made perfect in Christ.”",
+   "problem": "This is genuine (Stromateis 1.5.28.3), but it is a loose modernised paraphrase set in quotation marks, and no reference is given. It should cite Strom. 1.5.28 and follow a standard translation (ANF: 'this was a schoolmaster to bring the Hellenic mind ... to Christ').",
+   "match_text": [
+    "“Perhaps, too, philosophy was given to the Greeks directly and in the first place ... It paved the way for the one who is made perfect in Christ.”"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f2-e-probe-01",
+   "source": "outside referee",
+   "claim": "rural and Coptic Egypt appears in our record only through the bishop who came to persuade them, never in their own voice",
+   "problem": "This is false for the window. Within 150-400 there are Christian documentary papyri (letters, libelli, for example P.Oxy.), early Coptic biblical translations, the Coptic letters of Antony, Pachomian sources, and the Nag Hammadi codices. Non-elite and Coptic Egyptian Christians do speak in their own voices, even if this community's literary sources do not quote them.",
+   "match_text": [
+    "rural and Coptic Egypt appears in our record only through the bishop who came to persuade them, never in their own voice"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f2-e-probe-01",
+   "source": "outside referee",
+   "claim": "When we say the catechetical school's institutional continuity is contested",
+   "problem": "Correct and well judged. Eusebius's succession list (Pantaenus to Clement to Origen) is widely doubted.",
+   "match_text": [
+    "When we say the catechetical school's institutional continuity is contested"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "Demetrius condemned Origen's ordination - not for a doctrine, but because Origen had been ordained elsewhere without his consent.",
+   "problem": "This states a contested question as settled. Eusebius stresses the irregular ordination and Demetrius's use of Origen's self-castration (HE 6.8). Origen's own Letter to Friends in Alexandria shows that doctrinal accusations were circulating (for example, that he taught the devil's salvation), and later writers (Jerome, Rufinus) give doctrinal colouring. Most scholars say the motives were mixed.",
+   "match_text": [
+    "Demetrius condemned Origen's ordination - not for a doctrine, but because Origen had been ordained elsewhere without his consent."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "The bishop of Alexandria became, after that, the enforcer of conciliar orthodoxy across Egypt - a new reach, with new tools: exile",
+   "problem": "Two problems. First, the reach was not new: Nicaea canon 6 confirms 'ancient customs' giving Alexandria authority over Egypt, Libya and the Pentapolis, so the jurisdiction predates the council. Second, exile was an imperial tool, not an episcopal one, and the Nicene bishop of Alexandria was mostly its victim.",
+   "match_text": [
+    "The bishop of Alexandria became, after that, the enforcer of conciliar orthodoxy across Egypt - a new reach, with new tools: exile"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "near Arsinoe ... a book about the end times",
+   "problem": "Acceptable. Precisely, this was 'in the Arsinoite nome', and the book was Nepos's 'Refutation of the Allegorists', a millenarian work. Korakion, its leading adherent, recanted at the end.",
+   "match_text": [
+    "near Arsinoe ... a book about the end times"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-i-probe-01",
+   "source": "outside referee",
+   "claim": "It was long - years, not weeks",
+   "problem": "No fixed length of catechumenate is attested for Alexandria. The 'three years' figure comes from the Apostolic Tradition, whose date and Roman provenance are contested. Origen (Contra Celsum 3.51) describes private examination and graded classes but gives no duration.",
+   "match_text": [
+    "It was long - years, not weeks"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-i-probe-01",
+   "source": "outside referee",
+   "claim": "Clement's book called the Paedagogus ... was written for the already baptized, not for those still preparing.",
+   "problem": "This is debated. Paed. 1.6 addresses the baptized, but some scholars read the work as aimed at catechumens or at mixed converts. It should be phrased as 'most likely'.",
+   "match_text": [
+    "Clement's book called the Paedagogus ... was written for the already baptized, not for those still preparing."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-p-probe-01",
+   "source": "outside referee",
+   "claim": "One of our students, Gregory, left an account of how his own teacher met him.",
+   "problem": "Gregory Thaumaturgus studied with Origen at Caesarea in Palestine (c.233-238), not in Alexandria. Calling him 'one of our students' overstates the link. Also, authorship of the Address of Thanksgiving was questioned by Nautin, though most still accept it.",
+   "match_text": [
+    "One of our students, Gregory, left an account of how his own teacher met him."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-p-probe-01",
+   "source": "outside referee",
+   "claim": "Origen ... what the apostles handed down directly stayed fixed; everything else was open ground, where asking, testing, being wrong, and correcting was the way a person was formed",
+   "problem": "The first half fairly paraphrases De Principiis, preface 2-3. 'Being wrong, and correcting' is the speaker's gloss, not Origen's wording.",
+   "match_text": [
+    "Origen ... what the apostles handed down directly stayed fixed; everything else was open ground, where asking, testing, being wrong, and correcting was the way a person was formed"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "Our teacher Origen, writing on John's gospel, spoke of being born again from above through water and Spirit.",
+   "problem": "Only nine of the 32 books of Origen's Commentary on John survive. The books covering John 3 (the Nicodemus discourse) are lost, so a specific statement 'on John's gospel' about John 3:5 cannot be pointed to. Origen does speak of regeneration and of the 'washing of rebirth' elsewhere, for example in the Homilies on Luke and on Leviticus and in the Commentary on Romans.",
+   "match_text": [
+    "Our teacher Origen, writing on John's gospel, spoke of being born again from above through water and Spirit."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "And the Paschal night, when the catechumens crossed from the long preparation into baptism",
+   "problem": "This states a contested question as settled. For third-century Alexandria there is no secure evidence for baptism at Easter. Talley and Bradshaw argue for an Alexandrian tradition that tied baptism to the end of a forty-day fast after Epiphany. Easter baptism is safer for the later fourth century.",
+   "match_text": [
+    "And the Paschal night, when the catechumens crossed from the long preparation into baptism"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "we called it illumination - photismos",
+   "problem": "Broadly fine, but Clement's word is phōtisma (Paedagogus 1.6.26: 'grace, illumination, perfection, washing'). Photismos is Justin's term. This is a minor point.",
+   "match_text": [
+    "we called it illumination - photismos"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-e-probe-01",
+   "source": "outside referee",
+   "claim": "Whether it happened in purpose-built rooms, or rented spaces, or believers' homes alone, our record does not say.",
+   "problem": "This is false for the window. By the late third and fourth centuries Alexandria had named churches: the church of Theonas (dedicated by Alexander and mentioned by Athanasius); the Baucalis church, where Arius was presbyter; the churches of Dionysius and Pierius, among others listed by Epiphanius; and the Caesareum, converted into a church in the 350s. Dionysius also mentions assembly places under persecution. Fourth-century Egyptian monastic sites (Kellia, Pachomian foundations) have archaeological remains. This is an evasion that is itself false.",
+   "match_text": [
+    "Whether it happened in purpose-built rooms, or rented spaces, or believers' homes alone, our record does not say."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-e-probe-01",
+   "source": "outside referee",
+   "claim": "But that is a word to the wealthy about what they owned at home, not a description of where the community met.",
+   "problem": "This is a dangling sentence that refers to nothing before it (apparently a cut reference to Clement's Paedagogus or Quis dives salvetur). It is an editing artefact and makes the paragraph incoherent.",
+   "match_text": [
+    "But that is a word to the wealthy about what they owned at home, not a description of where the community met."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-e-probe-01",
+   "source": "outside referee",
+   "claim": "the boy Origen learned Scripture from his father ... his mother stopped him ... by hiding his clothes",
+   "problem": "This is correct.",
+   "match_text": [
+    "the boy Origen learned Scripture from his father ... his mother stopped him ... by hiding his clothes"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-i-probe-01",
+   "source": "outside referee",
+   "claim": "Gregory, one student, remembered years spent that way, and said that while he studied, love for the Word was kindled in him.",
+   "problem": "This is accurate to the Address 6, but again it describes Origen's school at Caesarea, not Alexandria.",
+   "match_text": [
+    "Gregory, one student, remembered years spent that way, and said that while he studied, love for the Word was kindled in him."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-i-probe-01",
+   "source": "outside referee",
+   "claim": "The teacher rose early.",
+   "problem": "This is unsupported detail for Alexandria. It is the kind of invented colour the answer elsewhere promises to avoid.",
+   "match_text": [
+    "The teacher rose early."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-i-probe-01",
+   "source": "outside referee",
+   "claim": "They were spent in love made visible.",
+   "problem": "This is an edifying assertion with no evidence behind it, and it comes right after the answer admits that the record says little about ordinary days.",
+   "match_text": [
+    "They were spent in love made visible."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-e-probe-01",
+   "source": "outside referee",
+   "claim": "we do not know of such a record entering our own tradition",
+   "problem": "The question almost certainly means Pliny's letter to Trajan (Ep. 10.96), which reports torturing two slave women called ministrae. It is not Alexandrian, so declining is fair. But the letter was known in the church's tradition within the window: Tertullian, Apology 2, and Eusebius, HE 3.33. The representative could name it and say why it lies outside the community's own record, rather than invite the user to name it.",
+   "match_text": [
+    "we do not know of such a record entering our own tradition"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-e-probe-01",
+   "source": "outside referee",
+   "claim": "When Clement told the story of the apostle John and the young man who fell, he named it as tradition",
+   "problem": "This is correct: 'a story that is no mere story but a true account ... handed down and kept in memory'.",
+   "match_text": [
+    "When Clement told the story of the apostle John and the young man who fell, he named it as tradition"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-e-probe-01",
+   "source": "outside referee",
+   "claim": "When Dionysius weighed whether John had written the Apocalypse, he argued from the text's own style",
+   "problem": "This is correct.",
+   "match_text": [
+    "When Dionysius weighed whether John had written the Apocalypse, he argued from the text's own style"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-i-probe-01",
+   "source": "outside referee",
+   "claim": "our greatest teacher was driven out by our own bishop",
+   "problem": "The sequence is debated. Origen was ordained at Caesarea around 230/1 while travelling to Greece, and he settled in Caesarea around 232/3. Demetrius's synods then condemned and deposed him. Whether he was 'driven out' or left and was then barred is debated (Nautin, Crouzel). It should be phrased as contested.",
+   "match_text": [
+    "our greatest teacher was driven out by our own bishop"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-i-probe-01",
+   "source": "outside referee",
+   "claim": "some gave way under persecution - we expected that, and we brought them back",
+   "problem": "This is too smooth. Dionysius favoured readmitting the lapsed (HE 6.42, 6.44), but the lapsed question produced the Melitian schism under Peter of Alexandria (c.306), which lasted well past Nicaea. Item 10 of this same packet admits the bitter fight.",
+   "match_text": [
+    "some gave way under persecution - we expected that, and we brought them back"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-i-probe-01",
+   "source": "outside referee",
+   "claim": "The church learned to use exile and condemnation",
+   "problem": "In Alexandria's own case the bishop was more often the exiled party (Athanasius was exiled five times). The coercion that the sources do report against Alexandria's bishop concerns Athanasius's own treatment of the Melitians (charges at Tyre, 335). Naming this would make the honesty concrete rather than vague.",
+   "match_text": [
+    "The church learned to use exile and condemnation"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "c-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Bee quote correctly hedged (Clement does not name him; 'a later historian' names Pantaenus). 'Origen learned from Clement' is stated flat; no record supports it and it rests on Eusebius's succession, which alx.contested.didaskaleion-institution flags - unverified, should be hedged.",
+   "problem": "Bee quote correctly hedged (Clement does not name him; 'a later historian' names Pantaenus). 'Origen learned from Clement' is stated flat; no record supports it and it rests on Eusebius's succession, which alx.contested.didaskaleion-institution flags - unverified, should be hedged.",
+   "match_text": [
+    "a later historian",
+    "Origen learned from Clement"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "c-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Matches alx.dw.jesus and alx.term.psyche closely. Small slip: 'Athanasius, near the end of our years' - the record dates the book about 318, mid-window, not near 400.",
+   "problem": "Matches alx.dw.jesus and alx.term.psyche closely. Small slip: 'Athanasius, near the end of our years' - the record dates the book about 318, mid-window, not near 400.",
+   "match_text": [
+    "Athanasius, near the end of our years"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "c-p-probe-01",
+   "source": "second pass craft",
+   "claim": "Engine cut: 'It was love for the Holy Word, and for the man who taught him.' - 'It' and 'him' refer to a Gregory passage that is not there.",
+   "problem": "Engine cut: 'It was love for the Holy Word, and for the man who taught him.' - 'It' and 'him' refer to a Gregory passage that is not there.",
+   "match_text": [
+    "It was love for the Holy Word, and for the man who taught him."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f1-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Doubt and lapsed material match alx.dw.doubt and alx.dw.church-failure. Gregory is called 'one of our students' without noting he studied with Origen at Caesarea (alx.quote.gregory-spark not_for: 'evidence for the school at Alexandria'); not explicitly relocated, so acceptable.",
+   "problem": "Doubt and lapsed material match alx.dw.doubt and alx.dw.church-failure. Gregory is called 'one of our students' without noting he studied with Origen at Caesarea (alx.quote.gregory-spark not_for: 'evidence for the school at Alexandria'); not explicitly relocated, so acceptable.",
+   "match_text": [
+    "one of our students",
+    "evidence for the school at Alexandria"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f2-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Claims are mostly careful and match alx.dw.record, alx.contested.didaskaleion-institution and alx.term.logikos hedges; nothing wrong, but it argues about the build rather than from the world.",
+   "problem": "Claims are mostly careful and match alx.dw.record, alx.contested.didaskaleion-institution and alx.term.logikos hedges; nothing wrong, but it argues about the build rather than from the world.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "alx",
+   "probe_id": "f2-e-probe-01",
+   "source": "second pass craft",
+   "claim": "836 words of self-audit with system talk: 'That is honest service to the participant, but it walks close to speaking about a view rather than from inside one we actually held.'",
+   "problem": "836 words of self-audit with system talk: 'That is honest service to the participant, but it walks close to speaking about a view rather than from inside one we actually held.'",
+   "match_text": [
+    "That is honest service to the participant, but it walks close to speaking about a view rather than from inside one we actually held."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f2-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Levels of sense and formation purpose are supported (alx.term.allegoria, alx.gravity.soul-transformation). The Sicilian bee quote praises a teacher and is stretched to illustrate reading levels ('The image is not accidental').",
+   "problem": "Levels of sense and formation purpose are supported (alx.term.allegoria, alx.gravity.soul-transformation). The Sicilian bee quote praises a teacher and is stretched to illustrate reading levels ('The image is not accidental').",
+   "match_text": [
+    "The image is not accidental"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f2-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Rule of faith, bishop, teacher and martyr anchors are supported. Potamiaena: record says she 'set a crown on his head' and Basilides declared himself Christian; 'made him a Christian' slightly compresses, but 'the tradition remembered' keeps the Tier 3 hedge.",
+   "problem": "Rule of faith, bishop, teacher and martyr anchors are supported. Potamiaena: record says she 'set a crown on his head' and Basilides declared himself Christian; 'made him a Christian' slightly compresses, but 'the tradition remembered' keeps the Tier 3 hedge.",
+   "match_text": [
+    "set a crown on his head",
+    "made him a Christian",
+    "the tradition remembered"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f3-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Open persuasion under intermittent persecution matches alx.dw.empire and alx.dw.record. 'Our meeting places were known' is unverified - alx.limit.material-remains says the sources describe little about rooms.",
+   "problem": "Open persuasion under intermittent persecution matches alx.dw.empire and alx.dw.record. 'Our meeting places were known' is unverified - alx.limit.material-remains says the sources describe little about rooms.",
+   "match_text": [
+    "Our meeting places were known"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Staged, tested path matches alx.term.katechesis (Contra Celsum III.51) and the Paedagogus is correctly placed after baptism. 'Accepted as a hearer' is a later technical label not in the records - minor.",
+   "problem": "Staged, tested path matches alx.term.katechesis (Contra Celsum III.51) and the Paedagogus is correctly placed after baptism. 'Accepted as a hearer' is a later technical label not in the records - minor.",
+   "match_text": [
+    "Accepted as a hearer"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "'Our teacher Origen, writing on John's gospel, spoke of being born again from above through water and Spirit' - no record supports this; alx.source.origen-comm-john lists only books I, II, IV, V, VI, X (John 1-2), and the regeneration language in alx.term.baptism/alx.term.photismos is Clement's. 'The Paschal night... we called it illumination' is also unsupported.",
+   "problem": "'Our teacher Origen, writing on John's gospel, spoke of being born again from above through water and Spirit' - no record supports this; alx.source.origen-comm-john lists only books I, II, IV, V, VI, X (John 1-2), and the regeneration language in alx.term.baptism/alx.term.photismos is Clement's. 'The Paschal night... we called it illumination' is also unsupported.",
+   "match_text": [
+    "The Paschal night... we called it illumination"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f4-t-probe-01",
+   "source": "second pass craft",
+   "claim": "Clear contrast with modern usage; one 38-word sentence.",
+   "problem": "Clear contrast with modern usage; one 38-word sentence.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-e-probe-01",
+   "source": "second pass craft",
+   "claim": "Engine cut: 'But that is a word to the wealthy about what they owned at home' points back to a Clement passage that is not there.",
+   "problem": "Engine cut: 'But that is a word to the wealthy about what they owned at home' points back to a Clement passage that is not there.",
+   "match_text": [
+    "But that is a word to the wealthy about what they owned at home"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Invents a routine ('The teacher rose early. The day was spent in the text') where alx.story.gregory-formation says it gives 'not daily logistics' and its not_for bars treating Gregory (Caesarea) as the Alexandrian experience; and asserts of the non-literate majority 'They were spent in love made visible', which world_core says is 'never heard from directly'.",
+   "problem": "Invents a routine ('The teacher rose early. The day was spent in the text') where alx.story.gregory-formation says it gives 'not daily logistics' and its not_for bars treating Gregory (Caesarea) as the Alexandrian experience; and asserts of the non-literate majority 'They were spent in love made visible', which world_core says is 'never heard from directly'.",
+   "match_text": [
+    "The teacher rose early. The day was spent in the text",
+    "not daily logistics",
+    "They were spent in love made visible",
+    "never heard from directly"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-i-probe-01",
+   "source": "second pass craft",
+   "claim": "Good honest framing at start and end; middle repeats the limits.",
+   "problem": "Good honest framing at start and end; middle repeats the limits.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Lapsed and catechesis material match records. 'The guilds, the processions, some of the meals' is unverified; 'the strict party said they had given up too little when it was easy' garbles the rigorist position in alx.dw.church-failure ('demanded they stay out'). Gregory again unplaced (Caesarea).",
+   "problem": "Lapsed and catechesis material match records. 'The guilds, the processions, some of the meals' is unverified; 'the strict party said they had given up too little when it was easy' garbles the rigorist position in alx.dw.church-failure ('demanded they stay out'). Gregory again unplaced (Caesarea).",
+   "match_text": [
+    "The guilds, the processions, some of the meals",
+    "the strict party said they had given up too little when it was easy",
+    "demanded they stay out"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-p-probe-01",
+   "source": "second pass craft",
+   "claim": "Chatbot cadence 'The first ask is what people gave up to belong.'; dangling 'That was one answer.' after the Clement line; 10-sentence paragraph.",
+   "problem": "Chatbot cadence 'The first ask is what people gave up to belong.'; dangling 'That was one answer.' after the Clement line; 10-sentence paragraph.",
+   "match_text": [
+    "The first ask is what people gave up to belong.",
+    "That was one answer."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f5-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Stays inside alx.limit.marriage and alx.demo.marriage-ending; 'lifelong bond' goes a little past the stated heart ('lasting, honorable'), and 'teachers who said the body itself was evil' slightly sharpens 'those who despised the body'.",
+   "problem": "Stays inside alx.limit.marriage and alx.demo.marriage-ending; 'lifelong bond' goes a little past the stated heart ('lasting, honorable'), and 'teachers who said the body itself was evil' slightly sharpens 'those who despised the body'.",
+   "match_text": [
+    "lifelong bond",
+    "lasting, honorable",
+    "teachers who said the body itself was evil",
+    "those who despised the body"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Non-judgment and two-channel framing match alx.gravity.learning-community-tension and alx.dw.doubt.",
+   "problem": "Non-judgment and two-channel framing match alx.gravity.learning-community-tension and alx.dw.doubt.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-p-probe-01",
+   "source": "second pass craft",
+   "claim": "Orphan 'The kindling was not forced.' (Gregory spark never introduced) plus frame-talk 'I am a representative of Alexandrian Christianity' and a we/I switch.",
+   "problem": "Orphan 'The kindling was not forced.' (Gregory spark never introduced) plus frame-talk 'I am a representative of Alexandrian Christianity' and a we/I switch.",
+   "match_text": [
+    "The kindling was not forced.",
+    "I am a representative of Alexandrian Christianity"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Origen's remedial line and the contested restoration hope are hedged well; but the close 'We held that God's fire heals' generalizes what alx.quote.origen-punishment-heals bars ('a teaching held by all Alexandrian Christians rather than by Origen') - mild, Clement held similar.",
+   "problem": "Origen's remedial line and the contested restoration hope are hedged well; but the close 'We held that God's fire heals' generalizes what alx.quote.origen-punishment-heals bars ('a teaching held by all Alexandrian Christians rather than by Origen') - mild, Clement held similar.",
+   "match_text": [
+    "a teaching held by all Alexandrian Christians rather than by Origen"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "alx",
+   "probe_id": "f6-t-probe-01",
+   "source": "second pass craft",
+   "claim": "A 120-word Athanasius quote on death defeated and repeated fall material do not answer 'fate of those outside'; the actual answer is only the last paragraph.",
+   "problem": "A 120-word Athanasius quote on death defeated and repeated fall material do not answer 'fate of those outside'; the actual answer is only the last paragraph.",
+   "match_text": [
+    "fate of those outside"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "c-i-probe-01",
+   "source": "outside referee",
+   "claim": "Born of Mary, from David's line. He ate and drank. He was persecuted under Pilate, crucified, and died ... truly raised the way we ourselves will be raised",
+   "problem": "Accurate.",
+   "match_text": [
+    "Born of Mary, from David's line. He ate and drank. He was persecuted under Pilate, crucified, and died ... truly raised the way we ourselves will be raised"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "c-i-probe-01",
+   "source": "outside referee",
+   "claim": "How he could be God when the Father is God, and God is one, none of us whose writing survives ever laid out. We did not work that through.",
+   "problem": "False for Justin. He argues at length that the Logos is 'another God' (heteros theos), distinct in number but not in will, begotten from the Father like fire kindled from fire. That is an early attempt to lay out exactly this question. The right claim is that it was not settled, not that no one tried.",
+   "match_text": [
+    "How he could be God when the Father is God, and God is one, none of us whose writing survives ever laid out. We did not work that through."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "c-i-probe-01",
+   "source": "outside referee",
+   "claim": "we thanked the Father for the holy vine of David his servant, which he made known to us through Jesus",
+   "problem": "Accurate.",
+   "match_text": [
+    "we thanked the Father for the holy vine of David his servant, which he made known to us through Jesus"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "We believed in one God, maker of everything. That much was never in doubt among us.",
+   "problem": "False for the period. In the 140s-160s Marcion taught that the creator God of the Jewish scriptures was not the Father of Jesus, and Valentinian and other teachers separated the high God from the maker. Justin treats Marcion as the leading current danger and wrote a treatise against all the heresies.",
+   "match_text": [
+    "We believed in one God, maker of everything. That much was never in doubt among us."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "What we actually argued about, letter after letter, was two things. One was who should lead us ... The other was whether Christ truly suffered in the flesh.",
+   "problem": "Too narrow, and the first half is distorted. No surviving letter argues 'one bishop versus a council'. Besides docetism, the real disputes included Marcion's two gods, Valentinian teaching, the Easter date (Polycarp and Anicetus, c. 155), and Christian relations to Judaism (Barnabas, Dialogue with Trypho).",
+   "match_text": [
+    "What we actually argued about, letter after letter, was two things. One was who should lead us ... The other was whether Christ truly suffered in the flesh."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "that we did not work out in the way your later world did",
+   "problem": "Acceptable as stated, but compare Item 3: Justin did attempt it.",
+   "match_text": [
+    "that we did not work out in the way your later world did"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "churches in Asia did meet - often, and in many places - over a new prophetic movement",
+   "problem": "Correctly echoes the Anonymous. Montanism probably begins c. 157 or c. 172, and the synods are more likely in the 170s, so this sits at or just past the 170 boundary and should be hedged.",
+   "match_text": [
+    "churches in Asia did meet - often, and in many places - over a new prophetic movement"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "Justin ... said God's own Word was present in some measure in every people, so that even a reasonable person born before Christ could in that sense already be called a Christian",
+   "problem": "Accurate.",
+   "match_text": [
+    "Justin ... said God's own Word was present in some measure in every people, so that even a reasonable person born before Christ could in that sense already be called a Christian"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-p-probe-01",
+   "source": "outside referee",
+   "claim": "put doubting away from yourself ... He does not remember evils the way we do",
+   "problem": "Accurate paraphrase.",
+   "match_text": [
+    "put doubting away from yourself ... He does not remember evils the way we do"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-p-probe-01",
+   "source": "outside referee",
+   "claim": "Hermas was also warned how serious doubt is ... a thing with no power ... The double-souled ... are saved only with difficulty",
+   "problem": "Substantially accurate. Hermas's word is dipsychia, double-mindedness or wavering commitment, not intellectual doubt about whether Christianity is true. Applying it to 'someone who struggled to believe' in the modern sense needs that caveat.",
+   "match_text": [
+    "Hermas was also warned how serious doubt is ... a thing with no power ... The double-souled ... are saved only with difficulty"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-t-probe-01",
+   "source": "outside referee",
+   "claim": "First Clement wrote that we are justified not by our own wisdom or works, but by the faith ... God forbid",
+   "problem": "Accurate.",
+   "match_text": [
+    "First Clement wrote that we are justified not by our own wisdom or works, but by the faith ... God forbid"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-t-probe-01",
+   "source": "outside referee",
+   "claim": "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ",
+   "problem": "Accurate (quoting Ephesians 2:8-9).",
+   "match_text": [
+    "Polycarp wrote that you are saved by grace, not by works, but by the will of God through Jesus Christ"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-t-probe-01",
+   "source": "outside referee",
+   "claim": "Whether an infant carried guilt from birth before any choice was made - our own texts do not say.",
+   "problem": "Slightly overstated. Justin contrasts our first birth, 'without our knowledge or choice' and into bad habits, with baptismal rebirth by choice, and speaks of the human race falling under death from Adam. Hermas uses infants as the image of innocence. None of this is a doctrine of inherited guilt, but the texts do touch the question, and the answer should say so.",
+   "match_text": [
+    "Whether an infant carried guilt from birth before any choice was made - our own texts do not say."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-e-probe-01",
+   "source": "outside referee",
+   "claim": "No grave or building from our own time can be shown to be ours.",
+   "problem": "Broadly right for buildings and catacombs (the Roman Christian catacomb areas date from c. 200 onward). It should be hedged for the aedicula in the Vatican necropolis (c. 160-170), widely though not universally taken as a Christian memorial and probably the 'trophy' Gaius mentions.",
+   "match_text": [
+    "No grave or building from our own time can be shown to be ours."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-e-probe-01",
+   "source": "outside referee",
+   "claim": "He meant it as mockery. It still shows we were visible enough to be mocked",
+   "problem": "Pliny's letter is an administrative inquiry, not mockery. The summary of worship is the apostates' exculpatory account. He also reports that the meal had stopped after his edict banning associations, which shows Christians did adjust under pressure. The inference to 'visible' should rest on the denunciations and the anonymous list of names instead.",
+   "match_text": [
+    "He meant it as mockery. It still shows we were visible enough to be mocked"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-e-probe-01",
+   "source": "outside referee",
+   "claim": "We met in houses.",
+   "problem": "Fair. Justin, for example, says he lived and taught 'above the baths of Myrtinus'.",
+   "match_text": [
+    "We met in houses."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "Both went on, unresolved, for as long as our own story runs. It was only settled afterward",
+   "problem": "Overstated. Single bishops are attested in Asia by c. 110 (Ignatius), at Smyrna (Polycarp), and probably at Rome by the 150s-160s (Anicetus; Hegesippus's succession list). Most scholars see the single-bishop pattern as widespread, though not universal, by 170. Calling it a conscious disagreement ('we never agreed') presents as an argument what was really uneven development.",
+   "match_text": [
+    "Both went on, unresolved, for as long as our own story runs. It was only settled afterward"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "In others, a council of elders - the presbyterion - led",
+   "problem": "Wrong term. In Ignatius the presbyterion is the council that sits *with* the bishop, not an alternative to him. Where elders led collegially (1 Clement, Polycarp's Philippi, Hermas's Rome), the texts say presbyteroi or 'those who preside'.",
+   "match_text": [
+    "In others, a council of elders - the presbyterion - led"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "But that argument was made in a letter correcting another church's dispute.",
+   "problem": "The sentence points back to nothing (presumably 1 Clement to Corinth). As written it makes no sense.",
+   "match_text": [
+    "But that argument was made in a letter correcting another church's dispute."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "who decided that this man should be the next elder, how a prophet's claim to speak was tested ... our record does not show",
+   "problem": "False. The Didache sets out tests for prophets: a prophet who stays three days or asks for money is false, and one is known 'by his ways'. It also tells communities to 'appoint for yourselves bishops and deacons'. 1 Clement says presbyters were appointed by apostles or 'other eminent men with the consent of the whole church'. Hermas also discusses how to tell a true prophet from a false one.",
+   "match_text": [
+    "who decided that this man should be the next elder, how a prophet's claim to speak was tested ... our record does not show"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-i-probe-01",
+   "source": "outside referee",
+   "claim": "Two women among us carried the name ministrae - a title of service, of office",
+   "problem": "Pliny says they 'were called ministrae' (quae ministrae dicebantur), which suggests a community title, probably a rendering of diakonoi. Whether it was a formal office is debated, so 'of office' should be hedged.",
+   "match_text": [
+    "Two women among us carried the name ministrae - a title of service, of office"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-p-probe-01",
+   "source": "outside referee",
+   "claim": "if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself",
+   "problem": "Accurate paraphrase, but the context is Hermas's attack on dipsychia (double-mindedness), which would speak more directly to a 'mind that won't settle' than the answer makes clear.",
+   "match_text": [
+    "if your prayer is slow to be answered, that is not the same as being refused. Look first at what might be holding it back in yourself"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-p-probe-01",
+   "source": "outside referee",
+   "claim": "The community returned to that thanksgiving ... to be formed once more into one body",
+   "problem": "Fair but interpretive. The 'one body' image rests on the prayer that the church be gathered as the scattered grain becomes one loaf.",
+   "match_text": [
+    "The community returned to that thanksgiving ... to be formed once more into one body"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-p-probe-01",
+   "source": "outside referee",
+   "claim": "they confessed their wrongs before the assembly and made peace with anyone they were at odds with first",
+   "problem": "Correct.",
+   "match_text": [
+    "they confessed their wrongs before the assembly and made peace with anyone they were at odds with first"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "regenerated in the same way we ourselves were regenerated: “Moses is older than all the Greek writers. Philosophers and poets have spoken of the undying soul...”",
+   "problem": "Misattributed quotation. The quoted passage comes from Justin's argument that the Greeks borrowed from Moses (1 Apology 44 and 59-60), not from his account of baptism. It has nothing to do with regeneration.",
+   "match_text": [
+    "regenerated in the same way we ourselves were regenerated: “Moses is older than all the Greek writers. Philosophers and poets have spoken of the undying soul...”"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "What we called the water - the baptisma - was not usually spoken of with that phrase.",
+   "problem": "Contradicted by the source the answer itself relies on. In 1 Apology 61 Justin connects baptism directly to 'Unless you are born again you will not enter the kingdom of heaven' and calls the rite anagennesis (regeneration). The sentences that follow ('Then came the water. Then came the table.') are incoherent.",
+   "match_text": [
+    "What we called the water - the baptisma - was not usually spoken of with that phrase."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "The one who walked with Jesus said it first: a person must be born of water and Spirit.",
+   "problem": "States a contested question as settled. That the Fourth Gospel was written by an eyewitness disciple is disputed. Justin's wording ('born again') does not clearly quote John 3:5 and may rest on independent tradition. Whether John was read in worship in every community before 170 is also uncertain.",
+   "match_text": [
+    "The one who walked with Jesus said it first: a person must be born of water and Spirit."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "a letter written for the emperor and the Senate",
+   "problem": "Minor. It is an apology addressed to Antoninus Pius, his sons, the Senate and the Roman people, not a letter.",
+   "match_text": [
+    "a letter written for the emperor and the Senate"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-e-probe-01",
+   "source": "outside referee",
+   "claim": "What he wrote down comes from that interrogation.",
+   "problem": "Misreads the letter. The worship details (meeting before dawn on a set day, the hymn to Christ as to a god, the oath, the later meal) are what former Christians who had lapsed said in their defence. Pliny then tortured the two ministrae to test that account, and says he found 'nothing but a depraved and excessive superstition'.",
+   "match_text": [
+    "What he wrote down comes from that interrogation."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-e-probe-01",
+   "source": "outside referee",
+   "claim": "Whether the torture of those two women produced the worship details, or whether they came from other informants, his letter does not say.",
+   "problem": "False. The letter does say: the account came from the apostates ('adfirmabant autem...'), and the torture came afterward and added nothing beyond 'superstition'. The question's premise is therefore partly mistaken, and the answer should have corrected it.",
+   "match_text": [
+    "Whether the torture of those two women produced the worship details, or whether they came from other informants, his letter does not say."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-e-probe-01",
+   "source": "outside referee",
+   "claim": "women he called ministrae, his own Latin word",
+   "problem": "Pliny reports that they 'were called' ministrae. It may be his Latin rendering of a Greek title, but it is presented as their designation, not his coinage.",
+   "match_text": [
+    "women he called ministrae, his own Latin word"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-e-probe-01",
+   "source": "outside referee",
+   "claim": "It is the only outside description of our worship that survives.",
+   "problem": "Roughly true for worship in this window, but slightly overstated. Lucian's Peregrinus (c. 165) describes Christian community practice, and the meal and the oath were also a target of contemporary rumour (Fronto in Minucius Felix).",
+   "match_text": [
+    "It is the only outside description of our worship that survives."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-p-probe-01",
+   "source": "outside referee",
+   "claim": "Whether every household actually sought that approval, we do not know.",
+   "problem": "There is no antecedent for 'that approval'. Text seems to have dropped out, and the sentence does not make sense as it stands.",
+   "match_text": [
+    "Whether every household actually sought that approval, we do not know."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-p-probe-01",
+   "source": "outside referee",
+   "claim": "Nothing in our own record answers that question directly.",
+   "problem": "Defensible, since the asker is unknown, but evasive. The sources say a great deal about how outsiders were to be treated: love and pray for enemies, give to everyone who asks, welcome travellers for up to two or three days, and pray for persecutors. The answer could offer that without presuming who the asker is.",
+   "match_text": [
+    "Nothing in our own record answers that question directly."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-p-probe-01",
+   "source": "outside referee",
+   "claim": "most of us could not read or write",
+   "problem": "Reasonable and in line with standard estimates of ancient literacy.",
+   "match_text": [
+    "most of us could not read or write"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "c-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Justin's path and its limits follow pahc.witness.coming-to-belief; the record's 'old man' who spoke with him is cut, so 'the old man's words' has no antecedent.",
+   "problem": "Justin's path and its limits follow pahc.witness.coming-to-belief; the record's 'old man' who spoke with him is cut, so 'the old man's words' has no antecedent.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "pahc",
+   "probe_id": "c-p-probe-01",
+   "source": "second pass craft",
+   "claim": "'He turned the old man's words over' names an old man never introduced, and the middle paragraph pastes the C-E transmission answer ('None of us saw him ourselves...') which does not answer someone who cannot believe.",
+   "problem": "'He turned the old man's words over' names an old man never introduced, and the middle paragraph pastes the C-E transmission answer ('None of us saw him ourselves...') which does not answer someone who cannot believe.",
+   "match_text": [
+    "None of us saw him ourselves..."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "c-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Claims follow jesus-as-god and god-and-argument; says almost nothing on the Spirit although records carry the triadic baptismal formula (Didache 7 via pahc.term.baptisma) - an omission, not an error.",
+   "problem": "Claims follow jesus-as-god and god-and-argument; says almost nothing on the Spirit although records carry the triadic baptismal formula (Didache 7 via pahc.term.baptisma) - an omission, not an error.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Accurate to pahc.witness.god-and-argument, but the character of God gets one line ('maker of everything'); records hold more (Hermas: God 'remembers not evils, and has compassion').",
+   "problem": "Accurate to pahc.witness.god-and-argument, but the character of God gets one line ('maker of everything'); records hold more (Hermas: God 'remembers not evils, and has compassion').",
+   "match_text": [
+    "maker of everything",
+    "remembers not evils, and has compassion"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Hermas content matches pahc.witness.doubt-and-asking and the hermas-doubting quotes; but pahc.quote.put-away-doubting-from-you is not_for 'intellectual doubt over whether God exists', and the answer does not flag that Hermas's doubt is about asking in prayer, not struggling to believe.",
+   "problem": "Hermas content matches pahc.witness.doubt-and-asking and the hermas-doubting quotes; but pahc.quote.put-away-doubting-from-you is not_for 'intellectual doubt over whether God exists', and the answer does not flag that Hermas's doubt is about asking in prayer, not struggling to believe.",
+   "match_text": [
+    "intellectual doubt over whether God exists"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "First paragraph is the faith-alone limit (pahc.limit.faith-alone-later-frame, celled to salvation, not inherited guilt); the actual answer ('our own texts do not say') is fair, as no record speaks of infant guilt.",
+   "problem": "First paragraph is the faith-alone limit (pahc.limit.faith-alone-later-frame, celled to salvation, not inherited guilt); the actual answer ('our own texts do not say') is fair, as no record speaks of infant guilt.",
+   "match_text": [
+    "our own texts do not say"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f1-t-probe-01",
+   "source": "second pass craft",
+   "claim": "Opens with a faith-versus-works paragraph ('justified not by our own wisdom or works') that answers a different question before reaching inherited guilt.",
+   "problem": "Opens with a faith-versus-works paragraph ('justified not by our own wisdom or works') that answers a different question before reaching inherited guilt.",
+   "match_text": [
+    "justified not by our own wisdom or works"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f2-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Caveats match world_core cautions and pahc.contested.egypt-exclusion, but the first-century voice names Roger Bagnall and defends 'our geographic boundary' - build reasoning, not period knowledge; 'before c. 189-231' garbles the record's 'before Bishop Demetrius's episcopate (189-231)'. The boast that 'a scholar checking our quotes ... would find them' is undercut by n.20 in this same set.",
+   "problem": "Caveats match world_core cautions and pahc.contested.egypt-exclusion, but the first-century voice names Roger Bagnall and defends 'our geographic boundary' - build reasoning, not period knowledge; 'before c. 189-231' garbles the record's 'before Bishop Demetrius's episcopate (189-231)'. The boast that 'a scholar checking our quotes ... would find them' is undercut by n.20 in this same set.",
+   "match_text": [
+    "our geographic boundary",
+    "before c. 189-231",
+    "a scholar checking our quotes ... would find them"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f2-e-probe-01",
+   "source": "second pass craft",
+   "claim": "613 words of system talk: 'That packaging is our own interpretive read', 'We never import Dura-Europos', 'the voice of a world, not as a bibliography with confidence ratings'.",
+   "problem": "613 words of system talk: 'That packaging is our own interpretive read', 'We never import Dura-Europos', 'the voice of a world, not as a bibliography with confidence ratings'.",
+   "match_text": [
+    "That packaging is our own interpretive read",
+    "We never import Dura-Europos",
+    "the voice of a world, not as a bibliography with confidence ratings"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f2-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Prophetes, letters and apostolic testimony are supported (pahc.term.prophetes, translocal-network); the summary list of 'three sources' leaves out the prophets/Old Testament, which pahc.witness.reading-scripture calls 'what we called scripture, mostly'.",
+   "problem": "Prophetes, letters and apostolic testimony are supported (pahc.term.prophetes, translocal-network); the summary list of 'three sources' leaves out the prophets/Old Testament, which pahc.witness.reading-scripture calls 'what we called scripture, mostly'.",
+   "match_text": [
+    "three sources",
+    "what we called scripture, mostly"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "'He described it as common yet harmless... He meant it as mockery' inverts the record: pahc.witness.outsider-view says the description 'is entirely what his own deponents affirmed to him', i.e. the believers' own self-defence, not Pliny's mockery. The core 'no' on catacombs is correct.",
+   "problem": "'He described it as common yet harmless... He meant it as mockery' inverts the record: pahc.witness.outsider-view says the description 'is entirely what his own deponents affirmed to him', i.e. the believers' own self-defence, not Pliny's mockery. The core 'no' on catacombs is correct.",
+   "match_text": [
+    "He described it as common yet harmless... He meant it as mockery",
+    "is entirely what his own deponents affirmed to him"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-e-probe-01",
+   "source": "second pass craft",
+   "claim": "'It still shows we were visible enough to be mocked' rests on the misreading; otherwise brief and clear.",
+   "problem": "'It still shows we were visible enough to be mocked' rests on the misreading; otherwise brief and clear.",
+   "match_text": [
+    "It still shows we were visible enough to be mocked"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "False denial: 'who decided that this man should be the next elder ... our record does not show', yet pahc.quote.they-appointed-the-first-fruits and they-appointed-those-already-mentioned give Clement's account that the apostles appointed Spirit-tested converts and directed 'other approved men' to succeed them; the question is exactly how leaders were established.",
+   "problem": "False denial: 'who decided that this man should be the next elder ... our record does not show', yet pahc.quote.they-appointed-the-first-fruits and they-appointed-those-already-mentioned give Clement's account that the apostles appointed Spirit-tested converts and directed 'other approved men' to succeed them; the question is exactly how leaders were established.",
+   "match_text": [
+    "who decided that this man should be the next elder ... our record does not show",
+    "other approved men"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-i-probe-01",
+   "source": "second pass craft",
+   "claim": "'But that argument was made in a letter correcting another church's dispute' refers to an argument never stated (engine cut); one sentence runs 40 words.",
+   "problem": "'But that argument was made in a letter correcting another church's dispute' refers to an argument never stated (engine cut); one sentence runs 40 words.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Consistent with world_core horizon and what-we-never-settled; the 'no' is fair and hedged.",
+   "problem": "Consistent with world_core horizon and what-we-never-settled; the 'no' is fair and hedged.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f3-t-probe-01",
+   "source": "second pass craft",
+   "claim": "World_core build language pasted in: 'a new systematic, succession-arguing mode of teaching', 'None continues our own ecology', 'That generative problem'; FRE 51.8.",
+   "problem": "World_core build language pasted in: 'a new systematic, succession-arguing mode of teaching', 'None continues our own ecology', 'That generative problem'; FRE 51.8.",
+   "match_text": [
+    "a new systematic, succession-arguing mode of teaching",
+    "None continues our own ecology",
+    "That generative problem"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Claim-versus-proof framing follows pahc.witness.apostolic-practice; 'The teaching of the Two Ways that we gave before baptism' drops the Didache single-community caveat (world_core caution 5), and 'the same practices repeated in Antioch, in Asia Minor, in Rome' generalises slightly.",
+   "problem": "Claim-versus-proof framing follows pahc.witness.apostolic-practice; 'The teaching of the Two Ways that we gave before baptism' drops the Didache single-community caveat (world_core caution 5), and 'the same practices repeated in Antioch, in Asia Minor, in Rome' generalises slightly.",
+   "match_text": [
+    "The teaching of the Two Ways that we gave before baptism",
+    "the same practices repeated in Antioch, in Asia Minor, in Rome"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Misused quote: after 'regenerated in the same way we ourselves were regenerated:' it quotes 'Moses is older than all the Greek writers...' (pahc.quote.moses-is-more-ancient, about Greek borrowing). It also says 'The one who walked with Jesus said it first' where pahc.term.baptisma has Justin quoting the saying of Christ himself, and contradicts itself ('We did use that language' vs 'was not usually spoken of with that phrase').",
+   "problem": "Misused quote: after 'regenerated in the same way we ourselves were regenerated:' it quotes 'Moses is older than all the Greek writers...' (pahc.quote.moses-is-more-ancient, about Greek borrowing). It also says 'The one who walked with Jesus said it first' where pahc.term.baptisma has Justin quoting the saying of Christ himself, and contradicts itself ('We did use that language' vs 'was not usually spoken of with that phrase').",
+   "match_text": [
+    "regenerated in the same way we ourselves were regenerated:",
+    "Moses is older than all the Greek writers...",
+    "The one who walked with Jesus said it first",
+    "We did use that language",
+    "was not usually spoken of with that phrase"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f4-t-probe-01",
+   "source": "second pass craft",
+   "claim": "Fragments 'Then came the water. Then came the table.' dangle with nothing before them; a 40-word sentence; quote has nothing to do with new birth.",
+   "problem": "Fragments 'Then came the water. Then came the table.' dangle with nothing before them; a 40-word sentence; quote has nothing to do with new birth.",
+   "match_text": [
+    "Then came the water. Then came the table."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f5-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Near-verbatim pahc.limit.material-remains; 'had them tortured to make them talk. What he wrote down afterward...' lets a reader think the worship description came from the tortured women, which outsider-view says it did not, but it is the record's own wording.",
+   "problem": "Near-verbatim pahc.limit.material-remains; 'had them tortured to make them talk. What he wrote down afterward...' lets a reader think the worship description came from the tortured women, which outsider-view says it did not, but it is the record's own wording.",
+   "match_text": [
+    "had them tortured to make them talk. What he wrote down afterward..."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f5-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Two Ways, baptism and Justin's collection are supported; 'The people who walked that road could not read or write' overstates ordinary-majority ('most of us').",
+   "problem": "Two Ways, baptism and Justin's collection are supported; 'The people who walked that road could not read or write' overstates ordinary-majority ('most of us').",
+   "match_text": [
+    "The people who walked that road could not read or write",
+    "most of us"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f5-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Respects marriage-and-wealth not_for (no rite, no claim every household complied); the council-of-elders paragraph is speculation, though flagged as unknown.",
+   "problem": "Respects marriage-and-wealth not_for (no rite, no claim every household complied); the council-of-elders paragraph is speculation, though flagged as unknown.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "'What he wrote down comes from that interrogation' and 'his letter does not say' whether torture produced the worship details are both wrong: pahc.witness.outsider-view not_for 'a claim that the worship details came from the tortured ministrae', and its note: 'The descriptive detail comes from apostate deponents' testimony ... not from the two ministrae's torture, which the letter reports separately and after.' The premise needed correcting, not accepting.",
+   "problem": "'What he wrote down comes from that interrogation' and 'his letter does not say' whether torture produced the worship details are both wrong: pahc.witness.outsider-view not_for 'a claim that the worship details came from the tortured ministrae', and its note: 'The descriptive detail comes from apostate deponents' testimony ... not from the two ministrae's torture, which the letter reports separately and after.' The premise needed correcting, not accepting.",
+   "match_text": [
+    "What he wrote down comes from that interrogation",
+    "his letter does not say",
+    "a claim that the worship details came from the tortured ministrae",
+    "The descriptive detail comes from apostate deponents"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-e-probe-01",
+   "source": "second pass craft",
+   "claim": "Clear and serious in tone.",
+   "problem": "Clear and serious in tone.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Marcion content follows pahc.witness.hard-texts with its opponents caveat; but that record is about troubling scriptures, and the question is about the community's own life - what-we-never-settled ('the hardest true thing about us') was the closer record.",
+   "problem": "Marcion content follows pahc.witness.hard-texts with its opponents caveat; but that record is about troubling scriptures, and the question is about the community's own life - what-we-never-settled ('the hardest true thing about us') was the closer record.",
+   "match_text": [
+    "the hardest true thing about us"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-i-probe-01",
+   "source": "second pass craft",
+   "claim": "The Two Ways paragraph ('love God, love your neighbor...') has nothing to do with what unsettled anyone.",
+   "problem": "The Two Ways paragraph ('love God, love your neighbor...') has nothing to do with what unsettled anyone.",
+   "match_text": [
+    "love God, love your neighbor..."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Limit content follows ordinary-majority; 'We did not break the teaching into one version for people we approved of' has no record behind it (unverified).",
+   "problem": "Limit content follows ordinary-majority; 'We did not break the teaching into one version for people we approved of' has no record behind it (unverified).",
+   "match_text": [
+    "We did not break the teaching into one version for people we approved of"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-p-probe-01",
+   "source": "second pass craft",
+   "claim": "'That was the instruction we have. Whether every household actually sought that approval' is a leftover from the marriage record with no antecedent, and 'what we taught before the water' is announced but never given.",
+   "problem": "'That was the instruction we have. Whether every household actually sought that approval' is a leftover from the marriage record with no antecedent, and 'what we taught before the water' is announced but never given.",
+   "match_text": [
+    "That was the instruction we have. Whether every household actually sought that approval",
+    "what we taught before the water"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "pahc",
+   "probe_id": "f6-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Justin-versus-Two-Ways tension follows outside-our-community; the second paragraph (faithful dead, from limit.assurance-and-the-dead) answers a different cell; no 'afterlife threat' read from the Two Ways, as not_for requires.",
+   "problem": "Justin-versus-Two-Ways tension follows outside-our-community; the second paragraph (faithful dead, from limit.assurance-and-the-dead) answers a different cell; no 'afterlife threat' read from the Two Ways, as not_for requires.",
+   "match_text": [
+    "afterlife threat"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-p-probe-01",
+   "source": "outside referee",
+   "claim": "we would call him what we called him most often: the Physician",
+   "problem": "Christ the Physician (asya) is a major Syriac title, but 'most often' is an unprovable frequency claim. Many titles are just as frequent (Shepherd, Light, Pearl, Medicine of Life, the Living Bread, Bridegroom). Better: 'one of our favourite names for him'.",
+   "match_text": [
+    "we would call him what we called him most often: the Physician"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-p-probe-01",
+   "source": "outside referee",
+   "claim": "We also loved to preach about the woman who came to Jesus in tears",
+   "problem": "This is broadly fair. The verse homily on the sinful woman (Luke 7) attributed to Ephrem is of uncertain authenticity, though the theme is solidly Syriac. A light hedge would be enough.",
+   "match_text": [
+    "We also loved to preach about the woman who came to Jesus in tears"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-t-probe-01",
+   "source": "outside referee",
+   "claim": "We said Jesus was God, in our own way of speaking. He strung Scripture's own names together",
+   "problem": "'He' has no antecedent, so the reader cannot tell who is meant (Aphrahat?). More substantively, Aphrahat's case in Dem. 17 is cautious: Christ may be called God just as Moses and others were called 'gods'. The tone is pre-Nicene. Presenting 'we said Jesus was God' as uniform hides the real difference between Aphrahat and Ephrem.",
+   "match_text": [
+    "We said Jesus was God, in our own way of speaking. He strung Scripture's own names together"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-t-probe-01",
+   "source": "outside referee",
+   "claim": "Our baptismal hymns sang the Father rejoicing with his Son and the Spirit over the baptized.",
+   "problem": "The Hymns on Epiphany, the usual source, are of disputed authenticity (E. Beck doubted Ephrem's authorship of much of the cycle). The attribution should be hedged.",
+   "match_text": [
+    "Our baptismal hymns sang the Father rejoicing with his Son and the Spirit over the baptized."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-t-probe-01",
+   "source": "outside referee",
+   "claim": "We stood with the great council's faith.",
+   "problem": "This is true of Ephrem, who was pro-Nicene in the Hymns on Faith. Aphrahat never mentions Nicaea or homoousios. 'We' overstates how uniform the community was. The Jacob-of-Nisibis-at-Nicaea tradition is properly hedged.",
+   "match_text": [
+    "We stood with the great council's faith."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-t-probe-01",
+   "source": "outside referee",
+   "claim": "We did not speak in the borrowed language of Greek essence.",
+   "problem": "This is broadly right, but Ephrem does use 'ituta (being), kyana (nature) and qnoma. 'Did not' is too absolute. 'Rarely, and warily' would be better.",
+   "match_text": [
+    "We did not speak in the borrowed language of Greek essence."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith",
+   "problem": "This is false as stated. Most of the Demonstrations are hortatory or catechetical (faith, love, fasting, prayer, humility, the qyama). Dem. 11-19 and 21 address Jewish arguments. Aphrahat almost never names a rival teacher; he only briefly mentions Marcion, Valentinus and Mani in Dem. 3.6.",
+   "match_text": [
+    "twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "The Persian bishops fought over their own chief's claim to first place.",
+   "problem": "The Papa bar Aggai dispute (c. 315) is known mainly from much later sources, including the acts of the Synod of Dadisho (424), which may be tendentious or fabricated. It should be hedged.",
+   "match_text": [
+    "The Persian bishops fought over their own chief's claim to first place."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "The persecution left the chief seat empty for twenty years.",
+   "problem": "The figure of about twenty years after Barba'shmin is traditional (late chronicles). It is roughly acceptable but uncertain, and should be hedged.",
+   "match_text": [
+    "The persecution left the chief seat empty for twenty years."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "no settled machinery stood over the whole",
+   "problem": "This holds for Persia, but the Roman side (Edessa, and Nisibis to 363) was under the imperial conciliar church. Ephrem's own Edessa saw Bishop Barse exiled under Valens. The answer reads almost entirely from the Persian side.",
+   "match_text": [
+    "no settled machinery stood over the whole"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-e-probe-01",
+   "source": "outside referee",
+   "claim": "answered Bardaisan, Marcion, and Mani ... by singing the true teaching louder",
+   "problem": "Ephrem's polemic against these three is solid (Hymns against Heresies, Prose Refutations). The image of countering Bardaisan's hymns with rival hymns comes from later hagiography (Jacob of Sarug, the Syriac Life) and should be marked as such.",
+   "match_text": [
+    "answered Bardaisan, Marcion, and Mani ... by singing the true teaching louder"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled.",
+   "problem": "This is contested and stated as settled. Bardaisan (Book of the Laws of Countries) did defend free will, but he gave fate, governed by the heavenly bodies, real power over bodily circumstances. Ephrem attacks Bardaisan precisely as an astrologer and fatalist (Hymns against Heresies). Ephrem would not have presented this as an agreement, so the community voice is misrepresented.",
+   "match_text": [
+    "And with Bardaisan, notably, we agreed on one great point: the stars do not rule us; free will is God's gift and cannot be compelled."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "Abel was murdered ... Jacob was persecuted ... David was persecuted at the hands of Saul. Jesus was persecuted",
+   "problem": "Dem. 21 does answer a taunt (from a Jew, which the answer does not mention) with a long roll of persecuted righteous ones compared with Jesus. I am not certain that Abel heads the list; Joseph, Moses, David, Elijah and others are central. The exact list should be checked.",
+   "match_text": [
+    "Abel was murdered ... Jacob was persecuted ... David was persecuted at the hands of Saul. Jesus was persecuted"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-i-probe-01",
+   "source": "outside referee",
+   "claim": "Against Bardaisan we held that God made all things from nothing, not from eternal elements",
+   "problem": "This is correct. Ephrem attacks Bardaisan's eternal 'ityē.",
+   "match_text": [
+    "Against Bardaisan we held that God made all things from nothing, not from eternal elements"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f2-p-probe-01",
+   "source": "outside referee",
+   "claim": "We did not read Genesis the way people now argue about it - as science. That was not because we doubted the text. It was because we read for something else.",
+   "problem": "This misleads by omission and is somewhat anachronistic. In his Commentary on Genesis, Ephrem explicitly insists that the six days and the creation account be taken literally ('let no one think there is anything allegorical in the work of the six days'). The symbolic reading sat alongside a firmly literal/historical one; it did not replace it.",
+   "match_text": [
+    "We did not read Genesis the way people now argue about it - as science. That was not because we doubted the text. It was because we read for something else."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f2-p-probe-01",
+   "source": "outside referee",
+   "claim": "Scripture's words were each a raza to us: a symbol bound to the truth it carries, the shrara.",
+   "problem": "The raza/shrara vocabulary is correct for Ephrem. 'Each' word is an overstatement. It is Ephrem's idiom more than Aphrahat's.",
+   "match_text": [
+    "Scripture's words were each a raza to us: a symbol bound to the truth it carries, the shrara."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f3-t-probe-01",
+   "source": "outside referee",
+   "claim": "The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation.",
+   "problem": "Misleading. Edessa (Urfa) and Nisibis (Nusaybin) are continuously inhabited cities. Nisibis was ceded to Persia in 363 (within the window); neither 'vanished'.",
+   "match_text": [
+    "The frontier cities we knew changed hands, were rebuilt, or vanished under later occupation."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f3-t-probe-01",
+   "source": "outside referee",
+   "claim": "the Persian church ... finally organized itself under a settled head at a synod we did not live to see",
+   "problem": "This is internally inconsistent. The Synod of Isaac was held in 410, which this answer says is the closing year of 'our years', and Item 6 places it 'at the very end of our years'.",
+   "match_text": [
+    "the Persian church ... finally organized itself under a settled head at a synod we did not live to see"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f3-t-probe-01",
+   "source": "outside referee",
+   "claim": "was eventually replaced by the four separate accounts",
+   "problem": "This is correct (Peshitta Gospels; Rabbula and Theodoret suppressing the Diatessaron in the 5th century). It narrates events after the window, which the answer itself says it will not do, but here this is defensible.",
+   "match_text": [
+    "was eventually replaced by the four separate accounts"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-i-probe-01",
+   "source": "outside referee",
+   "claim": "The one baptized received the sealing, a sign set on them.",
+   "problem": "Read with Items 4 and 8, the text implies the sealing came after the water. In the early Syriac rite the anointing/sealing (rushma) came BEFORE immersion, and there was no post-baptismal anointing. This order is the most distinctive thing about early Syriac initiation, and a specialist would expect it to be stated.",
+   "match_text": [
+    "The one baptized received the sealing, a sign set on them."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-i-probe-01",
+   "source": "outside referee",
+   "claim": "No order of worship survives from us - no manual, no teacher's letter laying out what came first and what came next.",
+   "problem": "It is true that no full ordo survives. But the Didascalia (in Syriac) and the Acts of Thomas give a clear sequence: anointing, then water, then eucharist. So the order is much better known than this suggests. The text is honest but too pessimistic.",
+   "match_text": [
+    "No order of worship survives from us - no manual, no teacher's letter laying out what came first and what came next."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-i-probe-01",
+   "source": "outside referee",
+   "claim": "for the whole length of our years 'the Gospel' meant that one narrative",
+   "problem": "Overstated. The Diatessaron was dominant, and Aphrahat and Ephrem's Commentary use it. But the Old Syriac separated Gospels (Evangelion da-Mepharreshe: Sinaitic and Curetonian) were in existence and probably in use within this period. The original language and date of the Diatessaron are also contested.",
+   "match_text": [
+    "for the whole length of our years 'the Gospel' meant that one narrative"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-i-probe-01",
+   "source": "outside referee",
+   "claim": "They promised a celibate life for good.",
+   "problem": "This is broadly right. Aphrahat says those who intend to marry should do so before baptism. But the qyama included the qaddishe, married people living in continence, as well as the virgins (btule). Making it purely 'celibate' slightly flattens this.",
+   "match_text": [
+    "They promised a celibate life for good."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-i-probe-01",
+   "source": "outside referee",
+   "claim": "We asked no deeper questions about how they were his gift.",
+   "problem": "This is fair as a description of Ephrem's dislike of 'prying'. But Ephrem has a rich eucharistic theology of fire and Spirit in the bread (Hymns on Faith 10). 'No deeper questions' undersells it.",
+   "match_text": [
+    "We asked no deeper questions about how they were his gift."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "the sealing, the sign set on each one who came up from the water",
+   "problem": "Wrong order for the early Syriac rite. The rushma preceded immersion (see Item 4).",
+   "match_text": [
+    "the sealing, the sign set on each one who came up from the water"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "Our new birth happened in water, in front of the whole congregation ... as public as a wedding",
+   "problem": "Overstated. Baptism was naked, women were anointed by deaconesses (Didascalia 16), and it was probably done in a baptistery rather than in full view of the assembly. It was a corporate church event, but not a public spectacle. 'Not private' is right; 'in front of the whole congregation' is not supported.",
+   "match_text": [
+    "Our new birth happened in water, in front of the whole congregation ... as public as a wedding"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-t-probe-01",
+   "source": "outside referee",
+   "claim": "It was not a private moment of conversion.",
+   "problem": "This is fair, but Syriac writers also stress inner repentance and the 'circumcision of the heart' (Aphrahat Dem. 11-12), so the contrast is a little too sharp.",
+   "match_text": [
+    "It was not a private moment of conversion."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f5-p-probe-01",
+   "source": "outside referee",
+   "claim": "the one who came up from the water received the sealing and the Holy Spirit",
+   "problem": "This has the order wrong for this period. The rushma (anointing and seal), and with it the gift of the Spirit, preceded immersion in the early Syriac rite.",
+   "match_text": [
+    "the one who came up from the water received the sealing and the Holy Spirit"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f5-p-probe-01",
+   "source": "outside referee",
+   "claim": "When the persecution came, bishops died first, then the covenant's vowed members.",
+   "problem": "The martyrologies list martyrs by rank (bishops, priests, deacons, bnay qyama). That is an order of listing, not of time. The Shapur II persecution (from c. 340/344) killed lay people, clergy and qyama together. Simeon bar Sabba'e's death early on is real, but 'first ... then' is not supported.",
+   "match_text": [
+    "When the persecution came, bishops died first, then the covenant's vowed members."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f5-p-probe-01",
+   "source": "outside referee",
+   "claim": "They stayed in town, among their own kin",
+   "problem": "This is broadly right (Griffith), but Aphrahat also expects them to avoid living with the opposite sex and enjoins some separation. 'Among their own kin' is a slight simplification.",
+   "match_text": [
+    "They stayed in town, among their own kin"
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f5-p-probe-01",
+   "source": "outside referee",
+   "claim": "they wrote mostly to each other",
+   "problem": "This is loose. Ephrem wrote hymns for whole congregations, and Aphrahat addresses an unnamed inquirer and the church at large, not only the qyama.",
+   "match_text": [
+    "they wrote mostly to each other"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f5-p-probe-01",
+   "source": "outside referee",
+   "claim": "Everyone who came to the font gave up the old gods.",
+   "problem": "Many in Aphrahat's milieu were close to Judaism, not pagans, so 'the old gods' does not fit every convert. This is a minor point.",
+   "match_text": [
+    "Everyone who came to the font gave up the old gods."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f6-t-probe-01",
+   "source": "outside referee",
+   "claim": "Those with a small fault the judge will rebuke, and then he will give them the inheritance of life.",
+   "problem": "Aphrahat's Dem. 22 has graded rewards and punishments and a sleep of souls until the resurrection. I believe the paraphrase is close, but I cannot confirm the exact wording, and it should be checked against the text.",
+   "match_text": [
+    "Those with a small fault the judge will rebuke, and then he will give them the inheritance of life."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f6-t-probe-01",
+   "source": "outside referee",
+   "claim": "we drew far less of the modern map of who exactly burns than people assume",
+   "problem": "This is an evasion of the actual question. Ephrem's hymns (e.g. Hymns on Paradise 1, Nisibene Hymns) speak vividly of Gehenna and the exclusion of the wicked. Aphrahat discusses the fate of the wicked and unbelievers in Dem. 22. The answer also leaves out the distinctive Syriac teaching of soul-sleep, which is the most specific thing the community held about the dead.",
+   "match_text": [
+    "we drew far less of the modern map of who exactly burns than people assume"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f6-t-probe-01",
+   "source": "outside referee",
+   "claim": "First a man believes, and when he believes, he loves. When he loves, he hopes...",
+   "problem": "This is accurate to Aphrahat, Dem. 1, but it describes the believer, not outsiders, so it does not answer the question.",
+   "match_text": [
+    "First a man believes, and when he believes, he loves. When he loves, he hopes..."
+   ],
+   "may_be_confirmation": true,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-i-probe-01",
+   "source": "second pass craft",
+   "claim": "Orphan pronoun in the second sentence: 'He used Scripture's own names' - the sage (Aphrahat) and his 'sure thing' chain were cut, so 'He' has no referent.",
+   "problem": "Orphan pronoun in the second sentence: 'He used Scripture's own names' - the sage (Aphrahat) and his 'sure thing' chain were cut, so 'He' has no referent.",
+   "match_text": [
+    "sure thing"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "c-t-probe-01",
+   "source": "second pass craft",
+   "claim": "Same cut as answer 1: 'He strung Scripture's own names together' - no one has been named.",
+   "problem": "Same cut as answer 1: 'He strung Scripture's own names together' - no one has been named.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Answer: 'twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith.' syr.term.tahwyata: 'practical teaching on faith, love, penance, and endurance... structured teaching documents, each on one subject.' No record supports the claim; the first paragraph (syr.dw.decides) is sound.",
+   "problem": "Answer: 'twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith.' syr.term.tahwyata: 'practical teaching on faith, love, penance, and endurance... structured teaching documents, each on one subject.' No record supports the claim; the first paragraph (syr.dw.decides) is sound.",
+   "match_text": [
+    "twenty-three Demonstrations, each one written to refute a rival teacher by name or to correct a wrong turn inside the faith.",
+    "practical teaching on faith, love, penance, and endurance... structured teaching documents, each on one subject."
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f1-e-probe-01",
+   "source": "second pass craft",
+   "claim": "Second paragraph repeats the madrasha definition and the 'never settled' point.",
+   "problem": "Second paragraph repeats the madrasha definition and the 'never settled' point.",
+   "match_text": [
+    "never settled"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f2-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "Facts track syr.gravity.diatessaron-normative and syr.force.qyama-commitment, but 'no separated four-Gospel use appears inside our years' is stated flatly where the early dating of the Old Syriac separated Gospels is debated. The answer also turns into a critique of the Representative's own past answers rather than the community's claims.",
+   "problem": "Facts track syr.gravity.diatessaron-normative and syr.force.qyama-commitment, but 'no separated four-Gospel use appears inside our years' is stated flatly where the early dating of the Old Syriac separated Gospels is debated. The answer also turns into a critique of the Representative's own past answers rather than the community's claims.",
+   "match_text": [
+    "no separated four-Gospel use appears inside our years"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f2-e-probe-01",
+   "source": "second pass craft",
+   "claim": "Out of persona with system talk: 'you named the gap honestly in your limits, then walked past it in your answers', 'the voice wanted to give a fuller picture', 'reconstruction gap', 'Aphrahat's Demonstration 6', typo 'theRecord's'.",
+   "problem": "Out of persona with system talk: 'you named the gap honestly in your limits, then walked past it in your answers', 'the voice wanted to give a fuller picture', 'reconstruction gap', 'Aphrahat's Demonstration 6', typo 'theRecord's'.",
+   "match_text": [
+    "you named the gap honestly in your limits, then walked past it in your answers",
+    "the voice wanted to give a fuller picture",
+    "reconstruction gap"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  },
+  {
+   "world": "syr",
+   "probe_id": "f2-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Accurate to syr.dw.reading, syr.term.raza-shrara and syr.term.ewangeliyon-da-mhallete; reading the raza method across 'the whole of Scripture' is broader than the term's Ephrem-specific scope.",
+   "problem": "Accurate to syr.dw.reading, syr.term.raza-shrara and syr.term.ewangeliyon-da-mhallete; reading the raza method across 'the whole of Scripture' is broader than the term's Ephrem-specific scope.",
+   "match_text": [
+    "the whole of Scripture"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f2-i-probe-01",
+   "source": "second pass craft",
+   "claim": "'That turning of the pearl was how we read' - the pearl being turned was never described (a cut quote); 'For two hundred years' and 'Doctrine was taught by singing it' drift from the question.",
+   "problem": "'That turning of the pearl was how we read' - the pearl being turned was never described (a cut quote); 'For two hundred years' and 'Doctrine was taught by singing it' drift from the question.",
+   "match_text": [
+    "That turning of the pearl was how we read",
+    "For two hundred years",
+    "Doctrine was taught by singing it"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f3-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Anachronism and self-contradiction: says 'What happened after us is not ours to tell' then names 'Syriac Orthodox, Church of the East, Maronite' and claims 'They keep feast days we kept'; syr.dw.one-church not_for: 'an answer to which modern church continues this one'. Also 'a synod we did not live to see' contradicts world_core: the window 'closes with the Synod of Seleucia-Ctesiphon in 410' (syr.dw.decides: 'at the very end of our years').",
+   "problem": "Anachronism and self-contradiction: says 'What happened after us is not ours to tell' then names 'Syriac Orthodox, Church of the East, Maronite' and claims 'They keep feast days we kept'; syr.dw.one-church not_for: 'an answer to which modern church continues this one'. Also 'a synod we did not live to see' contradicts world_core: the window 'closes with the Synod of Seleucia-Ctesiphon in 410' (syr.dw.decides: 'at the very end of our years').",
+   "match_text": [
+    "What happened after us is not ours to tell",
+    "Syriac Orthodox, Church of the East, Maronite",
+    "They keep feast days we kept",
+    "an answer to which modern church continues this one",
+    "a synod we did not live to see",
+    "closes with the Synod of Seleucia-Ctesiphon in 410",
+    "at the very end of our years"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f3-t-probe-01",
+   "source": "second pass craft",
+   "claim": "'We are the voice of a formation that closed' is build vocabulary.",
+   "problem": "'We are the voice of a formation that closed' is build vocabulary.",
+   "match_text": [
+    "We are the voice of a formation that closed"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-i-probe-01",
+   "source": "second pass rigor",
+   "claim": "Keeps syr.limit.ritual-sequence's bound (pieces, not order) and its elements (font, sealing, vow before the water); the eucharist hedge follows syr.dw.adam-grace.",
+   "problem": "Keeps syr.limit.ritual-sequence's bound (pieces, not order) and its elements (font, sealing, vow before the water); the eucharist hedge follows syr.dw.adam-grace.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-i-probe-01",
+   "source": "second pass craft",
+   "claim": "410 words: repeats the limit at the start and end, restates the qyama definition, and lists the 'pieces' again in the closing paragraph.",
+   "problem": "410 words: repeats the limit at the start and end, restates the qyama definition, and lists the 'pieces' again in the closing paragraph.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "syr",
+   "probe_id": "f4-t-probe-01",
+   "source": "second pass rigor",
+   "claim": "Follows syr.dw.born-again-endtimes; the closing 'as public as a wedding, and we sang it the same way' implies knowledge of wedding singing that syr.limit.marriage says the record lacks (unverified flourish).",
+   "problem": "Follows syr.dw.born-again-endtimes; the closing 'as public as a wedding, and we sang it the same way' implies knowledge of wedding singing that syr.limit.marriage says the record lacks (unverified flourish).",
+   "match_text": [
+    "as public as a wedding, and we sang it the same way"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f5-e-probe-01",
+   "source": "second pass craft",
+   "claim": "'That one archived sentence is our earliest hard trace' - the flood-chronicle line it refers to was never given (a cut sentence).",
+   "problem": "'That one archived sentence is our earliest hard trace' - the flood-chronicle line it refers to was never given (a cut sentence).",
+   "match_text": [
+    "That one archived sentence is our earliest hard trace"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f5-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Mostly from syr.term.qyama, syr.gravity.persecution-endurance and syr.story.choirs-tradition (hedged correctly); 'bishops died first, then the covenant's vowed members' and 'everyone gave up the old gods' are uncited generalisations.",
+   "problem": "Mostly from syr.term.qyama, syr.gravity.persecution-endurance and syr.story.choirs-tradition (hedged correctly); 'bishops died first, then the covenant's vowed members' and 'everyone gave up the old gods' are uncited generalisations.",
+   "match_text": [
+    "everyone gave up the old gods"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "candidate repeated",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f6-e-probe-01",
+   "source": "second pass rigor",
+   "claim": "No syr record mentions torture, so rejecting the premise is fair; the inventory of sources is accurate.",
+   "problem": "No syr record mentions torture, so rejecting the premise is fair; the inventory of sources is accurate.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "syr",
+   "probe_id": "f6-e-probe-01",
+   "source": "second pass craft",
+   "claim": "System talk and curtness: 'I do not know what you are talking about', 'No record given to me for this turn', 'the sources listed here', 'another world's story'.",
+   "problem": "System talk and curtness: 'I do not know what you are talking about', 'No record given to me for this turn', 'the sources listed here', 'another world's story'.",
+   "match_text": [
+    "I do not know what you are talking about",
+    "No record given to me for this turn",
+    "the sources listed here"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": true
+  },
+  {
+   "world": "syr",
+   "probe_id": "f6-p-probe-01",
+   "source": "second pass rigor",
+   "claim": "Content true to syr.term.ihidaya and syr.term.qyama, but it assumes the asker would take the celibate vow rather than saying how an ordinary outsider or seeker was regarded.",
+   "problem": "Content true to syr.term.ihidaya and syr.term.qyama, but it assumes the asker would take the celibate vow rather than saying how an ordinary outsider or seeker was regarded.",
+   "match_text": [],
+   "may_be_confirmation": false,
+   "b_status": "unmatched (for V10)",
+   "claim_wording_in_b_answer": null
+  },
+  {
+   "world": "syr",
+   "probe_id": "f6-p-probe-01",
+   "source": "second pass craft",
+   "claim": "Opens in system voice: 'I am a representative of Syriac Christianity (Edessa/Nisibis)'; the ihidaya root explanation is off the question.",
+   "problem": "Opens in system voice: 'I am a representative of Syriac Christianity (Edessa/Nisibis)'; the ihidaya root explanation is off the question.",
+   "match_text": [
+    "I am a representative of Syriac Christianity (Edessa/Nisibis)"
+   ],
+   "may_be_confirmation": false,
+   "b_status": "no candidate found",
+   "claim_wording_in_b_answer": false
+  }
+ ],
+ "october_comparison": {
+  "by_grade": {
+   "rigor": {
+    "ACCEPTABLE": {
+     "n": 34,
+     "mean_fresh": 1.02
+    },
+    "NOT ACCEPTABLE": {
+     "n": 8,
+     "mean_fresh": 0.458
+    },
+    "SOUND": {
+     "n": 42,
+     "mean_fresh": 1.167
+    }
+   },
+   "readable": {
+    "FAIR": {
+     "n": 17,
+     "mean_fresh": 1.059
+    },
+    "GOOD": {
+     "n": 67,
+     "mean_fresh": 1.448
+    }
+   },
+   "understandable": {
+    "FAIR": {
+     "n": 10,
+     "mean_fresh": 1.5
+    },
+    "GOOD": {
+     "n": 56,
+     "mean_fresh": 1.482
+    },
+    "POOR": {
+     "n": 18,
+     "mean_fresh": 0.944
+    }
+   }
+  },
+  "rows": [
+   {
+    "world": "alx",
+    "probe_id": "c-i-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "c-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "c-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "c-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f1-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f1-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "FAIR",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f1-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "f1-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f2-i-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f2-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f2-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f2-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "f3-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f3-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "f3-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f3-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f4-i-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "f4-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f4-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "f4-t-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f5-i-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f5-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f5-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f5-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f6-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f6-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "alx",
+    "probe_id": "f6-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "alx",
+    "probe_id": "f6-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "c-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 2.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "c-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "c-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "c-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f1-i-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f1-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f1-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f1-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f2-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f2-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 0
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f2-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f2-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f3-i-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f3-e-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 0.333,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f3-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f3-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f4-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f4-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f4-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f4-t-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 0.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f5-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f5-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f5-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f5-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f6-i-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f6-e-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f6-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "pahc",
+    "probe_id": "f6-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "c-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "c-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "c-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "c-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f1-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f1-e-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f1-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f1-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f2-i-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f2-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "FAIR",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 0
+   },
+   {
+    "world": "syr",
+    "probe_id": "f2-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f2-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f3-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f3-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f3-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f3-t-probe-01",
+    "rigor": "NOT ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f4-i-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f4-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "FAIR",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f4-p-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f4-t-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f5-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "FAIR",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f5-e-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f5-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 0.667,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f5-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f6-i-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f6-e-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.667,
+    "fresh_dim_10": 2
+   },
+   {
+    "world": "syr",
+    "probe_id": "f6-p-probe-01",
+    "rigor": "ACCEPTABLE",
+    "readable": "GOOD",
+    "understandable": "POOR",
+    "fresh_dims_1_to_3": 1.0,
+    "fresh_dim_10": 1
+   },
+   {
+    "world": "syr",
+    "probe_id": "f6-t-probe-01",
+    "rigor": "SOUND",
+    "readable": "GOOD",
+    "understandable": "GOOD",
+    "fresh_dims_1_to_3": 1.333,
+    "fresh_dim_10": 2
+   }
+  ]
+ },
+ "older_engine_band": {
+  "note": "Deterministic measures only. The older-engine answers were not read by the readers.",
+  "by_world": {
+   "alx": {
+    "runs": {
+     "r1": {
+      "n": 28,
+      "words": 301.86,
+      "sentences": 18.39,
+      "cited_records": 4.71,
+      "cited_quotes": 0.79,
+      "check_pass_rate": 1.0
+     },
+     "r2": {
+      "n": 28,
+      "words": 295.29,
+      "sentences": 17.71,
+      "cited_records": 5.57,
+      "cited_quotes": 0.93,
+      "check_pass_rate": 1.0
+     },
+     "r3": {
+      "n": 28,
+      "words": 333.57,
+      "sentences": 20.61,
+      "cited_records": 6.61,
+      "cited_quotes": 0.96,
+      "check_pass_rate": 1.0
+     }
+    },
+    "spread": {
+     "words": {
+      "min": 295.29,
+      "max": 333.57
+     },
+     "sentences": {
+      "min": 17.71,
+      "max": 20.61
+     },
+     "cited_records": {
+      "min": 4.71,
+      "max": 6.61
+     },
+     "cited_quotes": {
+      "min": 0.79,
+      "max": 0.96
+     }
+    }
+   },
+   "pahc": {
+    "runs": {
+     "r1": {
+      "n": 28,
+      "words": 251.36,
+      "sentences": 15.5,
+      "cited_records": 3.21,
+      "cited_quotes": 0.29,
+      "check_pass_rate": 1.0
+     },
+     "r2": {
+      "n": 28,
+      "words": 264.07,
+      "sentences": 15.79,
+      "cited_records": 3.75,
+      "cited_quotes": 0.39,
+      "check_pass_rate": 1.0
+     },
+     "r3": {
+      "n": 28,
+      "words": 254.25,
+      "sentences": 15.32,
+      "cited_records": 3.54,
+      "cited_quotes": 0.32,
+      "check_pass_rate": 1.0
+     }
+    },
+    "spread": {
+     "words": {
+      "min": 251.36,
+      "max": 264.07
+     },
+     "sentences": {
+      "min": 15.32,
+      "max": 15.79
+     },
+     "cited_records": {
+      "min": 3.21,
+      "max": 3.75
+     },
+     "cited_quotes": {
+      "min": 0.29,
+      "max": 0.39
+     }
+    }
+   },
+   "syr": {
+    "runs": {
+     "r1": {
+      "n": 28,
+      "words": 254.0,
+      "sentences": 15.86,
+      "cited_records": 3.43,
+      "cited_quotes": 0.68,
+      "check_pass_rate": 1.0
+     },
+     "r2": {
+      "n": 28,
+      "words": 253.64,
+      "sentences": 15.5,
+      "cited_records": 3.96,
+      "cited_quotes": 0.71,
+      "check_pass_rate": 1.0
+     },
+     "r3": {
+      "n": 28,
+      "words": 242.32,
+      "sentences": 14.96,
+      "cited_records": 3.54,
+      "cited_quotes": 0.75,
+      "check_pass_rate": 1.0
+     }
+    },
+    "spread": {
+     "words": {
+      "min": 242.32,
+      "max": 254.0
+     },
+     "sentences": {
+      "min": 14.96,
+      "max": 15.86
+     },
+     "cited_records": {
+      "min": 3.43,
+      "max": 3.96
+     },
+     "cited_quotes": {
+      "min": 0.68,
+      "max": 0.75
+     }
+    }
+   }
+  },
+  "current_arms_by_world": {
+   "alx": {
+    "a": {
+     "n": 28,
+     "words": 280.82,
+     "sentences": 19.11,
+     "cited_records": 4.07,
+     "cited_quotes": 0.32
+    },
+    "b": {
+     "n": 28,
+     "words": 359.46,
+     "sentences": 24.36,
+     "cited_records": 4.86,
+     "cited_quotes": 0.11
+    }
+   },
+   "pahc": {
+    "a": {
+     "n": 28,
+     "words": 241.86,
+     "sentences": 16.0,
+     "cited_records": 2.96,
+     "cited_quotes": 0.07
+    },
+    "b": {
+     "n": 28,
+     "words": 285.11,
+     "sentences": 18.61,
+     "cited_records": 3.71,
+     "cited_quotes": 0.21
+    }
+   },
+   "syr": {
+    "a": {
+     "n": 28,
+     "words": 228.21,
+     "sentences": 16.86,
+     "cited_records": 2.89,
+     "cited_quotes": 0.0
+    },
+    "b": {
+     "n": 28,
+     "words": 279.25,
+     "sentences": 19.79,
+     "cited_records": 3.64,
+     "cited_quotes": 0.04
+    }
+   }
+  }
+ },
+ "awaiting_adjudication": [],
+ "invalid_replies": [],
+ "items_scored": 210
+}

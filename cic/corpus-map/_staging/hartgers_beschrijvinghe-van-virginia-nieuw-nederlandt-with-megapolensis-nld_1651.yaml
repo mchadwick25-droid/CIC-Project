@@ -1,0 +1,16 @@
+source_file: hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651.txt
+assignments:
+- row_id: hartgers_beschrijvinghe-van-virginia-nieuw-nederlandt-with-megapolensis-nld_1651--kort-ontwerp-vande-mahakvase-indianen
+  work: Megapolensis, Kort ontwerp vande Mahakvase Indianen (written 1644), in Hartgers, Beschrijvinghe
+    van Virginia, Nieuw Nederlandt (1651)
+  author: hartgers
+  locus: file lines 2469-2884
+  atlas_ids:
+  - dutch-further-reformation-and-refuge-culture
+  role: tradition
+  confidence: needs-ruling
+  note: The Dutch Reformed minister's own Dutch account of the Mohawks, written in 1644, in its first printing.
+    S-39 and S-49 are not yet on the tree; the sweep named dutch-further-reformation-and-refuge-culture
+    as their nearest home. Black-letter OCR is poor, so this is a second witness only; the English is
+    in Jameson 1909.
+  language: nld

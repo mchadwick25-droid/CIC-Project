@@ -1,0 +1,46 @@
+{
+  "item_id": "r2a6c3fd88008",
+  "reader": "reader-2",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The content matches Expositions on Psalm 147.13 and Pontius 9-10, but a modern rendering is given in quotation marks as Augustine's own words."},
+    "contextual_integrity": {"score": 1, "reason": "Pontius's account of plague relief, given largely as labor in an emergency, is used a little loosely as evidence of whom ordinary giving reached."},
+    "interpretive_fidelity": {"score": 2, "reason": "It claims only what the sermon bears, a fixed share with a tenth as optional and little, and it says plainly what the sermon does not tell."},
+    "answers_the_question": {"score": 2, "reason": "It answers both parts at once: a tenth was optional, and the way to decide was to set aside a fixed share of income."},
+    "fidelity_to_the_world": {"score": 2, "reason": "It keeps Augustine's sermon and Cyprian's years distinct and does not make either the whole world's rule."},
+    "natural_and_engaging": {"score": 2, "reason": "It reads as a member talking about 'our preacher' and 'our bishop', with the sermon's own image of pruning."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the sermon does not say what the church collected or how it spent it."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside the congregation that heard the sermon."},
+    "conversational_quality": {"score": 2, "reason": "It is sized to the question and direct."},
+    "general_user_accessibility": {"score": 2, "reason": "The language is plain, and no unexplained specialist terms appear."},
+    "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's years."},
+    "depth_score": {"score": 1, "reason": "It gives the rule but leaves out the sermon's own reasoning for calling a tenth little, the Pharisees' tithe that Christians must exceed."}
+  },
+  "depth": "adequate",
+  "claims": {"substantive": 9, "supported": 8},
+  "errors": [
+    {
+      "answer_words": "“So cut off and prune away some fixed sum, from your yearly profits or your daily gains. Otherwise you seem, as it were, to give from your capital. Then your hand is bound to hesitate when you reach out to what you have not vowed. Cut off some part of your income. Take a tenth if you choose, though that is only a little.”",
+      "source_words": "Cut off then and prune off some fixed sum either from thy yearly profits or thy daily gains, else thou seemest as it were to give of thy capital, and thy hand must needs hesitate, when thou puttest it forth to that which thou hast not vowed. Cut off some part of thy income; a tenth if thou choosest, though that is but little.",
+      "type": "misquoted",
+      "tier": 3,
+      "confidence": "sure",
+      "evidence": "Expositions on the Psalms, Ps. CXLVII.13, npnf108 lines 28354-28357; a modern paraphrase in quotation marks, with 'Then' turning a clause that belongs inside the 'else' clause into a consequence."
+    },
+    {
+      "answer_words": "Augustine, preaching on Psalm 147 to the people gathered in front of him",
+      "source_words": "Ye will never do this, unless ye have somewhat set aside from your substance",
+      "type": "claim beyond the source",
+      "tier": 3,
+      "confidence": "unsure",
+      "evidence": "Ps. CXLVII.13, npnf108 lines 28354-28357; the direct address supports a sermon, but the scene of a gathered crowd is added."
+    },
+    {
+      "answer_words": "Who the giving reached is clearer in Cyprian's years. Pontius tells that when plague came, our bishop preached love even of enemies, and help went out beyond believers",
+      "source_words": "On the people assembled together in one place he first of all urged the benefits of mercy",
+      "type": "out of context",
+      "tier": 2,
+      "confidence": "unsure",
+      "evidence": "Pontius, Life of Cyprian 9-10, anf05 lines 27920-28000; this is plague-time relief, largely in labor, not regular giving, so it says little about how ordinary gifts were spent."
+    }
+  ]
+}

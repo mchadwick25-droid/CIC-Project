@@ -1,0 +1,14 @@
+source_file: baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896.txt
+assignments:
+- row_id: baumann-franz-ludwig_die-zwoelf-artikel-der-oberschwaebischen-bauern-1525-deu_koesel1896--baumann-die-zwolf-artikel-der-oberschwabischen-bauern-1896
+  work: Baumann, Die zwölf Artikel der oberschwäbischen Bauern (1896), with the text
+  author: baumann-franz-ludwig
+  locus: the text, file lines 5747-6192
+  atlas_ids:
+  - lutheran-wittenberg-and-its-congregations
+  - the-anabaptist-movements
+  role: context
+  confidence: needs-ruling
+  note: A study of the Twelve Articles with their text (1896). Context, and a second witness to the text.
+    Held for S-50.
+  language: deu

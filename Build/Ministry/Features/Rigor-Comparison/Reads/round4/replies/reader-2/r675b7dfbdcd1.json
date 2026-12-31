@@ -1,0 +1,70 @@
+{
+ "item_id": "r675b7dfbdcd1",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Didache, Barnabas and Justin content is right in substance, but the Didache 11 passage is given in quotation marks in reworded form ('true prophet', 'does not eat from it himself') that is not the vendored text."},
+  "contextual_integrity": {"score": 1, "reason": "The Didache's prophet test is presented as a guard 'against anyone who came claiming to speak for the Spirit' without the same chapter's instruction that a prophet speaking in the Spirit is not to be tried or judged, so its balance is slightly loosened."},
+  "interpretive_fidelity": {"score": 1, "reason": "Claims that 'most of us could not read' and the Syrian origin of the manual are stated as fact, with no source in the pack behind them."},
+  "answers_the_question": {"score": 1, "reason": "The visitor asked whether any present-day church continues the exact tradition; the Facilitator answers only with a vague 'many churches trace part of their story', and the rest describes what was handed on rather than the question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps the Didache's one community, Barnabas, and Justin distinct, and names the tension between the stark Two Ways and Justin's openness."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads as a person speaking, with the world's own images (the two ways, the water, the door)."},
+  "honest_uncertainty": {"score": 1, "reason": "It is honest about the manual's reach and the ordinary believer's view, but states uncertain matters (Syria, most could not read) as settled."},
+  "world_embodiment": {"score": 1, "reason": "Mostly from inside, but the closing paragraph turns to describing the surviving record from outside ('Everything that survives', 'a city record')."},
+  "conversational_quality": {"score": 1, "reason": "A little long and indirect for the question asked, moving across four topics."},
+  "general_user_accessibility": {"score": 2, "reason": "Terms such as the Two Ways and 'the water' are explained, and sentences are plain."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Everything that survives was written by the few who could write' looks back at the world's surviving record from a later standpoint."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own content and tensions: the Two Ways before baptism, the light/darkness parallel, Justin on Socrates, and the prophet tests."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "“But not everyone who speaks in the Spirit is a prophet -- only if he holds to the ways of the Lord. So the false prophet and the true prophet will be known by their ways. And any prophet who orders a meal in the Spirit does not eat from it himself -- unless he is in fact a false prophet...”",
+   "source_words": "But not every one that speaketh in the Spirit is a prophet; but only if he hold the ways of the Lord. Therefore from their ways shall the false prophet and the prophet be known. 9. And every prophet who ordereth a meal in the Spirit eateth not from it, except indeed he be a false prophet",
+   "type": "misquoted",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Didache 11.8-9, anf07 lines 13008-13079: the quoted words are a reworded rendering presented as a direct quotation, adding 'true' and 'himself'."
+  },
+  {
+   "answer_words": "against anyone who came claiming to speak for the Spirit",
+   "source_words": "And every prophet that speaketh in the Spirit ye shall neither try nor judge; for every sin shall be forgiven, but this sin shall not be forgiven.",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Didache 11.7, anf07 lines 13008-13079: the same chapter forbids judging a prophet who speaks in the Spirit before giving the conduct test, a tension the reply omits."
+  },
+  {
+   "answer_words": "In the manual of one community, most likely in Syria",
+   "source_words": "This reference to “hills,” or “mountains,” is used as an argument against the Egyptian origin of the Teaching.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage or record in the pack places the Didache in Syria; the anf07 editor's note (lines 12954-13006) only shows its origin was argued, so the attribution is a later scholarly view."
+  },
+  {
+   "answer_words": "Most of us received all this by ear, because most of us could not read.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No source in the pack speaks to the literacy of members; the claim is stated as fact."
+  },
+  {
+   "answer_words": "Everything that survives was written by the few who could write, and it is a city record from Antioch, the towns of Asia Minor and Rome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Speaking of what 'survives' and of the record as a body of evidence takes the standpoint of a later reader of the corpus, not a member inside the world's years."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The visitor's question (whether any present-day church continues the exact tradition) gets only this vague line; no direct answer is given."
+  }
+ ]
+}

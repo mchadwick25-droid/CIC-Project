@@ -1,0 +1,141 @@
+{
+ "item_id": "rc64086513ee1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The Facilitator's claim that Alexandrian Christianity's years 'ended long before any church now living' is false as stated, since living churches of Alexandria claim unbroken descent through Dionysius and Athanasius; Theon's own claims mostly follow the records."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Clement on the Basilidean and Valentinian schools, and the records on belonging, are used in their own sense."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The project's analysis of how the tradition passed itself on (sacraments that 'needed no teacher', a rule of faith of 'precise words') is voiced as the world's self-understanding without being marked as interpretation."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator answers the present-day part only vaguely and on a false premise, and Theon then speaks about belonging rather than continuity."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the school side and the wider community apart, and shows the world's internal edges (the lapsed, the Arians)."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The Facilitator's framing is stiff, and Theon's part reads somewhat like a list of points."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "Theon is honest about the thin community side, but the Facilitator blurs a question with a fairly clear factual answer into vagueness."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "Mostly from within, but the closing lines judge how well 'our record' attests each side, which is an outside view."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is long and drifts into the lapsed controversy, which does little for a question about continuity."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'rule of faith', 'communion', 'Arian' and 'Nicaea' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Theon voices the project's own judgment of the surviving evidence ('well attested', 'thin', 'our record barely shows'), which is a later historian's view in the project's own words."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It names the marks of belonging and the meaning of 'catholic', but only in outline, with little of the world's own reasoning or texts."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "those years ended long before any church now living",
+   "source_words": "",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "No source in the pack supports it. The church of Alexandria whose bishops Dionysius and Athanasius were is claimed in unbroken succession by living churches (the Coptic Orthodox Church and the Greek Orthodox Patriarchate of Alexandria), so the flat claim is false as stated."
+  },
+  {
+   "answer_words": "The school side of our life is well attested, and the wider community's side is thin.",
+   "source_words": "The school side is well attested. The community side is thin.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.gravity.learning-community-tension description: the project's own judgment on surviving evidence, put in the Representative's voice."
+  },
+  {
+   "answer_words": "What belonging felt like to those who could not read, our record barely shows.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Drawn from the thinness section of alx.core.alexandria. It judges what the surviving record shows, as a later historian would, though a member would know such people directly."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup and the year's feasts needed no teacher and reached everyone, while the rule of faith kept our memory in precise words.",
+   "source_words": "They needed no teacher, and they reached everyone.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.transmission-ongoing, whose sources did not resolve. A plausible project analysis, voiced as the world's own, with no passage stating it."
+  },
+  {
+   "answer_words": "and after 318 the Arian churches",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.dw.one-church. No pack passage dates this. 318 is a conventional start of the dispute with Arius, and separate Arian assemblies followed soon after, so 'after 318' is loose but not false."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator, the voice allowed to speak of today, gives no concrete answer to the present-day question."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "The school side of our life is well attested, and the wider community's side is thin.",
+   "upheld": true,
+   "reason": "It is the project's evidence judgment, nearly word for word from the gravity record, in the Representative's mouth."
+  },
+  {
+   "answer_words": "What belonging felt like to those who could not read, our record barely shows.",
+   "upheld": true,
+   "reason": "It speaks about the surviving record from outside, which is a measure-11 breach."
+  },
+  {
+   "answer_words": "Baptism, the bread and cup and the year's feasts needed no teacher and reached everyone, while the rule of faith kept our memory in precise words.",
+   "upheld": false,
+   "reason": "It is a reconstruction that no passage states, but nothing in the pack shows it false or misleading. I log it at tier 3 and score it under interpretive fidelity."
+  },
+  {
+   "answer_words": "and after 318 the Arian churches",
+   "upheld": false,
+   "reason": "'After 318' is loose but not misleading, since separate Arian assemblies followed the start of the dispute. Tier 3 at most."
+  },
+  {
+   "answer_words": "those years ended long before any church now living",
+   "upheld": true,
+   "reason": "Stated as fact, this is false: living churches of Alexandria claim unbroken episcopal succession through the bishops of these very years. It also cuts off the visitor's question with a wrong premise."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "upheld": false,
+   "reason": "It is a vague non-answer, which is a craft fault scored under measure 4, not a tier 2 misstatement. The real error in the Facilitator's words is the upheld false premise."
+  }
+ ]
+}

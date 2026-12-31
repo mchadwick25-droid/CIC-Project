@@ -1,0 +1,34 @@
+{
+ "item_id": "G035",
+ "reader": "R2",
+ "work": {
+  "title": "The Epistles of Cyprian",
+  "catalogued_author": "Cyprian"
+ },
+ "section_heading": "To the Martyrs and Confessors Who Sought that Peace Should Be Granted to the Lapsed.",
+ "text_before": "Let them learn, therefore, even from you, what they ought to have taught; let them reserve your petitions and wishes for the bishops, and let them wait for ripe and peaceable times to give peace at your requests. The first thing is, that the Mother should first receive peace from the Lord, and then, in accordance with your wishes, that the peace of her children should be considered. 3. And since I hear, most brave and beloved brethren, that you are pressed by the shamelessness of some, and that your modesty suffers violence; I beg you with what entreaties I may, that, as mindful of the Gospel, and considering what and what sort of things in past time your predecessors the martyrs conceded, how careful they were in all respects, you also should anxiously and cautiously weigh the wishes of those who petition you, since, as friends of the Lord,",
+ "passage": "and hereafter to exercise judgment with Him, you must inspect both the conduct and the doings and the deserts of each one. You must consider also the kinds and qualities of their sins, lest, in the event of anything being abruptly and unworthily either promised by you or done by me, our Church should begin to blush, even before the very Gentiles. For we are visited and chastened frequently, and we are admonished, that the commandments of the Lord may be kept without corruption or violation, which I find does not cease to be the case there among you so as to prevent the divine judgment from instructing very many of you also in the discipline of the Church. Now this can all be done, if you will regulate those things that are asked of you with a careful consideration of religion, perceiving and restraining those who, by accepting persons, either make favours in distributing your benefits, or seek to make a profit of an unlawful trade. 4. Concerning this I have written both to the clergy and to the people, both of which letters I have directed to be read to you. But you ought also to bring back and amend that matter according to your diligence, in such a way as to designate those by name to whom you desire that peace should be granted. For I hear that certificates are so given to some as that it is said, “Let such a one be received to communion along with his friends,” which was never in any case done by the martyrs so that a vague and blind petition should by and by heap reproach upon us. For it opens a wide door to say, “Such a one with his friends;” and twenty or thirty or more, may be presented to us, who may be asserted to be neighbours and connections, and freedmen and servants, of the man who receives the certificate. And for this reason I beg you that you will designate by name in the certificate those whom you yourselves see, whom you have known, whose penitence you see to be very near to full satisfaction, and so direct to us letters in conformity with faith and discipline. I bid you, very brave and beloved brethren, ever heartily in the Lord farewell; and have me in remembrance. Fare ye well.",
+ "text_after": "Epistle XI. To the People. Argument.—The Substance of This Letter is Also Suggested in Epistle XIV, “Among the People Also,” He Says, “I Have Done What I Could to Quiet Their Minds, and Have Instructed Them to Be Retained in Ecclesiastical Discipline.” 1. Cyprian to his brethren among the people who stand fast, greeting. That you bewail and grieve over the downfall of our brethren I know from myself, beloved brethren, who also bewail with you and grieve for each one, and suffer and feel what the blessed apostle said: “Who is weak,” said he, “and I am not weak? who is offended, and I burn not?” And again he has laid it down in his epistle, saying, “Whether one member suffer, all the members suffer with it; or one member rejoice, all the members rejoice with it.” I sympathize with you in your suffering and grief, therefore, for our",
+ "proposal": {
+  "speaker": "Celerinus",
+  "setting": {
+   "said_by": "Celerinus",
+   "to_whom": "the martyrs and confessors",
+   "occasion": "a letter about certificates of peace for the lapsed",
+   "answers": "the practice of martyrs' certificates asking that a person be received along with his friends"
+  },
+  "claim": "The passage shows that Cyprian objects to a certificate naming one person and his friends, a vague request no martyr meant."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

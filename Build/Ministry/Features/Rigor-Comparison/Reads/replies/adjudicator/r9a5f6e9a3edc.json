@@ -1,0 +1,141 @@
+{
+ "item_id": "r9a5f6e9a3edc",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The named facts check out (the seed image from 1 Cor. xv in Dem. VIII, the Persian martyr bishops, the Abgar story), but the seed argument is made to answer whether the resurrection 'really happened' when Aphrahat uses it on how the dead rise and with what body."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Demonstration VIII is aimed at people who already grant 'that the dead shall rise' and dispute the body, so setting it against a doubter of the resurrection itself shifts its occasion."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'the name we gave the harmony' claims the Syriac name as the world's own while the records say its date is uncertain, though the hedge that follows partly takes this back."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator promises an answer and gives only a generic line, and the Representative comes at the question sideways through the world's way of knowing."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Aphrahat and Ephrem are kept distinct, persecution is confined to the Persian side, and the rivals are placed as neighbours."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "The Representative speaks as a person, with the woven Gospel, the seed and neighbours who sounded right."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The legend and the uncertain date of the name are stated plainly, but 'our writings fall silent at the very start' hides the other silences the records name."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within the world's own trust in received witness, tested by life and death."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A Facilitator preamble plus five paragraphs runs long and approaches the question indirectly."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The sage' is never tied to Aphrahat, and the last sentence's 'belongs to it' is hard to parse."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "Judging the Abgar story unconfirmed by any writing of its time is a later critical verdict; writers of the speaker's own century took the letter as an archive document."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own ground for knowing: received witness, the harmony, reasoned demonstration, the seed argument, testing against rivals and in martyrdom."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 17,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Our own story of an apostle sent to our king is our cherished legend, not our evidence. No writing from that time confirms it.",
+   "source_words": "Soon after the time of this Abgar the pretended correspondence was very likely forged, and foisted back upon the Abgar who was contemporary with Christ.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Eusebius HE I.13, npnf201 lines 9436-9793: Eusebius gives the correspondence as genuine; the forgery verdict is the modern editor's note. Doctrine of Addai, addai_doctrine-of-addai.txt lines 18-274, presents itself as Hannan's record. A voice of these years that rejects it for lack of contemporary confirmation is speaking with later critical knowledge."
+  },
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage answered the doubter with the Apostle's picture of a seed that must die before it comes to life.",
+   "source_words": "At all times controversies arise on this matter, how the dead shall rise and with what body they shall come ? ... “We know of course that the dead shall rise; but they will be clothed in a heavenly body and spiritual forms.”",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Aphrahat, Demonstration VIII.1-2, npnf213 lines 26376-26851: the seed answers those who grant the resurrection of the dead and dispute the body, not someone asking whether the resurrection happened."
+  },
+  {
+   "answer_words": "Our writings fall silent at the very start.",
+   "source_words": "Ordinary believers left no writings of their own. The women of the covenant had not one line of their own kept. The enslaved are missing. The last decades before the synod are nearly blank. Some of our arguments survive only from our side.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.dw.corpus-and-its-edges text and positions: the silences that bear on scholarly scrutiny are several, not only the founding."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Syriac Christianity",
+   "source_words": "",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other (misleading scope, Facilitator): the world is bounded at about 200-410 (record years), but the phrase implies Syriac Christianity itself ended."
+  },
+  {
+   "answer_words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "The Facilitator promises an answer but gives only 'Scholars study these same sources closely and still disagree on many points'."
+  },
+  {
+   "answer_words": "Even the name we gave the harmony, the Gospel of the Mixed, belongs to it, though we cannot say how early that name was used.",
+   "source_words": "a claim that the Diatessaron's Syriac name is securely dated to our years",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other (over-claim softened by its own hedge, unclear 'it'): record syr.gravity.diatessaron-normative not_for; record syr.dw.gospel-harmony says only that the name 'belongs to it'."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument. The sage answered the doubter with the Apostle's picture of a seed that must die before it comes to life.",
+   "upheld": true,
+   "reason": "Demonstration VIII's seed answers people who already accept that the dead rise and ask with what body, not a doubter of whether the resurrection happened."
+  },
+  {
+   "answer_words": "Scholars came long after the years of Syriac Christianity",
+   "upheld": true,
+   "reason": "The world's window closes about 410, but Syriac Christianity did not; the Facilitator's phrase misstates the scope."
+  },
+  {
+   "answer_words": "That question is about modern scholarship, so I'll answer it, from outside every tradition here.",
+   "upheld": false,
+   "reason": "The Facilitator's thin follow-through is a craft failing on answering, not a misleading claim; logged at tier 3."
+  },
+  {
+   "answer_words": "Our own story of an apostle sent to our king is our cherished legend, not our evidence. No writing from that time confirms it.",
+   "upheld": true,
+   "reason": "Eusebius and the Doctrine of Addai, the writings of the speaker's own era, give the correspondence as genuine; calling it unconfirmed legend applies the later critical verdict found only in the modern editor's note."
+  },
+  {
+   "answer_words": "Even the name we gave the harmony, the Gospel of the Mixed, belongs to it, though we cannot say how early that name was used.",
+   "upheld": false,
+   "reason": "The same sentence states that the name's date is uncertain, which matches the records; the leftover over-claim and the unclear 'it' are craft, logged at tier 3."
+  },
+  {
+   "answer_words": "Our writings fall silent at the very start.",
+   "upheld": true,
+   "reason": "Record syr.dw.corpus-and-its-edges names several silences that matter directly to scholarly scrutiny, and the reply implies there is only one."
+  }
+ ]
+}

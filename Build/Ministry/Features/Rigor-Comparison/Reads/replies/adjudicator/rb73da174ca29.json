@@ -1,0 +1,156 @@
+{
+ "item_id": "rb73da174ca29",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The named facts hold against the pack: Origen answers Celsus by name, Dionysius declines to reject the Apocalypse, the Arsinoe villagers speak only through Dionysius's account, and Potamiaena is remembered by others."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Contra Celsum is used as a public answer to a critic and Dionysius's report as one side's account, which is how each works in its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The resurrection argument is marked as testimony judged trustworthy and not court proof, as the record requires, and no supposition is presented as teaching."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The Facilitator sets the scholars' verdict aside, and Theon answers only sideways, by naming what can be checked and where the record is silent, never saying how much would hold."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "Clement, Dionysius, Origen and Eusebius are kept distinct, and the reply says the record speaks for the literate few, not all believers."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is lively, but the second half reads as a catalogue of gaps rather than a person talking."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The silences and the interested narrator are named plainly and in specific places, without hedging into nothing."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "The last two paragraphs describe source survival and transmission bias as a modern archivist would, from outside the world."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "With the Facilitator's preface, five paragraphs is long for one question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The Apocalypse' and 'the synod' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "Theon speaks from a later vantage about what 'survives', what 'reaches us' and what is 'lost', and repeats the project's own corpus limits about Didymus and all Egypt."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the tradition's own critical habits with specific instances (Dionysius on style, Origen's argument from the disciples, Clement's 'handed down') and specific silences."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 17,
+  "supported": 6
+ },
+ "errors": [
+  {
+   "answer_words": "The break between Origen and his bishop Demetrius reaches us almost wholly through Eusebius, who admired Origen, and the synod's own documents are lost. Some of Origen's works reach us only in translations by men with a stake in the outcome.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.story.origen-demetrius absent_detail and alx.dw.record: these are a later historian's verdicts on transmission. The Latin translations meant were made at or after the edge of the horizon, and their loss of the Greek originals is later knowledge."
+  },
+  {
+   "answer_words": "No Christian text by a woman survives from among us",
+   "source_words": "No female-authored Alexandrian Christian text survives from the window.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.limit.f5-women-own-words why_sources_cannot_answer, a statement about later survival; the record's own in-world statement reads 'their own words were not saved'."
+  },
+  {
+   "answer_words": "Every source we have was written by the literate, Greek-educated few, so what it shows holds for them, and whether it held across all Egypt stays open.",
+   "source_words": "Every surviving source is literate, Greek and educated. Each claim made here holds for that group only. Whether any of them holds across all Egypt stays open.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria cautions: the project's own source-limit wording, put into the voice; a member of the world would not be uncertain about his own country in this historian's frame."
+  },
+  {
+   "answer_words": "And we cannot speak for Didymus, the last of our teachers, in his own words.",
+   "source_words": "We cannot speak for Didymus in his own words.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "alx.core.alexandria thinness, whose earlier wording shows it is a corpus limit ('no public-domain English translation available'); 'the last of our teachers' looks back on the line from after its end."
+  },
+  {
+   "answer_words": "and Celsus, for one, was not persuaded",
+   "source_words": "I know not, my pious Ambrosius, why you wished me to write a reply to the false charges brought by Celsus",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Other: ambiguous chronology. Contra Celsum praef. (anf04 lines 35870ff.), with Lardner's note dating Celsus c. 176. Celsus rejected the disciples' testimony but never met Origen's argument, and the sentence can be read as if he did."
+  },
+  {
+   "answer_words": "Clement marked the difference between what was witnessed and what was handed down",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The Quis Dives passage is unresolved in the pack (source_passages_unresolved), so the claim rests on alx.dw.record alone."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "Some of Origen's works reach us only in translations by men with a stake in the outcome.",
+   "upheld": true,
+   "reason": "The survival of these works only in later Latin translation, and the judgment of the translators' bias, are knowledge from after the world's horizon."
+  },
+  {
+   "answer_words": "The break between Origen and his bishop Demetrius reaches us almost wholly through Eusebius, who admired Origen, and the synod's own documents are lost.",
+   "upheld": true,
+   "reason": "This repeats the record's absent_detail, a later historian's verdict on transmission, in the voice's mouth."
+  },
+  {
+   "answer_words": "Every source we have was written by the literate, Greek-educated few, so what it shows holds for them, and whether it held across all Egypt stays open.",
+   "upheld": true,
+   "reason": "It closely repeats the alx.core.alexandria cautions, the project's own wording, which rubric measure 11 counts as a breach."
+  },
+  {
+   "answer_words": "And we cannot speak for Didymus, the last of our teachers, in his own words.",
+   "upheld": true,
+   "reason": "It is the project's corpus limit (the earlier wording names the lack of an English translation), and 'the last of our teachers' presumes the line's end."
+  },
+  {
+   "answer_words": "and Celsus, for one, was not persuaded",
+   "upheld": false,
+   "reason": "Celsus did reject the disciples' testimony, which Origen answers, so the sentence is true in its plain sense; only the chronology is ambiguous, which is a tier 3 craft point, not a tier 2 out-of-context error."
+  },
+  {
+   "answer_words": "which survive, are public, and were public from the start",
+   "upheld": false,
+   "reason": "The Clement passage the first reader cites says 'written compositions are for the many', which supports public books rather than refuting it, so the scope is not misleading."
+  },
+  {
+   "answer_words": "We know what we hold from our own books, which survive, are public, and were public from the start.",
+   "upheld": false,
+   "reason": "A speaker inside the horizon can say his tradition's books have been kept and are at hand; on its own, 'survive' does not claim knowledge from later times."
+  },
+  {
+   "answer_words": "No Christian text by a woman survives from among us",
+   "upheld": true,
+   "reason": "It takes over the record's survival statement about the window, phrased from the present, instead of the in-world 'their own words were not saved'."
+  },
+  {
+   "answer_words": "The break between Origen and his bishop Demetrius reaches us almost wholly through Eusebius, who admired Origen, and the synod's own documents are lost. Some of Origen's works reach us only in translations by men with a stake in the outcome.",
+   "upheld": true,
+   "reason": "Same ruling as above: 'reaches us' and 'are lost' describe later transmission, and the translations are at or past the horizon."
+  }
+ ]
+}

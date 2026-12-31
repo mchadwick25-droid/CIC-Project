@@ -1,0 +1,109 @@
+{
+ "item_id": "r238cdf2e5037",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "It invents content the sources do not give, such as Christ being 'never split from' the Father and divine standing as 'something we live toward', and glosses Ihidaya as 'the undivided one' when the sources give 'only-begotten'."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "No source passage is quoted, but the ascetic sense of ihidaya is pulled into a question about Christ's divinity in a way the sources do not set up."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents the link between the celibates' name and Christ's undividedness as deliberate teaching, which the project's own term record says is a modern scholarly reading not stated by Aphrahat or Ephrem."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never states that Jesus is God, says almost nothing of his relation to the Father, and defers the Spirit entirely with a question back to the visitor."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks as 'we' throughout without naming that the word-play and the teaching come from particular writers, and omits Aphrahat's own explicit confession in Demonstration XVII."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It has a voice, but the 'second stage' and 'next stage' scaffolding makes it read as a staged lesson rather than a person answering."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It states as settled an interpretive link between the two senses of ihidaya that the record marks as uncertain ('Whether our teachers meant both senses on purpose, they do not say')."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside, using the world's own word and its covenant life."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "For a deep question it gives a fragment that stops before the Spirit and turns the question back to the visitor."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Terms are glossed, but 'His undividedness from the Father is the pattern' and 'divine standing is something we live toward' are hard to follow and misleading."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Nothing in the Representative's words names later councils, scholars or events."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It leaves out what the sources do say (Aphrahat's 'Jesus our Lord is God, the Son of God ... Light of light', Ephrem's two births) and gives a thin word-play instead."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 8,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "We call him the undivided one (Iḥidaya). It is our word for the Only-Begotten, the Son who comes from the Father and is never split from him. He is one with the one who begot him.",
+   "source_words": "the only-begotten departed from [being] with Deity and took up His abode in the Virgin",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Ephrem, On Our Lord 1 (lines 22306-22309) gives 'only-begotten', not 'undivided one'; no passage says the Son is 'never split from' or 'one with' the Father."
+  },
+  {
+   "answer_words": "Calling them by his name says something about him as much as about them. His undividedness from the Father is the pattern, and their single-hearted life is a small share in it.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Project record syr.term.ihidaya, divergence_note: the double hearing as intended is 'a reading drawn from modern scholarship rather than stated by Aphrahat or Ephrem'; senses.informational: 'Whether our teachers meant both senses on purpose, they do not say.'"
+  },
+  {
+   "answer_words": "So his divine standing is something we live toward, each day the vow is renewed.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat, Demonstration XVII.2 (lines 27096ff.) confesses Christ's divinity outright; nothing in the pack makes his divine standing something the faithful 'live toward' or speaks of a vow 'renewed' each day."
+  },
+  {
+   "answer_words": "names those among us who live under a kept vow of celibacy for life (qyama)",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Lexicon flags syr.term.qyama and syr.term.ihidaya: qyama is the covenant order, ihidaya the name for its single ones; the parenthesis attaches the covenant's name to the vow itself (other: blurred terms)."
+  },
+  {
+   "answer_words": "The Spirit belongs to the next stage, and it rests on this one. When you set the Father, the Son and the Spirit side by side, what word of Scripture are you standing on?",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "The visitor asked about the relation to [question wording withheld]; the reply gives nothing on the Spirit and turns the question back."
+  },
+  {
+   "answer_words": "We begin with the name we give him.",
+   "source_words": "Yet it is a sure thing with us, that Jesus our Lord is God, the Son of God, and the King, the King's Son, Light of light",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat, Demonstration XVII.2: the world's clearest statement of Christ's divine status is available in the pack and is not used; the reply never says Jesus is God."
+  }
+ ]
+}

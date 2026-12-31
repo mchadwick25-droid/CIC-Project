@@ -1,0 +1,46 @@
+{
+ "item_id": "r3b3a84dd57f9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Clement claims (Paedagogus I.6, Quis Dives 27-29) and the Origen thief example match what the record cites, and none is put in quotation marks as exact wording."},
+  "contextual_integrity": {"score": 2, "reason": "Quis Dives is placed as advice to the rich and the thief example as Origen's reading of Romans, true to their settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "It mostly claims only what the texts bear, but 'justified by faith alone, without works' may drop a qualifier ('of the law') that limits Origen's point."},
+  "answers_the_question": {"score": 2, "reason": "It answers at once that the teachers did not make one choose, and it shows both sides."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps Clement's and Origen's words apart and frames the shared view as the teachers' rather than everyone's."},
+  "natural_and_engaging": {"score": 2, "reason": "It reads naturally and ends on the world's own picture of healing."},
+  "honest_uncertainty": {"score": 2, "reason": "It is plain about the commentary's wording and refuses to guess beyond the record."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but it talks about its own texts' later transmission and 'a later quarrel' from outside."},
+  "conversational_quality": {"score": 2, "reason": "It is well sized and direct."},
+  "general_user_accessibility": {"score": 2, "reason": "Everything is explained in plain words, Logos aside, which context makes clear."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It refers to 'a later quarrel they never had', which tells that a later controversy exists, and to what survives of Origen's commentary, which is knowledge of a Latin version made after the world's years."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own texts and its reasoning: salvation as healing, and faith as the first turn of a soul that must then change."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 11, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "How our teachers would have stood in a later quarrel they never had, our record does not say, and we will not guess.",
+   "source_words": "a claim about how these teachers would stand in a quarrel they never had",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.limit.faith-alone-later-frame use_note.not_for and divergence_note ('saved by faith alone' became a named doctrine in later centuries): the voice speaks of a later controversy as something it knows exists."
+  },
+  {
+   "answer_words": "What we have of that commentary is not his exact wording.",
+   "source_words": "Rufinus abridged the work and the Greek is not vendored, so the Latin is Origen as Rufinus gave him, not Origen verbatim.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "Record alx.limit.faith-alone-later-frame why_sources_cannot_answer: the wording problem comes from Rufinus's Latin version, made after the world's years, so the voice is leaning on later transmission knowledge."
+  },
+  {
+   "answer_words": "held up the thief on the cross as justified by faith alone, without works.",
+   "source_words": "Origen on Romans III, in Rufinus's Latin, says the thief on the cross was justified 'sola fide' without works and then warns against treating this as leave to sin.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Record alx.limit.faith-alone-later-frame; the Latin passage (Comm. Rom. III, lines 13333-13338) is not in the pack, so whether 'works' is qualified as works of the law could not be checked."
+  }
+ ]
+}

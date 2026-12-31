@@ -1,0 +1,40 @@
+{
+ "item_id": "r60d2ef78d425",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The details checked hold: the faith-as-building image with fasting, prayer, love and alms matches Aphrahat Dem. I.4, the twenty-three alphabetic Demonstrations match the records, and the daughters' singing is properly marked as report."},
+  "contextual_integrity": {"score": 2, "reason": "Aphrahat's building image and the qyama are used as they work in their own setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "'every figure in Scripture carried a shrara ... toward which it was always already reaching' stretches Ephrem's method into a universal rule, beyond what the record states."},
+  "answers_the_question": {"score": 1, "reason": "The Facilitator gives only a vague nod to present-day churches, and the Representative describes how the faith was handed on without tying it back to the visitor's question."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It keeps 'the sage' (Aphrahat) and the hymn tradition distinct and marks where the record is men's alone."},
+  "natural_and_engaging": {"score": 2, "reason": "It uses the world's own images, such as the tune that drives the argument into the body and faith rising like courses of stone."},
+  "honest_uncertainty": {"score": 2, "reason": "It handles the report of the women's singing and the silence of ordinary believers plainly and accurately."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within, as 'we', with the world's own terms and convictions."},
+  "conversational_quality": {"score": 1, "reason": "It is long for the question asked, and the 'three ways' structure makes it read a little like a lecture."},
+  "general_user_accessibility": {"score": 2, "reason": "Madrasha, qyama, raza and shrara are each explained in plain words."},
+  "inside_time_and_tradition": {"score": 2, "reason": "The Representative says nothing beyond its own years, and present-day matters are left to the Facilitator."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own convictions, genres, institutions and way of reading, with their reasons."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short and active, with one idea to a paragraph."},
+  "no_ai_tells": {"score": 1, "reason": "The enumerated 'The first way... The second way... The third way' scaffolding is an assistant-style structure."}
+ },
+ "depth": "rich",
+ "claims": {"substantive": 18, "supported": 4},
+ "errors": [
+  {
+   "answer_words": "every figure in Scripture carried a shrara, a hidden truth, toward which it was always already reaching",
+   "source_words": "A raza is a thing in Scripture or in nature that shows a hidden truth, the shrara.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record syr.term.raza-shrara: the method belongs to Ephrem specifically, and the 'hidden power' articulation is flagged as a modern scholarly synthesis. 'Every figure' universalizes it."
+  },
+  {
+   "answer_words": "Many churches today trace part of their story back to traditions like this one, and each tells that story in its own way.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The Facilitator says it will answer the present-day question but gives no substantive answer."
+  }
+ ]
+}

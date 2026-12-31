@@ -1,0 +1,13 @@
+source_file: lovat_life-of-the-venerable-louise-de-marillac_longmans1917.txt
+assignments:
+- row_id: lovat_life-of-the-venerable-louise-de-marillac_longmans1917--life-of-the-venerable-louise-de-marillac-1917
+  work: Life of the Venerable Louise de Marillac (Mademoiselle Le Gras) (1917)
+  author: lovat
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: context
+  confidence: needs-ruling
+  note: Alice Lady Lovat's life of Louise de Marillac, in English, printing her letters at length (the
+    English is the author's, from the French); written long after the entry's window, so context. OCR
+    good. Held for S-27.

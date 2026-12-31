@@ -1,0 +1,60 @@
+---
+id: desert.quote.monks-like-hyenas
+world_id: desert-monasticism
+record_type: quote
+schema_version: 2
+status: ready
+register: emic
+voice: analytic
+canon_cells:
+- F6-I
+- F3-I
+confidence:
+  citation_specificity: A
+  verification_state: verified-direct
+  evidentiary_weight: load-bearing
+  formation_confidence: Documented
+  divergence_note: >-
+    PART III, WHICH IS NOT PACHOMIUS AND MAY NOT BE CITED AS HIS. Schodde calls it "really no
+    collection of rules at all, but only a kind of symbolical homily", knows no copy of it in any
+    other language, and dates it late with Dillmann on the evidence that it dwells on false
+    members. Its evidentiary weight here is load-bearing for one thing only - a coenobitic
+    federation's own account of its own decay - and for nothing about the fourth century.
+sources:
+- source_id: desert.source.pachomian-corpus
+  locus: "Ethiopic recension, Part III (the late homily on the ten associations), pp. 686-687, in Schodde's English (cic/texts/pachomius_rules-ethiopic_schodde1885.txt, lines 224-228)"
+  license: public-domain
+text: >-
+  Those that are like the hyenas which thou hast seen are those monks who abide with their brethren
+  of the association as far as their names are concerned, but their actions are like those of the
+  hyena. They spend the day fasting with the holy brethren, and in the evening, at the time for
+  sleeping, instead of the watch of the night, they go forth in the darkness like a hyena.
+modern_rendering: >-
+  Those who are like the hyenas you have seen are the monks who remain with their brothers in the
+  community in name only. Their actions are like those of the hyena. They spend the day fasting with
+  the holy brothers. But in the evening, at the hour for sleep, instead of keeping the night watch,
+  they go out into the darkness like a hyena.
+speaker_or_author: the late Ethiopic homily on the ten associations, carried under Pachomius' name
+license: verbatim
+modern_lens_note: >-
+  The homily sorts monks into ten kinds by animal - five corrupt (hyenas, dogs, wolves, shakals,
+  goats) and five sound (sheep, doves, turtle-doves, bees, deer) - a form a modern reader is
+  likely to read as moralizing decoration. It is doing something harder than that. The charge
+  against the hyena is a split between the daytime self and the night one. The fast is real and is
+  kept in company, and the failure comes in the dark. When the homily says some monks abide with
+  their brethren only "as far as their names are concerned", a community is saying that for them its own roll means
+  nothing.
+retrieval:
+  tier: 2
+  retrieve_when:
+  - "participant asks whether anyone failed, fell away, or lived a double life inside a monastery"
+  - "participant asks what the communities said about their own decay or hypocrisy"
+  - "participant asks whether these houses ever criticized themselves"
+relations:
+- type: illustrates
+  target: desert.gravity.authority-tension
+- type: associated-with
+  target: desert.force.authority-tension-vulnerability
+- type: associated-with
+  target: desert.quote.no-one-seize-the-hand
+---

@@ -1,0 +1,46 @@
+{
+ "item_id": "r9ffd54b8bd4d",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Trallians 9 rendering follows the source clause by clause without adding the bracketed 'truly' before 'died', and the Didache cup prayer is reported accurately."},
+  "contextual_integrity": {"score": 2, "reason": "Trallians 9 is used as it works in its setting, as a polemic against those who said Christ only seemed to suffer, and the Didache prayer is used as a thanksgiving over the cup."},
+  "interpretive_fidelity": {"score": 2, "reason": "It marks the 'our God' language as worship rather than worked-out doctrine and does not press it further than the letters bear."},
+  "answers_the_question": {"score": 2, "reason": "The first sentence answers directly who Jesus was for the community."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It names Ignatius as the forceful voice and notes quieter voices, but it gives one handbook's cup prayer as what 'we' all said at the thanksgiving, though the form varied from church to church."},
+  "natural_and_engaging": {"score": 1, "reason": "It reads as a person speaking, but most of the answer is a long block quotation instead of the speaker's own words, which the visitor asked for."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that no surviving writer explained how Jesus could be God when the Father is God, without hedging what is documented."},
+  "world_embodiment": {"score": 2, "reason": "It speaks as a member, with the community's own table, prayers and quarrels with neighbors."},
+  "conversational_quality": {"score": 1, "reason": "The long quotation makes the answer a little indirect for a request to describe things 'in your own words'."},
+  "general_user_accessibility": {"score": 2, "reason": "It explains eucharistia as the thanksgiving, and the rest is plain."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing reaches past the world's own years or tradition."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the anti-docetic 'truly' chain, the link to our own resurrection, the thanksgiving through Jesus, and confession of him as God in worship."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 11, "supported": 8},
+ "errors": [
+  {
+   "answer_words": "Over the cup at the thanksgiving, the eucharistia, we thanked the Father for the holy vine of David his servant, made known to us through Jesus.",
+   "source_words": "We thank thee, our Father, for the holy vine of David Thy servant, which Thou madest known to us through Jesus Thy Servant",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Didache 9.2 (anf07 lines 12954-12977) is one handbook's prayer; the eucharistia record's evidential sense says the Didache, Ignatius and Justin each attest a different order, and its not_for rules out 'a uniform ritual with fixed prayers'."
+  },
+  {
+   "answer_words": "Some among our neighbors said he only seemed to suffer",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "The pack's Trallians 9 passage does not itself name the 'only seemed to suffer' teaching. That claim sits in Trallians 10, which the pack does not show, so it is plausible but not shown here."
+  },
+  {
+   "answer_words": "Others among us said the same thing more quietly.",
+   "source_words": "Jesus Christ our Lord gave His blood for us by the will of God; His flesh for our flesh, and His soul for our souls.",
+   "type": "other: unsupported in the reply itself",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "1 Clement 49 (anf01 lines 2091-2112) does support this, but the reply never names or shows who these quieter voices were, so the visitor cannot see what backs it."
+  }
+ ]
+}

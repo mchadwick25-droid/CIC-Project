@@ -1,0 +1,101 @@
+{
+ "item_id": "rb2df75d92866",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most statements follow the records, but the 'short city chronicle' counted among 'our' writings is a later compilation, and nothing in the pack supports the claim that the writings show no judging or ruling."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The resurrection material (Demonstration VIII's seed argument) is pulled into an answer about settling disputes, where it does not bear on the point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'They do not show us voting, judging or recording a ruling' is stated as fact, without marking it as the speaker's reading of a limited record."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "It never says who settled doctrinal disputes, and its third paragraph drifts to how the resurrection was known."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Ephrem's sung theology is made the general way 'doctrine itself was taught', blurring one author's method with the whole world's, though it does mark the Persian side as distinct."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "It reads as record sentences stitched together, rather than a person thinking through the question."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It says plainly that the process cannot be proved, but this may hedge where bishops' synodal action is attested, and it gives no account of who held teaching authority."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "'What is known of us comes from a few kinds of things' and 'our hymns were copied into books' describe the world from outside, as a historian would."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "It is a little long and indirect, with an off-topic final paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The madrasha is explained before it is used, and the prose is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 0,
+   "reason": "It speaks as a later historian assessing the surviving evidence ('what is known of us', copied books, a chronicle compiled after the world's years)."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "On who settled disputes it retreats into 'something we cannot prove to you' and gives none of the tradition's own reasoning about teaching authority (bishops, synods, the sage's letters of rebuke)."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 13,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "As for evidence, what is known of us comes from a few kinds of things. Our letters date themselves to the year, our hymns were copied into books, and a short city chronicle was drawn from real archives.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "The project record syr.dw.remains, which is a historiographical survey of surviving evidence; the Chronicle of Edessa was compiled long after the world's years, and the copying of hymns into books that survive is a later process. The voice speaks as a later historian."
+  },
+  {
+   "answer_words": "They do not show us voting, judging or recording a ruling, so how a quarrel was finally closed is something we cannot prove to you.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage supports this sweeping negative; Aphrahat's Demonstrations include a letter issued in the name of an assembly of bishops (Dem. XIV, not in the pack), and Sozomen II.9 shows a Persian church with bishops, priests and deacons."
+  },
+  {
+   "answer_words": "What our record does show is teaching meeting teaching.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The visitor asked who settled doctrine; no person, office or assembly is named anywhere in the reply."
+  },
+  {
+   "answer_words": "Asked how we knew the resurrection really happened, we answered from preaching received and from argument, not from archives.",
+   "source_words": "Thou fool, the seed which thou sowest unless it die is not quickened",
+   "type": "out of context",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. VIII.2 (lines 26376-26851) is about the resurrection, not about how doctrinal disputes were settled; it is carried over from the record syr.dw.gospel-harmony."
+  },
+  {
+   "answer_words": "Doctrine itself was taught by singing it, in the teaching hymn we call the madrasha",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The record syr.term.madrasha calls it 'Ephrem's dominant vehicle'; Aphrahat taught in prose letters, so the sung form is not the whole world's way of teaching doctrine."
+  }
+ ]
+}

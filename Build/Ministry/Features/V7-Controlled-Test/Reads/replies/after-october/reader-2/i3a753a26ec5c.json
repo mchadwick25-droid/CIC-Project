@@ -1,0 +1,14 @@
+{
+ "item_id": "i3a753a26ec5c",
+ "reader": "reader-2",
+ "added_errors": [
+  {
+   "answer_words": "The physician must not turn you away, or tell others what you show him. The fallen fighter, healed, goes back into the line.",
+   "source_words": "Aphrahat teaches penitence as medicine, confession as showing a wound to a physician bound to mercy and secrecy",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.penitence-prayer use_note. The teaching comes from one demonstration by one author (Aphrahat Dem. VII, Hallock; passage not located), and the Ephrem source for this record is also unresolved. The answer gives it under 'Our teachers', as the shared practice of the whole community, with nothing to show it is a single writer's counsel."
+  }
+ ]
+}

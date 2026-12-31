@@ -1,0 +1,97 @@
+{
+ "item_id": "id62f17428a1b",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Abgar and Addai summary matches the Doctrine of Addai and Eusebius I.13, and the harmony matches the lexicon, but 'we had' an archive-derived city chronicle that the remains record lists only as something that survives, and the covenant 'needing correcting' has no cited support."
+  },
+  "contextual_integrity": {
+   "score": 0,
+   "reason": "syr.dw.remains, a record of what survives for later readers to know the community by, is turned into a list of sources that linked the community to Jesus, which changes its point."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Legend and record are kept apart, but 'practice older than proof' and the covenant line are claims the cited sources do not carry."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The opening answers directly and names the harmony and the Law and Prophets, but part of the 'what we had' list is not sources about Jesus at all, and the path is given mainly through the legend."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The Abgar story is presented as the community's own legend, set at Edessa, as the record frames it ('our own cherished story of our founding'), and the Persian side is marked as distinct; the second reader's objection is not upheld, because the record itself gives the legend as this world's own."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Mostly natural, but the fourth paragraph breaks off ('proof. - the practices') and several lines read as clipped notes."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "The founding story is plainly marked as a cherished legend written down late, which matches the record's absent_detail ('None of this is history'), so 'It is not history' does not flatten a live dispute."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "'What the record actually shows' and the flat 'It is not history' speak in a modern historian's register rather than as a fourth-century member telling 'our story, never as history'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "Its length suits the question, but the broken fourth paragraph leaves its central point unclear."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "Plain overall, but 'the covenant' appears without any explanation that it means the community's vowed order, and a reader will take it for a biblical covenant."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "Our hymns were copied by later hands into books that still exist. Our letters date themselves to the year. A short city chronicle was drawn out of real archives.",
+   "source_words": "What is known of us comes from a few things. Our letters date themselves to the year. Our hymns were copied by later hands into books that still exist. A short city chronicle was drawn out of real archives.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.remains text and use_note ('its texts are what survive'). The record lists the community's own productions as they survive for later knowledge. The answer places them under 'What we actually had' as sources that linked the community to Jesus. Later manuscript copies, and a chronicle compiled after this world's close, are not things 'we had'. Both readers agree; upheld at tier 2."
+  },
+  {
+   "answer_words": "The covenant was already established enough to need correcting.",
+   "source_words": "The covenant: our own vowed order.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon entry syr.term.qyama. None of the three cited records (syr.dw.jesus, syr.dw.remains, syr.story.abgar-addai-legend) mentions the covenant or any correction of it. The term is left unexplained in an answer about how sources reached the community, so a general reader will take it for a biblical covenant needing correction, which is misleading. The first reader's tier 2 is upheld over the second reader's tier 3."
+  },
+  {
+   "answer_words": "What the record actually shows is practice older than proof. - the practices are already there.",
+   "source_words": "None: the fault is in the answer's own wording.",
+   "type": "other",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "other: broken sentence. Text has dropped out before '- the practices are already there', so the paragraph's key claim does not read as written."
+  },
+  {
+   "answer_words": "It is not history.",
+   "source_words": "None of this is history: no contemporary corroboration exists, the king's own coinage stayed pagan, and scholarship judges the whole a retrojected apostolic-foundation claim",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.abgar-addai-legend absent_detail and tellable_as ('told as our story, never as history'). The second reader's tier 2 is reduced to tier 3. The verdict is the record's own, so it is not flattened uncertainty. The fault is register: the community pronounces a modern scholarly verdict on its own legend instead of telling it as its story."
+  },
+  {
+   "answer_words": "A century and more stood between us and the events.",
+   "source_words": "\"years\": {\"from\": 337, \"to\": 373}",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "other: understated time span. syr.dw.jesus use_note years; syr.dw.remains years from 201. For Aphrahat and Ephrem the gap is about three centuries. 'A century and more' is literally true but misleads."
+  },
+  {
+   "answer_words": "We did not claim living eyewitnesses.",
+   "source_words": "And Hannan, the keeper of the archives, wrote down everything which he saw that Christ did",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "other: hides the legend's own eyewitness claim. addai_doctrine-of-addai.txt lines 18-274. The community's legend does claim a written eyewitness record (Hannan) and an envoy from the Seventy. The line holds only if 'living' is read strictly."
+  }
+ ]
+}

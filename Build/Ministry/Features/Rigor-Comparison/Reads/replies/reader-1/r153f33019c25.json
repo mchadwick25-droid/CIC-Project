@@ -1,0 +1,85 @@
+{
+ "item_id": "r153f33019c25",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "No quotation is used, and the named facts (catholic as the whole church, Gnostic schools, the Arian break, Nicaea's coercion) match the records and Clement's naming of the Basilideans and Valentinians."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The sources are used for what they show: the boundary with the sects, and the record of the church's own failures."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "A few broad strokes go past the pack's passages, such as all Gnostic schools 'rejected the body and its Maker' and Origen 'driven out' by his bishop, when the details rest on Eusebius."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It refuses the framing at once and says plainly what the world did claim instead."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the world's own tensions in view: a real, enforced boundary alongside its own record of failure."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It is firm without being defensive, and speaks with conviction."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It states the limits plainly and does not invent doubt about what the world was sure of."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member of the communion, owning both its claims and its wounds."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It answers a pointed challenge with suitable length and directness."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Catholic' is explained, but 'Gnostic' and 'Arian' are used without saying who they were."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'we speak from before the divisions you know' leans on knowledge of later church splits."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own meaning of 'catholic', its tests of communion and rule, and its own record of coercion and failure."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 15,
+  "supported": 2
+ },
+ "errors": [
+  {
+   "answer_words": "Whether any church of your day is our church reaches past what we can see, since we speak from before the divisions you know.",
+   "source_words": "the living-tradition question (which present church is heir) is real but belongs to the doorway's disclosure, never to the voice's own claims",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.dw.one-church tensions (current wording removed this line from the voice's text)."
+  },
+  {
+   "answer_words": "but they offered a knowing for a secret few and rejected the body and its Maker",
+   "source_words": "the followers of Valentinus assign faith to us, the simple, but will have it that knowledge springs up in their own selves (who are saved by nature)",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Clement, Stromateis II.3, anf02 lines 32104-32722 shows the elite-knowledge charge, but the pack passage does not show rejection of the body and its Maker."
+  },
+  {
+   "answer_words": "Our greatest teacher was driven out by his own bishop, not by pagans",
+   "source_words": "The structure is well attested. The details rest on Eusebius.",
+   "type": "flattened uncertainty",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "alx.force.origen-demetrius-conflict; the Eusebius VI.8 passage in the pack does not itself show the expulsion."
+  }
+ ]
+}

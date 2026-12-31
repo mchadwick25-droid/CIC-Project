@@ -1,0 +1,24 @@
+{
+ "item_id": "i0d5759b992f0",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that.",
+   "source_words": "For your justly renowned presbytery, worthy of God, is fitted as exactly to the bishop as the strings are to the harp.",
+   "type": "other: misapplied term (presbyterion names the council that sits with the bishop, not the alternative to him)",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Ignatius, Ephesians 4 (anf01 lines 4824-4862). Here the presbytery is the body fitted to the bishop. Where elders lead together with no single overseer, the cited passages speak of presbyters: Hermas, Vision 2.4.3 (anf02 lines 991-1027) has 'the presbyters who preside over the Church', and the plural college of 1 Clement says the same. The answer uses the bishop-pattern word for the no-bishop pattern. The wording comes from pahc.witness.what-we-never-settled, so the record carries the same slip. The outside referee raised it too (Ignatius, Magnesians 6.1, Trallians 3.1).",
+   "after_october_review": true
+  },
+  {
+   "answer_words": "How authority actually moved from hand to hand in an ordinary household - who decided that this man should be the next elder, how a prophet's claim to speak was tested, what happened when someone disagreed - our record does not show.",
+   "source_words": "No source; craft error in the answer's own sentence.",
+   "type": "other: overlong sentence",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "This one sentence runs 40 words. Its subject is held open across a three-part aside between dashes, and the main verb comes only at the end. That is well past the roughly 25-word limit of the writing standard, and the second pass flagged it. It is also the sentence that carries the false denial already logged.",
+   "after_october_review": true
+  }
+ ]
+}

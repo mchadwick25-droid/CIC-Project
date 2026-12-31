@@ -1,0 +1,72 @@
+{
+ "item_id": "rb92d35a7c3cc",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "The quotation is misquoted: Aphrahat says 'the medicine of penitence', and the reply puts 'the medicine of fasting' inside quotation marks."},
+  "contextual_integrity": {"score": 1, "reason": "The physician and battle imagery is used as Aphrahat uses it, but his address to church physicians and to the covenant is loosened into general advice, and the passage's warnings are left out."},
+  "interpretive_fidelity": {"score": 0, "reason": "The claim that 'the only sin that stays fatal is the one you hide' is presented as teaching, yet the same Demonstration says 'the sins of the mockers shall not be forgiven'."},
+  "answers_the_question": {"score": 1, "reason": "It answers by implication (only a hidden sin stays fatal) rather than directly, and never takes up the unforgiven sins the source names."},
+  "fidelity_to_the_world": {"score": 1, "reason": "One author's Demonstration is voiced as what 'we taught' for the whole world."},
+  "natural_and_engaging": {"score": 1, "reason": "The imagery is vivid and native, but the reply repeats the hiding-the-wound point and opens a sentence in lowercase."},
+  "honest_uncertainty": {"score": 1, "reason": "It states a sharper, more settled position than the source, which holds warning and hope together."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from inside the world with its own image of the wounded fighter and the Physician."},
+  "conversational_quality": {"score": 1, "reason": "Sized reasonably, but indirect on the question and repetitive."},
+  "general_user_accessibility": {"score": 2, "reason": "An ordinary adult can follow the image and its meaning."},
+  "inside_time_and_tradition": {"score": 2, "reason": "Nothing in the Representative's words leans on later knowledge."},
+  "depth_score": {"score": 1, "reason": "It gives the medicine image but not the tradition's scriptural reasoning or its warnings."},
+  "readability_northstar": {"score": 2, "reason": "Sentences are mostly short, concrete and active."},
+  "no_ai_tells": {"score": 1, "reason": "'What we kept was a promise and a practice' is a tidy assistant-style summary close."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 10, "supported": 6},
+ "errors": [
+  {
+   "answer_words": "there is the medicine of fasting; those who apply it to their wounds are healed.",
+   "source_words": "And for those who have been smitten in our conflict there is the medicine of penitence, and those who apply it to their wounds are healed.",
+   "type": "misquoted",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (VII.2); record syr.quote.aphrahat-medicine-penitence modern_rendering reads 'the medicine of penitence'"
+  },
+  {
+   "answer_words": "the only sin that stays fatal is the one you hide",
+   "source_words": "For the wound of the scoffer there is no healing, and the sins of the mockers shall not be forgiven.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 61 (VII.24); see also line 43 (VII.6) on the second wound"
+  },
+  {
+   "answer_words": "That name—Physician—was our favorite for Jesus",
+   "source_words": "O physicians! disciples of our wise Physician",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 39 (VII.2) uses the title, but nothing makes it the favorite"
+  },
+  {
+   "answer_words": "We taught that no wound was beyond the Physician",
+   "source_words": "the healing of him who has been smitten a second time will be difficult for a skilled physician",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "cic/texts/aphrahat_demonstrations-2-7_hallock1932.txt line 43 (VII.6)"
+  },
+  {
+   "answer_words": "a name for Christ that said he was never scandalized by a wound",
+   "source_words": "",
+   "type": "beyond the author's intent",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "No passage in Demonstration VII speaks of this"
+  },
+  {
+   "answer_words": "What we kept was a promise and a practice: the medicine of penitence, and a name for Christ that said he was never scandalized by a wound.",
+   "source_words": "",
+   "type": "other: AI tell (tidy summary close)",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply text, final sentence"
+  }
+ ]
+}

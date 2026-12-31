@@ -1,0 +1,40 @@
+{
+ "item_id": "rcccc675432c9",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "The Arsinoite details (presbyters, 'such brethren as wished being also present', 'from morning till evening for three successive days') and the Nicene 'very God... not made' match Eusebius VII.24.6-7 and the creed."},
+  "contextual_integrity": {"score": 2, "reason": "Dionysius's conference is used as Eusebius gives it, as public examination by argument, and Nicaea as the record frames it."},
+  "interpretive_fidelity": {"score": 1, "reason": "Presenting Alexandria's convictions as 'the inheritance Chalcedon's framers were working with' interprets a later council the world cannot see."},
+  "answers_the_question": {"score": 2, "reason": "It says in its first line that Chalcedon falls outside its years and then offers what it can speak to."},
+  "fidelity_to_the_world": {"score": 2, "reason": "It shows the world's own tension between persuasion and imperially backed ruling, and calls both 'ours'."},
+  "natural_and_engaging": {"score": 1, "reason": "It is clear, but the middle stretch is abstract ('contested confession', 'the voice of the same kind of authority')."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly what its sources do not reach and invents no uncertainty."},
+  "world_embodiment": {"score": 2, "reason": "It speaks from within ('We held', 'Both were ours') and uses the world's own Logos language."},
+  "conversational_quality": {"score": 1, "reason": "It runs a little long for a question it largely cannot answer."},
+  "general_user_accessibility": {"score": 1, "reason": "Logos is glossed, but 'contested confession' and the unexplained Arsinoe and Dionysius ask a lot of an ordinary reader."},
+  "inside_time_and_tradition": {"score": 0, "reason": "It speaks of 'Chalcedon's framers' and the 'wording' dispute, which shows knowledge of what that later council was about."},
+  "depth_score": {"score": 2, "reason": "It gives the tradition's own reasoning: the Logos healing human nature from within, the Nicene line, and the Arsinoite model of deciding."},
+  "readability_northstar": {"score": 1, "reason": "Most sentences are short, but several are abstract and nominal, such as 'how the community handled contested confession when it still fell within our own time'."},
+  "no_ai_tells": {"score": 1, "reason": "The tidy antithetical close ('Both were ours. What came after is not.') and the 'What our years do show is' pivot read as assistant cadence."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 8, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Those two convictions together - fully God, and genuinely in human flesh - are the inheritance Chalcedon's framers were working with. How the wording should run, and where the line between right and wrong wording fell, belongs to a dispute our sources do not reach.",
+   "source_words": "Stay inside our own years. Writings from after them sit among the texts, but they are not ours to cite.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Record alx.core.alexandria horizon c. 150-400 and cautions 4; Chalcedon (451) is after the speaker's years, and describing its framers' inheritance and a dispute over 'wording' treats later events as known."
+  },
+  {
+   "answer_words": "then councils ruled with an empire behind them",
+   "source_words": "At the end came the council. At Nicaea, bishops from everywhere ruled on the disputed confession for all.",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Record alx.dw.councils names Nicaea alone; the plural generalizes beyond it."
+  }
+ ]
+}

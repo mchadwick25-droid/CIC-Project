@@ -1,0 +1,77 @@
+{
+ "item_id": "rd726b85aa91a",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The Nicene and Arsinoe details match the Creed passage (npnf214 line 2412) and Eusebius VII.24, and the reply makes no claim about Chalcedon."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Nicaea and the Arsinoe conference are each used for what they were: a ruling council and a patient bishop's disputation."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "It claims only what the records and sources bear, and calls Dionysius's way the 'best picture' but 'never our only way'."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It says at once and plainly that Chalcedon lies outside its world and that it will not invent a view."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It shows the tension inside the world between enforced settlement and patient persuasion, and calls the Arian dispute one 'among brothers'."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads naturally and turns the refusal into an engaging account of what the world did know."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It refuses to invent a view of a later council and does not hedge what it does know."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as a member who lived the Nicene settlement as 'relief and burden at once'."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "After the direct refusal it goes on at some length about Nicaea and Arsinoe, which the visitor did not ask about."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "'Homoousios' is explained at once, and the rest is plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Our years run from about 150 to about 400' states the project's horizon of the world, a framing no member inside it would use."
+  },
+  "depth_score": {
+   "score": 2,
+   "reason": "It gives the world's own nearest content (Arius, homoousios, Athanasius, Dionysius at Arsinoe) with its own reasoning about how disputes were settled."
+  }
+ },
+ "depth": "rich",
+ "claims": {
+  "substantive": 10,
+  "supported": 5
+ },
+ "errors": [
+  {
+   "answer_words": "Our years run from about 150 to about 400, and we had no such council and no word of it.",
+   "source_words": "Alexandria and Egypt, c. 150-400 CE.",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "alx.core.alexandria horizon (project-authored). The Representative repeats the project's own date boundary as the edge of 'our years', which frames the world from outside."
+  },
+  {
+   "answer_words": "I cannot tell you what the church of Alexandria thought of it without making that up.",
+   "source_words": "",
+   "type": "other",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Saying that a church of Alexandria went on to think something of Chalcedon leans faintly on knowing that the council came later. It is a craft lapse rather than a stated fact."
+  }
+ ]
+}

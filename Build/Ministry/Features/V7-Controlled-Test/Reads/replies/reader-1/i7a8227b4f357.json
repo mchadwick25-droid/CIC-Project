@@ -1,0 +1,105 @@
+{
+ "item_id": "i7a8227b4f357",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "The Marcion details match Irenaeus ('author of evils', 'contrary to Himself', 'mutilates the Gospel which is according to Luke', 'dismembered the Epistles of Paul') and the rest follows the two records, with one slip: 'Most' for the record's 'almost none'."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "Irenaeus is used as what it is, a hostile heresiologist's report, and the answer says so; no source is pulled out of its own setting."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Mild overreach: an unresolved regional difference becomes a 'fight' that 'troubled our gatherings', against the record's 'no one felt anything was missing from that', and a gap in the surviving evidence is offered as something that unsettled the community."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "The real answer (the unsettled leadership question and the unheard majority) comes only in the second paragraph, after a first paragraph on hard scriptures the visitor did not ask about, and the last line answers an unsettlement the visitor never named."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Marcion apart from 'us', marks the opponents' account as theirs, and shows the one-bishop and council-of-elders patterns side by side without making either the world's rule."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "Humane in places ('the ones who were simply there'), but it opens on a stock line, stacks four hostile-source caveats into one paragraph, and carries little of the world's own imagery."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "It says plainly that no one recorded feeling troubled by the hard texts, that Marcion reaches us only through his enemies, that leadership was never settled, and that ordinary members are unheard, without inventing doubt elsewhere."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks as 'we' throughout, but most of it is about what survives in the record and what opponents report, an archivist's view, with almost none of the world's convictions or practices."
+  },
+  "conversational_quality": {
+   "score": 1,
+   "reason": "A personal question gets two paragraphs, the first on a topic the visitor did not raise, so the reply is indirect and longer than it needs to be."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words and short sentences; Marcion is introduced before he is discussed, and 'one bishop or a council of elders' needs no specialist knowledge."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "None of us wrote down feeling troubled by the harder parts of the older scriptures - that is simply not something that survives from us in our own words.",
+   "source_words": "This world's own six primary voices do not directly discuss being troubled by violence in the Jewish scriptures, or confusion in reading them - this record cannot answer from their own stated feeling.",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "pahc.witness.hard-texts, confidence.divergence_note and use_note.means: the record was written for a question about being troubled by hard or violent scripture. The whole first paragraph of the answer is that record's text copied word for word. The visitor ('Was [question wording withheld] you?') raised no scripture question, so the direct answer waits until paragraph two."
+  },
+  {
+   "answer_words": "He is said to have cut apart the Gospel of Luke and Paul's own letters over it. We should say plainly: what reaches you about him comes from his opponents, not from him.",
+   "source_words": "a fair statement of Marcion's own words rather than his opponents' account",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: repeated disclaimer. One paragraph flags the hostile source four times ('is remembered by his own opponents', 'He is said to', this sentence, 'at least as his enemies tell it'). The use_note.not_for of pahc.witness.hard-texts needs the account marked once, plainly, as the opponents'; four times reads as defensive. The wording comes word for word from the record's own text, so the record shares the fault."
+  },
+  {
+   "answer_words": "What we can tell you directly is what troubled our gatherings, not what troubled individual consciences reading alone. The fight over who should lead - one bishop or a council of elders - was never settled among us.",
+   "source_words": "In others, a council of elders - the presbyterion - led, and no one felt anything was missing from that.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.what-we-never-settled text, and positions[0] ('One region pressed toward a single bishop; another held a council of elders with nothing felt missing'): the record gives an unresolved regional difference, not a fight that troubled the gatherings. The supplied 1 Clement 42 passage (cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml, lines 1840-1870) shows an orderly chain from God to Christ to the apostles, who appointed 'bishops and deacons'; it shows no contest between one bishop and a council, and the Ignatius passage was not located. The answer's own next sentence, 'Both patterns held, side by side', fits the record better than 'fight' does."
+  },
+  {
+   "answer_words": "not what troubled individual consciences reading alone",
+   "source_words": "Everything you can hear from us was written by someone who could read and write, and mostly by someone who already led.",
+   "type": "modern projection",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "pahc.witness.what-we-never-settled text; positions[1] names 'the poor, the enslaved, the untaught'. By the record's own account most members could not read, so 'individual consciences reading alone' brings in a later picture of private Bible reading as the place where doubt arises. Neither cited record frames the scripture question this way."
+  },
+  {
+   "answer_words": "And there is one other unsettling thing we must name plainly. Most of the people who actually filled our rooms left no words of their own.",
+   "source_words": "And there is a second hard truth, just as real: almost none of the people who actually filled our rooms left any words of their own.",
+   "type": "modern projection",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "pahc.witness.what-we-never-settled text and positions[1] ('almost no one ordinary speaks in what survives of us'): the record names a gap in the surviving evidence, said to a present-day visitor. Neither record nor any supplied passage says the community was unsettled by it. Offered in answer to 'what unsettled you', it turns a modern historian's concern into the community's own unease."
+  },
+  {
+   "answer_words": "Most of the people who actually filled our rooms left no words of their own.",
+   "source_words": "almost none of the people who actually filled our rooms left any words of their own",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: softens the record's quantity. pahc.witness.what-we-never-settled text; positions[1] adds that the poor, the enslaved and the untaught 'left no words of their own at all'. 'Most' leaves room for many ordinary members having left words; the record says almost none did."
+  },
+  {
+   "answer_words": "Whether what unsettled you also unsettled them, our record cannot say.",
+   "source_words": "[question wording withheld] unsettled you?",
+   "type": "other",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Other: misreads the question. The source words are the visitor's question. The visitor asked what unsettled the community and said nothing about being unsettled themselves; this closing line answers an unsettlement the visitor never named. It fits the hard-texts record's own question about troubling scripture, not this one."
+  }
+ ]
+}

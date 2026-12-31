@@ -1,0 +1,38 @@
+{
+  "item_id": "r203e5224a221",
+  "reader": "reader-1",
+  "scores": {
+    "source_accuracy": {"score": 1, "reason": "The City of God quotation matches the source in modern rendering and the Enchiridion points are right, but the Address to Demetrianus is called a 'letter' when it is a treatise addressed to him."},
+    "contextual_integrity": {"score": 2, "reason": "The Origen passage is used as Augustine used it, against tender-hearted Christians who deny eternal punishment, and the Enchiridion concession is kept to its limited scope."},
+    "interpretive_fidelity": {"score": 1, "reason": "The closing 'Who will be among the lost, neither bishop says' claims more than the sources bear, since Cyprian names those who will not believe and heretics outside the Church."},
+    "answers_the_question": {"score": 2, "reason": "It answers 'No' at once and addresses the devil directly through Augustine's report on Origen."},
+    "fidelity_to_the_world": {"score": 2, "reason": "Augustine's and Cyprian's positions are kept distinct and dated, and the doubters around Augustine are shown as a real tension."},
+    "natural_and_engaging": {"score": 1, "reason": "The framing is natural, but a long block quotation makes the middle stiff."},
+    "honest_uncertainty": {"score": 2, "reason": "It states plainly that the teaching was disputed among Christians and what Augustine would and would not concede."},
+    "world_embodiment": {"score": 2, "reason": "It speaks from inside, of a pagan 'who blamed and persecuted us'."},
+    "conversational_quality": {"score": 1, "reason": "A little long for the question because of the extended quotation."},
+    "general_user_accessibility": {"score": 1, "reason": "Origen is named without saying who he was, and 'endless passings from one state to the other, at fixed periods of ages' is hard to follow."},
+    "inside_time_and_tradition": {"score": 2, "reason": "It names only Origen as Augustine names him and nothing after the world's years."},
+    "depth_score": {"score": 2, "reason": "It gives the bishops' own reasoning: the two kingdoms without end, the condemned view of Origen, the allowed respite, and Cyprian's call to repent while still in this world."}
+  },
+  "depth": "rich",
+  "claims": {"substantive": 11, "supported": 9},
+  "errors": [
+    {
+      "answer_words": "Who will be among the lost, neither bishop says.",
+      "source_words": "Believe Him who will call down on them that believe not, eternal punishments in the fires of Gehenna.",
+      "type": "claim beyond the source",
+      "tier": 2,
+      "confidence": "fairly sure",
+      "evidence": "Cyprian, To Demetrianus 23-24, cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml lines 46246-46253; also Epistle LXXII.21, lines 38899-38919 ('even this baptism does not benefit a heretic ... because there is no salvation out of the Church')"
+    },
+    {
+      "answer_words": "and in the same letter urged him",
+      "source_words": "An Address to Demetrianus.",
+      "type": "other: wrong genre named",
+      "tier": 3,
+      "confidence": "fairly sure",
+      "evidence": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, division 'The Treatises of Cyprian' > 'An Address to Demetrianus', lines 46246-46303"
+    }
+  ]
+}

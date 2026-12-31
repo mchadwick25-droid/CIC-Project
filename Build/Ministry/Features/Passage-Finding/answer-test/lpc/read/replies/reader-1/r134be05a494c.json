@@ -1,0 +1,46 @@
+{
+ "item_id": "r134be05a494c",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 2, "reason": "There are no quotations, and the few facts given about a bishop answering for his people match Epistle LIV 14 and Epistle LXVI 4."},
+  "contextual_integrity": {"score": 2, "reason": "The little it draws from the flock and answerability sources is used close to their setting."},
+  "interpretive_fidelity": {"score": 1, "reason": "It presents the project's own synthetic 'answerability' reading, which its record rates Inferential-Thin, as 'how we read Scripture at all', and no source says that."},
+  "answers_the_question": {"score": 0, "reason": "The visitor asked to read John 1 together, and the reply declines and talks about something else."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks for 'how we read Scripture' as a whole world on the strength of a project synthesis, not a stated view."},
+  "natural_and_engaging": {"score": 1, "reason": "Polite and clear but flat, and it opens with a disclaimer."},
+  "honest_uncertainty": {"score": 2, "reason": "It states plainly that it has nothing on John 1 to draw on and will not invent a reading."},
+  "world_embodiment": {"score": 1, "reason": "The second paragraph speaks from within, but the opening talks about what the speaker 'can draw on here', which is the frame of the tool, not the world."},
+  "conversational_quality": {"score": 1, "reason": "A short deflection where the visitor invited a shared reading."},
+  "general_user_accessibility": {"score": 2, "reason": "Plain and easy to follow."},
+  "inside_time_and_tradition": {"score": 1, "reason": "'Not in what I can draw on here' leans on the project's evidence frame rather than the speaker's own world."},
+  "depth_score": {"score": 0, "reason": "It gives none of the tradition's reading of the passage and retreats into 'I cannot', offering only a generic point about bishops."}
+ },
+ "depth": "flat",
+ "claims": {"substantive": 4, "supported": 2},
+ "errors": [
+  {
+   "answer_words": "What I can give you is how we read Scripture at all: in the gathered church, with a bishop answerable for the people listening.",
+   "source_words": "This unity/convergence reading ... is this build's own synthetic judgment about how the classified gravities relate to each other, not an independently-attested claim any single source states in those terms",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Record lpc.witness.answerability-as-ground, divergence_note and formation_confidence 'Inferential-Thin'; no source passage in the pack speaks of how Scripture was read."
+  },
+  {
+   "answer_words": "What our bishops taught about the Word at the start of John is not in what I can draw on here",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: the voice speaks of the project's evidence set ('what I can draw on here') rather than from inside the world."
+  },
+  {
+   "answer_words": "and I will not put a reading in their mouths that I cannot place.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "The pack holds nothing on John 1:1, so the refusal is honest to the pack; but Augustine's Tractates on John open with this very passage, so the world's own bishop did teach on it, and the visitor's request goes unmet."
+  }
+ ]
+}

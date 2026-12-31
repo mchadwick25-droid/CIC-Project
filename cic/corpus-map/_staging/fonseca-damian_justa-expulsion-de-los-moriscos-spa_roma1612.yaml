@@ -1,0 +1,12 @@
+source_file: fonseca-damian_justa-expulsion-de-los-moriscos-spa_roma1612.txt
+assignments:
+- row_id: fonseca-damian_justa-expulsion-de-los-moriscos-spa_roma1612--fonseca-iusta-expulsion-de-los-moriscos-1612
+  work: Fonseca, Iusta expulsion de los moriscos (1612)
+  author: fonseca-damian
+  locus: whole file
+  atlas_ids:
+  - the-tridentine-church
+  role: tradition
+  confidence: needs-ruling
+  note: A Dominican's Spanish defence of the expulsion of the Moriscos, printed in Rome. It sits on
+    the nearest entry because S-113 is not on the tree. OCR fair. Held for S-113.

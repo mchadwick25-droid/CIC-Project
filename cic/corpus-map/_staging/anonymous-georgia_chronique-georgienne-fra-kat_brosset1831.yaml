@@ -1,0 +1,12 @@
+source_file: anonymous-georgia_chronique-georgienne-fra-kat_brosset1831.txt
+assignments:
+- row_id: anonymous-georgia_chronique-georgienne-fra-kat_brosset1831--chronique-georgienne
+  work: 'Chronique géorgienne, traduite par M. Brosset jeune (Paris: Imprimerie royale, 1831), with the Georgian text (Paris, 1829)'
+  author: anonymous-georgia
+  locus: 'The chronicle, 1373-1703, from file line 11392; the years 1518-1650 at about file lines 11667-14500 (Louarsab ''martyr du Christ'' at file line 11855; Kéthéwan at file line 12633). For host lines after 114, subtract 102 for this file''s own.'
+  atlas_ids:
+  - georgian-church-1650-1811
+  role: context
+  confidence: needs-ruling
+  note: 'An anonymous Georgian chronicle of Karthli whose last year is 1703, so written within this entry''s window; a chronicle of kings and wars that names the catholicoi, not a church text, so staged as context, as the Kazan chronicle is on the Russian entry. Brosset''s French of 1831 is readable; the Georgian text bound after it is garbled in the OCR, so the Georgian is quoted only from the page images. Held ahead of S-78.'
+  language: fra

@@ -1,0 +1,1313 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "sentence": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end."
+  },
+  {
+   "record_ids": [
+    "lpc.quote.origen-was-even-more-indulgent"
+   ],
+   "sentence": "On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: “On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "sentence": "He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends."
+  },
+  {
+   "record_ids": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "sentence": "He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late."
+  }
+ ],
+ "citations": [
+  "lpc.quote.origen-was-even-more-indulgent",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.witness.punishment-without-end"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did you believe everyone gets saved in the end?"
+   },
+   {
+    "order": 2,
+    "text": "Even the devil?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did you believe everyone gets saved in the end?"
+    },
+    {
+     "order": 2,
+     "text": "Even the devil?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-09",
+ "net_sentences": [
+  {
+   "draft": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end [[lpc.witness.punishment-without-end]].",
+   "sentence": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end.",
+   "tags": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: [[quote:lpc.quote.origen-was-even-more-indulgent]]",
+   "placed_quote": "lpc.quote.origen-was-even-more-indulgent",
+   "sentence": "On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: “On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.”",
+   "tags": [
+    "lpc.quote.origen-was-even-more-indulgent"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "He knew this was hard to hear.",
+   "sentence": "He knew this was hard to hear.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends [[lpc.witness.punishment-without-end]].",
+   "sentence": "He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends.",
+   "tags": [
+    "lpc.witness.punishment-without-end"
+   ],
+   "verdict": "ok",
+   "why": "tagged claim, shares ground with its own records"
+  },
+  {
+   "draft": "Cyprian, a century and a half earlier, held the same hard line and pressed the other side of it too.",
+   "sentence": "Cyprian, a century and a half earlier, held the same hard line and pressed the other side of it too.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late [[lpc.witness.no-salvation-outside-the-church]].",
+   "ratio": 0.8,
+   "sentence": "He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late.",
+   "tags": [
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "verdict": "ok",
+   "why": "grounded 80% in own tagged records"
+  },
+  {
+   "draft": "Who will be among the lost, neither bishop says.",
+   "sentence": "Who will be among the lost, neither bishop says.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:['bishop']) with no citation tag"
+  }
+ ],
+ "offered": [
+  "lpc.witness.infants-and-the-sin-of-another",
+  "lpc.story.hundred-thousand-sesterces",
+  "lpc.story.the-psalms-on-the-wall",
+  "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+  "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+  "lpc.witness.punishment-without-end",
+  "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+  "lpc.witness.no-salvation-outside-the-church",
+  "lpc.term.schism",
+  "lpc.quote.origen-was-even-more-indulgent",
+  "lpc.quote.an-ever-burning-gehenna",
+  "lpc.force.donatist-schism"
+ ],
+ "raw_text": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end [[lpc.witness.punishment-without-end]]. On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: [[quote:lpc.quote.origen-was-even-more-indulgent]]\n\nHe knew this was hard to hear. Very many around him, he wrote, grieved over the punishment without end, and softened everything that seemed hard [[lpc.witness.punishment-without-end]]. He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends [[lpc.witness.punishment-without-end]].\n\nCyprian, a century and a half earlier, held the same hard line and pressed the other side of it too. He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late [[lpc.witness.no-salvation-outside-the-church]]. Who will be among the lost, neither bishop says.\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.origen-was-even-more-indulgent": [
+    {
+     "detail": "City",
+     "kind": "name",
+     "snippet": "ally Augustine, the author, in his own voice Readers of The City of God City of God, Book XXI, chapter 17, 'Of Those Who Fan",
+     "span": "record lpc.quote.origen-was-even-more-indulgent"
+    },
+    {
+     "detail": "Christians",
+     "kind": "name",
+     "snippet": "l, even the devil, are finally saved A chapter arguing with Christians who deny that anyone is punished eternally Augustine, the a",
+     "span": "record lpc.quote.origen-was-even-more-indulgent"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.origen-was-even-more-indulgent"
+  ],
+  "removed": [
+   {
+    "draft": "Very many around him, he wrote, grieved over the punishment without end, and softened everything that seemed hard [[lpc.witness.punishment-without-end]].",
+    "sentence": "Very many around him, he wrote, grieved over the punishment without end, and softened everything that seemed hard.",
+    "why": "words attributed without a placed quote"
+   }
+  ],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end. On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: “On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.”\n\nHe knew this was hard to hear. He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends.\n\nCyprian, a century and a half earlier, held the same hard line and pressed the other side of it too. He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late. Who will be among the lost, neither bishop says.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.witness.punishment-without-end"
+    ],
+    "sentence": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end.",
+    "sources": [
+     {
+      "label": "Augustine taught that the punishment of the lost has no end",
+      "record_id": "lpc.witness.punishment-without-end",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.quote.origen-was-even-more-indulgent"
+    ],
+    "sentence": "On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: “On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "In respect of this matter, Origen was even more indulgent; for he believed that even the devil himself and his angels, after suffering those more severe and prolonged pains which their sins deserved, should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors, especially for his theory of the ceaseless alternation of happiness and misery, and the interminable transitions from the one state to the other at fixed periods of ages; for in this theory he lost even the credit of being merciful, by allotting to the saints real miseries for the expiation of their sins, and false happiness, which brought them no true and secure joy, that is, no fearless assurance of eternal blessedness.",
+      "label": "City of God, City of God, Book XXI, chapter 17, 'Of Those Who Fancy that No Men Shall Be Punished Eternally' — Augustine, our bishop at Hippo",
+      "means": "Augustine reports that Origen believed even the devil would be freed, and says the Church condemned that view as error.",
+      "original": [],
+      "record_id": "lpc.quote.origen-was-even-more-indulgent",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+         "year": 1886
+        },
+        "locus": "City of God, Book XXI, chapter 17, 'Of Those Who Fancy that No Men Shall Be Punished Eternally'; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 43949-43970",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-city-of-god",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+         "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+        },
+        "vendored": [
+         {
+          "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml",
+          "label": "English",
+          "lines": "43949-43970"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.punishment-without-end"
+    ],
+    "sentence": "He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends.",
+    "sources": [
+     {
+      "label": "Augustine taught that the punishment of the lost has no end",
+      "record_id": "lpc.witness.punishment-without-end",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+        "edition_date": {
+         "formation_confidence": "Inferential-Thin",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+         "year": 1887
+        },
+        "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-the-enchiridion",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Professor J. F. Shaw",
+         "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.no-salvation-outside-the-church"
+    ],
+    "sentence": "He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late.",
+    "sources": [
+     {
+      "label": "Cyprian wrote that there is no salvation outside the Church",
+      "record_id": "lpc.witness.no-salvation-outside-the-church",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-de-unitate",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+       "year": 1887
+      },
+      "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-the-enchiridion",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Professor J. F. Shaw",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+       "year": 1887
+      },
+      "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-the-enchiridion",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Professor J. F. Shaw",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+      "edition_date": {
+       "formation_confidence": "Inferential-Thin",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+       "year": 1887
+      },
+      "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-the-enchiridion",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Professor J. F. Shaw",
+       "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+      },
+      "work": null
+     }
+    ],
+    "text_start": 4
+   },
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [],
+    "text_start": 1215
+   }
+  ],
+  "glosses": [],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.origen-was-even-more-indulgent",
+      "lpc.witness.punishment-without-end"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {},
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "He knew this was hard to hear.",
+       "tags": [
+        "lpc.witness.punishment-without-end"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Cyprian, a century and a half earlier, held the same hard line and pressed the other side of it too.",
+       "tags": [
+        "lpc.witness.no-salvation-outside-the-church"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      },
+      "2": {
+       "ratio": 0.0,
+       "sentence": "Who will be among the lost, neither bishop says.",
+       "tags": [
+        "lpc.witness.no-salvation-outside-the-church"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (figure-name:['bishop']) only 0% grounded in its own tags"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.origen-was-even-more-indulgent": [
+      {
+       "detail": "City",
+       "kind": "name",
+       "snippet": "ally Augustine, the author, in his own voice Readers of The City of God City of God, Book XXI, chapter 17, 'Of Those Who Fan",
+       "span": "record lpc.quote.origen-was-even-more-indulgent"
+      },
+      {
+       "detail": "Christians",
+       "kind": "name",
+       "snippet": "l, even the devil, are finally saved A chapter arguing with Christians who deny that anyone is punished eternally Augustine, the a",
+       "span": "record lpc.quote.origen-was-even-more-indulgent"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.origen-was-even-more-indulgent"
+    ],
+    "removed": [
+     {
+      "draft": "Very many around him, he wrote, grieved over the punishment without end, and softened everything that seemed hard [[lpc.witness.punishment-without-end]].",
+      "sentence": "Very many around him, he wrote, grieved over the punishment without end, and softened everything that seemed hard.",
+      "why": "words attributed without a placed quote"
+     }
+    ],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end [[lpc.witness.punishment-without-end]].",
+     "sentence": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end.",
+     "tags": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: [[quote:lpc.quote.origen-was-even-more-indulgent]]",
+     "placed_quote": "lpc.quote.origen-was-even-more-indulgent",
+     "sentence": "On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: “On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.”",
+     "tags": [
+      "lpc.quote.origen-was-even-more-indulgent"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "He knew this was hard to hear.",
+     "sentence": "He knew this was hard to hear.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends [[lpc.witness.punishment-without-end]].",
+     "sentence": "He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends.",
+     "tags": [
+      "lpc.witness.punishment-without-end"
+     ],
+     "verdict": "ok",
+     "why": "tagged claim, shares ground with its own records"
+    },
+    {
+     "draft": "Cyprian, a century and a half earlier, held the same hard line and pressed the other side of it too.",
+     "sentence": "Cyprian, a century and a half earlier, held the same hard line and pressed the other side of it too.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late [[lpc.witness.no-salvation-outside-the-church]].",
+     "ratio": 0.8,
+     "sentence": "He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late.",
+     "tags": [
+      "lpc.witness.no-salvation-outside-the-church"
+     ],
+     "verdict": "ok",
+     "why": "grounded 80% in own tagged records"
+    },
+    {
+     "draft": "Who will be among the lost, neither bishop says.",
+     "sentence": "Who will be among the lost, neither bishop says.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:['bishop']) with no citation tag"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [],
+  "offered_ids": {
+   "doctrinal_witness": [
+    "lpc.witness.infants-and-the-sin-of-another",
+    "lpc.witness.punishment-without-end",
+    "lpc.witness.no-salvation-outside-the-church"
+   ],
+   "force": [
+    "lpc.force.donatist-schism"
+   ],
+   "quote": [
+    "lpc.quote.but-since-no-one-has-perseverance-to-the-end",
+    "lpc.quote.not-his-own-sins-but-the-sins-of-another",
+    "lpc.quote.the-life-and-the-death-shall-both-be-without-end",
+    "lpc.quote.origen-was-even-more-indulgent",
+    "lpc.quote.an-ever-burning-gehenna"
+   ],
+   "story": [
+    "lpc.story.hundred-thousand-sesterces",
+    "lpc.story.the-psalms-on-the-wall"
+   ],
+   "term": [
+    "lpc.term.schism"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.origen-was-even-more-indulgent": [
+     {
+      "detail": "City",
+      "kind": "name",
+      "snippet": "ally Augustine, the author, in his own voice Readers of The City of God City of God, Book XXI, chapter 17, 'Of Those Who Fan",
+      "span": "record lpc.quote.origen-was-even-more-indulgent"
+     },
+     {
+      "detail": "Christians",
+      "kind": "name",
+      "snippet": "l, even the devil, are finally saved A chapter arguing with Christians who deny that anyone is punished eternally Augustine, the a",
+      "span": "record lpc.quote.origen-was-even-more-indulgent"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.origen-was-even-more-indulgent"
+   ],
+   "removed": [
+    {
+     "draft": "Very many around him, he wrote, grieved over the punishment without end, and softened everything that seemed hard [[lpc.witness.punishment-without-end]].",
+     "sentence": "Very many around him, he wrote, grieved over the punishment without end, and softened everything that seemed hard.",
+     "why": "words attributed without a placed quote"
+    }
+   ],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "No: Augustine taught that after the final judgment the life of the one kingdom and the death of the other both go on without end. On the devil, Augustine answered it in the City of God, arguing with Christians who said no one is punished for ever: “On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.”\n\nHe knew this was hard to hear. He let them suppose, if it comforted them, that the pains are at times eased, but he would not let them say the punishment ends.\n\nCyprian, a century and a half earlier, held the same hard line and pressed the other side of it too. He warned Demetrianus, a pagan who blamed and persecuted us, of a fire without end, and in the same letter urged him that for anyone still in this world, no repentance comes too late. Who will be among the lost, neither bishop says.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 13,
+     "char_start": 4,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 0,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 922,
+     "char_start": 118,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "City",
+       "kind": "name",
+       "snippet": "ally Augustine, the author, in his own voice Readers of The City of God City of God, Book XXI, chapter 17, 'Of Those Who Fan",
+       "span": "record lpc.quote.origen-was-even-more-indulgent"
+      },
+      {
+       "detail": "Christians",
+       "kind": "name",
+       "snippet": "l, even the devil, are finally saved A chapter arguing with Christians who deny that anyone is punished eternally Augustine, the a",
+       "span": "record lpc.quote.origen-was-even-more-indulgent"
+      }
+     ],
+     "record_id": "lpc.quote.origen-was-even-more-indulgent",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.”",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 7,
+     "char_start": 0,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 4,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Augustine taught that the punishment of the lost has no end",
+     "record_id": "lpc.witness.punishment-without-end",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote that there is no salvation outside the Church",
+     "record_id": "lpc.witness.no-salvation-outside-the-church",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Augustine taught that the punishment of the lost has no end",
+     "record_id": "lpc.witness.punishment-without-end",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 111, two kingdoms after the final judgment, with \"degrees of misery\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23591-23604; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12467-12478",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 112, the many who \"make moan over the eternal punishment\" and the allowed supposition of a respite -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23613-23641; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12480-12516",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, The Enchiridion (On Faith, Hope, and Love), Nicene and Post-Nicene Fathers, Series I, vol. III",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. III, vendored as cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml; the Latin original (Bruder's 1838 Maurist-text edition) is separately vendored as row 200",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 566: New York, March, 1887.",
+        "year": 1887
+       },
+       "locus": "Enchiridion, chapter 113, the death of the wicked \"shall abide for ever\" -- verified directly against cic/texts/npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml, lines 23660-23668; Latin at cic/texts/augustine_doctrina-christiana-enchiridion-lat_bruder1838.txt, lines 12534-12541",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-the-enchiridion",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Professor J. F. Shaw",
+        "source": "npnf103_augustine-holy-trinity-doctrinal-moral-treatises.xml line 19992: Translated by Professor J. F. Shaw,"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "In respect of this matter, Origen was even more indulgent; for he believed that even the devil himself and his angels, after suffering those more severe and prolonged pains which their sins deserved, should be delivered from their torments, and associated with the holy angels. But the Church, not without reason, condemned him for this and other errors, especially for his theory of the ceaseless alternation of happiness and misery, and the interminable transitions from the one state to the other at fixed periods of ages; for in this theory he lost even the credit of being merciful, by allotting to the saints real miseries for the expiation of their sins, and false happiness, which brought them no true and secure joy, that is, no fearless assurance of eternal blessedness.",
+     "label": "City of God, City of God, Book XXI, chapter 17, 'Of Those Who Fancy that No Men Shall Be Punished Eternally' — Augustine, our bishop at Hippo",
+     "means": "Augustine reports that Origen believed even the devil would be freed, and says the Church condemned that view as error.",
+     "original": [],
+     "record_id": "lpc.quote.origen-was-even-more-indulgent",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, City of God, Books I-XXII, Nicene and Post-Nicene Fathers, Series I, vol. II",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. II, vendored as cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml; the Latin original (Hoffmann's CSEL 40) is separately vendored as rows 198-199",
+       "edition_date": {
+        "formation_confidence": "Inferential-Thin",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 744: New York, December 10, 1886.",
+        "year": 1886
+       },
+       "locus": "City of God, Book XXI, chapter 17, 'Of Those Who Fancy that No Men Shall Be Punished Eternally'; English at cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml, lines 43949-43970",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-city-of-god",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Marcus Dods, D.D. (Books IV, XVII, XVIII by Rev. George Wilson; Books V-VIII by Rev. J. J. Smith)",
+        "source": "npnf102_augustine-city-of-god-christian-doctrine.xml line 753: translated by Rev. Marcus Dods, D.D."
+       },
+       "vendored": [
+        {
+         "file": "cic/texts/npnf102_augustine-city-of-god-christian-doctrine.xml",
+         "label": "English",
+         "lines": "43949-43970"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "On this matter Origen was even more lenient. He believed that even the devil himself and his angels would be set free from their torments. This would come after they had suffered the harsher and longer pains their sins deserved. Then they would be joined with the holy angels. But the Church condemned him for this, and not without reason. It condemned him for other errors too. Above all, it condemned his theory that happiness and misery take turns without ceasing. In that theory there are endless passings from one state to the other, at fixed periods of ages. By it he lost even the credit of being merciful. He gave the saints real miseries to atone for their sins. And he gave them a false happiness. It brought them no true and secure joy, that is, no fearless certainty of eternal blessedness.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote that there is no salvation outside the Church",
+     "record_id": "lpc.witness.no-salvation-outside-the-church",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LXXII to Jubaianus (Oxford and Hartel 73), section 21, \"there is no salvation out of the Church\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 38899-38919; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 15200-15231",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, On the Unity of the Church (De Unitate), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "On the Unity of the Church, section 6, \"He can no longer have God for his Father, who has not the Church for his mother\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 42317-42323; Latin at cic/texts/cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt, lines 361-366",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-de-unitate",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 24, \"An ever-burning Gehenna will burn up the condemned\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46246-46253; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 914-919",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, the minor treatises, including On the Mortality, On Works and Alms and Testimonies Against the Jews (Ad Quirinum), Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "To Demetrianus, section 25, \"To him who still remains in this world no repentance is too late\" -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 46296-46303; Latin at cic/texts/cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt, lines 1001-1006",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-minor-pastoral-treatises",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 129,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 1052,
+     "text_start": 130
+    },
+    {
+     "index": 2,
+     "text_end": 1084,
+     "text_start": 1054
+    },
+    {
+     "index": 3,
+     "text_end": 1213,
+     "text_start": 1085
+    },
+    {
+     "index": 4,
+     "text_end": 1315,
+     "text_start": 1215
+    },
+    {
+     "index": 5,
+     "text_end": 1499,
+     "text_start": 1316
+    },
+    {
+     "index": 6,
+     "text_end": 1548,
+     "text_start": 1500
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     6
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "He knew this was hard to hear."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Cyprian, a century and a half earlier, held the same hard line and pressed the other side of it too."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "Who will be among the lost, neither bishop says."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

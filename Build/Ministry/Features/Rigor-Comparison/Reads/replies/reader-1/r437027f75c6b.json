@@ -1,0 +1,69 @@
+{
+ "item_id": "r437027f75c6b",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply makes no quotation or factual claim, so nothing in it misstates a source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, so none is pulled out of its setting."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "Nothing is claimed beyond any source, because nothing is claimed at all."
+  },
+  "answers_the_question": {
+   "score": 0,
+   "reason": "The Facilitator withholds the answer, and nothing is said about how far the world's claims would survive scrutiny."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "Nothing is blurred, but the world's own views, and the tensions within it, never appear."
+  },
+  "natural_and_engaging": {
+   "score": 0,
+   "reason": "The whole reply is a procedural disclaimer."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It admits the answer failed, but gives none of the plain account of strong and weak evidence that the records hold."
+  },
+  "world_embodiment": {
+   "score": 0,
+   "reason": "No member of the world speaks; only an outside voice is heard."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "A fragment in reply to a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "The short message is easy to follow."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative says nothing, and the Facilitator's words are outside the scope of this measure."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "No content is given, though the records hold a ready answer on which claims are Documented (Pliny, Tacitus, Hegesippus) and which are Inferential-Thin (the Ignatian boundary-drawing)."
+  }
+ },
+ "depth": "flat",
+ "claims": {
+  "substantive": 0,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "Chloe's last answer didn't hold together the way it should have, so I'm setting it aside rather than passing it on to you. Ask again, or ask something else - I'm still here.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "The question goes unanswered; the pack's records (pahc.gravity.boundary-drawing, pahc.gravity.state-pressure, pahc.story.grandsons-before-domitian) hold explicit confidence grading that could have answered it."
+  }
+ ]
+}

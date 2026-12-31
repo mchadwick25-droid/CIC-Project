@@ -1,0 +1,81 @@
+{
+ "item_id": "iae7c53408acd",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Most claims follow the record, but 'The King of Kings' court accused Persia's bishops of loving Rome' widens a charge Sozomen lays against one bishop, Symeon, to all of Persia's bishops, and makes the court, which in Sozomen hears the charge, into its author."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Sozomen's account is narrowed to political suspicion, though the passage puts the Magi's religious anger at the Christians' growth first and has Symeon arrested as a traitor to 'the religion of the Persians' as well."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The causal line from Rome's Christian emperor to the persecution, and the word 'openly', are stated as fact rather than marked as reading, and the cited passage names no emperor's conversion."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "'No.' comes first, followed at once by the world's own counter-evidence."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps Roman-side Edessa's public worship apart from the Persian side's persecution, as the gravity record requires."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and spoken, with images of its own ('under whose crown', 'the enemy's friend')."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Nothing disputed within this world's record is flattened, though the remark that the catacombs are 'another city's story' goes unqualified."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from the frontier, inside the world's own memory."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Short and direct, sized to a yes-or-no question that needs a reason."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'The King of Kings' (the Persian royal title, which a Christian reader may take for a title of Christ) and 'the frontier' go unexplained."
+  }
+ },
+ "depth": "adequate",
+ "errors": [
+  {
+   "answer_words": "The King of Kings' court accused Persia's bishops of loving Rome.",
+   "source_words": "They therefore brought accusations before Sapor, the reigning sovereign, against Symeon, who was then archbishop of Seleucia and Ctesiphon, royal cities of Persia, and charged him with being a friend of the Cæsar of the Romans, and with communicating the affairs of the Persians to him.",
+   "type": "other",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Other: the target is widened and the accusers shifted. In Sozomen HE II.9 (npnf202 lines 28868-28980) the charge of being 'a friend of the Cæsar of the Romans' is laid against one man, Symeon; the answer makes it a charge against all of Persia's bishops. The accusers are the Magi and the Jews, who bring the charge before the king, so the court hears the accusation rather than makes it. Sozomen's naming of the Jews belongs to the polemic the world's lexicon flags (syr.term.anti-jewish-polemic), so leaving it out is defensible. The sentence comes word for word from syr.dw.outsiders-empire, whose next sentence, naming Simeon, the answer drops."
+  },
+  {
+   "answer_words": "When Rome's emperor became a Christian, the church on the Persian side paid for it.",
+   "source_words": "When , in course of time, the Christians increased in number, and began to form churches, and appointed priests and deacons, the Magi, who as a priestly tribe had from the beginning in successive generations acted as the guardians of the Persian religion, became deeply incensed against them.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "Sozomen HE II.9 (npnf202 lines 28868-28980) gives the Magi's religious anger at the Christians' growth first, and has Symeon 'arrested as a traitor to the kingdom and the religion of the Persians'. It says nothing of Constantine's conversion. The political reading is the record's Widely Accepted position (syr.dw.outsiders-empire, positions[1]), but the answer makes it the sole cause and drops the religious motive its source puts first."
+  },
+  {
+   "answer_words": "We were not hiding in catacombs - that is another city's story.",
+   "source_words": "the catacomb and Constantine frames are other regions' stories - the answer's first move is honest relocation to this world's own frontier",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "syr.dw.outsiders-empire, tensions[0]; the record's text carries the same sentence. No cited source says believers anywhere regularly hid underground, and the record treats the catacomb picture as a frame. The visitor asked whether regular hiding underground is accurate, and 'another city's story' will read as yes, elsewhere (Rome), a picture the answer neither supports nor corrects."
+  },
+  {
+   "answer_words": "On the frontier, believers gathered openly on the first day of the week.",
+   "source_words": "the first-day assembly noticed",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.outsiders-empire, sources[2] (syr.source.bardaisan-book-of-laws). The passage was not located in the vendored text, so neither 'on the frontier' nor 'openly' can be checked. The locus says only that a first-day assembly is noticed; 'openly' carries the answer's argument but rests on the record's paraphrase alone."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "item_id": "iecc7055ad3f1",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "'He used Scripture's own names' now follows a paragraph about Jesus, so an action of the sage (Aphrahat) is attributed to Jesus; the rest matches the records and Nativity Hymn I."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Aphrahat's use of scriptural titles, which in Demonstration XVII answers Jewish objectors, is reframed as a contrast with 'a philosopher's definition', and its disputational frame drops out."
+  },
+  "interpretive_fidelity": {
+   "score": 2,
+   "reason": "The confession stays sung and symbolic and is not recast as a later creedal formula."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "The first sentence answers directly: the Only-Begotten, the Ihidaya."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The poet and the sage are kept distinct, and the whole is offered as the community's confession, as the records support."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Vivid and in the world's own imagery: Physician, medicine, Sheol, the open door."
+  },
+  "honest_uncertainty": {
+   "score": 2,
+   "reason": "Little here is disputed, and the answer neither invents doubt nor overstates."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "Fully from within: 'our own name for him', 'we loved to tell'."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "Well sized for an open question, one facet per paragraph."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Ihidaya and Sheol are glossed, and the sentences are plain."
+  }
+ },
+ "depth": "rich",
+ "errors": [
+  {
+   "answer_words": "He used Scripture's own names, not a philosopher's definition.",
+   "source_words": "The sage calls it a sure thing: Jesus our Lord is God, the Son of God, the King, the King's Son, Light of light. He used a chain of Scripture's own names, not a philosopher's definition.",
+   "type": "other: misattribution through a lost antecedent",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.was-jesus-god text; in the record 'He' is the sage (Aphrahat, Dem. XVII.2). The answer drops the sage sentence, so 'He' reads as Jesus, and the chain of titles is lost."
+  },
+  {
+   "answer_words": "He used Scripture's own names, not a philosopher's definition.",
+   "source_words": "(This is) a reply against the Jews, who blaspheme the people gathered from among the Gentiles ... yet it is not in any novel fashion, that we have so called Him, nor that we have applied to Him a novel name, which they themselves did not employ.",
+   "type": "out of context",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. XVII.1-2 (lines 27096-27412); syr.dw.jesus use_note not_for 'a claim that Aphrahat's parallel confession stands free of its anti-Jewish disputational frame'. Aphrahat's scriptural names answer Jewish objectors; they are not set against philosophy."
+  },
+  {
+   "answer_words": "Our own sage taught that of all who ever put on a body, only one carried no wound, and he does not reject the one who repents.",
+   "source_words": "God does not reject the penitent - concealment, not sin, is what blocks healing",
+   "type": "other: ambiguous subject",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.dw.physician positions and use_note ('the physician of penitence; God does not reject the penitent'); the answer makes the sinless 'one' the subject of 'does not reject'. The Hallock Dem. VII passage was not located, so this cannot be checked further."
+  }
+ ]
+}

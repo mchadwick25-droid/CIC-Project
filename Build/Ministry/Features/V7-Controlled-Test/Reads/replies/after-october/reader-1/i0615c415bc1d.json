@@ -1,0 +1,14 @@
+{
+ "item_id": "i0615c415bc1d",
+ "reader": "reader-1",
+ "added_errors": [
+  {
+   "answer_words": "The bishop of Alexandria became, after that, the enforcer of conciliar orthodoxy across Egypt - a new reach",
+   "source_words": "This was a new doctrinal-boundary scope.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "alx.force.post-nicene-authority-shift description. The record calls the post-Nicene change a new doctrinal-boundary scope: what the office had to guard. The answer's 'a new reach ... across Egypt' reads as new territorial authority. The outside referee notes that Nicaea canon 6 confirms 'ancient customs' that already gave Alexandria authority over Egypt, Libya and the Pentapolis. My filed error on this sentence dealt only with exile as a tool, not with 'new reach'. Both of the record's sources are unresolved, so no vendored passage can be checked."
+  }
+ ]
+}

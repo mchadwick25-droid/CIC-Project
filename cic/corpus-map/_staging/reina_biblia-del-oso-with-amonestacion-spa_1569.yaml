@@ -1,0 +1,14 @@
+source_file: reina_biblia-del-oso-with-amonestacion-spa_1569.txt
+assignments:
+- row_id: reina_biblia-del-oso-with-amonestacion-spa_1569--reina-la-biblia-1569-with-the-amonestacion-del-interprete
+  work: Reina, La Biblia (1569), with the Amonestación del intérprete
+  author: reina
+  locus: the Amonestación, file lines 739-1490
+  atlas_ids:
+  - the-reformed-cities-zurich-and-geneva
+  role: tradition
+  confidence: needs-ruling
+  note: The first complete Spanish Bible, made in exile by the former Hieronymite of Seville Casiodoro
+    de Reina (Basel, 1569), with his preface to the reader. Primary voice of the Spanish Protestants;
+    OCR fair. Held for S-90.
+  language: spa

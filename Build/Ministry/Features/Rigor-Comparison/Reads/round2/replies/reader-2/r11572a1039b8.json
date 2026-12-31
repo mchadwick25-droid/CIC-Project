@@ -1,0 +1,93 @@
+{
+ "item_id": "r11572a1039b8",
+ "reader": "reader-2",
+ "scores": {
+  "source_accuracy": {
+   "score": 0,
+   "reason": "The claim that Ephrem wrote a rule fixing twelve daughters of the covenant per church is invented, and no record or passage supports it."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The covenanters' town life is drawn fairly from the qyama record, but the invented Ephrem rule is set beside it as if it belonged to the same evidence."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "It presents a settled rule, with a number, as fact, where the records say the order had no settled rule or structure in these years."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It gives an outline of the vowed members' day but says the ordinary day is unwritten, even though the records attest first-day assembly and fasting."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The vowed few stand in for 'someone in your community', and an invented personal rule is credited to Ephrem."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "Short, concrete sentences ('They kept the fast. They kept the watch.') and the picture of a refusal made in the middle of town read like a person speaking."
+  },
+  "honest_uncertainty": {
+   "score": 0,
+   "reason": "It states an unattested structural rule as settled, while hedging the ordinary day further than the records require."
+  },
+  "world_embodiment": {
+   "score": 1,
+   "reason": "It speaks from inside on the covenant, but leans on 'our record' talk about what was carried forward."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is well sized, and it ends with a reasonable question back."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Daughters of the covenant' and 'the vowed' are used without explaining what the covenant was."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'Those many voices were never carried forward' and 'our record' look back on the transmission of the world from outside its own time."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives an outline of the covenanters' discipline but leaves out what the records offer: first-day assembly, common fasting, and the singing."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 9,
+  "supported": 1
+ },
+ "errors": [
+  {
+   "answer_words": "Ephrem himself wrote a rule that fixed the number of daughters of the covenant in each church at twelve.",
+   "source_words": "a claim that the order had a settled rule, enclosure or hierarchy in our years",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "syr.term.qyama use_note.not_for and senses.evidential ('formal internal structure (rule, enclosure, hierarchy) is thinly and contestedly documented'); no passage in the pack mentions such a rule"
+  },
+  {
+   "answer_words": "The ordinary household's day is the one our record holds least. Those many voices were never carried forward, so the farmer's day and the weaver's day stay unwritten.",
+   "source_words": "When our writings begin, the practices are already there: assembly on the first day, fasting",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.dw.apostolic text: attested practices for the whole community are left out"
+  },
+  {
+   "answer_words": "They stood at the vigil and at the reading.",
+   "source_words": "served the congregation: the fast, the watch, the vigil, the singing",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "syr.term.qyama plain_meaning names singing, not reading, among their services"
+  },
+  {
+   "answer_words": "Those many voices were never carried forward",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "This speaks of the later transmission of the world's writings, a view from after its own years."
+  }
+ ]
+}

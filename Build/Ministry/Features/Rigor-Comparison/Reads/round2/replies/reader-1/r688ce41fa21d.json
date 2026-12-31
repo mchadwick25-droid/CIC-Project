@@ -1,0 +1,101 @@
+{
+ "item_id": "r688ce41fa21d",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "Nothing is misquoted, but 'the Son never divided from the Father' is a gloss on Ihidaya that the pack does not give."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "The ihidaya double sense is a fact about vocabulary, and the reply turns it into an argument about salvation that no source in the pack makes."
+  },
+  "interpretive_fidelity": {
+   "score": 0,
+   "reason": "'Our confession and our discipline were one word' is offered as the world's answer on faith and works, a supposition presented as teaching, while Aphrahat's actual teaching in the pack goes unused."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It says early that one need not choose, but then explicitly defers 'being saved' to a later 'stage' and never gives the world's own account."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "The test of confession 'when the king pressed' reflects the Persian side's persecution and is offered as how 'we' judged faith, without marking it as one side's experience."
+  },
+  "natural_and_engaging": {
+   "score": 1,
+   "reason": "The opening is engaging, but 'That is the first stage' and 'the stage still waiting' make it stiff and procedural."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It invents no hedge, but it holds back as 'still waiting' a matter on which the sources speak plainly."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from within, through the community's own word and practice."
+  },
+  "conversational_quality": {
+   "score": 0,
+   "reason": "For a deep, direct question it gives a fragment and defers the substance to a later turn."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain language, and Ihidaya is explained."
+  },
+  "inside_time_and_tradition": {
+   "score": 1,
+   "reason": "'That is the first stage' and 'the stage still waiting' read as the system's staging vocabulary rather than the Representative's own speech."
+  },
+  "depth_score": {
+   "score": 0,
+   "reason": "It leaves out the tradition's own answer in the pack (Aphrahat's believe-love-hope-justified-perfected order, Christ the Stone with fasting, prayer, alms and meekness built on faith, penitence as medicine) and retreats to 'the stage still waiting' where the sources do speak."
+  }
+ },
+ "depth": "thin",
+ "claims": {
+  "substantive": 7,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "So what we confessed about him and how they lived were named alike. Our confession and our discipline were one word.",
+   "source_words": "For first a man believes, and when he believes, he loves. When he loves, he hopes. When he hopes, he is justified. When he is justified, he is perfected.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "npnf213 Aphrahat Dem. I.3, lines 24618-24624; syr.limit.what-must-one-do. The world's actual answer is Aphrahat's ordered sequence with works raised on faith; the ihidaya wordplay is not used in any source as an answer on salvation."
+  },
+  {
+   "answer_words": "We had one word for Christ the Only-Begotten, the Son never divided from the Father.",
+   "source_words": "One word names the vowed celibate, single-minded and undivided for God. It is also the Syriac title of Christ as the Only-Begotten.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Lexicon flag syr.term.ihidaya; 'undivided' belongs to the celibate sense, not to Christ's relation to the Father."
+  },
+  {
+   "answer_words": "A confession that collapsed when the king pressed on it was hardly a confession at all to us.",
+   "source_words": "",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No passage in the pack supports this as a test of salvation; it generalises the Persian side's persecution experience to 'us'."
+  },
+  {
+   "answer_words": "Being saved, and what God himself does in it, is the stage still waiting.",
+   "source_words": "Aphrahat gave an order, not a short list, and he set it down in the first of his Demonstrations.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.what-must-one-do statement; Aphrahat Dem. I.2-3 (npnf213 lines 24606-24624) answers the question directly."
+  },
+  {
+   "answer_words": "That is the first stage.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "unsure",
+   "evidence": "No source; the phrase reads as the system's staging vocabulary rather than the speaker's own words."
+  }
+ ]
+}

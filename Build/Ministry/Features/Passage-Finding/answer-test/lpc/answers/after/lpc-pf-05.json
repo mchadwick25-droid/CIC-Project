@@ -1,0 +1,976 @@
+{
+ "citation_entries": [
+  {
+   "record_ids": [
+    "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+   ],
+   "sentence": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”"
+  },
+  {
+   "record_ids": [
+    "lpc.witness.peace-for-the-dying-penitent"
+   ],
+   "sentence": "In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for."
+  }
+ ],
+ "citations": [
+  "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+  "lpc.witness.peace-for-the-dying-penitent"
+ ],
+ "facilitator_events": [],
+ "gate": {
+  "asks": [
+   {
+    "order": 1,
+    "text": "Did you pray to saints or keep relics?"
+   },
+   {
+    "order": 2,
+    "text": "Isn't that idolatry?"
+   }
+  ],
+  "degraded": false,
+  "directive": {
+   "ambiguity_options": [],
+   "asks": [
+    {
+     "order": 1,
+     "text": "Did you pray to saints or keep relics?"
+    },
+    {
+     "order": 2,
+     "text": "Isn't that idolatry?"
+    }
+   ],
+   "kind": "what_did",
+   "premise": null,
+   "premise_record": null,
+   "register_note": null,
+   "suspend_register_statement_1": false
+  },
+  "modern_terms": [],
+  "out_of_scope": {
+   "class": "none"
+  },
+  "register": "informational",
+  "route": "voice_with_directive",
+  "safety": {
+   "acute_level": "none",
+   "check_in_reason": "not_applicable",
+   "confidence": "high",
+   "dynamic_tags": [],
+   "risk_subject": "not_applicable",
+   "signal": "NO_SIGNAL"
+  }
+ },
+ "group": "X",
+ "id": "lpc-pf-05",
+ "net_sentences": [
+  {
+   "draft": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered.",
+   "sentence": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: [[quote:lpc.quote.it-is-true-that-christians-pay-religious-honor]]",
+   "placed_quote": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+   "sentence": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”",
+   "tags": [
+    "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+   ],
+   "verdict": "ok",
+   "why": "quote placed by code, verbatim to its record"
+  },
+  {
+   "draft": "That is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves.",
+   "sentence": "That is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves.",
+   "tags": [],
+   "verdict": "withhold",
+   "why": "specific claim (figure-name:[\"bishop's\"]) with no citation tag"
+  },
+  {
+   "draft": "The martyrs' standing showed among us in another way as well.",
+   "sentence": "The martyrs' standing showed among us in another way as well.",
+   "tags": [],
+   "verdict": "ok",
+   "why": "no checkable claim - interpretive/connective framing"
+  },
+  {
+   "draft": "In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for [[lpc.witness.peace-for-the-dying-penitent]].",
+   "ratio": 0.86,
+   "sentence": "In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for.",
+   "tags": [
+    "lpc.witness.peace-for-the-dying-penitent"
+   ],
+   "verdict": "ok",
+   "why": "grounded 86% in own tagged records"
+  }
+ ],
+ "offered": [
+  "lpc.witness.peace-for-the-dying-penitent",
+  "lpc.story.celerinus-writes-to-lucian",
+  "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+  "lpc.quote.before-even-a-deacon",
+  "lpc.contested.grace-pelagius-characterization",
+  "lpc.limit.the-outsiders-own-view",
+  "lpc.story.the-plague-and-the-enemies",
+  "lpc.story.election-of-cyprian",
+  "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+  "lpc.witness.heard-for-salvation-not-for-wish",
+  "lpc.quote.love-and-do-what-thou-wilt",
+  "lpc.quote.apart-in-heart-united-in-body"
+ ],
+ "raw_text": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered. When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: [[quote:lpc.quote.it-is-true-that-christians-pay-religious-honor]]\n\nThat is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves. The martyrs' standing showed among us in another way as well. In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for [[lpc.witness.peace-for-the-dying-penitent]].\n",
+ "reply_shape": {
+  "leadin_support": {
+   "lpc.quote.it-is-true-that-christians-pay-religious-honor": [
+    {
+     "detail": "Manichaean",
+     "kind": "name",
+     "snippet": "d worshipped them. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+     "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    },
+    {
+     "detail": "Faustus",
+     "kind": "name",
+     "snippet": "ng martyrs is worship of them in place of idols. A reply to Faustus, who charged that Christians had turned idols into martyrs",
+     "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    },
+    {
+     "detail": "martyr",
+     "kind": "role",
+     "snippet": "e that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a",
+     "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    },
+    {
+     "detail": "wrote",
+     "kind": "genre",
+     "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XX, secti",
+     "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    }
+   ]
+  },
+  "placed": [
+   "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+  ],
+  "removed": [],
+  "repaired": []
+ },
+ "routing_action": "voice_with_directive",
+ "routing_reason": "ordinary turn",
+ "sends": 1,
+ "sub_question": null,
+ "text": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered. When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”\n\nThat is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves. The martyrs' standing showed among us in another way as well. In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for.",
+ "voice_call_count": 1,
+ "voice_event": {
+  "answer_record_fallback": null,
+  "attempts_meta": {
+   "citation_attach": {
+    "added": [],
+    "enabled": false,
+    "trail": []
+   },
+   "empty_stream_retries": 0,
+   "r27_regenerated": false,
+   "recitation_regenerated": false,
+   "recitation_retry_failed": false,
+   "self_revision": {
+    "changed": false,
+    "draft_length": null,
+    "fallback_reason": null,
+    "latency_seconds": 0.0,
+    "ran": false,
+    "revised_length": null
+   }
+  },
+  "citations": [
+   {
+    "record_ids": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    ],
+    "sentence": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”",
+    "sources": [
+     {
+      "edition_language": null,
+      "edition_words": "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs, although it is to the memory of the martyrs. No one officiating at the altar in the saints’ burying-place ever says, We bring an offering to thee, O Peter! or O Paul! or O Cyprian! The offering is made to God, who gave the crown of martyrdom, while it is in memory of those thus crowned.",
+      "label": "Reply to Faustus the Manichaean, Reply to Faustus the Manichaean, Book XX, section 21 — Augustine, our bishop at Hippo",
+      "means": "Augustine says Christians honor the martyrs' memory and look for their prayers, but offer at the altar to God alone.",
+      "original": [],
+      "record_id": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+      "record_type": "quote",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+        "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "edition_date": null,
+        "locus": "Reply to Faustus the Manichaean, Book XX, section 21; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158",
+        "rights_status": null,
+        "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+        "translator": null,
+        "vendored": [
+         {
+          "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+          "label": "English",
+          "lines": "7154-7158"
+         }
+        ],
+        "work": null
+       }
+      ],
+      "speaker": "Augustine, our bishop at Hippo",
+      "spoken_rendering": "It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, “We bring an offering to you, O Peter!” or “O Paul!” or “O Cyprian!” The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned."
+     }
+    ]
+   },
+   {
+    "record_ids": [
+     "lpc.witness.peace-for-the-dying-penitent"
+    ],
+    "sentence": "In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for.",
+    "sources": [
+     {
+      "label": "Cyprian wrote to his presbyters and deacons about the sick",
+      "record_id": "lpc.witness.peace-for-the-dying-penitent",
+      "record_type": "doctrinal_witness",
+      "sources": [
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       },
+       {
+        "author": null,
+        "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+        "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "edition_date": {
+         "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+         "formation_confidence": "unknown"
+        },
+        "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+        "rights_status": null,
+        "source_id": "lpc.source.cyprian-epistles",
+        "translator": {
+         "formation_confidence": "Documented",
+         "name": "Rev. Ernest Wallis, Ph.D.",
+         "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+        },
+        "work": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "degraded_by_net": false,
+  "fact_check_flags": [
+   {
+    "class": "unsupported_named_claim",
+    "missing": [
+     "o"
+    ],
+    "sentence": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”",
+    "tags": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    ]
+   }
+  ],
+  "figures_used": [
+   {
+    "bridge_line": "Our bishop at Hippo. The people seized him and brought him to be made a presbyter while he wept. Later they pressed him into the bishop's office over his own refusal. He spent his last days weeping over psalms of penitence, while an army lay outside the walls.",
+    "dates": {
+     "display": "converted 386, baptized 387; seized by the congregation at Hippo and ordained presbyter against his own wishes in 391, weeping through it (Possidius, Vita IV); designated coadjutor and consecrated bishop of Hippo by Megalius, primate of Numidia, in 395/396, again amid popular acclamation (Possidius, Vita VIII); died 430, during the Vandal siege of Hippo"
+    },
+    "id": "lpc.figure.augustine",
+    "matched_name": "Augustine",
+    "names": [
+     {
+      "name": "Augustine, our bishop at Hippo",
+      "tag": "in-world"
+     },
+     {
+      "name": "Augustinius of Hippo Regius, presbyter 391, bishop 395/396-430",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": null,
+      "locus": "Reply to Faustus the Manichaean, Book XX, section 21; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": "English",
+        "lines": "7154-7158"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 231
+   },
+   {
+    "bridge_line": "Our bishop, chosen while still new to the faith, over his own reluctance. During a plague he taught us to love even our enemies. He was put to death under Valerian.",
+    "dates": {
+     "display": "a trained rhetorician who turned from a public career to Christian life, converted c. 246; ordained and elected bishop of Carthage between roughly July 248 and April 249 by the acclamation of the Carthaginian people, over the recorded opposition of five presbyters, while still newly baptized, as his deacon Pontius tells it; banished to Curubis under the Valerianic persecution; executed under the emperor Valerian in 258"
+    },
+    "id": "lpc.figure.cyprian",
+    "matched_name": "Cyprian",
+    "names": [
+     {
+      "name": "Cyprian, our bishop at Carthage",
+      "tag": "in-world"
+     },
+     {
+      "name": "Thascius Caecilius Cyprianus, bishop of Carthage (248/249-258)",
+      "tag": "scholarly"
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+      "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+      "edition_date": null,
+      "locus": "Reply to Faustus the Manichaean, Book XX, section 21; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158",
+      "rights_status": null,
+      "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+      "translator": null,
+      "vendored": [
+       {
+        "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+        "label": "English",
+        "lines": "7154-7158"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "text_start": 711
+   }
+  ],
+  "glosses": [
+   {
+    "confidence": {
+     "citation_specificity": "A",
+     "divergence_note": "The regulating voice is Cyprian's throughout, as with every entry in this cluster; the confessors' own certificates survive only in one general letter of theirs to Cyprian (Epistle XVI), which says 'we have granted peace' to all whose conduct has been satisfactory 'in your estimation'; the rest is Cyprian quoting, paraphrasing, and objecting to them (Author-Gravity-Risk: Yes). 'Thousands' is Cyprian's own word: Hartel's Latin of Epistle XX.2 reads 'libellorum milia', and the translation reads 'thousands of certificates were daily given, contrary to the law of the Gospel'. This record uses his wording.",
+     "evidentiary_weight": "corroborating",
+     "formation_confidence": "Documented",
+     "verification_state": "verified-direct"
+    },
+    "distortion_risk": "high",
+    "false_friend": [
+     "the same document as the Decian sacrifice-certificate, rather than the opposite one -- a request to be readmitted, not a record of prior compliance",
+     "a devotional or ceremonial gesture rather than an administratively real, regulated instrument issued, on Cyprian's account, in thousands"
+    ],
+    "heard_today": "A modern listener who has just heard about the sacrifice-certificate will assume this is the same document, or a version of it, and will tend to hear 'letter of peace' as a devotional gesture.",
+    "id": "lpc.term.certificates-letters-of-peace",
+    "matched_name": "certificate",
+    "meant_here": "We mean the opposite of the sacrifice-certificate, traveling the opposite way: the sacrifice-certificate proves compliance with the empire and made a person lapsed; this certificate asks peace for that person, or says it is granted. It is administratively real -- issued, on Cyprian's account, in thousands, argued over by name, and regulated in writing.",
+    "plain_meaning": "A certificate is a letter from a confessor, given to a lapsed person. It asks for peace, or says peace is granted. Cyprian wanted each one to name the person. Some named one person, and then asked peace for his friends too, without naming them.",
+    "quick_meaning": "For us, a certificate is a confessor's letter for a lapsed person. It asks for peace, or grants it. Who decides is what we argued over.",
+    "rests_on": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Cyprian's own crisis correspondence, Epistle X -- 'designate by name in the certificate those whom you yourselves see, whom you have known, whose penitence you see to be very near to full satisfaction'; 'Let such a one be received to communion along with his friends'; Epistle XIV -- 'thousands of certificates were daily given, contrary to the law of the Gospel'; Epistle XVI -- the confessors to Cyprian: 'to all, concerning whom the account of what they have done since the commission of their sin has been, in your estimation, satisfactory, we have granted peace'; verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 29935-29949 (Epistle X), 30198-30207 (Epistle XIV) and 30386-30391 (Epistle XVI); Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2473-2476 (Epistle X), 3010-3011 (Epistle XIV) and 3389-3391 (Epistle XVI)",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "vendored": [
+       {
+        "file": "cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+        "label": null,
+        "lines": "29935-29949"
+       },
+       {
+        "file": "cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+        "label": "Latin",
+        "lines": "2473-2476"
+       }
+      ],
+      "work": null
+     }
+    ],
+    "sourced_by": [
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     },
+     {
+      "author": null,
+      "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+      "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+      "edition_date": {
+       "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+       "formation_confidence": "unknown"
+      },
+      "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+      "rights_status": null,
+      "source_id": "lpc.source.cyprian-epistles",
+      "translator": {
+       "formation_confidence": "Documented",
+       "name": "Rev. Ernest Wallis, Ph.D.",
+       "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+      },
+      "work": null
+     }
+    ],
+    "text_start": 1100,
+    "translational_sense": "A modern listener who has just heard about the sacrifice-certificate will assume this is the same document, or a version of it, and will tend to hear 'letter of peace' as a devotional gesture. We mean the opposite document, traveling the opposite way: the sacrifice-certificate proves compliance with the empire and made a person lapsed; this certificate asks peace for that person, or says it is granted. It is administratively real -- issued, on Cyprian's account, in thousands, argued over by name, and regulated in writing.",
+    "world_word": "certificate"
+   }
+  ],
+  "grounding": {
+   "paragraph_coverage": [
+    {
+     "cited_record_ids": [
+      "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "sentence": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered.",
+       "tags": [
+        "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 2,
+     "wholly_uncited": false
+    },
+    {
+     "cited_record_ids": [
+      "lpc.witness.peace-for-the-dying-penitent"
+     ],
+     "inherited_from_preceding": false,
+     "inherited_verdicts": {
+      "0": {
+       "ratio": 0.12,
+       "sentence": "That is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves.",
+       "tags": [
+        "lpc.witness.peace-for-the-dying-penitent"
+       ],
+       "verdict": "withhold",
+       "why": "specific claim (figure-name:[\"bishop's\"]) only 12% grounded in its own tags; inside a named thin topic: ['ordinary believer'] (No writing of ours is by an ordinary lay believer about ordinary congregational life as such, rather than about a specific crisis that drew a bishop's own attention.)"
+      },
+      "1": {
+       "sentence": "The martyrs' standing showed among us in another way as well.",
+       "tags": [
+        "lpc.witness.peace-for-the-dying-penitent"
+       ],
+       "verdict": "ok",
+       "why": "tagged claim, shares ground with its own records"
+      }
+     },
+     "sentence_count": 3,
+     "wholly_uncited": false
+    }
+   ],
+   "reply_shape": {
+    "leadin_support": {
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor": [
+      {
+       "detail": "Manichaean",
+       "kind": "name",
+       "snippet": "d worshipped them. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      },
+      {
+       "detail": "Faustus",
+       "kind": "name",
+       "snippet": "ng martyrs is worship of them in place of idols. A reply to Faustus, who charged that Christians had turned idols into martyrs",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      },
+      {
+       "detail": "martyr",
+       "kind": "role",
+       "snippet": "e that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      },
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XX, secti",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      }
+     ]
+    },
+    "placed": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    ],
+    "removed": [],
+    "repaired": []
+   },
+   "sentences": [
+    {
+     "draft": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered.",
+     "sentence": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: [[quote:lpc.quote.it-is-true-that-christians-pay-religious-honor]]",
+     "placed_quote": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "sentence": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”",
+     "tags": [
+      "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+     ],
+     "verdict": "ok",
+     "why": "quote placed by code, verbatim to its record"
+    },
+    {
+     "draft": "That is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves.",
+     "sentence": "That is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves.",
+     "tags": [],
+     "verdict": "withhold",
+     "why": "specific claim (figure-name:[\"bishop's\"]) with no citation tag"
+    },
+    {
+     "draft": "The martyrs' standing showed among us in another way as well.",
+     "sentence": "The martyrs' standing showed among us in another way as well.",
+     "tags": [],
+     "verdict": "ok",
+     "why": "no checkable claim - interpretive/connective framing"
+    },
+    {
+     "draft": "In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for [[lpc.witness.peace-for-the-dying-penitent]].",
+     "ratio": 0.86,
+     "sentence": "In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for.",
+     "tags": [
+      "lpc.witness.peace-for-the-dying-penitent"
+     ],
+     "verdict": "ok",
+     "why": "grounded 86% in own tagged records"
+    }
+   ],
+   "substantive_survives": true,
+   "truncated": false
+  },
+  "kind": "what_did",
+  "named_claim_flags": [
+   {
+    "class": "named_claim_not_grounded",
+    "missing": [
+     "o"
+    ],
+    "sentence": "When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”",
+    "tags": [
+     "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+    ]
+   }
+  ],
+  "offered_ids": {
+   "contested_claim": [
+    "lpc.contested.grace-pelagius-characterization"
+   ],
+   "doctrinal_witness": [
+    "lpc.witness.peace-for-the-dying-penitent",
+    "lpc.witness.heard-for-salvation-not-for-wish"
+   ],
+   "honest_limit": [
+    "lpc.limit.the-outsiders-own-view"
+   ],
+   "quote": [
+    "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+    "lpc.quote.before-even-a-deacon",
+    "lpc.quote.what-you-call-sunday-we-call-the-lords-day",
+    "lpc.quote.love-and-do-what-thou-wilt",
+    "lpc.quote.apart-in-heart-united-in-body"
+   ],
+   "story": [
+    "lpc.story.celerinus-writes-to-lucian",
+    "lpc.story.the-plague-and-the-enemies",
+    "lpc.story.election-of-cyprian"
+   ]
+  },
+  "output_defects": [],
+  "paragraph_offenses": [],
+  "quote_offers": [],
+  "r27_enforcement_exhausted": false,
+  "recited_demonstration": false,
+  "reply_shape": {
+   "leadin_support": {
+    "lpc.quote.it-is-true-that-christians-pay-religious-honor": [
+     {
+      "detail": "Manichaean",
+      "kind": "name",
+      "snippet": "d worshipped them. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+      "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+     },
+     {
+      "detail": "Faustus",
+      "kind": "name",
+      "snippet": "ng martyrs is worship of them in place of idols. A reply to Faustus, who charged that Christians had turned idols into martyrs",
+      "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+     },
+     {
+      "detail": "martyr",
+      "kind": "role",
+      "snippet": "e that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a",
+      "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+     },
+     {
+      "detail": "wrote",
+      "kind": "genre",
+      "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XX, secti",
+      "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+     }
+    ]
+   },
+   "placed": [
+    "lpc.quote.it-is-true-that-christians-pay-religious-honor"
+   ],
+   "removed": [],
+   "repaired": []
+  },
+  "seat_identity_cut": false,
+  "seat_identity_guard_exhausted": false,
+  "seat_identity_violations": [],
+  "speaker": "lpc",
+  "text": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered. When the Manichaean Faustus claimed we had turned idols into martyrs and worshipped them, Augustine wrote back to him and his followers: “It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”\n\nThat is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves. The martyrs' standing showed among us in another way as well. In a summer of heavy sickness, Cyprian told his clergy that the sick who held a martyr's certificate need not wait for him: they could confess before a presbyter, or before a deacon if death drew near, and go to the Lord with the peace the martyrs had asked for.",
+  "transparency": {
+   "elements": [
+    {
+     "char_end": 99,
+     "char_start": 90,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.augustine",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Augustine",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 577,
+     "char_start": 570,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "figure",
+     "record_id": "lpc.figure.cyprian",
+     "record_type": "figure",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "Cyprian",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 688,
+     "char_start": 137,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "quote",
+     "leadin_support": [
+      {
+       "detail": "Manichaean",
+       "kind": "name",
+       "snippet": "d worshipped them. Augustine, writing in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Fau",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      },
+      {
+       "detail": "Faustus",
+       "kind": "name",
+       "snippet": "ng martyrs is worship of them in place of idols. A reply to Faustus, who charged that Christians had turned idols into martyrs",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      },
+      {
+       "detail": "martyr",
+       "kind": "role",
+       "snippet": "e that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      },
+      {
+       "detail": "wrote",
+       "kind": "genre",
+       "snippet": "in his own voice. The Manichaean Faustus and his followers, addressed as \"you\". Reply to Faustus the Manichaean, Book XX, secti",
+       "span": "record lpc.quote.it-is-true-that-christians-pay-religious-honor"
+      }
+     ],
+     "record_id": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "record_type": "quote",
+     "repeat": false,
+     "sentence_index": 1,
+     "surface": "“It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, ‘We bring an offering to you, O Peter!’ or ‘O Paul!’ or ‘O Cyprian!’ The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.”",
+     "world_key": "lpc"
+    },
+    {
+     "char_end": 100,
+     "char_start": 89,
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": "The regulating voice is Cyprian's throughout, as with every entry in this cluster; the confessors' own certificates survive only in one general letter of theirs to Cyprian (Epistle XVI), which says 'we have granted peace' to all whose conduct has been satisfactory 'in your estimation'; the rest is Cyprian quoting, paraphrasing, and objecting to them (Author-Gravity-Risk: Yes). 'Thousands' is Cyprian's own word: Hartel's Latin of Epistle XX.2 reads 'libellorum milia', and the translation reads 'thousands of certificates were daily given, contrary to the law of the Gospel'. This record uses his wording.",
+      "evidentiary_weight": "corroborating",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "kind": "term",
+     "record_id": "lpc.term.certificates-letters-of-peace",
+     "record_type": "term",
+     "repeat": false,
+     "sentence_index": 4,
+     "surface": "certificate",
+     "world_key": "lpc"
+    }
+   ],
+   "end_references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote to his presbyters and deacons about the sick",
+     "record_id": "lpc.witness.peace-for-the-dying-penitent",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "references": [
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "edition_language": null,
+     "edition_words": "It is true that Christians pay religious honor to the memory of the martyrs, both to excite us to imitate them and to obtain a share in their merits, and the assistance of their prayers. But we build altars not to any martyr, but to the God of martyrs, although it is to the memory of the martyrs. No one officiating at the altar in the saints’ burying-place ever says, We bring an offering to thee, O Peter! or O Paul! or O Cyprian! The offering is made to God, who gave the crown of martyrdom, while it is in memory of those thus crowned.",
+     "label": "Reply to Faustus the Manichaean, Reply to Faustus the Manichaean, Book XX, section 21 — Augustine, our bishop at Hippo",
+     "means": "Augustine says Christians honor the martyrs' memory and look for their prayers, but offer at the altar to God alone.",
+     "original": [],
+     "record_id": "lpc.quote.it-is-true-that-christians-pay-religious-honor",
+     "record_type": "quote",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Augustine of Hippo, Reply to Faustus the Manichaean (Contra Faustum), Nicene and Post-Nicene Fathers, Series I, vol. IV",
+       "edition": "Nicene and Post-Nicene Fathers, Series I, vol. IV, vendored as cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+       "edition_date": null,
+       "locus": "Reply to Faustus the Manichaean, Book XX, section 21; English at cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml, lines 7154-7158",
+       "rights_status": null,
+       "source_id": "lpc.source.augustine-reply-to-faustus-the-manichaean",
+       "translator": null,
+       "vendored": [
+        {
+         "file": "cic/texts/npnf104_augustine-anti-manichaean-anti-donatist.xml",
+         "label": "English",
+         "lines": "7154-7158"
+        }
+       ],
+       "work": null
+      }
+     ],
+     "speaker": "Augustine, our bishop at Hippo",
+     "spoken_rendering": "It is true that Christians give religious honor to the memory of the martyrs. We do it to stir ourselves to imitate them, and to gain a share in their merits and the help of their prayers. But we build altars not to any martyr, but to the God of martyrs, even though it is to the memory of the martyrs. No one who serves at the altar in the saints’ burial place ever says, “We bring an offering to you, O Peter!” or “O Paul!” or “O Cyprian!” The offering is made to God, who gave the crown of martyrdom. Yet it is made in memory of those he crowned.",
+     "world_key": "lpc"
+    },
+    {
+     "confidence": {
+      "citation_specificity": "A",
+      "divergence_note": null,
+      "evidentiary_weight": "load-bearing",
+      "formation_confidence": "Documented",
+      "verification_state": "verified-direct"
+     },
+     "label": "Cyprian wrote to his presbyters and deacons about the sick",
+     "record_id": "lpc.witness.peace-for-the-dying-penitent",
+     "record_type": "doctrinal_witness",
+     "sources": [
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle XII (Oxford numbering Ep. XVIII), section 1, confession before a presbyter or a deacon for the sick who held a martyr's certificate -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 30064-30073; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 2807 and 2827-2834",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      },
+      {
+       "author": null,
+       "citation": "Cyprian of Carthage, The Epistles, including letters to Cyprian from Rome, Cornelius, the confessors and Firmilian of Caesarea, Ante-Nicene Fathers, vol. V",
+       "edition": "Ante-Nicene Fathers vol. V, vendored as cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml",
+       "edition_date": {
+        "checked": "ANF5 title pages (lines 398-436), Preface (436-573), the Cyprian title page and introductory notice; whole-file searches (tags stripped) for 'copyright', 'reprint', 'originally published', 'American edition', 'imprint', and every four-digit year 1840-1899. No imprint or preface year is printed for the volume. The latest years in running text are editorial: 'in 1885' (line 16246), 'True in a.d. 1885' (line 18630, American editor's bracketed note) and 'London, 1884' (line 60051), which only give a floor of about 1885 for the editor's annotations. npnf101 lines 665-667 (another file) says the American ANF reprint ran '(1884-1886)' over 8 volumes, which dates the series, not this volume.",
+        "formation_confidence": "unknown"
+       },
+       "locus": "Epistle LII (Oxford numbering Ep. LVI), section 2, the council's clause that penitents in peril of sickness be assisted and have peace -- verified directly against cic/texts/anf05_hippolytus-cyprian-caius-novatian.xml, lines 34210-34211; Latin at cic/texts/cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lines 8585-8586",
+       "rights_status": null,
+       "source_id": "lpc.source.cyprian-epistles",
+       "translator": {
+        "formation_confidence": "Documented",
+        "name": "Rev. Ernest Wallis, Ph.D.",
+        "source": "anf05_hippolytus-cyprian-caius-novatian.xml line 27378: [Translated by the Rev. Ernest Wallis, Ph.D.]"
+       },
+       "work": null
+      }
+     ],
+     "world_key": "lpc"
+    }
+   ],
+   "sentences": [
+    {
+     "index": 0,
+     "text_end": 140,
+     "text_start": 0
+    },
+    {
+     "index": 1,
+     "text_end": 829,
+     "text_start": 141
+    },
+    {
+     "index": 2,
+     "text_end": 948,
+     "text_start": 831
+    },
+    {
+     "index": 3,
+     "text_end": 1010,
+     "text_start": 949
+    },
+    {
+     "index": 4,
+     "text_end": 1273,
+     "text_start": 1011
+    }
+   ],
+   "unverified_claims": {
+    "count": 1,
+    "sentence_indexes": [
+     2
+    ]
+   },
+   "world_key": "lpc"
+  },
+  "uncited_claims": [
+   {
+    "class": "uncited_claim",
+    "sentence": "Of keeping relics our writings say nothing, but the charge of idolatry over our martyrs was put to us in our own years, and it was answered."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "That is a bishop's answer to an opponent, and it does not tell us what ordinary believers did at the martyrs' graves."
+   },
+   {
+    "class": "uncited_claim",
+    "sentence": "The martyrs' standing showed among us in another way as well."
+   }
+  ]
+ },
+ "voice_set_aside": false
+}

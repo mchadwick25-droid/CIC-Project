@@ -1,0 +1,33 @@
+{
+ "item_id": "C5.S8.n",
+ "reader": "R1",
+ "work": {
+  "title": "Sermons on Selected Lessons of the New Testament (Sermones ad populum, NPNF selection)",
+  "catalogued_author": "Augustine"
+ },
+ "section_heading": "On the same words, John i. ‘In the beginning was the word,’ etc.",
+ "text_before": "he that is begotten, the younger, and he arrives in time to his father’s strength. But why, save that whilst the one grows, the other grows old? Let the father stand still a while, and in his growing the son will follow on him, and you will see him equal. But see, I give you whereby to understand this. Fire engenders a coeval brightness. Among men you only find sons younger, fathers older; you do not find them coeval: but as I have said, I show you brightness coeval with its parent fire. For fire begets brightness, yet is it never without brightness. Since then you see that the brightness is coeval with its fire, suffer God to beget a Coeternal Son. Whoso understandeth, let him rejoice: but whoso understandeth not, let him believe. For the word of the Prophet cannot be disannulled; “Unless ye believe, ye shall not understand.”",
+ "passage": "Sermon LXIX. [CXIX. Ben.] On the same words, John i. “In the beginning was the word,” etc. 1. That our Lord Jesus Christ in seeking lost man was made Man, our preaching has never withholden, and your faith has ever retained; and moreover, that this our Lord, who for our sakes was made Man, was always God with the Father, and always will be, yea rather always Is; for where there is no succession of time, there is no “hath been” and “will be.” For that of which it is said, “it hath been,” is now no more; that of which it is said, “it will be,” is not yet; but He always is, because He truly “is,” that is, is unchangeable. For the Gospel lesson has just now taught us a high and divine mystery. For this beginning of the Gospel St. John poured forth for that he drank it in from the Lord’s Breast. For ye remember, that it has been very lately read to you, how that this St. John the Evangelist lay in the Lord’s Bosom. And wishing to explain this clearly, he says, “On the Lord’s Breast;” that we might understand what he meant, by “in the Lord’s bosom.” For what, think we, did he drink in who was lying on the Lord’s Breast? Nay, let us not think, but drink; for we too have just now heard what we may drink in. 2. “In the beginning was the Word, and the Word was with God, and the Word was God.” O glorious preaching! O the result of the full feast of the Lord’s Breast! “In the beginning was the Word.” Why seekest thou for what was before It? “In the beginning was the Word.” If the Word had been made (for made indeed that was not by which all things were made); if the Word had been made, the Scripture would have said, “In the beginning God made the Word;” as it is said in Genesis, “In the beginning God made the heaven and the earth.”",
+ "text_after": "God then did not in the beginning make the Word; because, “In the beginning was the Word.” This Word which was in the beginning, where was It? Follow on, “And the Word was with God.” But from our daily hearing the words of men we are wont to think lightly of this name of “Word.” In this case do not think lightly of the Name of “Word;” “The Word was God. The same,” that is the Word, “was in the beginning with God. All things were made by Him, and without Him was nothing made.” 3. Extend your hearts, help the poverty of my words. What I shall be able to express, give ear to; on what I shall not be able to express, meditate. Who can comprehend the abiding Word? All our words sound, and pass away. Who can comprehend the abiding Word, save He who abideth in Him?",
+ "proposal": {
+  "speaker": "Augustine",
+  "setting": {
+   "said_by": "Augustine, preaching and quoting the opening of John's Gospel",
+   "to_whom": "His congregation",
+   "occasion": "A sermon on the Gospel lesson just read, John 1, the start of John."
+  },
+  "claim": "The passage shows that Augustine called the opening of John a glorious preaching."
+ },
+ "reply_format": {
+  "item_id": "copy",
+  "reader": "copy",
+  "who_speaks": "text",
+  "to_whom": "text",
+  "occasion": "text",
+  "speaker_agrees": "yes|no",
+  "setting_agrees": "yes|no",
+  "claim_supported": "yes|no",
+  "unsupported_part": "the exact words of the claim or setting that the passage does not hold, or empty",
+  "note": "one sentence"
+ }
+}

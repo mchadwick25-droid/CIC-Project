@@ -1,0 +1,85 @@
+{
+ "item_id": "rba6e5d0e82d6",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 1,
+   "reason": "No quotation is misattributed, but the catechumen with 'a hundred questions' who 'can have it truly' is an illustration no passage supports, and it is offered as the world's teaching."
+  },
+  "contextual_integrity": {
+   "score": 1,
+   "reason": "Clement's warning to the rich, that trusting one will be saved does not save, is recast loosely as being about people who 'affirm every right statement'."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "'A life that never changes shows the turning never went deep' is an interpretive inference stated as teaching, with no source behind it."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers 'Both' in its first words and explains how the two belong together."
+  },
+  "fidelity_to_the_world": {
+   "score": 1,
+   "reason": "It speaks as one harmonized 'us', with no named teachers, and it leaves out the world's own strand in which Origen held up the thief as justified by faith alone, without works."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, with the world's images of turning, healing and the road."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It presents a smooth consensus and does not mention Clement's 'nothing is wanting to faith' or Origen's 'sola fide' thief, both of which complicate the picture."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks from inside the world's own ideas of formation, healing and sharing in God's life."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized well to a deep question."
+  },
+  "general_user_accessibility": {
+   "score": 1,
+   "reason": "'Catechumen' and 'the table' are used without explanation."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "It names no later body or controversy and speaks within the world's own terms."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It gives the shape of the world's view of salvation as healing, but cites none of its texts, arguments or teachers."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 9,
+  "supported": 4
+ },
+ "errors": [
+  {
+   "answer_words": "A catechumen with a hundred questions can have it truly, and someone who affirms every right statement may never have turned.",
+   "source_words": "nor is by any means saved by trusting and believing that he shall be saved",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Quis Dives 27, anf02 lines 56873-56945, speaks to the prosperous about their own confidence of being saved, not about assent to doctrines. No passage speaks of catechumens with questions."
+  },
+  {
+   "answer_words": "Faith is where it begins; the way you live is what it grows into.",
+   "source_words": "Nothing is wanting to faith, as it is perfect and complete in itself. If aught is wanting to it, it is not wholly perfect.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "Clement, Paedagogus I.6, anf02 lines 19356-19368. Origen on Romans III, lines 13333-13338: 'sine operibus sola fide justificatus'. The reply leaves out the world's own faith-sufficiency strand, which the limit record says to state alongside the other."
+  },
+  {
+   "answer_words": "A life that never changes shows the turning never went deep.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage states this. It is an inference from the healing model in alx.term.salvation, a project record."
+  }
+ ]
+}

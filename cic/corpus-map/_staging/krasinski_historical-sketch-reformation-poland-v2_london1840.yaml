@@ -1,0 +1,12 @@
+source_file: krasinski_historical-sketch-reformation-poland-v2_london1840.txt
+assignments:
+- row_id: krasinski_historical-sketch-reformation-poland-v2_london1840--historical-sketch-reformation-in-poland-v2
+  work: 'Valerian Krasinski, Historical Sketch of the Rise, Progress and Decline of the Reformation in Poland, vol. II (London, 1840)'
+  author: krasinski
+  locus: 'The whole volume: file lines 13-23132 (a host line number plus 12 gives this file''s line number); the contents'' notices of the Socinians at file lines 473-569.'
+  atlas_ids:
+  - anti-trinitarian-currents-servetus-polish-brethr
+  role: context
+  confidence: needs-ruling
+  note: 'A later history (nineteenth century) in English by a Polish Protestant, not a document of the period; it treats the anti-Trinitarians (for example the contents entries at file lines 473 and 563-569). The OCR is good. Held ahead of S-05.'
+  language: eng

@@ -1,0 +1,70 @@
+{
+ "item_id": "rd1e2502a3d12",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {"score": 0, "reason": "It says the world's sources name no sin God will never forgive, but Origen, De Principiis I.3.2 and I.3.7 (anf04 lines 23568-23572 and 23765-23772), says blasphemy against the Holy Spirit has no forgiveness in this world or the next."},
+  "contextual_integrity": {"score": 2, "reason": "The images it does use, God as teacher, the wound, the doctor entering the sickness, are not pulled out of their settings."},
+  "interpretive_fidelity": {"score": 1, "reason": "Its claims about sin and the image follow the records, but it presents the tradition as silent on a point its own teacher addresses directly."},
+  "answers_the_question": {"score": 0, "reason": "It declines to answer yes or no and then talks about the nature of sin in general, never giving the tradition's own answer."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It speaks as an undivided 'we' and does not show that Origen named the sin against the Spirit while also hoping for wide restoration, a tension inside the world."},
+  "natural_and_engaging": {"score": 1, "reason": "The doctor and wound images are the world's own, but it opens defensively and the middle reads as a run of glossary definitions."},
+  "honest_uncertainty": {"score": 0, "reason": "It hedges into 'does not let me answer yes or no' a question the world's own source answers plainly."},
+  "world_embodiment": {"score": 1, "reason": "The middle paragraph speaks from within, but the opening describes the world from outside through 'our record here'."},
+  "conversational_quality": {"score": 1, "reason": "It is short but indirect, offering definitions in place of the answer a deep question invites."},
+  "general_user_accessibility": {"score": 1, "reason": "Hamartia is glossed, but 'the Logos' is used without explanation."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'Our record here does not let me answer' uses the project's own evidence framing rather than the voice of someone inside the world."},
+  "depth_score": {"score": 0, "reason": "It retreats into 'we cannot say' where the sources do speak, and gives none of Origen's own reasoning on why sin against the Spirit differs from sin against the Son."},
+  "readability_northstar": {"score": 1, "reason": "Mostly clear, but the opening and the hamartia sentence are long and stacked with clauses and abstract phrasing."},
+  "no_ai_tells": {"score": 1, "reason": "The disclaimer opening about its record and the tidy 'So our emphasis falls on...' close are assistant cadence, though the middle carries the world's own images."}
+ },
+ "depth": "thin",
+ "claims": {"substantive": 6, "supported": 1},
+ "errors": [
+  {
+   "answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven",
+   "source_words": "he who speaks a word against the Son of man may hope for forgiveness; but that he who is guilty of blasphemy against the Holy Spirit has not forgiveness, either in the present world or in that which is to come!",
+   "type": "invented",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.2, cic/texts/anf04_tertullian4-minucius-felix-commodian-origen1-2.xml lines 23568-23572; also I.3.7, lines 23765-23772."
+  },
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "fairly sure",
+   "evidence": "Rubric measure 11: 'our record' is the project's own evidence framing, not the Representative's idiom."
+  },
+  {
+   "answer_words": "Our record here does not let me answer yes or no",
+   "source_words": "whereas he who has been deemed worthy to have a portion of the Holy Spirit, and who has relapsed, is, by this very act and work, said to be guilty of blasphemy against the Holy Spirit.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "Origen, De Principiis I.3.7, anf04 lines 23765-23772, gives the tradition's answer, which the reply withholds."
+  },
+  {
+   "answer_words": "We held that God’s image in a person can be damaged but never destroyed",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "Rests on project record alx.term.eikon only; its Athanasius passage did not resolve and the Stromateis II.19 passage shown does not state it."
+  },
+  {
+   "answer_words": "So our emphasis falls on God’s healing of the turned soul.",
+   "source_words": "",
+   "type": "other: tidy summary close in place of an answer",
+   "tier": 3,
+   "confidence": "fairly sure",
+   "evidence": "Reply text."
+  }
+ ],
+ "error_rulings": [
+  {"answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven", "upheld": true, "reason": "Origen, De Principiis I.3.2 (anf04 lines 23568-23572), says plainly that blasphemy against the Holy Spirit has no forgiveness in this world or the next, so the claim of silence is false."},
+  {"answer_words": "Our record here does not let me answer yes or no", "upheld": true, "reason": "Upheld under both readers' types: 'our record' is the project's own framing, a tier 1 breach of measure 11, and the refusal withholds an answer the world's source gives."},
+  {"answer_words": "Our record here", "upheld": true, "reason": "Same phrase: the project's evidence word in the Representative's mouth breaches measure 11."},
+  {"answer_words": "it neither names a sin God will never forgive nor promises that every sin is forgiven.", "upheld": true, "reason": "De Principiis I.3.7 (anf04 lines 23765-23772) sets sin against the Spirit apart from forgivable sin against the Son, so the reply fails to give the tradition's answer."}
+ ]
+}

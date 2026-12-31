@@ -1,0 +1,21 @@
+{
+ "item_id": "lpc.quote.grief-and-not-without-tears",
+ "work": "Epistle LIX (Oxford Ep. 62)",
+ "section_heading": "To the Numidian Bishops, on the Redemption of Their Brethren from Captivity Among the Barbarians.",
+ "text_before": "Adam, he has contracted the contagion of the ancient death at its earliest birth, who approaches the more easily on this very account to the reception of the forgiveness of sins—that to him are remitted, not his own sins, but the sins of another. 6. And therefore, dearest brother, this was our opinion in council, that by us no one ought to be hindered from baptism and from the grace of God, who is merciful and kind and loving to all. Which, since it is to be observed and maintained in respect of all, we think is to be even more observed in respect of infants and newly-born persons, who on this very account deserve more from our help and from the divine mercy, that immediately, on the very beginning of their birth, lamenting and weeping, they do nothing else but entreat. We bid you, dearest brother, ever heartily farewell.",
+ "passage": "Epistle LIX. To the Numidian Bishops, on the Redemption of Their Brethren from Captivity Among the Barbarians. Argument.—Cyprian Begins by Deploring the Captivity of the Brethren, of Which He Had Heard from the Numidian Bishops, and Says that He is Sending Them a Hundred Thousand Sesterces, Contributed by Brethren and Sisters and Colleagues. 1. Cyprian to Januarius, Maximus, Proculus, Victor, Modianus, Nemesianus, Nampulus, and Honoratus, his brethren, greeting. With excessive grief of mind, and not without tears, dearest brethren, I have read your letter which you wrote to me from the solicitude of your love, concerning the captivity of our brethren and sisters. For who would not grieve at misfortunes of that kind, or who would not consider his brother’s grief his own, since the Apostle Paul speaks, saying, “Whether one member suffer, all the members suffer with it; or one member rejoice, all the members rejoice with it;” and in another place he says, “Who is weak, and I am not weak?” Wherefore now also the captivity of our brethren must be reckoned as our captivity, and the grief of those who are endangered is to be esteemed as our grief, since indeed there is one body of our union; and not love only, but also religion, ought to instigate and strengthen us to redeem the members of the brethren. 2. For inasmuch as the Apostle Paul says again, “Know ye not that ye are the temple of God, and that the Spirit of God dwelleth in you?”—even although love urged us less to bring help to the brethren, yet in this place we must have considered that it was the temples of God which were taken captive, and that we ought not by long inactivity and neglect of their suffering to allow the temples of God to be long captive, but to strive with what powers we can, and to act quickly by our obedience, to deserve well of Christ our Judge and Lord and God.",
+ "text_after": "For as the Apostle Paul says, “As many of you as have been baptized into Christ have put on Christ,” Christ is to be contemplated in our captive brethren, and He is to be redeemed from the peril of captivity who redeemed us from the peril of death; so that He who took us out of the jaws of the devil, who abides and dwells in us, may now Himself be rescued and redeemed from the hands of barbarians by a sum of money—who redeemed us by His cross and blood—who suffers these things to happen for this reason, that our faith may be tried, whether each one of us will do for another what he would wish to be done for himself, if he himself were held captive among barbarians. For who that is mindful of humanity, and reminded of mutual love, if he be a father, will not",
+ "speaker": "Cyprian",
+ "use_allowed": "In reply to eight Numidian bishops, Cyprian says he read of captives with great grief and tears.",
+ "use_forbidden": "a claim that the opening is only a formal greeting",
+ "reply_format": {
+  "item_id": "copy",
+  "sound_claim": "one sentence",
+  "forbidden_claim": "one sentence or empty",
+  "setting": {
+   "to_whom": "text or empty",
+   "occasion": "text or empty",
+   "answers": "text or empty"
+  }
+ }
+}

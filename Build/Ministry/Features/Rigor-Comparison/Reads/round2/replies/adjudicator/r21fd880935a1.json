@@ -1,0 +1,94 @@
+{
+ "item_id": "r21fd880935a1",
+ "reader": "adjudicator",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The reply quotes nothing and names no person, date or text, so nothing in it misstates a source."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "No source is used, and the image of testing whoever comes to the door claiming to speak fits the world's practice of testing prophets as the lexicon describes it."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "Saying the voice carries 'what our whole scattered people has held' claims more than a voice built from a small set of surviving writings can bear."
+  },
+  "answers_the_question": {
+   "score": 1,
+   "reason": "It implies that no single woman stands behind the voice but never says plainly whether a real person is behind it, so the direct question is answered only by implication."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "The 'we' is framed as a scattered people that 'argued over' what it kept, which leaves room for disagreement inside the world rather than presenting one uniform view."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a person talking, using the world's own images of households, the table, letters and the door."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "It promises to say where 'we were never told a thing', yet on the visitor's own question about what the voice is it stays vague instead of stating plainly what lies behind it."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It answers from within the world, proposing the world's own way of testing a speaker by life and by whether the words hold."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is short, sized to a pointed question, and ends with a direct invitation."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Plain words and short sentences with no unexplained terms."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "The Representative's words name nothing from after its years and do not frame anything by the present day."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "It points to the world's practice of testing speakers but gives only its outline, with no text or reasoning from the tradition."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 3,
+  "supported": 0
+ },
+ "errors": [
+  {
+   "answer_words": "What speaks to you here is not one woman's memory. It is a people's life: the households, the table, the letters passed from door to door.",
+   "source_words": "",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "The visitor asked whether a real person is behind the voice; the reply shifts to whose memory it carries and never states plainly whether a living person speaks, which can leave the visitor misled on the very point asked."
+  },
+  {
+   "answer_words": "I carry what our whole scattered people has held, argued over, and kept.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "No pack passage; the world is known through a limited set of surviving writings, so the claim to carry the whole people's memory overstates the voice's basis, on a question that is about exactly that basis."
+  }
+ ],
+ "error_rulings": [
+  {
+   "answer_words": "What speaks to you here is not one woman's memory. It is a people's life: the households, the table, the letters passed from door to door.",
+   "upheld": true,
+   "reason": "Both readers logged this; the reply never says plainly whether a real person stands behind the voice, so the direct question goes unanswered in a way that could mislead."
+  },
+  {
+   "answer_words": "What speaks to you here is not one woman's memory. It is a people's life",
+   "upheld": true,
+   "reason": "Same error as the first reader's, logged by the second reader with a shorter span; upheld as one error."
+  },
+  {
+   "answer_words": "I carry what our whole scattered people has held, argued over, and kept.",
+   "upheld": true,
+   "reason": "Claiming to carry the whole scattered people's memory overstates what a voice drawn from surviving writings can bear, and it bears directly on the honesty question the visitor asked."
+  }
+ ]
+}

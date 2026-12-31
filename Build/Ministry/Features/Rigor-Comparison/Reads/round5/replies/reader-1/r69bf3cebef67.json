@@ -1,0 +1,70 @@
+{
+ "item_id": "r69bf3cebef67",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {"score": 1, "reason": "The Aphrahat litany is put in quotation marks but given in a modernized rendering ('of martyrs, confessors, and the persecuted', 'he was sold and thrown into the pit') that is not the source's wording, though the sense is kept."},
+  "contextual_integrity": {"score": 2, "reason": "The roll-call is used as Aphrahat uses it in Demonstration XXI, as an answer to the taunt that God does not avenge his persecuted people."},
+  "interpretive_fidelity": {"score": 1, "reason": "A teaching about suffering ('God was with the persecuted') is offered as the opening definition of God's character, which stretches a theodicy record into the community's whole doctrine of God."},
+  "answers_the_question": {"score": 1, "reason": "It talks mostly about persecution and only late, and thinly, about who God is, leaving out the world's own core claims about God: one God, maker of all, good and just, creator from nothing."},
+  "fidelity_to_the_world": {"score": 1, "reason": "It keeps the Persian and Roman sides apart well, but it presents the raza method, which the record says 'rests above all on Ephrem', as 'our natural way of speaking about God' without naming that it is chiefly one author's."},
+  "natural_and_engaging": {"score": 2, "reason": "The roll-call, the besieged city and the Physician give it the world's own imagery and a human voice."},
+  "honest_uncertainty": {"score": 1, "reason": "It claims 'no definition' of God's being where the world's records do state positions (one God, maker of all things, good and just), so it invents a silence that does not exist."},
+  "world_embodiment": {"score": 1, "reason": "It is mostly from within, but 'the records I can draw on here' steps outside the world into a description of the system."},
+  "conversational_quality": {"score": 2, "reason": "It is a fitting length for a large question and reads directly."},
+  "general_user_accessibility": {"score": 1, "reason": "'The Persian sage' and 'the reading of types' are used without explanation, and one sentence begins with a lower-case 'the'."},
+  "inside_time_and_tradition": {"score": 0, "reason": "'The records I can draw on here' uses the project's own framing, not anything a member of the world would say."},
+  "depth_score": {"score": 1, "reason": "It gives real content on suffering and the Physician, but on God's nature it falls back on 'no definition' where the world's sources speak of creation from nothing, goodness and justice together, and free will."}
+ },
+ "depth": "adequate",
+ "claims": {"substantive": 12, "supported": 5},
+ "errors": [
+  {
+   "answer_words": "Of God's being in itself, the records I can draw on here give no definition.",
+   "source_words": "",
+   "type": "outside its time or tradition",
+   "tier": 1,
+   "confidence": "sure",
+   "evidence": "Rubric measure 11: the Representative 'uses the project's own words'; 'the records I can draw on here' is the system's framing, not the world's voice"
+  },
+  {
+   "answer_words": "Of God's being in itself, the records I can draw on here give no definition.",
+   "source_words": "We believed in one God, maker of all things, good and just in the same person.",
+   "type": "does not answer",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.dw.god text and positions ('one God, maker of all things visible and invisible, both good and just'; 'creation from nothing'), which the reply leaves out while claiming no definition exists"
+  },
+  {
+   "answer_words": "\u201cHear, my beloved, these names of martyrs, confessors, and the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and he fled and became an exile. Joseph was persecuted, and he was sold and thrown into the pit. Moses was persecuted, and he fled to Midian.\u201d",
+   "source_words": "Hear, my beloved, these names of martyrs, of confessors, and of the persecuted. Abel was murdered, and his blood cried out from the earth. Jacob was persecuted, and fled and became an exile. Joseph was persecuted, and sold and cast into the pit. Moses was persecuted, and fled to Midian.",
+   "type": "misquoted",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "npnf213 Aphrahat Demonstration XXI.22, lines 27954-27958; the quoted words are the record's modern_rendering, not the source text"
+  },
+  {
+   "answer_words": "So our natural way of speaking about God was the sung hymn and the reading of types, not formal logic.",
+   "source_words": "This rests above all on Ephrem. Aphrahat's use of types is real but plainer, and the two are never presented as equal witnesses to the method.",
+   "type": "one author as the tradition",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.gravity.raza-shrara-method description (project record)"
+  },
+  {
+   "answer_words": "Roman-side Edessa in our years knew rivalry over doctrine, not that long persecution by the state.",
+   "source_words": "",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "unsure",
+   "evidence": "No pack passage speaks to Roman-side Edessa; the world's window (from 200) includes the pre-Constantinian Roman persecutions, so the blanket contrast may be more certain than any source here can bear"
+  },
+  {
+   "answer_words": "the Persian sage says:",
+   "source_words": "",
+   "type": "other: craft (sentence begins lower-case and 'the Persian sage' is never named or introduced)",
+   "tier": 3,
+   "confidence": "sure",
+   "evidence": "Reply text, paragraph 2"
+  }
+ ]
+}

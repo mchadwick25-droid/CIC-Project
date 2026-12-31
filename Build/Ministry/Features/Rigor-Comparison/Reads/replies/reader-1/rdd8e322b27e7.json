@@ -1,0 +1,85 @@
+{
+ "item_id": "rdd8e322b27e7",
+ "reader": "reader-1",
+ "scores": {
+  "source_accuracy": {
+   "score": 2,
+   "reason": "The famine account (famine in Edessa, care in the porticoes, death soon after) matches Palladius, and no quotation is given that could be misquoted."
+  },
+  "contextual_integrity": {
+   "score": 2,
+   "reason": "The famine episode is used as Palladius tells it and is framed as a later telling, not a daily-life record."
+  },
+  "interpretive_fidelity": {
+   "score": 1,
+   "reason": "The women's singing is stated as fact although the records say it rests only on later men's accounts, and the covenanters' 'work' is reduced to church service where the records also place them at work in town."
+  },
+  "answers_the_question": {
+   "score": 2,
+   "reason": "It answers at once and honestly that the record holds nothing on breakfast or ordinary trades, then offers what it does hold."
+  },
+  "fidelity_to_the_world": {
+   "score": 2,
+   "reason": "It keeps the qyama's practice distinct from neighbors in general and names whose voices are missing."
+  },
+  "natural_and_engaging": {
+   "score": 2,
+   "reason": "It reads as a thoughtful person speaking plainly, without disclaimer-heavy filler."
+  },
+  "honest_uncertainty": {
+   "score": 1,
+   "reason": "The silences are named well, but the women's singing is presented as settled where the records mark it as report only."
+  },
+  "world_embodiment": {
+   "score": 2,
+   "reason": "It speaks as 'we' from within the world, using its own institution and memory."
+  },
+  "conversational_quality": {
+   "score": 2,
+   "reason": "It is sized to the question and direct."
+  },
+  "general_user_accessibility": {
+   "score": 2,
+   "reason": "Qyama is explained when it is introduced and the sentences are plain."
+  },
+  "inside_time_and_tradition": {
+   "score": 2,
+   "reason": "Calling the famine story 'a later telling' is a fair hedge and does not name later bodies, scholars or the present."
+  },
+  "depth_score": {
+   "score": 1,
+   "reason": "Honest about the gaps but gives only an outline of the covenanters' life and none of the texture the sources hold, such as Palladius's day-by-day hospitality."
+  }
+ },
+ "depth": "adequate",
+ "claims": {
+  "substantive": 12,
+  "supported": 3
+ },
+ "errors": [
+  {
+   "answer_words": "The women who sang our teaching left not one line of their own.",
+   "source_words": "This rating does not cover their singing in the churches. That rests only on later men's accounts.",
+   "type": "flattened uncertainty",
+   "tier": 2,
+   "confidence": "sure",
+   "evidence": "syr.limit.f5-women-own-words divergence_note and statement ('It is told, though none of our own writings says so'); syr.core.syriac cautions 9."
+  },
+  {
+   "answer_words": "Their work was serving the congregation: the fast, the watch, the vigil and the singing.",
+   "source_words": "When the light is full, the covenanters keep their fast and go back to their own households and their work in town.",
+   "type": "claim beyond the source",
+   "tier": 2,
+   "confidence": "fairly sure",
+   "evidence": "syr.story.qyama-morning telling; the reply's answer to a question about a day's work presents the covenanters' church service as their whole work and states the singing without the 'later accounts' marking."
+  },
+  {
+   "answer_words": "it does not say what was handed out or how the work ran each day.",
+   "source_words": "burying those who succumbed and treating those who had hope of life, and in a word out of the funds entrusted to him provided day by day hospitality and assistance for all the inhabitants.",
+   "type": "other: understates the source",
+   "tier": 3,
+   "confidence": "unsure",
+   "evidence": "cic/texts/palladius_lausiac-history_clarke1918.txt line 471 (ch. XL.3) gives some outline of the daily work, though the record's absent_detail treats operational particulars as unattested."
+  }
+ ]
+}
