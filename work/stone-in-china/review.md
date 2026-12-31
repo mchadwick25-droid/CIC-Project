@@ -16,3 +16,5 @@ First-time listener and independent reviewer, 31 December 2026, on the draft of 
 **Not verified by either:** the 2025 article on Jingjing and Yisi (publisher refuses automated readers); Deeg 2013; the Luoyang pillar beyond secondary accounts; pronunciations.
 
 **Final wording verified by the reviewer, 31 December 2026.** It asked for four one-line fixes (an earlier emperor; "in China"; "Jingjing wrote"; the prince's poem), made as worded, with its optional ones. The last small trims after that were the writer's.
+
+**Approved by Mark, 31 December 2026,** with one change, made as he worded it ("half the pearl, half the meaning of the teaching"), the 2025 article added to the Reference Brief, and pronunciations checked.

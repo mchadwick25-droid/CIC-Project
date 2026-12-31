@@ -26,7 +26,7 @@ He gave away his pay, and stored up nothing at home. He repaired old monasteries
 
 At the foot, in Syriac, is the name of the priest who set up the stone, Yazdbuzid. Most scholars think that he was Yisi.
 
-Some years later, Jingjing helped a Buddhist monk from India to put one of the Buddhist scriptures into Chinese. The monk did not yet speak Chinese, says a Buddhist record, and Jingjing did not know Sanskrit or the Buddha's teaching. Between them, it says, they had not caught half the pearl. The emperor had the work done again. Jingjing, says the record, should hand on the teaching of *Mishihe*, and the Buddhist monks their own scriptures.
+Some years later, Jingjing helped a Buddhist monk from India to put one of the Buddhist scriptures into Chinese. The monk did not yet speak Chinese, says a Buddhist record, and Jingjing did not know Sanskrit or the Buddha's teaching. Between them, it says, they had not caught half the pearl, half the meaning of the teaching. The emperor had the work done again. Jingjing, says the record, should hand on the teaching of *Mishihe*, and the Buddhist monks their own scriptures.
 
 In 845 another emperor closed thousands of Buddhist monasteries. More than three thousand clergy of other foreign faiths, Christians among them, were ordered back to ordinary life, so that they would "not mix with the customs of China." What became of their people, the order does not say.
 

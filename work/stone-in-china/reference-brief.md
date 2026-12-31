@@ -45,8 +45,8 @@ The stone is a public monument of 781, in Chinese and Syriac, now in the Beilin 
 | Yisi's service | Stone 22-24. The general is Guo Ziyi; the emperor Suzong (756-62). The war is the An Lushan rebellion and its aftermath; the stone speaks only of "turmoil" stilled | Firm as the stone's praise |
 | Yisi's gifts; four monasteries; fifty days; the hungry | Stone 24-26. "Four" could be read "surrounding" (Moule n. 37). The text does not say that he did each act with his own hands, or that all of it fell within the fifty days | Firm as the stone's praise |
 | "Even among the strictest believers" | Stone 26, 清節達娑. *Dasuo* is Persian *tarsa*, "one who fears [God]", a name for Christians. Legge's "Buddhists" is superseded | Firm |
-| Yazdbuzid set up the stone; probably Yisi | Syriac at the foot, EL p. 10. Identified by Gueluy, Pelliot, Moule (p. 43 n. 34), Lieu and Deeg. Ferreira is reported to doubt it; we have not been able to open the 2025 article that discusses this | The first firm, the second probable |
-| Jingjing and the Buddhist monk | T2157 ch. 17; Moule pp. 67-69. The monk is Prajna, from Kapisa, trained in India. Between 786, when he met his patron, and the order of 788 for a new translation | Firm as the Buddhist record's account, which is hostile |
+| Yazdbuzid set up the stone; probably Yisi | Syriac at the foot, EL p. 10. Identified by Gueluy, Pelliot, Moule (p. 43 n. 34), Lieu and Deeg. Johan Ferreira has objected. "From Tukharistan to China", *Journal of Central Asian History* 4.2 (2025), pp. 185 ff., https://doi.org/10.1163/27728668-20250037, records his objection, says that most scholars accept the identification, and finds it persuasive. Mark supplied this from the article; the writer could not open it | The first firm, the second probable |
+| Jingjing and the Buddhist monk | T2157 ch. 17; Moule pp. 67-69. The monk is Prajna, from Kapisa, trained in India. Between 786, when he met his patron, and the order of 788 for a new translation | Firm as the Buddhist record's account, which is hostile. "Half the pearl" is 未獲半珠. "Half the meaning of the teaching" is our explanation, not a quotation; the record goes on to call the sense of their version obscure, 理昧詞疎 |
 | 845 | THY 47: 勒大秦穆護祅三千餘人還俗。不雜中華之風; Moule p. 70. Another history says two thousand | Firm. The figure counts Christians and Zoroastrians together |
 | Found in the 1620s, digging foundations | Semedo; Moule pp. 27-33 | Firm. 1623 or 1625, and the exact place, are disputed |
 | Semedo and India | Semedo. The other Jesuit was Antonio Fernandes, at Cranganore, learned in the books of the St Thomas Christians | Firm as his own report. He was not the first to have the letters read: Terrenz, in Peking, had translated the Syriac by 1629 (Moule p. 33) |
@@ -58,19 +58,29 @@ The stone is a public monument of 781, in Chinese and Syriac, now in the Beilin 
 
 ## Words
 
-- **Jingjiao** 景教 (jing-jyaow). *Jiao* is teaching. *Jing* is bright, brilliant, luminous. Translators have used Illustrious, Luminous and Brilliant. Lieu has proposed that it also carried the sense of "fear" in *tarsa*; this is a suggestion.
-- **Dao** 道 (dow, as in "down"). The Way. The word had different senses in the decree, in Daoist books and on the stone, and should not simply be equated with "the Word" in John's Gospel.
-- **Mishihe** 彌施訶 (mee-shr-huh). The Syriac *Mshiha*, Messiah, by sound. The Buddhist catalogue has the same name by sound, with a different middle character: 彌尸訶.
+- **Jingjiao** 景教. *Jiao* is teaching. *Jing* is bright, brilliant, luminous. Translators have used Illustrious, Luminous and Brilliant. Lieu has proposed that it also carried the sense of "fear" in *tarsa*; this is a suggestion.
+- **Dao** 道. The Way. The word had different senses in the decree, in Daoist books and on the stone, and should not simply be equated with "the Word" in John's Gospel.
+- **Mishihe** 彌施訶. The Syriac *Mshiha*, Messiah, by sound. The Buddhist catalogue has the same name by sound, with a different middle character: 彌尸訶.
 - **Aluohe** 阿羅訶. The Syriac *Alaha*, God, by sound; Buddhist texts use the same characters for another word. Not in the narrative.
 - **The boat of mercy** 慈航. In Buddhist use by the sixth century.
 - **Monk, monastery, scripture** (*seng, si, jing*). The ordinary words for Buddhist ones too.
 
 ## Names
 
-Pronunciations are approximate, from standard Mandarin, and are to be verified before recording.
+Mandarin readings and tones are from Wiktionary, character by character; Eccles and Lieu give the same for Mishihe. The respellings are a guide for an English-speaking narrator. These are modern readings: Tang speakers sounded the names differently.
 
-- **Jingjing** 景淨 (jing-jing), **Aluoben** 阿羅本 (ah-lwaw-bun), **Yisi** 伊斯 (ee-suh), **Chang'an** (chahng-ahn).
-- **Yazdbuzid** (yazd-boo-zeed), a Persian name. **Semedo** (seh-MEH-doo).
+| Name | Reading | Say |
+|---|---|---|
+| Jingjing 景淨 | Jǐngjìng | jing-jing |
+| Jingjiao 景教 | Jǐngjiào | jing-jyow (rhymes with "now") |
+| Aluoben 阿羅本 | Āluóběn | ah-lwaw-bun |
+| Yisi 伊斯 | Yīsī | ee-suh (one short, buzzed final vowel) |
+| Mishihe 彌施訶 | Míshīhē | mee-shir-huh |
+| Dao 道 | Dào | dow (rhymes with "now") |
+| Chang'an 長安 | Cháng'ān | chahng-ahn |
+| Yazdbuzid | Middle Persian *yazadbōzyd*, "God saves" (Lieu's word list) | yazd-boh-ZEED |
+| Semedo | Portuguese. No published transcription found; from the spelling | seh-MEH-doo |
+
 - Aluoben is known only from the Chinese. The Syriac or Persian name behind it is a guess: Yahballaha, Abraham and *rabban*, "teacher", have been suggested.
 
 ## What we do not know
