@@ -60,7 +60,7 @@ timeline([
     (211.35, CARD('You have listened to an empty rumour, and made up a Christ for yourselves.', 'Trypho')),
     (216.3, IMG('draped.jpg', 'A seated man in a cloak · marble, Roman · 1st century BC', key='draped')),
     (223.65, IMG('corinth.jpg', 'Corinth, in Greece · temple built about 700 years before Justin', key='corinth-2')),
-    (227.5, IMG('shepherd.jpg', 'Christ as a shepherd · early Christian stone coffin, Rome · about 270', key='shepherd')),
+    (227.5, IMG('gospel.jpg', 'A page of John’s Gospel, in Greek · papyrus, Egypt · late 2nd century', key='gospel')),
     (235.8, IMG('gold-glass.jpg', 'Jewish glass, with Torah ark, menorah and shofar in gold · Roman · 300–350', fit=(1.0, 1.08, 0.5))),
     (245.0, WORDS([('the Sabbath', 0), ('the feasts', 1.4), ('circumcision', 2.6)], sub='what God had commanded')),
     (249.9, IMG('scroll.jpg', 'The prophet Isaiah, in Hebrew · Jewish scroll from Qumran, Judaea · about 125 BC', key='scroll-2')),

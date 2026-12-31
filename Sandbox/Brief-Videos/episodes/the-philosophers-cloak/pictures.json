@@ -80,11 +80,6 @@
   "source": "https://www.flickr.com/photos/197728070@N04/53641990912/",
   "note": "A Jewish painting. The man is often taken to be Moses or Ezra."
  },
- "scroll.jpg": {
-  "caption": "Isaiah scroll on display, Israel Museum, Jerusalem",
-  "credit": "Photo: Larry Koester · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/larrywkoester/37439752305/"
- },
  "reader.jpg": {
   "caption": "Praying woman and seated reader, sarcophagus in Santa Maria Antiqua, Rome, about 270",
   "credit": "Photo: Michael Gaylard · CC BY 2.0",
@@ -274,5 +269,17 @@
   "credit": "Public domain",
   "source": "https://archive.org/details/bub_gb_JVckxAdPyRsC",
   "note": "The scan is black and white; the paper has been given a colour."
+ },
+ "scroll.jpg": {
+  "caption": "The Great Isaiah Scroll, Qumran, about 125 BC. Israel Museum, Jerusalem",
+  "credit": "Photographs by Ardon Bar Hama · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+  "note": "Also in the film of Justin’s trial."
+ },
+ "gospel.jpg": {
+  "caption": "Papyrus 90, John 18:36–19:1, Oxyrhynchus, Egypt, late 2nd century. Oxford",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Oxford,_Sackler_Library_Ms_P._Oxy._3523_(Papyrus_90)_recto_John_18,_36-19,_1.jpg",
+  "note": "Trypho does not say which Gospel he had read."
  }
 }
