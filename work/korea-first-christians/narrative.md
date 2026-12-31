@@ -12,7 +12,7 @@ No missionary had ever lived among the people of Korea. Peter and his friend stu
 
 Those rites were the heart of a Korean home. When a father or a mother died, the name was written on a small wooden tablet, and there the soul would come to rest. The family bowed before it, and set out food and wine, serving their parents as if they were still alive.
 
-People begged Peter to baptize them, and he did. Then there were arrests. One man was tortured, and died in exile. Peter's friend gave way to his father, and soon afterwards he died. Peter burned his books. But he came back.
+People begged Peter to baptize them, and he did. Then there were arrests. One man was tortured, and died in exile. Peter's friend gave way to his father, and died not long afterwards. Peter burned his books. But he came back.
 
 They had no priest. So in 1786 the Christians met, and chose Peter to say Mass, and he gave ten other men the power to say it too. They put the service together from their books, and they heard confessions. At first, being Korean gentlemen, they would not hear the women's. But the women insisted until they did.
 
@@ -20,7 +20,7 @@ Then one of the ten read one of the books more closely. Any Christian may baptiz
 
 The man wrote to Peter, who shook, he says, to the bone. He quickly had it all stopped, everywhere, and told the Christians what he had done.
 
-It was the end of 1789 before they could send a letter to Beijing. A man disguised as a merchant walked there with it through the winter, written on silk and hidden in cotton wadding. In it Peter confessed everything. There were about a thousand of them now, he said. Was their one small piece of land to be left out of the grace of God?
+It was the end of 1789 before they could send a letter to Beijing. It was written on silk and hidden in cotton wadding, and a man disguised as a merchant walked there with it through the winter. In it Peter confessed everything. There were about a thousand of them now, he said. Was their one small piece of land to be left out of the grace of God?
 
 The missionaries did not scold him, Peter says. He hadn't known. He read their letters nearly a hundred times, and could not stop crying. But there was still no priest. We are like a traveller lost in the dark, he wrote back, who sees a light a long way off, and cannot get to it.
 
@@ -42,6 +42,6 @@ In the winter of 1794 a priest came at last from China. And one of the Christian
 
 In the house of the man who wrote the book there was a servant, who went out to buy the firewood. He came from the people who slaughtered cattle. They were held lower than slaves, and had to live outside the villages. The Christians knew this, and they treated him as a brother. Even the nobles among them welcomed him into their homes.
 
-Then the king died, and in 1801 the government set out to destroy this church. The priest was beheaded. So was the man who had written the book, and on the same day, so was Peter. Peter had given up the faith in writing, more than once. A Christian who wrote about him that year said that it had never come from his heart. Whether he had died a believer, the writer did not know.
+Then the king died, and in 1801 the government set out to destroy this church. The man who had written the book was beheaded, and on the same day, so was Peter. Some weeks later, so was the priest. Peter had given up the faith in writing, more than once. A Christian who wrote about him that year said that it had never come from his heart. Whether he had died a believer, the writer did not know.
 
 The servant was beheaded too. But the Christians remembered a joke of his. For him, he used to say, there were two heavens. One was here on earth, because they treated him far too well for a man like him. The other was in the life to come.

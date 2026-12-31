@@ -64,14 +64,14 @@ Wording in quotation marks is our own English from the Chinese or French.
 | *Not in the story:* the bishop's own letter did reprove Peter for rashly taking up priestly ministry, and told him to go on teaching and baptizing | Dallet 33 | Good |
 | The question about tablets, and the answer | Gouvea | Firm |
 | A missionary had allowed the rites; Rome had since forbidden them | See "The question of the rites" below | Firm, standard history |
-| "Some of them left, and Peter, we are told, was one" | Gouvea; for Peter, Dallet 35 | Good for "some". For Peter, Dallet alone gives the ruling as the moment, and blames fear and ambition. Before it Peter had already asked to be released from caring for the community (Letter 2). He took a government post that autumn (Silk Letter), and office normally meant taking part in the rites |
+| "Some of them left, and Peter, we are told, was one" | Gouvea; for Peter, Dallet 35 | Good for "some". For Peter, Dallet alone gives the ruling as the moment, and blames fear and ambition. Before it Peter had already asked to be released from caring for the community (Letter 2). He took a government post that autumn (Silk Letter), perhaps before the ruling, which left Beijing only in October, had arrived; and office normally meant taking part in the rites |
 | Paul: two books, in his sleeve, copied; tablets burned; mourning and burial without tablet or food | Dallet 38, 47–50; Annals | Firm |
 | The magistrate; Paul's reply | Paul's own narrative, Dallet 40–41 | Good: his own account. "What is right" is the French *vertu*. The magistrate also said that he would have come to reason with Paul had he known sooner. He added that Paul's old uncle was in prison because of him; Paul answered that on hearing it he had come day and night to give himself up |
 | First buried, then admitted burning; "a thing that a workman had made" | Annals; Dallet 48, 52 | Firm. The workman passage is from the written defence, where he still spoke only of burying. He spoke again of the tablets as nothing of his parents when he admitted the burning |
 | "Great father and mother" (大父母) | Annals | Firm: the prosecution's record |
 | The governor's report | Annals | Firm. He also cleared Paul of a rumour that he had thrown away his mother's body. We left this out for length |
 | The king reluctant | Dallet 53; Gouvea ("grieved") | Good; petitions pressed him |
-| A Chinese priest, December 1794; beheaded 1801 | Dallet, lines 17880–17895, 24758; Gouvea | Firm |
+| A Chinese priest, December 1794; beheaded 1801 | Dallet, lines 17880–17895, 21673; Silk Letter; Gouvea (arrival only) | Firm |
 | A book in Korean "so that even simple women and small children" could understand (愚婦幼童 亦能開卷了然) | Silk Letter | Firm |
 | Two out of three were women (婦女居其二) | Silk Letter, of the converts of autumn and winter 1800 | Good: a participant's estimate. Of the rest he says "simple and lowborn people" were one part, and gentlemen very few |
 | The king's death; the persecution of 1801 | Silk Letter; Dallet | Firm. Chongjo died in the summer of 1800 |
