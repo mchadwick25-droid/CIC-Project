@@ -24,24 +24,26 @@ A companion to the narrative: where each claim comes from, how firm it is, what 
 | Three days of weeping and prayer | Diary, same | Firm as the diary's report |
 | The garden, the shingle roof, eight to ten boys, going out at night among the standing corn | Liebich, in Schmid pp. 137-138; Cröger pp. 117-118 | Firm as his memory |
 | About one in the morning; her words; her father listening, pretending, disbelieving, convinced | Diary, in Schmid p. 131 | The oldest account |
-| Children on the hill; 29 August, ten until one | Cröger p. 117; *Memorial Days* (1822), pp. 128-129 | Firm |
-| "Shut their mouths"; heard in the next village | Susanna's life, in Schmid p. 136; Cröger p. 116. The mother was Rosina Fischer's; the village, Strahwalde | One source |
+| Children on the hill day and night; 29 August, girls there from ten until one, boys praying elsewhere | Schmid p. 136 (Susanna's life); Cröger pp. 116-117; *Memorial Days* (1822), pp. 128-129 | Firm |
+| "Shut their mouths"; heard in the next village | Susanna's life, in Schmid p. 136; Cröger p. 116. The mother was Rosina Fischer's; the village, Strahwalde. The account goes on to say that she was rebuked, as Jesus rebuked the Pharisees: by the count, in the archive's text; by "the Lord", in Cröger | One source |
 | The count at a distance, and walking home singing | Spangenberg pp. 85-86, from some who had been among the children | Good |
 | 13 August; enemies embracing | Cröger, following the diary; Cranz pp. 116-118 | Firm |
-| Liebich's view that it all came from that day | Schmid; Cröger p. 118 | Firm as his view |
 | Father's second marriage; Susanna in the little house on the hill, weeping | Cröger p. 134 | One source. It gives no reason for her tears |
-| People told their faults openly | Cröger pp. 134-135; the bands in Cranz p. 115 | Firm |
+| He made light of the congregation's blessing | Cröger p. 135 | Herrnhut's view |
+| He reviled its discipline and led others to; the condition for forgiveness | Cröger p. 244, in what Martin Dober reported saying to him | Herrnhut's charge, reported in 1733 |
+| They shut him out; his dare | Cröger p. 248: "after the exclusion" he had said that now they would see the apostolic power in Herrnhut; now Kühnel must *verkrummen*, become crooked or lame, "otherwise there was nothing in us" | Remembered by his opponents. Not dated: the narrative does not say whether it came before he moved |
 | Kept from meetings; the window; Anna's singing | Cröger p. 197, in his chapter on 1730. Anna is Anna Nitschmann | One source |
 | Sold the house, moved, took Susanna; the tree stump; the old women | Cröger pp. 216-217, summer 1731. The village is Hennersdorf (Großhennersdorf) | One source. Cröger notes that a version printed in 1842 dates it 1733, and rejects that |
-| Lost his money and health; driven to Herrnhut almost daily | Cröger p. 243 | Good: Spangenberg, at the time |
-| 12 August 1733 | Cröger pp. 243-248 | Good: Spangenberg, at the time |
+| Lost his health; driven to Herrnhut almost daily; Mr König's house | Cröger p. 243 | Good: Spangenberg, at the time |
+| Lost his money | Cröger p. 243, in his own introduction | Cröger, 1852 |
+| 12 August 1733: his message, the two visitors (Dober and Krügelstein), led in, taken out, brought back, his words, the kisses, the prayer, the hymn | Cröger pp. 243-248 | Good: Spangenberg, at the time |
 
 ## Words quoted
 
 All are our translations, modernized for the ear.
 
 - **At the building.** "Wir bauen ein Haus, darin sich die Herrlichkeit Gottes offenbaren soll." "Habt ihr etwas dazu?" "Nein, wir verlassen uns auf den Herrn." "Nun, so wirds gehen, ich möchte selbst hinbauen."
-- **Susanna, 6 August.** "Vater! Nun bin ich ein Kind Gottes geworden, und weiß ich auch, wie es meine Mutter war, und noch seyn wird." The archive's text has "still will be"; Cröger p. 114 and the English of 1822 have "still is". We follow the second, which is easier to hear.
+- **Susanna, 6 August.** "Vater! Nun bin ich ein Kind Gottes geworden, und weiß ich auch, wie es meine Mutter war, und noch seyn wird." This is the archive's text (Schmid p. 131). Cröger p. 114 and the English of 1822 end "and still is".
 - **Liebich.** "Das griff unser Herz so an, daß wir nicht mehr so gleichgültig wie sonst zu Bette gehen konnten."
 - **At the boundary.** "Du Gott Abrahams, Isaaks und Jakobs, wenn Du mich erhältst und wieder zu deinem Volke bringst, sollst Du mein Gott sein, und ich will allein für dich leben." Compare Genesis 28:20-21.
 - **Kühnel, 1733.** He had thought "er hätte sich ein hübsch bischen Christenthum zusammengebracht", and "hätte sich wohl auch den Kopf darüber abschlagen lassen, daß er Recht hätte".
@@ -51,7 +53,9 @@ All are our translations, modernized for the ear.
 
 **Two accounts of Susanna's night.** The diary, the older, gives 6 August and her mother's death. Her own life, told forty-three years later, gives Saturday 17 August, after an elder, Melchior Nitschmann, had blessed her on leaving for Moravia; her father searched for her and found her in the well-house at midnight. In 1727 the 17th was a Sunday, and his fatal journey was in 1728. The narrative follows the diary. The later version also says that three other girls were moved at the same hour, each alone.
 
-**We hear only one side.** Everything about Kühnel's quarrel was written by those he quarrelled with. He himself said later that he had been sure he was in the right. In 1802 an archivist destroyed papers critical of the church (Peucker p. 18). One older history adds that he disliked Susanna's closeness to the Moravian girls and that the pastor, Rothe, took his side (Hamilton, 1900, p. 40); we have not traced its source.
+**Did the communion of 13 August start it?** Liebich wrote that he could trace the children's awakening "to nothing else" but the Holy Spirit poured out on the communicants that day (Cröger pp. 118-119). The diary puts Susanna's night a week earlier; her own life puts it four days later. The narrative gives the diary's order and draws no conclusion. Liebich gives no date for the night the boys first heard her.
+
+**We hear only one side.** Everything about Kühnel's quarrel was written by those he quarrelled with. What we know of his case is their charge, his dare, and his own words in 1733 that he had been sure he was in the right. Cröger says some people were estranged because they did not want such plain correction (p. 134), but does not name him there. In the autumn of 1731 Herrnhut prayed for his family, who "no longer laid waste our vineyard" (p. 217). More than eight weeks before he came back they had thought of offering him peace, and held off because a co-elder felt against it (p. 243). In 1802 an archivist destroyed papers critical of the church (Peucker p. 18). One older history adds that he disliked Susanna's closeness to the Moravian girls and that the pastor, Rothe, took his side (Hamilton, 1900, p. 40); we have not traced its source.
 
 **His illness.** Spangenberg wrote that God had "visited him with severe illness and shattered all his bones". The narrative reports that belief as Herrnhut's.
 
@@ -69,11 +73,11 @@ All are our translations, modernized for the ear.
 
 ## Pronunciation
 
-Herrnhut, HAIRN-hoot. Kühnel, KÜ-nel (rounded *ü*, long). Susanna, zoo-ZAH-nah, or the English form. Zinzendorf, TSIN-tsen-dorf. Jakob Liebich, YAH-kop LEE-bikh (soft *ch*). Spangenberg, SHPANG-en-bairk. Moravia, mo-RAY-vee-a. Jakob, Spangenberg and Kühn- were checked in German Wiktionary; the rest are by rule. To be checked before recording.
+Herrnhut, HAIRN-hoot. Kühnel, KÜ-nel (rounded *ü*, long). Susanna, zoo-ZAN-ah, or the English form. König, KÖ-nikh (long, rounded *ö*). Zinzendorf, TSIN-tsen-dorf. Jakob Liebich, YAH-kop LEE-bikh (soft *ch*). Spangenberg, SHPANG-en-bairk. Moravia, mo-RAY-vee-a. Jakob, Spangenberg and Kühn- were checked in German Wiktionary; the rest are by rule. To be checked before recording.
 
 ## Left out
 
-The Berthelsdorf girls and the count's birthday address; the all-night prayer of 18 August; the hourly intercession; Anna Nitschmann's own memories ("convert yourselves first, and then teach me") and her choice by lot as eldress at fourteen; Julie Quitt, one of the first four girls, who died at twelve; Melchior Nitschmann, who died in prison in 1729; Liebich's list of the places where the boys wept. Several deserve stories of their own.
+The Berthelsdorf girls and the count's birthday address; the all-night prayer of 18 August; the hourly intercession; Anna Nitschmann's own memories ("convert yourselves first, and then teach me") and her choice by lot as eldress at fourteen; Julie Quitt, one of the first four girls, who died at twelve; Melchior Nitschmann, who died in prison in 1729; Liebich's list of the places where the boys wept; his view of 13 August (above). Several deserve stories of their own.
 
 ## Pictures
 
