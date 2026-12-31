@@ -22,14 +22,14 @@ A companion to the narrative: where each claim comes from, how firm it is, what 
 | Bitter quarrels; rules agreed and elders chosen in May 1727, Kühnel among them | Cranz pp. 114-115; Cröger pp. 74, 134; Peucker | Firm |
 | His wife's death on 2 May, "with great joyfulness"; Susanna eleven | Diary, in Schmid p. 131 | Firm |
 | Three days of weeping and prayer | Diary, same | Firm as the diary's report |
-| The garden, the shingle roof, eight to ten boys, going out at night among the standing corn | Liebich, in Schmid pp. 137-138; Cröger pp. 117-118 | Firm as his memory |
+| The garden, the shingle roof, eight to ten boys, going out at night among the standing grain | Liebich, in Schmid pp. 137-138; Cröger pp. 117-118 | Firm as his memory |
 | About one in the morning; her words; her father listening, pretending, disbelieving, convinced | Diary, in Schmid p. 131 | The oldest account |
 | Children on the hill day and night; 29 August, girls there from ten until one, boys praying elsewhere | Schmid p. 136 (Susanna's life); Cröger pp. 116-117; *Memorial Days* (1822), pp. 128-129 | Firm |
 | "Shut their mouths"; heard in the next village | Susanna's life, in Schmid p. 136; Cröger p. 116. The mother was Rosina Fischer's; the village, Strahwalde. The account goes on to say that she was rebuked, as Jesus rebuked the Pharisees: by the count, in the archive's text; by "the Lord", in Cröger | One source |
 | The count at a distance, and walking home singing | Spangenberg pp. 85-86, from some who had been among the children | Good |
 | 13 August; enemies embracing | Cröger, following the diary; Cranz pp. 116-118 | Firm |
 | Father's second marriage; Susanna in the little house on the hill, weeping | Cröger p. 134 | One source. It gives no reason for her tears |
-| He made light of the congregation's blessing | Cröger p. 135 | Herrnhut's view |
+| (Brief only) He slighted the congregation's blessing at his second wedding | Cröger p. 135 | Cröger's own remark, 1852 |
 | He reviled its discipline and led others to; the condition for forgiveness | Cröger p. 244, in what Martin Dober reported saying to him | Herrnhut's charge, reported in 1733 |
 | They shut him out; his dare | Cröger p. 248: "after the exclusion" he had said that now they would see the apostolic power in Herrnhut; now Kühnel must *verkrummen*, become crooked or lame, "otherwise there was nothing in us" | Remembered by his opponents. Not dated: the narrative does not say whether it came before he moved |
 | Kept from meetings; the window; Anna's singing | Cröger p. 197, in his chapter on 1730. Anna is Anna Nitschmann | One source |
