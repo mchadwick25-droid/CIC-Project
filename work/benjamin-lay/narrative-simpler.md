@@ -12,7 +12,7 @@ Sarah was a Quaker minister. One day she hurried into the house of another Quake
 
 Sarah often told Benjamin that she was in danger in that place. The danger was of being "leavened into the very nature of the inhabitants, pride and oppression." Leaven is like yeast. A little of it works its way through all the dough.
 
-It had happened to him, Benjamin confessed. Of the beatings he wrote, "I have been sorry for it many times, and it does grieve me to this day." The far worse thieves were the Christians who had stolen them from their own country, and taken husbands from wives, and children from their parents. And of the hungry ones who came to the shop and got nothing: "Shall I ever forget them?"
+It had happened to him, Benjamin confessed. Of the beatings he wrote, "I have been sorry for it many times, and it does grieve me to this day." To him, the far worse thieves were the Christians who had stolen these people from their own country, and taken husbands from wives, and children from their parents. And of the hungry ones who came to the shop and got nothing: "Shall I ever forget them?"
 
 So the Lays left Barbados. They went back to England, and then, in 1732, they crossed the ocean to Pennsylvania, where there were many Quakers. There, too, Quakers owned slaves. Even some of their ministers did.
 
@@ -20,11 +20,11 @@ Benjamin was not the first Quaker to say that this was wrong. But he said it in 
 
 In Philadelphia, a man at breakfast with his family asked him to sit down and eat. "Dost thou keep slaves in thy house?" said Benjamin. The man did. "Then I will not partake with thee of the fruits of thy unrighteousness."
 
-Outside the city he built a cottage that looked like a cave. He spun the thread for his own clothes. He would not use anything that came from the work of slaves.
+Outside the city he built a cottage that looked like a cave. He spun his own thread and made his own clothes. He would not use anything that came from the work of slaves.
 
 Then Sarah died. Benjamin wrote down the joke about the little man who had gone all over the world to find his wife. "But we, alas, are parted!"
 
-He put it in a book against slavery. The people sold as slaves, it said, had been captured in war. Quakers would not fight in a war, but they would buy the people who were captured in it. We claim that we do not carry swords, but we "carry a worse thing in the heart."
+He put it in a book against slavery. Quakers would not fight in a war, says the book, but they would buy the people who were captured in it. We claim that we do not carry swords, but we "carry a worse thing in the heart."
 
 In September 1738, Quakers from all around came to the town of Burlington, in New Jersey, for their great meeting of the year. By then Benjamin's own meeting had expelled him. He had quarrelled with Quakers for years, in England too, and not about slavery alone. But he came.
 
@@ -38,4 +38,4 @@ When he was old and weak, the story goes, a visitor came with news. Quakers who 
 
 The news was not quite true. The Quakers had only acted against members who bought or sold people. Those who owned slaves were urged to free them, but they could keep them. The rule that Benjamin gave thanks for did not come until 1776. Others had worked for it too, and no one can say how much of it was his doing.
 
-But thirty years after he died, a Philadelphia doctor, Benjamin Rush, wrote that there had been a time when nearly every child in Pennsylvania knew the name of Benjamin Lay. He called him "the pioneer of that war" against slavery. And in many houses in Philadelphia, the city where he would not sit down to breakfast, his picture was still to be seen.
+But there had been a time when nearly every child in Pennsylvania knew the name of Benjamin Lay. Benjamin Rush, a Philadelphia doctor, called him "the pioneer of that war" against slavery. And thirty years after he died, in many houses in Philadelphia, the city where he would not sit down to breakfast, his picture was still to be seen.
