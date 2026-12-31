@@ -32,4 +32,7 @@
 **For Mark to decide**
 1. The ending on Emeritus, rather than on how long the Donatists lasted (one sentence before it).
 2. The term "Donatist": used by the narrator after saying plainly that it was their opponents' name.
-3. The judge's death is told in two sentences, to say what became of him; it could go to the Brief.
+3. The judge's execution in 413 is in the Brief, not the narrative. The plan first had it; the plan reviewer advised that it opens a second story just before the ending.
+4. Length: about 1,400 words, roughly 8 to 9 minutes, at or just over the top of the range.
+
+**Changed after the plan review.** The reason for the roll call and the violence on both sides are given before the exchanges. The offer about the chairs moves next to the refusal to sit. Emeritus is introduced early, on memory and writing. Augustine's "good brother, bad brother" leads into the parable.

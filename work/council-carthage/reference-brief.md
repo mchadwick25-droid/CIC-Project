@@ -25,7 +25,7 @@ The Donatist voice in this story is unusually direct: it was taken down by three
 | 1 June 411, hall of the public baths | G 1.1: the *secretarium* of the Baths of Gargilius | Firm |
 | "I am here" / "I recognize him" | G 1.112 and throughout: *Praesto sum. … Agnosco illum* | Firm. The other bishop was usually from the same town |
 | "He was my priest" | G 1.128, Donatus of Bamaccora: *Agnosco illum; presbyter meus fuit* | Firm. The man had been a Donatist priest and was now the Catholic bishop. "Priest" renders *presbyter* |
-| Nearly three hundred names on each list | G 1.213–216; Br. 1.14: 279 Donatist, including absent men signed for; 266 Catholic, and 20 more in person | Firm as the office's count. Modern counts differ by a few |
+| Each side counted nearly three hundred bishops | G 1.213–216; Br. 1.14: 279 Donatist, including absent men signed for; 266 Catholic, and 20 more in person | Firm as the office's count. Modern counts differ by a few |
 | Scriptures surrendered; Caecilian; inquiries | Optatus 1.13–27; Br. 3; the sentence | The charge was made; Caecilian and Felix of Abthugni were cleared. Whether Felix was guilty is still discussed. The Donatists chose Majorinus, then Donatus; the inquiries followed |
 | Baptized again; sacraments are Christ's | Augustine, *On Baptism, against the Donatists*, and *Answer to Petilian* (NPNF I.4) throughout; G 3.258 on baptism outside the church | Firm. The Donatists did not call it a second baptism: the first, in their view, had been none |
 | Could not give holy things; shared the guilt | Petilian, quoted in *Answer to Petilian* 1: "He who receives faith from the faithless receives not faith, but guilt"; the letter in G 3.258 | Firm for their leaders |
@@ -55,7 +55,7 @@ The Donatist voice in this story is unusually direct: it was taken down by three
 | Documents; sent out; night | Br. 3.10–25; Post gesta 12.16 | Catholic account only |
 | The judgement | *Sententia cognitoris*, published 26 June 411 | Firm for the edict. It is addressed to officials and landowners, and may not be word for word what he read that night (Br. 3.25) |
 | Bribery; appeal | Post gesta 1.1; Emer. 2; Possidius 13–14 | That they said it is reported by their opponents. No evidence of a bribe |
-| The law | CTh 16.5.52, 30 January 412 | Firm as law; how far it was enforced varied. Fines rose by rank; Circumcellions ten pounds of silver; wives separately; slaves by "warning"; all property lost by those who persisted. The Code does not say that the law answered the appeal; the narrative does not claim it |
+| The law | CTh 16.5.52, 30 January 412 | Firm as law; how far it was enforced varied. Fines rose by rank; Circumcellions ten pounds of silver; wives separately; slaves by "warning"; all property lost by those who persisted; churches and their lands to the Catholics. The Code does not say that the law answered the appeal; the narrative does not claim it |
 | Many joined, some never did | Emer. 2; Possidius 13; *Against Gaudentius* | Firm in outline |
 | Nearly two hundred years later | Gregory the Great, Register 2.46 (Ewald), July 592, and others | The letters are firm. Whether his "Donatists" were an unbroken community is debated (R. A. Markus and others) |
 | Read aloud every year in Lent | Emer. 4: Carthage, Thagaste, Constantina, Hippo | Augustine's statement |

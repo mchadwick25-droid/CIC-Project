@@ -18,13 +18,13 @@ It was because of Petilian that the names were being called. He suspected that s
 
 "I am here," said one Catholic after another. "There is unity there." They meant that their towns had no Donatists. "If the name of the Donatists is heard there," said one, "it is stoned."
 
-Both sides had much to remember. For a hundred years, the Donatists said, their priests had been killed or driven into exile. Catholic clergy had been beaten, and even blinded, by armed bands who took the Donatists' part.
+Both sides had much to remember. For a hundred years, the Donatists said, many of their priests had been killed or driven into exile. Catholic clergy had been beaten, and even blinded, by armed bands who took the Donatists' part.
 
 One Catholic said that his rival was there, but alone, without a people. "Because you pulled down houses," the man answered, "and persecuted me."
 
 Another Catholic wished that every place could enjoy the old unity of his own town. "The unity of innocence and crime is an evil unity," said Petilian. "The two cannot be mixed."
 
-Then one Donatist came forward when his rival was named. "I recognize my persecutor," he said.
+Then one Donatist came forward when his rival named him. "I recognize my persecutor," he said.
 
 It took all day, and the bishops stood. Marcellinus was troubled to sit while so many venerable men were on their feet, and he asked them to sit down. Petilian thanked him. But they were not ashamed to stand, he said. Christ himself had stood before the governor.
 
