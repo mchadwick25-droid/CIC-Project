@@ -106,3 +106,13 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 - ***The Church and My Family*** (the Christians of Anatolia, 10:34) was approved on 2026-12-31: "Approve the video". At Mark's request the film leaves out the passage on the women raped in the raids; its reference document says so in one line. The approved text and full recording are unchanged. Whether the passage stays in the Tree's text and audio is not settled. Mark approved the use of twelve pictures from W. M. Calder, *Monumenta Asiae Minoris Antiqua* I (1928): public domain in the United States, possibly protected in Britain until the end of 2030. Its sources page and working files are in this change.
 - **The picture library** is on the branch `claude/picture-library`: every picture used in a film, with its credit, source and the films that used it. Mark, 2026-12-31: "i want to prioritise new pictures so we are not just using the same pictures over and over again, but some are needed in multiple videos".
 - The steps and scripts from text to film are in `production-tools/`.
+
+## 2026-12-31: sixteen YouTube Shorts
+
+- **What they are:** vertical Shorts of 46 to 59 seconds, each from one story in a film. Mark listed ten. He asked for others that would "get the word out", so six more were added, one from each film his list did not use.
+- **How they were approved:** Mark saw a silent preview and the script of each, with the cost, and said "Record all sixteen", up to 10,000 ElevenLabs credits.
+- **Two of his titles were changed before he approved them:** "When a Bishop Was Told to Sit on the Floor", because the handbook gives an instruction and no such event is recorded; and "What Did Early Christians Put on Their Gravestones?", because the stones are of the 250s.
+- **Checks:** an independent reviewer compared the scripts with the approved narrations and Reference Briefs, and its corrections were made. Every quotation is word for word in the approved narration. The recordings were read back by speech recognition.
+- **Recording:** Daniel, with the settings in `Recording_Settings.md`; 5607 credits, including one retake and four short name tests for "Candida". The respelling "Canndidduh" was heard as "Candidoo"; "Candidda" is right.
+- **Sound:** raised to about −16 LUFS for phones. Pauses were shortened in three Shorts, and *The Philosopher and the Old Man by the Sea* plays 5% faster, to stay under a minute.
+- **Where things are:** scripts, renderer and the recordings with their word timings in `Sandbox/Brief-Videos/shorts/`; the YouTube text comes from `production-tools/shorts_upload.py`. The finished videos are not in the repository. Mark uploads them.
