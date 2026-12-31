@@ -1,0 +1,36 @@
+{
+ "third-century-anatolia": {
+  "file": "the-church-and-my-family.mp3",
+  "bytes": 5325470,
+  "chars": 8835,
+  "text_sha256": "6f6ae36a5983ee5a61b66907f59c031983b052e697689c5fd34978f52c23592d",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "yxY996s9MlvPH9EgPKEG",
+  "attempts": 1,
+  "credits": 3912,
+  "targetLufs": -23.5,
+  "seconds": 665.6,
+  "narrative": "work/third-century-anatolia/narrative.md",
+  "narrativeBranch": "claude/narrative-third-century-anatolia-story",
+  "textCommit": "1f8605542ebbe0652ba1b656e628095d43e89a02",
+  "respellings": {
+   "christos": "kristoss",
+   "Pleonexia": "Pleonexeea",
+   "Achan": "Aiken",
+   "Euphrosynus": "Yoofrossynus",
+   "Neocaesarea": "Neosessareea",
+   "Boradoi": "Buh Roddoy",
+   "Eusebius": "Yoosebius",
+   "Novatian": "Novayshun"
+  },
+  "fileSha256": "9fc2d8d28bbefc8440f7346557eef6b4aa332ce63922576e1c75b75d80d7db25"
+ }
+}
