@@ -6,7 +6,6 @@ from engine.m1 import gates
 from engine.m1 import profile_readability as pr
 
 FIXTURES = Path(__file__).parent / "fixtures" / "profile_bar"
-BAR = pr.REPO / "Build/Ministry/Features/Church-Family-Tree/Who-Profiles/bar"
 
 EXPECTED = {
     "origen": (8.9, 74.7),
@@ -54,13 +53,6 @@ def test_each_bar_brief_passes_both_checks(name):
 def test_grade_is_the_full_text_grade(name):
     text = pr.normalize(_text(name))
     assert pr.grade_profile_text(text).fk == gates.grade_text(text)["fk"]
-
-
-def test_fixtures_match_the_bar_when_it_is_present():
-    if not BAR.is_dir():
-        pytest.skip("the bar folder is not in this checkout")
-    for name in EXPECTED:
-        assert (BAR / f"{name}.brief.txt").read_text(encoding="utf-8") == _text(name)
 
 
 def test_flat_prose_under_the_floor_passes_with_a_note():
@@ -126,14 +118,6 @@ def test_names_out_raises_reading_ease_and_leaves_grade_alone():
     assert score.fk_names_out < score.fk
 
 
-def test_is_profile_brief():
-    root = "Build/Ministry/Features/Church-Family-Tree"
-    assert pr.is_profile_brief(f"{root}/Who-Profiles/era4/batch11/al-tabari.brief.txt")
-    assert pr.is_profile_brief(f"{root}/Council-Profiles/era7/council-of-trent.brief.txt")
-    assert not pr.is_profile_brief(f"{root}/Who-Profiles/era4/batch11/al-tabari.card.json")
-    assert not pr.is_profile_brief("engine/m1/tests/fixtures/profile_bar/origen.brief.txt")
-
-
 def test_main_exit_status(tmp_path, capsys):
     good = tmp_path / "good.brief.txt"
     good.write_text(_text("origen"), encoding="utf-8")
@@ -174,42 +158,6 @@ def test_a_name_seen_only_at_sentence_starts_is_not_counted():
 
 def test_an_all_capitals_word_inside_a_sentence_counts_as_a_name():
     assert pr.proper_name_forms("They carved SPQR on the stone and left.") == {"SPQR"}
-
-
-def _git(repo, *args):
-    import subprocess
-
-    subprocess.run(
-        ["git", "-c", "user.name=t", "-c", "user.email=t@example.invalid", *args],
-        cwd=repo, check=True, capture_output=True, text=True,
-    )
-
-
-def test_changed_brief_names_skips_a_pure_move_and_keeps_a_move_with_an_edit(tmp_path):
-    root = tmp_path / "Build/Ministry/Features/Church-Family-Tree/Who-Profiles"
-    (root / "era1").mkdir(parents=True)
-    for name in ("origen", "john-chrysostom", "ephrem-the-syrian"):
-        (root / "era1" / f"{name}.brief.txt").write_text(_text(name), encoding="utf-8")
-    (root / "era1" / "origen.card.json").write_text("{}", encoding="utf-8")
-    _git(tmp_path, "init", "-q", "-b", "main")
-    _git(tmp_path, "add", "-A")
-    _git(tmp_path, "commit", "-q", "-m", "base")
-    _git(tmp_path, "checkout", "-q", "-b", "work")
-    (root / "era2").mkdir()
-    _git(tmp_path, "mv", str(root / "era1/origen.brief.txt"), str(root / "era2/origen.brief.txt"))
-    _git(tmp_path, "mv", str(root / "era1/john-chrysostom.brief.txt"), str(root / "era2/john-chrysostom.brief.txt"))
-    moved = root / "era2/john-chrysostom.brief.txt"
-    moved.write_text(moved.read_text(encoding="utf-8") + "\nHe was buried there.\n", encoding="utf-8")
-    (root / "era2" / "new.brief.txt").write_text(FLAT, encoding="utf-8")
-    (root / "era1" / "origen.card.json").write_text('{"a": 1}', encoding="utf-8")
-    _git(tmp_path, "rm", "-q", str(root / "era1/ephrem-the-syrian.brief.txt"))
-    _git(tmp_path, "add", "-A")
-    _git(tmp_path, "commit", "-q", "-m", "work")
-    prefix = "Build/Ministry/Features/Church-Family-Tree/Who-Profiles/era2/"
-    assert sorted(pr.changed_brief_names("main", repo=tmp_path)) == [
-        prefix + "john-chrysostom.brief.txt",
-        prefix + "new.brief.txt",
-    ]
 
 
 def test_main_returns_2_for_a_brief_that_cannot_be_read(tmp_path):

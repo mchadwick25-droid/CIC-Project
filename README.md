@@ -41,14 +41,13 @@ version of Church in Conversation is checked there before promotion. See "How th
 ## Build — everything that builds or governs the system, not itself part of what runs it
 
 Moved under one top-level `Build/` (2026-09-26, Live/Build split) so the root shows only
-the Live zone plus `Archive/` by default. `tools/` splits across this line: the 16 scripts
-GitHub workflows run (`build_tree_site.mjs`, `check_brief_variety.py`, `check_card_containment.py`,
+the Live zone plus `Archive/` by default. `tools/` splits across this line: the 11 scripts
+GitHub workflows run (`build_tree_site.mjs`, `check_card_containment.py`,
 `check_live_commentary.py`, `check_no_embedded_world_data.py`, `check_open_gaps_numbers.py`,
-`check_paths.py`, `check_spelling.py`, `check_standard_lock.py`, `check_tree_overlap.py`,
-`list_second_readings.py`, `list_story_status.py`, `live_watch.py` (the scheduled check on the
+`check_paths.py`, `check_spelling.py`, `live_watch.py` (the scheduled check on the
 production engine), `repin_stale_worlds.py`, `slim_map_data.mjs` and `validate-census.mjs`) stay at
 root `tools/`, with the tests for them in `tools/tests/`. A few hand-run scripts also remain there
-(`build_answers_sidecar.py`, `build_search_index.mjs`, `cft_usage_report.py`, `check_brief_craft.py`,
+(`build_answers_sidecar.py`, `build_search_index.mjs`, `cft_usage_report.py`,
 `check_tree_domains.mjs`, `cut_source_excerpts.py`, `verify_world_source_citations.py`,
 `verify_world_source_docs.py`); every other script moved to
 `Build/tools/` with the rest below.
