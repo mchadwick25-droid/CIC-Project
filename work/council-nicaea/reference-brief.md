@@ -25,7 +25,6 @@ Firmness: **A** contemporary or documentary; **B** a participant or near-contemp
 |---|---|---|
 | Eusebius writes home; rumour; the word explained | Letter, in Theodoret, *Church History* 1.11 (NPNF 3, pp. 49–51); Socrates 1.8; Urk. 22 | A |
 | His church's faith, received at baptism | Same, Urk. 22.3–5 | A |
-| Psalms and songs calling Christ God | An unnamed writer, probably at Rome, early third century, in Eusebius, *Church History* 5.28.5 (NPNF 1, p. 247) | A for the text; not evidence for Caesarea or Alexandria |
 | Arius to Alexander | Athanasius, *De Synodis* 16 (NPNF 4, p. 458); Urk. 6 | A, through an opponent |
 | "He was not"; "We are persecuted" | Arius to Eusebius of Nicomedia, Theodoret 1.4 (NPNF 3, p. 41); Urk. 1 | A, through an opponent |
 | "From nothing" | Same letter: "we say that He is of the non-existent. And this we say, because He is neither part of God, nor of any essential being" | A |
@@ -54,7 +53,7 @@ Firmness: **A** contemporary or documentary; **B** a participant or near-contemp
 | Arius recalled, his creed | Socrates 1.25–26 | A for the creed; date about 327 |
 | Asked if he would accept the creed, he assented | Socrates 1.25 | C |
 | Athanasius refuses him | Socrates 1.27. Athanasius became bishop in 328 | C |
-| The general killed in Constantinople | Hermogenes, sent to remove Bishop Paul, about 342: Socrates 2.13 | C, by a historian on Paul's side |
+| The general killed in Constantinople | Hermogenes, sent to remove Bishop Paul, about 342: Socrates 2.6, 2.13 | C, by a historian on Paul's side |
 | All talk of "being" struck out | Creed of 359–360, *De Synodis* 30: the word "being unknown by the people, caused offence, because the Scriptures contain it not" | A |
 | *Homoousios* in the creed still said | Creed linked with Constantinople, 381 (NPNF 14, p. 163). "Of one being with the Father" is the modern ecumenical English wording | A |
 | Potamon's death | Athanasius, *History of the Arians* 12, written about 358 | B; the only source |
@@ -64,7 +63,6 @@ Old translations were put into present-day English and compared with the Greek a
 
 | Narrative | Published wording |
 |---|---|
-| "How many psalms and songs, written by faithful brothers from the beginning, sing of Christ, the Word of God, and call him God." | "And how many psalms and hymns, written by the faithful brethren from the beginning, celebrate Christ the Word of God, speaking of him as Divine." (NPNF; Greek *theologountes*) |
 | "We acknowledge one God, alone everlasting, alone without beginning"; "but not like one of the creatures" | "We acknowledge One God, alone Ingenerate, alone Everlasting, alone Unbegun ... perfect creature of God, but not as one of the creatures" (NPNF) |
 | "We are persecuted because we say that the Son has a beginning, but God is without beginning." | "We are persecuted, because we say that the Son has a beginning, but that God is without beginning." (NPNF) |
 | "Give me back my quiet days and untroubled nights." | "Restore me then my quiet days, and untroubled nights" (NPNF) |
@@ -101,6 +99,8 @@ Pronunciations are approximate and must be verified before recording: Eusebius, 
 **What did Constantine decide?** He called and paid for the council, joined in its discussions and enforced its result. He was not a bishop and did not sign. He was baptized only shortly before he died in 337, by Eusebius of Nicomedia according to Jerome's *Chronicle*.
 
 ## Worship
+An earlier writer, probably at Rome in the early third century, asked: "How many psalms and hymns, written by the faithful brethren from the beginning, celebrate Christ the Word of God, speaking of him as Divine" (Eusebius, *Church History* 5.28.5). He was answering people who held that Christ was only a man, which Arius did not.
+
 Alexander, before the council, says that the Son is "worshipped by all" and calls his "the church which worships the divinity of Christ". Years later Athanasius pressed the point: those who call the Lord a creature, and worship him, do what they blame in pagans (*To the Bishops of Egypt* 13); and what is baptism into the name of a creature (*Against the Arians* 2.41–42)? We cannot show that this was argued in the hall. That Arius and his friends went on worshipping Christ is a fair inference; later followers shared prayers and hymns with their opponents (Philostorgius 3.14).
 
 The council's twentieth canon does concern common prayer: on Sundays, and through the fifty days after Easter, all are to pray standing.

@@ -333,3 +333,54 @@ This was a reading on the page, not a listening test. I wrote the step 1 answers
 - *Structural:* the ending returns to the word. The plan reviewer advised ending on Potamon without reflection; the first-time reader and Reviewer B both missed the word's later history. The last paragraph is therefore factual.
 - *Accessibility:* the "image of God" step completed; "did away with the Son" explained; only one Greek word is now spoken.
 - *Declined:* an early hint of Eusebius's trouble (optional); "Eusebius had some explaining to do" stays, since the letter itself is an explanation; the book-burning stays with the council, the date being disputed in the Brief.
+
+### Reviewer B, verification of the revised wording
+
+**VERDICT: SOUND, WITH TWO LOCAL CORRECTIONS.** All my earlier findings are resolved, and the changes introduce no new factual error.
+
+**CORRECT**
+
+1. **The earlier writer** (moderate). "Christians had sung to him for generations. 'How many psalms…'"
+   - In *Church History* 5.28.1–5 this writer is answering people who taught that Christ was "a mere man". Placed inside Alexander's reply, he seems to refute Arius, who also called the Son God.
+   - The linking sentence states the writer's claim as fact.
+   - Replace both with: "About a century earlier, a writer answering people who said that Christ was only a man had asked, 'How many psalms and songs…?'"
+   - Or cut the passage. "Worshipped by all" and "worships the divinity of Christ" carry the worship theme.
+
+2. **The general** (moderate).
+   - Socrates 2.13 says Hermogenes was sent to expel Bishop Paul and used soldiers. Without that, the crowd seems unprovoked. It is also a single later source, unattributed.
+   - That Paul's supporters held to Nicaea is sound (2.6: "defenders of the orthodox faith").
+   - Suggested: "In Constantinople, the historian Socrates says, a general came with soldiers to drive out a bishop who held to Nicaea, and the bishop's defenders dragged him through the streets and killed him."
+   - Brief: add 2.6 to that row.
+
+**MINOR**
+
+- Arius's assent matches Socrates 1.25 but rests on him alone. Optional: "Arius, says Socrates, readily agreed".
+- Brief quotation table: the psalms quotation ends with a full stop, the narrative with a question mark.
+
+**CHECKED AND SOUND**
+
+- "From nothing": matches Theodoret 1.4, including his reason.
+- "The church… that worships the divinity of Christ": Urk. 14.6.
+- "Image of God": a fair account of *De Decretis* 20 ("common to us and the Son").
+- "There was once when he was not"; the eyes and mines, now without Egypt; Athanasius "soon" bishop.
+- "No Son at all": fairly explains Socrates 1.23 on Sabellius.
+- Closing paragraph: *De Synodis* 30 gives both reasons, unknown to the people and not in Scripture. The creed linked with 381 has the word (NPNF 14). The narrative does not equate it with the creed of 325, and the Brief explains the difference.
+- Otherwise the Brief matches. Its note that "perfect God" rests on a disputed text corrects my earlier suggestion; I did not check that textual point.
+
+**AS A WHOLE**
+
+Once 1 and 2 are made, nothing misleads. Both sides now have their reasons and their violence, and the ending says how long the quarrel ran and what became of the word.
+
+**LENGTH**
+
+1,475 words with title: by estimate, just under 10 minutes at 150 words a minute, above the 4–8 assigned. The benchmarks run 1,423 and 1,573 words, and the additions repaired real gaps, so I think it is justified. If it must be shorter, cut the earlier-writer passage first. I changed no files.
+
+### What was done
+
+- The "psalms and songs" passage was cut, one of the two remedies offered, and moved to the Brief with its true context.
+- The sentence on the general was replaced with the reviewer's wording. The historian is now named, since he is cited twice. These last changes used the reviewer's own remedies and were not sent back again.
+- *Declined:* attributing Arius's assent aloud; the Brief records that it rests on Socrates.
+
+No new first-time reader was asked for: the structure did not change apart from the closing paragraph. **Not independently read as a listener would meet it:** that paragraph.
+
+**Length:** 1451 words, about nine and a half minutes at 150 words a minute, above the 4 to 8 minute guide. The two benchmarks are 1,423 and 1,573 words.
