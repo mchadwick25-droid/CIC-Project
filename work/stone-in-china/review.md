@@ -18,3 +18,14 @@ First-time listener and independent reviewer, 31 December 2026, on the draft of 
 **Final wording verified by the reviewer, 31 December 2026.** It asked for four one-line fixes (an earlier emperor; "in China"; "Jingjing wrote"; the prince's poem), made as worded, with its optional ones. The last small trims after that were the writer's.
 
 **Approved by Mark, 31 December 2026,** with one change, made as he worded it ("half the pearl, half the meaning of the teaching"), the 2025 article added to the Reference Brief, and pronunciations checked.
+
+# Supplementary revision for historical context, 31 December 2026
+
+Mark reopened the text. Reviews of the revised story:
+
+- **First-time listener, first pass (1,248 words):** seven of eight questions answered; "why a monument?" went by too fast. The Yazdbuzid paragraph was reordered to end on the community's own words.
+- **Historical reviewer:** no factual error that changes the story. Two inexact quotations corrected (Li Zhizao, the Luoyang pillar); Li's remark on those startled by Christianity added; the emperor who fled in 756 identified as the one who wrote the name board in 744.
+- **Second listener, revised wording (1,260 words):** all eight questions answered; the ending lands. The translation episode was a dip, and its opening was rewritten afterwards. This reader had seen some project background and was not wholly cold.
+- **Final historical check, after the last trims:** ready. Every quotation agrees with its source and every claim has a row in the Reference Brief. One optional word changed since, as the reviewer suggested ("The stone calls").
+
+Awaiting Mark's approval. Not recorded or published.
