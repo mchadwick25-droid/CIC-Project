@@ -1,0 +1,67 @@
+{
+ "latin-pastoral": {
+  "file": "many-grains.mp3",
+  "bytes": 5642284,
+  "chars": 9131,
+  "text_sha256": "ea7bd9e9112ecba395eda9394df5d9f50d3566259e8f76aaa0c3f31ed6389039",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "mCwsbohnwCkhe7FyjRkY",
+  "attempts": 1,
+  "credits": 4065,
+  "targetLufs": -23.5,
+  "seconds": 705.2,
+  "narrative": "work/latin-pastoral/narrative.md",
+  "narrativeBranch": "claude/narrative-latin-pastoral-story",
+  "textCommit": "416f2ec4b550a9febf5f68f3d489eddef0274db0",
+  "respellings": {
+   "Donatus": "Donaytus",
+   "traditores": "tradi toe rays",
+   "Laetitia": "Lay teet see-ah",
+   "gratias": "grotsyahs",
+   "sacramentum": "sahkrahmentoom",
+   "trinitas": "treenitahss",
+   "Donatist": "Donnatist"
+  },
+  "fileSha256": "1b7366d10151294b19a19d47844ea50ac097871cc359203787aa0db6acffd344",
+  "repairs": [
+   {
+    "paragraph": "When the persecution ended",
+    "credits": 274,
+    "request": "Kapirh7k6X4LWb61IX9O"
+   },
+   {
+    "paragraph": "Some thirty-five years later",
+    "credits": 136,
+    "request": "qjXry9JvDcYYdqRxu5Bl"
+   },
+   {
+    "paragraph": "Both sides claimed",
+    "credits": 76,
+    "request": "lPb8Jdagoaq9SwJV4S1V"
+   },
+   {
+    "paragraph": "At Hippo, a port",
+    "credits": 114,
+    "request": "te1LaAdAfJ8hTV8HPwS1"
+   },
+   {
+    "paragraph": "They did not always agree",
+    "credits": 264,
+    "request": "LH8MaJwy0Ash7bEtzMlK"
+   },
+   {
+    "paragraph": "He honoured Cyprian",
+    "credits": 175,
+    "request": "SxF3zbWd21XuLoBt8VjV"
+   }
+  ]
+ }
+}
