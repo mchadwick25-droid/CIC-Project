@@ -109,7 +109,7 @@ Beside this stand his prayers for them and his calling them brothers. He would s
 
 ## Names, for the reader's voice
 
-Dictionary or encyclopedia source, from our earlier checked guide: Tatian, *TAY-shun*; *logos*, *LOG-oss*. Trypho, *TRY-foh*, from Tryphon in Walker's dictionary. Customary, still to be verified before recording: Crescens, *KRESS-enz*; Irenaeus, *eye-ruh-NEE-us*; Tertullian, *ter-TUL-ee-un*; Antoninus Pius, *an-tuh-NY-nus PY-us*; Neapolis, *nee-AP-uh-lis*; Judaea, *joo-DEE-uh*. "You **read** them" rhymes with *need*.
+The full list, with sources, is in `pronunciation-guide.md`. Confirmed: Trypho, *TRY-foh*; Flavia Neapolis, *FLAY-vee-uh nee-AP-uh-lis*; Nablus, *NAB-lus*; Tatian, *TAY-shun*; Crescens, *KRESS-enz*; Antoninus Pius, *an-tuh-NY-nus PY-us*; *logos*, *LOG-oss*; Tertullian, *ter-TUL-ee-un*; Judaea, *joo-DEE-uh*. Irenaeus is named only in this Brief, and has not been looked up.
 
 ## Further reading
 

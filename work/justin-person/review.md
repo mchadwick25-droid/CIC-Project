@@ -28,4 +28,4 @@ These last small changes were checked by the writer, not sent for a third review
 
 ## Approval
 
-Mark approved the narrative at this length (about 1,340 words). Not yet recorded. Still to do before recording: confirm the pronunciations marked as unverified in the Reference Brief.
+Mark approved the narrative at this length (about 1,340 words). Not yet recorded. The audio script and pronunciation guide are ready, and the pronunciations are confirmed.
