@@ -31,10 +31,13 @@
 
 **Uncertain, and how it is handled.** Whether the Annesi women were freed in law (say what Gregory says). Whether Macrina's thanksgiving was the one Basil quotes (never say it was). Her prayer (given as her brother tells it). The date of the barns sermon (do not date it). The hospital was not the first (do not say it was).
 
-**Length.** About 1,050 words, 7½ minutes at 142 words a minute; not past 1,150.
+**Length.** Planned at about 1,050 words. The draft is 1,155, just over eight minutes at 142 words a minute. The source reviewer saw no reason to cut further.
+
+**Changed after review.** Eunomius and the exile are kept but reordered; Basil's hardness with his friend moved to the Brief; the crowd and the grave are gone; the council of 381 has two sentences; the friend is named once.
 
 **For Mark to decide**
-- The title.
-- Whether the three famous names should be more prominent. This plan keeps Gregory of Nazianzus unnamed as "a friend", because two Gregorys are hard to hear.
-- Whether the piece should mention Basil's remark in the famine sermon blaming the Jews of Jerusalem. Planned for the Brief only.
-- The branch already held a draft of 30 December. It was set aside unread, in `earlier-draft-2026-12-30/`.
+- The title, *One Loaf*.
+- The dates under the title. The assignment gives 325 to 394; the story itself runs from about 369 to 381.
+- The famine sermon, which gives us the opening and the one loaf, also blames the Jews of Jerusalem for their own starvation in the Roman siege. That is in the Brief, not the narrative.
+- Gregory of Nazianzus is "a friend", named once as "also called Gregory".
+- The branch already held a finished draft of 30 December. It was set aside unread, in `earlier-draft-2026-12-30/`.
