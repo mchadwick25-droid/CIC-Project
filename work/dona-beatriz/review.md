@@ -273,8 +273,42 @@ She is met through her own words, and both friars are people, not villains. The 
 
 ## 5. Reviewer B verifies the changed wording
 
-PENDING
+**Verdict: ready for Mark after two small wording fixes.** I found no factual error in the revised narrative. My earlier corrections are all made, and each matches the sources.
+
+**Changes checked against Bernardo (G) and Lorenzo (L)**
+- She is brought to the friars in chains (L [276]).
+- The king's cross, and crosses "used with" charms (G; L [277]).
+- The minister who had asked leave to behead her (G).
+- "If it were not for Saint Anthony" now sits in the song, where it belongs.
+- The hope of power as a motive; the general sent ahead, then holding the city (G; L [271–273]).
+- "Many gave her up. Some went on singing" (G; L [314], where all but three were absolved).
+- The crucifix. *Nganga* follows Thornton and is clear on first hearing.
+- "How much his word weighed, we do not know" is fair, and needed.
+
+**Fix**
+1. **Narrative:** "Lorenzo, the second friar, was told what was said." Lorenzo never says how he learned it, so "was told" is our inference. Use: "Lorenzo, the second friar, who was not there, gives their words."
+2. **Brief, "Her followers":** the cut left "In 1709 **he** told the king's soldiers" with no antecedent. Restore "Bernardo".
+
+**Not verified:** the Brief's new citation of Mendes 354 for the king waiting for the rebels to submit. My command to reread that page was blocked by a permission rule, and I did not work around it. G supports the point by itself.
+
+**Length**
+The file is 1,284 words by `wc`, about 1,270 without the title lines, not 1,240. That is roughly eight minutes, over the seven-minute maximum.
+
+**Cutting to 1,150 would lose something essential.** It needs about 120 words. I can find only about 40 that go without harm:
+- "In 1706 she told her followers that this time she would be a long while in heaven." Cut it, and open the next paragraph "Early in May 1706". (15 words)
+- "She had wanted to be known as chaste, and she had gone away in secret" becomes "She had gone away in secret". This is Bernardo's reading of her motive. (9)
+- "That could not be done twice, they told her, but she could confess, and the next day she did" becomes "That could not be done twice, but the next day she confessed." (7)
+- "Kongo used the same word for a priest." Cut only if you need the words; it opens something real. (8)
+
+That gives about 1,230. The remaining 80 would have to come from the war and slave ships, her teaching, Bernardo's reasons, her recantation, or the plea for the child. Each protects either the stakes or the fairness of the portrait. I would make the first three cuts, stop there, and tell Mark plainly that it runs about eight minutes.
+
 
 ### What was done
 
-PENDING
+- **Both fixes made**: "who was not there, gives their words"; "Bernardo" restored in the Brief.
+- **Cuts made**: her wish to be thought chaste (now in the Brief) and the shorter confession sentence.
+- **Declined:** cutting "this time she would be a long while in heaven". Reviewer A pointed out that the Friday sentence is there to prepare it; without it that sentence is left hanging.
+- **Mendes, p. 354:** the writer had read the page. It has the king waiting in his camps, sending repeatedly for the general, who never came.
+- **Length:** about 1,250 words. That is nearly nine minutes at 142 words a minute, over the seven-minute guide. Neither reviewer would cut it to 1,150. This is Mark's decision.
+- These last wordings follow the reviewer's own, except the confession sentence, which keeps "they told her". They have not been reviewed again.
+

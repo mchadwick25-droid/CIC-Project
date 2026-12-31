@@ -17,6 +17,7 @@
 5. The people go home. Hunger, a hut behind the cathedral. Fridays.
 6. **The turn:** the king's rival takes her side; she is with child; the cry in the grass.
 7. Bernardo's secret word against the king's plan to send her to a bishop.
+(After the plan review: the general is introduced in step 1 and returns in step 6; her recantation is in step 8; the wells and stars are the one legend kept.)
 8. The last two days, as Lorenzo saw them. The child saved.
 9. After: grief, the wells and stars, 1709. **Ending:** her song, which we have because Bernardo wrote it down.
 
@@ -28,9 +29,10 @@
 
 **Uncertain.** Her sincerity and the vision (left open); the day of her death; whether Bernardo's word decided it; what became of her son; how many followers were sold.
 
-**Length.** About 1,000 words, seven minutes.
+**Length.** Planned at about 1,000 words. The draft is about 1,250, nearly nine minutes at 142 words a minute; both draft reviewers thought that reaching 1,000 or 1,150 would cost something essential.
 
 **For Mark to decide**
 - Bernardo's account is read in a modern English translation (Vincent Barletta, online, all rights reserved). We render short lines in our own present-day wording. Asking for his blessing before publication would be wise.
-- Whether to name the sale of her followers overseas, which rests on Thornton's book; we have only reports of those pages.
-- The title: "Dona Beatriz", or "The Song She Left"?
+- The length: whether to accept nearly nine minutes for a story.
+- Buying or borrowing Thornton's book. The sale of her followers overseas rests on pages we have not seen, so it is in the Brief only.
+- The title. The draft is called "The Song She Left", with "Dona Beatriz" beneath.

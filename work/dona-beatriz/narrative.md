@@ -32,13 +32,13 @@ In 1706 she told her followers that this time she would be a long while in heave
 
 Early in May, some envoys on their way to the king heard a child crying in the tall grass.
 
-They found Beatriz with a baby son. The child's father, one of her closest followers, was with her. She had wanted to be known as chaste, and she had gone away in secret to give birth. Lorenzo, the second friar, was told what was said. Was she Saint Anthony, they asked? Yes, she said. Then whose child was this? "I cannot deny that he is mine," she answered. "How I came to have him, I do not know. I know that he came to me from heaven."
+They found Beatriz with a baby son. The child's father, one of her closest followers, was with her. She had gone away in secret to give birth. Lorenzo, the second friar, who was not there, gives their words. Was she Saint Anthony, they asked? Yes, she said. Then whose child was this? "I cannot deny that he is mine," she answered. "How I came to have him, I do not know. I know that he came to me from heaven."
 
 They bound her and took her to the king. She told him that God had given her the power to fill the city again, and that she had lost it through her sins.
 
 The king meant to send her to the bishop, on the coast. Bernardo did not want that. If she ever came back, he thought, her people would believe in her more than before. He had already decided, he wrote, how she must end. In secret he told the king's chief minister, who had once asked leave to cut off her head, and who promised to do all that he wished. Then Bernardo stood aside, "as though I had had no part in it." How much his word weighed, we do not know. The king's council sentenced Beatriz and the child's father to be burned.
 
-She was brought to the friars in chains, with her son in her arms, and they told her. Lorenzo says that she listened without fear, and asked to be baptized again, to be washed clean of her sins. That could not be done twice, they told her, but she could confess, and the next day she did. "My body is nothing but a little earth," she said. It was better to die now, when she saw her error, than to live and fall into it again. Lorenzo wept. She wanted to tell the people that she had deceived them, but the king would not allow it.
+She was brought to the friars in chains, with her son in her arms, and they told her. Lorenzo says that she listened without fear, and asked to be baptized again, to be washed clean of her sins. That could not be done twice, they told her, but the next day she confessed. "My body is nothing but a little earth," she said. It was better to die now, when she saw her error, than to live and fall into it again. Lorenzo wept. She wanted to tell the people that she had deceived them, but the king would not allow it.
 
 In the square she sat on the bare ground, holding her child, and now, Lorenzo says, she was full of terror. Then he understood that they meant to burn the child too.
 
