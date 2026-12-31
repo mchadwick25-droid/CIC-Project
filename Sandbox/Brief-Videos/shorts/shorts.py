@@ -15,7 +15,7 @@ BASE = os.path.dirname(HERE)
 W, H, PIC = 1080, 1920, 1300
 GROUND, INK, QUOTE, MUTED = (20, 17, 13), (246, 240, 228), (240, 200, 122), (206, 196, 178)
 LEFT, MEASURE, TOP = 70, 850, 1165
-XF, TITLE_FOR, TAIL, CARD = 0.45, 3.4, 0.5, 2.6
+XF, TAIL, CARD = 0.45, 0.9, 4.0
 CHARS_PER_SECOND, PARAGRAPH_PAUSE = 15.2, 0.45
 SERIF = os.path.join(BASE, 'assets', 'EBGaramond[wght].ttf')
 SANS = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
@@ -49,6 +49,12 @@ def inside(x, y, cw, ch, w, h):
 
 @lru_cache(12)
 def picture(ref):
+    if ref.startswith('word/'):
+        im = Image.new('RGB', (W, PIC), (30, 25, 19)); word = ref[5:]; size = 210
+        while font(SERIF, size, 500).getlength(word) > 880:
+            size -= 6
+        ImageDraw.Draw(im).text((W / 2, 610), word, font=font(SERIF, size, 500), fill=(232, 222, 202), anchor='mm')
+        return im
     return Image.open(picture_path(ref)).convert('RGB')
 
 
@@ -182,7 +188,7 @@ def cues(tok, times):
             groups[n - 1], groups[n] = both[:half], both[half:]
     out = []
     for n, g in enumerate(groups):
-        end = times[groups[n + 1][0]][0] - 0.05 if n + 1 < len(groups) else times[g[-1]][1] + TAIL
+        end = times[groups[n + 1][0]][0] - 0.08 if n + 1 < len(groups) else times[g[-1]][1] + TAIL
         out.append((times[g[0]][0] - 0.08, end, g))
     return out
 
@@ -216,22 +222,17 @@ class Film:
         pic = self.shot(k, t)
         if k and t < self.starts[k] + XF:
             pic = Image.blend(self.shot(k - 1, t), pic, ease((t - self.starts[k]) / XF))
-        title = ease((TITLE_FOR - t) / 0.5)
-        if title > 0:
-            pic = Image.blend(pic, Image.new('RGB', pic.size, (8, 7, 6)), 0.5 * title)
         fr = Image.new('RGB', (W, H), GROUND); fr.paste(pic, (0, 0), fade_mask())
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        if title > 0:
-            f = font(SERIF, 104, 560); y = 330
-            for line in balanced(self.s['title'], f, 900):
-                shadowed(d, (LEFT, y), line, f, INK, 255 * title); y += 112
-        self.label(d, k, t, 1 - title)
+        ends = 1 - ease((t - self.voice_end - TAIL + 0.3) / 0.4)
+        self.label(d, k, t, ends)
         for a, b, g in self.cues:
             if a <= t < b:
                 self.caption(d, g, min(1, (t - a) / 0.12 + 0.2))
         fr = Image.alpha_composite(fr.convert('RGBA'), lay).convert('RGB')
-        card = ease((t - self.voice_end - TAIL + 0.3) / 0.5)
-        return Image.blend(fr, self.card(), card) if card > 0 else fr
+        if ends < 1:
+            fr = self.invitation(fr, 1 - ends)
+        return fr
 
     def label(self, d, k, t, alpha):
         while k and not self.s['shots'][k][2] and self.s['shots'][k][1] == self.s['shots'][k - 1][1]:
@@ -255,21 +256,23 @@ class Film:
                 shadowed(d, (x, y), w, f, QUOTE if self.tok[g[i]][3] else INK, 255 * alpha)
                 x += width(f, w + ' '); i += 1
 
-    @lru_cache(None)
-    def card(self):
-        _, film, about = scripts.F[self.s['film']]
-        last = self.s['shots'][-1]
-        pic = Image.blend(framed(last[1], *(last[3:5] if len(last) > 4 else (scripts.WHOLE, None)), 1),
-                          Image.new('RGB', (W, PIC), GROUND), 0.8)
-        fr = Image.new('RGB', (W, H), GROUND); fr.paste(pic, (0, 0), fade_mask())
+    def invitation(self, fr, alpha):
+        film = scripts.F[self.s['film']][1]
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
-        f = font(SERIF, 112, 560); lines = balanced(film, f, 900); y = 720 - 60 * (len(lines) - 1)
-        shadowed(d, (LEFT, y - 130), 'The whole story is in the film', font(SANS, 34), MUTED)
+        f = font(SERIF, 92, 560); lines = balanced(film, f, MEASURE)
+        shadowed(d, (LEFT, TOP - 6), self.s['invite'], font(SANS, 40), MUTED, 255 * alpha)
+        y = TOP + 98
         for line in lines:
-            shadowed(d, (LEFT, y), line, f, INK); y += 118
-        shadowed(d, (LEFT, y - 30), about, font(SANS, 32), MUTED)
-        shadowed(d, (LEFT, y + 110), 'Faithways Studio', font(SERIF, 60, 540), QUOTE)
+            shadowed(d, (LEFT, y), line, f, INK, 255 * alpha); y += 96
+        mark = logo(); m = mark.copy(); m.putalpha(mark.getchannel('A').point(lambda v: int(v * alpha)))
+        lay.alpha_composite(m, (LEFT - 4, y - 38))
+        shadowed(d, (LEFT + 70, y + 8), 'Church Family Tree', font(SANS, 32), QUOTE, 255 * alpha)
         return Image.alpha_composite(fr.convert('RGBA'), lay).convert('RGB')
+
+
+@lru_cache(None)
+def logo():
+    return Image.open(os.path.join(HERE, 'mark.png')).convert('RGBA')
 
 
 def render(film, out, audio, fps, scale):
@@ -305,7 +308,7 @@ if __name__ == '__main__':
         os.makedirs(a.frames, exist_ok=True)
         ends = film.starts[1:] + [film.voice_end]
         for k, (x, y) in enumerate(zip(film.starts, ends)):
-            film.frame(1.6 if k == 0 else (x + y) / 2 + 0.2).save(os.path.join(a.frames, f'{k + 1:02}.jpg'), quality=88)
+            film.frame((x + y) / 2 + 0.2).save(os.path.join(a.frames, f'{k + 1:02}.jpg'), quality=88)
         film.frame(film.end - 0.1).save(os.path.join(a.frames, 'end.jpg'), quality=88)
     else:
         render(film, a.out, a.audio, a.fps, a.scale)
