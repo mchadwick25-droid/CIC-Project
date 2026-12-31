@@ -1,5 +1,7 @@
 # Recording preparation: Perpetua
 
+**ON HOLD. Do not record.** Mark has reopened the narrative for revision. The text and notes below refer to the earlier version and wait for his approval of the new one.
+
 **Text.** `narrative.md`, approved by Mark at its present length (1,210 words, about 8½ minutes at 142 words a minute). The approved wording is that of commit `9446345` (SHA-256 begins `2f2fb89d3170`). He authorized the length for this story only. No audio has been made.
 
 **Final source check.** The independent reviewer compared the story with the Latin sentence by sentence, then checked the revision. The last six phrase changes follow that second report, four of them required and two optional. No substantive problem is open.
