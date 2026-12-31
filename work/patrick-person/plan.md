@@ -2,7 +2,9 @@
 
 **The question.** Patrick got away from slavery in Ireland. Why did he go back, and stay? It guides the choice of material. The narrator does not ask it.
 
-**The central experience, in one sentence.** A man who was carried to Ireland as a slave went back by choice to the people who had held him, and when his own converts were killed and sold, he wrote, ashamed of his Latin, on their behalf and then on his own.
+**The central experience, in one sentence.** A man enslaved in Ireland went back by choice, and came to belong to the people who had held him.
+
+The going back and the staying lead. His shame at his Latin frames them, at the opening, the accusation and the close.
 
 **Three ways in**
 1. *The old man blushing.* Patrick, old, in Ireland, sets out to write about his life. He has put it off for years, afraid of what people will say of his Latin (C 1, 9, 10). **My choice.** It is his own scene, it introduces the man and his voice, it is not the Patrick people expect, and the ending can return to it.
@@ -17,6 +19,8 @@
 5. The raid and the letter. He "sold" his rank and is a slave to a foreign people; the soldiers sell his people to a foreign people. We do not know if anyone was freed.
 6. The accusation: the friend, the old sin. It leads him back to the page, and to what *confession* means.
 7. What he does with the shame: the stone in the mud. He would love to see Britain; he stays. His last words.
+
+**Added after the plan review:** "we", the word he uses of the Irish (L 16), as the turn of the person; his reason for the mission, the last inhabited place before the end (C 34, 51), in one sentence; who the raiders were, plainly; the accusation short, and with no claim that it followed the raid. Payments, irons and ornaments go to the Brief.
 
 **The ending.** His own: "it was the gift of God. And this is my confession before I die."
 
