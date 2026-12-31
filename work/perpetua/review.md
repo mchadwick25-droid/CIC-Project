@@ -41,7 +41,7 @@ Mark approved the narrative at its present length, as an exception for this stor
 
 # Second revision: context and significance
 
-Mark reopened the approved text for a targeted expansion. The approval above belongs to the earlier version (commit `1622c8d`). The revised text awaits his decision, and recording is on hold.
+Mark reopened the approved text for a targeted expansion. The approval above belongs to the earlier version (commit `1622c8d`). Mark has since approved the revised text for recording: see the end.
 
 ## Fresh first-time listener
 
@@ -73,3 +73,13 @@ First report: local corrections, then ready; no false statement. Its findings we
 Final check: **ready for Mark.** Every changed sentence confirmed against its source; protected passages and final sentence intact. Its last small corrections, one phrase in the story and three points in the Brief, were then made as worded.
 
 **Length.** 1394 words, about 9.8 minutes at 142 words a minute; some 35 words over Mark's upper figure of 1,360. The reviewer advised against cutting further.
+
+## Second first-time listener, final wording
+
+Given only the final text. Understood all seven points Mark listed, noting again that no one promises release and that the arrests are unexplained. Would send it "to a friend who likes true stories about impossible choices", with a warning about the ending. Did not feel pushed: "The father's side was strong enough that I partly took it." The change of writer was clear. Not too long overall, slightly slack between Dinocrates and the arena.
+
+Still paused over the brothers, Dinocrates's "punishment", and Tertullian as a new name, though no longer inside the trial. Would cut or move the sentence on the account being read two hundred years later, while calling it the main evidence for why the account mattered. No change was made.
+
+## Approval of the second revision
+
+Mark approved the 1,394-word text for recording.

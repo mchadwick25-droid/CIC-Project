@@ -1,10 +1,10 @@
 # Recording preparation: Perpetua
 
-**ON HOLD. Do not record.** Mark has reopened the narrative for revision. The text and notes below refer to the earlier version and wait for his approval of the new one.
+**APPROVED FOR RECORDING** by Mark, second revision.
 
-**Text.** `narrative.md`, approved by Mark at its present length (1,210 words, about 8½ minutes at 142 words a minute). The approved wording is that of commit `9446345` (SHA-256 begins `2f2fb89d3170`). He authorized the length for this story only. No audio has been made.
+**Text.** `narrative.md`, 1,394 words, about 9.8 minutes at 142 words a minute. The approved wording is that of commit `a295754` (SHA-256 begins `eb44efc4b35a`). It replaces the earlier 1,210-word version, which must not be recorded. The length is an exception for this story only. No audio has been made, and any paid service needs Mark's approval of its purpose, cost and limit.
 
-**Final source check.** The independent reviewer compared the story with the Latin sentence by sentence, then checked the revision. The last six phrase changes follow that second report, four of them required and two optional. No substantive problem is open.
+**Final source check.** The independent reviewer checked every changed sentence against its source and called the text ready. The last small corrections were made as the reviewer worded them. Two first-time listeners, the second hearing the final wording, found no substantive problem.
 
 ## Pronunciation
 
@@ -27,11 +27,14 @@ Sources: dictionary.com; en.wiktionary.org (*Felicitas*, *satur*, *perpetual*, *
 
 - **Spelling** in captions: Perpetua, Felicitas, Saturus, Dinocrates.
 - **The hearing.** The four short lines, "I will not" to "I am a Christian", need room around them, and no raised voice.
+- **The paragraph on the sacrifice** is background. Pause before and after it, so that Tertullian is not heard as a person in the courtroom.
+- **The last vision** is read plainly, without hurry or emphasis on its strangeness.
 - **The change of writer.** Leave a clear pause after "let whoever wishes write it."
+- **Perpetua's words to her brother** are spoken to him and his companion, not to the listener.
 - **Felicitas's answer** should not be hurried. The weight falls on *I suffer myself* and *another*.
 - **The deaths** are read as plainly as the rest.
 - **The last sentence** follows a short pause, and is not made into a conclusion.
 
 ## Listen for in the test
 
-The four names, above all "Saturus" (which a synthetic voice may turn into "Saturn" or "satyrs") and "Dinocrates" (which it may stress on the wrong syllable); and "tore out his beard", with *tore* and not *tear*.
+The names, above all "Saturus" (which a synthetic voice may turn into "Saturn" or "satyrs") and "Dinocrates" (which it may stress on the wrong syllable); and "tore out his beard", with *tore* and not *tear*.
