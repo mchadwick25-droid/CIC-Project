@@ -118,13 +118,6 @@
   "outputFormat": "mp3_44100_64",
   "chars": 1381
  },
- "anatolian-church-third-century-0": {
-  "hash": "85efabd6a15f5db7",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
-  "chars": 1468
- },
  "antiochene-church-third-century-0": {
   "hash": "461943f8b3120092",
   "voiceId": "onegjDE2z0mQtp1g0HK7",

@@ -138,7 +138,7 @@ These bind any text on the tree. A new narrative is still researched afresh from
 - The map card of a built world now carries the stories told on its tree page. Before, they stood on the page only. This also puts five finished stories on the Scattered Households card, and Potamiaena's on Alexandria's.
 - `justin-martyr` is told within the household churches.
 
-**What left the site.** The retired entry's brief and its three recordings, its timeline, open questions, sources and notes page. All of it is in the repository's history before this change.
+**What left the site.** The retired entry's brief and its three recordings, its timeline, open questions, sources and notes page. The entry and its recordings are kept in `Archive/Church-Family-Tree-Retired-2026-12-31/`.
 
 **Mark (2026-12-31, relayed by the coordinating thread), on the preview:** "i approved the justin preview, update the four pages".
 
@@ -160,3 +160,5 @@ These bind any text on the tree. A new narrative is still researched afresh from
 **Text and recording.** Each of the other three recordings matches its approved text by fingerprint. The site's text differs only in American spelling. The quotations on Justin's page were read a second time from the Greek (`Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md`).
 
 **What left the pages.** The old briefs, their recordings, lists of sources and the printed originals behind their quotations. Timelines, people, stories, open questions, summaries and dates are unchanged.
+
+**"After the Raid" comes off Third-Century Anatolia.** **Mark (2026-12-31, relayed by the coordinating thread):** "Take that story off". It repeats Gregory's letter, which the new text tells more fully; it holds the passage Mark wanted out; and it gives the four grades of penance as Gregory's own. Its text and recording are kept in the same archive folder.

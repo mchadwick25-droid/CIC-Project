@@ -93,7 +93,8 @@ What was still open on 2026-12-31, drawn from the full list of 567 entries, now 
 
 ## Added since
 
-628. **Kept text on two more pages disagrees with the new profile above it.** Third-Century Anatolia: the story "After the Raid" still tells what Gregory wrote about the women who were raped, which Mark had left out of the film and the page's text; it also says that Gregory prescribed four grades of penance, which its own note calls a later addition. The story is recorded. Latin Pastoral: an open question says "The rival church speaks only through its enemies", and *Many Grains* tells of Emeritus from an account the Donatist side handed down; the entry starts about 248 and the piece about 200. (2026-12-31)
+628. **Kept text on Latin Pastoral disagrees with the new profile above it.** An open question says "The rival church speaks only through its enemies", and *Many Grains* tells of Emeritus from an account the Donatist side handed down; the entry starts about 248 and the piece about 200. (2026-12-31)
 629. **Four more new profiles have had no fresh source check:** Latin Pastoral, the Danube Provinces, Third-Century Anatolia and Justin Martyr, apart from Justin's quotations. (2026-12-31)
 630. **Athenagoras is listed under Scattered Households, but its timeline does not name him.** The timeline of the retired Greek Apologists told of him. (2026-12-31)
 631. **Alexandria's map card has two tellings of Potamiaena,** the story from its page beside an older one from the world's own record. (2026-12-31)
+632. **Third-Century Anatolia's timeline still has one line on the women forced by the raiders** (canon 1 of Gregory's letter). Mark had that passage left out of the film and the page's text. (2026-12-31)
