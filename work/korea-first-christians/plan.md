@@ -1,8 +1,10 @@
 # Plan: Korea's first Christians
 
-**Working title:** *Books from Beijing*
+**Working title:** *Two Heavens*
 
-**Question.** What do people who found their faith in books do when a book tells them that they have got it wrong?
+*Settled after the independent plan review: a new question; tablets planted early and explained before the answer; the friend and the butcher unnamed; Kang left out; Peter's end before the butcher's joke.*
+
+**Question.** How far will people follow a faith that they found in books? (Peter promises at the start; Paul keeps the promise; Peter's own end stays open. The listener is left to notice.)
 
 **The central experience, in one sentence.** Some Korean scholars build a church out of books, make themselves its priests, stop the moment one of them reads that they are not, and write to Beijing to ask; and the answer costs them more than they knew.
 
@@ -15,15 +17,15 @@
 ## Movement
 
 1. **The question on paper.** Peter; the friend who had been reading such books and asked him to go; mathematics; the promise; baptism; home with books.
-2. **A church from books.** The boat, and heaven and earth beginning. A thousand believers. Arrests; Peter burns his books in fear, writes against the faith, and comes back.
+2. **A church from books.** The boat, and heaven and earth beginning. **Plant:** "in those days nobody spoke of giving up the ancestral rites", and what a tablet is. Arrests; under pressure from his family Peter burns his books, and comes back.
 3. **Priests.** No priest has ever lived there. They choose Peter; he appoints ten; silk vestments, women insisting on confession. Then one of them reads more closely. **The turn:** Peter trembles, stops it all, and tells everyone.
 4. **The letter.** Silk hidden in cotton; what he asks; the kind reply; the light far off. They write again, for a priest, and ask one more question: about the tablets.
-5. **The cost.** What a tablet is. The answer, and whose it was. Many leave, Peter among them. Paul Yun, a cousin in the circle, burns his. His mother dies; he mourns her, without the offerings. The magistrate sighs; the "great father and mother"; the governor's own report. 1791. Told as the consequence of the letter, not as a second story.
-6. **The books again.** A priest at last, in the winter of 1794. A book in the Korean script, that simple women and children could read. Peter's death, left open. In the house of the man who wrote that book lives a servant, a butcher's son of the class held lower than slaves: the two heavens.
+5. **The cost.** The answer, and whose it was: Ricci had allowed it, Rome had since forbidden it. Some leave. Paul Yun, who had copied the same books, burns his tablets. His mother dies; he mourns her, without the offerings. The magistrate sighs; the "great father and mother"; the governor's own report. 1791. Told as the consequence of the letter, not as a second story.
+6. **The books again.** A priest at last, in the winter of 1794. A book in the Korean script, that simple women and children could read. Peter's death, left open. In the house of the man who wrote that book lives a servant, a man of the cattle-slaughtering class held lower than slaves: the two heavens.
 
 **Ending.** The butcher's joke. It is reported speech, known through French, and will be attributed.
 
-**Named:** Peter (Yi Seung-hun), Paul (Yun Ji-chung), Hwang. The friend (Yi Byeok) once, if it can be done without confusion with Peter's own surname. All others by role. Baptismal names are the ones the community used, and easier to hear.
+**Named:** Peter (Yi Seung-hun), Paul (Yun Ji-chung), no one else. All others by role. Baptismal names are the ones the community used, and easier to hear.
 
 **Words:** Lord of Heaven; "great father and mother" (*daebumo*).
 
@@ -37,6 +39,6 @@
 
 ## For Mark to decide
 
-1. The title.
+1. The title: *Two Heavens*, or *Books from Beijing*.
 2. Whether to say in the narrative that Rome reversed its ruling in 1939. My choice: Brief only, because the story stays in its own time.
 3. Whether Kang Wan-suk should have a profile of her own. My choice: yes, and only a mention here if at all.
