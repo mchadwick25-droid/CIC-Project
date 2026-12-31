@@ -49,3 +49,7 @@ The same reviewer read the revised narrative as a listener, and checked every ch
 The reviewer found that the story now moves as one, that the order of the Sirmium scene is faithful to the source, and that the wording on the humbling under the bishop's hands is exactly what the text allows. The first cut suggested, if time is wanted, is the paragraph on the council of 381.
 
 These final repairs use the reviewer's own wording. The writer made four further small changes afterwards, which the reviewer has not seen: "the scholar Jerome" for "who came from the same part of the empire"; "as a rule" for a repeated "usually"; "Christians were called" for "they were called"; and "certain Christians" for "some readers of the Bible."
+
+# Final check before recording
+
+Asked of the reviewer: the four changes listed above, "Germinius asked," "the mysteries of what is preached," the marked omission in the kingdom quotation, and agreement of narrative, Brief and script. Result: **cleared for recording.** Every direct quotation was compared with the Latin again, and narrative and script agree. Three stale labels in the Brief were corrected, and one pronunciation of Cibalae was chosen, KIB-uh-lye.

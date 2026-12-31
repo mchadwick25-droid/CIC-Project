@@ -10,11 +10,11 @@ Why did they fast on Wednesday too, the fourth day of the week? On the fourth da
 
 On Saturday the Jews rested. Christians, said Victorinus, should not "seem to observe any sabbath with the Jews." Christ hated that sabbath, he claimed, and had done away with it. The true sabbath was still to come. To God a thousand years are like one day, and the seventh day would be the seventh thousand years, when Christ would reign with his chosen.
 
-He read of that reign at the end of Revelation. The nations would fall by the sword, and the nobler among them would be kept as slaves of the saints. Jews who had come to believe would stand beside Christ. And people who had lost their goods for the Lord's name, or been killed in prison, would have their comfort. In his own day Christians were called sacrilegious, enemies of what is holy. "In this kingdom," he wrote, "they will be called priests of the Lord and ministers of God. In this kingdom they will drink wine, and be anointed with ointment, and be given over to gladness."
+He read of that reign at the end of Revelation. The nations would fall by the sword, and the nobler among them would be kept as slaves of the saints. Jews who had come to believe would stand beside Christ. And people who had lost their goods for the Lord's name, or been killed in prison, would have their comfort. In his own day Christians were called sacrilegious, enemies of what is holy. "In this kingdom," he wrote, "they will be called priests of the Lord, ministers of God … In this kingdom they will drink wine, and be anointed with ointment, and be given over to gladness."
 
 Victorinus died a martyr. We do not know when. Long afterwards the book was sent to Jerome, who took out the kingdom that Victorinus had expected, and said that he had done so. Those who say that it will be on earth, he wrote at the end, "are not to be listened to."
 
-He left in what Victorinus had said of certain Christians. They "study the Scriptures, and labour to know the hidden things of the preaching, and will not do the work of God, that is, mercy and love."
+He left in what Victorinus had said of certain Christians. They "study the Scriptures, and labour to know the mysteries of what is preached, and will not do the work of God, that is, mercy and love."
 
 Farther down the rivers was Cibalae, in what is now Croatia. Early in the fourth century, when the Roman emperors ordered Christians to sacrifice to the gods, a man named Pollio was burned there. The story of his trial was probably written some eighty years later, for the day when his church remembered him, and the words in it may not be his own.
 
@@ -48,7 +48,7 @@ Then he told the people what he believed. The Father had no beginning. The Son, 
 
 Greater only in name, said Heraclian.
 
-"Then you say that the Son is altogether like the Father?"
+"Then you say that the Son is altogether like the Father?" Germinius asked.
 
 Heraclian answered from the same Gospel: "Whoever has seen me has seen my Father too." He, too, spoke of light from light. When a ray reaches out from the sun, he said, the sun is in the ray, not divided, but extended. So what has come from God is God, and the two are one.
 
