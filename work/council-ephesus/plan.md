@@ -13,11 +13,11 @@ It guides the choices. It is not said in the piece.
 **Movement**
 1. The word, and why it was loved.
 2. What Nestorius feared. His remedy. (That he was harsh to others.)
-3. What Cyril feared. Elizabeth and her son.
+3. What Cyril feared. Elizabeth and her son. The life in the bread of communion. The curse a visiting bishop spoke in Nestorius's church, and Nestorius's silence.
 4. The emperor calls a council. Ephesus, June. Waiting. The officer's protest. Cyril opens. One day; torches.
 5. John arrives. Forty-three bishops depose Cyril. Two councils, one city.
-6. The summer: heat, burials, all three men under guard. The emperor's "What am I to do?"
-7. **The turn:** 433. The peace is made on a statement written by the smaller council in 431, with *Theotokos* in it. The price is Nestorius.
+6. The summer: heat, burials. The emperor removes the leaders of both sides; Nestorius, Cyril and the bishop of Ephesus under guard. The emperor's "What am I to do?"
+7. **The turn:** 433. The peace is made on a statement written by the smaller council in 431, with *Theotokos* in it. The price is Nestorius. (Not every Syrian had agreed to the statement, or accepted the price.)
 8. What it left: gold; bishops who refused; Mary's name in worship; the Church of the East, called by another man's name.
 9. **Ending:** Nestorius's last page, his own words to the desert. The book was kept by the Christians called after him.
 
