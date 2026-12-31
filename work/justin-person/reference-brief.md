@@ -10,22 +10,23 @@ Justin, called Justin Martyr, from Flavia Neapolis in Palestine to his death in 
 
 | In the narrative | Source | Firmness |
 |---|---|---|
-| The stranger, the cloak, the joke from Homer | Dial 1. Greek checked: "Who are you, most excellent of mortals?" is a line of the *Iliad* (6.123), which ANF does not show. The place is a *xystos*, a covered walk. He speaks here of the philosopher's "dress"; the "cloak" Trypho catches is in Dial 9 | Strong for the text |
+| The stranger, the cloak, the joke from Homer | Dial 1. "Who are you, most excellent of mortals?" adapts a line of the *Iliad* (6.123), as ANF notes. The place is a *xystos*, a covered walk. He speaks here of the philosopher's "dress"; the "cloak" Trypho catches is in Dial 9 | Strong for the text |
 | Trypho, a refugee from the war | Dial 1, 9. He lives "in Greece, and chiefly at Corinth". The war is the revolt of 132-135 under Bar Kokhba | Strong for the text |
 | The book is a later, literary work | Dial 80, 120, 141. See "How far did it happen?" | Strong that it is later; the rest debated |
-| Philosophy leads us to God; the four teachers | Dial 2 | His own account, shaped as literature. The second is a Peripatetic, a follower of Aristotle; the third a Pythagorean |
-| The old man | Dial 3-8 | Only source; see below |
+| From Flavia Neapolis; not a Jew | 1 Ap 1; Dial 29, 46; 1 Ap 53. He does not say this in the *Dialogue*'s account of his search; the narrator supplies it | Strong. See "My people" |
+| Philosophy leads us to God; the four teachers | Dial 2. He had spent a long time with the Stoic, and learned nothing more about God | His own account, shaped as literature. The second is a Peripatetic, a follower of Aristotle; the third a Pythagorean |
+| The old man; the prophets had foretold Christ | Dial 3-8. He says that they "foretold events which would take place, and which are now taking place", and proclaimed God's "Son, the Christ" (7) | Only source; see below |
 | "The reason that governs all things" | Dial 3. The Greek is *logos* | Strong |
 | Christians unafraid of death | 2 Ap 12 | Strong as his memory. He does not say how this and the old man fit together in time, nor does the piece |
 | Trypho's advice, the laughter, the cloak, the stone seats | Dial 8-9 | Strong for the text. In Dial 8 Trypho also tells Justin to be circumcised and to keep the Sabbath and the feasts |
 | Two days | Dial 78, 85, 94, 118, 122 mention those who came on the second day | Strong |
-| Trypho's objections | Dial 10 (the Gospel's commands; the commandments of God), 32 and 89 (the curse; Deuteronomy 21:23), 67 (Isaiah 7:14; King Hezekiah), 79 (contrived) | Strong for the text |
+| Trypho's objections | Dial 10 (the Gospel's commands; the commandments of God: Sabbath, feasts, circumcision), 32 and 89 (the curse; Deuteronomy 21:23), 67 (Isaiah 7:14; King Hezekiah), 79 (contrived, said when Justin has spoken of angels who sinned and rebelled; Trypho was "somewhat angry, but respected the Scriptures", and added "nay, even blasphemies") | Strong for the text |
 | The ruin was just; "the Just One" | Dial 16; exclusion from Jerusalem, also 1 Ap 47 | Strong; Greek checked |
 | Pilate | 1 Ap 13, 61; 2 Ap 6 | Strong |
 | "Not yours, but ours" | Dial 29 | Strong; Greek checked |
 | "Are you Israel?" and the true Israel | Dial 123; 11, 135 | Strong |
-| Brothers; prayers | Dial 96, 137; 96, 108, 133. In 96 he says "you are our brothers" to Jews and to the other nations that persecute Christians | Strong |
-| The farewell | Dial 142 | Strong as Justin's account. Trypho also wishes that they could meet more often, and the company wishes him a safe voyage |
+| Brothers; prayers | Dial 96, 137; 96, 108, 133. In 96 he says "you are our brothers" both to Jews, who he says curse Christians, and to the nations that kill them. The words echo Isaiah 66:5. He prays for them because Christ "taught us to pray for our enemies also", and asks that they may repent and find mercy. In 137 he says simply "my brothers" | Strong |
+| The farewell | Dial 142 | Strong as Justin's account. Trypho also wishes that they could meet more often, and the company wishes him a safe voyage. Justin urges them to set Christ above their own teachers. He names no destination |
 | Rome; the room above the bath | Trial 2-3; HE IV.11.8 and 11 | Good. The record names his second stay |
 | "Everyone who can speak the truth" | Dial 82; compare 64 and 125 | Strong; Greek checked |
 | Tatian | *Address to the Greeks* 18 (Justin), 2-3 and 25 (philosophers); AH I.28.1 (his hearer) | Strong |
@@ -35,10 +36,9 @@ Justin, called Justin Martyr, from Flavia Neapolis in Palestine to his death in 
 | Socrates; the Word; the share | 1 Ap 5, 46; 2 Ap 8, 10, 13 | Strong as Justin's view; Greek checked |
 | The whole Word became human | 2 Ap 10, 13 | Strong |
 | His death | Trial | Good in substance; 163-168. The prefect was Junius Rusticus |
-| Irenaeus and Tertullian | AH IV.6.2, V.26.2; *Against the Valentinians* 5 | Strong |
-| Clement | *Miscellanies* I.5: philosophy was "a schoolmaster to bring 'the Hellenic mind,' as the law, the Hebrews, 'to Christ'" | Strong. The piece does not say that he took it from Justin |
+| "Philosopher and martyr"; his books used against other teachers | Tertullian, *Against the Valentinians* 5, who names Justin among those he will follow; Irenaeus, AH IV.6.2 and V.26.2 | Strong |
 | Baptism and Sunday | 1 Ap 61, 65-67 | "The fullest from so early a time" is a common judgement. The *Didache* gives prayers but describes less |
-| For centuries | General history. *Nostra Aetate* (Second Vatican Council, 1965) rejected the charge that Jews as a people bear guilt for the death of Jesus | Strong. Justin was one early voice among several; we do not say that he began it |
+| For centuries | Melito, *On the Passover* 72-99 (about 170); Augustine, *City of God* XVIII.46 (about 425): "the Jews who slew Him ... are thus by their own Scriptures a testimony to us", books "which they blindly read" (NPNF first series 2). *Nostra Aetate* (Second Vatican Council, 1965) rejected the charge that Jews as a people bear guilt for the death of Jesus | Strong. Justin was one early voice among several; we do not say that he began it |
 | His closing appeal | 2 Ap 15 | Strong; Greek checked |
 
 ## Quotations, modernized
@@ -92,7 +92,9 @@ Beside this stand his prayers for them and his calling them brothers. He would s
 
 **What he meant about Socrates.** Not that all teachings are equally true. All truth comes from the Word, and the Word is Christ, so that whatever is true belongs to Christians. He also says that Plato borrowed from Moses (1 Ap 44, 59-60), and that demons brought about the death of Socrates (1 Ap 5). His list of those who lived by the Word includes Heraclitus, Abraham, Elijah and the three young men in the book of Daniel (1 Ap 46). In the twentieth century Catholic writers took up his "seeds of the Word"; how far they meant what he meant is debated.
 
-**Demons.** Justin sees them behind the gods, the slanders, the persecutions and rival teachers. This matters greatly to him. It is left out because it cannot be explained briefly, and he would have noticed the omission.
+**Demons.** Justin sees them behind the gods, the slanders, the persecutions and rival teachers. This matters greatly to him. It is left out because it cannot be explained briefly.
+
+**Philosophy after Justin.** Clement of Alexandria, a generation later, wrote that philosophy was "a schoolmaster to bring 'the Hellenic mind,' as the law, the Hebrews, 'to Christ'" (*Miscellanies* I.5). He does not name Justin there, so the narrative makes no link. Tatian, Justin's own hearer, rejected the philosophers.
 
 **Marcion.** Justin wrote a lost book against him, and says that he would not have believed the Lord himself if he had preached another God besides the Creator (AH IV.6.2; HE IV.18.9). Left out: he belongs to his own piece.
 
