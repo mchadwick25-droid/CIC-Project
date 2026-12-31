@@ -1,6 +1,6 @@
 # Reference Brief: I Recognize Him
 
-*The Conference of Carthage, June 411.* About 1,370 words; a little over 8 minutes at 165 words a minute. Not yet recorded or timed.
+*The Conference of Carthage, June 411.* About 1,400 words: roughly 8 to 9 minutes, by estimate. Not yet recorded or timed.
 
 ## Sources
 
@@ -26,20 +26,21 @@ The Donatist voice in this story is unusually direct: it was taken down by three
 | "I am here" / "I recognize him" | G 1.112 and throughout: *Praesto sum. … Agnosco illum* | Firm. The other bishop was usually from the same town |
 | "He was my priest" | G 1.128, Donatus of Bamaccora: *Agnosco illum; presbyter meus fuit* | Firm. The man had been a Donatist priest and was now the Catholic bishop. "Priest" renders *presbyter* |
 | Nearly three hundred names on each list | G 1.213–216; Br. 1.14: 279 Donatist, including absent men signed for; 266 Catholic, and 20 more in person | Firm as the office's count. Modern counts differ by a few |
-| Scriptures surrendered; Caecilian; inquiries | Optatus 1.13–27; Br. 3; the sentence | The charge was made; Caecilian and Felix of Abthugni were cleared. Whether Felix was guilty is still discussed. The Donatists chose Majorinus, then Donatus. The clearing came after the rival choice; the narrative does not give the order |
+| Scriptures surrendered; Caecilian; inquiries | Optatus 1.13–27; Br. 3; the sentence | The charge was made; Caecilian and Felix of Abthugni were cleared. Whether Felix was guilty is still discussed. The Donatists chose Majorinus, then Donatus; the inquiries followed |
+| Baptized again; sacraments are Christ's | Augustine, *On Baptism, against the Donatists*, and *Answer to Petilian* (NPNF I.4) throughout; G 3.258 on baptism outside the church | Firm. The Donatists did not call it a second baptism: the first, in their view, had been none |
 | Could not give holy things; shared the guilt | Petilian, quoted in *Answer to Petilian* 1: "He who receives faith from the faithless receives not faith, but guilt"; the letter in G 3.258 | Firm for their leaders |
 | "The catholic truth, which suffers persecution, and does not inflict it" | G 3.258: *episcopi veritatis catholicae, quae persecutionem patitur, non quae facit* | Firm |
 | "Catholic" in this story | G 3.91–103; Marcellinus used the emperor's names "without prejudice" (3.92–94) | Our usage, said openly |
-| The emperor had already decided; "clear reason may refute superstition" | G 1.4; CTh 16.11.3: *superstitionem ratio manifesta confutet*. Ban: the laws of 405, restored in August 410 (CTh 16.5.51) | Firm |
-| Stayed away: would lose their churches | G 1.4: after three summonses | Firm |
-| Marcellinus's oath; the second judge | G 1.5–7: *Non decet nos cognitorem eligere alterum, qui non petivimus primum* | Firm. He also gave churches back to Donatists who agreed to come, and promised that their bishops would go home unharmed whoever won |
+| The emperor had already decided; "clear reason may refute superstition" | G 1.4: *superstitionem ratio manifesta confutet* (part of the same rescript is CTh 16.11.3). Ban: the laws of 405, restored in August 410 (CTh 16.5.51) | Firm |
+| Reading the same Scriptures | Augustine, G 3.222: "together we have heard it, together we have read it" | Firm |
+| Churches given back to those who came | G 1.5; Br. 1.2, which says this went beyond the emperor's orders. Petilian complained that many had not been returned (G 2.18) | Firm. Under the rescript, those who ignored three summonses would lose their churches and people (G 1.4) |
+| Marcellinus's oath; the second judge | G 1.5–7: *Non decet nos cognitorem eligere alterum, qui non petivimus primum* | Firm. He also promised that their bishops would go home unharmed whoever won |
 | Why the names were called | G 1.59–65, 1.92–98 | Firm. Petilian: they may have added clerics of lower rank. The Donatist list was read in the same way afterwards |
-| "Unity there"; "stoned" | G 1.120–133; Trifolius of Abora: *Nomen si illic auditum fuerit Donatistarum, lapidatur* | Firm. A boast, not proof of an event |
-| Donatists driven out, in custody | G 1.133, 1.142 | Their testimony. Catholic laws and seizures are documented |
+| "Unity there"; "stoned" | G 1.120–133; Trifolius of Abora: *Nomen si illic auditum fuerit Donatistarum, lapidatur* | Firm. A boast, not proof of an event. Some claims of "unity" were disputed on the spot: at Marazana the Donatist said that his predecessor had sat in the chair and been driven out (G 1.133) |
+| Donatist priests killed or exiled over a hundred years | G 3.258: *plurimi venerabiles sacerdotes occisi, alii in exsilium relegati*; the letter names imperial agents, among them Macarius, and bloodshed at Bagai. At the roll call one bishop said that he had spent three years in custody (G 1.142) | Their testimony, given as theirs |
 | Catholic clergy beaten and blinded | Possidius 10 (lime and vinegar); Ep. 133 (a case in the Hippo district) | Catholic witnesses; one case confessed in court. These bands were called Circumcellions by their opponents. Their relation to Donatist bishops is debated |
 | "Because you pulled down houses" | G 1.135, Deuterius: *Quia et domos dejecisti, et persecutionem mihi fecisti* | Firm that it was said |
 | "The unity of innocence and crime" | G 1.136–137: *Mala est unitas innocentiae et criminis* | Firm; one ending is unclear in the scan. The first speaker is Alypius of Thagaste, Augustine's friend |
-| Petilian and Fortunatus of Constantina | G 1.138–139 | Firm |
 | "I recognize my persecutor" | G 1.143, Marcianus, of Novatus of Sitifis: *Agnosco persecutorem meum* | Firm |
 | Christ stood before the governor | G 1.144–145 | Firm. He adds a legal reason: those under examination should stand |
 | The offer about the chairs | Ep. 128.2–3; Emer. 5–7: *de cathedris descendere formidamus* | Firm. The offer required the Donatists to accept that they had been wrong |
@@ -47,17 +48,18 @@ The Donatist voice in this story is unusually direct: it was taken down by three
 | Emeritus on memory | G 2.28: *ne sola memoria, quae capax esse non potest, oblivione decepta quid gesserit nesciat* | Firm; paraphrased |
 | "Who are you?"; good brother, bad brother; the root | G 3.221–236: *Tu quis es? Filius es Caeciliani, an non?* (227); 233; 236 | Firm. Condensed: several exchanges, and the "brother" answer comes after the question was put more than once |
 | The letter; the field is the world | G 3.258; Matthew 13:24–43; Ephesians 5:27 | Firm. The fuller argument is about a net of good and bad fish: fishermen cannot see what is under the water |
-| Augustine's answer | G 3.261–281 | Firm; condensed |
-| "The world did not know you" | G 3.266; John 17:25 | Firm. The two halves of his sentence are given in reverse order |
+| Augustine: "world" as the saved | G 3.265, 3.272 | Firm; condensed. Between the two, Emeritus replied: "'The world did not know you.' So the church did not know God, if the world is the church" (3.266; John 17:25) |
 | The uproar | G 3.272–273, Alypius: *Scriptum sit, quia perstrepunt* | Firm |
+| Petilian: who would dare | G 3.274: *Quis igitur hominum audet definire quid mundus sit* | Firm |
+| Correcting wrongdoers; abandoning the good; the record breaks off | G 3.281 | Firm. He puts it as the question between them: whether to tolerate the bad so as not to desert the good, or to desert all because of the bad |
 | Documents; sent out; night | Br. 3.10–25; Post gesta 12.16 | Catholic account only |
-| The judgement | *Sententia cognitoris*, published 26 June 411 | Firm |
+| The judgement | *Sententia cognitoris*, published 26 June 411 | Firm for the edict. It is addressed to officials and landowners, and may not be word for word what he read that night (Br. 3.25) |
 | Bribery; appeal | Post gesta 1.1; Emer. 2; Possidius 13–14 | That they said it is reported by their opponents. No evidence of a bribe |
 | The law | CTh 16.5.52, 30 January 412 | Firm as law; how far it was enforced varied. Fines rose by rank; Circumcellions ten pounds of silver; wives separately; slaves by "warning"; all property lost by those who persisted. The Code does not say that the law answered the appeal; the narrative does not claim it |
 | Many joined, some never did | Emer. 2; Possidius 13; *Against Gaudentius* | Firm in outline |
 | Nearly two hundred years later | Gregory the Great, Register 2.46 (Ewald), July 592, and others | The letters are firm. Whether his "Donatists" were an unbroken community is debated (R. A. Markus and others) |
 | Read aloud every year in Lent | Emer. 4: Carthage, Thagaste, Constantina, Hippo | Augustine's statement |
-| Emeritus at Caesarea | Emer. 1–4: *Gesta indicant si victus sum aut vici, si veritate victus sum aut potestate oppressus sum* | Firm. Augustine met him in the street and asked him to the church. Asked again why he had come, he said, "To say this, which you ask." To the shorthand writer he said *Fac* ("Do it"), and then nothing. The record: *Cumque diu reticeret* |
+| Emeritus at Caesarea | Emer. 1–4: *Gesta indicant si victus sum aut vici, si veritate victus sum aut potestate oppressus sum* | Firm. Augustine met him in the street and asked him to the church. Asked again why he had come, he said, "To say this, which you ask." To the shorthand writer he said *Fac* ("Do it"), and then nothing. The record: *Cumque diu reticeret*. Augustine spoke of his silence more than once; Possidius (14) says that he, and Emeritus's own family and fellow citizens, urged him to speak |
 
 ## Trial, debate or formality?
 
