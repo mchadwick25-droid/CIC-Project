@@ -19,3 +19,13 @@
 **Reviewer.** "The strongest version so far"; local corrections only. Repaired: how Gregory came to Origen; the speech of thanks never uses the name Christ; Paithos named as a Christian; one graveyard, not several; the later historian credited for Novatian in Phrygia; "an anointed one". Left to the Brief: Firmilian's remark that forgiveness does not come "from us".
 
 **Final check.** Sound, with one repair (Gregory writes about the profiteers, not to them), made as asked.
+
+---
+
+# Finishing pass
+
+**Final source check, after the last substantive edit.** "Ready to record." No historical error found. One optional spoken repair ("Why, he asked, had Christ taken flesh") and small Brief corrections, all made.
+
+**Not verified by the reviewer:** Calder's 1920 article; McKechnie beyond the summary; the Latin of Firmilian; the dictionary citations; current scholarship on the Eumeneian tombs. Eight name pronunciations have no source and are to be judged by ear.
+
+**Audio:** not made. See the handover message.

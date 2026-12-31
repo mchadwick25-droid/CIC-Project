@@ -116,8 +116,10 @@ See B. Doherty, "Under the Judgement of the Living God", *Religions* 15 (2024) 7
 |---|---|---|
 | ***Koimeterion*** (κοιμητήριον) | A place for sleeping. Christians in third-century Phrygia used it for a tomb; "cemetery" comes from it. The stone itself does not explain why; Christian writers from Paul on call the dead "those who sleep". | koy-may-TAY-ree-on |
 | ***Christos*** (χριστός) | "Anointed", the title given to Jesus. Methodius: the likeness of the Word is stamped on the baptized "by exact knowledge and faith", so that "each of the saints, by sharing in Christ, is born a christ" (τῷ μετέχειν Χριστοῦ Χριστὸς γεννηθῇ). They become so "by participation in the Spirit". He quotes "Touch not my anointed ones" (Psalm 105). He means likeness and participation, not that they are saviours or cease to be themselves. | khris-TOSS |
-| ***Pleonexia*** (πλεονεξία) | Wanting and grasping more than one's share. In Gregory's letter (II). A century later the *Life* (§95) says that the one possession he valued was free of every trace of it. Our Cappadocian lexicon has the same word for Basil's preaching on wealth; the use agrees. | pleh-on-ex-EE-ah |
+| ***Pleonexia*** (πλεονεξία) | Wanting and grasping more than one's share. In Gregory's letter (II). A century later the *Life* (§95) says that the one possession he valued was free of every trace of it. Our Cappadocian lexicon has the same word for Basil's preaching on wealth; the use agrees. | pleh-on-ex-EE-uh |
 | **"Those who are turning back"** (οἱ ὑποστρέφοντες) | Gregory's name for the penitents (VIII). ANF's "the repentant" hides the movement in it. | Given in English only |
+
+**Alignment with the Interpretive Lexicon.** The Cappadocian lexicon (`library/Build/worlds/`) covers the next century. Its *pleonexia* agrees with our use. It has no entry for *koimeterion* or for "those who are turning back", which could be added.
 
 ## 8. Pronunciation
 
@@ -185,6 +187,4 @@ Wording marked *modernized* is ours, checked against the Greek or Latin where we
 
 ## 11. Not consulted
 
-**Alignment with the Interpretive Lexicon.** The Cappadocian lexicon (`library/Build/worlds/`) covers the next century. Its *pleonexia* agrees with our use. It has no entry for *koimeterion* or for "those who are turning back", which could be added.
-
-M. Slusser's translation of Gregory's works; S. Mitchell, *Anatolia* and *The Christians of Phrygia*; the full text of McKechnie's book; a critical edition of the *Life* beyond the sections in CSLA; the Latin of Firmilian. A specialist check of these is advisable before recording.
+M. Slusser's translation of Gregory's works; S. Mitchell, *Anatolia* and *The Christians of Phrygia*; the full text of McKechnie's book; a critical edition of the *Life* beyond the sections in CSLA; the Latin of Firmilian. A specialist check of these remains advisable. The text goes to recording without one.
