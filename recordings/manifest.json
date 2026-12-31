@@ -1,0 +1,31 @@
+{
+ "benjamin-lay": {
+  "file": "shall-i-ever-forget-them.mp3",
+  "bytes": 6483844,
+  "chars": 5858,
+  "text_sha256": "5698b19045c05fef1072f22712dd4fb1ff7f0cdca1f669454094155d59adf0f9",
+  "voice": "Alice",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "requestId": "zqYaSgYSjNKJjLC09vta",
+  "attempts": 1,
+  "credits": 2613,
+  "targetLufs": -23.5,
+  "seconds": 405.2,
+  "narrative": "work/benjamin-lay/narrative.md",
+  "narrativeBranch": "claude/narrative-benjamin-lay-story",
+  "textCommit": "9e3d844829431c0fb62d96a5255066f55374bfe8",
+  "respellings": {
+   "Dost": "Dust"
+  },
+  "fileSha256": "af98836cb367fbbf64b021bf376c454ff51d7c1480a2aff15f7c3d4ea25bd955"
+ }
+}
