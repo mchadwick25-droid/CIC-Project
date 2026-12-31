@@ -34,3 +34,29 @@ Each reviewer was a separate agent with no part in the writing. None was told th
 
 **What was done.** Historical corrections: items 1–7 all made in `research.md`. Essential context: Papa, Tarbo, Abdas, the lapsed and Acacius added; Abdas and the lapsed go into the plan, Papa, Tarbo and Acacius into the Brief only, to keep one thread. Structure: 410 cut to a sentence or two, as advised.
 
+## Stage 2: plan review
+
+**Given:** the standard, the benchmarks, `research.md`, then `plan.md`. **Withheld:** the first review and the writer's reasons.
+
+**Its own version, before the plan.** Centre: people who have promised themselves to God live among neighbours under a king who comes to doubt whose they are. Question: to whom do they belong? People: Aphrahat, the covenanters, Posi and Martha. Opening: Aphrahat's exhausted traveller. Turn: Martha is told she may keep her religion if she will marry. Ending: the woman who kept the memorial in her house.
+
+**The central choice.** The plan's choice is better than my opening. Keep it. The risk is that it becomes Martha's martyrdom with background. Make the family the doorway and "they" the subject. About 450 of the 1,000 words should be worship, prayer, covenant and common life before any threat.
+
+**Correct before drafting.** (1) Chronology: the Jewish teacher's question belongs after the persecution begins (Aph. 21, 343/4). Move or cut it. (2) Churches pulled down come before the great slaughter. (3) Posi's captive origin rests on his own Acts, unopened: open them or attribute it. (4) Say why a bishop from the capital dies where Posi works; check the place. (5) Aphrahat must not seem to know this family.
+
+**Restore.** Baptism and resurrection, one sentence each. One line of self-criticism from Aphrahat. Why marriage mattered to neighbours; the research gives no source for the Zoroastrian side.
+
+**Cut or move to the Brief.** The 424 meeting, a second story. The burned fire temple. The prophecy about Rome. The old official, optional. The Jewish exchange, if kept, about 70 words with the harshness of Aphrahat's reply.
+
+**Names:** Posi, Martha, Aphrahat, Simeon, Shapur. Two places. Three dates at most.
+
+**Where a listener gets lost.** At the start of movement 4, with too many items before we return to Martha: use one chain. And "covenant": explain it through what Martha did, before the word, and say she lived in town.
+
+**Shape.** Opening about 130 words; life 330; pressure 110; Posi then Martha 270; after 160, with the bones begun at once so that the memorial carries the decades.
+
+**Ending.** It works, and the quarrel keeps it human. Say plainly why anyone wanted the bones, and stop without a statement of significance.
+
+**Title.** Good, with a subtitle naming the Christians of the Persian Empire. **Protect** the windows of light, the thirsty brother, Posi's sentence, Martha's reply, the yearly memorial, and the distinction between Aphrahat and the later accounts. **Verdict:** sound centre. Fix the order and cut movements 4 and 5.
+
+**What was done.** Structure: 424, Gushtazad, the prophecy and the Jewish teacher moved to the Brief; one chain into the persecution; the bones begun at once. Historical: Posi's own Acts were found and opened (Braun, 1915); they confirm the captive family, his weaving, and that the bishop was brought to Karka in chains. Essential context: baptism, resurrection and the *Vendidad* on marriage added. **Declined:** cutting the fire temple. It stays as one sentence, because without it the later killing looks unprovoked. Also declined: the line of self-criticism, for room; it is in the Brief.
+

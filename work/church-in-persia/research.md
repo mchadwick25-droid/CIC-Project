@@ -11,6 +11,7 @@ All locations were opened by the writer unless marked "not opened". Translations
 | PS I, PS II | *Patrologia Syriaca* I.1 (Parisot, 1894) and I.2 (Parisot; Kmosko, 1907), Syriac and Latin, archive.org `patrologiasyriac01graf`, `gtu_32400002832867_2` | Public domain |
 | *Martyrdom* | Older account of Simeon, PS II, cols 715–778 | Public domain |
 | *History* | Longer, later account of Simeon, PS II, cols 779–960 | Public domain |
+| *Posi*, *Martha* (Braun) | O. Braun, *Ausgewählte Akten persischer Märtyrer* (1915), pp. 58–82, German from Bedjan's Syriac, bkv.unifr.ch. **Opened after the plan review; now the source used for both** | Published 1915; Braun d. 1931 |
 | *Martha* | *Martyrdom of Martha*, Syriac in Bedjan, *Acta Martyrum* II, 233–241; English in Brock and Harvey, *Holy Women of the Syrian Orient* (1987), 67–73, read in the UC Irvine Sasanika source extract | Translation in copyright; brief credited quotation only |
 | 410, 424 | Acts of the synods, tr. M. J. Birnie, fourthcentury.com; page numbers in braces are those of Chabot, *Synodicon Orientale* (1902), Syriac | Posted online; no licence stated. Brief credited quotation only |
 | Mart. 411 | Syriac martyrology, British Library Add. MS 12150, dated November 411; Nau, *Patrologia Orientalis* X, printed pp. 23–25, French | Public domain |
@@ -71,10 +72,14 @@ All locations were opened by the writer unless marked "not opened". Translations
 
 ## 6. Posi and Martha
 
-- **Posi** (Pusai), head of the king's craftsmen. His own Acts (Bedjan II, not opened; summarized by Brock and Harvey, 64) say he belonged to the Christians deported from Roman territory, was settled at Karka d-Ledan, a new royal town in Khuzistan, and married a Persian woman who became a Christian. At the execution, when old Hanina trembled "in body, not in mind", Posi called: "Do not be afraid, Hanina. Close your eyes a little, and you will see the light of Christ." The king: I honoured you, and you left your work to watch criminals die? His tongue was torn out through his neck and he died (*Martyrdom* 44–47; Soz. II.11).
+- **Posi** (Pusai), head of the king's craftsmen. His own Acts (Braun, pp. 58–75) make him a weaver and embroiderer in gold, and say he belonged to the Christians deported from Roman territory, was settled at Karka d-Ledan, a new royal town in Khuzistan, and married a Persian woman who became a Christian. At the execution, when old Hanina trembled "in body, not in mind", Posi called: "Do not be afraid, Hanina. Close your eyes a little, and you will see the light of Christ." The king: I honoured you, and you left your work to watch criminals die? His tongue was torn out through his neck and he died (*Martyrdom* 44–47; Soz. II.11).
 - **Martha**, his daughter, "a daughter of the covenant" (*Martyrdom* 48: "a daughter, a nun"; Soz.: "devoted to holy virginity"; *Martha* in full). Asked her religion: "I am a Christian, as my clothing shows." The chief Magus tells her she may keep her religion if only she will marry, and drop "the disgusting pretext of the 'covenant'". She says she is betrothed. To whom, and where is he? "He has set out on a long journey on business; but he is close by and is on the point of coming back." What city? "Jerusalem on high." She was killed on Easter Sunday, where her father had been killed.
 - **Afterwards:** her brother bribed the guards and buried her by her father. A woman who had prepared the bodies kept their memorial at her house every year; then her brother's sons. Two heirs quarrelled over dividing the bones, and Bishop Sawmay persuaded them to give them to the church of Karka, "in the eighth year of king Barharan [Bahram], eighty-nine years after their crowning" (about 428).
 - **Firmness.** Posi and an unnamed consecrated daughter are in the older *Martyrdom* and in Sozomen (440s). The dialogue is composed. The account of the bones is written after about 428, close to its own time, and is the likeliest part to rest on local knowledge.
+
+- **From *Posi* 16 (Braun, 74–75):** his body, carried on a donkey in the dark, came to the door of a "deported daughter of the covenant" who never left her house and had wept that she could not go to the martyrs. The donkey would not be driven out. She and her brother buried him, "a treasure of blessing" for their countrymen. So the brother who buried Martha (*Martha* 4) is this woman's.
+- ***Posi* 9:** "Every Christian hates me." "Every Christian is a friend of the king." Christians do the king's will in everything that agrees with God's.
+- **Marriage:** *Vendidad* 4.47 (Darmesteter): "the man who has a wife is far above him who lives in continence … he who has children is far above the childless man".
 
 ## 7. 410 and 424
 
