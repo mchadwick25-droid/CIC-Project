@@ -95,6 +95,7 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 
 - The approvals were given in the film threads and passed on by them. Mark uploads each film himself.
 - **YouTube is organized by the Tree's rivers** (Mark, "Go with rivers"), with one full playlist in date order. The first are Origins, Africa, and the Syriac East and Asia.
-- ***What Life Do You Lead?* is held.** Mark: "the apolgists featuring justine retells several stories, we are changing it from a tradition to a story inside scattered church and cut it to 6 minutes", with "one event at the center". The trial of Justin is being written as a story on `claude/narrative-justin-trial`. The film's pictures wait on `claude/video-what-life-do-you-lead`.
-- *Find Them a Place* (Pre-Nicene Antioch) is being made on `claude/video-find-them-a-place`.
+- ***What Life Do You Lead?* is held.** Mark: "the apolgists featuring justine retells several stories, we are changing it from a tradition to a story inside scattered church and cut it to 6 minutes", with "one event at the center". The trial of Justin is written as a story on `claude/narrative-justin-trial` and recorded at 5:52 on `claude/recording-justin-trial`. The film's pictures wait on `claude/video-what-life-do-you-lead`.
+- ***Find Them a Place*** (Pre-Nicene Antioch, 12:03) was approved on 2026-12-31: "Approve the film", then "lets upload find them a place". Its sources page is in this change.
+- *The Wells*, *The Stonemason's Prayer* and *Let Them Knock* went public on YouTube on 2026-12-31.
 - The steps and scripts from text to film are in `production-tools/`.
