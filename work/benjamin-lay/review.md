@@ -27,3 +27,5 @@ Verified by the reviewer: Lay, Hunt, Rush, Vaux, Woolman and the 1843 Statement 
 
 ## Mark's editorial review: approve with minor revisions
 Made: "Black"; the man's fate said to be unrecorded; leaven tied to Sarah's fear; Lay's long disputes with Friends; a plainer sword scene; the Philadelphia Yearly Meeting named; "take part in its decisions" for "business"; snow kept; compressed to about 1,000 words. The disputes line rests on Lay's own book (124). The Herrold article is still to be checked before recording.
+
+**Reviewer on these revisions:** two sentences corrected as worded by the reviewer (leaven; 1776). With those, ready. Still to check before recording: Herrold's article and pronunciations.

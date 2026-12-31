@@ -38,7 +38,7 @@ Benjamin Lay was an English Quaker, sailor and shopkeeper who became one of the 
 | Carried out; a constable | Lay 63 | Firm, his own account |
 | Sarah's death; "But we, alas, are parted!" | Lay 38, 57. Late 1735 by Abington's memorial, secondary. Vaux's later date is wrong: Lay writes of her as dead in 1736 | Firm |
 | "swords by our sides"; the plunder; the children | Lay 10-11 | The words are firm. **Author:** the passage follows an extract from William Burling and the book does not mark where that ends. It is probably Lay's: his own list of contents gives Burling's address at page 7 and a separate heading at page 10, "Preach against fighting, yet receive the Plunder". The narrative says "the book says" |
-| Disputes that went back years and concerned more than slavery | Lay 124: "almost 20" years before he saw Pennsylvania he was "sorely oppressed with a false and forward Ministry", in a country where slavery was not the issue; 57-58, the quarrel over his certificate; Vaux 16 | Firm |
+| Disputes that went back years and concerned more than slavery | Lay 124: "almost 20" years before he saw Pennsylvania he was "sorely oppressed with a false and forward Ministry", "where Slave-Keeping is not permitted by Law"; 57-58, the quarrel over his certificate; Vaux 16 | Firm |
 | January 1738, put out of membership | Abington 2017: 30th of 11th month 1737, old calendar | Secondary |
 | The book unfinished in January, printed that year | Sections dated February to July 1738 (Lay 147, 151, 236 and after) | Firm |
 | Burlington, September 1738 | Vaux 25 gives the place without a year; Rush says only "a meeting" and Hunt "the Yearly Meeting"; the date is in Herrold's title | Reported and secondary |
@@ -87,7 +87,7 @@ The enslaved people of Barbados speak here only through Lay, years later, and he
 A child hidden to show parents the grief of losing one (Vaux and Rush disagree); teacups broken in the market; a forty-day fast he could not finish; a cave-like cottage, and later a cave for reading; food and clothing got without slave labour or, says Vaux, the killing of animals; Franklin, who printed his book and remembered doing so (letter to John Wright, 4 November 1789). In 2017 Abington Meeting recognized him as "a Friend of the Truth".
 
 ## Words
-- **Leavened** (LEV-uhnd). Sarah's image, as Benjamin gives it. Lay 38 says she often spoke of "the Danger she was in"; "she feared" renders that, and the sentence about bread explains the image. Compare 1 Corinthians 5:6.
+- **Leavened** (LEV-uhnd). Sarah's image, as Benjamin gives it. Lay 38 says she often spoke of "the Danger she was in". The sentence about dough explains the image and is not a quotation. Compare 1 Corinthians 5:6.
 - **Friends.** The Quakers' name for one another.
 - **Apostates** (uh-POS-tayts). Those who have fallen away from the faith.
 - **In unity.** In accord with the meeting, and accepted by it. Used in the 1738 notice; not in the narrative.

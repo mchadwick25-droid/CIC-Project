@@ -8,9 +8,9 @@ Benjamin wrote this down some eighteen years later. He remembered Sundays too, t
 
 The Lays were Quakers, who called one another Friends, and Sarah was a minister among them. One day she hurried into the house of another Friend, a man who wore the plain coat of their people. A Black man was hanging there, naked and shivering, his blood in a pool beneath him. When she could speak, she said, "What's here to do?" The family complained that he had run away for a day or two. Benjamin does not say what became of him.
 
-Benjamin often heard her say that she was in danger on that island, of being "leavened into the very nature of the inhabitants, pride and oppression." Like the leaven in bread, she feared, the ways of the island were working their way into her.
+Benjamin often heard her say that she was in danger on that island, of being "leavened into the very nature of the inhabitants, pride and oppression." As leaven works its way through dough, the island could work its way into her.
 
-He too, he wrote, had been "leavened too much into the nature of the people there." He had never owned a slave, though Friends there urged him to buy one. But people stole from the shop, and sometimes, when he caught them, he beat them.
+He himself, he wrote, had been "leavened too much into the nature of the people there." He had never owned a slave, though Friends there urged him to buy one. But people stole from the shop, and sometimes, when he caught them, he beat them.
 
 "I would give them stripes sometimes," he wrote, "but I have been sorry for it many times, and it does grieve me to this day." But there were far worse thieves, he wrote: the Christians who had stolen these people out of their own country, "husband from wife, wife from husband," and children from their parents. They whipped and starved them, and if one stole a little because he was hungry, he was tormented without mercy.
 
@@ -32,4 +32,4 @@ In 1758, twenty years after the sword, the yearly meeting took up slavery again.
 
 Benjamin was old by then, and failing. A friend, says a man who wrote his life long afterwards, came to tell him that Friends would now put out members who would not give up their slaves. It was not yet so. He rose from his chair. "Thanksgiving and praise be rendered unto the Lord God," he said, and a little later, "I can now die in peace." He died that winter.
 
-Not until 1776 did the yearly meeting order that. The next summer, the Friends of Burlington, where Benjamin had brought his sword, reported that most of the people enslaved among them had been freed in the past year. Friends were still pressing the owners of the rest, and hoped that "a little longer continuance of labour and patience" would have a good effect. Those still held were eight people: "three of age, and five minors."
+Not until 1776 did the yearly meeting order that members who would not free the people they held be put out. The next summer, the Friends of Burlington, where Benjamin had brought his sword, reported that most of the people enslaved among them had been freed in the past year. Friends were still pressing the owners of the rest, and hoped that "a little longer continuance of labour and patience" would have a good effect. Those still held were eight people: "three of age, and five minors."
