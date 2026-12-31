@@ -9,3 +9,11 @@
 **Not independently verified:** Calder's 1920 article (read by the writer only); pronunciations; McKechnie's full argument (nobody here has read it).
 
 **Open:** length.
+
+---
+
+# Second round: the substantive revision
+
+**First-time listener.** Followed the letter, the fig tree and the ending. Did not think Origen denied that the body rises. Found "born a christ" surprising but clear, and the declaration's uncertainty clear. Asked for: who "them" and "the saints" are; a plain introduction for the housebreakers. Done. (This reader had seen the editorial brief, so was not fully naive.)
+
+**Reviewer.** "The strongest version so far"; local corrections only. Repaired: how Gregory came to Origen; the speech of thanks never uses the name Christ; Paithos named as a Christian; one graveyard, not several; the later historian credited for Novatian in Phrygia; "an anointed one". Left to the Brief: Firmilian's remark that forgiveness does not come "from us".

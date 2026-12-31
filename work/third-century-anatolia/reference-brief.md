@@ -26,14 +26,14 @@ These were several neighbouring regional churches, not one movement with a found
 
 | # | In the narrative | Source | Firmness |
 |---|---|---|---|
-| 1 | Aurelia Julia's stone; "Christians" | MAMA XI 122, territory of Akmoneia. Year 338 of the Sullan era = 253/4 | Contemporary. Her father Aurelius Julius, mother Beroneikiane, child Severus, daughter-in-law Moundane. The father's name is partly restored. The first editor read the year differently; Rigsby's reading is followed. The stone says "my sweetest child"; Severus is a man's name, hence "her son". |
+| 1 | Aurelia Julia's stone; "Christians" | MAMA XI 122, territory of Akmoneia. Year 338 of the Sullan era = 253/4 | Contemporary. Her father Aurelius Julius, mother Beroneikiane, child Severus, daughter-in-law Moundane. The father's name and the word "mother" are partly restored. The first editor read the year differently; Rigsby's reading is followed. The stone says "my sweetest child"; Severus is a man's name, hence "her son". |
 | 2 | Shared graveyards | Anderson p. 197 (Ai-Kuruk, upper Tembris valley) | Christian and pagan stones dug up together. This is one graveyard; Anderson adds that he saw no reason to think these stones stood in private cemeteries. |
 | 3 | Paithos and the carved tools | MAMA XI 85, Sebaste | Contemporary, third century. He alone is called Christian. |
 | 4 | Symphoros and his "sleeping place" | Ramsay no. 375, p. 530, checked against a scan. Year 345 = 260/1 | Contemporary. Found at Aidan, in the district of Eumeneia. |
 | 5 | "with the living God, both now and on the day of judgment" | Ramsay nos. 353–4 | Contemporary, third century (section 5) |
 | 6 | Gregory's boyhood; "the word of salvation and truth"; the true sun | *Address to Origen* V.50 and VI.78, Greek ed. Koetschau 1894; ANF 6 | Contemporary, his own words. He adds that it was "by force rather than of my own will". |
-| 7 | Christ in the speech of thanks | *Address* IV.35–36, Greek checked | Contemporary. "Healer of our weakness": he heals it "in this too", that is, in giving thanks. |
-| 8 | Bishop while young | Eusebius 6.30 | He says five years' study |
+| 7 | Christ in the speech of thanks | *Address* IV.35–36, Greek checked | Contemporary. "Healer of our weakness": he heals it "in this too", that is, in giving thanks. The speech names him Word, Only-begotten and Saviour; it does not use the name Christ. |
+| 8 | Studied with Origen; bishop while young | *Address* V–VI; Eusebius 6.30 | Gregory had been on his way to study law at Berytus. Eusebius says five years' study. |
 | 9 | Macrina and Basil | Basil, Letter 204.6 (NPNF 2.8) | Later memory, about 375 |
 | 10 | Reconciled before the altar | Basil, Letter 207.4 | Later memory, used in an argument with Neocaesarea's clergy |
 | 11 | The declaration of faith | CSLA E01879, Greek of the *Life of Gregory* §§28–33 | Later. Authorship doubtful (section 4). |
@@ -92,6 +92,7 @@ About a hundred tombs, mostly near Eumeneia, use this warning. It adapts a commo
 - **"Those who are turning back"** translates οἱ ὑποστρέφοντες (VIII). A Byzantine commentator, Zonaras, explains it as "turning back from sin". The verb is the ordinary one for returning.
 - **"Bow down"** translates ὑποπίπτειν (VIII, IX), "to fall down before", used for prostrating oneself. The letter names the act but does not describe it. Zonaras says such people came in and prayed with the faithful, then left with those preparing for baptism.
 - **Joining the prayers** (IX) is not the same as communion. Zonaras says these people stayed to the end of the prayers and were kept only from the holy gifts.
+- **"A council of the saints"** (VII): συνελθοῦσι τοῖς ἁγίοις, "the saints when they have come together". The letter does not say who sat in it.
 - **Restitution** is required for any return, and must ask no reward (X).
 - **Exclusion** has degrees: from the prayers, from listening too, or from the church altogether.
 - **Restoration to communion** is not described. An eleventh canon that lists every stage is missing from Routh's text and is widely judged a later addition. We do not use it.
@@ -110,7 +111,7 @@ About a hundred tombs, mostly near Eumeneia, use this warning. It adapts a commo
 ## 8. Names
 
 These follow common English scholarly practice and are **not yet verified** against a pronunciation source; that must be done before recording.
-Paithos (PIE-thos); Symphoros (SIM-for-os); Neocaesarea (nee-o-sez-a-REE-a); Boradoi (BOR-a-doy); Euphrosynus (yoo-FROSS-in-us); Methodius (meh-THO-dee-us); Novatian (no-VAY-shun); Laodicea (lay-od-i-SEE-a).
+Aurelia (aw-REE-lee-a); Eugenius (yoo-JEE-nee-us); Maximinus (max-i-MY-nus); Thekla (THEK-la); Macrina (ma-CRY-na); Paithos (PIE-thos); Symphoros (SIM-for-os); Neocaesarea (nee-o-sez-a-REE-a); Boradoi (BOR-a-doy); Euphrosynus (yoo-FROSS-in-us); Methodius (meh-THO-dee-us); Novatian (no-VAY-shun); Laodicea (lay-od-i-SEE-a).
 
 ## 9. Quotations: published wording
 
