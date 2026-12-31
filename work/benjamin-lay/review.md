@@ -29,3 +29,18 @@ Verified by the reviewer: Lay, Hunt, Rush, Vaux, Woolman and the 1843 Statement 
 Made: "Black"; the man's fate said to be unrecorded; leaven tied to Sarah's fear; Lay's long disputes with Friends; a plainer sword scene; the Philadelphia Yearly Meeting named; "take part in its decisions" for "business"; snow kept; compressed to about 1,000 words. The disputes line rests on Lay's own book (124). The Herrold article is still to be checked before recording.
 
 **Reviewer on these revisions:** two sentences corrected as worded by the reviewer (leaven; 1776). With those, ready. Still to check before recording: Herrold's article and pronunciations.
+
+# Supplementary revision (Mark's request: context and significance)
+
+## Source check
+No false claim; every new quotation exact. Fixed as advised: the book unfinished in January; Sarah's death not placed after the preacher's remark; the book in print by September; "in the past year"; two points in the Reference Brief. The newspaper notice moved to the Brief.
+
+## First-time listener, hearing the story alone
+- **Understood clearly:** the shop's world; Benjamin's implication; why the sword mattered; what changed in 1754, 1758 and 1776.
+- **Understood partly:** why he loved the community ("lovely, but over in two sentences").
+- **1754 letter:** recalled Sarah's leaven, Benjamin's confession and the title, unprompted.
+- **Esther and the eight:** understood; the second call for patience "landed hard".
+- **Would send it:** yes. "The part that stays with you is him admitting he had beaten hungry people himself."
+- **Repaired:** who blamed whom; what the yearly meeting was; the owners' duty; "friend" and "Friend".
+
+**Reviewer, final wording:** ready, with two sentences changed as the reviewer worded them ("In the meeting"; the owners' duty). Open before recording: Herrold's article or its manuscript; pronunciations.
