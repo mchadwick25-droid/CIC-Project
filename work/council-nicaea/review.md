@@ -163,3 +163,173 @@ Letter; Alexandria; Constantine's failed letter; the hall, Potamon and the two m
 - *Context, accepted:* who asked for the word; his censure at Antioch; the condemnation; Arius's "not like one of the creatures"; the date of the persecution.
 - *Accessibility, accepted:* one step back in time; the second Eusebius left out; one worked example of the scriptural phrases; two matters named before the hall.
 - *Accepted:* the books of the Bible go to the Brief. Named for Mark, since the assignment raised it.
+
+## Stage 3. Draft review
+
+### Reviewer A, first-time reader
+
+**Given:** the narrative alone; then the standard, the benchmarks, the Brief and the research. **Withheld:** the plan, earlier reviews, the writer's reasoning.
+
+This was a reading on the page, not a listening test. I wrote the step 1 answers before opening anything else.
+
+#### Step 1: first impressions
+
+**Story understood.** Christians who all honoured Christ as God fell out over whether the Son had always existed. An emperor who wanted quiet summoned the bishops. They settled on a word from outside the Bible, which one uneasy bishop had to explain to his church. The word did not end the quarrel, which turned violent.
+
+**Who I followed.** Eusebius, up to the signing. He then fades, apart from copying the Easter letter. I was handed to Athanasius and then Potamon.
+
+**Why they acted.**
+- Arius was guarding the one God without beginning.
+- Alexander held that without an eternal Son there is no eternal Father.
+- Constantine wanted peace.
+- Eusebius wanted peace, and was under a cloud himself.
+
+**What was at stake.** Only half clear. I understood the two positions but had to work out why ordinary Christians would care. The clue, "He is worshipped by all," passes in half a sentence.
+
+**What changed.** There was a creed, banishments and a common Easter, but no peace.
+
+**What I remember.** "Give me back my quiet days"; the whispering and winking; the one-eyed confessor beaten under a later emperor; the ugliness of the Easter letter.
+
+**Where I was confused**
+- "In his history of the church he had copied out the words of an earlier Christian." This is a third voice within two paragraphs, and I did not know why I was hearing it.
+- "They could agree to that, for Scripture says that man, too, is the image of God." I had to stop and work this out. The missing step is that if the phrase also fits human beings, it rules nothing out.
+- "Eusebius had some explaining to do. He had supported Arius's friends..." This is important news about my guide, and it comes late. It made me revise the opening.
+- "Those who disliked *homoousios* said that it did away with the Son." I could not tell how.
+
+**Where attention weakened.** From "The bishops went home" to "he would not have Arius back." Reversals come quickly, with an unnamed historian and unnamed parties.
+
+**The ending.** Potamon's death is powerful, but the piece stops there. I was left asking what became of the word in the title.
+
+**Aloud.** Mostly natural: short sentences and plain words. "He says" and "he said" cluster around Alexander's reply and Eusebius's explanation, but remain followable. Two similar-sounding Greek words, *homologetes* and *homoousios*, arrive close together, and a listener could blur them.
+
+**What I would tell a friend.** "The bishop who signed had to write home to explain the word, and the emperor thought the whole thing was trivial." Yes, I would share it, for that and for its honesty about the Easter letter.
+
+**People or explanation?** Mostly people. Arius, Alexander, Constantine and Eusebius all speak. It becomes an account of events after the Easter paragraph.
+
+#### Step 2: with the supporting material
+
+**Lost meaning that could be restored**
+- **Worship.** The research has Alexander calling his "the Church which worships the divinity of Christ." The Brief rightly says we cannot show that worship was argued in the hall, but Alexander's own words before the council can carry the stake.
+- **The word's afterlife.** The Brief has Ariminum in 359, where bishops were asked whether they would worship *homoousios* or Christ. It also notes that the creed used in churches today, linked with 381, keeps the word. Either would answer the title.
+- **"Did away with the Son."** The Brief explains it: the word could seem to make Father and Son one person.
+
+**Two points of proportion**
+- The Brief records violence by crowds of both parties. The narrative ends only with a victim from Athanasius's side, told by Athanasius.
+- The Brief dates the book-burning order to 325 or 333. The narrative places it at the council without qualification.
+
+**Beside the benchmarks?** Close, but not yet. Its voices, restraint and candour belong there. Both benchmarks end by returning to their opening thread (the potter's songs; the one name and Nisibis). This one drops its thread. The remedy is local, not a rewrite.
+
+#### Recommended changes, in order
+
+1. **Essential.** Return to the word at the end. Keep Potamon, then add a brief close from Ariminum or the later creed. If Ariminum, attribute it to Rufinus, who took the other side.
+2. **Essential.** Give the stake a little more room in Alexander's paragraph, using his own words on worship.
+3. **Essential.** Complete the "image of God" step in one plain clause.
+4. **Essential.** Explain "did away with the Son" in a few words.
+5. **Essential.** Add a clause acknowledging violence on both sides, so the ending does not mislead.
+6. **Optional.** Hint in the opening that Eusebius had reason to be anxious, keeping the detail where it is.
+7. **Optional.** Move the "psalms and songs" quotation to the worship passage, or cut it. The Brief says it is not evidence for Caesarea or Alexandria.
+8. **Optional.** Use "confessors" without *homologetes*, leaving one Greek word to carry the piece.
+9. **Optional.** Tighten the recall of Arius, and loosen the date of the book-burning order.
+
+**Leave alone:** Constantine's letter, the bishops' entrance, the winking, Eusebius's explanation and the Easter paragraph.
+
+### Reviewer B, this branch's `reviewer`
+
+**Given:** the assignment, narrative, Brief, standard and sources. **Withheld:** the plan, earlier reviews, the writer's reasoning.
+
+**VERDICT: LOCAL CORRECTIONS.** Structure, scope, length (about 1,300 words) and craft are sound. The Eusebius letter is a real storyline, the people speak in their own words, and it belongs beside the benchmarks. One attribution is false, several statements need repair, and there are two gaps in the overall picture. No redevelopment needed.
+
+**MUST CORRECT**
+
+1. **"In Egypt, Eusebius wrote, more people than anyone could count had their right eyes cut out…"** Serious: false attribution.
+   - *Church History* 8.12.10 (NPNF 1) does not say Egypt. The chapter surveys Arabia, Cappadocia, Mesopotamia, Alexandria, Antioch and Pontus. §§8–10 then describe a general order "that our eyes should be put out", with an "incalculable number" maimed.
+   - The Egyptian case is *Martyrs of Palestine* 8.1: 97 confessors from the Thebaid, maimed in Palestine.
+   - Fix: delete "In Egypt". The Brief cites both passages without separating them.
+
+2. **"There was a time when he was not"** (creed quotation). Moderate to serious, for fairness to Arius.
+   - The Greek is *ēn pote hote ouk ēn*. The Brief itself says Arius's side "did not say 'time'".
+   - The narrative has already reported Arius saying "before time and before the ages", so the quotation makes him seem to contradict himself.
+   - Fix: "There was once when he was not."
+   - Alexander's "how could there have been a time when he was not?" can stand. It is his argument (Urk. 14.22–23).
+
+3. **"two of his letters survive."** Moderate.
+   - The piece later uses a third: the creed Arius and Euzoius sent Constantine (Socrates 1.26) is a letter, quoted in full. The Brief repeats "Arius's two letters".
+   - Fix: "two of his letters from before the council survive", in both.
+
+4. **"By then Athanasius was bishop of Alexandria."** Moderate.
+   - The Brief dates Arius's creed about 327. Alexander died and Athanasius succeeded in 328 (date from general knowledge, not opened here).
+   - Socrates 1.27 has Athanasius refuse Arius on his return to Alexandria, after the audience.
+   - Fix: "Athanasius, who soon became bishop of Alexandria, would not have him back."
+
+5. **Arius's creed and the emperor.** Moderate omission.
+   - Socrates 1.25 says Constantine first asked whether they would agree to the creed, and they "readily gave their assent". Only then did he ask for a written statement.
+   - The narrative says only that the word was missing "and the emperor was satisfied", which suggests Constantine simply dropped the Nicene test. Add the assent in a clause, attributed to Socrates.
+
+6. **"He had supported Arius's friends."** Moderate; no row in the Brief.
+   - The sources say more. Arius names Eusebius of Caesarea among those condemned for saying what he says (Theodoret 1.4). The Antioch letter says he was found to "agree completely with Arius' party" (Urk. 18.14). Eusebius of Nicomedia praises his zeal in the cause (Urk. 8.1).
+   - Fix: "He had taken Arius's side". Add a source row.
+
+**THE WHOLE PICTURE**
+
+7. **"Out of nothing" is missing.** Moderate, and the main theological gap.
+   - Arius gives two reasons for being persecuted. The second is that "He is of the non-existent" (Theodoret 1.4). The narrative quotes the first as if it were complete.
+   - The phrase is condemned in the creed, is central to Alexander's reply (Urk. 14.11, 22, 26), and is what "from the being of the Father" and *homoousios* answer. Without it, Arius sounds milder than his own letter and the word's purpose is less clear.
+   - One sentence in his own voice would do, with his reason: "because He is neither part of God, nor of any essential being".
+
+8. **The ending.** Moderate.
+   - The closing scene is moving and correctly attributed, but the only violence after the council is suffered by Athanasius's side, and it is told by Athanasius. The Brief's own note that both parties rioted (Socrates 1.24, 2.11–16) does not reach the listener.
+   - The piece also never says how long the dispute ran, or that the word survives in the creed still said today. A stand-alone piece needs one factual sentence on this.
+   - A clause on violence by both parties, placed before Potamon, would correct the balance and keep the ending.
+
+**MINOR**
+
+9. "People like him were called *homologetes*": singular Greek with a plural subject (plural *homologetai*). Try "Such a man was called *homologetes*, a confessor."
+
+10. "nearly all from the Greek-speaking East" has no source in the Brief. Eusebius, *Life* 3.7, lists Syrians, Mesopotamians, Thebans and a Persian bishop. "Nearly all from the East" is safer.
+
+11. "the friends of Arius whispered and winked": Athanasius names "Eusebius and his fellows" (*De Decretis* 20), meaning Eusebius of Nicomedia. Acceptable, but the Brief should say so, since the listener knows only the other Eusebius.
+
+12. Brief, "Arius called the Son God": cited only to the *Thalia* and graded B. His own letter says it: "perfect God, only begotten" (Theodoret 1.4). Add that; it is grade A.
+
+13. Books burned: the edict is dated 325 or 333. The narrative places it at the council, and the document site also favours late 325. Defensible, and the Brief discloses it.
+
+**ASSIGNMENT POINTS**
+
+- **Worship and prayer:** present ("How many psalms…", "worshipped by all") but light. The Brief honestly says it cannot be shown this was argued in the hall. Adequate.
+- **Arius and Alexander:** fair, subject to 2, 6 and 7. Survival through opponents is stated.
+- **Witnesses:** well handled, including Athanasius's late and partisan position.
+- ***Homoousios*:** clear on first hearing. Objections and Eusebius's understanding are accurate.
+- **Constantine; Easter:** accurate. The words about the Jews are neither softened nor endorsed, and the Brief gives the needed context.
+- **Narrator's rule:** well kept. The nearest to a judgment is "Eusebius had some explaining to do". The facts that follow support it, but it is the narrator's voice.
+
+**VERIFIED AGAINST SOURCES**
+
+- Eusebius's letter (Urk. 22, §§1–17), all uses, including "bears no likeness" and "in every way" against the Greek
+- Both Arius letters; Alexander's letter (§§1–59)
+- Constantine to Alexander and Arius; his Easter letter; the book edict; the council's letter
+- The Antioch exclusion pending the "great" synod
+- *Life* 2.61, 3.5, 3.7–3.10, 3.12
+- *Church History* 5.28.5; *De Synodis* 5, 15, 16; *De Decretis* 20
+- *History of the Arians* 12 and 75 (Potamon, Gregory, the soldiers)
+- Socrates 1.23, 1.25–27
+- Philostorgius 1.7, 1.9, 1.10, 3.14
+- Potamon of Heraclea in the Nicene signature lists, and the editors' statement that Paphnutius was inserted
+- Canons 11 and 20; Eustathius's 270; Athanasius on worship and baptism; Rufinus on Rimini (Latin text located)
+
+**NOT VERIFIED**
+
+- Epiphanius (*Panarion* 68.8, 69.1–2), including Arius's "congregation of his own"
+- *Synodicon Vetus*; the Saint Nicholas claim; Jerome's *Chronicle*; Ambrose 3.15.125 (chapter seen, sentence not)
+- Socrates 1.24 and 2.11–16
+- *Defence against the Arians* 78: a "Potamon" signs, but I did not confirm the section number
+- Pronunciations. The Alexandrian lexicon's *homoousios* entry has not been written; its summaries agree with the piece.
+
+**Files:** /home/user/CIC-Project/work/council-nicaea/narrative.md and /home/user/CIC-Project/work/council-nicaea/reference-brief.md. I changed nothing.
+
+### What was done (one revision)
+
+- *Historical corrections:* the maimings no longer placed in Egypt; "There was once when he was not"; two letters "before the council"; Athanasius "soon became" bishop; Arius's assent to the creed added; "taken Arius's side"; "eastern half of the empire".
+- *Essential context:* "from nothing", with Arius's reason; violence on both sides (the killing of Hermogenes); Alexander's own words on worship given more room, with the psalms and songs moved beside them.
+- *Structural:* the ending returns to the word. The plan reviewer advised ending on Potamon without reflection; the first-time reader and Reviewer B both missed the word's later history. The last paragraph is therefore factual.
+- *Accessibility:* the "image of God" step completed; "did away with the Son" explained; only one Greek word is now spoken.
+- *Declined:* an early hint of Eusebius's trouble (optional); "Eusebius had some explaining to do" stays, since the letter itself is an explanation; the book-burning stays with the council, the date being disputed in the Brief.

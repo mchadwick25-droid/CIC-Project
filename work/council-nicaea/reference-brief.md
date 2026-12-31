@@ -13,7 +13,7 @@ No minutes survive. We depend on:
 - **Athanasius**, present as a deacon, writing from about 350, a leader on one side.
 - **Later historians:** Rufinus (about 402), Philostorgius (about 430, sympathetic to the other side, surviving in a hostile summary), Socrates, Sozomen and Theodoret (about 440–450).
 
-Arius's two letters were preserved by opponents and are generally accepted. His *Thalia* survives only in quotation, chiefly by Athanasius.
+Two letters that Arius wrote before the council were preserved by opponents and are generally accepted, as is the creed that he and Euzoius later sent to Constantine. His *Thalia* survives only in quotation, chiefly by Athanasius.
 
 "Arian" was a label used by opponents. Few of the bishops so called thought of themselves as followers of Arius.
 
@@ -28,16 +28,19 @@ Firmness: **A** contemporary or documentary; **B** a participant or near-contemp
 | Psalms and songs calling Christ God | An unnamed writer, probably at Rome, early third century, in Eusebius, *Church History* 5.28.5 (NPNF 1, p. 247) | A for the text; not evidence for Caesarea or Alexandria |
 | Arius to Alexander | Athanasius, *De Synodis* 16 (NPNF 4, p. 458); Urk. 6 | A, through an opponent |
 | "He was not"; "We are persecuted" | Arius to Eusebius of Nicomedia, Theodoret 1.4 (NPNF 3, p. 41); Urk. 1 | A, through an opponent |
-| Arius called the Son God | *Thalia*, "God Only-begotten", "a strong God" (*De Synodis* 15). Athanasius reports him adding "yet He is not very God" (*Against the Arians* 1.6) | B |
+| "From nothing" | Same letter: "we say that He is of the non-existent. And this we say, because He is neither part of God, nor of any essential being" | A |
+| Arius called the Son God | His own letter to Eusebius of Nicomedia ("God, only-begotten"; NPNF's "perfect God" rests on a disputed text, see Urk. 1); *Thalia*, "God Only-begotten", "a strong God" (*De Synodis* 15). Athanasius reports him adding "yet He is not very God" (*Against the Arians* 1.6) | A for the letter; B for the rest |
 | Alexander's replies, "worshipped by all", "accursed wretches" | Letter to Alexander, Theodoret 1.3 (NPNF 3, pp. 35–40); Urk. 14 | A |
 | Mockery in the theatres | *Life of Constantine* 2.61 | B |
 | "Truly insignificant", "quiet days" | Constantine's letter, *Life* 2.68, 72; Urk. 17 | A |
 | Two matters: the faith and Easter | *De Synodis* 5; *To the Africans* 2; *Life* 3.5 | A |
 | More than two hundred | See "Numbers" | A for the range |
-| Eyes cut out, copper mines | Eusebius, *Church History* 8.12.10; *Martyrs of Palestine* 8.1 | A |
+| Eyes cut out, copper mines | Eusebius, *Church History* 8.12.8–10, of the eastern provinces generally. Ninety-seven confessors from the quarries of the Thebaid in Egypt were so treated in Palestine: *Martyrs of Palestine* 8.1 | A |
+| Nearly all from the East | Signature lists; compare *Life* 3.7 | A |
 | Potamon had lost an eye | Athanasius, *History of the Arians* 12 (NPNF 4). At Nicaea: signature lists, Gelzer, Hilgenfeld and Cuntz, *Patrum Nicaenorum nomina* (1898) | A |
 | The hall, the emperor's dress, the nod, the speech | *Life* 3.10, 3.12 | B |
-| The whispering and winking | Athanasius, *De Decretis* 20 (about 350) | B; a hostile account |
+| The whispering and winking | Athanasius, *De Decretis* 20 (about 350). He names "Eusebius and his fellows", meaning Eusebius of Nicomedia, not of Caesarea; we say "the friends of Arius" to avoid confusion | B; a hostile account |
+| Eusebius had taken Arius's side | Arius names him (Theodoret 1.4); Eusebius of Nicomedia praises his zeal (Urk. 8.1); the synod of Antioch says he agreed with Arius's party (Urk. 18.14) | A |
 | Arius had refused *homoousios* | *De Synodis* 16; Urk. 6.3, 6.5 | A |
 | The emperor asked for the word | Eusebius's letter, Urk. 22.7 | B; see below |
 | Shut out at Antioch until the great council | Letter of the synod of Antioch, early 325, Urk. 18.14–15; Syriac only; accepted by most scholars | A |
@@ -49,6 +52,11 @@ Firmness: **A** contemporary or documentary; **B** a participant or near-contemp
 | Constantine on the Jews | *Life* 3.18–19; Urk. 26 | A |
 | "A battle in the dark" | Socrates 1.23 (NPNF 2, p. 27) | C, from letters he had read |
 | Arius recalled, his creed | Socrates 1.25–26 | A for the creed; date about 327 |
+| Asked if he would accept the creed, he assented | Socrates 1.25 | C |
+| Athanasius refuses him | Socrates 1.27. Athanasius became bishop in 328 | C |
+| The general killed in Constantinople | Hermogenes, sent to remove Bishop Paul, about 342: Socrates 2.13 | C, by a historian on Paul's side |
+| All talk of "being" struck out | Creed of 359–360, *De Synodis* 30: the word "being unknown by the people, caused offence, because the Scriptures contain it not" | A |
+| *Homoousios* in the creed still said | Creed linked with Constantinople, 381 (NPNF 14, p. 163). "Of one being with the Father" is the modern ecumenical English wording | A |
 | Potamon's death | Athanasius, *History of the Arians* 12, written about 358 | B; the only source |
 
 ### Quotations modernized
@@ -61,17 +69,17 @@ Old translations were put into present-day English and compared with the Greek a
 | "We are persecuted because we say that the Son has a beginning, but God is without beginning." | "We are persecuted, because we say that the Son has a beginning, but that God is without beginning." (NPNF) |
 | "Give me back my quiet days and untroubled nights." | "Restore me then my quiet days, and untroubled nights" (NPNF) |
 | "bears no likeness to the creatures ... in every way" | "does not resemble, in any one respect, the creatures which He has made; but that to the Father alone, who begat Him, He is in all points perfectly like" (NPNF) |
-| "There was a time when he was not." | "there was a time when the Son of God was not" (NPNF; Greek *ēn pote hote ouk ēn*, literally "there was once when he was not": Arius's side did not say "time") |
+| "There was once when he was not." | "there was a time when the Son of God was not" (NPNF; Greek *ēn pote hote ouk ēn*, which has no word for "time") |
 | "Let us have nothing in common with the hateful crowd of the Jews." | "Let us then have nothing in common with the detestable Jewish crowd" (NPNF) |
 | "the glory of a second martyrdom" | "attained in Christ to the glory of a second martyrdom" (NPNF) |
 
 ## Words
 - ***Homoousios*** (Greek; about *ho-mo-OO-see-os*). *Homos*, "same"; *ousia*, "being". Traditionally "consubstantial" or "of one substance". The council did not define it. Objections: not in Scripture; it sounded material; it could seem to make Father and Son one person; and bishops at Antioch in the 260s were said to have rejected it when they condemned Paul of Samosata (*De Synodis* 43–45). Those who signed took it differently. Eusebius took it to mean that the Son is from the Father and unlike every creature. Etymology does not settle what they meant.
-- ***Homologetes*** (*homologētēs*; about *ho-mo-lo-geh-TAYS*). "One who confesses." A Christian who had confessed the faith before the authorities and suffered, but had not been put to death.
+- **Confessor**, *homologētēs* (not spoken in the narrative, where a second Greek word so like *homoousios* might confuse; about *ho-mo-lo-geh-TAYS*). "One who confesses." A Christian who had confessed the faith before the authorities and suffered, but had not been put to death.
 - **Presbyter.** Greek *presbyteros*, "elder". In Alexandria each had charge of a church (Epiphanius, *Panarion* 69.1–2).
 - **Begotten, not made.** A child is of its parent's nature; a thing made is not of its maker's. Arius used "begotten" too, but did not oppose it to "created".
 
-Pronunciations are approximate and must be verified before recording: Eusebius, Caesarea, Nicaea, Arius, Potamon, Athanasius, *homoousios*, *homologetes*.
+Pronunciations are approximate and must be verified before recording: Eusebius, Caesarea, Nicaea, Arius, Potamon, Athanasius, *homoousios*.
 
 ## Questions listeners ask
 **Did the council choose the books of the Bible?** No. Its canons, its letter and those who were there say nothing of it. The only early hint is Jerome's remark that the council was said to have counted Judith among the Scriptures. A story that a miracle sorted the true books from the false comes from the *Synodicon Vetus*, a compilation of about the late ninth century, and was spread by Voltaire.
