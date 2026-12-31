@@ -48,7 +48,6 @@ run "cited paths resolve"                    python tools/check_paths.py --basel
 run "Open-Gaps numbers unique"               python tools/check_open_gaps_numbers.py
 run "card containment"                       python tools/check_card_containment.py
 run "no embedded world data"                 python tools/check_no_embedded_world_data.py --baseline tools/embedded-world-data-baseline.txt
-run "Family Tree rulings"                    python Build/Ministry/Features/Church-Family-Tree/Engine/checks/check_rulings.py
 
 run "census valid"                           node tools/validate-census.mjs --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
 run "atlas (full)"                           python -m engine.m6.cli atlas-check

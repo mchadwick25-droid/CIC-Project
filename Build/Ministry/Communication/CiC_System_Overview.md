@@ -39,7 +39,7 @@ Everything on the tree comes from one data file, the census (`cic-website/data/w
 
 **Audio.** About 1,130 recordings: 433 briefs (334 traditions, 85 people, 7 movements, 5 councils, 2 others), 516 documented stories, 62 map stories, and 121 pieces from the Church in Conversation traditions. A small set of approved voices is used, one for traditions and councils and others for people and stories. Their settings are fixed in one settings file and printed by every paid run before it starts. Each recording stores a fingerprint of the text it was made from. If the text changes, its player is hidden until it is recorded again, so a listener never hears words that differ from the page. Before a recording is accepted, a free check confirms the audio script says the approved words.
 
-**How it is written and checked.** New briefs and stories go through the Brief Kit: an outline checked line by line against the sources, a writer working only from that outline, three independent reviews, and a final check of every quotation against its original. Every quotation stands word for word in a Library file. A free check holds each narrated text to the reading limit.
+**How it is written and checked.** New narratives are researched from the sources themselves, planned, written, and read by an independent reviewer, and each has a Reference Brief that gives its evidence and open questions. The texts written before late December 2026 came from an earlier system, now retired, and are being replaced; every quotation in them stands word for word in a Library file. A free check holds each narrated text to the reading limit.
 
 **Gaps, stated plainly.**
 - All 628 entries are marked "AI-checked". None is yet marked scholar-reviewed.
