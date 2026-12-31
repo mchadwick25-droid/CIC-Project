@@ -4,9 +4,9 @@
 
 Sometimes, at a feast, it was agreed that everyone should sing in turn, for the pleasure of it. And when Cædmon saw the harp coming near him, he would get up in the middle of supper and go home. He was well on in years, and he had never learned a song.
 
-This was at Whitby, in the north of England, where there was a monastery above the sea. The monk Bede tells the story, in a history he finished in 731, more than fifty years afterwards. What came to Cædmon, Bede believed, was a gift from God.
+This was in the later six hundreds, at Whitby, in the north of England, where there was a monastery above the sea. The monk Bede tells the story, in a history he finished in 731, more than fifty years afterwards. What came to Cædmon, Bede believed, was a gift from God.
 
-One night he left the feast and went out to the animals, which were in his care that night, and there he lay down and slept. In a dream someone stood beside him, and greeted him by name.
+One night Cædmon left the feast and went out to the animals, which were in his care that night, and there he lay down and slept. In a dream someone stood beside him, and greeted him by name.
 
 "Cædmon," he said, "sing me something."
 
@@ -20,11 +20,11 @@ One night he left the feast and went out to the animals, which were in his care 
 
 And at once Cædmon began to sing, in praise of God the Creator, verses he had never heard.
 
-Bede gives their meaning in Latin. A poem cannot be carried word for word into another language, he says, without losing some of its beauty. But Cædmon sang in English, and early copies of Bede's book have the poem in English too. It is among the oldest we have.
+This is the song as it stands, in English, in early copies of Bede's book.
 
-"Now we must praise the guardian of heaven's kingdom, the Maker's might and the thought of his mind, the work of the Father of glory; how he, the eternal Lord, began every wonder. First, for the children of men, the holy Shaper made heaven for a roof. Then the guardian of humankind, the almighty Lord, made the world, a land for people."
+"Now we must praise the guardian of heaven's kingdom, the Maker's might and the thought of his mind, the work of the Father of glory; how he, the eternal Lord, began every wonder. First, for the children of men, the holy Shaper made heaven for a roof. Then the guardian of humankind, the eternal Lord, the Almighty, made the world, a land for people."
 
-Heaven for a roof. In the English of that time, it was *heben til hrofe*.
+Heaven for a roof. In the English of one of the earliest copies, it is *heben til hrofe*. The song is among the oldest poems in English that we have. Bede himself gave only its meaning, in Latin. A poem, he said, cannot be carried word for word into another language without losing some of its beauty.
 
 When Cædmon woke, he remembered everything he had sung in his sleep, and soon he added more.
 
@@ -38,11 +38,13 @@ He went away. The next morning he came back with it done, and done beautifully.
 
 Hild welcomed the grace of God in the man. She told him to leave his old life and become a monk, took him in among the brothers, and ordered that he be taught the whole course of sacred history.
 
-He learned it by listening. Whatever he heard, he went over in his mind, Bede says, like one of the clean animals of Scripture, chewing the cud. And he turned it into song so sweet to hear that his teachers, in their turn, became his listeners.
+He learned it by listening. Whatever he heard, he went over in his mind, Bede says, like one of the clean animals of Scripture, chewing the cud. And he turned it into the sweetest song.
 
-He sang of the making of the world, and of Israel coming out of Egypt; of Christ's birth, his suffering and his rising; of the terror of the judgement to come, and the sweetness of heaven. He could never make an idle song, Bede says, only songs of faith, and with them he tried to draw people away from doing wrong, to love doing good. He kept the rule of the monastery humbly, and he burned with zeal against those who would not.
+Then his teachers, in their turn, became his listeners.
 
-When his death was near, he was ill for two weeks, though he could still talk and walk about. Close by was a house for the sick and the dying. One evening he asked the man who looked after him to make a place ready for him there. The man was surprised, for he did not seem to be dying, but he did it.
+He sang of the making of the world, and of Israel coming out of Egypt; of Christ's birth, his suffering and his rising; of the terror of the judgement to come, and the sweetness of heaven. He could never make an idle song, Bede says, only songs of faith, and with them he tried to turn people from the love of wrongdoing to the love of doing good. He kept the rule of the monastery humbly, and he burned with zeal against those who would not.
+
+When his death was near, he was ill for two weeks, though he could still talk and walk about. Close by was a house for the sick and the dying. One evening he asked the man who looked after him to make a place ready for him there. The man wondered why, for Cædmon did not seem to be dying, but he made the place ready.
 
 Cædmon talked and joked with the others in the house until past midnight. Then he asked whether they had the Eucharist there, the bread of communion.
 

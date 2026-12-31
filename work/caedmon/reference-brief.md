@@ -29,18 +29,24 @@ Almost everything known of Cædmon comes from one chapter of Bede's *Ecclesiasti
 | The animals in his care that night | *stabula iumentorum, quorum ei custodia nocte illa erat delegata* | Bede's account. See "Was he a cowherd?" |
 | The dream and its words | *Caedmon, canta mihi aliquid... Nescio cantare... Attamen mihi cantare habes... Quid debeo cantare?... Canta principium creaturarum* | Bede's report, not a record of speech. One repeated phrase, "because I could not sing", is dropped |
 | Bede on translation | *neque enim possunt carmina... ad uerbum sine detrimento sui decoris ac dignitatis transferri* | Firm. "Beauty" stands for "beauty and dignity" |
-| English in early copies; among the oldest poems in English | Moore manuscript, about 734–37; St Petersburg manuscript, by about 746 | Firm. See "The song" |
+| English in early copies; among the oldest poems in English | Moore manuscript, traditionally dated about 734–37; St Petersburg manuscript, traditionally by about 746 | Both securely of the eighth century; the exact dates have been challenged (O'Donnell, ch. 4). See "The song" |
 | He remembered it and added more | *memoriter retinuit, et eis mox plura... adiunxit* | Bede's account |
 | The man he worked under | *uilicum, qui sibi praeerat*, a reeve or steward | Bede's account. Bede does not say who took him to Hild |
 | Hild governed men and women; kings asked her advice; called Mother | HE IV.23 | Firm |
 | Learned men judge; all think it a gift; then a passage; next morning, verse | *multis doctioribus uiris praesentibus... Uisumque est omnibus... Exponebantque illi... mane rediens* | Bede's account, in his order |
 | Hild receives him and has him taught | *amplexata gratiam Dei in uiro... seriem sacrae historiae doceri* | Bede's account |
 | Listening, chewing the cud, teachers as listeners | *audiendo discere... quasi mundum animal ruminando... doctores suos uicissim auditores sui faciebat* | Bede's account |
-| Subjects and purpose of the songs | *Canebat autem de creatione mundi...* | Bede's account; a selection from a longer list |
+| Subjects and purpose of the songs | *Canebat autem de creatione mundi...* | Bede's account, selected. Left out: the origin of humankind and the rest of Genesis, the entry into the promised land, the ascension, the coming of the Spirit, the apostles' teaching, the pains of hell, and God's blessings and judgements. "Birth" stands for *incarnatione* |
 | Humble under the rule; zeal against others | *regularibus disciplinis humiliter subditus; aduersum uero illos... zelo magni feruoris accensus* | Bede's account; no incident is given |
-| His last illness and death | *Nam propinquante hora...* to *uitam finiuit* | Bede's account |
+| His last illness and death | *Nam propinquante hora...* to *uitam finiuit* | Bede's account. "One evening" is, in Bede, the evening of the night he was to die |
 
 ## Points to know
+
+**Is it Whitby?** Bede calls the place *Streanæshalch*, never Whitby, which is a later name. The identification is standard. A minority have argued for Strensall, near York (P. S. Barnwell, L. A. S. Butler and C. J. Dunn, in *The Cross Goes North*, 2003; not opened for this Brief).
+
+**What did the songs do?** Bede says that many people were stirred by them to think little of the world and long for heaven, and that others in England later tried to make religious poems, but none could equal him.
+
+**How does Bede end the chapter?** With a reflection the narrative leaves out: Cædmon seems to have known beforehand that he would die, and the tongue that had made so many songs in the Creator's praise spoke its last words in his praise too.
 
 **Was he a cowherd?** Bede says only that working animals (*iumenta*) were in his keeping that night. The Old English version, made in the late ninth or early tenth century, puts him in a cattle-shed. The familiar title comes from there. Modern scholars often say "herdsman".
 
@@ -76,11 +82,11 @@ The oldest form, as edited by O'Donnell from the two earliest copies (CC BY 4.0)
 > eci dryctin, æfter tiadæ
 > firum foldu, frea allmectig.
 
-The narrative's English is ours, made for listening. It gives the whole poem, with one repeated phrase, "the eternal Lord" in line 8, left out.
+The narrative's English is ours, made for listening. It gives the whole poem.
 
 - **"We must praise".** The two earliest copies have no word for "we". Bede's Latin does (*debemus*). Another reading is that the works of the Father must praise him.
 - **"Children of men".** Another early form, the one in the Rome copy, has "children of earth".
-- **English and Latin.** Bede gives only a Latin sense of the poem and says so. The English was added at the end of one early copy and in the margin of another. Most scholars think it is essentially the poem he was translating. Some have argued that it was made from his Latin, and the question is not closed. So the narrative does not say that the English preserves the exact words of the dream.
+- **English and Latin.** Bede gives only a Latin sense of the poem and says so. The English was added at the end of one early copy and in the margin of another. O'Donnell (Note B) finds that neither main argument against the English coming first gives firm support, notes replies by Fulk (1992) and Biggs (1997), and reports no solid consensus. Kiernan (1990) and Isaac (1997) are among those who have questioned it or argued that the English was made from Bede's Latin. The question is not closed. So the narrative does not say that the English preserves the exact words of the dream.
 - **"Among the oldest".** If Bede is right, the poem is earlier than 680. Verses carved on the Ruthwell Cross and the Franks Casket are also very early, and are hard to date.
 - **The Rome copy.** In 2026 Elisabetta Magnanti and Mark Faulkner published a copy written at Nonantola in north Italy in the first third of the ninth century. It is the third oldest, and the earliest with the English inside Bede's Latin text.
 - **His other songs.** None survives that can be shown to be his.
