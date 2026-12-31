@@ -22,6 +22,8 @@
 6. **After.** Many hidden Christians elsewhere kept their own way; one of them speaks today, with his own reason: to join would have meant rejecting the ways their ancestors had kept.
 7. **Ending.** In 1880 the headman's house, where they had been made to tread on the image, is for sale. They buy it and make it their church.
 
+**Settled after the plan review:** the headman's house is met three times (the treading; the sentence of exile; the sale). The priests' teaching is given as the reason the villagers stopped hiding. Many who gave way took it back. One sentence joins 1867 to the new government. Zen'emon refuses leave for his house alone, and is exiled too. Named: Petitjean, Zen'emon, Sada. The pond and the white cloth go to the Brief.
+
 ## Must be in it
 
 The danger; that they trod; that nearly all gave way under torture; the exile and its dead; those who did not join the Catholics, without judging them; that the priest is the one who tells the first scene.

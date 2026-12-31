@@ -62,3 +62,44 @@ All reviewers are separate subagents in fresh contexts. They changed no files. N
 - *Essential context*: the white Santa Maria, the reasons of the state and why the church stood there are added to the research and the plan. The white cloth and a woman's account of the exile go into the plan.
 - *Declined for the narrative*: the Gotō arrests as an episode (Brief, and at most a clause), and Iwanaga Maki (another piece).
 
+## Stage 2. Plan review
+
+**Reviewer:** a fresh subagent, as documentary editor. **Given:** the review standard, `CLAUDE.md`, the benchmarks, `research.md`, then `plan.md`. **Withheld:** the first review, and the writer's reasoning.
+
+### Report
+
+I read the research and settled my own view before opening plan.md. I have not opened review.md. I also checked Marnas vol. 2, pp. 429–431, in the Library, and AP's June 2025 article through a web fetch summary.
+
+**My own view, before the plan.** *Central experience:* villagers who survived by doing one thing outwardly and praying another at home reach the point where they can no longer do both. *Question:* if hiding had kept the faith alive, why stop? *People:* the village of Urakami as the main character, with Zen'emon and Sada. The priest is only the witness at the door. *Stakes:* prison and death; the loss of the faith itself; then home and children. *Opening:* the shut church door. *Movement:* whisper, what they had kept, refusal, collapse and return, exile, home. *Turn:* "I cannot believe only inside my heart." *Ending:* the headman's house.
+
+**The plan's central choice.** It is right, and I reached it independently. It is one story, told in order, in one village. The heart thread is real and should stay unannounced. I found no stronger alternative.
+
+**What would strengthen it**
+
+1. *Make the headman's house a place we visit three times.* The plan never says the house must appear before the ending, so the ending would need explaining when it arrives. Beat 2: they tread on the image there every year. Beat 5: Marnas (M2 430) says the Christians were summoned to that same courtyard and told of their exile. This is not in research.md. Ending: it is for sale. The headman was dead, and his widow and a sickly twelve-year-old son were poor. One plain clause on this keeps the ending from sounding like triumph. Marnas is a celebratory source and reads Providence into the sale. Take the facts, not the reading.
+2. *Say why they stopped hiding.* The plan has them simply stop calling the Buddhist priest. The research says the French priests had taught them to. Without that, the organizing question goes unanswered and the priests' part is hidden.
+3. *Finish the collapse.* After "all gave way but one," say that many went back and withdrew their denials. Otherwise the exile makes no sense.
+4. *Bridge 1867 to the exile in one sentence.* The governor's government fell, and the new rulers, building the nation around the emperor, kept the ban. The "emperor is your parent" argument fits here as the reason. It was spoken at Tsuwano, so do not place it in Sada's scene at Wakayama.
+5. *Include Zen'emon's second answer.* Offered leave for his own household, he refused unless everyone had it. That makes the turn about a village, not one hero.
+
+**9 August 1945.** Leave it out. It has its own people and cause, and even one sentence would take over the ending and make the story seem to have been heading there. Put it prominently in the Brief. Do not say or imply that the church built on that ground still stands unchanged; a knowing listener would hear the gap.
+
+**Those who did not join the Catholics.** The plan's position is right: after the boards come down, before the house. Freedom then has two outcomes, and the story returns to the village. Three conditions: keep it to about 60–80 words, with one voice; prepare it early, in beat 2, by letting the listener hear that such communities existed in other villages and islands too; make one time jump only: "to this day," then a clear return such as "In Urakami, in 1880..." The plan's reason (joining meant rejecting ancestral ways) is not recorded in research.md. AP does support it, as Tanimoto's belief about his ancestors: becoming Catholic meant rejecting the Buddhism and Shintoism they lived with. AP also reports that priests would not recognize them as real Christians unless they were rebaptized and gave up their Buddhist altars. Add both to the research, checked against the article itself. The second matters for fairness. "I'm not a Christian" is a striking line, but it needs his reason beside it.
+
+**The ending.** The house is the strongest ending. Ending on the farmer would move the center to another island and another century. Stop at the purchase and its use, without interpreting it.
+
+**Names.** Name Zen'emon and Sada. Name Petitjean once, or call him "a French priest." Leave unnamed: the women at the door, the young man who wept, the governor, the headman and the present-day farmer. Do not use "Isabelina Yuri"; that name comes from later tradition. Zen'emon needs one closing clause: he was exiled too. Otherwise he is introduced and dropped.
+
+**Remove or move.** Beat 5 is overloaded. Keep Sada in the dark feeling for breath, the children, the parents who gave way, the number of dead, and the boards. Use the white cloth only if it is introduced with the baptizer in beat 2; otherwise cut it. Leave out the frozen pond. In beat 2, choose three or four things kept, not a list of offices.
+
+**Where a first-time listener might get lost.** Beat 2 is the likeliest place: 1549, 1614, 1637 and 1865 could all crowd in. Use "more than two hundred years" and at most one date. "Hidden Christians," "Catholics" and "those who did not join" need plain distinction when first heard. Say plainly what treading on the image meant: a public denial of the faith. Say why a Buddhist funeral mattered: every family had to belong to a temple, so refusing the priest was an open declaration.
+
+**Protect in drafting.** The low voice and hand on the breast, then footsteps, scattering and laughter. That the villagers did tread, and that nearly all gave way, told without excuse or blame. The three days in the hills. The governor's reasonableness, attributed to Zen'emon's own later telling. Sada's words, uninterrupted.
+
+**Verdict:** sound plan. Proceed to drafting with the five changes above. About 1,000 words is achievable if beats 2 and 5 are kept lean.
+
+### What was done
+
+- *Structural:* all five accepted. 1945 stays out. The white cloth and the pond are cut (Brief only).
+- *Essential context:* AP's two reasons added to the research, checked against the article, which the writer had read in full.
+
