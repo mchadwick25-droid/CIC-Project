@@ -20,7 +20,9 @@ Working notes, reusable without the narrative. Translations from German are ours
 
 - After 1648 Lutherans in the emperor's own Silesian principalities were left three new churches, outside Schweidnitz, Jauer and Glogau. Breslau and the lands of Protestant princes kept theirs. When the last of those princes died in 1675, churches there were taken as well (museum booklet, pp. 18, 20).
 - The Swedish army crossed Silesia in 1707. By the Convention of Altranstädt, 1 September 1707, Joseph I promised Charles XII to return churches (Zeller S. 17–18; museum booklet p. 20: "over a hundred").
-- **So the promise came before the children's meetings.** What was still unknown that winter was how far it would be carried out and which places would benefit (Zeller S. 18–19).
+- **Correction to the plan.** The treaty (text in Zeller S. 11–17) returned churches in Liegnitz, Brieg, Münsterberg, Oels, Breslau and other places where they had been taken since 1648 (§1). Where public Lutheran worship was forbidden, it allowed only worship at home (§3). Sweden might plead for more (§10). Hirschberg, in Jauer, was therefore promised no church.
+- What was unknown that winter was how far Swedish pleading would succeed and which places would benefit (Zeller S. 18–19). Metasch (jbc.jelenia-gora.pl/Content/2170/download, pp. 5, 9): five extra churches conceded in October 1708, then a sixth, Hirschberg.
+- Hirschberg's own church: keys taken 30 September 1650 (Zapke, Content/60152); other local accounts say 1654.
 - 8 February 1709: a final agreement allowed six more churches, Hirschberg among them (Zeller S. 32–34).
 
 ## Beginnings: the accounts differ
@@ -33,7 +35,7 @@ Working notes, reusable without the narrative. Translations from German are ours
 
 **The Swedes.** Four sources make the link: the *Fama* ("may well"), Scharff §8 (his "quite probable source"), Zeller's reports, and a participant, Günther: "Der Schweden Beyspiel weckt einmahl / In uns viel Andachtsflammen". Scharff adds that the children copied the soldiers' punishments (p. 8). Example, then, is well supported. It does not explain what they asked for or why they would not stop.
 
-**How it spread, seen once.** Scharff was told about the meetings while visiting a place, and saw "a couple of quick-witted boys" behind him listening hard. He wondered whether they would copy it. Next morning word came that they had; more joined by evening (p. 14).
+**How it spread, seen once.** Scharff was told about the meetings while visiting a place, and saw "a couple of quick-witted boys" behind him listening hard. He wondered whether they would copy it. Next morning word came that they had; more joined by evening (p. 14). He was the one being told, not the one talking.
 
 ## What they did
 
@@ -74,7 +76,7 @@ Working notes, reusable without the narrative. Translations from German are ours
 
 ## The Lutheran objection
 
-- **Scharff**: children do what they see others do ("wie die Affen", like monkeys, p. 11); they disobey parents and rulers; public prayer belongs in church; Jesus said to pray in your room with the door shut (p. 31); it could give enemies an excuse just when the settlement was being worked out (pp. 36–37). He grants that some pray sincerely (p. 23). His close, p. 40, seen: "werdet in euren Häusern, wie diese Kinder auf der Gassen; wo nicht, so werden diese eure Kinder, eure Richter seyn an jenem Tage": become in your houses as these children are in the streets; if not, these your children will be your judges on that day.
+- **Scharff**: children do what they see others do ("wie die Affen", like monkeys, p. 11); they disobey parents and rulers; public prayer belongs in church; Jesus said to pray in your room with the door shut (p. 31); it would embitter neighbours of another faith, "especially at the time" when an arrangement "most beneficial to our Evangelical religion" was about to begin, so that all might live together "more tolerantly and peaceably" (p. 36); and it gave the ill-disposed an excuse to accuse Lutherans of fanaticism (p. 37). He does not say in so many words that the churches might be lost. He grants that some pray sincerely (p. 23). His close, p. 40, seen: "werdet in euren Häusern, wie diese Kinder auf der Gassen; wo nicht, so werden diese eure Kinder, eure Richter seyn an jenem Tage": become in your houses as these children are in the streets; if not, these your children will be your judges on that day.
 - **Neumann**, chief Lutheran minister of Breslau: "no very favourable Judgment", but "such a universal Insurrection for Prayer", and "I must leave it to God's Judgment, and suspend my own" (London pp. 28–30). The Fortsetzung (pp. 7–8) summarizes an unnamed critic whose title matches his: today they pray, soon they will preach, baptize and see visions.
 - **The other way**: supporters saw a work of God in the last times (Fortsetzung p. 8; Petersen by title). Scharff also reports, and rejects, tales of white birds and found ducats (appendix).
 
