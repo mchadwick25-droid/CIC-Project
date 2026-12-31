@@ -81,7 +81,7 @@ All are modernized or translated for the ear.
 
 **The Swedes, or the forest?** Günther, Scharff and others credit the Swedish soldiers. Schmid, following G. Eberlein (1899), thinks the first mountain meetings drew on secret worship the children had seen or heard of, and says the army never reached the mountains. The Arnsdorf chronicle puts a Swedish regiment at Hirschberg in September 1707. The narrative sets the two side by side and draws no conclusion.
 
-**The Moravians.** There is a real connection. Cranz (p. 279) writes that Moravian emigrants, passing through Silesia on their way to Herrnhut in the 1720s, came to know many sincere people, and that "a new life had taken place among the so-called Praying Children of 1706, now grown up"; brethren from Herrnhut later visited such people quietly. (He is a year or so early.) Schmid says the children of Herrnhut, who had an awakening of their own in August 1727, had heard of the praying children of Silesia. We have not seen a Herrnhut document of 1727 that says so, and Cranz's account of that awakening (pp. 119–120) does not mention Silesia. So: contact is well attested; that one awakening caused the other is not. Swensson (2011) says adults who had lived through the Silesian meetings told the Herrnhut children about them; the pages we read cite no Herrnhut document for it. It belongs to a connected piece on Herrnhut.
+**The Moravians.** There is a real connection. Cranz (p. 279) writes that Moravian emigrants, passing through Silesia on their way to Herrnhut in the 1720s, came to know many sincere people, and that "a new life had taken place among the so-called Praying Children of 1706, now grown up"; brethren from Herrnhut later visited such people quietly. (He is a year or so early.) Schmid says the children of Herrnhut, who had an awakening of their own in August 1727, had heard of the praying children of Silesia. We have not seen a Herrnhut document of 1727 that says so, and Cranz's account of that awakening (pp. 119–120) does not mention Silesia. So: contact is well attested; that one awakening caused the other is not. Swensson (2011) says adults who had lived through the Silesian meetings told the Herrnhut children about them; the pages we read cite no Herrnhut document for it. **This is an opportunity for a connected future story about Herrnhut**, where the children's awakening of 1727 could be told from the Moravians' own records.
 
 **Where did it begin?** Sprottau, says the *Fama*. The mountains, says a letter from Breslau. Villages in October 1707, after the Swedish army passed, say other reports (Zeller S. 21–22). Supporters made much of its spreading through five principalities in five days. Scharff thought it passed naturally from place to place.
 
@@ -104,7 +104,9 @@ All are modernized or translated for the ear.
 - ***Bethende Kinder***, praying children: the words in the critics' titles (Scharff, Neumann). The friendly titles say *Kinder-Andacht*, children's devotion. We have not found what they called themselves.
 - **Peace.** Asked what they prayed for, children answered "for dear peace, and to obtain the churches" (Fortsetzung p. 8). In the prayers this is peace in the land: the emperor was at war, and they prayed for him (Zeller S. 19, 24).
 
-## Pronunciation
+## Pronunciation and reading
+
+**A pause to keep.** Between "its soldiers held their prayers in the open." and "And that winter Lutheran children went out into the open to pray." allow a natural pause, so that the second sentence can register. No theatrical emphasis.
 
 Checked 31 December 2026 against the phonetic entries in German and English Wiktionary. Friedeberg has no entry there; it is built from *Friede* and *Berg*. Not checked by ear with a German speaker.
 

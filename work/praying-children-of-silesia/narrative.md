@@ -6,7 +6,7 @@ In the mountains above the town of Hirschberg, in Silesia, a spruce tree grew on
 
 Most of Silesia is now in Poland. In those days its ruler was the emperor, a Catholic, and most of its people were Lutherans. In the 1650s, in the parts the emperors governed themselves, more than six hundred churches were taken from the Lutherans, and their pastors were driven out. After that, some people walked for hours to the few churches that were left, or across the border. Others met in secret, some of them armed, in the woods and among the rocks, where banished pastors came to preach. Bush preachers, they were called, and the governor commanded everyone to hunt them down. In 1699, near Hirschberg, a priest came with soldiers upon one of these gatherings. A stone from the crowd nearly killed him. The preacher and some of his listeners were taken, and eight years later, it is said, they were still in prison.
 
-Then, in 1707, the king of Sweden, a Lutheran, pressed the emperor into a treaty. Churches in other parts of Silesia were to be given back. Hirschberg was promised none. That autumn the Swedish army marched through, and its soldiers held their prayers in the open.
+Then, in 1707, the king of Sweden, a Lutheran, pressed the emperor into a treaty. Churches in other parts of Silesia were to be given back. In Hirschberg, the Lutherans had been without a church for more than fifty years. They were promised none. That autumn the Swedish army marched through, and its soldiers held their prayers in the open.
 
 And that winter Lutheran children went out into the open to pray.
 
