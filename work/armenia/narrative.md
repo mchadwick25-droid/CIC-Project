@@ -4,7 +4,7 @@
 
 The Armenians had a story of how they became Christian, and it began in a pit.
 
-Armenia was a mountain kingdom between two empires, Rome and Persia, and its gods were close kin to the gods of Persia. The king, Trdat, called the goddess Anahit "the glory of our people." When a servant of his named Gregory refused to lay a wreath before her statue, because he was a Christian, Trdat had him tortured. The book that tells the story gives the prayer he made. People loved to worship images carved in human form, he said, and so the Son of God had taken a human form himself. They were used to statues of wood, and so he had died on a cross of wood, set up in the middle of the world for everyone to see and worship.
+Armenia was a mountain kingdom between two empires, Rome and Persia. The king, Trdat, called the goddess Anahit "the glory of our people." When a servant of his named Gregory refused to lay a wreath before her statue, because he was a Christian, Trdat had him tortured. The book that tells the story gives the prayer he made. People loved to worship images carved in human form, he said, and so the Son of God had taken a human form himself. They were used to statues of wood, and so he had died on a cross of wood, set up in the middle of the world for everyone to see and worship.
 
 Then the king had him lowered into a pit full of snakes.
 
@@ -14,9 +14,9 @@ Gregory healed the king, and baptized him in the river Euphrates, with his queen
 
 That is how the book told it, about a hundred and fifty years later, and no one can say how much of it happened. But early in the fourth century a king of Armenia did become a Christian. A Greek historian had heard that he commanded all his people to do the same.
 
-The Armenian book says that Gregory taught and healed the people, and that the king confessed his wrongs aloud before them. But they also went from temple to temple with troops. They broke up the golden statue of Anahit. Where people had sacrificed to Vahagn, the dragon-slayer, a church was built. Children were gathered into schools, above all the children of the temple priests. Armenian had no letters of its own, so some learned to read Syriac, the language of the Christians to the south, and others Greek.
+The Armenian book says that Gregory taught and healed the people, and that the king confessed his wrongs aloud before them. But, it says, they also went from temple to temple with troops. They broke up the golden statue of Anahit. Where people had sacrificed to Vahagn, the dragon-slayer, a church was built. Children were gathered into schools, above all the children of the temple priests. Armenian had no letters of its own, so some learned to read Syriac, the language of the Christians to the south, and others Greek.
 
-In those languages the Scriptures were read in church, and most Armenians understood neither. One of their own historians, a Christian, was harsh about them. They had become Christians because they had to, he wrote, "and not in fervent faith." Teachers might drench them with learning day and night, lords and villagers alike, like clouds pouring down rain, and most could not remember a single word. What they loved were their songs, the old tales, and they believed in them. And at night, he said, they worshipped the old gods.
+In those languages the Scriptures were read in church, and most Armenians understood neither. One of their own historians, a Christian, was harsh about them. They had become Christians because they had to, he wrote, "and not in fervent faith." Teachers might drench them with learning day and night, like clouds pouring down rain, and most, lords and villagers alike, could not remember a single word. What they loved were their old songs, and they believed in them. And at night, he said, they worshipped the old gods.
 
 Some forty years after the king's baptism, a descendant of Gregory named Nerses became chief bishop. He and the other bishops agreed that every district should have houses for lepers, for the sick and for the poor. They were not to go out and beg. Their neighbours would bring what they needed. The blind and the lame ate at Nerses's own table, the historian says, and he washed them and bandaged them with his own hands.
 
@@ -30,7 +30,7 @@ The chief bishop, Nerses's son Sahak, shared his concern, and so did the king. T
 
 So he set out with a group of pupils for the cities to the south, where Syriac and Greek were studied. There, after many prayers and tears, he made new letters, which Armenians use to this day. He and two of his pupils began to translate the Bible, starting with the Proverbs of Solomon: "To know wisdom and instruction, to perceive the words of understanding."
 
-One of his pupils, Koriun, wrote his life. Suddenly, he says, Moses the lawgiver and the prophets, and Paul with all the apostles, and the gospel of Christ, were *hayerenakhos*: Armenian-speaking. A land that had not known even the names of the places in Scripture now knew all that had happened there. They came to learn from every province, and those who had learned were sent out to teach.
+One of his pupils, Koriun, wrote his life. Suddenly, he says, Moses the lawgiver and the prophets, and Paul with all the apostles, and the gospel of Christ, were *hayerenakhos*: Armenian-speaking. A land that had not known even the names of the places in Scripture now knew all that had happened there. People came to learn from every province, and those who had learned were sent out to teach.
 
 Koriun also tells this. In the part of Armenia that Rome now ruled, the emperor gave Mashtots authority to deal with a sect that the church condemned. When he could not persuade them, he had them beaten, imprisoned and tortured. Those who still would not give way were branded, smeared with soot, and driven out of the country. Nothing they said for themselves has come down to us.
 

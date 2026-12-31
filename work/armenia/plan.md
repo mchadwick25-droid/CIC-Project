@@ -30,7 +30,10 @@
 
 **Names carried:** Gregory, Trdat, Hripsime, Khosrovidukht, Nerses, Mashtots, Koriun, Eznik (perhaps unnamed). Sahak only if needed. Two words: *hayerenakhos*, Armenian-speaking; perhaps *vardapet*, teacher.
 
+**Changed after the reviews:** Eznik moved to the Brief; Gregory's prayer added; the teacher's death dropped; the sister, Samosata and the later historian left unnamed; the subtitle avoids the 301/314 dispute.
+
 **For Mark to decide**
+- Whether to bring back Eznik's passage on the wild beasts and the one good God (about 65 words). It would take the piece past the limit.
 - The question above, and the title. Working title: *When Moses Spoke Armenian*.
 - Whether to end on the old song.
 - The date in the subtitle: 314, which most historians now prefer, or "early fourth century". The Armenian Church keeps 301.
