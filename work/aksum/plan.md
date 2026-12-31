@@ -13,18 +13,20 @@
 2. The two boys under a tree. Warmer and chronological, but it puts the least certain evidence first, and makes Rufinus's child-king Ezana without proof.
 3. The emperor's demand for the bishop. Dramatic, but the listener would need Nicaea before Aksum.
 
-**Movement**
-1. *Aksum and the first stone.* Where it is; ivory and the Red Sea. Mahrem. War over a murdered caravan; the captives given.
-2. *The boys.* As Edesius told it, by Rufinus. Tree; cupbearer and secretary; the queen; merchants' prayer places; Alexandria; Athanasius ordains Frumentius.
-3. *The emperor's letter.* He orders the bishop sent back; one plain sentence on what was at stake. No answer survives.
-4. **The turn: a second throne at Shado.** "By the power of the Lord of Heaven." Son now of his human father. The Noba war: villages burned, idols destroyed, the drowned, the count of women and children. "I do not deal unjustly with people."
-5. *One stone, two faces.* Greek: Father, Son and Holy Spirit; servant of Christ. Ge'ez: Lord of the Land, and a cross. What his own people could have heard in it: Beher, "land", had been a god.
-6. *Beyond the king.* The small coin; a church between Aksum and the sea, with bulls' heads and crosses.
-7. *Ending: the word.* The Scriptures came into Ge'ez; the name for God was *Egziabher*, Lord of the Land. Ethiopians remember Frumentius as Abba Salama, father of peace. It ends on the word, still used.
+**Movement** (settled after the plan review)
+1. *The first stone.* Aksum, ivory, the thrones. Beher, "land", among the gods. Mahrem, the king's divine father; the hundred cattle and fifty captives.
+2. *How the Christians' beginning was told.* The boys under the tree; the palace; the merchants' prayer places; Alexandria; Athanasius. Rufinus does not name the king or say he was converted.
+3. *The letter to Ezana.* It ties Frumentius to Aksum. The stakes in one sentence. No answer survives. Abba Salama.
+4. **The turn: another throne at Shado.** The Lord of Heaven; the Lord of the Land; the Noba, the burned towns, the drowned, the women and children.
+5. *The same war in Greek.* Father, Son and Holy Spirit; servant of Christ; "my mouth and my mind cannot".
+6. *Beyond the king,* briefly. The coin; the church and its broken words.
+7. *Ending: the word* Egziabher.
 
-**The turn:** 4. **The ending:** the king's phrase became his people's name for God.
+**The turn:** 4. **The ending:** the words on the king's stone are the words his people came to use for God. Not that he gave it to them.
 
-**What must be in it.** The fifty captives; the 1,387 dead and captive, with the women and children; that the story of the boys comes from Rufinus through Edesius; that he never says the king was converted; that nobody outside the court speaks.
+**What must be in it.** The fifty captives and that their fate is not told; the dead and taken women and children; that the story of the boys is Rufinus's, from Edesius; that he never says the king was converted; that nobody outside the court speaks to us in words we can date.
+
+**Settled by the plan review.** The worn Ge'ez face of the Greek stone, the total of 1,387 and Rufinus's teacher's name go to the Brief. No "then" between the letter and the Christian stones, whose order is unknown.
 
 **Elsewhere.** The Nine Saints, Kaleb and Najran, the Queen of Sheba; Nicaea and Athanasius's exiles; Theophilus; Abreha and Atsbeha; coin types; the Garima Gospels.
 
