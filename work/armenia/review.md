@@ -8,7 +8,7 @@ Four fresh reviewers, each a separate subagent with none of the writer's reasoni
 | 2. Plan | Fresh general agent, as documentary editor | Standard, research, then `plan.md`, benchmarks | Research review |
 | 3A. First hearing | Fresh general agent | Narrative alone; then standard, benchmarks, research, Brief | Plan, other reviews |
 | 3B. History | This branch's `reviewer` | Narrative, Brief, research, sources, benchmarks, standard | Plan, other reviews |
-| Final wording | 3B again, twice | The changes | |
+| Final wording | 3B again, three times | The changes | |
 
 ## What was done
 
@@ -38,7 +38,7 @@ Four fresh reviewers, each a separate subagent with none of the writer's reasoni
 - Trdat's "divine sign" from Sozomen: a second account of his conversion would confuse a first hearing.
 - The significance clause about today's Armenian Church: in the Brief. The narrative says the letters are still used.
 
-**After the last check** the reviewer's own repairs and two cuts were made as proposed, with "old songs" for "songs, the old tales". That last wording has not been re-reviewed.
+**After the last check** the reviewer's own repairs and two cuts were made as proposed, with "old songs" for "songs, the old tales". The third check approved those points as proposals; the file with all of them in place has not been read again.
 
 **Still open**
 - Pronunciations, and the Armenian wording, need an Armenian reader.
@@ -359,6 +359,34 @@ This check read the version before the last trim.
 > I changed no files.
 
 ## Final wording: second check, in full
+
+> **Verdict on HEAD (2d562b25): ready for Mark once three small wording repairs are made. No factual error found.** I re-read the whole narrative. The Brief matches the trimmed text, including the notes on the herald and the servants. All my first-round findings remain settled.
+>
+> **Repairs needed**
+> 1. **"But they also went from temple to temple with troops."** The trim removed "It also says", so the temples, statue and church now sound like the narrator's own report. The troops and the statue rest on Agathangelos (§§778–813), which the Brief rates only "probable in outline". Restore the attribution: "But, it says, they also went from temple to temple with troops."
+> 2. **"Teachers might drench them day and night, lords and villagers alike, like clouds pouring down rain."** "With learning" is still missing, so the image can be taken literally, and "alike, like" is awkward aloud. Suggest: "Teachers might drench them with learning day and night, like clouds pouring down rain, and most, lords and villagers alike, could not remember a single word." "Most" is faithful to Buzand III.13.
+> 3. **"He became Armenia's first chief bishop."** "He" can still be heard as the king. Say "Gregory became".
+>
+> **Minor:** "A land that had not known... They came to learn": "they" now has no people to refer to. Say "People came to learn". The new "land" sentence is otherwise closer to Koriun 11 than before.
+>
+> **Other trims checked and sound:** the bones question, the king's command without the herald, the Proverbs sentence, and the removal of Nerses's words on masters and servants.
+>
+> **Still optional:** Gregory's prayer mentions the cross but not that Christ died on it, though the source does. "And so he had died on a cross of wood, set up in the middle of the world" adds about three words. I think it is worth them, because this is the piece's only statement about Christ.
+>
+> **Length**
+> The body is 1,159 words by my count, nine over. The repairs add about four. Nothing essential is lost by cutting these:
+> - "and its gods were close kin to the gods of Persia" (11 words). With Eznik gone, nothing later depends on it, and the Brief explains it.
+> - "the old tales," (3 words), in the sentence about the songs.
+>
+> That gives about 1,149 with the repairs, or about 1,152 with the optional phrase.
+>
+> **I would not cut further.** The mourning dance, Nerses's table, the closing of the houses, the sect, the psalms in the streets and the song of Vahagn are the piece's life and its honesty. Losing any of them would cost the listener more than a few words over the limit.
+>
+> **Still unverified:** as in my earlier reports (the Armenian wording, pronunciations, and the modern works not opened). I changed no files.
+
+## Final wording: third check, in full
+
+Both of its open points, and its cut, are in the final text.
 
 > **Ready for Mark. I read the version on disk (b669a748) in full, and the wording agrees with the sources I opened.** One attribution is still worth restoring, though it need not hold the piece back.
 >
