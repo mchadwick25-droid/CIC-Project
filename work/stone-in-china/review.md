@@ -29,3 +29,5 @@ Mark reopened the text. Reviews of the revised story:
 - **Final historical check, after the last trims:** ready. Every quotation agrees with its source and every claim has a row in the Reference Brief. One optional word changed since, as the reviewer suggested ("The stone calls").
 
 Awaiting Mark's approval. Not recorded or published.
+
+**Approved by Mark for recording, 31 December 2026,** with two corrections, made as worded: "Early in the ninth century, in Luoyang" and "near the old capital of Chang'an". Final text 1,275 words. Pronunciations looked up; Semedo corrected to suh-MAY-doo. The sources listed as unopened in the Reference Brief remain unopened. The recording is to come back to Mark for media review before publication.

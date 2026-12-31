@@ -32,11 +32,11 @@ At the foot, in Syriac, the priest who set it up gives his name: Yazdbuzid, son 
 
 Some years after the stone was set up, Jingjing helped a Buddhist monk from India to put a scripture into Chinese, which the monk did not yet speak. They worked from a copy in a language of Central Asia. But Jingjing knew neither Sanskrit nor the Buddha's teaching, says a Buddhist record, and between them they had not caught half the pearl, half the meaning of the teaching. The emperor had the work done again. Jingjing, says the record, should hand on the teaching of *Mishihe*, and the Buddhist monks their own scriptures.
 
-About the year 815, in Luoyang, the empire's other capital, a Christian mourned his mother. He grieved that he had not done for her all that a son should, and he had a pillar carved in her memory. "May the luminous sun hang always," it says, "shining bright in the halls of darkness."
+Early in the ninth century, in Luoyang, the empire's other capital, a Christian mourned his mother. He grieved that he had not done for her all that a son should, and he had a pillar carved in her memory. "May the luminous sun hang always," it says, "shining bright in the halls of darkness."
 
 In 845, two hundred and ten years after Aluoben came, an emperor turned against the monasteries. When one man does not plough, said his decree, someone goes hungry, and monks and nuns beyond counting were waiting to be fed. More than four thousand Buddhist monasteries were pulled down, it says, and their monks and nuns sent back to ordinary life, to pay taxes. Then it came to other teachings from abroad. More than three thousand of their clergy, Christians among them, were sent back too, so that they would "not mix with the customs of China." What became of the ordinary believers, the decree does not say.
 
-In the 1620s, nearly eight hundred years later, workmen digging foundations near the city struck a slab of stone. No record tells how it came to be there, or when. The Chinese writing could be read, but not the other letters.
+In the 1620s, nearly eight hundred years later, workmen digging foundations near the old capital of Chang'an struck a slab of stone. No record tells how it came to be there, or when. The Chinese writing could be read, but not the other letters.
 
 A copy was sent to Li Zhizao, a Chinese scholar who was himself a Christian, and he had it printed. Many, he wrote, were still startled by Christianity as something new. "Who would have known," he asked, "that nine hundred and ninety years ago this teaching had already long been spreading?"
 
