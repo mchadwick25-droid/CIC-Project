@@ -111,3 +111,10 @@ Mark: the flow was confusing, and the underground, persecuted church and the awa
 - Pastor Sibeth, driven from Seidorf, preached at the Finkenberg half a German mile from Hirschberg; many Hirschbergers attended and were punished (Arnsdorf p. 18).
 - Barsch on the praying children (pp. 122–123): older people were drawn to join them; most were Lutheran, but Catholic and some Jewish children too. He cites a printed chronicle, so this is not independent. Meetings again in 1730, when a priest who warned the children off was beaten by adults (pp. 121–124).
 - After the promise of churches some Lutherans also abused Catholic clergy and churches (pp. 71, 120–121).
+
+## Added for the contextual revision, 31 December 2026
+
+Examined: Zeller S. 12–13, 19, 23–28; Scharff pp. 20, 31 again; London pp. 3–4, 11, 16, 18; Schmid 2006 pp. 140–141 (pedocs.de, full article); the Boston edition of 1741 with Increase Mather's preface (archive.org, page images of the title, half-title and both preface pages); Künker auction records 718187, 718189, 718191, 718192. Not opened: the Boston University study (site returned errors and an expired certificate); the 1709 Boston printing itself. Exact locations and wording are in the Brief.
+
+- Schmid describes the leaders as reading from the Bible and starting the hymns, separate circles for girls and boys when both prayed, and watchers many times the number of children.
+- She lists other models for the Herrnhut children besides Silesia: Moravian children's awakenings of 1724, and printed stories of pious children (pp. 140–142). Use for the Herrnhut story.
