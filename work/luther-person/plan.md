@@ -32,10 +32,11 @@
 
 **Uncertain.** Date of the discovery; the door; "Here I stand"; exact words of the table talk; the text of the last note; numbers killed in 1525.
 
-**Length.** 1,000 words, about seven minutes.
+**Length.** Target 1,000 words. The reviewed draft runs to about 1,180, a little over eight minutes; both draft reviewers thought something essential would be lost at 1,000.
 
 **For Mark to decide**
 1. Erasmus is left to the Brief; Cardinal Cajetan, unnamed, is the serious opponent because his objection is about the very thing Luther found.
-2. "Here I stand" and the hammer are each handled in a sentence or less.
-3. The piece ends on Luther's own note, directly after the hardest section, without comment.
-4. One sentence on later use of the 1543 book; the rest is in the Brief.
+2. "Here I stand", the hammer and the door are left out of the story and explained in the Brief.
+3. Whether the family and Magdalena should stand just before the section on the Jews.
+4. The piece ends on Luther's own note, directly after the hardest section, without comment.
+5. One sentence on later use of the 1543 book; the rest is in the Brief.

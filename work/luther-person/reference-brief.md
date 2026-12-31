@@ -30,7 +30,7 @@ Abbreviations: **WA** = Weimar edition of his works; **WA TR** = its Table Talk;
 | "look them in the mouth" † | *Sendbrief vom Dolmetschen*, 1530: *den selbigen auff das maul sehen* | Firm |
 | "A Christian is…" ‡ | *The Freedom of a Christian*, 1520, Phila. 2 | Firm |
 | The peasants' appeal | *Twelve Articles*, third article, Phila. 4: Christ "has redeemed and bought us all with the precious shedding of His blood, the lowly as well as the great" | Firm |
-| Freedom of the soul | *Admonition to Peace*, on the third article, Phila. 4: the article makes "Christian liberty an utterly carnal thing"; "a slave can be a Christian, and have Christian liberty". *Against the … Hordes*: baptism frees "not … in body and property, but in soul" | Firm. He said so before the violence he condemned |
+| Freedom of the soul | *Admonition to Peace*, on the third article, Phila. 4: the article makes "Christian liberty an utterly carnal thing"; "a slave can be a Christian, and have Christian liberty". *Against the … Hordes*: baptism frees "not … in body and property, but in soul" | Firm. He had already said so in the *Admonition*, before he wrote the harsh tract |
 | Lords to blame | *Admonition to Peace*, Phila. 4: "We have no one on earth to thank for this mischievous rebellion, except you princes and lords" | Firm |
 | "smite, slay and stab" | *Against the Robbing and Murdering Hordes of Peasants*, May 1525, Phila. 4 | Firm |
 | Tens of thousands killed | Estimates of about 70,000 to 100,000 | Order of magnitude only |
@@ -38,7 +38,7 @@ Abbreviations: **WA** = Weimar edition of his works; **WA TR** = its Table Talk;
 | "death and hell" | To Melanchthon, 2 August 1527, S-J 2, no. 768 | Firm |
 | Magdalena † | WA TR 5, nos. 5494, 5496, 5498; letters in Currie, September 1542. "In his arms": *in manibus parentis*, literally "in her father's hands" | Close, but table notes in varying copies |
 | Book of 1523 † | *That Jesus Christ Was Born a Jew*, WA 11, 315 and 336 | Firm |
-| Book of 1543 † | *On the Jews and Their Lies*, WA 53, 417 (his reasons: Jews "do not cease to lure" Christians; converting them "is impossible"), 522–524, 541–542 | Firm as his words. The accusations are his, not established facts |
+| Book of 1543 † | *On the Jews and Their Lies*, WA 53, 417 (his reasons: Jews "do not cease to lure" Christians; converting them "is impossible"), 523 ("lying, cursing and blaspheming" of Christ), 522–524, 541–542 | Firm as his words. The accusations are his, not established facts |
 | November 1938 | Bishop Martin Sasse of Thuringia: evangelisch.de, 26 August 2019; contemporarychurchhistory.org, September 2017 | Firm; secondary sources |
 | Letters from Eisleben | To Katharina, 1 and 7 February 1546, Currie | Firm |
 | The last note † | WA TR 5, nos. 5468 and 5677 | The paper is lost; two copies differ |
@@ -47,7 +47,7 @@ Abbreviations: **WA** = Weimar edition of his works; **WA TR** = its Table Talk;
 
 **Did he nail the theses to the door?** Perhaps. Luther never says so. The first to mention it are his secretary Georg Rörer, in the early 1540s, and Philip Melanchthon in 1546, and neither was in Wittenberg in 1517. University notices were commonly posted on church doors. What is certain is the letter sent the same day.
 
-**Did he say "Here I stand"?** The words appear, in German, in a Wittenberg printing of the speech. Other early reports end only "God help me. Amen." Adolf Wrede, who edited the Diet's records, is reported to have judged the longer ending an addition (we have not opened his volume). The narrative ends at the words about conscience.
+**Did he say "Here I stand"?** The words appear, in German, in a Wittenberg printing of the speech. Other early reports end only "God help me. Amen." Adolf Wrede, who edited the Diet's records, is reported to have judged the longer ending an addition (we have not opened his volume). The narrative ends the speech at his refusal to take anything back.
 
 **When did he make his discovery?** In 1545 he placed it with his second lectures on the Psalms, about 1519. Yet in April 1516 he had written to a fellow friar, Georg Spenlein: "Thou, Lord Jesus, art my righteousness, but I am Thy sin … even yet I have not overcome it" (Currie IV). Historians have proposed dates from about 1514 to 1519, and many now see a gradual change. In October 1517 he still objected that indulgences made people *fearless*, and quoted "work out your own salvation in fear and trembling". A year later he was insisting on certainty.
 
