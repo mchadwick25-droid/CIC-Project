@@ -8,7 +8,11 @@ Every picture used in our films so far, once each, with its caption, credit and 
 
 ## Using it
 
-Look here before searching the web or asking Mark to download anything.
+Mark, 2026-12-31: "i want to prioritise new pictures so we are not just using the same pictures over and over again, but some are needed in multiple videos."
+
+- Look for fresh pictures first. Repeat one only when the story needs it.
+- Before asking Mark to download a picture, search here. If it is here, copy it.
+- He is happy to download new pictures that a thread needs and cannot get itself.
 
     git fetch --depth=1 origin claude/picture-library
     git worktree add --detach /tmp/picture-library FETCH_HEAD
