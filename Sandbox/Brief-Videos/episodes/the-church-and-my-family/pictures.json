@@ -123,18 +123,6 @@
   "credit": "Metropolitan Museum of Art · Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/254528"
  },
- "amasya-rock.jpg": {
-  "caption": "Rock-cut tombs of the kings of Pontus, Amasya. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)",
-  "credit": "Expedition of 1861 · public domain",
-  "source": "https://archive.org/details/gri_33125008754364",
-  "note": "The tombs are some centuries older than this story. Cropped above the modern town. Printed book photograph, toned to match the others."
- },
- "isaurian-hill.jpg": {
-  "caption": "Fallen gravestone on a hillside in Isauria, southern Anatolia, photographed by T. Callander. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate IV",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/studiesinhistory00ramsuoft",
-  "note": "Printed book photograph, toned to match the others."
- },
  "earrings.jpg": {
   "caption": "Gold earrings, Asia Minor, about 1st century BC–2nd century AD. Metropolitan Museum of Art 2021.40.73a, b",
   "credit": "Metropolitan Museum of Art · Public domain",
@@ -180,6 +168,18 @@
   "caption": "Springs of the Maeander, Phrygia. In W. M. Ramsay, Luke the Physician (1908), plate II",
   "credit": "Public domain",
   "source": "https://archive.org/details/lukethephysician00ramsuoft",
+  "note": "Printed book photograph, toned to match the others."
+ },
+ "amasya-rock.jpg": {
+  "caption": "Rock-cut tombs of the kings of Pontus, Amasya. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)",
+  "credit": "Expedition of 1861 · public domain",
+  "source": "https://archive.org/details/gri_33125008754364",
+  "note": "The tombs are some centuries older than this story. Cropped above the modern town. Printed book photograph, toned to match the others."
+ },
+ "isaurian-hill.jpg": {
+  "caption": "Fallen gravestone on a hillside in Isauria, southern Anatolia, photographed by T. Callander. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate IV",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/studiesinhistory00ramsuoft",
   "note": "Printed book photograph, toned to match the others."
  },
  "church-window.jpg": {

@@ -2,7 +2,7 @@
 
 The Christians of Anatolia, about 240 to 315. This document goes with the film. Part 1 lists every picture, in order of appearance. Part 2 explains the maps. Part 3 gives the evidence for the history.
 
-Content note: this film speaks of war, rape and captivity, and of Christians tortured and killed under persecution. None of it is shown.
+Content note: this film speaks of war and captivity, and of Christians tortured and killed under persecution. None of it is shown. Part 3 of this document also discusses rape in war.
 
 ## Part 1. The pictures
 
@@ -13,24 +13,24 @@ No picture was made by AI. Pictures are cropped, and move slowly on screen. Phot
 - **There are no portraits of the people named, from their own time.** Gregory appears in one later painting, marked “Later imagining.” Macrina, Methodius, Origen, Novatian and Eugenius are not pictured. The marble faces are of people whose names we do not know.
 - **The marbles of Jonah and the Good Shepherd** were bought on the art market. The museum places them in Anatolia, but where they were found is not recorded. The film shows them where the story speaks of sleep, prayer and rising. It does not claim that these churches owned them.
 - **Everyday things** (a letter, an inkwell, a key, earrings, a bowl and a jug) have no known link with the people in the story.
-- **The raids, the captives, the women who were raped, the burned town and the torture are not shown.** At those points the film shows open country, words, or a gravestone.
+- **The raids, the captives, the burned town and the torture are not shown.** At those points the film shows open country, words, or a gravestone.
 
 **1. Hills in the Phrygian Valley, Turkey**  
-At 0:00, 9:49  
+At 0:00, 9:08  
 Photo: Andrew Kuznetsov · CC BY 2.0 · <https://www.flickr.com/photos/-cavin-/15663903447/>
 
 **2. Gravestone of Tatianos and Tation, made in Phrygia, 150–175. J. Paul Getty Museum**  
-At 0:08, 0:12, 10:20  
+At 0:08, 0:12, 9:39  
 Photo: Mary Harrsch · CC BY 2.0 · <https://www.flickr.com/photos/mharrsch/472480394/>  
 We do not know their religion. The stone is about a century older than Aurelia Julia’s, and older still than Eugenius’s. It opens the film because we found no free photograph of her stone, and returns where the film speaks of a soldier.
 
 **3. Votive stele from Phrygia, 2nd–3rd century. Kütahya Archaeological Museum**  
-At 0:23, 3:09, 4:45  
+At 0:23, 3:09, 4:04  
 Photo: Dosseman · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Kutahya_archaeological_museum_1002.jpg>  
 Set up in fulfillment of a vow to Zeus, by the name used of a local god. It also shows oxen at the plow, and cows with calves. The film uses it twice for the old gods and once for its oxen.
 
 **4. Door-stone set up by Aurelius Meiros and Appe for a son who died young, and for themselves, from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 424**  
-At 0:31, 0:33, 6:07  
+At 0:31, 0:33, 5:26  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Its carved panels show a tripod with two vases, a pruning hook, a comb and mirror, and a table with a basket. It is not the stone of Paithos. Printed book photograph, toned to match the others.
 
@@ -54,12 +54,12 @@ Published 1928 · public domain in the United States · <https://archive.org/det
 Its inscription is lost. We do not know their religion. Printed book photograph, toned to match the others.
 
 **9. Castle of Niksar, ancient Neocaesarea. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)**  
-At 1:18, 5:34  
+At 1:18, 4:53  
 Photo supplied by Father Girard · public domain · <https://archive.org/details/Travel1900CumontStudiaPontica2>  
 The standing walls are medieval. Printed book photograph, toned to match the others.
 
 **10. Summer pastures near Niksar. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)**  
-At 1:25, 5:28  
+At 1:25  
 Photo supplied by Father Girard · public domain · <https://archive.org/details/Travel1900CumontStudiaPontica2>  
 Cropped above the houses. Printed book photograph, toned to match the others.
 
@@ -68,15 +68,15 @@ At 1:39
 Photo: Sonse · CC BY 4.0 · <https://www.flickr.com/photos/sonsespics/54843776126/>
 
 **12. Clay inkwell, Roman, 1st–2nd century. Metropolitan Museum of Art 26.60.34**  
-At 1:46, 6:31  
+At 1:46, 5:50  
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/252501>
 
 **13. The Good Shepherd, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.241**  
-At 1:52, 1:56, 8:55  
+At 1:52, 1:56, 8:14  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.241>
 
 **14. Jonah praying, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.240**  
-At 2:01, 6:24  
+At 2:01, 5:43  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.240>
 
 **15. Gregory of Neocaesarea, Menologion of Basil II, Constantinople, about 1000. Vatican Library, Vat. gr. 1613**  
@@ -100,12 +100,12 @@ Photo supplied by Father Girard · public domain · <https://archive.org/details
 The standing walls are medieval. Printed book photograph, toned to match the others.
 
 **19. Papyrus letter in Greek, Egypt, early 3rd century. Metropolitan Museum of Art 25.8**  
-At 2:38, 2:57, 5:52, 6:15  
+At 2:38, 2:57, 5:11, 5:34  
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/251788>  
 Not Gregory’s letter, which survives only in later copies.
 
 **20. The citadel rock of Amasya, ancient Amaseia. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)**  
-At 2:52, 5:19  
+At 2:52  
 Expedition of 1861 · public domain · <https://archive.org/details/gri_33125008754364>  
 Amaseia was a city of Pontus, southwest of Neocaesarea. Cropped above the modern town. Printed book photograph, toned to match the others.
 
@@ -117,195 +117,195 @@ Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/co
 At 3:14  
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/254528>
 
-**23. Rock-cut tombs of the kings of Pontus, Amasya. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)**  
-At 3:20  
-Expedition of 1861 · public domain · <https://archive.org/details/gri_33125008754364>  
-The tombs are some centuries older than this story. Cropped above the modern town. Printed book photograph, toned to match the others.
-
-**24. Fallen gravestone on a hillside in Isauria, southern Anatolia, photographed by T. Callander. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate IV**  
-At 3:34, 3:57  
-Public domain · <https://archive.org/details/studiesinhistory00ramsuoft>  
-Printed book photograph, toned to match the others.
-
-**25. Gold earrings, Asia Minor, about 1st century BC–2nd century AD. Metropolitan Museum of Art 2021.40.73a, b**  
-At 4:01, 4:28  
+**23. Gold earrings, Asia Minor, about 1st century BC–2nd century AD. Metropolitan Museum of Art 2021.40.73a, b**  
+At 3:20, 3:47  
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/331925>  
 No link with the raids.
 
-**26. Double door-stone from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 422**  
-At 4:11, 5:06  
+**24. Double door-stone from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 422**  
+At 3:30, 4:25  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Its panels show knockers, key-plates, a comb, a spindle and distaff, a mirror, a pruning hook and a mattock. Printed book photograph, toned to match the others.
 
-**27. Rock and pines, probably in the Phrygian Valley, Turkey**  
-At 4:21  
+**25. Rock and pines, probably in the Phrygian Valley, Turkey**  
+At 3:40  
 Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51260768589/>  
 The photographer gives no place name. Cropped, which leaves out the photographer’s mark.
 
-**28. Doorway of the north porch, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
-At 4:32  
+**26. Doorway of the north porch, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
+At 3:51  
 Public domain · <https://archive.org/details/thousandonechurc00rams_0>  
 The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.
 
-**29. Bronze ring key, Roman, 3rd–4th century. Metropolitan Museum of Art 98.11.2**  
-At 4:41  
+**27. Bronze ring key, Roman, 3rd–4th century. Metropolitan Museum of Art 98.11.2**  
+At 4:00  
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/246764>
 
-**30. Gravestone with a yoke of oxen and a plow, set up by Meiros for his mother, from Shahr Ören, near Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 149**  
-At 4:50  
+**28. Gravestone with a yoke of oxen and a plow, set up by Meiros for his mother, from Shahr Ören, near Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 149**  
+At 4:09  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Printed book photograph, toned to match the others.
 
-**31. Funerary relief of a man, marble, Phrygia, about 200–250. J. Paul Getty Museum 77.AA.32**  
-At 4:54  
+**29. Funerary relief of a man, marble, Phrygia, about 200–250. J. Paul Getty Museum 77.AA.32**  
+At 4:13  
 J. Paul Getty Museum · CC0 · <https://www.getty.edu/art/collection/search?q=77.AA.32>  
 We do not know his name.
 
-**32. Springs of the Maeander, Phrygia. In W. M. Ramsay, Luke the Physician (1908), plate II**  
-At 5:01, 7:36  
+**30. Springs of the Maeander, Phrygia. In W. M. Ramsay, Luke the Physician (1908), plate II**  
+At 4:20, 6:55  
 Public domain · <https://archive.org/details/lukethephysician00ramsuoft>  
 Printed book photograph, toned to match the others.
 
+**31. Rock-cut tombs of the kings of Pontus, Amasya. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)**  
+At 4:38  
+Expedition of 1861 · public domain · <https://archive.org/details/gri_33125008754364>  
+The tombs are some centuries older than this story. Cropped above the modern town. Printed book photograph, toned to match the others.
+
+**32. Fallen gravestone on a hillside in Isauria, southern Anatolia, photographed by T. Callander. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate IV**  
+At 4:47  
+Public domain · <https://archive.org/details/studiesinhistory00ramsuoft>  
+Printed book photograph, toned to match the others.
+
 **33. North window, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
-At 5:56  
+At 5:15  
 Public domain · <https://archive.org/details/thousandonechurc00rams_0>  
 The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.
 
 **34. Nave and apse, church 5, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
-At 6:00, 10:41  
+At 5:19, 10:00  
 Public domain · <https://archive.org/details/thousandonechurc00rams_0>  
 The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Nothing of Eugenius’s church is known to stand. Printed book photograph, toned to match the others.
 
 **35. Cast of the epitaph of Abercius of Hieropolis, Phrygia. Museo della Civiltà Romana, Rome**  
-At 6:38  
+At 5:57  
 Photo: Giovanni Dall’Orto · <https://commons.wikimedia.org/wiki/File:XV01_-_Roma,_Museo_civilt%C3%A0_romana_-_Iscrizione_di_Abercio_-_Foto_Giovanni_Dall%27Orto_12-Apr-2008.jpg>  
 A reconstruction from fragments that are now in the Vatican, and from later copies of the text. The epitaph was made shortly before 216. It speaks in images of “the mixed cup with bread.” Most scholars take it as Christian. It comes from two generations before Gregory’s letter, and from another region.
 
 **36. Portrait bust of the emperor Decius. Capitoline Museums, Rome**  
-At 6:49  
+At 6:08  
 Photo: Mary Harrsch · CC BY-SA 2.0 · <https://www.flickr.com/photos/mharrsch/9941955/>
 
 **37. Mount Erciyes (ancient Argaeus), Cappadocia, Turkey**  
-At 6:59  
+At 6:18  
 Photo: Dan (twiga_swala) · CC BY-SA 2.0 · <https://www.flickr.com/photos/twiga_swala/2253066180/>
 
 **38. Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey**  
-At 7:14  
+At 6:33  
 Photo: Emrahuygun · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Ulubey_Canyon.jpg>
 
 **39. Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.247**  
-At 7:22  
+At 6:41  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.247>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
 **40. River in Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey**  
-At 7:31  
+At 6:50  
 Photo: Emrahuygun · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:River_in_Ulubey_Canyon.jpg>  
 Pepouza, the center of the new prophets, is identified near Karayakuplu, in the Karahallı district. This is the same canyon country, not the site itself.
 
 **41. Font, church 15, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909), fig. 95**  
-At 7:42  
+At 7:01  
 Public domain · <https://archive.org/details/thousandonechurc00rams_0>  
 The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.
 
 **42. Gravestone set up by Julius Stoikos, Julius Karpos, Nana and another for their father, from Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 156**  
-At 7:48  
+At 7:07  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Calder judged it Christian and probably of the 3rd century, and thought the family might be relatives of Eugenius. The lower part, with a cross-shaped sign, is not shown. Printed book photograph, toned to match the others.
 
 **43. Jonah cast up, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.238**  
-At 7:54, 8:26  
+At 7:13, 7:46  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.238>
 
 **44. Fields in the Phrygian Valley, Turkey, at sunset**  
-At 8:00  
+At 7:19  
 Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51229333169/>  
 Cropped, which leaves out the photographer’s mark.
 
 **45. A tree in the Phrygian Valley, Turkey, at sunset**  
-At 8:06  
+At 7:25  
 Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51234356024/>  
 Cropped, which leaves out the photographer’s mark.
 
 **46. The southern harbor, Phaselis, Lycia, Turkey**  
-At 8:17  
+At 7:36  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/9646402896/>
 
 **47. The dunes at Patara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXII**  
-At 8:23  
+At 7:42  
 Photographed on the expeditions of 1881–82 · public domain · <https://archive.org/details/gri_33125013796509>  
 Printed book photograph, toned to match the others.
 
 **48. Temple of Zeus, Aizanoi, Phrygia, begun about 92**  
-At 8:36, 8:49  
+At 7:55, 8:08  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/37853409502/>  
 Methodius does not name a temple. His picture is a comparison, not a report of a real building.
 
 **49. City gate of Patara, Lycia, about 100. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXVI**  
-At 8:41  
+At 8:00  
 Photographed on the expeditions of 1881–82 · public domain · <https://archive.org/details/gri_33125013796509>  
 Shown for the plants rooted in its stones. Printed book photograph, toned to match the others.
 
 **50. Sarcophagi at Pinara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884)**  
-At 8:45  
+At 8:04  
 Photographed on the expeditions of 1881–82 · public domain · <https://archive.org/details/gri_33125013796509>  
 Cropped to leave out a man of the time. Printed book photograph, toned to match the others.
 
 **51. Gravestone set up by Boethis and Strymon for their sister Theodote, “a virgin most modest,” from Atlandy. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 303**  
-At 9:02  
+At 8:21  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Calder judged it probably Christian. She has no known link with Methodius or his banquet, whose speakers are characters he wrote. Printed book photograph, toned to match the others.
 
 **52. Papyrus leaf of Methodius’s Banquet, 5th–6th century. Montserrat Abbey, P.Monts. Roca 4.57**  
-At 9:08  
+At 8:27  
 Public domain · <https://commons.wikimedia.org/wiki/File:Methodius_of_Olympus_-_P.Monts._Roca_4.57_-_Oratio_8_(16.72-73),_3_(14.35-40,_8.60-61,_9.18-19).png>  
 It holds short extracts from the third and eighth speeches. The eighth is Thekla’s. The words quoted in the film are not on it. The film shows the whole strip and an enlargement of its upper part.
 
 **53. Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.243**  
-At 9:14  
+At 8:33  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.243>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
 **54. Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.245**  
-At 9:29  
+At 8:48  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.245>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
 **55. Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.244**  
-At 9:33  
+At 8:52  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.244>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
 **56. Coin of the emperor Diocletian, struck at Antioch, 296. Yale University Art Gallery 2001.87.17649**  
-At 9:43  
+At 9:02  
 Yale University Art Gallery · Public domain · <https://artgallery.yale.edu/collections/objects/150679>
 
 **57. Gravestone of Gennadios, set up by his father and mother, from Suwerek. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 157**  
-At 10:02  
+At 9:21  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 The verses call him a shepherd of the flock, and say that he died most pitifully at the hands of unholy enemies. Calder took him for a priest killed in the persecution that began in 303. He is not one of the people burned in the town or the church. Printed book photograph, toned to match the others.
 
 **58. Coin of the emperor Maximinus, struck at Antioch, 310–313. Yale University Art Gallery 2001.87.18647**  
-At 10:11  
+At 9:30  
 Yale University Art Gallery · Public domain · <https://artgallery.yale.edu/collections/objects/152577>
 
 **59. Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340, left side of the panel. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170**  
-At 10:26  
+At 9:45  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Printed book photograph, toned to match the others.
 
 **60. Nave of a church at Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909), fig. 120**  
-At 10:45  
+At 10:04  
 Public domain · <https://archive.org/details/thousandonechurc00rams_0>  
 The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.
 
 **61. Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170**  
-At 10:51  
+At 10:10  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Printed book photograph, toned to match the others.
 
 **62. Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340, the inscribed panel. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170**  
-At 10:55, 11:02  
+At 10:14, 10:21  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 The last line reads, in part, τοῦ γένους μου, “of my family.” Printed book photograph, toned to match the others.
 
@@ -321,6 +321,15 @@ Coastlines and rivers come from Natural Earth (public domain). They are today’
 - **Olympos** marks where Methodius is usually said to have been bishop. The ancient reports about his city disagree.
 
 ## Part 3. The history
+
+### What the film leaves out of Gregory’s letter
+
+Gregory’s letter also speaks of the women whom the raiders had raped. The film does not. The passage is short and hard, and the film had no room to discuss it with the care it needs. It is in the full narrative from which the film was made, and this is what the letter says:
+
+- If a woman had been known before for loose living, she was to be suspected in captivity too, and people should not be quick to share their prayers with her.
+- If she had lived chastely, and above suspicion, Gregory cites the law in Deuteronomy 22 about a young woman attacked in the open country: “There is no sin in her that deserves death… and there was no one to help her.”
+
+Nothing that the women themselves said is in the letter. The table and notes below cover this passage along with the rest of the letter.
 
 ### Scope and dates
 
@@ -359,7 +368,7 @@ These were several neighboring regional churches, not one movement with a founde
 | 11 | The declaration of faith | CSLA E01879, Greek of the *Life of Gregory* §§28–33 | Later. Authorship doubtful (see “Questions the evidence leaves open”). |
 | 12 | The raids | Gregory, *Canonical Letter* I, V, VII | Contemporary. "In the 250s" is the usual dating; some put the letter in the early 260s. |
 | 13 | Food; no sacrifice to idols | *Letter* I | Contemporary |
-| 14 | The raped women | *Letter* I (Routh pp. 257–8) | Contemporary. Suspicion first, acquittal second, as in the letter. |
+| 14 | The raped women (not in the film) | *Letter* I (Routh pp. 257–8) | Contemporary. Suspicion first, acquittal second, as in the letter. |
 | 15 | *Pleonexia*; Achan; put out of the church | *Letter* II–III; Joshua 7 | Contemporary. In the letter the expulsion comes before Achan. |
 | 16 | Finding and returning; "Boradoi and Goths to others" | *Letter* IV–V; Deuteronomy 22; Exodus 23 | Contemporary |
 | 17 | Escaped captives held; captives who joined the raiders | *Letter* VI–VII | Contemporary; reported to Gregory |
@@ -453,7 +462,7 @@ Wording marked *modernized* is our own rewording of the published translation, c
 | "undying and unharmed" | ANF: "uninjured and immortal"; ἀθάνατος καὶ ἀπήμων | Our translation from the Greek |
 | "Death has been taken away" | ANF: "death has been taken away"; θάνατος ἡρέθη | Exact |
 | "a hammer, a spindle and a comb" | MAMA XI 85: "hammer and bill-hook; … spindle, distaff and comb" | Selection |
-| "There is no sin in her that deserves death… and there was no one to help her" | ANF: "there is in the damsel no sin worthy of death… and there was none to help her" | Modernized; Greek checked |
+| (not in the film) "There is no sin in her that deserves death… and there was no one to help her" | ANF: "there is in the damsel no sin worthy of death… and there was none to help her" | Modernized; Greek checked |
 | "Boradoi and Goths to others" | ANF: "Boradi and Goths to others" | Greek spelling of the name |
 | "forgetting that they were people of Pontus, and Christians" | ANF: "forgetting that they were from Pontus, and Christians" | Modernized; Greek checked |
 | "those who are turning back" | ANF: "the repentant" | Our translation from the Greek |
