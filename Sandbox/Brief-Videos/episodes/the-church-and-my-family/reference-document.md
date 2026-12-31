@@ -100,7 +100,7 @@ Photo supplied by Father Girard · public domain · <https://archive.org/details
 The standing walls are medieval. Printed book photograph, toned to match the others.
 
 **19. Papyrus letter in Greek, Egypt, early 3rd century. Metropolitan Museum of Art 25.8**  
-At 2:38, 2:57, 6:15  
+At 2:38, 2:57, 5:52, 6:15  
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/251788>  
 Not Gregory’s letter, which survives only in later copies.
 
@@ -132,39 +132,39 @@ At 4:01, 4:28
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/331925>  
 No link with the raids.
 
-**26. Rock and pines, probably in the Phrygian Valley, Turkey**  
+**26. Double door-stone from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 422**  
+At 4:11, 5:06  
+Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
+Its panels show knockers, key-plates, a comb, a spindle and distaff, a mirror, a pruning hook and a mattock. Printed book photograph, toned to match the others.
+
+**27. Rock and pines, probably in the Phrygian Valley, Turkey**  
 At 4:21  
 Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51260768589/>  
 The photographer gives no place name. Cropped, which leaves out the photographer’s mark.
 
-**27. Doorway of the north porch, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
+**28. Doorway of the north porch, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
 At 4:32  
 Public domain · <https://archive.org/details/thousandonechurc00rams_0>  
 The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.
 
-**28. Bronze ring key, Roman, 3rd–4th century. Metropolitan Museum of Art 98.11.2**  
+**29. Bronze ring key, Roman, 3rd–4th century. Metropolitan Museum of Art 98.11.2**  
 At 4:41  
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/246764>
 
-**29. Gravestone with a yoke of oxen and a plow, set up by Meiros for his mother, from Shahr Ören, near Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 149**  
+**30. Gravestone with a yoke of oxen and a plow, set up by Meiros for his mother, from Shahr Ören, near Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 149**  
 At 4:50  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Printed book photograph, toned to match the others.
 
-**30. Funerary relief of a man, marble, Phrygia, about 200–250. J. Paul Getty Museum 77.AA.32**  
+**31. Funerary relief of a man, marble, Phrygia, about 200–250. J. Paul Getty Museum 77.AA.32**  
 At 4:54  
 J. Paul Getty Museum · CC0 · <https://www.getty.edu/art/collection/search?q=77.AA.32>  
 We do not know his name.
 
-**31. Springs of the Maeander, Phrygia. In W. M. Ramsay, Luke the Physician (1908), plate II**  
+**32. Springs of the Maeander, Phrygia. In W. M. Ramsay, Luke the Physician (1908), plate II**  
 At 5:01, 7:36  
 Public domain · <https://archive.org/details/lukethephysician00ramsuoft>  
 Printed book photograph, toned to match the others.
-
-**32. Double door-stone from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 422**  
-At 5:06  
-Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
-Its panels show knockers, key-plates, a comb, a spindle and distaff, a mirror, a pruning hook and a mattock. Printed book photograph, toned to match the others.
 
 **33. North window, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
 At 5:56  
