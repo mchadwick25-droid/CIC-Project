@@ -18,9 +18,9 @@ Justin, called Justin Martyr, from Flavia Neapolis in Palestine to his death in 
 | The old man; the prophets had foretold Christ | Dial 3-8. He says that they "foretold events which would take place, and which are now taking place", and proclaimed God's "Son, the Christ" (7) | Only source; see below |
 | "The reason that governs all things" | Dial 3. The Greek is *logos* | Strong |
 | Christians unafraid of death | 2 Ap 12 | Strong as his memory. He does not say how this and the old man fit together in time, nor does the piece |
-| Trypho's advice, the laughter, the cloak, the stone seats | Dial 8-9 | Strong for the text. In Dial 8 Trypho also tells Justin to be circumcised and to keep the Sabbath and the feasts |
+| Trypho's advice, the laughter, the cloak | Dial 8-9 | Strong for the text. In Dial 8 Trypho also tells Justin to be circumcised and to keep the Sabbath and the feasts |
 | Two days | Dial 78, 85, 94, 118, 122 mention those who came on the second day | Strong |
-| Trypho's objections | Dial 10 (the Gospel's commands; the commandments of God: Sabbath, feasts, circumcision), 32 and 89 (the curse; Deuteronomy 21:23), 67 (Isaiah 7:14; King Hezekiah), 79 (contrived, said when Justin has spoken of angels who sinned and rebelled; Trypho was "somewhat angry, but respected the Scriptures", and added "nay, even blasphemies") | Strong for the text |
+| Trypho's objections | Dial 10 (the Gospel's commands; the commandments of God: Sabbath, feasts, circumcision), 32 and 89 (the curse; Deuteronomy 21:23), 67 (Isaiah 7:14; King Hezekiah) | Strong for the text |
 | The ruin was just; "the Just One" | Dial 16; exclusion from Jerusalem, also 1 Ap 47 | Strong; Greek checked |
 | Pilate | 1 Ap 13, 61; 2 Ap 6 | Strong |
 | "Not yours, but ours" | Dial 29 | Strong; Greek checked |
@@ -30,7 +30,7 @@ Justin, called Justin Martyr, from Flavia Neapolis in Palestine to his death in 
 | Rome; the room above the bath | Trial 2-3; HE IV.11.8 and 11 | Good. The record names his second stay |
 | "Everyone who can speak the truth" | Dial 82; compare 64 and 125 | Strong; Greek checked |
 | Tatian | *Address to the Greeks* 18 (Justin), 2-3 and 25 (philosophers); AH I.28.1 (his hearer) | Strong |
-| Crescens | 2 Ap 3 | Strong as Justin's side. We have nothing from Crescens |
+| Crescens; why Christians were called atheists | 2 Ap 3 (printed in chapter 8 of the Greek edition used); 1 Ap 6 | Strong as Justin's side. We have nothing from Crescens |
 | The letter to the emperor | 1 Ap 1-4, 7. Date about 150-155 | Strong. The dates and relation of the two *Apologies* are debated |
 | No reply known | Silence of the sources | Good. See "Did anything come of it?" |
 | Socrates; the Word; the share | 1 Ap 5, 46; 2 Ap 8, 10, 13 | Strong as Justin's view; Greek checked |
@@ -38,7 +38,7 @@ Justin, called Justin Martyr, from Flavia Neapolis in Palestine to his death in 
 | His death | Trial | Good in substance; 163-168. The prefect was Junius Rusticus |
 | "Philosopher and martyr"; his books used against other teachers | Tertullian, *Against the Valentinians* 5, who names Justin among those he will follow; Irenaeus, AH IV.6.2 and V.26.2 | Strong |
 | Baptism and Sunday | 1 Ap 61, 65-67 | "The fullest from so early a time" is a common judgement. The *Didache* gives prayers but describes less |
-| For centuries | Melito, *On the Passover* 72-99 (about 170); Augustine, *City of God* XVIII.46 (about 425): "the Jews who slew Him ... are thus by their own Scriptures a testimony to us", books "which they blindly read" (NPNF first series 2). *Nostra Aetate* (Second Vatican Council, 1965) rejected the charge that Jews as a people bear guilt for the death of Jesus | Strong. Justin was one early voice among several; we do not say that he began it |
+| For centuries | Melito, *On the Passover* 72-99 (about 170; read online for our earlier work on the Apologists, not in the Library); Augustine, *City of God* XVIII.46 (about 425): "the Jews who slew Him"; "our Scriptures, their own, which they blindly read" (NPNF first series 2). *Nostra Aetate* (Second Vatican Council, 1965) rejected the charge that Jews as a people bear guilt for the death of Jesus | Strong. Justin was one early voice among several; we do not say that he began it |
 | His closing appeal | 2 Ap 15 | Strong; Greek checked |
 
 ## Quotations, modernized
@@ -52,7 +52,6 @@ Put into present-day English from the published translation, with the Greek chec
 | "At once a fire was lit in my soul..." | "straightway a flame was kindled in my soul; and a love of the prophets, and of those men who are friends of Christ, possessed me" (Dial 8) |
 | "That is how I am a philosopher, and why" | "Thus, and for this reason, I am a philosopher" (Dial 8) |
 | "You have listened to an empty rumour, and made up a Christ for yourselves" | "you, having accepted a groundless report, invent a Christ for yourselves" (Dial 8) |
-| "The words of God are holy, but your explanations are contrived" | "The utterances of God are holy, but your expositions are mere contrivances" (Dial 79) |
 | "You killed the Just One, and his prophets before him" | "you have slain the Just One, and His prophets before Him" (Dial 16) |
 | "in your Scriptures, or rather, not yours, but ours..." | "contained in your Scriptures, or rather not yours, but ours. For we believe them; but you, though you read them, do not catch the spirit that is in them" (Dial 29) |
 | "What? Are you Israel?" | "What, then? are you Israel?" (Dial 123) |
@@ -82,7 +81,7 @@ The Library's lexicon for these communities (`library/Build/worlds/pahc/`) has n
 **How far did it happen?** Three questions should be kept apart.
 - *His search.* Told only in the *Dialogue*, some years later. Such tours of the schools were a known literary pattern, and the talk with the old man resembles Plato's dialogues. Many scholars accept a real search, told with art. 2 Ap 12, in another book and for another purpose, confirms that he had followed Plato.
 - *The meeting with Trypho.* The book is set soon after 135 and was written after the letter to the emperor, which it mentions (120). Justin says in it that he will write the discussion down (80). A real meeting or several may lie behind it, or it may be a composition. Eusebius places it at Ephesus and calls Trypho a distinguished Jew (HE IV.18.6); the text says neither.
-- *Trypho's voice.* He grants points that a well-informed Jew might not have granted, and Justin has much the longer part. We have no Jewish account.
+- *Trypho's voice.* He grants points that a well-informed Jew might not have granted, and Justin has much the longer part. We have no Jewish account. One sharp reply is left out for length: when Justin says that angels sinned and rebelled, Trypho, "somewhat angry", answers, "The utterances of God are holy, but your expositions are mere contrivances" (79).
 
 **What he says about the Jews.** The narrative gives the gravest words. He also says that circumcision was given to mark Jews out for what they "now justly suffer" (16), that they spread the slanders against Christians (17), that they curse Christians in their synagogues (16, 96; how far this happened is debated), that they removed passages from Scripture (71-73; the charge is not accepted today), and that they settle on small faults "like flies" on sores (115). He tells the emperor that during the revolt its leader punished Christians who would not deny Jesus (1 Ap 31). Jesus was executed by Roman authority. The people Justin addresses lived a century later.
 
@@ -100,7 +99,7 @@ Beside this stand his prayers for them and his calling them brothers. He would s
 
 **Did anything come of it?** No reply is known. Justin attached a letter of the emperor Hadrian requiring that accusers prove wrongdoing (1 Ap 68), generally accepted as genuine. Two later letters favourable to Christians, now copied after his work, are doubted or rejected. His *Second Apology* protests at new executions.
 
-**"My people."** Justin calls the Samaritans his people (Dial 120). But he was uncircumcised (Dial 29), had once sacrificed to the gods (46), and counts himself among Christians from the nations (1 Ap 53). He probably means the people of his homeland.
+**"My people."** Justin calls the Samaritans his people (Dial 120). But he was uncircumcised (Dial 29), speaks of himself among those who had once sacrificed to the gods (46), and counts himself among Christians from the nations (1 Ap 53). He probably means the people of his homeland.
 
 **Tatian.** After Justin's death he left the church and rejected marriage, says Irenaeus, a hostile witness (AH I.28.1). He taught in Rome in his turn (HE V.13).
 

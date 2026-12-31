@@ -24,9 +24,9 @@ In another book he remembers something more. While he was still delighting in Pl
 
 When Trypho's friends heard about the old man and the fire, they laughed. Trypho smiled. It would have been better, he said, to stay with Plato. "You have listened to an empty rumour, and made up a Christ for yourselves."
 
-The friends laughed again, and Justin got up to go, but Trypho caught hold of his cloak. So they sat down on some stone seats, and in the book they talk for two days.
+The friends laughed again, and Justin got up to go, but Trypho caught hold of his cloak. In the book they talk for two days.
 
-Trypho had read the Gospel, he said, and its commands were so great that he doubted whether anyone could keep them. But how could Christians put their hope in a man who was crucified, whom the law of Moses called accursed, and not keep the commandments of God, the Sabbath, the feasts and circumcision? Justin quoted Isaiah, that a virgin would bear a son. Isaiah did not say "virgin," Trypho answered. He said "young woman," and he meant the birth of a king of long ago. When Justin said that angels had rebelled against God, Trypho grew angry. "The words of God are holy," he said, "but your explanations are contrived."
+Trypho had read the Gospel, he said, and its commands were so great that he doubted whether anyone could keep them. But how could Christians put their hope in a man who was crucified, whom the law of Moses called accursed, and not keep what God had commanded: the Sabbath, the feasts, circumcision? Justin quoted Isaiah, that a virgin would bear a son. Isaiah did not say "virgin," Trypho answered. He said "young woman," and he meant the birth of a king of long ago.
 
 The land of the Jews was desolate now, and their cities burned, and Rome would not let them enter Jerusalem. Justin told this refugee that it was just. "You killed the Just One," he said, "and his prophets before him." Yet it was under a Roman governor, Pontius Pilate, that Jesus was crucified, as Justin himself wrote. And the words of the prophets, he told Trypho, "are in your Scriptures, or rather, not yours, but ours. For we believe them, and you read them and do not understand."
 
@@ -38,7 +38,7 @@ At the end Justin was waiting to sail. Trypho said that he had found more in the
 
 In later years Justin taught in Rome. He lodged above a bathhouse, and anyone who wished could come and hear him. "Everyone who can speak the truth and does not," he says to Trypho in the book, "will be judged by God." One who listened was Tatian, who poured scorn on the Greek philosophers, but called his teacher "the most admirable Justin."
 
-A philosopher named Crescens was saying in public that Christians were atheists, for they would not worship the gods. Justin questioned him, and says that the man knew nothing about it. A philosopher is a lover of wisdom. Crescens, said Justin, was a lover of noise. In Greek, "lover of noise" sounds almost the same as "philosopher."
+Christians would not worship the gods, and a philosopher named Crescens was saying in public that they were atheists. Justin questioned him, and says that the man knew nothing about it. A philosopher is a lover of wisdom. Crescens, said Justin, was a lover of noise. In Greek, "lover of noise" sounds almost the same as "philosopher."
 
 In the 150s Justin wrote to the emperor, Antoninus Pius, and to the emperor's sons, on behalf of people of every nation who were unjustly hated, "and I am one of them." Christians were being put to death for the name alone. Let the rulers ask what each had done, and punish the guilty. "You can kill us," he wrote, "but you cannot harm us." We know of no reply.
 
@@ -48,6 +48,6 @@ But in Jesus the whole Word had become a human being, to share our sufferings an
 
 About the year 165 Justin was brought before the prefect of Rome, with six others. They would not sacrifice to the gods, and they were put to death.
 
-Christians after him called him "philosopher and martyr," and used his books against teachers they thought false. What he told the emperor about baptism, and about the Sunday gathering, is the fullest account we have from so early a time. And for centuries Christians went on saying that the Jews had killed Christ, and that their Scriptures belonged to the church.
+Tertullian, in North Africa, called him "philosopher and martyr," and others used his books against teachers they thought false. What he told the emperor about baptism, and about the Sunday gathering, is the fullest account we have from so early a time. And for centuries Christians went on saying that the Jews had killed Christ, and that their Scriptures belonged to the church.
 
 Some years before his death, Justin had come to the end of an appeal to the Romans. He would be silent now, he wrote, for he had done what he could, and prayed that all people everywhere might be counted worthy of the truth. Then he asked his readers to judge justly, for their own sakes, "in a way worthy of piety and of philosophy."
