@@ -1,6 +1,6 @@
 # Picture library for the Brief Videos
 
-Every picture used in our films so far, once each, with its caption, credit and source. It was gathered on 2026-12-31 from the picture folders of thirteen episodes.
+Every picture used in our films so far, once each, with its caption, credit and source. It is gathered from the picture folders of the episodes.
 
 - `library.json`: one record a picture, with the films that used it.
 - `pictures/`: the largest copy we have of each.
