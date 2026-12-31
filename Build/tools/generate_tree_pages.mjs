@@ -43,7 +43,7 @@ const videoManifest = fs.existsSync(videoManifestPath) ? JSON.parse(fs.readFileS
 const census = JSON.parse(fs.readFileSync(censusPath, 'utf-8'));
 const siteContent = JSON.parse(fs.readFileSync(path.join(rootDir, 'Build/tools/tree_site_pages.json'), 'utf-8'));
 
-// The tree's look, in one place: its stylesheet, header and footer, also read by the brief engine's notes pages.
+// The tree's look, in one place: its stylesheet, header and footer.
 const chrome = name => fs.readFileSync(path.join(__dirname, 'tree_chrome', name), 'utf-8');
 const PAGE_STYLE = `<style>\n${chrome('page.css')}</style>`;
 
@@ -615,8 +615,8 @@ body.bp-docked{padding-bottom:6.5rem}
 </style>`;
 const BRIEF_PLAYER_SCRIPT = fs.readFileSync(path.join(__dirname, 'brief_player.js'), 'utf-8').replace(/^(\/\/.*\n)+/, '');
 
-// A released brief's sources-and-notes page in tree/notes/: made below from the film's sources text,
-// or by the engine's checks/build_notes.py.
+// A piece's sources-and-notes page in tree/notes/, made below from the film's sources text. The older pages there
+// were built by the retired brief system and stay until their pieces are replaced.
 const notesDir = argAt('--notes') || path.join(rootDir, 'cft-website/tree/notes');
 const notesLinkHtml = movement => fs.existsSync(path.join(notesDir, `${movement.id}.html`))
   ? `<p class="notes-link"><a href="notes/${movement.id}.html">Open the sources and notes for this brief</a></p>` : '';

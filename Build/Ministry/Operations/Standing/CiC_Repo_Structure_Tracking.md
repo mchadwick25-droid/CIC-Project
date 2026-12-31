@@ -1079,3 +1079,9 @@ Mark's to change.
 **Context.** The December full-system review found thirteen photographs in `cic-website/assets/` that no page uses and that have no source or licence record (market and sale-readiness review, N1 "Also seen"). Mark approved the fix pass (System Hub Decision Log, "Full-system review of December", 2026-12-16).
 
 **Action.** Searched `cic-website/`, `cft-website/`, `cic-poc/frontend/`, `engine/`, `tools/` and `Build/tools/` for each filename and folder: no reference. `cic-website/assets/history-era-spanning/` (eleven photos), `cic-website/assets/history/desert.jpg` and `cic-website/assets/table-portrait.jpg` moved with `git mv` to `Archive/Unrecorded-Site-Images-2026-12-16/`, keeping their paths under it. The folder's README says they return only with a source and licence recorded. The root `README.md` map is unchanged.
+
+## 2026-12-31 — The old Church Family Tree brief system goes to the archive
+
+**Context.** Mark: "what i really need is to clean up all the huge crap that we made a mess of in the old engine", and "Prepare the cleanup".
+
+**Action.** The Brief Kit, the Engine, the working folders behind the earlier texts, the full logs and the status files moved from `Build/Ministry/Features/Church-Family-Tree/` to `Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/`, with the six scripts in root `tools/` that only served them, and their tests. The two CI jobs that locked the old standard and the per-file profile check are removed. `Recording_Settings.md` moved up to the feature folder. `World-Narration/` stays, because the narration tool reads it. Old paths are in `tools/retired_paths.txt` and `tools/moved_paths.txt`. The root `README.md` map changed first: its list of scripts in root `tools/`.
