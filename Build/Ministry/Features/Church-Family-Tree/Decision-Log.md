@@ -162,3 +162,5 @@ These bind any text on the tree. A new narrative is still researched afresh from
 **What left the pages.** The old briefs, their recordings, lists of sources and the printed originals behind their quotations. Timelines, people, stories, open questions, summaries and dates are unchanged.
 
 **"After the Raid" comes off Third-Century Anatolia.** **Mark (2026-12-31, relayed by the coordinating thread):** "Take that story off". It repeats Gregory's letter, which the new text tells more fully; it holds the passage Mark wanted out; and it gives the four grades of penance as Gregory's own. Its text and recording are kept in the same archive folder.
+
+**Mark (2026-12-31), on the preview of the four:** "Approve the four pages". Nothing is merged; that needs his word.
