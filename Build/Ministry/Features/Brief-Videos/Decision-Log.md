@@ -83,3 +83,18 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 - **The reference document's home (Mark: "A page on our site").** The options were a page on churchfamilytree.com, a public Google Doc, or the copy on GitHub. It is built at `www.churchfamilytree.com/video/the-potters-songs`. The page goes public when it is merged into `main`, which needs Mark's separate go-ahead.
 - Still open: Mark asked whether the narration, video and reference page can replace the tree's current brief for `syriac-orthodox-west-syriac-christianity`.
 - **2026-12-30, credit for the songs' English:** the lines quoted from the potter's songs are Peter Meditz's English (1995), from Euringer's German (1913, checked on the volume's title page). The sources page and the description now say so. Passed on by the coordinating thread as Mark's ruling, "Keep and credit Meditz". The narration, recording and film are unchanged.
+
+## 2026-12-30: four films approved, one held
+
+| Film | Tradition | Length | Mark's approval | Sources page |
+|---|---|---|---|---|
+| *Like a Lyre* | Montanism | 10:18 | "Video is ready" | Live; the film is on YouTube |
+| *The Wells* | Pre-Nicene Palestine | 13:19 | "Film is ready" | Live |
+| *The Stonemason's Prayer* | Ebionites | 10:32 | "Video is ready" | Live |
+| *Let Them Knock* | Third-century Rome | 11:24 | "Video is approved" | Live |
+
+- The approvals were given in the film threads and passed on by them. Mark uploads each film himself.
+- **YouTube is organized by the Tree's rivers** (Mark, "Go with rivers"), with one full playlist in date order. The first are Origins, Africa, and the Syriac East and Asia.
+- ***What Life Do You Lead?* is held.** Mark: "the apolgists featuring justine retells several stories, we are changing it from a tradition to a story inside scattered church and cut it to 6 minutes", with "one event at the center". The trial of Justin is being written as a story on `claude/narrative-justin-trial`. The film's pictures wait on `claude/video-what-life-do-you-lead`.
+- *Find Them a Place* (Pre-Nicene Antioch) is being made on `claude/video-find-them-a-place`.
+- The steps and scripts from text to film are in `production-tools/`.
