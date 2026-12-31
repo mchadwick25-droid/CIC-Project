@@ -60,3 +60,56 @@ Each reviewer was a separate agent with no part in the writing. None was told th
 
 **What was done.** Structure: 424, Gushtazad, the prophecy and the Jewish teacher moved to the Brief; one chain into the persecution; the bones begun at once. Historical: Posi's own Acts were found and opened (Braun, 1915); they confirm the captive family, his weaving, and that the bishop was brought to Karka in chains. Essential context: baptism, resurrection and the *Vendidad* on marriage added. **Declined:** cutting the fire temple. It stays as one sentence, because without it the later killing looks unprovoked. Also declined: the line of self-criticism, for room; it is in the Brief.
 
+## Stage 3, Reviewer A: first-time reader
+
+**Given:** the narrative alone; the Brief, research and benchmarks only after the first impression was written. **Withheld:** plan, earlier reviews, the writer's reasons. A reading, not a listening test.
+
+**Verdict.** The piece succeeds. One small wording fix is essential; the rest is optional.
+
+*First impression, unchanged afterwards.* Story: a captive-descended weaver, Posi, and his daughter Martha, a vowed celibate, live as Christians under the Persian king. War with newly Christian Rome makes them suspect. Both are killed on successive days. A neighbour buries them and keeps their memory, until the bones become the church's treasure. Following: Posi, then Martha, then the unnamed woman; Aphrahat is the voice of belief. At stake: whether you can be loyal to a king and refuse his worship; for Martha, whether her promise can be undone by marriage. What changed: private grief became yearly remembrance, then a public shrine; what changed for the wider church is faint. Remember most: "Jerusalem, the city on high"; the thirsty traveller; the donkey; "My clothes tell you so." Confused: the Magi arrive abruptly after the Christians' name for themselves; "because of our sins" is dropped; decades pass in three sentences; can a nephew's sons fill eighty-nine years? Attention weakened at the list of rules and at "In time another king". Share it: yes, for Martha's answers and the prayer parable. Why belong: yes; Christ living in people like light through many windows, prayer as giving rest, a new family for uprooted people. No forced significance lines and no excess attribution.
+
+*After the supporting material.* Little of importance is lost; leaving out Gushtazad, 424 and Tarbo is right. The one real absence is gathered worship. Aphrahat's care for those who have fallen is also missing. The portrait is not crowded out by the killings: the first third sets out faith, prayer and covenant, and the killings test those same things. It belongs beside the benchmarks: narrower than either, with a clearer human line. The weak point is the bridge "In time another king". A listener may take suspicion of Rome as the settled motive; the narrative marks it honestly, but the order leads the ear to a firm cause.
+
+*Changes.* (1) Essential: "her brother bribed the guards" sounds like Martha's brother. (2) Optional: give a sense of time, "Some seventy years after". (3) Optional: "because of our sins" hangs. (4) Optional: ease the turn to the king's faith.
+
+## Stage 3, Reviewer B: historical and editorial integrity (this branch's `reviewer`)
+
+**Given:** the assignment, the standard, narrative, Brief, research and sources. **Withheld:** plan, earlier reviews, the writer's reasons.
+
+**Verdict: local corrections.** Mostly faithful and close to the benchmarks in craft. One sequence is wrong, one omission changes a scene's meaning, and a few linking phrases go beyond the sources. The structure can stand.
+
+1. *Serious.* Posi's hearing and death are on the same day, Saturday (*Posi* 4–5, 11, 15); the draft put his death a day after the hearing.
+2. *Serious.* The old priest trembled "not from fear, but from natural weakness", and Posi mistook it (*Posi* 3).
+3. *Moderate, fairness.* Zoroastrian faith is reduced to sun and fire. Name Ohrmazd, the creator.
+4. *Moderate, Mark's rule.* "To their neighbours it was a strange way to live" is the writer's inference. Delete.
+5. *Moderate.* "Because of our sins" cuts Aphrahat 21.23 short; he adds that Scripture must be fulfilled, and calls the martyrs' confession "our honour".
+6. *Moderate.* Mark the later accounts more clearly: how much later, and that the speeches are composed.
+7. *Minor.* The Jewish remark is known only from Aphrahat: "Aphrahat heard".
+8. *Minor.* "Children of the church of God" is his phrase for his readers.
+
+*Proportion.* Posi, Martha and the burial take more than half. The Aphrahat section keeps it a portrait; no redevelopment. The church as an organized body is almost absent: one or two sentences on 424 would supply it.
+
+*Brief.* Add rows for Syriac, the Magi, Karka, Rome and the war; tighten "Aph. 6"; cite the Peshitta for *qyama* (Genesis 6:18, 9, 15:18, 17); record Aphrahat's two reasons.
+
+*Verified:* Aphrahat 4.14–16; 6.4, 6.6–6.8, 6.10–6.11, 6.14; 18.12; 21.1, 21.23; 22.12, 22.25; 23.69; *Posi* 2–16; *Martha* 1–6; *Martyrdom* 6–7, 10–15, 26–33, 36–48; Sozomen II.11–12; Theodoret V.38; 410 {18}; 424 {45}, {49}–{52}; the opening of Vendidad 4.47. *Not verified:* the manuscript of 411; *History* 4; the clothing in the account of Azad; Eusebius and Smith; pronunciations; the dating of the Vendidad.
+
+## The one revision
+
+- **Historical corrections:** B1, B2, B5, B7, B8 made.
+- **Essential context:** B3 and B6 made. The church as a body: one clause, that the bishops met under the bishop of the capital (410).
+- **Accessibility:** A1 to A4 made, A4 by moving the king's faith away from the Christians' name.
+- **Mark's rule:** B4 deleted.
+- **Declined:** the scene of 424 (Reviewer B). The plan reviewer judged it a second story just before the ending, and it would pass the length limit. It is in the Brief and offered to Mark as a piece of its own. Gathered worship and the penitents (Reviewer A marked these as not needed).
+- **Length:** cut from 1,227 words after corrections to about 1,150.
+
+## Verification of the final wording (Reviewer B, resumed)
+
+**Given:** the revised narrative and Brief, and a list of the changed points. It read the text twice, the second time after the final trims.
+
+**Result.** "It has no historical error." Verified: Ohrmazd the creator (Vendidad 1; *Posi* 9); Friday and Saturday; the old priest; "the writers gave the speakers their words"; "some more than eighty years later"; Aphrahat's two reasons; "about seventy years"; the bishops' meeting (410 {18}, canon 12); God bringing the neighbours to the faith (*Posi* 2). Repairs asked for: restore "of the covenant" in the line on shared houses; restore "he said" in Aphrahat's insult; "He was seized, and the next day brought before the king"; correct the GEDSH citation; say that 410 is only mentioned here. **All five were made exactly as asked.** Afterwards two small cuts for length were made and not sent back: "and not only" became "not only", and "for the rest of her life" became "until she died".
+
+**Objection still held, not blocking.** Posi and Martha fill about half of a tradition profile, and the synod of 424 is only in the Brief. That is for Mark to judge.
+
+**Not verified:** the pronunciations.
+
+No new first-time reader was used, because the structure did not change.
