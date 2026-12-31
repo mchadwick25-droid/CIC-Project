@@ -20,3 +20,12 @@ Not verified by the reviewer: the manuscript itself; den Boeft and Bremmer; the 
 ## 2. Independent reviewer, final wording
 
 **Verdict: ready for Mark once one word is fixed.** In the last sentence "him" could be heard as the emperor; now "the prefect". Two small housekeeping points in the Brief and research were also made. These last edits follow the reviewer's wording and have not been re-read.
+
+## 3. Mark's approval and final revisions
+
+Approved subject to two revisions, both made.
+
+1. **"You wretched man" removed.** His editorial review found it absent from Musurillo's edition of the shortest version. Our sources could not establish it.
+2. **The ending.** What the fuller account adds now comes before the sentence, and the story ends with the deaths and the completed witness. The note on which record is older is in the Brief only.
+
+Mark authorized audio after these checks. Quotations in the Brief were checked against the Library's text, and names against Walker's *Key*.

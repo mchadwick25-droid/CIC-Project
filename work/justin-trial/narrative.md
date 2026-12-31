@@ -30,7 +30,7 @@ Some years later Justin was arrested, and six others with him. Marcus Aurelius w
 
 "I have tried to learn them all," said Justin. "But I have given myself to the true teachings, those of the Christians, even if they do not please those whose beliefs are false."
 
-"And those are the teachings that please you, you wretched man?"
+"And those are the teachings that please you?"
 
 "Yes," said Justin.
 
@@ -88,8 +88,8 @@ Justin said that he hoped for it, if he endured.
 
 "It is our prayer," said Justin, "that by being punished we may be saved."
 
+A fuller account of the trial says that Euelpistus was a slave of the emperor. When Rusticus questioned him, he answered that Christ had set him free. In that account Rusticus ordered them all to sacrifice to the gods, and they refused.
+
 Then Rusticus gave the sentence. "Those who have refused to sacrifice," he said, "are to be scourged and led away, as the laws require."
 
 All seven went out, praising God, to the usual place, and there they were put to death. They had completed their witness, the record says.
-
-This is the shortest record of that day, and probably the oldest. In a fuller telling, Rusticus orders them all to sacrifice to the gods, and they refuse. There Euelpistus, a slave of the emperor, tells the prefect that Christ has set him free.

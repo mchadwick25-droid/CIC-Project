@@ -14,13 +14,13 @@ The manuscript is Paris, BnF, Grec 1470, folios 90v-91, called P by P. Franchi d
 | Line | P, from Franchi | How secure |
 |---|---|---|
 | "even if they do not please those whose beliefs are false" | κἂν μὴ ἀρέσκωσι τοῖς ψευδοδοξοῦσι | Also in the photograph transcription |
-| "And those are the teachings that please you, you wretched man?" "Yes." | ἐκεῖνοι οὖν σοι ἀρέσκουσιν οἱ λόγοι, πανάθλιε; ... Ναί | No omission noted. Justin goes on, "since I follow them with doctrine"; P lacks "right" |
+| "And those are the teachings that please you?" "Yes." | ἐκεῖνοι οὖν σοι ἀρέσκουσιν οἱ λόγοι, πανάθλιε; ... Ναί | Franchi prints πανάθλιε, "you wretched man", and is silent about P. Mark's editorial review reports it absent from Musurillo's version A. His 1920 study does not mention it. Not established, so left out. Of the question, P's "so ... you" (οὖν σοι) is listed. Justin goes on, "since I follow them with doctrine"; P lacks "right" |
 | "So you are a Christian?" "Yes, I am a Christian." | Οὐκοῦν Χριστιανὸς εἶ; ... Ναί, Χριστιανός εἰμι | P lacks only "then" (λοιπόν) |
 | Chariton: "by the command of God" | Χριστιανός εἰμι θεοῦ κελεύσει | No difference noted |
 | Hierax: worships the same God (not used) | σέβω dropped; προσκυνῶν | Listed |
 | Liberianus | μὴ καὶ σὺ Χριστιανὸς εἶ; ... κἀγὼ Χριστιανός εἰμι, εὐσεβῶ | The question is listed, and discussed in 1920, p. 11. μή expects the answer no. Of the answer, only "I am devout" is listed; "I too am a Christian" rests on silence |
 
-**Limit.** Several of these rest wholly or partly on Franchi's silence: "wretched man" and the answer "Yes"; "Yes, I am a Christian"; Chariton's answer; and Liberianus's "I too am a Christian". Where he notes no difference, P should agree. We know of two omissions in P that he did not note, so silence is good evidence, not proof. The photographs could not be reopened: Gallica refuses automated access. A look at folio 90v would settle it.
+**Limit.** Several of these rest wholly or partly on Franchi's silence: the answer "Yes" about the teachings; "Yes, I am a Christian"; Chariton's answer; and Liberianus's "I too am a Christian". Where he notes no difference, P should agree. We know of two omissions in P that he did not note, and "you wretched man" is probably a third, so silence is evidence, not proof. The editorial review raised no objection to the other lines. The photographs could not be reopened: Gallica refuses automated access. A look at folio 90v would settle it.
 
 ## Dates
 

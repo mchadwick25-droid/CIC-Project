@@ -2,6 +2,8 @@
 
 The trial of Justin and six others before Junius Rusticus, prefect of Rome, about 165. Fuller notes are in `research.md`.
 
+**Where it belongs.** A story within the Scattered Churches, the tradition whose profile is *A Portion for the Absent*. It can be followed without it.
+
 **Short titles.** 1 Ap and 2 Ap: Justin's *First* and *Second Apology*. Dial: his *Dialogue with Trypho*. Trial: the *Martyrdom of Justin*, also called the *Acts of Justin*. HE: Eusebius, *Church History*. ANF: *Ante-Nicene Fathers*, volume 1, the English series in which Justin's works stand.
 
 ## What the story claims, and how firmly
@@ -26,18 +28,20 @@ It survives in three Greek versions. **The story follows the shortest,** probabl
 | Point | Shortest version, told here | Fuller version |
 |---|---|---|
 | First question | "What life do you lead?" | An order to obey the gods and submit to the emperors |
-| Euelpistus | "I too am a Christian, and I share the same hope" | He is "a slave of Caesar", and says, "I too am a Christian, having been freed by Christ" |
+| Euelpistus | "I too am a Christian, and I share the same hope" | He is a slave of Caesar (*doulos*; ANF prints "servant"), and says, "I too am a Christian, having been freed by Christ" |
 | Hierax | "I have been a Christian for a long time" | "I was a Christian, and will be a Christian" |
 | Hierax's parents | They have died | "Christ is our true father, and faith in Him is our mother", and his earthly parents have died |
-| Order to sacrifice | Missing, probably lost; the sentence looks back to it. The story therefore reports it at the end, as part of the fuller telling | Given, and refused by all |
+| Order to sacrifice | Missing, probably lost; the sentence looks back to it. The story reports the order just before the sentence, and says that it comes from the fuller account | Given, and refused by all |
 | Sentence | For refusing to sacrifice | Also for not yielding "to the command of the emperor" |
 | Deaths | They "completed their witness in the confession of our Saviour Jesus Christ" | They are beheaded, and some of the faithful secretly bury them |
 
-**Agreement with *A Portion for the Absent*.** That narrative quotes Euelpistus from the fuller version: "I too am a Christian, set free by Christ." This story gives his words from the shortest, and closes with the fuller. A listener who hears both will know why they differ. *A Portion* says that they were beheaded, which only the fuller version states of the execution; here Rusticus names the penalty to Justin, and the story says only that they were put to death. Both date the trial about 165.
+**Agreement with *A Portion for the Absent*.** That narrative quotes Euelpistus from the fuller version: "I too am a Christian, set free by Christ." This story gives his words in court from the shortest, and just before the sentence reports what the fuller account adds: that he was a slave of the emperor, and that Christ had set him free. In that account he says this when first questioned, not after Justin's last answer. A listener who hears both will know why they differ. *A Portion* says that they were beheaded, which only the fuller version states of the execution; here Rusticus names the penalty to Justin, and the story says only that they were put to death. Both date the trial about 165.
 
 **"The child of God."** The Greek word, *pais*, means both child and servant, and early Christians used it of Jesus from the language of Isaiah and Acts. The record does not say which was meant. The fuller version, in ANF, has "the Son of God".
 
-**What is shortened.** Justin's confession of faith also calls Jesus a teacher of good things. When Rusticus calls him a wretched man he answers, "Yes, since I follow them with" conviction, or doctrine. Liberianus says, "I too am a Christian; I am devout." After "I hope for it" he adds that he knows that a reward remains for all who have lived rightly, until the end of the world. Hierax, before he is asked about Justin, says that he is a Christian and worships the same God. Chariton is first asked whether he is a Christian too.
+**What is shortened.** Justin's confession of faith also calls Jesus a teacher of good things. Asked whether those are the teachings that please him, he answers, "Yes, since I follow them with" conviction, or doctrine. Liberianus says, "I too am a Christian; I am devout." After "I hope for it" he adds that he knows that a reward remains for all who have lived rightly, until the end of the world. Hierax, before he is asked about Justin, says that he is a Christian and worships the same God. Chariton is first asked whether he is a Christian too.
+
+**"You wretched man."** In the fuller version Rusticus adds this insult (*panathlie*) to his question about the teachings that please Justin. An editorial review reports that Musurillo's edition of the shortest version does not have it. Franchi prints it in his combined text and does not say whether the Paris manuscript has it, so our sources cannot establish it there. It is left out.
 
 **How far to trust it.** It is not a neutral transcript. Christians copied and edited it. Its shape resembles Roman court records, and it has no miracles. The manuscript's heading names Chariton and Charito "and their company", not Justin, though he speaks first and most. That this Justin is the writer is generally accepted.
 
@@ -79,15 +83,17 @@ Carried over from the earlier guide. Capitals mark the stress.
 | Lucius | LOO-shus | Dictionary |
 | Justin | JUS-tin | Ordinary English |
 | Marcus Aurelius | MAR-kus aw-REE-lee-us | Ordinary English |
-| Junius Rusticus | JOO-nee-us RUS-tih-kus | Customary; Latin stress |
-| Chariton | KARR-ih-ton | By analogy with Charito; *K*, not *ch* |
-| Charito | KARR-ih-toh | By analogy |
-| Euelpistus | yoo-el-PIS-tus | By analogy |
-| Hierax | HY-uh-raks | By analogy; three syllables |
-| Paeon | PEE-on | By analogy; two syllables |
+| Junius Rusticus | JOO-nee-us RUS-tih-kus | Walker: *Rus'ti-cus* |
+| Chariton | KARR-ih-ton | Walker: *Char'i-ton*; *K*, not *ch* |
+| Charito | KARR-ih-toh | Not in Walker; follows his *Char'i-ton* and *Char'i-tes* |
+| Euelpistus | yoo-el-PIS-tus | Not in Walker; by the Latin rule the stress falls on the long *-pis-*. The same as in *A Portion for the Absent* |
+| Hierax | HY-uh-raks | Walker: *Hi'e-rax*; three syllables |
+| Paeon | PEE-on | Walker: *Pae'on*; two syllables |
 | Cappadocia | kap-uh-DOH-shuh | Dictionary |
 | Phrygia | FRIJ-ee-uh | Dictionary |
-| Liberianus | ly-beer-ee-AY-nus | By analogy; new here |
+| Liberianus | ly-beer-ee-AY-nus | Not in Walker; follows his names in *-i-a'nus*, such as *Do-mit-i-a'nus* |
+
+Walker is John Walker, *A Key to the Classical Pronunciation of Greek and Latin Proper Names* (1798), https://archive.org/details/keytoclassicalpr00walk_2. He gives the customary English way of saying ancient names.
 
 Chariton and Charito sit close together, and the reader must keep the endings distinct. *Lead* in the title rhymes with *need*.
 
@@ -96,4 +102,4 @@ Chariton and Charito sit close together, and the reader must keep the endings di
 - The lines that rest on Franchi's silence (see `research.md`), and the faint lines of folio 91, which a specialist could confirm.
 - The exact year. Lists of prefects put Rusticus from 160 or 162 to 167 or 168.
 - Musurillo's modern edition (*The Acts of the Christian Martyrs*, 1972) was not consulted; we know its wording of one line at second hand.
-- Names marked "by analogy" should be confirmed before recording.
+- Three names, Charito, Euelpistus and Liberianus, are not in Walker and follow his closest patterns.
