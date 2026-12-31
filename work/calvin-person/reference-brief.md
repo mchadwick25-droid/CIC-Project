@@ -12,34 +12,37 @@ John Calvin, born Noyon, 10 July 1509; died Geneva, 27 May 1564. Companion to `n
 | Summer 1536, one night, shy, "the shade", a hidden corner | *Pref* | A. Written twenty-one years later, in a passage likening his life to David's. He gives no date; summer is the standard inference |
 | Burnings in France; the book as a defence; no one told | *Pref*: "nobody there knew that I was the author"; "I have taken care to conceal that I was the author" | A. *Institutes*, Basel, March 1536 |
 | "Saved by God's mercy… corrected by Scripture" | Our summary of the common Reformation teaching | B |
-| Bishop gone, Reformation voted | *Pref*: Catholic worship "had been driven from it"; matters unsettled. Vote of 21 May 1536 | A / standard |
+| "By a sudden conversion" | *Pref* | A. He gives no date |
+| Bishop thrown off, Reformation voted | *Pref*: "Popery had been driven from it"; matters unsettled. The bishop left for good in 1533; vote of 21 May 1536 | A / standard |
 | Farel's curse; terror; God's hand | *Pref* | A |
 | Banished 1538; Strasbourg; married Idelette 1540 | *Pref*; *Let* 1 n. 221 | A/B. The quarrel concerned discipline and the city's say over worship |
 | "Not my own master" | *Let* 1, LXXIII, to Farel | A. Undated. Herminjard VI 338 and *Calvini Opera* XI give 24 October 1540; Bonnet guessed August 1541. He returned in September 1541 |
 | A son, too early, died | *Let* 1: July and 19 August 1542 | A. How long he lived is uncertain. A letter also mentions a little daughter with fever, who may be a stepdaughter. Later claims of three children are not established |
 | Idelette's death, 29 March 1549; "best companion" | *Let* 2, CCXXXVIII, to Viret, 7 April 1549 | A |
 | Preached daily every other week; lectured | *Beza* 27 | A (a friend and successor) |
+| Catechism translated | *Beza* 27: into the languages of "Germany, England, Scotland, Holland, and Spain", and into Hebrew and Greek | A. This is said of the catechism, not the *Institutes* |
 | "We are not our own" | *Inst* 3.7.1 | A |
 | "Say he is a stranger" | *Inst* 3.7.6 | A. The same passage extends to those who have injured us |
 | Strangers by the thousand | *Woz* citing Naphy: some 5,000 men registered 1549–60 | C for the figure; the influx is certain |
 | Helped set up the fund, gave to it | *Woz* quoting Olson; will, *Let* 4 p. 367 | C and A. Deacons ran it, and other refugees and friends abroad paid for much of it |
-| Chosen before the world; comfort; "Some are preordained" | *Inst* 3.21.1, 3.21.5 | A. See below |
+| Chosen before the world; "sweet"; "some are preordained" | *Inst* 3.21.1 ("its most pleasant fruits"; Beveridge's summary, "most sweet"), 3.21.5 | A. See below |
 | The man in church | *Let* 2, CCLXXXV | A, but only from his accusers. Jerome Bolsec, 16 October 1551; banished December |
 | Weekly court of pastors and elders | *Ordonnances*; *Beza* 27; Registers for 1542 as transcribed at reformeddogmatika.com | A/C. This is the Consistory |
-| The man at supper | *Sch* §108; Watt 194 and Naphy 80–96 as cited at reformeddogmatika.com | B. Pierre Ameaux, April 1546. He had first been jailed and fined, and had retracted |
-| Servetus against the Trinity; condemned; escaped | *Ril* 70–72, 214–17 | A/B |
+| The man at supper | *Sch* §108; Watt 194 and Naphy 80–96 as cited at reformeddogmatika.com | B. Pierre Ameaux, April 1546. Jailed two months, fined, and had retracted, before Calvin asked for more. He had to ask pardon of God, the council and Calvin |
+| Servetus against the Trinity | *Ril* 214–17 | A |
+| Denounced by Calvin's friend; letters got from Calvin "with great difficulty"; Calvin's denial; condemned at Vienne; escaped | De Trie's letter, 26 March 1553, in Willis; *Ril* 70–72 | A/B. How far Calvin was behind it is disputed. He had escaped (7 April) before the sentence (17 June) |
 | "Would not let him leave alive" | *Let* 2 p. 33, 13 February 1546; Latin "vivum exire non patiar" | A |
 | Calvin had him arrested, wrote the charges | *Let* 2, CCCXXII; *Ril* 95–96 citing Calvin's *Declaration* | A/B. The formal accuser was Nicolas de la Fontaine, in Calvin's service |
 | "I hope… sentenced to death… less cruel" | *Let* 2, CCCXXII, 20 August 1553 | A |
 | "In the midst of death you are in life"; "Your humble brother" | *Let* 2, CCCXXIII, 22 August 1553 | A. Denis Peloquin and Louis de Marsac, held at Lyon; both were burned |
-| No lawyer; fleas; torn hose | *Ril* 138, 182–84, petitions of August and 15 September | A |
+| No lawyer; Calvin "seeks to make me perish here in prison"; fleas; torn hose | *Ril* 138, 182–84, petitions of August and 15 September | A |
 | Council judged; Calvin's enemies; Swiss churches | *Ril* 192–93; *Let* 2, CCCXXXI and notes | A/B. Bern, Zurich, Basel, Schaffhausen. They condemned the teaching and did not name the penalty |
 | Less cruel death refused | *Let* 2, CCCXXXI, 26 October: "We endeavoured to alter the mode of his death, but in vain" | A. Rilliet and Schaff say he meant the sword |
 | Burned 27 October with his book | *Ril* 218–23 | A |
 | "Almost obliterated from our memories" | *Defensio*, early 1554, in *Sch* §157 | B. A second translation agrees; Latin not opened |
-| Castellio | *Contra libellum Calvini*, on Calvin §77 | A, Latin. Written 1554; circulated in manuscript; printed 1612 |
+| Castellio | *Contra libellum Calvini*, on Calvin §77 | A, Latin. Written 1554; circulated in manuscript; printed 1612. It goes on: Servetus fought "with reasons and writings" and should have been answered with them |
 | Carried to church | *Let* 4, late letters | A |
-| Farewell to the ministers, 28 April 1564 | *Let* 4 pp. 372–77, Jean Pinant's record | A, reconstructed from memory. A second record says he asked pardon "for having been so violent, choleric, and hasty". Neither mentions Servetus |
+| Farewell to the ministers, 28 April 1564 | *Let* 4 pp. 372–77, Jean Pinant's record | A, reconstructed from memory. The request for pardon "for having been so violent, choleric, and hasty" is from a second, anonymous record. In Pinant he also says, "I have written nothing out of hatred to any one." Pinant's record does not mention Servetus, nor do the parts of the second that Bonnet prints |
 | Ten crowns | Will, 25 April 1564, *Let* 4 p. 367 | A. The same to the college |
 | Burial | *Beza* 94: "According to his own directions, no hillock, no monument" | A. The stone shown today is a later guess |
 
@@ -56,9 +59,11 @@ John Calvin, born Noyon, 10 July 1509; died Geneva, 27 May 1564. Companion to `n
 | "In the midst of this life we are in death. Now you need to be sure that in the midst of death you are in life." | "as in the midst of this life we are in death, you have now need to be well persuaded that in the midst of death you are in life" |
 | "The fleas are eating me alive. My hose are torn, and I have nothing to change into." | "Fleas eat me alive; my hose are torn; and I have not wherewith to change" |
 | "To kill a man is not to defend a doctrine. It is to kill a man." | "Hominem occidere, non est doctrinam tueri, sed est hominem occidere" (our translation) |
-| "But I can say that I have willed what is good, and that my faults have always displeased me. I pray you, let the evil be forgiven me." | "But certainly I can say this that I have willed what is good, that my vices have always displeased me, and that the root of the fear of God has been in my heart… and I pray you, that the evil be forgiven me" |
+| "But I can say that I have willed what is good, that my faults have always displeased me, and that the root of the fear of God has been in my heart." | "But certainly I can say this that I have willed what is good, that my vices have always displeased me, and that the root of the fear of God has been in my heart… and I pray you, that the evil be forgiven me" |
 
 ## Deeper context
+
+**Two letters, two days.** Calvin's letters of 20 and 22 August 1553 are dated in Bonnet's edition. Setting them side by side is ours; neither mentions the other.
 
 **Did Calvin kill Servetus?** He did not pass or carry out the sentence, and held no civil office; he became a citizen only in 1559. He did have Servetus seized, wrote the articles, argued against him in court, hoped for his death, and justified it afterwards. Earlier in 1553 a friend of his, Guillaume de Trie, had denounced Servetus to Catholic Lyon and supplied papers which, de Trie says, he got from Calvin only with great difficulty. Calvin denied being behind the denunciation. Servetus could be harsh in turn: on 22 September he asked that Calvin be driven from the city and his goods given to him. On the last morning, by Calvin's own account, Servetus asked his pardon; Calvin replied that he had pursued no private quarrel, and told him to ask pardon of God.
 
