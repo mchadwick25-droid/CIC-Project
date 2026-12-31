@@ -25,32 +25,37 @@ For these Christians, belonging was not an addition to faith. Cyprian presents p
 | Names sent, to be remembered in prayers and at the offering | Ep. 62.4, *subdidi nomina singulorum*, "in your sacrifices and prayers"; p. 701. Bishops then visiting Carthage added gifts for themselves and their people | Firm. No list survives with the letter |
 | Christians before the governor at Carthage, 17 July 180; box (*capsa*); "Books, and letters of Paul, a just man"; *Deo gratias* | *Acts of the Scillitan Martyrs*, Latin in Robinson, 1891. Speratus speaks for the books. Donata, Vestia and Secunda are among the women | Firm in substance; a short record in the form of a court report. They were from Scilli, a place not securely located |
 | The monthly gift and its uses | Tertullian, *Apology* 39, about 197. Also shipwrecked people and prisoners for the faith | Firm, in a defence of Christians written for outsiders |
-| *Sacramentum* of baptism, and the soldier's oath | *On Baptism* 1, "Happy is our sacrament of water"; *To the Martyrs* 3: "called to the warfare of the living God in our very response to the sacramental words" | Firm that he makes the link |
+| Baptism as *sacramentum*, and the soldier's oath | *On Baptism* 1, "Happy is our sacrament of water"; *To the Martyrs* 3; and *Scorpiace* 4: *huic sacramento militans ab hostibus provocor. par sum illis, nisi illis manus dedero* (CSEL 20). In the last passage the oath is allegiance to the one God, whom alone a Christian may worship | Firm |
 | *Trinitas*, "of one substance" | *Against Praxeas* 2, *unitatem in trinitatem ... unius substantiae*; CSEL 47, pp. 229–230 | Firm. See Words |
 | Cyprian's wealth, baptism and doubt | Cyprian, *To Donatus* 3–4 (ANF Ep. 1); Pontius, *Life* 2 | Firm |
 | The crowd at his house | Pontius, *Life* 5, who adds that some opposed the choice | Reported by an admiring deacon. Cyprian confirms the people's part and the opposition, Ep. 43.1 (ANF 39) |
-| Nothing without the clergy's advice and people's consent | Ep. 14.4 (ANF 5) | Firm as his stated rule. He sometimes acted first, as in Ep. 38 (ANF 32) |
+| (Background) Cyprian's rule: nothing without the clergy's advice and the people's consent | Ep. 14.4 (ANF 5). Left out of the revised narrative | Firm as his stated rule. He sometimes acted first, as in Ep. 38 (ANF 32) |
 | "Our", not "my" | *On the Lord's Prayer* 8 | Firm |
 | Many grains, one loaf | Ep. 63.13 (ANF 62) | Firm. The image rests on 1 Corinthians 10:17 |
 | The newborn; sixty-six bishops; God's hands | Ep. 64 (ANF 58), to Fidus, about 253 | Firm. "Of Adam": the letter says the child, "born after the flesh according to Adam", is forgiven "the sins of another" |
 | The Church as mother | *On the Unity of the Church* 6; also 5 | Firm |
 | Baptism outside is none; no salvation outside | Ep. 73, especially 73.21 (ANF 72) | Firm |
 | The night watch; "Let us be beheaded with him"; the burial by candles and torches | *Acta Proconsularia* 2, 5; Latin, CSEL 3.3, pp. cxi–cxiii. Trial 14 September 258 | Firm in substance; early, and with variant versions |
-| The Scriptures handed over; the disputed bishop, Caecilian; his rival Majorinus, then Donatus | Optatus, *Against the Donatists* 1.13–19 | Reported by a Catholic opponent. The consecrator, Felix, was cleared by a public inquiry ordered by Constantine, after the rival bishop had been chosen (Optatus 1.27) |
-| "We look to the conscience ..."; "butchers for his priests"; martyrs | Petilian, quoted in Augustine, *Answer to Petilian* 2.3.6; 2.19.42; 2.72.159 | Firm as his words, preserved by his opponent, who quotes in order to answer |
-| They baptized those who came over; "not twice" | Petilian in *Answer to Petilian* 2.25.58: "I do not celebrate baptism twice, which you have never celebrated once." Cyprian had said the same of his own practice: such people "are not re-baptized among us, but are baptized" (Ep. 71, ANF 70) | Firm, as quoted by his opponent |
-| Their appeal to Cyprian | Augustine, *On Baptism* 3.1.1 to 3.2 | Firm |
-| African church and Latin | The *Acts* of 180, Tertullian, Cyprian and the church's councils are in Latin. Tertullian also wrote in Greek, and many Christians spoke Punic | Firm as to the surviving record |
-| "What has the emperor to do with the Church?" and the gifts for the poor | Optatus 3.3, about 347 | Reported by an opponent |
-| Soldiers sent | Optatus 3.1 and 3.4: Donatus, bishop of Bagai, gathered armed men, and the officials asked for soldiers. He admits "much severity" | The sending is firm; the cause is reported by an opponent |
+| The order to burn the Scriptures; Emeritus; "in my heart" | *Acts of Saturninus, Dativus and companions*, known as the Abitinian martyrs, 12 February 304; Latin, Migne PL 8 and Ruinart: *Habeo, sed in corde meo* | The text as we have it was shaped and transmitted by Donatists. The trial is generally accepted; the commentary around it is theirs |
+| *Traditores*; Judas | Petilian, in *Answer to Petilian* 2.8.17, sets the *traditor* beside Judas, who "betrayed Christ"; the same Latin verb, *tradere*, serves for both | Firm |
+| The warning: no share with the martyrs for those who share communion with betrayers | The same *Acts*, closing section: *Si quis traditoribus communicaverit, nobiscum partem in regnis caelestibus non habebit* | Firm as Donatist teaching. Whether the prisoners themselves said it is doubted |
+| The disputed election | Optatus 1.13–19, 1.27. The bishop was Caecilian; the consecrator accused, Felix of Abthugni; the rival, Majorinus, whom Donatus followed. An inquiry ordered by Constantine cleared Felix after the rival had been chosen | Reported by a Catholic opponent. The narrative says only that the charge was made and denied |
+| "No one should tear the Church apart because there were sinners in it" | Augustine, *Answer to Petilian* 2.108.245, and *On Baptism* 3.1–2; Optatus 1.15 | Firm; a summary, not a quotation |
+| Petilian: origin and root; good seed; "not faith but guilt"; butchers | *Answer to Petilian* 2.4.8, 2.5.10, 2.19.42; see The Donatists, below | Firm, as quoted by his opponent about 401–405 |
+| Donatists honoured their dead as martyrs | *Answer to Petilian* 2.72.159; the *Passion of Marculus*, PL 8 | Firm |
+| His church baptized those who came to it | *Answer to Petilian* 2.2.4 and 2.25.58: "I do not celebrate baptism twice, which you have never celebrated once." Cyprian had said the same of his own practice: they "are not re-baptized among us, but are baptized" (Ep. 71, ANF 70) | Firm |
+| Both sides claim Cyprian | Augustine, *On Baptism* 3.1.1 to 3.2, reports the Donatists' claim and makes his own from Cyprian's refusal to exclude bishops who differed. Cyprian's words: *Council of 256*, opening speech, "judging no man, nor rejecting any one from the right of communion" | Firm |
+| Some spoke Greek, some Punic; they wrote mostly in Latin | Greek: Perpetua is heard speaking it at Carthage (*Passion of Perpetua* 13); Tertullian says that he wrote on the shows, baptism and veiling in Greek too (*The Chaplet* 6; *On Baptism* 15; *Veiling of Virgins* 1). Punic: see below. Latin: the *Acts* of 180, Tertullian, Cyprian and the councils | Firm for the surviving record. What was spoken in worship at each place and time is less certain |
+| "What has the emperor to do with the Church?" and the gifts for the poor | Optatus 3.3: *quid est imperatori cum ecclesia*. The emperor was Constans; the officials, Paul and Macarius; the date usually given, 347 | Reported by an opponent, who also calls the officials "makers of unity" |
+| Armed men; soldiers sent | Optatus 3.1 and 3.4: Donatus, bishop of Bagai, gathered armed men, and the officials asked for soldiers. He admits "much severity" | The sending is firm; the cause is reported by an opponent |
 | Augustine seized at Hippo | Possidius, *Life* 4 | Firm; from a friend, who had it from him |
-| Punic; the search for clergy | Augustine, Ep. 209.3: for the new see of Fussala he sought a man "acquainted with the Punic language". Do not rest this on Ep. 84.2: the manuscripts there say Latin, and "Punic" is an editor's conjecture followed by the older translation | Firm |
+| Punic in the country around | Augustine, Ep. 209.3 (Fussala), and Ep. 66.2, words to be translated into Punic for country people | Firm |
 | Two bishops at Hippo | Ep. 33, to Proculeianus, the Donatist bishop | Firm |
 | "Salvation" and "life" | *On the Merits and Forgiveness of Sins* 1.24.34 | See Words |
 | "The body of Christ ... Amen ... Be what you see" | Sermon 272; Latin, PL 38, 1247–48 | Firm |
-| Cyprian's feast | Sermons 309–312. In 310.1 Augustine says that all Africa, and lands overseas, called the day Cyprian's "birthday" | Firm |
+| The feast at Hippo, 395 | Augustine, Ep. 29.2–11, to Alypius. The heading, not his, names the day as that of Leontius, a former bishop. "Joy" is his report of the people's name. The words quoted are in 29.8; the fuller afternoon, the noise from the Donatist church, and the singing "till daylight failed" in 29.11 | Firm, from Augustine alone, who won the argument. He says that he spoke while still a priest |
 | Baptism valid outside but of no benefit until unity | *On Baptism* 1.12.18; 4.17.24 | Firm |
-| "Everything except salvation" | *Sermon to the People of the Church of Caesarea* 6; CSEL 53, pp. 174–175. Of Emeritus, Donatist bishop, 418 | Firm |
+| "Everything except salvation" | *Sermon to the People of the Church of Caesarea* 6; CSEL 53, pp. 174–175. Spoken in 418 of Emeritus, the Donatist bishop of that city, who was present in the town and whom Augustine hoped to win back. Fuller text: "Outside the Catholic Church he can have everything except salvation. He can have honour, he can have the sacraments, he can sing Alleluia, he can answer Amen, he can hold the Gospel, he can have faith in the name of the Father and of the Son and of the Holy Spirit, and preach it; but nowhere except in the Catholic Church can he find salvation." | Firm. This is not the Emeritus of 304 |
 | His change of mind on force; his own town; fines and exile | Ep. 93.5, 10, 16–17 | Firm, as his own account |
 | "It is better ..." | Ep. 185.21 | Firm |
 | Augustine's appeal to the letter about newborns | *Against Two Letters of the Pelagians* 4, on Cyprian (NPNF 5, chapter 23, quoting the letter to Fidus) | Firm |
@@ -73,7 +78,17 @@ For these Christians, belonging was not an addition to faith. Cyprian presents p
 
 ## The Donatists
 
-They were African Christians with their own bishops, martyrs and churches across the region. In some places, such as Fussala near Hippo, almost the whole population was theirs (Ep. 209.2). They saw themselves as the Catholic Church, not as a party. Petilian said the others were "not in the whole, because you have gone aside into the part" (*Answer to Petilian* 2.38.90). Nearly all we have of them comes through opponents. There was violence from their side too: Possidius (10–12) describes armed bands who attacked Catholic clergy. Their story has its own entry on the Tree.
+They were African Christians with their own bishops, martyrs and churches across the region. In some places, such as Fussala near Hippo, almost the whole population was theirs (Ep. 209.2). They saw themselves as the Catholic Church, not as a party: the others, said Petilian, were "not in the whole, because you have gone aside into the part" (*Answer to Petilian* 2.38.90). Nearly all we have of them comes through opponents. Their story has its own entry on the Tree.
+
+**What they feared.** The concern was communion, not only one man's private morals. To hand over the Scriptures was to betray Christ's word under a persecutor. Those who stayed in communion with betrayers shared in the act. A church that had broken faith had lost the Spirit and could not give what it did not have. Behind this stands Cyprian's own teaching that the Spirit and baptism are found only in the one Church.
+
+**Petilian's words, and a dispute about them.** The first draft used "we look to the conscience of the one who gives, to cleanse the one who receives" (*Answer* 2.3.6). It has been taken out. Quoted alone it makes him say that baptism depends on a minister's inner purity, and he protested at that reading. In a second letter he said that Augustine had left out words, and gave the sentences as: "we look to the conscience of the one who gives **in holiness**" (*sancte dantis*), and "whoever **knowingly** (*sciens*) receives the faith from the faithless receives not faith but guilt". Augustine says that he had answered what was before him, and that the added words did not help Petilian: how is someone cleansed who does not know that the giver is false? (*Answer to Petilian* 3.15.18 onward and 3.20.23 onward; CSEL 52. Section numbers taken from the printed scan and to be checked against a clean text.) The narrative follows Petilian's own fuller wording, with "knowingly".
+
+"Those who had broken it" renders *a perfido*, "from the faithless", in the sense of one who breaks faith.
+
+**Time.** Persecution, 303–305. Division, about 311–312. Donatus and the emperor's officials, 347. Petilian, bishop of Constantine (the older Cirta), wrote about 400; Augustine's answers date from about 401 to 405. So the later quotation is not a comment from the time of the soldiers, and the narrative gives the interval.
+
+**Violence.** Optatus says that Donatus, bishop of Bagai, gathered armed men, and that the officials then asked for soldiers (3.1, 3.4). He admits "much severity". Donatist accounts speak of massacre. Possidius (10–12) describes later Donatist bands who attacked Catholic clergy.
 
 ## How the teaching developed
 
@@ -85,9 +100,11 @@ They were African Christians with their own bishops, martyrs and churches across
 
 | Word | Use and qualification | Said as |
 |---|---|---|
+| *traditores* | "Those who hand over", from *tradere*, which also gives "traitor" and "tradition". In the persecution it named those who surrendered the Scriptures | trah-dih-TOH-rays |
+| *Laetitia* | "Joy", "gladness". The people's name for their feast; Augustine says that it was a fair name covering drunkenness (Ep. 29.2) | ly-TIT-ee-ah (classical) or lay-TEET-see-ah (church) |
 | *Deo gratias* | "Thanks be to God." In 180, and still shouted and used in greeting in Augustine's day (Ep. 213; on Psalm 132) | DEH-oh GRAH-tee-ahs (classical) or GRAHT-see-ahs (church) |
-| *sacramentum* | An oath, including a soldier's; Tertullian uses it of baptism. It came to translate the Greek "mystery" and to name the Church's rites | sah-krah-MEN-toom |
-| *trinitas* | "Threeness." Tertullian is the earliest known Latin writer to use it of God. A Greek word, *trias*, was already in use, so "first in Latin" is safe and "invented the doctrine" is not. *Against Praxeas* belongs to his years in the New Prophecy | TREE-nee-tahs |
+| *sacramentum* | In Roman use a sacred pledge, a deposit in a lawsuit, and the soldier's oath. In Christian Latin it also translated the Greek *mysterion*, and came to name the Church's rites. The oath is one meaning, and one that Tertullian himself draws on for Christian allegiance; it does not explain every use | sah-krah-MEN-toom |
+| *trinitas*, "of one substance" | "Threeness." *Unius substantiae et unius status et unius potestatis, quia unus deus*: "of one substance, one condition and one power, because there is one God". By *substantia* he means what the three are in common, not a material. Tertullian is the earliest known Latin writer to use it of God. A Greek word, *trias*, was already in use, so "first in Latin" is safe and "invented the doctrine" is not. *Against Praxeas* belongs to his years in the New Prophecy | TREE-nee-tahs |
 | "salvation", "life" | Augustine gives Latin equivalents, *salus* and *vita*, for what *Punici christiani* say. He does not give the Punic. The older translation has "Christians of Carthage"; Punic-speaking Christians is the more likely sense. He uses the names to argue that infants need both sacraments | not spoken |
 | *Corpus Christi*, "the body of Christ" | In Sermon 272 both the bread and the people. Kept in English, since the double meaning is plain there | not spoken |
 | *ecclesia mater*, "mother church" | Cyprian and Augustine | not spoken |
@@ -96,17 +113,21 @@ The Library's interpretive lexicon for this world treats communion as standing i
 
 ## Names
 
-Carthage KAR-thij (Merriam-Webster). Cyprian SIP-ree-un (Merriam-Webster). Numidia noo-MID-ee-uh; Tertullian ter-TUL-ee-un; Donatist DOH-nuh-tist or DON-uh-tist; Punic PYOO-nik; Augustine uh-GUS-tin or AW-guh-steen; sesterces SES-ter-seez, from "sesterce", SES-terss (Wiktionary). Not yet sourced: **Petilian, Donatus, Hippo**. These need checking before recording.
+Carthage KAR-thij (Merriam-Webster). Cyprian SIP-ree-un (Merriam-Webster). Numidia noo-MID-ee-uh; Tertullian ter-TUL-ee-un; Donatist DOH-nuh-tist or DON-uh-tist; Punic PYOO-nik; Augustine uh-GUS-tin or AW-guh-steen; sesterces SES-ter-seez, from "sesterce", SES-terss (Wiktionary). Hippo HIP-oh (Wiktionary, for the English word). Petilian puh-TIL-ee-un, on the model of Tertullian, and Donatus doh-NAH-tus, on the model of the Latin with its long *a*: these two rest on analogy, and no dictionary entry was found. Emeritus ih-MER-ih-tus, as the English word.
 
 ## Modernized quotations: published wording
 
-- **"Teaching was better than fear and pain ..."** is a paraphrase. NPNF 4, Ep. 185.21: "It is indeed better ... that men should be led to worship God by teaching, than that they should be driven to it by fear of punishment or pain ... For many have found advantage ... in being first compelled by fear or pain."
+- **"Teaching was better ..."** is a paraphrase. NPNF 4, Ep. 185.21: "It is indeed better ... that men should be led to worship God by teaching, than that they should be driven to it by fear of punishment or pain ... For many have found advantage ... in being first compelled by fear or pain."
 - **"We must count ..."** ANF 59.1: "the captivity of our brethren must be reckoned as our captivity ... since indeed there is one body of our union."
 - **"We pray not for one ..."** *Lord's Prayer* 8: "when we pray, we pray not for one, but for the whole people, because we the whole people are one."
 - **"You cannot have God ..."** *Unity* 6: "He can no longer have God for his Father, who has not the Church for his mother."
 - **"Books, and letters ..."** *Libri et epistulae Pauli viri iusti.* Our translation.
 - **"Let us be beheaded with him"** *Et nos cum ipso decollemur.* Our translation.
-- **"We look to the conscience ..."** NPNF 4: "For what we look to is the conscience of the giver, to cleanse that of the recipient."
+- **"Everything has an origin and a root ..."** NPNF 4: "everything consists of an origin and root ... nor does anything well receive second birth, unless it be born again of good seed." Paraphrased.
+- **"Not faith but guilt"** *Non fidem percipit sed reatum.*
+- **"I have them, but in my heart"** *Habeo, sed in corde meo.* Our translation.
+- **"Serving under this oath ..."** ANF 3: "Serving as a soldier under this oath, I am challenged by the enemy. If I surrender to them, I am as they are."
+- **"Why now? Were they not Christians ..."** NPNF 1: "Wherefore is this now prohibited? Were they not Christians who in former times did not interfere with this practice?"
 - **"God does not have butchers ..."** NPNF 4: "For God does not have butchers for His priests."
 - **"What has the emperor ..."** Vassall-Phillips: "What has the Emperor to do with the Church?"
 - **"You are the body of Christ"; "Be what you see, and receive what you are"** *Vos autem estis corpus Christi ... Estote quod videtis, et accipite quod estis.* Our translation.
@@ -118,7 +139,7 @@ Women appear as martyrs, givers, consecrated virgins, rescuers of infants and ca
 
 ## What was left out, and why
 
-- The plague and care for enemies, the Easter healing, the fight over the martyrs' feast, and the attempt to seize Pinianus: strong, but each would need room.
+- The plague and care for enemies, Cyprian's feast at Carthage, where people once danced all night at his tomb (Sermon 311.5), the Easter healing, and the attempt to seize Pinianus: strong, but each would need room.
 - Augustine's statements about Jews, as those who carry the Christians' books (on Psalms 41 and 57): they belong with his biography, where they can be explained properly.
 - The quarrel over the lapsed and with Rome: told in *Let Them Knock*.
 - Between 258 and about 391, ordinary congregations are thinly documented on the Catholic side.
