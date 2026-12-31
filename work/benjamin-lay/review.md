@@ -24,3 +24,6 @@ Verified by the reviewer: Lay, Hunt, Rush, Vaux, Woolman and the 1843 Statement 
 **Sound; belongs beside the benchmarks.** Would remember the beating and the worse thieves, "But we, alas, are parted!", and "three of age, and five minors". Four repairs, all made: "labour" in the last lines could be heard as the work of the enslaved; the friend's news clashed with the rule just described; 1758 was undated; "others" was unclear. The 1777 report was added to research.md.
 
 **Reviewer, final wording:** ready. All four changes hold against the sources.
+
+## Mark's editorial review: approve with minor revisions
+Made: "Black"; the man's fate said to be unrecorded; leaven tied to Sarah's fear; Lay's long disputes with Friends; a plainer sword scene; the Philadelphia Yearly Meeting named; "take part in its decisions" for "business"; snow kept; compressed to about 1,000 words. The disputes line rests on Lay's own book (124). The Herrold article is still to be checked before recording.
