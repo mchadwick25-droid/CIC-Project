@@ -1,0 +1,21 @@
+# Independent review
+
+## First review, 31 December 2026
+**Verdict:** local corrections, not redevelopment. Sound in structure, selection and voice.
+
+| Point raised | What was done |
+|---|---|
+| "The story was told long afterwards" implies no early testimony, which Rediker and Herrold contradict | Now "People were still telling the story long afterwards" |
+| Vaux says Lay was told slaveholders would be put out; the draft hid this | Now says what Vaux says, before 1776 |
+| 1758: buyers and sellers were not put out either; "visit them" unclear | Both reworded |
+| The book was finished after the disownment | Order corrected |
+| "Then he asked who the thieves were": he does not | Uses his own words, far worse thieves |
+| "It had worked its way into him" sounded like the narrator | Replaced by his own confession |
+| Carried out "so often" does not mean because he protested often | Reworded |
+| "going bad" too soft; "pretend not to" | Both nearer the source |
+| Reference Brief: omitted accounts, full title, disownment, Sarah's death, notice, places, authorship | All added |
+
+Verified by the reviewer: Lay, Hunt, Rush, Vaux, Woolman and the 1843 Statement for the passages used. Not verified: Herrold's article, manuscript minutes, the return to England, Sarah's memorial, pronunciations.
+
+## Verification of the corrected wording
+**Ready.** All corrections made; no new factual error. One quotation slip in the Reference Brief, since fixed. Still open: Herrold's article, to be checked before recording; pronunciations; matters known only at second hand, marked as such.

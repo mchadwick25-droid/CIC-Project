@@ -3,7 +3,7 @@
 *For Benjamin and Sarah Lay and the Quakers of Pennsylvania and New Jersey, 1718 to 1777*
 
 ## In brief
-Benjamin Lay was an English Quaker, sailor and shopkeeper who became one of the most uncompromising early opponents of slavery in the American colonies. The narrative follows one thread: a wrong he saw in Barbados, found in himself, and then set before his own religious community. Most of the Barbados material is in his own book. The famous protest of 1738 is known to us here from later accounts that differ.
+Benjamin Lay was an English Quaker, sailor and shopkeeper who became one of the most uncompromising early opponents of slavery in the American colonies. The narrative follows one thread: a wrong he saw in Barbados, found in himself, and then set before his own religious community. Most of the Barbados material is in his own book. The famous protest of 1738 is told here from three later accounts that differ. Earlier testimony appears to survive, but we have not yet read it.
 
 ## Sources
 **Firmness.** *Firm*: in a source from the time, read directly. *Reported*: in a later account, attributed in the narrative. *Secondary*: known through modern work; original not seen.
@@ -14,10 +14,10 @@ Benjamin Lay was an English Quaker, sailor and shopkeeper who became one of the 
 - **Vaux**: Roberts Vaux, *Memoirs of the Lives of Benjamin Lay and Ralph Sandiford* (1815). archive.org/details/memoirsoflivesof00vaux. Public domain.
 - **Woolman**: *Journal and Essays*, ed. Gummere (1922), 215-217. In our Library. Public domain.
 - **1843 Statement**: Philadelphia Yearly Meeting, *A Brief Statement of the Rise and Progress of the Testimony ... against Slavery and the Slave Trade* (1843). archive.org/details/briefstatementof03phil. Public domain. It prints extracts from the minutes; the manuscripts were not consulted.
-- **Abington 2017**: Abington Monthly Meeting's minute on Benjamin Lay, abingtonquakers.org. Known here through search results and an outside editorial reading; not opened by us.
+- **Abington 2017**: Abington Monthly Meeting's minute on Benjamin Lay, abingtonquakers.org. Opened by our independent reviewer.
 - **Hunt also in** *Journal of the Friends' Historical Society*, which prints an extract of the 1738 Yearly Meeting minute.
 
-**Not yet read:** Larry Herrold, "'Take the Sword to Defend Your Practice': A Newly Uncovered Account of Benjamin Lay's Great Protest", *Quaker History* 113.2 (2024), 1-15, doi 10.1353/qkh.2024.a951479. The scene should be checked against it. Marcus Rediker's *The Fearless Benjamin Lay* (2017) is the modern biography; not consulted directly.
+**Not yet read:** Larry Herrold, "'Take the Sword to Defend Your Practice': A Newly Uncovered Account of Benjamin Lay's Great Protest in Burlington, West-Jersey on Sept. 19th, 1738", *Quaker History* 113.2 (2024), 1-15, doi 10.1353/qkh.2024.a951479. The scene should be checked against it. Marcus Rediker's *The Fearless Benjamin Lay* (2017) is the modern biography; not consulted directly.
 
 ## Claim by claim
 | In the narrative | Source | Firmness |
@@ -26,27 +26,29 @@ Benjamin Lay was an English Quaker, sailor and shopkeeper who became one of the 
 | Customers sent to market; their delight; the joke | Lay 37-38. A separate occasion from the Sunday crowds | Firm that Lay reports it. He is the only witness |
 | "some eighteen years later" | Lay 32, "about 18 Years ago" | Firm |
 | Sunday hunger; hundreds; spoiled food; "Shall I ever forget them?" | Lay 33-37 | Firm, as his recollection |
-| Sarah a minister | Vaux 32-33 note, "an approved minister"; Abington's memorial | Reported and secondary. Tradition dates her ministry from about 1712 |
+| Sarah a minister | Vaux 32-33 note, "an approved minister"; Abington's memorial | Reported and secondary. The memorial, as quoted by Andreas Mielke in *Quaker History*, implies a ministry from about 1712 |
 | The hanging man; "What's here to do?" | Lay 44, as Sarah often told it. "a day or two" is the household's complaint. What became of him is not recorded | Firm as Lay's report |
 | "leavened into the very nature..." | Lay 38, as often heard from her | Firm as Lay's report |
 | Never owned a slave; urged to buy | Lay 38 | Firm, his own statement |
+| "leavened too much into the nature of the people there" | Lay 39, of himself | Firm |
 | He beat people who stole | Lay 39-40, "I would give them Stripes sometimes" | Firm. No implement is named |
-| Christians as the thieves | Lay 40 | Firm |
+| Far worse thieves | Lay 40, "worse Thieves than the others by far" | Firm |
 | Left the island; England; Pennsylvania 1732 | Lay 38; Lay 151 ("six Years this Spring", written February 1738). The return to England is secondary | Firm, except the return |
 | Ministers kept slaves; others had protested "near 50 Years" | Lay 84-85, title page | Firm as his charge. George Keith (1693), John Farmer (1717), William Burling, Ralph Sandiford (1729) and Elihu Coleman (1733) are among them |
 | Carried out; a constable | Lay 63 | Firm, his own account |
 | Sarah's death; "But we, alas, are parted!" | Lay 38, 57. Late 1735 by Abington's memorial, secondary. Vaux's later date is wrong: Lay writes of her as dead in 1736 | Firm |
-| "swords by our sides"; the plunder; the children | Lay 10-11 | The words are firm. **Author:** the passage follows an extract from William Burling and the book does not mark where that ends. It is probably Lay's. The narrative says "the book says" |
+| "swords by our sides"; the plunder; the children | Lay 10-11 | The words are firm. **Author:** the passage follows an extract from William Burling and the book does not mark where that ends. It is probably Lay's: his own list of contents gives Burling's address at page 7 and a separate heading at page 10, "Preach against fighting, yet receive the Plunder". The narrative says "the book says" |
 | January 1738, put out of membership | Abington 2017: 30th of 11th month 1737, old calendar | Secondary |
-| Burlington, September 1738 | Vaux 25 gives place without year; the date is in Herrold's title | Reported and secondary |
+| The book unfinished in January, printed that year | Sections dated February to July 1738 (Lay 147, 151, 236 and after) | Firm |
+| Burlington, September 1738 | Vaux 25 gives the place without a year; Rush says only "a meeting" and Hunt "the Yearly Meeting"; the date is in Herrold's title | Reported and secondary |
 | The sword, bladder, coat, book, warning | See below | Reported |
-| Notice for the newspapers | 1738 Yearly Meeting minute, extract in the Journal | Firm, in extract. Whether before or after the sword that week is not known |
+| Notice for the newspapers | 1738 Yearly Meeting minute, extract in the Journal. It also said that the book held "false charges" against particular Friends and Friends in general | Firm, in extract. Whether before or after the sword that week is not known |
 | The snow | Vaux 27-28, undated, source not named | Reported |
 | The 1758 meeting | Woolman 215-217; minute in 1843 Statement 21-23. Lay is not mentioned in Woolman's account | Firm |
-| Lay's thanksgiving | Vaux 50-51. Vaux names no source, and says members would be *disowned*, which overstates 1758 | Reported |
+| What Lay was told; his thanksgiving | Vaux 50-51, naming no source. The 1758 minute did not in fact order this; it came in 1776 | Reported |
 | Died that winter | Vaux gives 3 February 1759; others 8 February | Firm for the season |
 | 1776 | 1843 Statement 29-30 | Firm, in extract |
-| Burlington, August 1777 | 1843 Statement 32-33, from Burlington Quarterly Meeting | Firm, in extract |
+| Burlington, August 1777 | 1843 Statement 32-33, from Burlington Monthly Meeting, sent on by the Quarterly Meeting | Firm, in extract |
 
 ## The sword, account by account
 | | Hunt, from John Forman, 1785 | Rush, 1790 | Vaux, 1815 |
@@ -61,10 +63,13 @@ Benjamin Lay was an English Quaker, sailor and shopkeeper who became one of the 
 
 These are not three proven independent witnesses. The narrative leaves out the fainting, any exact speech, and the name "Bible", which none of the three uses. In Rush, the day Lay lay at the door in the rain while people stepped over him is a different occasion.
 
-Marcus Rediker says a newly found account, by a friend of Lay's, has him go down to the river and clean the sword, with followers around him (interview, quakerpodcast.com). A web guide credits a contemporary account to the Moravian August Gottlieb Spangenberg. We have confirmed neither, nor whether both refer to Herrold's document.
+Marcus Rediker speaks of four other eyewitness accounts, two by avowed enemies of Lay and two more or less neutral. He does not name them there, so we cannot say how they relate to the three above. He also says a newly found account, by a friend of Lay's, has him go down to the river and clean the sword, with followers around him (interview, quakerpodcast.com). A web guide credits a contemporary account to the Moravian August Gottlieb Spangenberg. We have confirmed neither, nor whether both refer to Herrold's document.
+
+## Lay and the Friends who opposed him
+Abington's 2017 statement gives as the reason for removing him that his actions were thought disruptive, and says that at least two who led the decision held slaves. Slavery was not the only recorded issue. He had already been in trouble with meetings in England, and a review of Rediker's biography says that the ground stated in Pennsylvania was an improper certificate from Colchester. The harm ran both ways. Lay accused some Friends of helping to bring about Sarah's death (57, 67). One of them, "R. J.", accused him of the same, and told him, Lay says, "that I loved the Negroes better than I did my Friends" (67).
 
 ## The people he knew
-The enslaved people of Barbados speak here only through Lay, years later, and he names none of them. We have found no enslaved person's own words about him.
+The enslaved people of Barbados speak here only through Lay, years later, and he names none of them. We have found no enslaved person's own words about him. Of those he had talked with he wrote of "their bright Genius, which I know they have ... for Liberty is Life, and Slavery is Death" (55).
 
 **The cooper.** Lay (45) also tells of an enslaved cooper, whose skilled work earned his owner, Richard Parrot, seven shillings and sixpence a day. He was valued at £100 or more. Parrot whipped the people he held every Monday morning. On Sundays, Lay says, enslaved people met and spoke to one another of their masters and mistresses. This man said he could bear it no longer, and took his own life one Sunday night. He is left out of the narrative because he deserves more than a passing mention in it.
 
