@@ -36,36 +36,41 @@ All are in the public domain. **Not consulted:** R. Price and T. Graumann, *The 
 | Monk of Antioch, voice, first sermon | Socrates 7.29: "Give me, my prince, the earth purged of heretics, and I will give you heaven as a recompense." Monastery: Evagrius 1.7 | Firm. Socrates, who is critical, adds that he attacked the chapels of several groups, with fire and deaths |
 | "Has God a mother?" | Sermon, Loofs 252; Latin with Greek, *habet matrem deus?*; Pusey's translation | Firm, through opponents' copies |
 | Creature and Creator; no one older than herself | Same sermon; letter to Celestine, Loofs 167–168, *nemo enim antiquiorem se parit* | Firm |
-| The two errors he feared | Letters to Celestine and John of Antioch, Loofs 167, 184. The errors are those he linked with Arius and Apollinarius | Firm |
-| Mother of Christ, for one both God and man | Bazaar 99 | His later account; the title itself is firm |
+| The two errors he feared | To John of Antioch, Loofs 184–185: that the divinity of the Son "took its beginning" from the Virgin (he names Arius and Apollinarius). To Scholasticus, Loofs 191: lest anyone suppose Christ "a mere man, or God bare of humanity" | Firm |
+| He would allow the word to those who meant neither | To John of Antioch, before the council, Loofs 185: *volentibus concessi, ut pie genitricem … dei virginem nominarent*, not in Apollinarius's sense nor Arius's. To Celestine, Loofs 168: it "can be tolerated" | Firm |
+| Mother of Christ, for one both God and man | Bazaar 99; Loofs 185 | His later account; the title itself is firm |
 | Cyril amazed | Letter to the Monks, ACO 11, *tr.* | Firm |
 | Not that God began in Mary | Second Letter to Nestorius, Percival: "it would be absurd and foolish" | Firm |
 | Elizabeth | Letter to the Monks, ACO 15, paraphrased. Cyril: no one would say she was "flesh-bearer but not also soul-bearer" | Firm |
-| Suffered in his own body | Second Letter: "that which had become his own body suffered in this way" | Firm |
+| God's nature cannot suffer; his own body did | Second Letter: "the Divine nature is incapable of suffering … but since that which had become his own body suffered in this way" | Firm |
 | Communion | Explanation of the eleventh anathema, Percival: "not to be that of a common man … For common flesh cannot give life" | Firm; written before or during the council year |
 | The curse, and Nestorius's silence | Letter to Acacius, ACO 98–99; also 109 | One side: Cyril. No denial by Nestorius found |
 | The bishop of Rome | Celestine's judgment, August 430; read at the council (Percival) | Firm |
 | Safety of the empire and worship | Imperial letter, ACO 114: the state "hangs upon" piety toward God | Firm |
 | The wait, illness, deaths | Cyril's council to Celestine, Percival. Nestorius mocks the claim (Bazaar 107) but does not deny illness | Broadly firm |
-| Why John was late | Cyril's council, Percival: "whether out of friendship to Nestorius…". John: Theodoret, Ep. 152, adding forty stages without rest. Cyril's side also says John sent word not to delay for him; John's side says Cyril had written that they were waiting | Each side gives its own reason |
+| Why John was late | Cyril's council, Percival: "whether out of friendship to Nestorius…". John: Theodoret, Ep. 152, adding forty stages without rest. Cyril's side also says John sent word not to delay for him; John's side says Cyril had written that they were waiting (Ep. 152) | Each side gives its own reason. The message to begin is reported only by Cyril's side |
 | The officer's protest | Candidian's written testimony, Bazaar 114–116: "wait four days only"; "I have been driven out by you" | Firm |
 | Nestorius would not come | Hefele 45–46, from the Acts | Firm |
 | "Who was judge?" | Bazaar 132, shortened: "Who was judge? Cyril. And who was the accuser? Cyril. Who was bishop of Rome? Cyril. Cyril was everything." | His words, some twenty years later |
 | About two hundred bishops | Cyril, "over two hundred"; the Acts list about 160 present and 198 signing, others later | Approximate |
 | Torches, lamps, incense | Cyril to Alexandria, ACO 117–118, *tr.* | One side: Cyril, an eyewitness |
-| Armed men, friends in hiding | Bazaar 134: "every one of us fled and hid himself" | One side: Nestorius. Cyril's side also reported violence against its envoys |
+| Armed men, hiding in fear | Bazaar 134: "every one of us fled and hid himself … in great fear" | One side: Nestorius, who blames the bishop of Ephesus. Cyril's side complained of the soldiers around Nestorius's house, and that its envoys to John were beaten |
 | John's council of forty-three | Hefele 55–58; Theodoret, Ep. 152, 157 | Firm. 26 or 27 June. The rest of Cyril's bishops were excommunicated |
-| His teaching "swallowed up the humanity" | Paraphrase of the charge that Cyril's twelve condemnations renewed the error of Apollinarius (Ep. 153, 157) | The Syrians' charge. Cyril denied it |
+| "His writings brought back the old heresy" | Ep. 153: "tainted with the heresy of Apollinarius, Arius, and Eunomius"; Ep. 157: "trying … to raise from Hades the impious Apollinarius". The narrative describes the heresy of Apollinarius, who denied that Christ had a human mind, instead of naming him. Memnon, bishop of Ephesus, was deposed with Cyril | The Syrians' charge. Cyril denied it |
 | Heat and burials | Memorandum of Cyril's council, Mansi IV 1448: "almost every day someone is buried" | One side |
-| All three deposed and guarded | Hefele 82–86, from Count John's report | Firm |
+| The emperor first annuls Cyril's session | Letter of 29 June, Bazaar 117–118: what was done "improperly should be void"; Hefele 59–60; Ep. 167 | Firm |
+| Then accepts both depositions | Hefele 82–86, from Count John's report. Memnon was the third man deposed and held | Firm |
+| "Let no one speak to me of this man" | Theodoret, Ep. 169: he "says publicly" this. September 431 | One witness, a supporter of Nestorius |
+| Another bishop ordained | Maximian, October 431; Socrates 7.35; Ep. 167 | Firm |
 | "Let Mary be called Theotokos, if you will" | Socrates 7.34 | One historian, within about eight years. Nestorius's own letters show partial acceptance: Loofs 167–168, 191–192 |
 | The statement of August 431 | Hefele 93–94 (Mansi V) and Percival's text of 433, abridged. "God-bearer" rendered as *Theotokos* | Firm. Not unanimous: Alexander of Hierapolis rejected it |
 | Bishops sent home; Cyril and Nestorius | Hefele 109–110; Theodoret, Ep. 163; Loofs 194–195 | Firm. Nestorius says Cyril got away by bribery. He himself left in September, before the final decision |
 | Pressure from the emperor | Hefele 116–136 | Firm |
-| Gifts | Epiphanius's letter and list, Nau 367–369 (Latin). 1,080 pounds of gold by addition; *benedictiones*, *eulogiae* | The document is generally accepted. It is from 432–433. Gifts to officials were usual; the size was not small. The letter says the church of Alexandria was being stripped for it. Bribery during the council itself is alleged by opponents only (Ep. 169; Bazaar 279–282) |
+| Gifts | Epiphanius's letter and list, Nau 367–369 (Latin). Its heading: sent *a domino meo sanctissimo fratre vestro Cyrillo*, "by my most holy lord, your brother Cyril". 1,080 pounds of gold by addition; *benedictiones*, *eulogiae* | The document is generally accepted. It is from 432–433. Gifts to officials were usual; the size was not small. The letter says the church of Alexandria was being stripped for it. Bribery during the council itself is alleged by opponents only (Ep. 169; Bazaar 279–282) |
 | "Almost word for word" | Hefele 129–131 | Firm |
 | "Let the heavens rejoice" | Cyril to John, Percival, quoting Psalm 96: "the disagreement of the Churches happened altogether unnecessarily" | Firm. Cyril did not withdraw his twelve condemnations |
 | John's price; bishops who refused | Hefele 135–136, 152–153: about fifteen. Theodoret and others were received without signing against Nestorius | Firm |
+| Cyril's council the third great council; Catholic and Orthodox | Percival's title and introduction; the councils of the later Church list it third. "Orthodox" here covers both the Eastern Orthodox and the Oriental Orthodox (Coptic, Syriac, Armenian, Ethiopian). For the Catholic title, see the 1994 declaration below | Firm |
 | Exile, burning of books | Theodosian Code 16.5.66 (435); Evagrius 1.7 | Firm |
 | Raiders, marches, injured hand | Nestorius's letters in Evagrius 1.7: "a mangled hand and side" | His own words, kept by an enemy |
 | "Mere man … or two Christs?" | Bazaar 146: "Where then have I said that Christ was a mere man or two Christs…?" | His words |
@@ -92,7 +97,7 @@ It grew up in the Persian Empire, had its own head, and was not represented at E
 
 ## Left out, and why
 
-- **The Roman legates**, who came in July and joined Cyril; **the excommunication of John** by Cyril's council; **the emperor's annulment** of the first session on 29 June. True, but they multiply the same reversals.
+- **The Roman legates**, who came in July and joined Cyril; **the excommunication of John** by Cyril's council; **the deposition of Memnon**, bishop of Ephesus, with Cyril by John's council and by the emperor. True, but they multiply the same reversals.
 - **The twelve condemnations** Cyril sent to Nestorius in 430. The Syrians' chief complaint, given in one sentence.
 - **Rivalry.** Alexandria and Constantinople had clashed before. Clergy had brought charges against Cyril to the capital, and Nestorius dates the enmity from that (Bazaar 100–101).
 - **How the quarrel began.** Socrates says a priest of Nestorius's preached against the word and Nestorius backed him (7.32). Nestorius says he found the city already divided and made peace with "Mother of Christ" (Bazaar 98–100).
