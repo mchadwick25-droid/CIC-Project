@@ -238,11 +238,11 @@ SHORTS = [
     dict(slug='they-disagreed-about-easter-and-shared-the-bread', film='portion',
          title='They Disagreed About Easter and Shared the Bread',
          invite='Explore the early churches', shots=[
-        ('Polycarp kept Easter on the day of the Jewish Passover.',
+        ('Polycarp kept Easter on the day of the Jewish Passover, whatever day of the week that was.',
          'a-portion-for-the-absent/road', 'The Appian Way, outside Rome · photographed in the 1860s', (0.45, 0.5, 1), (0.6, 0.5, 0.95)),
         ('According to Irenaeus, who had listened to Polycarp as a boy, this was how he had always kept it with John, the disciple of Jesus, and the other apostles he had known.',
          'a-portion-for-the-absent/irenaeus', 'Irenaeus’s own book · copied in Egypt about 200', (0.5, 0.12, 1), (0.5, 0.3, 1)),
-        ('¶Around the year 155 he came to Rome. Anicetus, who led the church there, followed the custom of the elders before him, and he would not change it.',
+        ('¶Around the year 155 he came to Rome. There, Easter was always kept on a Sunday. Anicetus, who led the church, had that custom from the elders before him, and he would not change it.',
          'a-portion-for-the-absent/forum', 'The Roman Forum · photographed about 1865', (0.3, 0.5, 1), (0.55, 0.5, 1)),
         ('¶Each tried to persuade the other, and neither could.',
          'a-portion-for-the-absent/meal', 'Seven at a meal, with baskets of bread · catacomb, Rome · 200s · color copy, 1903', (0.3, 0.5, 1), (0.7, 0.5, 1)),
