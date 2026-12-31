@@ -34,10 +34,12 @@ The going back and the staying lead. His shame at his Latin frames them, at the 
 
 **Words.** *rusticissimus* (in the opening, returning at the end) and *confessio* (at the accusation). Two only.
 
-**Target.** About 950 words, six and a half minutes. Not over 1,000.
+**Target.** About 1,000 words, seven minutes.
 
 ## For Mark to decide
-1. The opening on the old man blushing at his Latin, rather than the raid or the capture.
-2. Whether the plain statement that he does not condemn slavery itself is placed and weighted as you want.
-3. Whether to keep one sentence about the snakes and the shamrock.
-4. The title.
+1. The opening: the old man blushing at his Latin, rather than the raid or the capture.
+2. The plain sentence that Patrick did not say slavery itself was wrong. The sources support no more than that.
+3. The one sentence about the snakes and the shamrock. The plan reviewer would leave it out; the first-time listener found that it helped.
+4. The length: about 1,035 words, a little over seven minutes. The reviewer thought about 1,025 the right place to stop.
+5. The title, "The Voice of the Irish".
+6. Before publication: no full modern study of Patrick could be opened, and the pronunciations are not verified.

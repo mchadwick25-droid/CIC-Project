@@ -94,7 +94,7 @@ Quotations in the narrative are put into present-day English from the Latin, che
 
 ## Words
 
-- ***rusticissimus*** (rus-ti-KISS-i-mus; Church Latin rus-ti-CHISS-i-mus). "Most rustic": of the country, and unschooled. White notes that no English word holds both. **C 1.** His own explanation of his Latin, that he was taken when almost a boy and that his speech was turned into a foreign tongue, is C 9–10.
+- ***rusticissimus*** (rus-ti-KISS-i-mus; Church Latin rus-ti-CHISS-i-mus). "Most rustic": of the country, and unschooled. White notes that no English word holds both. **C 1.** His own explanation of his Latin, that he was taken when almost a boy and that his speech was turned into a foreign tongue, is C 9–10. *Sermo et loquela nostra translata est in linguam alienam*: the foreign tongue may be Latin, if he grew up speaking British, or Irish, if captivity spoiled his Latin. He does not say which.
 - ***confessio*** (con-FESS-i-oh). Owning up to wrong, but in the Latin Bible and in Patrick more often praise: openly declaring faith and what God has done (C 3, 5, 61, 62). **Scholars differ.** White says that in this title it "has not here any penitential association; it is an open and thankful acknowledgment of the goodness of God". Kelly finds all three senses in the book: of sins, of faith and of praise. Patrick also uses the verb of telling his old fault (C 27). The narrative says only what the word could mean.
 
 ## Names to say
