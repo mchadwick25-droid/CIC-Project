@@ -122,3 +122,89 @@ The defeated minority's statement, calling Mary "God-bearer" and Christ of one s
 - Pearse's summary of the papyrus dating
 
 **Not verified:** the 1994 declaration's wording (the Vatican address I tried failed), Brock, Price's article, the Theodosian Code Latin, the FWF project, and the Kinzig review.
+
+## Stage 2. Plan review
+
+**Given:** the assignment, `CLAUDE.md`, the benchmarks, Stage 2 of the review standard, `research.md`; `plan.md` only after forming an independent view. **Withheld:** this file, and the reasons for the plan beyond what the plan states.
+
+**What was done**
+
+- *Structure, accepted:* the old eighth movement (gold, refusers, Mary, Church of the East) was dissolved. Gold and the refusers moved into the peace, the Church of the East into the ending. The Syrian statement is now heard in August 431, so that it is recognised in 433.
+- *Essential context, accepted:* Nestorius's offer to let the word stand; what "deposed" means; why an emperor called a council; what the peace cost.
+- *Historical correction, accepted:* Proclus is "the preacher", not a visitor. "What am I to do?" was cut, since it belongs to another conversation.
+- *Accessibility, accepted:* fewer figures on 22 June; the Roman legates and the counter-excommunication left to the Brief.
+- *Declined:* dropping the bishop of Ephesus. He was one of three leaders deposed, and the emperor's even-handedness is unclear without him.
+
+**The report in full**
+
+**Independent plan review: Ephesus, 431.** I wrote my own view before opening plan.md. I left review.md unread and changed no files.
+
+**MY VIEW FIRST**
+- **Experience:** Christians had a word in their worship, and their bishop would not defend it. The bishops sent to settle it split in two and condemned each other. The losing side's own statement, containing the word, became the peace.
+- **Question:** if both confessed Christ as God and man, why could they not share a word?
+- **People:** Nestorius, Cyril, John, the emperor.
+- **Stakes:** for Cyril, that the one born, crucified and received in communion is God himself. For Nestorius, that God is not made a creature and Christ's humanity stays whole.
+- **Opening:** the feast sermon.
+- **Turn:** the council that deposed Cyril itself writes "God-bearer".
+- **Ending:** Nestorius in the desert.
+
+**CENTRAL CHOICE**
+
+Sound, and close to mine. It is one story, chronological, with a real reversal. I found no stronger alternative. The torches would open on an unexplained victory, and the desert would make the piece his defence.
+
+One caution on the central sentence: "without ever sitting down together" is true of the two councils. But both sides' envoys went before the emperor at Chalcedon in September. Say "the two councils never met as one".
+
+**CONTEXT TO RESTORE**
+1. **Nestorius's concession. This is the most important omission.** He said the word "can be tolerated", and wrote from Ephesus that he and others had agreed Mary be called both Mother of God and mother of man. Socrates has him cry, "Let Mary be called Theotokos, if you will, and let all disputing cease," and no one took notice. Without this he seems to fall for refusing a word he had partly accepted. Use it once, attributed to Socrates, after the depositions; it prepares the turn.
+2. **What "deposed" means:** removed as bishop. Say it at first use.
+3. **Why an emperor calls a council:** he believed the empire's safety hung on right worship. One clause.
+4. **What the peace cost each side.** John accepted Nestorius's removal and condemned his teaching. Cyril accepted the Syrians' statement but did not withdraw his own condemnations.
+
+**TWO ACCURACY POINTS IN THE PLAN**
+- **"A visiting preacher" is wrong for Proclus.** Socrates 7.28 says he was ordained for Cyzicus, but the city chose someone else. He was a preacher of the capital. The label also invites confusion with the "visiting bishop" of movement 3.
+- **"What am I to do?" does not answer the two councils.** In Theodoret's Letter 169 it is a private reply, near Chalcedon in September, to his complaint that the Syrians were shut out of the churches. In movement 6 it would sound like despair over the arrests. Give its real context or cut it. I would cut it.
+
+**THE NINE MOVEMENTS**
+1. **Keep.** Give the word, its plain meaning (she who gave birth to God) and one or two lines of the sermon. Its date (428–430) is debated, so do not imply it came before the quarrel. That Nestorius was present rests on the heading in the Acts.
+2. **Keep.** One fear, one vivid line ("Has God a mother?"), then "Mother of Christ". Put his harshness in one sentence when he is introduced, not after his argument, where it would undercut it.
+3. **Overloaded: four items.** Keep Elizabeth and the curse. Give communion one sentence, tied to the curse if possible. Attribute the curse to Cyril. If something must go, trim communion first.
+4. **Keep; this is the heart of the story.** Order: the wait, sickness, John delayed, the officer's protest, Cyril opens, Nestorius stays away, the verdict by nightfall, torches. Give each side one reason about the delay, without adjudicating.
+5. **Keep it short and very plain.** Say who is in each council and whom each removed.
+6. **Compress.** Heat, burials, three men under guard. "The bishop of Ephesus" needs introducing in 4 as Cyril's ally, or drop him here and say "leaders of both sides". Add Nestorius's concession.
+7. **Protect.** Plant the smaller council's statement in 6, during August, so that 433 is recognition and not new information. "Not every Syrian agreed" is one clause.
+8. **The weakest movement: four subjects, each introduced and dropped.**
+   - Gold: move into 7, one sentence, as part of the peace talks.
+   - Refusers: join to the price in 7.
+   - Mary in worship: one sentence at most. The council made no separate definition about her, and its effect on devotion is debated. The rest goes to the Brief.
+   - Church of the East: move into 9, where the book needs it.
+
+   Movement 8 then disappears.
+9. **Keep.** Exile, the book, the desert. Explain the Church of the East in two sentences: beyond the empire, not at Ephesus, later called by his name. Do not suggest it had no tie to him; it honoured him, and avoided *Theotokos* used alone.
+
+**WHERE A LISTENER MAY BE LOST**
+- Between the two fears, if either is stated abstractly. Use the baby and Elizabeth.
+- "Cursed": say that it meant cut off from God, and that it reached the dead they revered.
+- The day of 22 June, if summonses, soldiers and protest are all included. Omit the soldiers.
+- John's arrival. Establish earlier that he is Nestorius's friend, still on the road.
+- Who is deposed by whom, and then deposed again by the emperor. This is the greatest risk. Repeat the names rather than using "he" or "the other side".
+- The Roman legates, and the later excommunication of John: omit from the narrative, record in the Brief.
+- The jump to 433, unless "two years later" and the statement are both clear.
+- Movement 8 as planned.
+
+**RECOMMENDATIONS**
+- **Opening:** the feast, as chosen. Start with people gathered and the preacher's words, then Nestorius in his seat.
+- **Movement:** seven movements, not nine. Spoken dates: 431, "two years later", and perhaps one for the exile.
+- **Turn:** let the listener recognise the statement; do not announce the irony.
+- **Ending:** his words to the desert, "my mother". The echo of the opening is strong, so leave it unexplained. Put the book's survival before the quotation, so that his voice is last.
+- **Length:** 950 to 1,100 words is right if 8 is dissolved.
+- **Title:** keep *Ephesus, 431*. The alternative, *The Word They Loved and Feared*, explains too much.
+
+**PROTECT IN DRAFTING**
+- Equal space and equal quality of quotation for both fears.
+- Elizabeth; the torches and the women with censers; the burials; the statement's return; the desert.
+- Attribution wherever only one side reports.
+- Gold placed in the peace talks, never as the reason Cyril won.
+- The limit to four principal names.
+- The papyrus prayer kept out as proof. The commission says "what people prayed", but the firm evidence is preaching, festival and common use, so the draft should not claim more.
+
+The plan is ready to draft once movement 8 is dissolved, Nestorius's concession is added and the two accuracy points are fixed.

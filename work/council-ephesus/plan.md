@@ -10,16 +10,15 @@ It guides the choices. It is not said in the piece.
 2. *The night of the torches.* Vivid, but the listener cannot yet know what the crowd is cheering, and it begins on Cyril's side.
 3. *Nestorius in the desert, looking back.* Moving, but it makes the whole piece his defence.
 
-**Movement**
-1. The word, and why it was loved.
-2. What Nestorius feared. His remedy. (That he was harsh to others.)
-3. What Cyril feared. Elizabeth and her son. The life in the bread of communion. The curse a visiting bishop spoke in Nestorius's church, and Nestorius's silence.
-4. The emperor calls a council. Ephesus, June. Waiting. The officer's protest. Cyril opens. One day; torches.
-5. John arrives. Forty-three bishops depose Cyril. Two councils, one city.
-6. The summer: heat, burials. The emperor removes the leaders of both sides; Nestorius, Cyril and the bishop of Ephesus under guard. The emperor's "What am I to do?"
-7. **The turn:** 433. The peace is made on a statement written by the smaller council in 431, with *Theotokos* in it. The price is Nestorius. (Not every Syrian had agreed to the statement, or accepted the price.)
-8. What it left: gold; bishops who refused; Mary's name in worship; the Church of the East, called by another man's name.
-9. **Ending:** Nestorius's last page, his own words to the desert. The book was kept by the Christians called after him.
+**Movement** (as revised after the plan review)
+1. The feast, the word, and Nestorius listening.
+2. What Nestorius feared. His remedy, Mother of Christ.
+3. What Cyril feared: Elizabeth and her son; communion; the curse in Nestorius's church.
+4. Ephesus. The wait, the protest, the single day, the torches.
+5. John arrives. Two councils, each deposing the other's leader.
+6. The summer. Burials; all three deposed and guarded. Nestorius's offer. The Syrian statement, with the word in it.
+7. **The turn:** two years later Cyril welcomes that statement. The gifts; the price; those who refused.
+8. **Ending:** exile, the book, the Church of the East that kept it, and his words to the desert.
 
 **Names spoken:** Nestorius, Cyril, John of Antioch, the emperor Theodosius. Mary and Elizabeth. Everyone else by office ("the emperor's officer", "a preacher", "a historian of the city").
 
@@ -29,11 +28,11 @@ It guides the choices. It is not said in the piece.
 
 **Uncertain, handled in the Brief or by attribution:** how the quarrel began; "two or three months old"; motives for not waiting; the papyrus prayer (not used as proof); the effect on devotion to Mary.
 
-**Length.** Target 6½ to 7½ minutes, about 950 to 1,100 words. Two fears must each be understood before the summer means anything.
+**Length.** Target 6½ to 7½ minutes, about 950 to 1,100 words. Two fears must each be understood before the summer means anything. The first draft runs longer; see the count at the head of the final message and in `review.md`.
 
 **For Mark to decide**
 1. The opening: the feast in Constantinople, as here, or the torches at Ephesus.
 2. Whether to keep Nestorius's harshness to others in the narrative. Recommended: yes, one sentence. Without it he looks only like a victim.
 3. Whether to keep the gifts of gold in the narrative. Recommended: yes, briefly, placed in the peace talks where they belong and not as the reason he won.
-4. The title: *Ephesus, 431* is the working title. An alternative is *The Word They Loved and Feared*.
+4. The title: *Ephesus, 431* is kept. The plan reviewer thought *The Word They Loved and Feared* explained too much.
 5. A check against Price and Graumann (2020), which we do not hold, before recording. It would need a library or a purchase.
