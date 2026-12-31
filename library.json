@@ -351,21 +351,6 @@
   ]
  },
  {
-  "id": "aqueduct-caesarea-c624",
-  "file": "pictures/aqueduct-caesarea-c624.jpg",
-  "width": 1024,
-  "height": 672,
-  "caption": "Aqueduct at Caesarea",
-  "credit": "Photo: Sonse · CC BY 4.0",
-  "source": "https://www.flickr.com/photos/sonsespics/54843776126/",
-  "used_in": [
-   {
-    "film": "the-wells",
-    "as": "aqueduct-gold.jpg"
-   }
-  ]
- },
- {
   "id": "aqueduct-caesarea-dusk-a3c6",
   "file": "pictures/aqueduct-caesarea-dusk-a3c6.jpg",
   "width": 1024,
@@ -377,6 +362,26 @@
    {
     "film": "the-wells",
     "as": "aqueduct-dusk.jpg"
+   }
+  ]
+ },
+ {
+  "id": "aqueduct-caesarea-israel-c624",
+  "file": "pictures/aqueduct-caesarea-israel-c624.jpg",
+  "width": 1024,
+  "height": 672,
+  "caption": "The aqueduct at Caesarea, Israel",
+  "credit": "Photo: Sonse · CC BY 4.0",
+  "source": "https://www.flickr.com/photos/sonsespics/54843776126/",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "caesarea.jpg"
+   },
+   {
+    "film": "the-wells",
+    "caption": "Aqueduct at Caesarea",
+    "as": "aqueduct-gold.jpg"
    }
   ]
  },
@@ -1006,6 +1011,21 @@
   ]
  },
  {
+  "id": "bronze-ring-key-roman-3rd4th-century-ceff",
+  "file": "pictures/bronze-ring-key-roman-3rd4th-century-ceff.jpg",
+  "width": 1800,
+  "height": 1936,
+  "caption": "Bronze ring key, Roman, 3rd–4th century. Metropolitan Museum of Art 98.11.2",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/246764",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "key.jpg"
+   }
+  ]
+ },
+ {
   "id": "bronze-roman-soldier-captive-about-200-2846",
   "file": "pictures/bronze-roman-soldier-captive-about-200-2846.jpg",
   "width": 1944,
@@ -1240,6 +1260,38 @@
    {
     "film": "the-stonemasons-prayer",
     "as": "cap-ark.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cast-epitaph-abercius-hieropolis-phrygia-museo-7683",
+  "file": "pictures/cast-epitaph-abercius-hieropolis-phrygia-museo-7683.jpg",
+  "width": 780,
+  "height": 1366,
+  "caption": "Cast of the epitaph of Abercius of Hieropolis, Phrygia. Museo della Civiltà Romana, Rome",
+  "credit": "Photo: Giovanni Dall’Orto",
+  "source": "https://commons.wikimedia.org/wiki/File:XV01_-_Roma,_Museo_civilt%C3%A0_romana_-_Iscrizione_di_Abercio_-_Foto_Giovanni_Dall%27Orto_12-Apr-2008.jpg",
+  "note": "A reconstruction from fragments that are now in the Vatican, and from later copies of the text. The epitaph was made shortly before 216. It speaks in images of “the mixed cup with bread.” Most scholars take it as Christian. It comes from two generations before Gregory’s letter, and from another region.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "abercius.jpg"
+   }
+  ]
+ },
+ {
+  "id": "castle-niksar-ancient-neocaesarea-f-e-36ca",
+  "file": "pictures/castle-niksar-ancient-neocaesarea-f-e-36ca.jpg",
+  "width": 2332,
+  "height": 1682,
+  "caption": "Castle of Niksar, ancient Neocaesarea. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)",
+  "credit": "Photo supplied by Father Girard · public domain",
+  "source": "https://archive.org/details/Travel1900CumontStudiaPontica2",
+  "note": "The standing walls are medieval. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "niksar-castle.jpg"
    }
   ]
  },
@@ -1824,6 +1876,38 @@
   ]
  },
  {
+  "id": "citadel-rock-amasya-ancient-amaseia-g-4045",
+  "file": "pictures/citadel-rock-amasya-ancient-amaseia-g-4045.jpg",
+  "width": 1707,
+  "height": 924,
+  "caption": "The citadel rock of Amasya, ancient Amaseia. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)",
+  "credit": "Expedition of 1861 · public domain",
+  "source": "https://archive.org/details/gri_33125008754364",
+  "note": "Amaseia was a city of Pontus, southwest of Neocaesarea. Cropped above the modern town. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "amasya.jpg"
+   }
+  ]
+ },
+ {
+  "id": "city-gate-patara-lycia-about-100-a861",
+  "file": "pictures/city-gate-patara-lycia-about-100-a861.jpg",
+  "width": 1029,
+  "height": 586,
+  "caption": "City gate of Patara, Lycia, about 100. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXVI",
+  "credit": "Photographed on the expeditions of 1881–82 · public domain",
+  "source": "https://archive.org/details/gri_33125013796509",
+  "note": "Shown for the plants rooted in its stones. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "patara-gate.jpg"
+   }
+  ]
+ },
+ {
   "id": "city-wall-antioch-its-facing-stones-0178",
   "file": "pictures/city-wall-antioch-its-facing-stones-0178.jpg",
   "width": 1731,
@@ -1918,6 +2002,11 @@
    },
    {
     "film": "find-them-a-place",
+    "caption": "Clay inkwell, Roman, 1st–2nd century. Metropolitan Museum of Art 26.60.34",
+    "as": "inkwell.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
     "caption": "Clay inkwell, Roman, 1st–2nd century. Metropolitan Museum of Art 26.60.34",
     "as": "inkwell.jpg"
    }
@@ -2252,6 +2341,10 @@
    {
     "film": "many-grains",
     "as": "diocletian.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "as": "diocletian.jpg"
    }
   ]
  },
@@ -2267,6 +2360,11 @@
   "used_in": [
    {
     "film": "find-them-a-place",
+    "as": "maximinus.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "caption": "Coin of the emperor Maximinus, struck at Antioch, 310–313. Yale University Art Gallery 2001.87.18647",
     "as": "maximinus.jpg"
    }
   ]
@@ -2838,6 +2936,38 @@
   ]
  },
  {
+  "id": "door-stone-set-up-by-aurelius-f77f",
+  "file": "pictures/door-stone-set-up-by-aurelius-f77f.jpg",
+  "width": 528,
+  "height": 1142,
+  "caption": "Door-stone set up by Aurelius Meiros and Appe for a son who died young, and for themselves, from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 424",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its carved panels show a tripod with two vases, a pruning hook, a comb and mirror, and a table with a basket. It is not the stone of Paithos. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "door-stone.jpg"
+   }
+  ]
+ },
+ {
+  "id": "doorway-north-porch-church-12-binbirkilise-7dd6",
+  "file": "pictures/doorway-north-porch-church-12-binbirkilise-7dd6.jpg",
+  "width": 1731,
+  "height": 2228,
+  "caption": "Doorway of the north porch, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "church-porch.jpg"
+   }
+  ]
+ },
+ {
   "id": "doorway-synagogue-capernaum-galilee-about-4th5th-d487",
   "file": "pictures/doorway-synagogue-capernaum-galilee-about-4th5th-d487.jpg",
   "width": 1024,
@@ -2865,6 +2995,22 @@
    {
     "film": "the-stonemasons-prayer",
     "as": "chor-door.jpg"
+   }
+  ]
+ },
+ {
+  "id": "double-door-stone-from-baghlija-phrygia-6960",
+  "file": "pictures/double-door-stone-from-baghlija-phrygia-6960.jpg",
+  "width": 1066,
+  "height": 830,
+  "caption": "Double door-stone from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 422",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its panels show knockers, key-plates, a comb, a spindle and distaff, a mirror, a pruning hook and a mattock. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "door-stones.jpg"
    }
   ]
  },
@@ -2959,6 +3105,22 @@
    {
     "film": "many-grains",
     "as": "haidra-valley.jpg"
+   }
+  ]
+ },
+ {
+  "id": "dunes-patara-lycia-o-benndorf-g-91dc",
+  "file": "pictures/dunes-patara-lycia-o-benndorf-g-91dc.jpg",
+  "width": 1275,
+  "height": 888,
+  "caption": "The dunes at Patara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXII",
+  "credit": "Photographed on the expeditions of 1881–82 · public domain",
+  "source": "https://archive.org/details/gri_33125013796509",
+  "note": "Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "patara.jpg"
    }
   ]
  },
@@ -3154,6 +3316,22 @@
   ]
  },
  {
+  "id": "fallen-gravestone-hillside-isauria-southern-anatolia-5b45",
+  "file": "pictures/fallen-gravestone-hillside-isauria-southern-anatolia-5b45.jpg",
+  "width": 1741,
+  "height": 958,
+  "caption": "Fallen gravestone on a hillside in Isauria, southern Anatolia, photographed by T. Callander. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate IV",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/studiesinhistory00ramsuoft",
+  "note": "Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "isaurian-hill.jpg"
+   }
+  ]
+ },
+ {
   "id": "family-group-floor-mosaic-from-tomb-78be",
   "file": "pictures/family-group-floor-mosaic-from-tomb-78be.jpg",
   "width": 2600,
@@ -3245,6 +3423,22 @@
    {
     "film": "like-a-lyre",
     "as": "phrygia-field.jpg"
+   }
+  ]
+ },
+ {
+  "id": "fields-phrygian-valley-turkey-sunset-ffcc",
+  "file": "pictures/fields-phrygian-valley-turkey-sunset-ffcc.jpg",
+  "width": 1024,
+  "height": 545,
+  "caption": "Fields in the Phrygian Valley, Turkey, at sunset",
+  "credit": "Photo: Gökhan Erdoğan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/loftviews/51229333169/",
+  "note": "Cropped, which leaves out the photographer’s mark.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "sunset.jpg"
    }
   ]
  },
@@ -3419,6 +3613,22 @@
    {
     "film": "the-wells",
     "as": "palace-floor.jpg"
+   }
+  ]
+ },
+ {
+  "id": "font-church-15-binbirkilise-w-m-3596",
+  "file": "pictures/font-church-15-binbirkilise-w-m-3596.jpg",
+  "width": 1974,
+  "height": 1461,
+  "caption": "Font, church 15, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909), fig. 95",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "church-basin.jpg"
    }
   ]
  },
@@ -3660,6 +3870,22 @@
    {
     "film": "taught-by-the-logos",
     "as": "woman-linen.jpg"
+   }
+  ]
+ },
+ {
+  "id": "funerary-relief-man-marble-phrygia-about-cdb2",
+  "file": "pictures/funerary-relief-man-marble-phrygia-about-cdb2.jpg",
+  "width": 1799,
+  "height": 2400,
+  "caption": "Funerary relief of a man, marble, Phrygia, about 200–250. J. Paul Getty Museum 77.AA.32",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://www.getty.edu/art/collection/search?q=77.AA.32",
+  "note": "We do not know his name.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "cloaked-man.jpg"
    }
   ]
  },
@@ -3978,6 +4204,22 @@
   ]
  },
  {
+  "id": "gold-earrings-asia-minor-about-1st-3278",
+  "file": "pictures/gold-earrings-asia-minor-about-1st-3278.jpg",
+  "width": 1504,
+  "height": 772,
+  "caption": "Gold earrings, Asia Minor, about 1st century BC–2nd century AD. Metropolitan Museum of Art 2021.40.73a, b",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/331925",
+  "note": "No link with the raids.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "earrings.jpg"
+   }
+  ]
+ },
+ {
   "id": "gold-glass-with-name-callistus-drawing-d562",
   "file": "pictures/gold-glass-with-name-callistus-drawing-d562.jpg",
   "width": 1020,
@@ -4034,6 +4276,11 @@
    {
     "film": "taught-by-the-logos",
     "caption": "The Good Shepherd, marble, Anatolia, about 280–290. Cleveland Museum of Art 1965.241",
+    "as": "shepherd.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "caption": "The Good Shepherd, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.241",
     "as": "shepherd.jpg"
    },
    {
@@ -4166,6 +4413,118 @@
   ]
  },
  {
+  "id": "gravestone-found-konya-with-family-people-9060",
+  "file": "pictures/gravestone-found-konya-with-family-people-9060.jpg",
+  "width": 1242,
+  "height": 1228,
+  "caption": "Gravestone found at Konya, with a family and people at a table. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate I",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/studiesinhistory00ramsuoft",
+  "note": "Miss Ramsay thought it probably Christian, because of its two carved fish and the name Stephanos. Others disagreed. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "konya-family.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-gennadios-set-up-by-his-ea2a",
+  "file": "pictures/gravestone-gennadios-set-up-by-his-ea2a.jpg",
+  "width": 1530,
+  "height": 891,
+  "caption": "Gravestone of Gennadios, set up by his father and mother, from Suwerek. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 157",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "The verses call him a shepherd of the flock, and say that he died most pitifully at the hands of unholy enemies. Calder took him for a priest killed in the persecution that began in 303. He is not one of the people burned in the town or the church. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "gennadios.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-man-woman-from-cheshmeli-zebir-7e2c",
+  "file": "pictures/gravestone-man-woman-from-cheshmeli-zebir-7e2c.jpg",
+  "width": 650,
+  "height": 1010,
+  "caption": "Gravestone of a man and a woman, from Cheshmeli Zebir. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 350",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its inscription is lost. We do not know their religion. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "two-people.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-set-up-by-aelius-eugenius-97f4",
+  "file": "pictures/gravestone-set-up-by-aelius-eugenius-97f4.jpg",
+  "width": 1035,
+  "height": 786,
+  "caption": "Gravestone set up by Aelius Eugenius for his wife, Flavia Sosanna, and Sophronia, from Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 163",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its last line says that anyone who puts another body in “will give account to God.” The name Flavia points to the fourth century, so it is later than the stones in the story. This Eugenius is not the bishop. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "account-to-god.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-set-up-by-boethis-strymon-3e88",
+  "file": "pictures/gravestone-set-up-by-boethis-strymon-3e88.jpg",
+  "width": 510,
+  "height": 1182,
+  "caption": "Gravestone set up by Boethis and Strymon for their sister Theodote, “a virgin most modest,” from Atlandy. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 303",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Calder judged it probably Christian. She has no known link with Methodius or his banquet, whose speakers are characters he wrote. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "theodote.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-set-up-by-julius-stoikos-0d22",
+  "file": "pictures/gravestone-set-up-by-julius-stoikos-0d22.jpg",
+  "width": 645,
+  "height": 660,
+  "caption": "Gravestone set up by Julius Stoikos, Julius Karpos, Nana and another for their father, from Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 156",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Calder judged it Christian and probably of the 3rd century, and thought the family might be relatives of Eugenius. The lower part, with a cross-shaped sign, is not shown. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "crescens.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-set-up-by-quintus-erenninus-5903",
+  "file": "pictures/gravestone-set-up-by-quintus-erenninus-5903.jpg",
+  "width": 809,
+  "height": 981,
+  "caption": "Gravestone set up by Quintus Erenninus for his brother Gaius, from Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 46",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "It has no link with Gregory, and gives no sign of the brothers’ religion. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "brother.jpg"
+   }
+  ]
+ },
+ {
   "id": "gravestone-slave-antoninus-who-lived-twelve-0a4e",
   "file": "pictures/gravestone-slave-antoninus-who-lived-twelve-0a4e.jpg",
   "width": 2600,
@@ -4188,6 +4547,38 @@
     "film": "many-grains",
     "caption": "Gravestone of Antoninus, a slave aged twelve, set up by his owner Satria Epicharis, early 3rd century. Metropolitan Museum of Art X.248.3",
     "as": "slave-epitaph.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-tatianos-tation-made-phrygia-150175-96d2",
+  "file": "pictures/gravestone-tatianos-tation-made-phrygia-150175-96d2.jpg",
+  "width": 1500,
+  "height": 2000,
+  "caption": "Gravestone of Tatianos and Tation, made in Phrygia, 150–175. J. Paul Getty Museum",
+  "credit": "Photo: Mary Harrsch · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/mharrsch/472480394/",
+  "note": "We do not know their religion. The stone is about a century older than Aurelia Julia’s, and older still than Eugenius’s. It opens the film because we found no free photograph of her stone, and returns where the film speaks of a soldier.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "soldier.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gravestone-with-yoke-oxen-plow-set-878f",
+  "file": "pictures/gravestone-with-yoke-oxen-plow-set-878f.jpg",
+  "width": 640,
+  "height": 1290,
+  "caption": "Gravestone with a yoke of oxen and a plow, set up by Meiros for his mother, from Shahr Ören, near Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 149",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "oxen.jpg"
    }
   ]
  },
@@ -4256,6 +4647,22 @@
    {
     "film": "what-life-do-you-lead",
     "as": "prophets.jpg"
+   }
+  ]
+ },
+ {
+  "id": "gregory-neocaesarea-menologion-basil-ii-constantinople-8dcd",
+  "file": "pictures/gregory-neocaesarea-menologion-basil-ii-constantinople-8dcd.jpg",
+  "width": 1600,
+  "height": 1076,
+  "caption": "Gregory of Neocaesarea, Menologion of Basil II, Constantinople, about 1000. Vatican Library, Vat. gr. 1613",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_046.jpg",
+  "note": "Painted more than seven hundred years after his death. It is not a likeness.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "gregory.jpg"
    }
   ]
  },
@@ -4380,6 +4787,10 @@
   "used_in": [
    {
     "film": "like-a-lyre",
+    "as": "phrygia-hills.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
     "as": "phrygia-hills.jpg"
    },
    {
@@ -4862,6 +5273,11 @@
     "film": "taught-by-the-logos",
     "caption": "Jonah cast up by the sea monster, marble, Anatolia, about 280–290. Cleveland Museum of Art 1965.238",
     "as": "jonah.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "caption": "Jonah cast up, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.238",
+    "as": "jonah-up.jpg"
    }
   ]
  },
@@ -4882,12 +5298,12 @@
   ]
  },
  {
-  "id": "jonah-praying-marble-asia-minor-about-991b",
-  "file": "pictures/jonah-praying-marble-asia-minor-about-991b.jpg",
+  "id": "jonah-praying-marble-probably-anatolia-about-7862",
+  "file": "pictures/jonah-praying-marble-probably-anatolia-about-7862.jpg",
   "width": 1806,
   "height": 2400,
-  "caption": "Jonah praying, marble, Asia Minor, about 280–290. Cleveland Museum of Art 1965.240",
-  "credit": "CC0",
+  "caption": "Jonah praying, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.240",
+  "credit": "Cleveland Museum of Art · CC0",
   "source": "https://clevelandart.org/art/1965.240",
   "note": "Found in Asia Minor, at a place not recorded. Phrygia is possible but not shown. Nothing links it to the New Prophecy.",
   "used_in": [
@@ -4898,6 +5314,11 @@
    },
    {
     "film": "like-a-lyre",
+    "caption": "Jonah praying, marble, Asia Minor, about 280–290. Cleveland Museum of Art 1965.240",
+    "as": "jonah-praying.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
     "as": "jonah-praying.jpg"
    }
   ]
@@ -4915,6 +5336,21 @@
    {
     "film": "let-them-knock",
     "as": "jonah-monster.jpg"
+   }
+  ]
+ },
+ {
+  "id": "jonah-under-gourd-vine-marble-probably-f361",
+  "file": "pictures/jonah-under-gourd-vine-marble-probably-f361.jpg",
+  "width": 2400,
+  "height": 1816,
+  "caption": "Jonah under the gourd vine, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.239",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.239",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "jonah-asleep.jpg"
    }
   ]
  },
@@ -6188,6 +6624,10 @@
    {
     "film": "let-them-knock",
     "as": "erciyes.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "as": "erciyes.jpg"
    }
   ]
  },
@@ -6365,6 +6805,38 @@
   ]
  },
  {
+  "id": "nave-apse-church-5-binbirkilise-w-ae3b",
+  "file": "pictures/nave-apse-church-5-binbirkilise-w-ae3b.jpg",
+  "width": 1974,
+  "height": 1465,
+  "caption": "Nave and apse, church 5, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Nothing of Eugenius’s church is known to stand. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "church-arches.jpg"
+   }
+  ]
+ },
+ {
+  "id": "nave-church-binbirkilise-w-m-ramsay-63ae",
+  "file": "pictures/nave-church-binbirkilise-w-m-ramsay-63ae.jpg",
+  "width": 2205,
+  "height": 1533,
+  "caption": "Nave of a church at Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909), fig. 120",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "church-nave.jpg"
+   }
+  ]
+ },
+ {
   "id": "niches-inside-baptistery-djemila-ancient-cuicul-13eb",
   "file": "pictures/niches-inside-baptistery-djemila-ancient-cuicul-13eb.jpg",
   "width": 1024,
@@ -6407,6 +6879,22 @@
    {
     "film": "let-them-knock",
     "as": "noah.jpg"
+   }
+  ]
+ },
+ {
+  "id": "north-window-church-12-binbirkilise-w-8464",
+  "file": "pictures/north-window-church-12-binbirkilise-w-8464.jpg",
+  "width": 1936,
+  "height": 1321,
+  "caption": "North window, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "church-window.jpg"
    }
   ]
  },
@@ -7111,6 +7599,22 @@
   ]
  },
  {
+  "id": "papyrus-leaf-methodiuss-banquet-5th6th-century-38ad",
+  "file": "pictures/papyrus-leaf-methodiuss-banquet-5th6th-century-38ad.jpg",
+  "width": 1920,
+  "height": 1080,
+  "caption": "Papyrus leaf of Methodius’s Banquet, 5th–6th century. Montserrat Abbey, P.Monts. Roca 4.57",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Methodius_of_Olympus_-_P.Monts._Roca_4.57_-_Oratio_8_(16.72-73),_3_(14.35-40,_8.60-61,_9.18-19).png",
+  "note": "It holds short extracts from the third and eighth speeches. The eighth is Thekla’s. The words quoted in the film are not on it. The film shows the whole strip and an enlargement of its upper part.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "papyrus.jpg"
+   }
+  ]
+ },
+ {
   "id": "papyrus-letter-greek-early-3rd-century-922e",
   "file": "pictures/papyrus-letter-greek-early-3rd-century-922e.jpg",
   "width": 1939,
@@ -7137,6 +7641,11 @@
    {
     "film": "taught-by-the-logos",
     "caption": "Letter in Greek on papyrus, Egypt, early 3rd century. Metropolitan Museum of Art 25.8",
+    "as": "letter.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "caption": "Papyrus letter in Greek, Egypt, early 3rd century. Metropolitan Museum of Art 25.8",
     "as": "letter.jpg"
    },
    {
@@ -7497,54 +8006,6 @@
   ]
  },
  {
-  "id": "portrait-bust-aristocratic-man-marble-probably-af82",
-  "file": "pictures/portrait-bust-aristocratic-man-marble-probably-af82.jpg",
-  "width": 1399,
-  "height": 2400,
-  "caption": "Portrait bust of an aristocratic man, marble, probably Anatolia, 280–290. Cleveland Museum of Art 1965.247",
-  "credit": "CC0",
-  "source": "https://clevelandart.org/art/1965.247",
-  "note": "Found with the Jonah marbles, probably in Anatolia. Not a portrait of anyone in the story, and not known to be a Christian.",
-  "used_in": [
-   {
-    "film": "find-them-a-place",
-    "as": "noble-man-2.jpg"
-   }
-  ]
- },
- {
-  "id": "portrait-bust-aristocratic-woman-marble-probably-0e6d",
-  "file": "pictures/portrait-bust-aristocratic-woman-marble-probably-0e6d.jpg",
-  "width": 1454,
-  "height": 2400,
-  "caption": "Portrait bust of an aristocratic woman, marble, probably Anatolia, 280–290. Cleveland Museum of Art 1965.246",
-  "credit": "CC0",
-  "source": "https://clevelandart.org/art/1965.246",
-  "note": "Found with the Jonah marbles, probably in Anatolia. Not a portrait of anyone in the story, and not known to be a Christian.",
-  "used_in": [
-   {
-    "film": "find-them-a-place",
-    "as": "noble-woman-2.jpg"
-   }
-  ]
- },
- {
-  "id": "portrait-bust-aristocratic-woman-marble-probably-4c28",
-  "file": "pictures/portrait-bust-aristocratic-woman-marble-probably-4c28.jpg",
-  "width": 1330,
-  "height": 2400,
-  "caption": "Portrait bust of an aristocratic woman, marble, probably Anatolia, 280–290. Cleveland Museum of Art 1965.243",
-  "credit": "CC0",
-  "source": "https://clevelandart.org/art/1965.243",
-  "note": "Found with the Jonah marbles, probably in Anatolia. Not a portrait of anyone in the story, and not known to be a Christian.",
-  "used_in": [
-   {
-    "film": "find-them-a-place",
-    "as": "noble-woman.jpg"
-   }
-  ]
- },
- {
   "id": "portrait-bust-emperor-decius-capitoline-museums-46c4",
   "file": "pictures/portrait-bust-emperor-decius-capitoline-museums-46c4.jpg",
   "width": 768,
@@ -7555,6 +8016,10 @@
   "used_in": [
    {
     "film": "let-them-knock",
+    "as": "decius.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
     "as": "decius.jpg"
    }
   ]
@@ -7572,6 +8037,101 @@
    {
     "film": "out-to-the-bread",
     "as": "bronze-man.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portrait-bust-man-marble-probably-anatolia-9a85",
+  "file": "pictures/portrait-bust-man-marble-probably-anatolia-9a85.jpg",
+  "width": 1493,
+  "height": 2400,
+  "caption": "Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.245",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.245",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "man-2.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portrait-bust-man-marble-probably-anatolia-d16d",
+  "file": "pictures/portrait-bust-man-marble-probably-anatolia-d16d.jpg",
+  "width": 1399,
+  "height": 2400,
+  "caption": "Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.247",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.247",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.",
+  "used_in": [
+   {
+    "film": "find-them-a-place",
+    "caption": "Portrait bust of an aristocratic man, marble, probably Anatolia, 280–290. Cleveland Museum of Art 1965.247",
+    "as": "noble-man-2.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "as": "man-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portrait-bust-woman-marble-probably-anatolia-636f",
+  "file": "pictures/portrait-bust-woman-marble-probably-anatolia-636f.jpg",
+  "width": 1372,
+  "height": 2400,
+  "caption": "Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.244",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.244",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "woman-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portrait-bust-woman-marble-probably-anatolia-e65a",
+  "file": "pictures/portrait-bust-woman-marble-probably-anatolia-e65a.jpg",
+  "width": 1454,
+  "height": 2400,
+  "caption": "Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.246",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.246",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.",
+  "used_in": [
+   {
+    "film": "find-them-a-place",
+    "caption": "Portrait bust of an aristocratic woman, marble, probably Anatolia, 280–290. Cleveland Museum of Art 1965.246",
+    "as": "noble-woman-2.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "as": "woman-1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "portrait-bust-woman-marble-probably-anatolia-facd",
+  "file": "pictures/portrait-bust-woman-marble-probably-anatolia-facd.jpg",
+  "width": 1331,
+  "height": 2400,
+  "caption": "Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.243",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.243",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.",
+  "used_in": [
+   {
+    "film": "find-them-a-place",
+    "caption": "Portrait bust of an aristocratic woman, marble, probably Anatolia, 280–290. Cleveland Museum of Art 1965.243",
+    "as": "noble-woman.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "as": "woman-2.jpg"
    }
   ]
  },
@@ -8119,17 +8679,21 @@
   ]
  },
  {
-  "id": "river-ulubey-canyon-ulubey-karahall-districts-1918",
-  "file": "pictures/river-ulubey-canyon-ulubey-karahall-districts-1918.jpg",
+  "id": "river-ulubey-canyon-ulubey-karahall-districts-8b27",
+  "file": "pictures/river-ulubey-canyon-ulubey-karahall-districts-8b27.jpg",
   "width": 2000,
   "height": 1335,
   "caption": "River in Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey",
   "credit": "Photo: Emrahuygun · CC BY-SA 4.0",
   "source": "https://commons.wikimedia.org/wiki/File:River_in_Ulubey_Canyon.jpg",
-  "note": "Pepouza is identified near Karayakuplu, in Karahallı district. This is the same canyon country, not the site itself.",
+  "note": "Pepouza, the center of the new prophets, is identified near Karayakuplu, in the Karahallı district. This is the same canyon country, not the site itself.",
   "used_in": [
    {
     "film": "like-a-lyre",
+    "as": "canyon-river.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
     "as": "canyon-river.jpg"
    }
   ]
@@ -8182,6 +8746,22 @@
   ]
  },
  {
+  "id": "rock-cut-tombs-kings-pontus-amasya-3d88",
+  "file": "pictures/rock-cut-tombs-kings-pontus-amasya-3d88.jpg",
+  "width": 1716,
+  "height": 845,
+  "caption": "Rock-cut tombs of the kings of Pontus, Amasya. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)",
+  "credit": "Expedition of 1861 · public domain",
+  "source": "https://archive.org/details/gri_33125008754364",
+  "note": "The tombs are some centuries older than this story. Cropped above the modern town. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "amasya-rock.jpg"
+   }
+  ]
+ },
+ {
   "id": "rock-phrygian-valley-turkey-8c02",
   "file": "pictures/rock-phrygian-valley-turkey-8c02.jpg",
   "width": 820,
@@ -8194,6 +8774,22 @@
    {
     "film": "like-a-lyre",
     "as": "phrygia-rock.jpg"
+   }
+  ]
+ },
+ {
+  "id": "rock-pines-probably-phrygian-valley-turkey-c211",
+  "file": "pictures/rock-pines-probably-phrygian-valley-turkey-c211.jpg",
+  "width": 820,
+  "height": 730,
+  "caption": "Rock and pines, probably in the Phrygian Valley, Turkey",
+  "credit": "Photo: Gökhan Erdoğan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/loftviews/51260768589/",
+  "note": "The photographer gives no place name. Cropped, which leaves out the photographer’s mark.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "rock.jpg"
    }
   ]
  },
@@ -8614,6 +9210,22 @@
    {
     "film": "the-potters-songs",
     "as": "serjilla-rooms.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruined-keep-castle-niksar-f-e-f2c5",
+  "file": "pictures/ruined-keep-castle-niksar-f-e-f2c5.jpg",
+  "width": 2333,
+  "height": 1698,
+  "caption": "Ruined keep of the castle at Niksar. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)",
+  "credit": "Photo supplied by Father Girard · public domain",
+  "source": "https://archive.org/details/Travel1900CumontStudiaPontica2",
+  "note": "The standing walls are medieval. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "niksar-keep.jpg"
    }
   ]
  },
@@ -9118,6 +9730,22 @@
    {
     "film": "the-stonemasons-prayer",
     "as": "david.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sarcophagi-pinara-lycia-o-benndorf-g-659f",
+  "file": "pictures/sarcophagi-pinara-lycia-o-benndorf-g-659f.jpg",
+  "width": 1353,
+  "height": 520,
+  "caption": "Sarcophagi at Pinara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884)",
+  "credit": "Photographed on the expeditions of 1881–82 · public domain",
+  "source": "https://archive.org/details/gri_33125013796509",
+  "note": "Cropped to leave out a man of the time. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "lycian-tombs.jpg"
    }
   ]
  },
@@ -9718,6 +10346,21 @@
   ]
  },
  {
+  "id": "southern-harbor-phaselis-lycia-turkey-c148",
+  "file": "pictures/southern-harbor-phaselis-lycia-turkey-c148.jpg",
+  "width": 2000,
+  "height": 1500,
+  "caption": "The southern harbor, Phaselis, Lycia, Turkey",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/9646402896/",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "phaselis.jpg"
+   }
+  ]
+ },
+ {
   "id": "sowing-mosaic-calendar-from-saint-romain-2395",
   "file": "pictures/sowing-mosaic-calendar-from-saint-romain-2395.jpg",
   "width": 750,
@@ -9745,6 +10388,22 @@
    {
     "film": "psalms-at-the-ninth-hour",
     "as": "spindle-whorl.jpg"
+   }
+  ]
+ },
+ {
+  "id": "springs-maeander-phrygia-w-m-ramsay-5144",
+  "file": "pictures/springs-maeander-phrygia-w-m-ramsay-5144.jpg",
+  "width": 2080,
+  "height": 1619,
+  "caption": "Springs of the Maeander, Phrygia. In W. M. Ramsay, Luke the Physician (1908), plate II",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/lukethephysician00ramsuoft",
+  "note": "Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "maeander.jpg"
    }
   ]
  },
@@ -9806,6 +10465,54 @@
    {
     "film": "the-stonemasons-prayer",
     "as": "cap-bench.jpg"
+   }
+  ]
+ },
+ {
+  "id": "stone-coffin-marcus-julius-eugenius-bishop-2856",
+  "file": "pictures/stone-coffin-marcus-julius-eugenius-bishop-2856.jpg",
+  "width": 1062,
+  "height": 816,
+  "caption": "Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340, the inscribed panel. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "The last line reads, in part, τοῦ γένους μου, “of my family.” Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "eugenius.jpg"
+   }
+  ]
+ },
+ {
+  "id": "stone-coffin-marcus-julius-eugenius-bishop-b598",
+  "file": "pictures/stone-coffin-marcus-julius-eugenius-bishop-b598.jpg",
+  "width": 810,
+  "height": 1112,
+  "caption": "Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340, left side of the panel. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "eugenius-left.jpg"
+   }
+  ]
+ },
+ {
+  "id": "stone-coffin-marcus-julius-eugenius-bishop-c672",
+  "file": "pictures/stone-coffin-marcus-julius-eugenius-bishop-c672.jpg",
+  "width": 1418,
+  "height": 880,
+  "caption": "Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "eugenius-wide.jpg"
    }
   ]
  },
@@ -10004,6 +10711,22 @@
    {
     "film": "what-life-do-you-lead",
     "as": "street.jpg"
+   }
+  ]
+ },
+ {
+  "id": "summer-pastures-near-niksar-f-e-15a9",
+  "file": "pictures/summer-pastures-near-niksar-f-e-15a9.jpg",
+  "width": 2400,
+  "height": 598,
+  "caption": "Summer pastures near Niksar. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)",
+  "credit": "Photo supplied by Father Girard · public domain",
+  "source": "https://archive.org/details/Travel1900CumontStudiaPontica2",
+  "note": "Cropped above the houses. Printed book photograph, toned to match the others.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "niksar-hills.jpg"
    }
   ]
  },
@@ -10251,10 +10974,45 @@
   "caption": "Temple of Zeus, Aizanoi, Phrygia, begun about 92",
   "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
   "source": "https://www.flickr.com/photos/carolemage/37853409502/",
+  "note": "Methodius does not name a temple. His picture is a comparison, not a report of a real building.",
   "used_in": [
    {
     "film": "like-a-lyre",
     "as": "aizanoi-temple.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
+    "as": "temple.jpg"
+   }
+  ]
+ },
+ {
+  "id": "terracotta-jug-tarsus-1st-half-1st-abd5",
+  "file": "pictures/terracotta-jug-tarsus-1st-half-1st-abd5.jpg",
+  "width": 2400,
+  "height": 2400,
+  "caption": "Terracotta jug, Tarsus, 1st half of 1st century. Metropolitan Museum of Art 45.11.6",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/254528",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "jug.jpg"
+   }
+  ]
+ },
+ {
+  "id": "terracotta-stemmed-bowl-tarsus-1st-half-543c",
+  "file": "pictures/terracotta-stemmed-bowl-tarsus-1st-half-543c.jpg",
+  "width": 2048,
+  "height": 2048,
+  "caption": "Terracotta stemmed bowl, Tarsus, 1st half of 1st century. Metropolitan Museum of Art 17.120.250",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/249175",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "bowl.jpg"
    }
   ]
  },
@@ -10568,6 +11326,22 @@
   ]
  },
  {
+  "id": "tree-phrygian-valley-turkey-sunset-bc7c",
+  "file": "pictures/tree-phrygian-valley-turkey-sunset-bc7c.jpg",
+  "width": 1024,
+  "height": 520,
+  "caption": "A tree in the Phrygian Valley, Turkey, at sunset",
+  "credit": "Photo: Gökhan Erdoğan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/loftviews/51234356024/",
+  "note": "Cropped, which leaves out the photographer’s mark.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "tree.jpg"
+   }
+  ]
+ },
+ {
   "id": "triumph-shapur-i-naqsh-e-rostam-7687",
   "file": "pictures/triumph-shapur-i-naqsh-e-rostam-7687.jpg",
   "width": 1024,
@@ -10645,8 +11419,8 @@
   ]
  },
  {
-  "id": "ulubey-canyon-ulubey-karahall-districts-uak-8eff",
-  "file": "pictures/ulubey-canyon-ulubey-karahall-districts-uak-8eff.jpg",
+  "id": "ulubey-canyon-ulubey-karahall-districts-uak-fda8",
+  "file": "pictures/ulubey-canyon-ulubey-karahall-districts-uak-fda8.jpg",
   "width": 2000,
   "height": 1333,
   "caption": "Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey",
@@ -10656,6 +11430,10 @@
   "used_in": [
    {
     "film": "like-a-lyre",
+    "as": "canyon.jpg"
+   },
+   {
+    "film": "the-church-and-my-family",
     "as": "canyon.jpg"
    }
   ]
@@ -10764,6 +11542,22 @@
    {
     "film": "psalms-at-the-ninth-hour",
     "as": "village-fields.jpg"
+   }
+  ]
+ },
+ {
+  "id": "votive-stele-from-phrygia-2nd3rd-century-0f84",
+  "file": "pictures/votive-stele-from-phrygia-2nd3rd-century-0f84.jpg",
+  "width": 1500,
+  "height": 2000,
+  "caption": "Votive stele from Phrygia, 2nd–3rd century. Kütahya Archaeological Museum",
+  "credit": "Photo: Dosseman · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kutahya_archaeological_museum_1002.jpg",
+  "note": "Set up in fulfillment of a vow to Zeus, by the name used of a local god. It also shows oxen at the plow, and cows with calves. The film uses it twice for the old gods and once for its oxen.",
+  "used_in": [
+   {
+    "film": "the-church-and-my-family",
+    "as": "votive.jpg"
    }
   ]
  },
