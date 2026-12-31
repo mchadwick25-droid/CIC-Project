@@ -1,0 +1,42 @@
+{
+ "perpetua": {
+  "file": "perpetua.mp3",
+  "bytes": 8425265,
+  "chars": 7499,
+  "text_sha256": "c3762c834e4a89bb1ca06900bb22b681eaf080c7d8187ac8e8d14f8ed661bb8b",
+  "voice": "Alice",
+  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true,
+   "speed": 0.95
+  },
+  "requestId": "wl38cCV3DxJ57hak3kcJ",
+  "attempts": 1,
+  "credits": 3305,
+  "targetLufs": -23.5,
+  "seconds": 526.6,
+  "narrative": "work/perpetua/narrative.md",
+  "narrativeBranch": "claude/narrative-perpetua-story",
+  "textCommit": "17260aedbbf20f64adb190b2cbe08acbd69ecf52",
+  "respellings": {
+   "Saturus": "Satterus",
+   "Dinocrates": "Dynockrateez"
+  },
+  "fileSha256": "59f97d7c0be1023df3cf465aaa4908122703ed3cdb8bd1f22a0257f3965d50b0",
+  "pausesAdded": [
+   [
+    "whoever wishes write it",
+    0.6
+   ],
+   [
+    "still believe what they believed",
+    0.4
+   ]
+  ]
+ }
+}
