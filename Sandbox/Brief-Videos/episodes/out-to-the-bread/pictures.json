@@ -173,6 +173,12 @@
   "source": "https://www.flickr.com/photos/kstefancic/5649991870/",
   "note": "Sirmium stood on the Sava. This is not the town itself."
  },
+ "silver-gospels.jpg": {
+  "caption": "The Silver Bible: the Gospels in Gothic, copied in the early 6th century. Uppsala University Library, Sweden",
+  "credit": "Photo: Greger Ravik · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/gregerravik/52604638294/",
+  "note": "The Gothic translation goes back to Wulfila, a bishop of the 4th century who worked on the lower Danube. This copy was made in Italy later."
+ },
  "pecs-2.jpg": {
   "caption": "Wall of an early Christian burial building, Pécs, Hungary, the ancient Sopianae",
   "credit": "Photo: Dr Korom · CC BY-SA 2.0",
@@ -224,32 +230,35 @@
   "credit": "Metropolitan Museum of Art · Public domain",
   "source": "https://www.metmuseum.org/art/collection/search/466047"
  },
- "inkwell.jpg": {
-  "caption": "Clay inkwell, Roman, 1st–2nd century. Metropolitan Museum of Art 26.60.34",
+ "inkwell-green.jpg": {
+  "caption": "Glazed clay inkwell with leaves, Roman, early 1st century. Metropolitan Museum of Art 15.139",
   "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/252501"
+  "source": "https://www.metmuseum.org/art/collection/search/249048",
+  "note": "Much older than the story."
+ },
+ "inkwell-blue.jpg": {
+  "caption": "Blue glass inkwell, Roman, 1st century. Metropolitan Museum of Art 91.1.1334",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/245722",
+  "note": "Much older than the story."
+ },
+ "bronze-man.jpg": {
+  "caption": "Portrait bust of a man, bronze, Roman, 200–250. Metropolitan Museum of Art 13.225.1",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/248751",
+  "note": "A real person whose name is lost, not anyone in the story."
  },
  "lamp.jpg": {
-  "caption": "Clay oil lamp, Roman, 3rd–early 4th century. Metropolitan Museum of Art 74.51.2217",
+  "caption": "Clay oil lamp, Roman, 5th century. Metropolitan Museum of Art 74.51.2039",
   "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/241770"
+  "source": "https://www.metmuseum.org/art/collection/search/241592",
+  "note": "A little later than the story."
  },
  "pitcher.jpg": {
   "caption": "Glass pitcher, eastern Mediterranean, 300s. Cleveland Museum of Art 1915.551",
   "credit": "Cleveland Museum of Art · CC0",
   "source": "https://clevelandart.org/art/1915.551",
   "note": "Not from the Danube."
- },
- "nobleman.jpg": {
-  "caption": "Bust of a nobleman, marble, Asia Minor, about 280–290. Cleveland Museum of Art 1965.242",
-  "credit": "Cleveland Museum of Art · CC0",
-  "source": "https://clevelandart.org/art/1965.242",
-  "note": "Not from the Danube. A real person whose name is lost."
- },
- "john-leaf.jpg": {
-  "caption": "Leaf of the Gospel of John (2:11–22), in Greek, from Egypt, 4th century. Metropolitan Museum of Art 09.182.43",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/479631"
  },
  "page-bread.jpg": {
   "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 5",
@@ -268,6 +277,12 @@
   "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
   "source": "https://archive.org/details/victoriniepiscop49victuoft",
   "note": "The opening of his commentary on Revelation, from the one manuscript that keeps his own text. The scan was darkened and toned so that it reads on screen."
+ },
+ "page-mercy.jpg": {
+  "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 32",
+  "credit": "Internet Archive, from a copy in the University of Toronto · Public domain",
+  "source": "https://archive.org/details/victoriniepiscop49victuoft",
+  "note": "His commentary on Revelation 3: those who study the Scriptures and will not do “misericordiam et amorem”, mercy and love. The scan was darkened and toned so that it reads on screen."
  },
  "page-reign.jpg": {
   "caption": "Johannes Haussleiter’s edition of Victorinus, printed in 1916 (CSEL 49), page 138",
