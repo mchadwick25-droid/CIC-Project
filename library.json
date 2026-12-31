@@ -79,6 +79,22 @@
   ]
  },
  {
+  "id": "altar-to-discipline-lambaesis-algeria-cil-1994",
+  "file": "pictures/altar-to-discipline-lambaesis-algeria-cil-1994.jpg",
+  "width": 1024,
+  "height": 679,
+  "caption": "Altar to Discipline, Lambaesis, Algeria (CIL VIII 18058)",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52471175069/",
+  "note": "The Latin reads Ara Disciplinae. The Roman army honored Discipline as a divine power.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "discipline.jpg"
+   }
+  ]
+ },
+ {
   "id": "amida-above-tigris-published-1910-028b",
   "file": "pictures/amida-above-tigris-published-1910-028b.jpg",
   "width": 2600,
@@ -396,6 +412,21 @@
   ]
  },
  {
+  "id": "bakers-work-relief-tomb-baker-eurysaces-f9b0",
+  "file": "pictures/bakers-work-relief-tomb-baker-eurysaces-f9b0.jpg",
+  "width": 1920,
+  "height": 934,
+  "caption": "Bakers at work, relief on the tomb of the baker Eurysaces, Rome, 1st century BC",
+  "credit": "Photo: Livioandronico2013 · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tomb_of_Eurysaces_the_Baker_-_details.jpg",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "bakers.jpg"
+   }
+  ]
+ },
+ {
   "id": "bakery-pompeii-with-its-oven-flour-b1aa",
   "file": "pictures/bakery-pompeii-with-its-oven-flour-b1aa.jpg",
   "width": 1781,
@@ -411,6 +442,21 @@
   ]
  },
  {
+  "id": "bakery-with-flour-mills-oven-pompeii-28c6",
+  "file": "pictures/bakery-with-flour-mills-oven-pompeii-28c6.jpg",
+  "width": 1920,
+  "height": 1272,
+  "caption": "Bakery with flour mills and oven, Pompeii, AD 79",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Pistrinum_(bakery)_on_Vicolo_Storto_(Reg_VII,_Ins_2,_22)_belonging_to_N._Popidius_Priscus,_Pompeii_(14856682197).jpg",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "mills.jpg"
+   }
+  ]
+ },
+ {
   "id": "baptism-catacomb-callistus-rome-color-copy-1a06",
   "file": "pictures/baptism-catacomb-callistus-rome-color-copy-1a06.jpg",
   "width": 1304,
@@ -422,6 +468,10 @@
   "used_in": [
    {
     "film": "let-them-knock",
+    "as": "baptism-child.jpg"
+   },
+   {
+    "film": "many-grains",
     "as": "baptism-child.jpg"
    }
   ]
@@ -444,6 +494,21 @@
    {
     "film": "let-them-knock",
     "as": "baptism.jpg"
+   }
+  ]
+ },
+ {
+  "id": "baptistery-beside-great-church-hippo-hippo-acbc",
+  "file": "pictures/baptistery-beside-great-church-hippo-hippo-acbc.jpg",
+  "width": 800,
+  "height": 530,
+  "caption": "Baptistery beside the great church at Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/annaba-hippo-regius/hippo-regius-christian-quarter/hippo-regius-baptistery",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-baptistery.jpg"
    }
   ]
  },
@@ -812,6 +877,21 @@
   ]
  },
  {
+  "id": "bronze-sestertius-emperor-trebonianus-gallus-251253-d64e",
+  "file": "pictures/bronze-sestertius-emperor-trebonianus-gallus-251253-d64e.jpg",
+  "width": 1977,
+  "height": 1981,
+  "caption": "Bronze sestertius of the emperor Trebonianus Gallus, 251–253. Metropolitan Museum of Art 05.47",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/247169",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "sestertius.jpg"
+   }
+  ]
+ },
+ {
   "id": "bronze-standing-lamp-with-cross-5th-7b0b",
   "file": "pictures/bronze-standing-lamp-with-cross-5th-7b0b.jpg",
   "width": 1950,
@@ -880,6 +960,21 @@
   ]
  },
  {
+  "id": "byrsa-hill-carthage-9f06",
+  "file": "pictures/byrsa-hill-carthage-9f06.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Byrsa Hill, Carthage",
+  "credit": "Photo: Carole Raddato · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/carolemage/54791101108/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "byrsa.jpg"
+   }
+  ]
+ },
+ {
   "id": "calliope-homer-central-panel-vichten-mosaic-5f1c",
   "file": "pictures/calliope-homer-central-panel-vichten-mosaic-5f1c.jpg",
   "width": 707,
@@ -912,18 +1007,17 @@
   ]
  },
  {
-  "id": "carbonized-loaf-bread-herculaneum-79-national-362f",
-  "file": "pictures/carbonized-loaf-bread-herculaneum-79-national-362f.jpg",
+  "id": "capitol-dougga-ancient-thugga-tunisia-9d29",
+  "file": "pictures/capitol-dougga-ancient-thugga-tunisia-9d29.jpg",
   "width": 1024,
   "height": 768,
-  "caption": "Carbonized loaf of bread, Herculaneum, 79. National Archaeological Museum, Naples",
-  "credit": "Photo: TyB · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/tylerbell/51358291690/",
-  "note": "Italian, and nearly two centuries older. We found no free picture of a loaf from Roman Egypt.",
+  "caption": "Capitol of Dougga (ancient Thugga), Tunisia",
+  "credit": "Photo: David Stanley · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/davidstanleytravel/54310813235/",
   "used_in": [
    {
-    "film": "taught-by-the-logos",
-    "as": "bread.jpg"
+    "film": "many-grains",
+    "as": "dougga-temple.jpg"
    }
   ]
  },
@@ -1237,6 +1331,37 @@
   ]
  },
  {
+  "id": "christian-gravestone-vitula-from-cherchell-national-b40a",
+  "file": "pictures/christian-gravestone-vitula-from-cherchell-national-b40a.jpg",
+  "width": 800,
+  "height": 484,
+  "caption": "Christian gravestone of Vitula, from Cherchell. National Museum of Antiquities, Algiers",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/cherchell-iol-caesarea/chercell-museum-pieces/cherchell-christian-tombstone-of-vitula",
+  "note": "The Latin reads Memoria Vitula fidelis in pace: “In memory, Vitula, one of the faithful, in peace.”",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "vitula.jpg"
+   }
+  ]
+ },
+ {
+  "id": "christian-mosaic-with-sign-christ-timgad-bdf8",
+  "file": "pictures/christian-mosaic-with-sign-christ-timgad-bdf8.jpg",
+  "width": 800,
+  "height": 744,
+  "caption": "Christian mosaic with the sign of Christ, Timgad Museum, Algeria",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/timgad-thamugadi/timgad-museum-pieces/timgad-christian-mosaic",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "chi-rho.jpg"
+   }
+  ]
+ },
+ {
   "id": "christian-prayer-catacomb-peter-marcellinus-rome-5ffe",
   "file": "pictures/christian-prayer-catacomb-peter-marcellinus-rome-5ffe.jpg",
   "width": 590,
@@ -1472,6 +1597,22 @@
    {
     "film": "the-philosophers-cloak",
     "as": "statues.jpg"
+   }
+  ]
+ },
+ {
+  "id": "church-vitalis-sbeitla-ancient-sufetula-tunisia-5462",
+  "file": "pictures/church-vitalis-sbeitla-ancient-sufetula-tunisia-5462.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Church of Vitalis, Sbeitla (ancient Sufetula), Tunisia",
+  "credit": "Photo: Carole Raddato · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/carolemage/54709143252/",
+  "note": "Later than the years of this story: 5th or early 6th century.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "sbeitla-church.jpg"
    }
   ]
  },
@@ -1745,6 +1886,21 @@
   ]
  },
  {
+  "id": "clay-lamp-with-christ-trampling-beasts-6989",
+  "file": "pictures/clay-lamp-with-christ-trampling-beasts-6989.jpg",
+  "width": 2400,
+  "height": 1797,
+  "caption": "Clay lamp with Christ trampling the beasts, probably Tunisia, 5th century. Metropolitan Museum of Art 27.94.30",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/447998",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "lamp.jpg"
+   }
+  ]
+ },
+ {
   "id": "clay-model-nile-boat-egypt-2nd-d564",
   "file": "pictures/clay-model-nile-boat-egypt-2nd-d564.jpg",
   "width": 2600,
@@ -1885,6 +2041,10 @@
    {
     "film": "find-them-a-place",
     "as": "diocletian.jpg"
+   },
+   {
+    "film": "many-grains",
+    "as": "diocletian.jpg"
    }
   ]
  },
@@ -2006,7 +2166,7 @@
   "width": 1024,
   "height": 768,
   "caption": "Colonnade of the main street, Apamea, Syria, 2nd century",
-  "credit": "Photo: Institute for the Study of the Ancient World · CC BY 2.0",
+  "credit": "Photo: Erik Hermans, Institute for the Study of the Ancient World · CC BY 2.0",
   "source": "https://www.flickr.com/photos/isawnyu/5446614462/",
   "note": "Justin says that he met Trypho in a covered walk. This is not the place.",
   "used_in": [
@@ -2112,6 +2272,21 @@
   ]
  },
  {
+  "id": "constantine-algeria-ancient-cirta-photographed-about-7080",
+  "file": "pictures/constantine-algeria-ancient-cirta-photographed-about-7080.jpg",
+  "width": 1024,
+  "height": 751,
+  "caption": "Constantine, Algeria (ancient Cirta), photographed about 1899",
+  "credit": "Photochrom print, Library of Congress · no known restrictions",
+  "source": "https://www.loc.gov/item/2001697860/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "constantine.jpg"
+   }
+  ]
+ },
+ {
   "id": "contract-for-sale-boy-abbas-papyrus-74e4",
   "file": "pictures/contract-for-sale-boy-abbas-papyrus-74e4.jpg",
   "width": 771,
@@ -2170,6 +2345,10 @@
    {
     "film": "let-them-knock",
     "as": "cornelius-cyprian.jpg"
+   },
+   {
+    "film": "many-grains",
+    "as": "cyprian.jpg"
    }
   ]
  },
@@ -2186,6 +2365,36 @@
    {
     "film": "the-potters-songs",
     "as": "chalcedon-surikov.jpg"
+   }
+  ]
+ },
+ {
+  "id": "country-around-djemila-ancient-cuicul-algeria-0016",
+  "file": "pictures/country-around-djemila-ancient-cuicul-algeria-0016.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Country around Djemila (ancient Cuicul), Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15241439574/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "numidia-hills.jpg"
+   }
+  ]
+ },
+ {
+  "id": "country-house-mosaic-from-tabarka-about-f825",
+  "file": "pictures/country-house-mosaic-from-tabarka-about-f825.jpg",
+  "width": 1920,
+  "height": 1382,
+  "caption": "Country house, mosaic from Tabarka, about the end of the 4th century. Bardo Museum, Tunis",
+  "credit": "Photo: Youssefbensaad · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mosaïque_trilobée_représentant_une_exploitation_rurale_-_détail_de_la_maison_du_maître.jpg",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "farmhouse.jpg"
    }
   ]
  },
@@ -2247,6 +2456,21 @@
    {
     "film": "psalms-at-the-ninth-hour",
     "as": "window-light.jpg"
+   }
+  ]
+ },
+ {
+  "id": "cross-with-alpha-omega-church-mosaic-70e5",
+  "file": "pictures/cross-with-alpha-omega-church-mosaic-70e5.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Cross with alpha and omega, church mosaic from Henchir Ali Ben Rzal, 5th–6th century. Sbeitla Museum, Tunisia",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/53561941768/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "cross.jpg"
    }
   ]
  },
@@ -2439,6 +2663,21 @@
   ]
  },
  {
+  "id": "dry-river-valley-with-arch-roman-9ad3",
+  "file": "pictures/dry-river-valley-with-arch-roman-9ad3.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Dry river valley with the arch of a Roman bridge, Haïdra (ancient Ammaedara), Tunisia",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/54410547177/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "haidra-valley.jpg"
+   }
+  ]
+ },
+ {
   "id": "ecce-homo-arch-jerusalem-photographed-by-05b2",
   "file": "pictures/ecce-homo-arch-jerusalem-photographed-by-05b2.jpg",
   "width": 943,
@@ -2527,6 +2766,22 @@
    {
     "film": "post-apostolic-house-church",
     "as": "trajan.jpg"
+   }
+  ]
+ },
+ {
+  "id": "end-gospel-mark-latin-mark-16-d0f4",
+  "file": "pictures/end-gospel-mark-latin-mark-16-d0f4.jpg",
+  "width": 523,
+  "height": 703,
+  "caption": "End of the Gospel of Mark in Latin (Mark 16), Codex Bobiensis, folio 41 recto, 4th or 5th century. National University Library, Turin",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:CodexBobbiensis.jpg",
+  "note": "Probably copied in North Africa. An old printed facsimile. The film does not claim that this book was in Africa during the persecution.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "latin-gospel.jpg"
    }
   ]
  },
@@ -2883,6 +3138,69 @@
   ]
  },
  {
+  "id": "font-church-vitalis-sbeitla-ancient-sufetula-617d",
+  "file": "pictures/font-church-vitalis-sbeitla-ancient-sufetula-617d.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Font of the church of Vitalis, Sbeitla (ancient Sufetula), Tunisia",
+  "credit": "Photo: Carole Raddato · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/carolemage/54710282905/",
+  "note": "Later than the years of this story: 5th or early 6th century.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "sbeitla-font.jpg"
+   }
+  ]
+ },
+ {
+  "id": "font-from-church-near-kelibia-demna-1369",
+  "file": "pictures/font-from-church-near-kelibia-demna-1369.jpg",
+  "width": 1024,
+  "height": 680,
+  "caption": "Font from a church near Kelibia (Demna), Tunisia. Bardo Museum, Tunis",
+  "credit": "Photo: Dennis Jarvis · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/archer10/7864556622/",
+  "note": "Later than the years of this story: 6th century. Its inscription honors a holy bishop Cyprian and speaks of a “church of unity.” Whether he is Cyprian of Carthage is disputed. The donors, Aquinius and Juliana, name their children Villa and Deogratias.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "kelibia.jpg"
+   }
+  ]
+ },
+ {
+  "id": "font-western-church-timgad-algeria-photographed-9714",
+  "file": "pictures/font-western-church-timgad-algeria-photographed-9714.jpg",
+  "width": 1920,
+  "height": 1423,
+  "caption": "Font of the western church, Timgad, Algeria, photographed in 1909",
+  "credit": "Photo: Jules Gervais-Courtellemont · CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:La_cuve_du_Baptistère.jpg",
+  "note": "This group of buildings is often linked with the Donatists, because of a mosaic there naming Optatus, but some scholars think the case unproven. The lines are cracks in the old glass plate.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "timgad-font.jpg"
+   }
+  ]
+ },
+ {
+  "id": "forum-hippo-hippo-regius-annaba-algeria-6d88",
+  "file": "pictures/forum-hippo-hippo-regius-annaba-algeria-6d88.jpg",
+  "width": 800,
+  "height": 530,
+  "caption": "Forum of Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/annaba-hippo-regius/hippo-regius-forum/hippo-regius-forum-general-view",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-forum.jpg"
+   }
+  ]
+ },
+ {
   "id": "fragment-homers-iliad-book-5-papyrus-9f51",
   "file": "pictures/fragment-homers-iliad-book-5-papyrus-9f51.jpg",
   "width": 683,
@@ -2977,6 +3295,22 @@
    {
     "film": "let-them-knock",
     "as": "isis-3.jpg"
+   }
+  ]
+ },
+ {
+  "id": "fresco-thought-to-show-augustine-lateran-2c1b",
+  "file": "pictures/fresco-thought-to-show-augustine-lateran-2c1b.jpg",
+  "width": 777,
+  "height": 1143,
+  "caption": "Fresco thought to show Augustine, Lateran, Rome, usually dated to the 6th century",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rome,_Lateran,_Capella_Sancta_Sanctorum,_Fresco_of_Augustine.jpg",
+  "note": "The figure is not named in a way that settles who he is, and other dates and names have been proposed. It is not a likeness from life.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "augustine.jpg"
    }
   ]
  },
@@ -3295,6 +3629,21 @@
   ]
  },
  {
+  "id": "gold-solidus-emperor-honorius-395423-metropolitan-569d",
+  "file": "pictures/gold-solidus-emperor-honorius-395423-metropolitan-569d.jpg",
+  "width": 1715,
+  "height": 1696,
+  "caption": "Gold solidus of the emperor Honorius, 395–423. Metropolitan Museum of Art 67.265.25",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/468736",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "honorius.jpg"
+   }
+  ]
+ },
+ {
   "id": "good-shepherd-marble-asia-minor-about-ba82",
   "file": "pictures/good-shepherd-marble-asia-minor-about-ba82.jpg",
   "width": 1952,
@@ -3469,6 +3818,27 @@
     "film": "let-them-knock",
     "caption": "Gravestone of Antoninus, a slave aged twelve, set up by his owner Satria Epicharis, early 3rd century. Metropolitan Museum of Art X.248.3",
     "as": "slave-epitaph.jpg"
+   },
+   {
+    "film": "many-grains",
+    "caption": "Gravestone of Antoninus, a slave aged twelve, set up by his owner Satria Epicharis, early 3rd century. Metropolitan Museum of Art X.248.3",
+    "as": "slave-epitaph.jpg"
+   }
+  ]
+ },
+ {
+  "id": "great-church-hippo-hippo-regius-annaba-3630",
+  "file": "pictures/great-church-hippo-hippo-regius-annaba-3630.jpg",
+  "width": 800,
+  "height": 525,
+  "caption": "Great church at Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/annaba-hippo-regius/hippo-regius-christian-quarter/hippo-regius-basilica-general-view",
+  "note": "Often said to be Augustine’s own church. That is disputed, so the film does not say it.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-basilica.jpg"
    }
   ]
  },
@@ -3480,7 +3850,12 @@
   "caption": "The Great Isaiah Scroll, Qumran, about 125 BC. Israel Museum, Jerusalem",
   "credit": "Photographs by Ardon Bar Hama · Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg",
+  "note": "Also in the film of Justin’s trial.",
   "used_in": [
+   {
+    "film": "the-philosophers-cloak",
+    "as": "scroll.jpg"
+   },
    {
     "film": "what-life-do-you-lead",
     "as": "isaiah.jpg"
@@ -3649,6 +4024,22 @@
   ]
  },
  {
+  "id": "horseman-mosaic-from-bordj-djedid-carthage-cd23",
+  "file": "pictures/horseman-mosaic-from-bordj-djedid-carthage-cd23.jpg",
+  "width": 750,
+  "height": 545,
+  "caption": "Horseman, mosaic from Bordj Djedid, Carthage, about 500. British Museum, London",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Vandal_cavalryman,_c._AD_500,_from_a_mosaic_pavement_at_Bordj_Djedid_near_Carthage.jpg",
+  "note": "He is often called a Vandal, from his dress. That is an inference.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "horseman.jpg"
+   }
+  ]
+ },
+ {
   "id": "house-pompeii-house-tragic-poet-buried-6e22",
   "file": "pictures/house-pompeii-house-tragic-poet-buried-6e22.jpg",
   "width": 1781,
@@ -3758,6 +4149,37 @@
   ]
  },
  {
+  "id": "inscription-latin-punic-theater-lepcis-magna-b35d",
+  "file": "pictures/inscription-latin-punic-theater-lepcis-magna-b35d.jpg",
+  "width": 1920,
+  "height": 1285,
+  "caption": "Inscription in Latin and Punic, theater of Lepcis Magna, Libya, AD 1–2",
+  "credit": "Photo: Papageizichta · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Inscription_Theatre_Leptis_Magna_Libya.JPG",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "bilingual.jpg"
+   }
+  ]
+ },
+ {
+  "id": "inside-baptistery-djemila-ancient-cuicul-algeria-59ce",
+  "file": "pictures/inside-baptistery-djemila-ancient-cuicul-algeria-59ce.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Inside the baptistery, Djemila (ancient Cuicul), Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52663784662/",
+  "note": "Usually dated to the late 4th or early 5th century, so later than Cyprian.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "djemila-font.jpg"
+   }
+  ]
+ },
+ {
   "id": "inside-temple-bel-palmyra-syria-e775",
   "file": "pictures/inside-temple-bel-palmyra-syria-e775.jpg",
   "width": 2400,
@@ -3785,21 +4207,6 @@
   "used_in": [
    {
     "film": "the-wells",
-    "as": "scroll.jpg"
-   }
-  ]
- },
- {
-  "id": "isaiah-scroll-display-israel-museum-jerusalem-1503",
-  "file": "pictures/isaiah-scroll-display-israel-museum-jerusalem-1503.jpg",
-  "width": 1023,
-  "height": 480,
-  "caption": "Isaiah scroll on display, Israel Museum, Jerusalem",
-  "credit": "Photo: Larry Koester · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/larrywkoester/37439752305/",
-  "used_in": [
-   {
-    "film": "the-philosophers-cloak",
     "as": "scroll.jpg"
    }
   ]
@@ -4325,6 +4732,36 @@
   ]
  },
  {
+  "id": "library-timgad-ancient-thamugadi-algeria-4a4b",
+  "file": "pictures/library-timgad-ancient-thamugadi-algeria-4a4b.jpg",
+  "width": 800,
+  "height": 525,
+  "caption": "Library of Timgad (ancient Thamugadi), Algeria",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/timgad-thamugadi/timgad-library-of-rogatianus/timgad-library-of-rogatianus",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "timgad-library.jpg"
+   }
+  ]
+ },
+ {
+  "id": "life-great-estate-mosaic-from-carthage-6d17",
+  "file": "pictures/life-great-estate-mosaic-from-carthage-6d17.jpg",
+  "width": 1920,
+  "height": 1666,
+  "caption": "Life on a great estate, mosaic from Carthage, late 4th or 5th century. Bardo Museum, Tunis",
+  "credit": "Photo: Boyd Dwyer · CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Dominus_Julius_mosaic_in_the_Bardo_National_Museum(12240864473)_(cropped).jpg",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "julius.jpg"
+   }
+  ]
+ },
+ {
   "id": "limestone-inscription-with-name-pontius-pilate-3452",
   "file": "pictures/limestone-inscription-with-name-pontius-pilate-3452.jpg",
   "width": 1024,
@@ -4434,21 +4871,6 @@
   ]
  },
  {
-  "id": "lucius-verus-marcus-aurelius-when-young-0a26",
-  "file": "pictures/lucius-verus-marcus-aurelius-when-young-0a26.jpg",
-  "width": 1024,
-  "height": 684,
-  "caption": "Lucius Verus and Marcus Aurelius when young, marble, 2nd century",
-  "credit": "Photo: Carole Raddato · CC BY-SA 4.0",
-  "source": "https://www.flickr.com/photos/carolemage/55232195800/",
-  "used_in": [
-   {
-    "film": "the-philosophers-cloak",
-    "as": "sons.jpg"
-   }
-  ]
- },
- {
   "id": "main-street-hierapolis-phrygia-66bc",
   "file": "pictures/main-street-hierapolis-phrygia-66bc.jpg",
   "width": 1024,
@@ -4460,6 +4882,21 @@
    {
     "film": "like-a-lyre",
     "as": "hierapolis-street.jpg"
+   }
+  ]
+ },
+ {
+  "id": "main-street-tipasa-algeria-1587",
+  "file": "pictures/main-street-tipasa-algeria-1587.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Main street of Tipasa, Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52574230574/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "tipasa-road.jpg"
    }
   ]
  },
@@ -4553,6 +4990,36 @@
   ]
  },
  {
+  "id": "marble-head-baby-1st-century-bc1st-8e62",
+  "file": "pictures/marble-head-baby-1st-century-bc1st-8e62.jpg",
+  "width": 2400,
+  "height": 3199,
+  "caption": "Marble head of a baby, 1st century BC–1st century AD. Metropolitan Museum of Art 12.232.1",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/248699",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "baby.jpg"
+   }
+  ]
+ },
+ {
+  "id": "marble-head-emperor-constans-about-337340-90f5",
+  "file": "pictures/marble-head-emperor-constans-about-337340-90f5.jpg",
+  "width": 2400,
+  "height": 3000,
+  "caption": "Marble head of the emperor Constans, about 337–340. Metropolitan Museum of Art 67.107",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/468717",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "constans.jpg"
+   }
+  ]
+ },
+ {
   "id": "marble-head-philosopher-roman-1st2nd-century-4b33",
   "file": "pictures/marble-head-philosopher-roman-1st2nd-century-4b33.jpg",
   "width": 1950,
@@ -4604,6 +5071,22 @@
   "used_in": [
    {
     "film": "let-them-knock",
+    "as": "woman.jpg"
+   }
+  ]
+ },
+ {
+  "id": "marble-portrait-woman-cirta-museum-constantine-9c75",
+  "file": "pictures/marble-portrait-woman-cirta-museum-constantine-9c75.jpg",
+  "width": 690,
+  "height": 800,
+  "caption": "Marble portrait of a woman. Cirta Museum, Constantine, Algeria",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/cherchell-iol-caesarea/chercell-museum-pieces/cherchell-portrait-of-a-roman-lady",
+  "note": "We do not know her name.",
+  "used_in": [
+   {
+    "film": "many-grains",
     "as": "woman.jpg"
    }
   ]
@@ -4708,6 +5191,21 @@
    {
     "film": "what-life-do-you-lead",
     "as": "gilt-head.jpg"
+   }
+  ]
+ },
+ {
+  "id": "marcus-aurelius-lucius-verus-when-young-0a26",
+  "file": "pictures/marcus-aurelius-lucius-verus-when-young-0a26.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Marcus Aurelius and Lucius Verus when young, marble, 2nd century",
+  "credit": "Photo: Carole Raddato · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/carolemage/55232195800/",
+  "used_in": [
+   {
+    "film": "the-philosophers-cloak",
+    "as": "sons.jpg"
    }
   ]
  },
@@ -5076,6 +5574,22 @@
   ]
  },
  {
+  "id": "mother-child-catacomb-priscilla-rome-color-7b5b",
+  "file": "pictures/mother-child-catacomb-priscilla-rome-color-7b5b.jpg",
+  "width": 1026,
+  "height": 1640,
+  "caption": "Mother and child, catacomb of Priscilla, Rome. Color copy by Carlo Tabanelli, in J. Wilpert, Die Malereien der Katakomben Roms (1903), plate 81",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/gri_33125010959860",
+  "note": "Usually dated to the 3rd century.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "mother.jpg"
+   }
+  ]
+ },
+ {
   "id": "mother-child-with-prophet-pointing-to-6f66",
   "file": "pictures/mother-child-with-prophet-pointing-to-6f66.jpg",
   "width": 1387,
@@ -5291,6 +5805,21 @@
    {
     "film": "taught-by-the-logos",
     "as": "nash.jpg"
+   }
+  ]
+ },
+ {
+  "id": "niches-inside-baptistery-djemila-ancient-cuicul-13eb",
+  "file": "pictures/niches-inside-baptistery-djemila-ancient-cuicul-13eb.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Niches inside the baptistery, Djemila (ancient Cuicul), Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/54408304797/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "djemila-niches.jpg"
    }
   ]
  },
@@ -5933,10 +6462,15 @@
   "caption": "Papyrus 90, John 18:36–19:1, Oxyrhynchus, Egypt, late 2nd century. Oxford",
   "credit": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Oxford,_Sackler_Library_Ms_P._Oxy._3523_(Papyrus_90)_recto_John_18,_36-19,_1.jpg",
+  "note": "Trypho does not say which Gospel he had read.",
   "used_in": [
    {
     "film": "taught-by-the-logos",
     "as": "p90.jpg"
+   },
+   {
+    "film": "the-philosophers-cloak",
+    "as": "gospel.jpg"
    }
   ]
  },
@@ -6221,6 +6755,21 @@
    {
     "film": "the-philosophers-cloak",
     "as": "sowing.jpg"
+   }
+  ]
+ },
+ {
+  "id": "poet-virgil-between-two-muses-mosaic-3ff3",
+  "file": "pictures/poet-virgil-between-two-muses-mosaic-3ff3.jpg",
+  "width": 992,
+  "height": 1024,
+  "caption": "The poet Virgil between two Muses, mosaic from Sousse (ancient Hadrumetum), usually dated to the 3rd century. Bardo Museum, Tunis",
+  "credit": "Photo: Larry Koester · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/larrywkoester/33234543075/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "virgil.jpg"
    }
   ]
  },
@@ -6981,6 +7530,28 @@
   ]
  },
  {
+  "id": "roman-loaf-burned-to-carbon-ad-2b64",
+  "file": "pictures/roman-loaf-burned-to-carbon-ad-2b64.jpg",
+  "width": 1920,
+  "height": 1440,
+  "caption": "Roman loaf, burned to carbon in AD 79, Herculaneum. National Archaeological Museum, Naples, 84595",
+  "credit": "Photo: Tyler Bell · CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:A_loaf_of_carbonized_bread_(51358291690).jpg",
+  "note": "Italian, and nearly two centuries older. We found no free picture of a loaf from Roman Egypt.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "loaf.jpg"
+   },
+   {
+    "film": "taught-by-the-logos",
+    "caption": "Carbonized loaf of bread, Herculaneum, 79. National Archaeological Museum, Naples",
+    "source": "https://www.flickr.com/photos/tylerbell/51358291690/",
+    "as": "bread.jpg"
+   }
+  ]
+ },
+ {
   "id": "roman-lyon-as-it-is-today-9033",
   "file": "pictures/roman-lyon-as-it-is-today-9033.jpg",
   "width": 960,
@@ -7189,6 +7760,22 @@
   ]
  },
  {
+  "id": "ruined-church-by-sea-known-as-285f",
+  "file": "pictures/ruined-church-by-sea-known-as-285f.jpg",
+  "width": 1920,
+  "height": 1440,
+  "caption": "Ruined church by the sea, known as the church of Saint Cyprian, Carthage",
+  "credit": "Photo: Rais67 · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tunisie_Basilique_St_Cyprien_2.jpg",
+  "note": "Whether this was the church at his tomb is not certain.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "cyprian-church.jpg"
+   }
+  ]
+ },
+ {
   "id": "ruined-church-monastery-apa-jeremiah-saqqara-f6cb",
   "file": "pictures/ruined-church-monastery-apa-jeremiah-saqqara-f6cb.jpg",
   "width": 1950,
@@ -7339,6 +7926,36 @@
   ]
  },
  {
+  "id": "ruins-bulla-regia-tunisia-1a12",
+  "file": "pictures/ruins-bulla-regia-tunisia-1a12.jpg",
+  "width": 1024,
+  "height": 680,
+  "caption": "Ruins of Bulla Regia, Tunisia",
+  "credit": "Photo: Panegyrics of Granovetter · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/sarah_c_murray/4476276568/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "bulla-regia.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-byrsa-hill-carthage-19cd",
+  "file": "pictures/ruins-byrsa-hill-carthage-19cd.jpg",
+  "width": 1024,
+  "height": 683,
+  "caption": "Ruins on Byrsa Hill, Carthage",
+  "credit": "Photo: Riyadh Al Balushi · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/130649623@N05/20537617656/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "carthage-dusk.jpg"
+   }
+  ]
+ },
+ {
   "id": "ruins-caesarea-85bc",
   "file": "pictures/ruins-caesarea-85bc.jpg",
   "width": 1024,
@@ -7365,6 +7982,81 @@
    {
     "film": "the-stonemasons-prayer",
     "as": "cyrrhus.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-djemila-ancient-cuicul-algeria-78d1",
+  "file": "pictures/ruins-djemila-ancient-cuicul-algeria-78d1.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Ruins of Djemila (ancient Cuicul), Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15677892987/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "djemila.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-djemila-ancient-cuicul-algeria-c644",
+  "file": "pictures/ruins-djemila-ancient-cuicul-algeria-c644.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Ruins of Djemila (ancient Cuicul), Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15861651971/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "djemila-dark.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-dougga-ancient-thugga-tunisia-c9be",
+  "file": "pictures/ruins-dougga-ancient-thugga-tunisia-c9be.jpg",
+  "width": 1024,
+  "height": 703,
+  "caption": "Ruins of Dougga (ancient Thugga), Tunisia",
+  "credit": "Photo: Arian Zwegers · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/azwegers/6218007584/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "dougga.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-hippo-hippo-regius-annaba-algeria-07d7",
+  "file": "pictures/ruins-hippo-hippo-regius-annaba-algeria-07d7.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Ruins at Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52575357130/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-fountain.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-hippo-hippo-regius-annaba-algeria-c68b",
+  "file": "pictures/ruins-hippo-hippo-regius-annaba-algeria-c68b.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Ruins at Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15893854552/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-church.jpg"
    }
   ]
  },
@@ -7413,6 +8105,21 @@
    {
     "film": "taught-by-the-logos",
     "as": "karanis1.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-lambaesis-algeria-b59b",
+  "file": "pictures/ruins-lambaesis-algeria-b59b.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Ruins at Lambaesis, Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52479203701/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "camp.jpg"
    }
   ]
  },
@@ -7569,6 +8276,51 @@
   ]
  },
  {
+  "id": "ruins-tiddis-algeria-dc7a",
+  "file": "pictures/ruins-tiddis-algeria-dc7a.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Ruins of Tiddis, Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15241552214/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "tiddis.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ruins-timgad-ancient-thamugadi-algeria-2d1c",
+  "file": "pictures/ruins-timgad-ancient-thamugadi-algeria-2d1c.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Ruins of Timgad (ancient Thamugadi), Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15873230235/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "timgad-wide.jpg"
+   }
+  ]
+ },
+ {
+  "id": "same-font-timgad-algeria-photographed-1924-1247",
+  "file": "pictures/same-font-timgad-algeria-photographed-1924-1247.jpg",
+  "width": 1920,
+  "height": 1603,
+  "caption": "The same font, Timgad, Algeria, photographed in 1924",
+  "credit": "Photo: Leo Wehrli, ETH Library, Zurich · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Timgad,_Baptisterium-Dia_247-03738.tif",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "timgad-font-2.jpg"
+   }
+  ]
+ },
+ {
   "id": "samuel-anoints-david-wall-painting-synagogue-b213",
   "file": "pictures/samuel-anoints-david-wall-painting-synagogue-b213.jpg",
   "width": 1400,
@@ -7600,6 +8352,21 @@
   ]
  },
  {
+  "id": "scroll-virgils-hand-mosaic-from-sousse-350c",
+  "file": "pictures/scroll-virgils-hand-mosaic-from-sousse-350c.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "The scroll in Virgil’s hand, mosaic from Sousse (ancient Hadrumetum), usually dated to the 3rd century. Bardo Museum, Tunis",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/54066539555/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "virgil-page.jpg"
+   }
+  ]
+ },
+ {
   "id": "sea-caesarea-3853",
   "file": "pictures/sea-caesarea-3853.jpg",
   "width": 1024,
@@ -7611,6 +8378,21 @@
    {
     "film": "the-wells",
     "as": "waves.jpg"
+   }
+  ]
+ },
+ {
+  "id": "sea-tipasa-algeria-defb",
+  "file": "pictures/sea-tipasa-algeria-defb.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "The sea at Tipasa, Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52656880920/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "tipasa-sea.jpg"
    }
   ]
  },
@@ -7641,6 +8423,22 @@
    {
     "film": "the-wells",
     "as": "palace-sea.jpg"
+   }
+  ]
+ },
+ {
+  "id": "seaside-town-thought-to-show-hippo-a31e",
+  "file": "pictures/seaside-town-thought-to-show-hippo-a31e.jpg",
+  "width": 1000,
+  "height": 546,
+  "caption": "Seaside town, thought to show Hippo itself, mosaic from Hippo, 2nd or 3rd century. Museum of Hippo, Annaba",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/annaba-hippo-regius/hippo-regius-seaward-villas-mosaic-of-the-northern-harbor-of-hippo",
+  "note": "That it shows Hippo is argued from the buildings and the coast. It is not proven.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-harbor.jpg"
    }
   ]
  },
@@ -7755,6 +8553,21 @@
    {
     "film": "the-philosophers-cloak",
     "as": "ship.jpg"
+   }
+  ]
+ },
+ {
+  "id": "ships-floor-mosaic-archaeological-museum-sousse-7a4e",
+  "file": "pictures/ships-floor-mosaic-archaeological-museum-sousse-7a4e.jpg",
+  "width": 1024,
+  "height": 768,
+  "caption": "Ships, floor mosaic. Archaeological Museum, Sousse, Tunisia",
+  "credit": "Photo: Hugh Llewelyn · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/camperdown/50513136816/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "ships.jpg"
    }
   ]
  },
@@ -8211,6 +9024,21 @@
   ]
  },
  {
+  "id": "street-arch-timgad-ancient-thamugadi-algeria-ba72",
+  "file": "pictures/street-arch-timgad-ancient-thamugadi-algeria-ba72.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Street and arch, Timgad (ancient Thamugadi), Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15685670258/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "timgad-arch.jpg"
+   }
+  ]
+ },
+ {
   "id": "street-by-house-diana-ostia-2nd-cdb4",
   "file": "pictures/street-by-house-diana-ostia-2nd-cdb4.jpg",
   "width": 1024,
@@ -8222,6 +9050,51 @@
    {
     "film": "the-philosophers-cloak",
     "as": "street.jpg"
+   }
+  ]
+ },
+ {
+  "id": "street-hippo-hippo-regius-annaba-algeria-5615",
+  "file": "pictures/street-hippo-hippo-regius-annaba-algeria-5615.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Street at Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52574439597/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-street.jpg"
+   }
+  ]
+ },
+ {
+  "id": "street-hippo-hippo-regius-annaba-algeria-6a1d",
+  "file": "pictures/street-hippo-hippo-regius-annaba-algeria-6a1d.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Street at Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52575184684/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-evening.jpg"
+   }
+  ]
+ },
+ {
+  "id": "street-hippo-hippo-regius-annaba-algeria-ff2f",
+  "file": "pictures/street-hippo-hippo-regius-annaba-algeria-ff2f.jpg",
+  "width": 1024,
+  "height": 684,
+  "caption": "Street at Hippo (Hippo Regius), Annaba, Algeria",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/52575435058/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "hippo-street-2.jpg"
    }
   ]
  },
@@ -8253,6 +9126,36 @@
    {
     "film": "the-potters-songs",
     "as": "snow.jpg"
+   }
+  ]
+ },
+ {
+  "id": "street-tiddis-algeria-54bf",
+  "file": "pictures/street-tiddis-algeria-54bf.jpg",
+  "width": 1023,
+  "height": 680,
+  "caption": "Street at Tiddis, Algeria",
+  "credit": "Photo: Dan Sloan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/dantoujours/15678104627/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "tiddis-street.jpg"
+   }
+  ]
+ },
+ {
+  "id": "street-timgad-ancient-thamugadi-algeria-b1d7",
+  "file": "pictures/street-timgad-ancient-thamugadi-algeria-b1d7.jpg",
+  "width": 700,
+  "height": 464,
+  "caption": "Street at Timgad (ancient Thamugadi), Algeria",
+  "credit": "Photo: Jona Lendering, Livius.org · CC0 1.0",
+  "source": "https://www.livius.org/pictures/algeria/timgad-thamugadi/timgad-streets/timgad-street",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "timgad-street.jpg"
    }
   ]
  },
@@ -8349,6 +9252,22 @@
   ]
  },
  {
+  "id": "table-mosaic-for-meals-tomb-cemetery-4741",
+  "file": "pictures/table-mosaic-for-meals-tomb-cemetery-4741.jpg",
+  "width": 1920,
+  "height": 1761,
+  "caption": "Table mosaic for meals at a tomb, cemetery of Matarès, Tipasa, late 4th century. Tipasa Museum, Algeria",
+  "credit": "Photo: Bernard Gagnon · CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mosaic_Pax_and_Concordia_(Tipaza).jpg",
+  "note": "“In Christ God, may there be peace and concord at our feast.”",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "feast.jpg"
+   }
+  ]
+ },
+ {
   "id": "table-with-bread-praying-figure-catacomb-5ccd",
   "file": "pictures/table-with-bread-praying-figure-catacomb-5ccd.jpg",
   "width": 584,
@@ -8368,6 +9287,10 @@
     "as": "bread-table.jpg"
    },
    {
+    "film": "many-grains",
+    "as": "bread-table.jpg"
+   },
+   {
     "film": "post-apostolic-house-church",
     "caption": "Bread and fish · wall painting, Catacomb of Callixtus, Rome, early 3rd century · copy published by Joseph Wilpert, 1903",
     "source": "https://commons.wikimedia.org/wiki/File:Jesus,_the_bread_symbolizing_him;_an_deceased_Christian_prays,_Callistus_Catacomb,_from_the_1903_book_Die_Malereien_der_Katakomben_Roms_(Tafeln)_by_Joseph_Wilpert,_plate_41.jpg",
@@ -8381,7 +9304,7 @@
   "width": 1024,
   "height": 683,
   "caption": "Temple of Apollo, Corinth, 6th century BC",
-  "credit": "Photo: Institute for the Study of the Ancient World · CC BY 2.0",
+  "credit": "Photo: John Hansen, Institute for the Study of the Ancient World · CC BY 2.0",
   "source": "https://www.flickr.com/photos/isawnyu/4700439311/",
   "note": "In the Dialogue (1), Trypho says that he is living in Greece, and chiefly at Corinth. The book does not say where the two men met; Eusebius says Ephesus.",
   "used_in": [
@@ -8547,6 +9470,54 @@
    {
     "film": "like-a-lyre",
     "as": "philip-tomb.jpg"
+   }
+  ]
+ },
+ {
+  "id": "tomb-mosaic-man-his-desk-woman-9327",
+  "file": "pictures/tomb-mosaic-man-his-desk-woman-9327.jpg",
+  "width": 340,
+  "height": 538,
+  "caption": "Tomb mosaic of a man at his desk and a woman named Victoria, Tabarka. Bardo Museum, Tunis",
+  "credit": "Photo: Herbert Frank · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/liakadaweb/27982315048/",
+  "note": "Later 4th or 5th century. Cropped to the woman. A man writing at a desk is in the panel above her. How the two were related is not certain.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "victoria.jpg"
+   }
+  ]
+ },
+ {
+  "id": "tomb-mosaic-valentia-showing-church-with-2924",
+  "file": "pictures/tomb-mosaic-valentia-showing-church-with-2924.jpg",
+  "width": 1024,
+  "height": 576,
+  "caption": "Tomb mosaic of Valentia, showing a church, with the words Ecclesia Mater, Tabarka. Bardo Museum, Tunis",
+  "credit": "Photo: Herbert Frank · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/liakadaweb/27982283058/",
+  "note": "“Mother Church. Valentia, in peace.” Scholars date it to the 4th or the 5th century.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "mater.jpg"
+   }
+  ]
+ },
+ {
+  "id": "tomb-mosaic-victorianus-tabarka-bardo-museum-a67a",
+  "file": "pictures/tomb-mosaic-victorianus-tabarka-bardo-museum-a67a.jpg",
+  "width": 423,
+  "height": 968,
+  "caption": "Tomb mosaic of Victorianus, Tabarka. Bardo Museum, Tunis",
+  "credit": "Photo: Herbert Frank · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/liakadaweb/41808205412/",
+  "note": "4th or 5th century, so later than Cyprian’s burial. A lighted candle stands on each side of him.",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "victorianus.jpg"
    }
   ]
  },
@@ -8825,6 +9796,21 @@
   ]
  },
  {
+  "id": "unloading-weighing-cargo-mosaic-from-sousse-7b7a",
+  "file": "pictures/unloading-weighing-cargo-mosaic-from-sousse-7b7a.jpg",
+  "width": 1920,
+  "height": 1440,
+  "caption": "Unloading and weighing cargo, mosaic from Sousse, 3rd century. Bardo Museum, Tunis",
+  "credit": "Photo: Katarnada · CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Mosaïque_de_déchargement_de_Sousse.jpg",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "unloading.jpg"
+   }
+  ]
+ },
+ {
   "id": "valley-arbel-galilee-fa9a",
   "file": "pictures/valley-arbel-galilee-fa9a.jpg",
   "width": 1023,
@@ -8943,6 +9929,21 @@
    {
     "film": "the-potters-songs",
     "as": "cwalls.jpg"
+   }
+  ]
+ },
+ {
+  "id": "wine-flask-cup-floor-mosaic-from-0f7b",
+  "file": "pictures/wine-flask-cup-floor-mosaic-from-0f7b.jpg",
+  "width": 1024,
+  "height": 787,
+  "caption": "Wine flask and cup, floor mosaic from El Jem (ancient Thysdrus), 3rd century. Bardo Museum, Tunis",
+  "credit": "Photo: Carole Raddato · CC BY-SA 4.0",
+  "source": "https://www.flickr.com/photos/carolemage/54985486968/",
+  "used_in": [
+   {
+    "film": "many-grains",
+    "as": "flask.jpg"
    }
   ]
  },
