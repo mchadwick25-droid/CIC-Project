@@ -117,9 +117,14 @@ All English quotations are our own present-day renderings from the Latin, compar
 | "What happens at the games themselves, let whoever wishes write it." | "what passed at the exhibition itself let who will write." |
 | "What I suffer now, I suffer myself. But there, another will be in me who will suffer for me, because I will be suffering for him." | "Now it is I that suffer what I suffer; but then there will be another in me, who will suffer for me, because I also am about to suffer for Him." |
 
-## Names, for recording
+## Names
 
-Not yet verified against a pronunciation source: Perpetua, Felicitas, Saturus, Dinocrates. To be settled before recording.
+Said in the usual English way for Latin and Greek names. The basis for each is in `recording.md`.
+
+- **Perpetua:** per-PETCH-oo-uh
+- **Felicitas:** fuh-LISS-ih-tass
+- **Saturus:** SAT-er-us (reasoned from the Latin; no published pronunciation of the name was found)
+- **Dinocrates:** dye-NOCK-ruh-teez (the stress is attested; some have said "din-" at the start)
 
 ## Sources
 

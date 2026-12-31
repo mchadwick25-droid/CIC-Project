@@ -31,4 +31,8 @@ One recommendation not followed: to cut "I put you before all your brothers" (7 
 
 ## Not verified
 
-Muehlberger's article and Bremmer and Formisano's volume (known through others); the Calendar of 354 itself (through Cobb); Augustine, *On the Soul and Its Origin* (through Hunink); pronunciations.
+Muehlberger's article and Bremmer and Formisano's volume (known through others); the Calendar of 354 itself (through Cobb); Augustine, *On the Soul and Its Origin* (through Hunink). Pronunciations were settled afterwards: see `recording.md`.
+
+## Approval
+
+Mark approved the narrative at its present length, as an exception for this story only, and the omission of the Egyptian vision from the narration.
