@@ -1,0 +1,34 @@
+{
+ "justin-trial": {
+  "file": "what-life-do-you-lead.mp3",
+  "bytes": 2819805,
+  "chars": 4669,
+  "text_sha256": "2e03983c11d8c5724291971ddf4612c84a98f734702ba9375e48dc58336687e8",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "0fNMBxLTrgQDMWGBwL9c",
+  "attempts": 1,
+  "credits": 2061,
+  "targetLufs": -23.5,
+  "seconds": 352.4,
+  "narrative": "work/justin-trial/narrative.md",
+  "narrativeBranch": "claude/narrative-justin-trial",
+  "textCommit": "afcc3967bac82f8288182a14039a7e7b7701f946",
+  "respellings": {
+   "Ptolemaeus": "Tollimeeus",
+   "Lucius": "Looshus",
+   "Chariton": "Karriton",
+   "Charito": "Karritoe",
+   "Hierax": "Higheracks",
+   "Paeon": "Peeon"
+  },
+  "fileSha256": "4fdc962cdbc6d794693bfbf98c284efe88e13779926814bdfa5e25eed734cb24"
+ }
+}
