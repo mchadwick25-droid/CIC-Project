@@ -87,7 +87,7 @@ timeline([
     (375.55, IMG('forum.jpg', 'The Roman Forum, Rome · modern photograph', key='forum-2')),
     (380.3, WORDS([('φιλόσοφος · lover of wisdom', 0.4), ('φιλόψοφος · lover of noise', 5.6)], sub='Justin’s joke, in Greek')),
     (393.55, IMG('antoninus.jpg', 'The emperor Antoninus Pius · marble · about 138–161', fit=(1.0, 1.06, 0.5))),
-    (398.6, IMG('sons.jpg', 'His adopted sons, Lucius Verus and Marcus Aurelius · marble · 2nd century', key='sons')),
+    (398.6, IMG('sons.jpg', 'His adopted sons, Marcus Aurelius and Lucius Verus · marble · 2nd century', key='sons')),
     (404.7, WORDS([('“and I am one of them”', 0)], sub='Justin, to the emperor')),
     (407.1, IMG('apology1.jpg', 'Justin’s letter to the emperor, now called his First Apology · Greek and Latin · printed 1742', key='apology1')),
     (415.7, WORDS([('“You can kill us,', 0), ('but you cannot harm us.”', 1.7)], sub='Justin, to the emperor')),
