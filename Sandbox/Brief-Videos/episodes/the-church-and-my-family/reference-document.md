@@ -19,15 +19,15 @@ No picture was made by AI. Pictures are cropped, and move slowly on screen. Phot
 At 0:00, 9:49  
 Photo: Andrew Kuznetsov · CC BY 2.0 · <https://www.flickr.com/photos/-cavin-/15663903447/>
 
-**2. Grave stele of a family of Phrygia, marble, 239–240. Krannert Art Museum 1979-7-1**  
-At 0:08, 0:14  
-Krannert Art Museum, University of Illinois Urbana-Champaign · Open Access image · <https://collection.kam.illinois.edu/objects-1/info/4190>  
-The museum names the father as Alexandros, the mother as Flavias and the child as Kyrilla. He holds a pruning knife, she a spindle and distaff. They are not the family in the story, and the stone does not say that they were Christians.
+**2. Gravestone of Tatianos and Tation, made in Phrygia, 150–175. J. Paul Getty Museum**  
+At 0:08, 0:12, 10:20  
+Photo: Mary Harrsch · CC BY 2.0 · <https://www.flickr.com/photos/mharrsch/472480394/>  
+We do not know their religion. The stone is about a century older than Aurelia Julia’s, and older still than Eugenius’s. It opens the film because no free photograph of her stone exists, and returns where the film speaks of a soldier.
 
 **3. Votive stele from Phrygia, 2nd–3rd century. Kütahya Archaeological Museum**  
-At 0:23, 3:09  
+At 0:23, 3:09, 4:45  
 Photo: Dosseman · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Kutahya_archaeological_museum_1002.jpg>  
-Set up in thanks or entreaty to a local god.
+Set up in fulfillment of a vow to Zeus, by the name used of a local god. It also shows oxen at the plow, and cows with calves. The film uses it twice for the old gods and once for its oxen.
 
 **4. Door-stone set up by Aurelius Meiros and Appe for a son who died young, and for themselves, from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 424**  
 At 0:31, 0:33, 6:07  
@@ -59,7 +59,7 @@ Photo supplied by Father Girard · public domain · <https://archive.org/details
 The standing walls are medieval. Printed book photograph, toned to match the others.
 
 **10. Summer pastures near Niksar. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)**  
-At 1:25  
+At 1:25, 5:28  
 Photo supplied by Father Girard · public domain · <https://archive.org/details/Travel1900CumontStudiaPontica2>  
 Cropped above the houses. Printed book photograph, toned to match the others.
 
@@ -132,9 +132,10 @@ At 4:01, 4:28
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/331925>  
 No link with the raids.
 
-**26. A hill in fog, Afyonkarahisar province, Turkey**  
-At 4:21, 5:28  
-Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/50866015716/>
+**26. Rock and pines, probably in the Phrygian Valley, Turkey**  
+At 4:21  
+Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51260768589/>  
+The photographer gives no place name. Cropped, which leaves out the photographer’s mark.
 
 **27. Doorway of the north porch, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)**  
 At 4:32  
@@ -146,7 +147,7 @@ At 4:41
 Metropolitan Museum of Art · Public domain · <https://www.metmuseum.org/art/collection/search/246764>
 
 **29. Gravestone with a yoke of oxen and a plow, set up by Meiros for his mother, from Shahr Ören, near Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 149**  
-At 4:45  
+At 4:50  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Printed book photograph, toned to match the others.
 
@@ -188,20 +189,19 @@ Photo: Mary Harrsch · CC BY-SA 2.0 · <https://www.flickr.com/photos/mharrsch/9
 At 6:59  
 Photo: Dan (twiga_swala) · CC BY-SA 2.0 · <https://www.flickr.com/photos/twiga_swala/2253066180/>
 
-**38. Fields in the Phrygian Valley, Turkey, at sunset**  
+**38. Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey**  
 At 7:14  
-Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51229333169/>  
-Cropped, which leaves out the photographer’s mark.
+Photo: Emrahuygun · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:Ulubey_Canyon.jpg>
 
 **39. Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.247**  
 At 7:22  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.247>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
-**40. Ruins at Deghile, on the mountain above Barata (Binbirkilise). In W. M. Ramsay, Luke the Physician (1908), plate XIII**  
+**40. River in Ulubey Canyon, in the Ulubey and Karahallı districts, Uşak Province, Turkey**  
 At 7:31  
-Public domain · <https://archive.org/details/lukethephysician00ramsuoft>  
-The new prophets’ own center was in Phrygia, not here. Printed book photograph, toned to match the others.
+Photo: Emrahuygun · CC BY-SA 4.0 · <https://commons.wikimedia.org/wiki/File:River_in_Ulubey_Canyon.jpg>  
+Pepouza, the center of the new prophets, is identified near Karayakuplu, in the Karahallı district. This is the same canyon country, not the site itself.
 
 **41. Font, church 15, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909), fig. 95**  
 At 7:42  
@@ -217,75 +217,77 @@ Calder judged it Christian and probably of the 3rd century, and thought the fami
 At 7:54, 8:26  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.238>
 
-**44. Wheat field towards Demirkazak, Niğde province, Turkey**  
+**44. Fields in the Phrygian Valley, Turkey, at sunset**  
 At 8:00  
-Photo: Vince Smith · CC BY 2.0 · <https://www.flickr.com/photos/vsmithuk/5767465877/>
+Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51229333169/>  
+Cropped, which leaves out the photographer’s mark.
 
-**45. The southern harbor, Phaselis, Lycia, Turkey**  
+**45. A tree in the Phrygian Valley, Turkey, at sunset**  
+At 8:06  
+Photo: Gökhan Erdoğan · CC BY-SA 2.0 · <https://www.flickr.com/photos/loftviews/51234356024/>  
+Cropped, which leaves out the photographer’s mark.
+
+**46. The southern harbor, Phaselis, Lycia, Turkey**  
 At 8:17  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/9646402896/>
 
-**46. The coast between Çıralı and Maden Bay, Lycia, Turkey**  
+**47. The dunes at Patara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXII**  
 At 8:23  
-Photo: s_wh on Flickr · CC BY-SA 2.0 · <https://www.flickr.com/photos/s_wh/38463944772/>
+Photographed on the expeditions of 1881–82 · public domain · <https://archive.org/details/gri_33125013796509>  
+Printed book photograph, toned to match the others.
 
-**47. Temple of Zeus, Aizanoi, Phrygia, begun about 92**  
+**48. Temple of Zeus, Aizanoi, Phrygia, begun about 92**  
 At 8:36, 8:49  
 Photo: Carole Raddato · CC BY-SA 2.0 · <https://www.flickr.com/photos/carolemage/37853409502/>  
 Methodius does not name a temple. His picture is a comparison, not a report of a real building.
 
-**48. City gate of Patara, Lycia, about 100. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXVI**  
+**49. City gate of Patara, Lycia, about 100. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXVI**  
 At 8:41  
 Photographed on the expeditions of 1881–82 · public domain · <https://archive.org/details/gri_33125013796509>  
 Shown for the plants rooted in its stones. Printed book photograph, toned to match the others.
 
-**49. Sarcophagi at Pinara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884)**  
+**50. Sarcophagi at Pinara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884)**  
 At 8:45  
 Photographed on the expeditions of 1881–82 · public domain · <https://archive.org/details/gri_33125013796509>  
 Cropped to leave out a man of the time. Printed book photograph, toned to match the others.
 
-**50. Gravestone set up by Boethis and Strymon for their sister Theodote, “a virgin most modest,” from Atlandy. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 303**  
+**51. Gravestone set up by Boethis and Strymon for their sister Theodote, “a virgin most modest,” from Atlandy. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 303**  
 At 9:02  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 Calder judged it probably Christian. She has no known link with Methodius or his banquet, whose speakers are characters he wrote. Printed book photograph, toned to match the others.
 
-**51. Papyrus leaf of Methodius’s Banquet, 5th–6th century. Montserrat Abbey, P.Monts. Roca 4.57**  
+**52. Papyrus leaf of Methodius’s Banquet, 5th–6th century. Montserrat Abbey, P.Monts. Roca 4.57**  
 At 9:08  
 Public domain · <https://commons.wikimedia.org/wiki/File:Methodius_of_Olympus_-_P.Monts._Roca_4.57_-_Oratio_8_(16.72-73),_3_(14.35-40,_8.60-61,_9.18-19).png>  
-It holds short extracts from the third and eighth speeches. The eighth is Thekla’s. The words quoted in the film are not on it.
+It holds short extracts from the third and eighth speeches. The eighth is Thekla’s. The words quoted in the film are not on it. The film shows the whole strip and an enlargement of its upper part.
 
-**52. Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.243**  
+**53. Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.243**  
 At 9:14  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.243>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
-**53. Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.245**  
+**54. Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.245**  
 At 9:29  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.245>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
-**54. Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.244**  
+**55. Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.244**  
 At 9:33  
 Cleveland Museum of Art · CC0 · <https://clevelandart.org/art/1965.244>  
 One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian.
 
-**55. Coin of the emperor Diocletian, struck at Antioch, 296. Yale University Art Gallery 2001.87.17649**  
+**56. Coin of the emperor Diocletian, struck at Antioch, 296. Yale University Art Gallery 2001.87.17649**  
 At 9:43  
 Yale University Art Gallery · Public domain · <https://artgallery.yale.edu/collections/objects/150679>
 
-**56. Gravestone of Gennadios, set up by his father and mother, from Suwerek. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 157**  
+**57. Gravestone of Gennadios, set up by his father and mother, from Suwerek. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 157**  
 At 10:02  
 Published 1928 · public domain in the United States · <https://archive.org/details/30081011487398>  
 The verses call him a shepherd of the flock, and say that he died most pitifully at the hands of unholy enemies. Calder took him for a priest killed in the persecution that began in 303. He is not one of the people burned in the town or the church. Printed book photograph, toned to match the others.
 
-**57. Coin of the emperor Maximinus, struck at Antioch, 310–313. Yale University Art Gallery 2001.87.18647**  
+**58. Coin of the emperor Maximinus, struck at Antioch, 310–313. Yale University Art Gallery 2001.87.18647**  
 At 10:11  
 Yale University Art Gallery · Public domain · <https://artgallery.yale.edu/collections/objects/152577>
-
-**58. Gravestone of Tatianos and Tation, made in Phrygia, 150–175. J. Paul Getty Museum**  
-At 10:20  
-Photo: Mary Harrsch · CC BY 2.0 · <https://www.flickr.com/photos/mharrsch/472480394/>  
-Not Eugenius. It is more than a century older.
 
 **59. Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340, left side of the panel. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170**  
 At 10:26  
