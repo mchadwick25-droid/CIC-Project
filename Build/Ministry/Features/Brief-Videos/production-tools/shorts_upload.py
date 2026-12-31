@@ -52,7 +52,7 @@ def main(root, out):
         d.append('No picture was made by AI. Pictures are cropped and move on screen.')
         if free:
             d.append('Photographs under Creative Commons licenses:\n' + '\n'.join(free) + '\nLicenses: creativecommons.org/licenses')
-        d.append('Other pictures are in the public domain, CC0, or without known restrictions.')
+        d.append(('Other pictures' if free else 'The pictures') + ' are in the public domain, CC0, or without known restrictions.')
         d.append('#Shorts #ChurchHistory #EarlyChristianity')
         rows.append(dict(slug=x['slug'], title=x['title'].strip('“”'), film=film, film_url='https://youtu.be/' + YT[slug], description='\n\n'.join(d)))
         assert len(x['title']) <= 100 and len(rows[-1]['description']) < 5000 and '<' not in rows[-1]['description']
