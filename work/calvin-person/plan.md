@@ -31,4 +31,8 @@
 **For Mark to decide**
 - Whether the two letters of August 1553 may stand side by side without comment. I recommend it.
 - Whether the consistory needs more room than one short passage.
-- Whether to name Bolsec.
+- Whether to name Bolsec. (Drafted unnamed.)
+- Length: about 1,235 words, over the target. If it must be shorter, the man at supper is the passage to lose.
+- A line taken out under your rule: "In what was written down that day, there is no word of Servetus." One reviewer found it memorable; the other judged it the narrator pointing at a silence.
+
+**Changed after review:** the marriage comes before the return, the losses after it; predestination sits with his teaching; the denunciation of Servetus to the Catholics is in the narrative; France's requests for pastors (1561) lead into the ending; the will follows the farewell.

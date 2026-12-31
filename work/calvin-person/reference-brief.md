@@ -20,7 +20,6 @@ John Calvin, born Noyon, 10 July 1509; died Geneva, 27 May 1564. Companion to `n
 | A son, too early, died | *Let* 1: July and 19 August 1542 | A. How long he lived is uncertain. A letter also mentions a little daughter with fever, who may be a stepdaughter. Later claims of three children are not established |
 | Idelette's death, 29 March 1549; "best companion" | *Let* 2, CCXXXVIII, to Viret, 7 April 1549 | A |
 | Preached daily every other week; lectured | *Beza* 27 | A (a friend and successor) |
-| Catechism translated | *Beza* 27: into the languages of "Germany, England, Scotland, Holland, and Spain", and into Hebrew and Greek | A. This is said of the catechism, not the *Institutes* |
 | "We are not our own" | *Inst* 3.7.1 | A |
 | "Say he is a stranger" | *Inst* 3.7.6 | A. The same passage extends to those who have injured us |
 | Strangers by the thousand | *Woz* citing Naphy: some 5,000 men registered 1549–60 | C for the figure; the influx is certain |
@@ -41,7 +40,8 @@ John Calvin, born Noyon, 10 July 1509; died Geneva, 27 May 1564. Companion to `n
 | Burned 27 October with his book | *Ril* 218–23 | A |
 | "Almost obliterated from our memories" | *Defensio*, early 1554, in *Sch* §157 | B. A second translation agrees; Latin not opened |
 | Castellio | *Contra libellum Calvini*, on Calvin §77 | A, Latin. Written 1554; circulated in manuscript; printed 1612. It goes on: Servetus fought "with reasons and writings" and should have been answered with them |
-| Carried to church | *Let* 4, late letters | A |
+| France asks for pastors; "They besiege my doors"; the workshops | *Let* 4 p. 190, to Bullinger, 24 May 1561: "Those who are in quest of them besiege my doors… our stock of preachers is almost exhausted. We have even been obliged to sweep the workshops of the working classes to find individuals with some tincture of letters and pious doctrine" | A |
+| Often ill; carried to church | *Let* 4: a letter of about 1562, "I preached to-day, but I was carried to the church"; illnesses pp. 358, 364 | A |
 | Farewell to the ministers, 28 April 1564 | *Let* 4 pp. 372–77, Jean Pinant's record | A, reconstructed from memory. The request for pardon "for having been so violent, choleric, and hasty" is from a second, anonymous record. In Pinant he also says, "I have written nothing out of hatred to any one." Pinant's record does not mention Servetus, nor do the parts of the second that Bonnet prints |
 | Ten crowns | Will, 25 April 1564, *Let* 4 p. 367 | A. The same to the college |
 | Burial | *Beza* 94: "According to his own directions, no hillock, no monument" | A. The stone shown today is a later guess |
@@ -73,7 +73,7 @@ John Calvin, born Noyon, 10 July 1509; died Geneva, 27 May 1564. Companion to `n
 
 **The Consistory** had pastors and twelve elders and met on Thursdays. It could admonish and exclude from communion; the council fined, jailed, banished and executed. Much of its work was reconciling quarrels; it also questioned people about Latin prayers and missed sermons. Jeffrey Watt's *The Consistory and Social Discipline in Calvin's Geneva* (2020) is the modern study; we could not open it.
 
-**His influence.** The French *Institutes*, the commentaries, the Geneva psalter, the Academy of 1559 and the pastors it sent out carried his teaching to France, the Netherlands, Scotland, England and beyond.
+**His influence.** The French *Institutes*, the commentaries, the catechism (which Beza, p. 27, says was put into the languages of Germany, England, Scotland, Holland and Spain), the Geneva psalter, the Academy of 1559 and the pastors it sent out carried his teaching to France, the Netherlands, Scotland, England and beyond.
 
 ## Words
 
