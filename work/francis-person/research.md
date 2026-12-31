@@ -13,6 +13,7 @@ Reusable without the narrative. File names are in `library/cic/texts/`; **L** = 
 | Vitry, HO | Historia occidentalis, `jacques-de-vitry_historia-orientalis-et-occidentalis-lat_1597.txt` |
 | Boehmer | *web*: H. Boehmer, *Analekten zur Geschichte des Franciscus von Assisi*, 1904, archive.org item `analektenzurges00boehgoog` |
 | Ernoul | *web*: *Chronique d'Ernoul*, ed. Mas Latrie, 1871, archive.org item `chroniquedernoul00ernouoft` |
+| Jordan | *web*: Chronicle of Jordan of Giano (a friar, dictated 1262, present in 1221), *Analecta Franciscana* I, 1885, archive.org item `analectafrancisc01coll` |
 | Clare | `clare-assisi_life-of-saint-clare-ascribed-to-thomas-of-celano_robinson1910.txt` |
 
 ## 1. The witnesses and what each wanted
@@ -26,7 +27,7 @@ Reusable without the narrative. File names are in `library/cic/texts/`; **L** = 
 ## 2. Youth, war, illness
 
 - Son of a cloth merchant, Pietro di Bernardone. 1 Cel 1–2 (L 914–1000): "very rich", "a shrewd trader but a most ostentatious spender", songs, soft flowing clothes, "very kindly in his dealings, very easy and affable".
-- Prison: 2 Cel 4 (L 6275–6300): a bloody battle between Perugia and Assisi; taken in chains; he was cheerful and befriended a knight nobody could bear. The date 1202 and the place Collestrada are modern reconstructions. The year in prison is from the Three Companions tradition.
+- Prison: 2 Cel 4 (L 6275–6300): a bloody battle between Perugia and Assisi; taken in chains; he was cheerful and befriended a knight nobody could bear (and says he will be "worshipped as a Saint": a hagiographer's prophecy, so the details need care). The date 1202 and the place Collestrada are modern reconstructions. The year in prison is from the Three Companions tradition.
 - Long illness, 1 Cel 3: afterwards he walked out on a stick and nothing in the fields or vineyards gave him pleasure (L 1005 ff.). He then set out to fight in Apulia, and turned back (1 Cel 4–7).
 
 ## 3. Lepers
@@ -34,7 +35,7 @@ Reusable without the narrative. File names are in `library/cic/texts/`; **L** = 
 - Testament (Robinson L 5368–5376; Opuscula L 2822–2831): *Dominus ita dedit mihi fratri Francisco incipere facere poenitentiam, quia, cum essem in peccatis, nimis mihi videbatur amarum videre leprosos; et ipse Dominus conduxit me inter illos, et feci misericordiam cum illis. Et recedente me ab ipsis, id quod videbatur mihi amarum, conversum fuit mihi in dulcedinem animi et corporis. Et postea parum steti et exivi de saeculo.*
 - 1 Cel 17 (L 1475–1500): he washed them and wiped their ulcers; earlier he had held his nose at the sight of their houses two miles off; one day he met a leper and kissed him.
 - 2 Cel 9 (L 6509 ff.) turns the leper into a vanishing, miraculous visitor. The Testament and First Life do not.
-- Mirror 58 (L 4133–4215; Latin L 18985): *Ipsos autem leprosos vocabat beatus Franciscus fratres christianos.* He once hinted that a brother should not bring a badly afflicted man out to the church; ashamed at having shamed the man, he ate from one dish with him, blood from the man's fingers running into it. "He that saw this did write the same."
+- Mirror 58 (L 4133–4215; Latin L 18985): *Ipsos autem leprosos vocabat beatus Franciscus fratres christianos.* He once reproved Brother James for bringing a badly afflicted man out to the church ("Thou shouldst not lead these Christians abroad"); fearing he had shamed the man, he ate from one dish with him, blood from the man's fingers running into it. "He that saw this did write the same."
 - Rule of 1221, ch. 9 (Opuscula L 1552): the brothers should be glad to live among the poor, the weak, the sick and lepers and beggars by the road.
 - At the end he "wished once more to return to the service of lepers" (1 Cel 103, L 4624).
 
@@ -42,7 +43,7 @@ Reusable without the narrative. File names are in `library/cic/texts/`; **L** = 
 
 - 1 Cel 8–15 (L 1189–1435). He sold his father's scarlet cloth and the horse at Foligno, and tried to give the money to the priest of San Damiano, who would not take it; he threw it on a windowsill. The father shut him in a dark place, with blows and chains; the mother loosed him. The father wanted the money back, and had him renounce his property before the bishop. Francis stripped completely; the bishop covered him with his mantle.
 - 2 Cel 12 (L 6601–6640) adds that the bishop told him he might not spend ill-gotten money on sacred purposes, and the words: "Henceforth I may freely say 'our Father who art in heaven,' not any more 'father Pietro di Bernardone'". These words first appear about twenty years later than the First Life.
-- We hear nothing in the father's own voice. By the sources' own account he had been robbed of cloth, horse and price.
+- We hear nothing in the father's own voice. Celano does not say whose the cloth was; that it was the family business's stock is a reasonable inference, supported by the father's demand and the bishop's "ill-gotten" (2 Cel 12). The money was found on the windowsill and returned (1 Cel 14; 2 Cel 12).
 
 ## 5. The brothers
 
@@ -58,10 +59,13 @@ Reusable without the narrative. File names are in `library/cic/texts/`; **L** = 
 
 ## 6. The sultan, 1219
 
-- **Vitry, letter of early 1220** from Damietta (Boehmer p. 101, L 8128–8145 and just above): "The master of those who founded that order, when he had come into our army, burning with zeal for the faith, crossed to the army of the Saracens, and when he had preached the word of God to the Saracens for many days, he accomplished little. But the sultan, king of Egypt, asked him in private to pray to the Lord for him, that by divine inspiration he might hold to the religion which most pleased God." (*modicum profecit*). The OCR has *ab eo petiit*; "in private" (*secreto*) stands in the critical edition by Huygens, not seen, and is not relied on.
+- **Vitry, letter of early 1220** from Damietta (Boehmer p. 101, L 8128–8145 and just above): "Their master, who founded that order, when he had come into our army, burning with zeal for the faith, crossed to the army of the Saracens, and when he had preached the word of God to the Saracens for many days, he accomplished little. But the sultan, king of Egypt, asked him to pray to the Lord for him, that by divine inspiration he might hold to the religion which most pleased God." (*modicum profecit*). Text here: *ab eo petiit, ut Domino supplicaret*. In the same letter, just before, Vitry calls the order "very dangerous", because young and untested men, who should first have been trained in a convent, were sent two by two through the whole world.
+- Vitry was an eyewitness of Francis: *Vidimus primum huius ordinis fundatorem*, "we have seen the first founder of this order, a simple and unlettered man, beloved of God and of people" (HO, L 19417 ff.).
 - **Vitry, HO ch. 32** (L 19420–19460; Boehmer pp. 104–105): seized on the way he said, "I am a Christian; take me to your lord"; heard "for some days"; sent back "with all reverence". Also: Muslims gladly listen to the brothers until they openly contradict Muhammad, then beat them and drive them out.
 - **Ernoul ch. 37** (L 19400–19560): two unnamed clerks ask the legate's leave; he neither gives nor forbids it. The sultan's scholars say the law requires their heads; he refuses, because they had risked death for his soul; offers gifts; they ask only for food; he sends them back safely.
 - 1 Cel 57 (L 2895–2937): beaten by soldiers, honourably received; the sultan "deeply stirred"; Francis sought martyrdom. 2 Cel 30: warned the crusaders against a battle (29 August 1219).
+- He went to preach and to convert (Vitry, Ernoul, Celano); Celano adds the desire for martyrdom. In January 1220 five of his friars were killed in Morocco.
+- Jordan ch. 10: not knowing the language, he cried "Soldan, Soldan!" while being beaten; well received, and looked after in his illness.
 - No contemporary Muslim account is known to name him. John Tolan: "we in fact know very little about this event" (*web*, European Review 16.1, 2008, abstract). The trial by fire is Bonaventure's, forty years on.
 - Rule of 1221, ch. 16 (Robinson L 3815–3860): two ways among Muslims: "not to make disputes or contentions; but let them be 'subject to every human creature for God's sake,' yet confessing themselves to be Christians"; and, when they see it pleases God, to announce the word so that people may believe and be baptized.
 
@@ -95,7 +99,7 @@ Reusable without the narrative. File names are in `library/cic/texts/`; **L** = 
 - Testament (Robinson L 5590–5640): "I worked with my hands and I wish to work"; "not to put glosses on the Rule or on these words". Also a hard clause (L 5565–5585): brothers who changed the office or "are not Catholics" are to be guarded "day and night as a prisoner" and handed on to the cardinal.
 - Mirror 124 (L 9062 ff.): carried down to the Portiuncula, he had the litter set down by the hospital on the road and blessed the city he could no longer see.
 - 2 Cel 214–215 (L 13500 ff.): laid naked on the ground; his guardian *lent* him a tunic. Died evening of 3 October 1226 (sources reckoning from sunset say 4 October).
-- Canonized 16 July 1228. **Quo elongati**, 28 September 1230 (Sabatier L 31815–31945): Gregory IX, his old friend the cardinal, tells the brothers they are not bound by the Testament, *ad mandatum illud vos dicimus non teneri*, since he could not bind them without the ministers' consent.
+- Canonized 16 July 1228. **Quo elongati**, 28 September 1230 (Sabatier L 31815–31945): Gregory IX, his old friend the cardinal, tells the brothers they are not bound by the Testament, *ad mandatum illud vos dicimus non teneri*, on two grounds: he could not bind them without the consent of the brothers, above all the ministers; and he could not bind a successor, "since equal has no authority over equal". Gregory credits him with a "pious intention", and says envoys of the brothers had asked. He had himself helped in making the Rule.
 
 ## 11. Commonly told, not his or late
 
@@ -107,3 +111,14 @@ Reusable without the narrative. File names are in `library/cic/texts/`; **L** = 
 ## 12. Words
 
 *facere poenitentiam* (to "do penance": to turn one's life round, not a list of punishments); *minores*; *fratres christiani* for lepers; *misericordia*; *idiotae* (unlettered); *sora, frate*; *pazzo*.
+
+## 13. Added after the research review
+
+- **1219–1221, Jordan chs. 11–17** (*Analecta Franciscana* I, pp. 4–7). While he was in the East his two vicars added new fasts. A lay brother crossed the sea to tell him. Meat was on the table; "Sir Peter, what shall we do?" "Ah, Sir Francis, whatever you please, for you have the power." "Let us eat, then, according to the Gospel, what is set before us." Brother Philip had got papal letters to protect the Poor Ladies, against the wish of Francis, "who wanted to overcome everything by humility rather than by the power of judgment". John of Capella had begun a new order of lepers, men and women. Francis went not to the troublemakers but to the pope, and lay outside his door till he came out: "Father Pope, God give you peace." He asked for one man to turn to: the lord of Ostia, Cardinal Ugolino. So he himself sought the Church's oversight.
+- 22 September 1220: Honorius III requires a year's probation before entry (Boehmer p. 127). About three thousand brothers came to the chapter of 1221 (Jordan 16; the Mirror says five thousand).
+- Rule: the long text of 1221 was not papally sealed; the shorter one was, on 29 November 1223. Ugolino says in Quo elongati that he helped in making it and in getting it confirmed.
+- **Religious setting.** Lay movements of poverty and preaching came before him: the Waldensians, condemned in 1184, and the Humiliati, partly reconciled in 1201. In May 1220 the pope had to defend the friars in France against suspicion of heresy (Boehmer p. 127). This lies behind his insistence on priests, the sacraments and "Catholic" brothers.
+- **Greccio, Christmas 1223** (1 Cel 84–87, L 3847 ff.): manger, hay, ox and ass; torches; he sang the Gospel as a deacon ("a Levite") and said "Bethlehem" like a bleating sheep.
+- **San Damiano crucifix**: speaks only in 2 Cel 10 (L 6540 ff.), twenty years after the First Life, which tells of his coming to the church without it.
+- **The hospital on the road** (Mirror 124): the text does not call it a lepers' hospital. Sabatier's note places it at the "Spedaletto", distinct from the leper house of San Rufino d'Arce. So it is not used to join beginning and end.
+- Canticle: usually dated 1225; Mirror 100 says "two years before his death". Stages of composition rest on the companions' memories.
