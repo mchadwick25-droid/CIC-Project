@@ -1,6 +1,6 @@
 # Reference Brief: The Lord of the Land
 
-*The first Christians of Aksum, in the fourth century*
+*King Ezana and the first Christians of Aksum, in the fourth century*
 
 **Abbreviations.** RIÉ: Bernand, Drewes and Schneider, *Recueil des inscriptions de l'Éthiopie* (1991), the numbers scholars use. DAE: Littmann, *Deutsche Aksum-Expedition* IV (1913), public domain. Hatke: *Aksum and Nubia* (New York University, 2013), open access. Butts: "Ezana of Aksum: The First Christian African King," *Aethiopica* 28 (2025), 7–38. Rufinus: *Church History* 10.9–10, ed. Mommsen (1908), pp. 971–973. NPNF: *Nicene and Post-Nicene Fathers*.
 
@@ -22,7 +22,7 @@ No sermon, prayer, letter, church rule or list of believers from Aksum can be se
 | The ship, the tree, the lessons, the two offices, the queen, the merchants, Athanasius's words | Rufinus | Reported |
 | Rufinus calls the country India, and names neither the king nor a royal conversion | Rufinus; Butts pp. 16, 22 | Firm |
 | The emperor's letter to Ezana and his brother | Constantius II, 356–357, quoted by Athanasius, *Defence before Constantius* 31 (NPNF 2.4, pp. 250–251) | Firm, though it reaches us through Athanasius |
-| People came to the faith "in numbers beyond counting" after the bishop's return | Rufinus p. 973: *infinitus numerus barbarorum converteretur ad fidem*, with "it is said" of the accompanying miracles | Reported; no other witness |
+| People came to the faith "in numbers beyond counting" after the bishop's return | Rufinus p. 973: *infinitus numerus barbarorum converteretur ad fidem*, with "it is said" of both the miracles and the conversions | Reported; no other witness |
 | Ezana, son of Ella Amida, and also son of Mahrem | RIÉ 188 names both; RIÉ 189 only Ella Amida | Firm |
 | Abba Salama, and why | Ethiopian *Synaxarium*, 26 Hamle, tr. Budge (1928), pp. 1164–1165 | Later memory |
 | Second throne: Lord of Heaven, Lord of the Land, the Noba, the towns, the drowned, the counts | RIÉ 189 = DAE 11 | Firm as the king's account |
@@ -57,11 +57,11 @@ No sermon, prayer, letter, church rule or list of believers from Aksum can be se
 
 **The fifty captives.** Littmann had "no doubt" that they were killed, because they are listed with cattle. The stone does not say it.
 
-**"He does no injustice to the peoples."** Hatke reads a statement about God's or the king's just victory; Littmann and Munro-Hay, a promise to reign justly.
+**"And he speaks of justice, and of doing the peoples no wrong."** Hatke reads a statement about God's or the king's just victory; Littmann and Munro-Hay, a promise to reign justly.
 
 **The Noba and Kush.** The counts cover the whole war, which reached the towns of Kush as well as the Noba (Hatke p. 128).
 
-**The boats.** Hatke: they sank overloaded. Littmann and Munro-Hay: Ezana's men sank them. The narrative says only that they sank. Later the stone says his troops killed, took captives and threw people into the water at two towns up the river.
+**The boats.** Hatke: they sank overloaded. Littmann and Munro-Hay: Ezana's men sank them. The narrative says only that they sank. Later the stone says his troops killed, took captives and threw people into the water at two towns of Kush, up the river (Alwa and Daro).
 
 **Was Beher the land?** The common noun *beher* means land. Littmann argued that the god Beher was the sea god, set beside Astar for heaven and Medr for earth, and that *Egzia Beher* did not mean the lord of that god. Butts takes the god as "land" personified, and the later phrase as open to being heard in the old way or the new. The narrative follows Butts for the meaning, and says that no one recorded what people understood.
 

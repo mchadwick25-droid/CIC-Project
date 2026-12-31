@@ -1,6 +1,6 @@
 # Plan: The Lord of the Land
 
-*Working title. The first Christians of Aksum, about 330 to 400*
+*Working title. King Ezana and the first Christians of Aksum, about 330 to 400*
 
 **Form.** There is not enough for a tradition profile. No Aksumite believer outside the palace is named or quoted, and no sermon, prayer or rule of these years survives. The honest form is a historical story carried by the king's own stones, with the community seen where the evidence shows it.
 
@@ -34,7 +34,7 @@
 
 **Dates.** The story runs about 330 to 400. For 400 to 451 almost nothing survives, so 451 is not used.
 
-**Length.** Target 1,000 words, about 7 minutes.
+**Length.** Target 1,000 words, about 7 minutes. The draft came out near 1,140, about 8; see `review.md`.
 
 **For Mark to decide**
 1. Story rather than tradition profile.
