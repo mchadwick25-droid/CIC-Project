@@ -11,6 +11,11 @@ A companion to the narrative. It records where each claim comes from, how firm i
 - **Günther**: Johann Christian Günther, "Die schmerzliche Erinnerung der Jugendjahre", *Sämtliche Werke* 2 (Leipzig, 1931), 173–176. zeno.org/nid/20004974573.
 - **Metasch**: Frank Metasch, "Schlesien und die Altranstädter Konvention von 1707", lecture, 2007. jbc.jelenia-gora.pl/Content/2170/download.
 - **Zapke**: Alfred Zapke's bicentenary history of the Hirschberg church, in Polish translation by Henryk Dąbkiewicz. jbc.jelenia-gora.pl/Content/60152/download.
+- **Arnsdorf**: Amand Barsch, Catholic priest at Arnsdorf (now Miłków), manuscript chronicle of 1804, hostile to the bush preachers; with essays by Ullrich Junker and by a Catholic priest named Sommer. Transcribed by Junker, 2013. jbc.jelenia-gora.pl/Content/14531/Buschprediger_Arnsdorf.pdf. Pages are the PDF's own.
+- **Fuchs**: Pastor Fuchs, *Reformation und Gegenreformation im Kreise Hirschberg*, reprint 2017. jbc.jelenia-gora.pl, Content/26625. Lutheran.
+- **Museum**: Schlesisches Museum zu Görlitz, *500 Jahre evangelisches Leben in Schlesien*, exhibition booklet. schlesisches-museum.de.
+- **Schmid**: Pia Schmid, article in *Mäetagused* 74 (2019), in Estonian, comparing Silesia in 1707–08 with Herrnhut in 1727. doi.org/10.7592/MT2019.74.schmid.
+- **Cranz**: David Cranz, *The Ancient and Modern History of the Brethren* (London, 1780). The Moravians' own historian. In our Library.
 
 **Three cautions.** London and the Fortsetzung share reports, so their agreement is not independent confirmation. Nearly every quoted child reaches us through an adult with a point to make. Günther is the one participant we can name; he wrote as a grown man, in verse.
 
@@ -18,10 +23,19 @@ A companion to the narrative. It records where each claim comes from, how firm i
 
 | In the narrative | Source | Firmness |
 |---|---|---|
+| The lantern in the fir tree | Arnsdorf pp. 40–41: the *Pörschelstein* near Seidorf. By day the lookout signalled with cloths | Oral tradition, written down in 1804 by a priest with no wish to glorify it. Told in the narrative as what old people said |
+| More than six hundred churches taken in the emperor's own principalities; pastors driven out | Museum p. 16 (over 650); Arnsdorf p. 45 dates the taking to 1654; Zapke pp. 8, 86 | Firm; totals differ between accounts |
+| Long walks to churches over the border; secret worship in woods and among rocks; "bush preachers" | Museum p. 16; Fuchs p. 15; Arnsdorf pp. 16–19, 67 | Firm |
+| The governor's order to hunt them | Christoph Wenzel von Nostitz, 20 October 1698, printed in Arnsdorf pp. 20, 66–67: on pain of life and limb. It lists nine meeting places round Hirschberg | Firm |
+| The raid of 1699 | 27 September 1699, near Boberröhrsdorf: Arnsdorf pp. 19–20, 190; Fuchs pp. 15–16. The preacher was Gottfried Neumann, the priest Friedrich Scheckel | Raid, arrest and stone firm. The long imprisonment is reported ("are said to"): Sommer says at Neisse, others at Jauer |
+| Swedish army marching through in autumn 1707 | Arnsdorf pp. 74–75: a cavalry regiment at Hirschberg in September; Scharff p. 12 | Firm |
+| Grown-ups watching, a thousand on the wall, weeping; alehouses little visited | London pp. 12–13, the same town as the lanterns and benches | One letter, by a supporter |
+| Wild children weeping over their past; some of the worst now leaders | London p. 15; Fortsetzung p. 8 | Reported by supporters |
+| Many believed it the work of God | Fortsetzung p. 2 ("this work of God"), pp. 5–8; Arnsdorf p. 123 | Firm |
 | 13 January 1708, the bleaching ground by the river Bober, morning and evening, many older people present | Zeller S. 19 | Firm for Hirschberg |
 | Moved upstairs in the bleaching house because of wet, cold weather | Zeller S. 19–20. He adds "perhaps also" the persuasion of sensible friends | Firm |
 | Order of prayer; a boy chosen by the children; Psalm 5:2–4; Lord's Prayer; catechism; "Verleih uns Frieden" | Zeller S. 20–21 gives opening words. Psalm wording from Luther's Bible; peace prayer from Luther's hymn (Project Gutenberg 417) | Firm that these were listed; Zeller describes them after the move indoors. His list also has "deal not with us according to our sins", a penitential psalm, the litany and a dozen hymns and prayers |
-| Latin words around the top of the house | Zeller S. 19: *Da pacem, Domine, in diebus nostris* | Zeller, writing years later, says the words "stand" there; that they were there in 1708 is likely, not stated. Luther's hymn is his German version of this prayer. Zeller does not point out the link, and no source says the children noticed it |
+| (Brief only) Latin words around the top of the house | Zeller S. 19: *Da pacem, Domine, in diebus nostris* | Zeller, writing years later, says the words "stand" there; that they were there in 1708 is likely, not stated. Luther's hymn is his German version of this prayer. Zeller does not point out the link, and no source says the children noticed it |
 | Lutherans in Breslau kept churches | Metasch, p. 2 | Firm |
 | Hirschberg without a Lutheran church for more than fifty years; the nearest many miles away | Zapke: keys taken 30 September 1650. Other local accounts say 1654. Prayer printed in the district: "the way to church is very long" (Zeller S. 31) | Firm; exact year differs |
 | Sweden's king, the treaty, churches elsewhere returned, none promised to Hirschberg | Text of the treaty in Zeller S. 11–17, §§1, 3, 10; Metasch pp. 4–5. Signed 1 September 1707. Where public Lutheran worship was forbidden, §3 did protect worship at home, teaching, and going to services elsewhere, and forbade forced conversion | Firm |
@@ -30,7 +44,7 @@ A companion to the narrative. It records where each claim comes from, how firm i
 | The oldest about fourteen | Fortsetzung p. 3: "about 13 to 14". London p. 2: not past 14 | Firm in outline, for the meetings generally. No source gives the ages of the children at Hirschberg |
 | No one had put them up to it | Fortsetzung p. 8; London p. 27 | Reported as the usual answer everywhere, by a supporter. Scharff (p. 12) agrees that no parent or teacher first ordered it, but thinks adults prompted it unawares |
 | Children meeting across much of Silesia that winter | Zeller S. 19 ("the greatest part"), S. 22 (over a third, by one report); London p. 2 | Firm in outline |
-| Scharff and the two listening boys | Scharff p. 14 | Firm as his account. He was being told of the meetings, not describing them |
+| (Brief only) Scharff and the two listening boys | Scharff p. 14 | Firm as his account. He was being told of the meetings, not describing them |
 | Lanterns, benches, the miller's desk | London p. 12, one town, printed "Pockenheim", probably Bolkenhain | One letter |
 | The rod | Fortsetzung p. 3; London p. 4; Scharff p. 8 also reports punishments, copied from soldiers | Firm that it was reported by both sides |
 | The stones | Fortsetzung p. 7; London p. 25, "one place", unnamed. No report says any were thrown | One report |
@@ -59,6 +73,14 @@ All are modernized or translated for the ear.
 
 **Did their prayers win the churches?** No source we opened claims to know. The treaty came before the meetings at Hirschberg. Two writers who lived through those years come near the question. Zeller opens (S. 3) by saying God had guided the emperor's heart, at Sweden's pleading; he does not credit the children. Günther wondered whether their daily crying to heaven had "perhaps" turned away some of the country's troubles. Those are their beliefs. The extra six churches came through bargaining between the emperor's side and the Swedish envoy Stralenheim; Metasch, citing Norbert Conrads, credits Hirschberg's especially to him. Zeller sets hoping, petitioning and praying side by side. What God did is left to the listener.
 
+**Hidden church, or free one?** Both, by place. In the emperor's own principalities, Hirschberg's among them, public Lutheran worship was forbidden apart from three "peace churches". Breslau kept its churches throughout. The treaty of 1707 allowed worship at home in the forbidden districts. Those who met in the woods sometimes came armed, and there were wounded on both sides (Arnsdorf p. 24).
+
+**An awakening?** Its supporters in 1708 called it a work of God, and modern historians place it among the revivals of persecuted Protestants in Bohemia, Moravia and Silesia (Ward, as cited by Schmid and Swensson). Its critics called it imitation and disorder. The narrative shows what was reported and who believed what.
+
+**The Swedes, or the forest?** Günther, Scharff and others credit the Swedish soldiers. Schmid, following G. Eberlein (1899), thinks the first mountain meetings drew on secret worship the children had seen or heard of, and says the army never reached the mountains. The Arnsdorf chronicle puts a Swedish regiment at Hirschberg in September 1707. The narrative sets the two side by side and draws no conclusion.
+
+**The Moravians.** There is a real connection. Cranz (p. 279) writes that Moravian emigrants, passing through Silesia on their way to Herrnhut in the 1720s, came to know many sincere people, and that "a new life had taken place among the so-called Praying Children of 1706, now grown up"; brethren from Herrnhut later visited such people quietly. (He is a year or so early.) Schmid says the children of Herrnhut, who had an awakening of their own in August 1727, had heard of the praying children of Silesia. We have not seen a Herrnhut document of 1727 that says so, and Cranz's account of that awakening (pp. 119–120) does not mention Silesia. So: contact is well attested; that one awakening caused the other is not. It belongs to a connected piece on Herrnhut.
+
 **Where did it begin?** Sprottau, says the *Fama*. The mountains, says a letter from Breslau. Villages in October 1707, after the Swedish army passed, say other reports (Zeller S. 21–22). Supporters made much of its spreading through five principalities in five days. Scharff thought it passed naturally from place to place.
 
 **Why outdoors?** Not simply for want of a church: children met this way in Breslau, which had Lutheran churches. The Swedish example is the explanation best supported, by friend, critic and participant.
@@ -76,6 +98,7 @@ All are modernized or translated for the ear.
 ## Words
 
 - ***Gnadenkirche***, church of grace. The six churches of 1709. *Gnade* is the ordinary German word for God's grace; here it is the favour of a ruler, because the treaty did not oblige him to grant them (Metasch p. 5). Zeller uses it (S. 4). Not to be confused with the three earlier "peace churches".
+- ***Buschprediger***, bush preachers. The word in the governor's order of 1698, where they are "highly suspect". Zapke says it was a mocking name.
 - ***Bethende Kinder***, praying children: the words in the critics' titles (Scharff, Neumann). The friendly titles say *Kinder-Andacht*, children's devotion. We have not found what they called themselves.
 - **Peace.** Asked what they prayed for, children answered "for dear peace, and to obtain the churches" (Fortsetzung p. 8). In the prayers this is peace in the land: the emperor was at war, and they prayed for him (Zeller S. 19, 24).
 
@@ -97,6 +120,8 @@ Checked 31 December 2026 against the phonetic entries in German and English Wikt
 **Places today:** Hirschberg is Jelenia Góra; Breslau is Wrocław; Friedeberg is probably Mirsk; Striegau is Strzegom.
 
 ## Left out, and why
+
+- **Scharff and the listening boys**, and **the Latin prayer on the bleaching house**. Good, and cut to make room for the hidden church. Both are sourced above.
 
 - **The locked room.** A father shut in his son and daughter; the boy proposed to jump from the window, saying God would keep them safe (London pp. 5–6). Unnamed, unplaced, and shaped like a moral tale.
 - **The cowbells.** In the Sagan district some Catholics mocked the children with cowbells. "Toll as long as you will," they answered, "in time we shall get better Churches and Bells" (London p. 8).

@@ -102,3 +102,12 @@ Working notes, reusable without the narrative. Translations from German are ours
 ## Places
 
 Hirschberg = Jelenia Góra. Friedeberg = probably Mirsk. Sprottau = Szprotawa. Breslau = Wrocław. Landeshut = Kamienna Góra. Schmiedeberg = Kowary. Striegau = Strzegom. Sagan = Żagań. Modern names from general knowledge; confirm, with pronunciations, for the Brief.
+
+## Added after Mark listened, 31 December 2026
+
+Mark: the flow was confusing, and the underground, persecuted church and the awakening were not clear. He also asked about the Moravians. New sources opened: Arnsdorf (Barsch 1804, with Junker and Sommer), Fuchs, Schmid 2019, Cranz 1780. Locations are in the Brief.
+
+- Secret worship near Hirschberg: guarded; lantern in a fir at night, removed as the signal to flee (Arnsdorf pp. 40–41); meetings in inns and houses in winter, still going on in 1704–1710 (p. 42).
+- Pastor Sibeth, driven from Seidorf, preached at the Finkenberg half a German mile from Hirschberg; many Hirschbergers attended and were punished (Arnsdorf p. 18).
+- Barsch on the praying children (pp. 122–123): older people were drawn to join them; most were Lutheran, but Catholic and some Jewish children too. He cites a printed chronicle, so this is not independent. Meetings again in 1730, when a priest who warned the children off was beaten by adults (pp. 121–124).
+- After the promise of churches some Lutherans also abused Catholic clergy and churches (pp. 71, 120–121).
