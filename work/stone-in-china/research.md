@@ -75,3 +75,15 @@ Not opened, and worth consulting before the final text: Pelliot's posthumous edi
 ## The name
 
 "Nestorian" was given from outside. The stone says Luminous Teaching, and "the luminous congregations of the East". For the Reference Brief.
+
+## Supplementary research, 31 December 2026 (context and significance)
+
+Sources opened: *Jiu Tangshu* 9, 10, 18A, 120; *Tang huiyao* 47, 49; the Buddhist catalogue T2157 ch. 17 in Chinese; the Luoyang pillar in transcription; Li Zhizao's note of 1625; the *Religions* 16 (2025) 565 article on the catalogue; the publisher's summaries of von Glahn ch. 6 and Fitzgerald's chapter. Details, wording and firmness are in the Reference Brief, claim by claim.
+
+Refused or unreadable to us: Zhang 2025 (Brill); Fitzgerald's chapter; Li Tang and Nicolini-Zani on the Luoyang pillar; Deeg 2013; Zhu Pingyi's 2020 study of commentaries on the stone; Ge Chengyong on the pillar and motherhood.
+
+What changed the picture:
+- Chang'an fell in 756, twenty-five years before the stone. The ode says of Suzong: 止沸定塵。造我區夏, "he stilled the boiling, settled the dust, and made our land anew" (line 29).
+- The sentence after "now we see this man" gives the monument's own purpose. Its scope is open.
+- The heir at Luoyang uses the stone's image, the luminous sun hung in the dark halls, for his mother.
+- The decree of 845 is mainly about Buddhist wealth, labour and family duty; the foreign clergy come at the end.
