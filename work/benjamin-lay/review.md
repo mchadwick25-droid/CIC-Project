@@ -44,3 +44,8 @@ No false claim; every new quotation exact. Fixed as advised: the book unfinished
 - **Repaired:** who blamed whom; what the yearly meeting was; the owners' duty; "friend" and "Friend".
 
 **Reviewer, final wording:** ready, with two sentences changed as the reviewer worded them ("In the meeting"; the owners' duty). Open before recording: Herrold's article or its manuscript; pronunciations.
+
+# Finishing pass
+
+## Fresh first-time listener on the completed wording
+**Sound; nothing required.** The jump to 1754 was clear, and its echoes heard unprompted. Esther's six-year wait "clear at once"; not taken for one of the eight; "manumitted" understood as release in law, at once or later. Sarah's death "the most moving moment". Would send it to a friend. Repaired: the newspaper notice, half heard as an answer to the sword; the visitor's news, crowded by ear.
