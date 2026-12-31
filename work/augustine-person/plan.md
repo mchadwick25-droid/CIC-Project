@@ -2,7 +2,7 @@
 
 **The question** (guides the piece; not spoken): What did this man want, and what did he come to believe that wanting is?
 
-**The central experience, in one sentence.** A man who loves people hard, and keeps losing them, comes to believe that love is the weight that carries every human being, and that it is made for God; then others tell him what that belief costs.
+**The central experience, in one sentence.** A man who loves people hard, and keeps losing them, comes to believe that love is the weight that carries every human being, and that it is made for God; then others tell him what that belief costs. (Sharpened after the plan review: he could not make himself want what he wanted to want, and concluded that wanting is given.)
 
 ## Ways in
 
@@ -13,11 +13,11 @@
 ## Movement (in order of time)
 
 1. **The friend.** Thagaste, North Africa, about 375. Loss.
-2. **The woman.** Carthage to Milan. A son. The parting; her vow; what he leaves unsaid. Years later, what he wrote of a man who does such a thing.
+2. **The woman.** Carthage to Milan. A son. The parting, for a marriage he and Monica arranged; her vow; her name left unsaid.
 3. **The garden, Milan, 386: the turn.** His mind is persuaded; his will is not. He can command his hand but not his will. The child's voice. He tells it to God eleven years later, for others to overhear.
 4. **Monica.** She dies on the way home. He holds back his tears, then weeps. Their son dies soon after.
-5. **Hippo: what wanting is.** Seized and made a priest. "My weight is my love." The people shout, and he tells them it was longing.
-6. **The hard side of the same belief.** "Who has it in his power that something should delight him?" So the wanting itself is a gift: "Give what you command." Pelagius objects. Then why is it not given to all, and what of babies? Julian, in his own words.
+5. **What wanting is.** Seized and made a priest at Hippo. "Who has it in his power that something should delight him?" The wanting is a gift (about 396). Then "My weight is my love." A congregation shouts at a verse, and he tells them why (place not known).
+6. **The hard side of the same belief.** "Give what you command." Pelagius objects. Inherited guilt; why not to all? "Unsearchable." Julian, in his own words.
 7. **The end.** The siege, the psalms on the wall, the closed door.
 
 **Ending.** The sheets on the wall and his request that no one come in. No summing-up.
@@ -26,7 +26,7 @@
 
 **A sentence at most, or none:** force against the Donatists; captives.
 
-**Left to the Brief or to other pieces:** the pears, Cicero, the Manichees' teaching, Ambrose's preaching, Platonist books, Ostia vision, *City of God*, the Trinity, the Donatists and the conference of 411 (*Many Grains*; the Carthage draft), daily work as judge, the table verse, the philosophers and his later influence.
+**Left to the Brief or to other pieces:** the pears, Cicero, the Manichees' teaching, Ambrose's preaching, Platonist books, Ostia vision, *City of God*, the Trinity, the Donatists and the conference of 411 (*Many Grains*; the Carthage draft), daily work as judge, the table verse, *On the Good of Marriage* 5.5, the philosophers and his later influence.
 
 **A word of his own:** *pondus*, weight. One is enough.
 
@@ -38,3 +38,5 @@
 
 1. The line chosen is love and loss, then what he made of it. It leaves out *City of God* and Ambrose's part in his conversion. Is that right for a listener who knows him already?
 2. The hard teaching is given through those who objected, not weighed by the narrator.
+3. The passage in *On the Good of Marriage* where he judges a man who puts away such a woman is in the Brief only: whether he means himself is an inference, and his words on the woman are harsher than they first look.
+4. His defence of force against the Donatists is not in the narrative, because *Many Grains* tells it. A listener who hears only this piece will not learn of it. One sentence would add it.
