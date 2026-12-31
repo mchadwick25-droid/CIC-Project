@@ -11,12 +11,6 @@
   "source": "https://www.flickr.com/photos/archer10/5144378820/",
   "note": "Justin lodged above a bath in Rome that has not been found. These baths are at Ostia, the port of Rome, and were finished in 139 under Antoninus Pius."
  },
- "baths-mosaic.jpg": {
-  "caption": "Mosaic floor, Baths of Neptune, Ostia, about 139",
-  "credit": "Photo: Institute for the Study of the Ancient World · CC BY 2.0",
-  "source": "https://www.flickr.com/photos/isawnyu/4727989399/",
-  "note": "Justin lodged above a bath in Rome that has not been found. These baths are at Ostia, the port of Rome, and were finished in 139 under Antoninus Pius."
- },
  "nablus.jpg": {
   "caption": "Nablus and Mount Gerizim, colour print, about 1890–1900",
   "credit": "Photo: Snapshots of The Past · CC BY-SA 2.0",
@@ -46,58 +40,11 @@
   "source": "https://www.flickr.com/photos/pavdw/52430825600/",
   "note": "The upper parts are later building."
  },
- "cappadocia.jpg": {
-  "caption": "Cappadocia, Turkey",
-  "credit": "Photo: Andrew Otto · CC BY-SA 2.0",
-  "source": "https://www.flickr.com/photos/ottomatona/4648210127/"
- },
  "sacrifice.jpg": {
   "caption": "Marcus Aurelius sacrificing before the temple of Jupiter, marble relief, 176–180. Capitoline Museums, Rome",
   "credit": "Photo: Anthony Majanlahti · CC BY 2.0",
   "source": "https://www.flickr.com/photos/antmoose/17433806/",
   "note": "It shows the emperor, not the trial."
- },
- "cloak.jpg": {
-  "caption": "Seated philosopher in his cloak, marble statuette, Roman, 1st or 2nd century. Metropolitan Museum of Art 24.73",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/251460"
- },
- "chrysippus.jpg": {
-  "caption": "Chrysippus the Stoic, marble, Roman, 1st century. Metropolitan Museum of Art 24.243",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/251787"
- },
- "antoninus-coin.jpg": {
-  "caption": "Bronze coin of Antoninus Pius, 143–144. Metropolitan Museum of Art 08.170.123",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/248044"
- },
- "globe.jpg": {
-  "caption": "Globe, wall painting from the villa of P. Fannius Synistor, Boscoreale, about 50–40 BC. Metropolitan Museum of Art 03.14.2",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/247006"
- },
- "lamp-2.jpg": {
-  "caption": "Clay oil lamp, Roman, late 1st or early 2nd century. Metropolitan Museum of Art 17.194.879",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/250105"
- },
- "antoninus.jpg": {
-  "caption": "Antoninus Pius, marble, about 138–161. Metropolitan Museum of Art 33.11.3",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/253386"
- },
- "man-2.jpg": {
-  "caption": "Portrait of a thin-faced man, Egypt, 140–170. Metropolitan Museum of Art 09.181.3",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/547858",
-  "note": "A real person of the time, not anyone in the story."
- },
- "young-woman.jpg": {
-  "caption": "Portrait of a young woman in red, Egypt, 90–120. Metropolitan Museum of Art 09.181.6",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/547860",
-  "note": "A real person of the time, not anyone in the story."
  },
  "rome-woman.jpg": {
   "caption": "Portrait of a young woman, marble, Roman, 150–175. Metropolitan Museum of Art 23.160.6",
@@ -110,17 +57,6 @@
   "credit": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Head_Platon_Glyptothek_Munich_548.jpg"
  },
- "marcus-coin.jpg": {
-  "caption": "Silver coin of the emperor Marcus Aurelius, 176–177. Metropolitan Museum of Art 08.170.332",
-  "credit": "Metropolitan Museum of Art · Public domain",
-  "source": "https://www.metmuseum.org/art/collection/search/248048"
- },
- "orant.jpg": {
-  "caption": "A woman praying with open hands. Wall painting, catacomb of Domitilla, Rome, late 3rd century. Colour copy by Carlo Tabanelli, published by Joseph Wilpert in 1903",
-  "credit": "Public domain",
-  "source": "https://archive.org/details/gri_33125010959860",
-  "note": "Wilpert, Die Malereien der Katakomben Roms, plate 84. Wilpert dated these paintings earlier than most scholars do now, so the date given is the usual modern one."
- },
  "phrygia-hills.jpg": {
   "caption": "Hills in the Phrygian Valley, Turkey",
   "credit": "Photo: Andrew Kuznetsov · CC BY 2.0",
@@ -131,33 +67,78 @@
   "credit": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:%D0%98%D1%83%D1%81%D1%82%D0%B8%D0%BD_%D0%A4%D0%B8%D0%BB%D0%BE%D1%81%D0%BE%D1%84,_%D0%90%D1%84%D0%BE%D0%BD.jpg"
  },
- "marcus.jpg": {
-  "caption": "Marcus Aurelius, emperor at the time · marble head, 2nd century · Archaeological Museum, Heraklion",
-  "credit": "Photo: Jebulon · CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:Head_Marcus_Aurelius_archmus_Heraklion.jpg"
- },
- "academy.jpg": {
-  "caption": "Philosophers, often called Plato’s Academy, mosaic, Pompeii, 1st century BC. National Archaeological Museum, Naples, 124545",
-  "credit": "CC0",
-  "source": "https://commons.wikimedia.org/wiki/File:MANNapoli_124545_plato%27s_academy_mosaic.jpg",
-  "note": "The men are not named on the mosaic. Its border is cropped out."
- },
  "prophets.jpg": {
   "caption": "Greek scroll of the Minor Prophets, Zechariah 9, Nahal Hever, Judaea, about 50 BC–AD 50",
   "credit": "Public domain",
   "source": "https://commons.wikimedia.org/wiki/File:Nahal_Hever2.jpg",
   "note": "The name of God is written in old Hebrew letters within the Greek. The file is marked Biblical-data.org; the film shows a part without the mark."
  },
- "justin-ms.jpg": {
-  "caption": "First page of the manuscript of Justin’s writings, 1360s. Bibliothèque nationale de France, Paris, Grec 450",
-  "credit": "Source gallica.bnf.fr / BnF",
-  "source": "https://gallica.bnf.fr/ark:/12148/btv1b10722125b",
-  "note": "The page opens with what Photius, a ninth-century scholar, wrote about Justin’s Apology for the Christians. The Apologies themselves are at folios 193–241 and the Dialogue with Trypho at 50–193. Its date is given as 1363 or 1364. The picture is not kept in our public files."
+ "family.jpg": {
+  "caption": "Family group, marble tomb relief, Roman, 2nd–3rd century. Metropolitan Museum of Art 49.69.5",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/254628"
  },
- "trial-90v.jpg": {
-  "caption": "The trial of Justin and his companions, in Greek, copied in 890. Bibliothèque nationale de France, Paris, Grec 1470, folio 90 verso",
-  "credit": "Source gallica.bnf.fr / BnF",
-  "source": "https://gallica.bnf.fr/ark:/12148/btv1b8528761f",
-  "note": "The red heading names the holy Chariton, Charito and their company. Rusticus’s first question, “What life do you lead?”, is in the seventh and eighth lines of the left column. The film uses this one page throughout; the record ends on the next page. The picture is not kept in our public files."
+ "isaiah.jpg": {
+  "caption": "The Great Isaiah Scroll, Qumran, about 125 BC. Israel Museum, Jerusalem",
+  "credit": "Photographs by Ardon Bar Hama · Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Great_Isaiah_Scroll.jpg"
+ },
+ "street.jpg": {
+  "caption": "Street in Trajan’s Market, Rome, about 110",
+  "credit": "Photo: edk7 · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/edk7/51638925699/"
+ },
+ "sea-sun.jpg": {
+  "caption": "Sun over the sea at Paphos, Cyprus",
+  "credit": "Photo: Sergei Gussev · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/sergeigussev/30746315567/"
+ },
+ "shepherd.jpg": {
+  "caption": "The Good Shepherd, marble, Asia Minor, about 280–290. Cleveland Museum of Art 1965.241",
+  "credit": "CC0",
+  "source": "https://clevelandart.org/art/1965.241",
+  "note": "Found in Asia Minor, at a place not recorded. More than a century later than the trial."
+ },
+ "hadrian-temple.jpg": {
+  "caption": "Capitals and carved stonework, Temple of the Deified Hadrian, Rome, 145",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/16309553825/",
+  "note": "The temple to the emperor Hadrian, who had been declared a god, was dedicated in 145 by Antoninus Pius. It stands also, darkened, behind the words spoken at the trial. It is not the place of the trial, which the record does not name."
+ },
+ "hadrian-temple-2.jpg": {
+  "caption": "Columns of the Temple of the Deified Hadrian, Rome, 145",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/16131460387/",
+  "note": "The temple to the emperor Hadrian, who had been declared a god, was dedicated in 145 by Antoninus Pius. It stands also, darkened, behind the words spoken at the trial. It is not the place of the trial, which the record does not name."
+ },
+ "gilt-head.jpg": {
+  "caption": "Marcus Aurelius, head of the gilded bronze statue on horseback, Rome, about 175. Capitoline Museums",
+  "credit": "Photo: edk7 · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/edk7/8106750843/",
+  "note": "The date is approximate: it was made in his reign or soon after."
+ },
+ "erciyes.jpg": {
+  "caption": "Mount Erciyes, Cappadocia, Turkey",
+  "credit": "Photo: Dan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/twiga_swala/2252322963/",
+  "note": "The record names only Cappadocia, not a town."
+ },
+ "statuette.jpg": {
+  "caption": "Philosopher in his cloak, bronze statuette on a lamp stand, Roman, late 1st century BC. Metropolitan Museum of Art 10.231.1",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/248466",
+  "note": "About two centuries older than Justin."
+ },
+ "stylus.jpg": {
+  "caption": "Bronze stylus, Roman, 1st–2nd century. Metropolitan Museum of Art 26.60.35",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/252502",
+  "note": "For writing on wax tablets. Who first wrote down the words of the trial is not known."
+ },
+ "meditations.jpg": {
+  "caption": "Marcus Aurelius, Meditations, book 1, in Greek and Latin, printed in 1704",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/bub_gb_ADbK3_xWSm0C",
+  "note": "Page 3. Section 7 begins, in Greek and in Latin, “From Rusticus”. Marcus lists what he learned from him, first that his own character needed correction. We found no portrait of Rusticus. Stone weights with his name as prefect of Rome survive in several museums, but we found no picture of one that we were free to use."
  }
 }

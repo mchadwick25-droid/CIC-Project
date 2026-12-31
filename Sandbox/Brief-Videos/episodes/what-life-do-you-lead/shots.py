@@ -2,14 +2,14 @@ from briefvideo import *
 
 SERIES = 'What Life Do You Lead?'
 AUDIO = 'Sandbox/Brief-Videos/episodes/what-life-do-you-lead/audio/what-life-do-you-lead.mp3'
-DURATION = 399.0
+DURATION = 359.5
 END_NOTE = 'Credits are in the description · sources are in the reference document'
 
 map_region(4, 50, 27, 48, 12600)
 CITY.update({
-    'Rome': (12.5, 41.9), 'Flavia Neapolis': (35.26, 32.22), 'Cappadocia': (34.8, 38.7),
+    'Rome': (12.5, 41.9), 'Flavia Neapolis': (35.26, 32.22), 'Cappadocia': (34.8, 38.7), 'Phrygia': (30.2, 38.75),
 })
-NOW = {'Rome': 'Italy', 'Flavia Neapolis': 'now Nablus', 'Cappadocia': 'region, Turkey'}
+NOW = {'Rome': 'Italy', 'Flavia Neapolis': 'now Nablus', 'Cappadocia': 'region, Turkey', 'Phrygia': 'region, Turkey'}
 MIDDLE = ('Mediterranean Sea', (19.5, 34.6))
 WIDE = ((25.8, 37.0), 35)
 DARK = (26, 24, 22)
@@ -23,68 +23,83 @@ def CARD(text, src, width=1200):
     return QUOTECARD(text, src, bg=DARK, width=width)
 
 
-TRIAL = 'The trial record'
+def COURT(card, wall='hadrian-temple-2.jpg', key='wall'):
+    """Words of the trial over darkened columns; the wall drifts with the film's own clock."""
+    def fn(tl, dur):
+        fr = card(tl, dur)
+        back = frames_kb(img(wall), KEYS[key], min(max(tl, 0) / max(dur, 8), 1))
+        back = Image.blend(back, Image.new('RGB', (W, H), (12, 11, 10)), 0.74)
+        ink = fr.convert('L').point(lambda v: max(0, min(255, int((v - 34) * 1.35))))
+        return Image.composite(fr, back, ink)
+    return fn
+
+
+def ASK(text, who='Rusticus', at=0):
+    return NAME([('“' + text + '”', at)], sub=who)
+
+
+HADRIAN = 'A temple of Justin’s time · to the emperor Hadrian, made a god · Rome, 145'
 
 timeline([
-    (0.0, OPENING(IMG('baths-wide.jpg', '', key='baths-wide'), 'What Life Do You Lead?', 'A story from Scattered Households · Rome, 2nd century')),
-    (4.7, IMG('baths.jpg', 'A bathhouse of Justin’s time · Baths of Neptune, Ostia, the port of Rome · finished in 139', key='baths')),
-    (7.3, IMG('cloak.jpg', 'A philosopher in his cloak · marble statuette · Roman, 1st–2nd century', fit=(1.0, 1.07, 0.5))),
-    (15.26, AREA(['Rome', 'Flavia Neapolis'], WIDE, label_at={'Flavia Neapolis': 0.3, 'Rome': 0.0}, notes=[MIDDLE])),
-    (18.4, IMG('nablus.jpg', 'Nablus, the later town on the site of Justin’s birthplace · about 1890–1900', key='nablus')),
-    (21.82, IMG('chrysippus.jpg', 'Chrysippus, a founder of Stoic teaching · marble, Roman copy · 1st century', fit=(1.0, 1.07, 0.5))),
-    (27.66, IMG('antoninus-coin.jpg', 'Bronze coin of the emperor Antoninus Pius · 143–144', fit=(1.0, 1.07, 0.5))),
-    (30.84, IMG('globe.jpg', 'A globe · wall painting, Boscoreale, Italy · about 50–40 BC', fit=(1.0, 1.07, 0.5))),
-    (36.4, IMG('plato.jpg', 'Plato · marble, Roman copy', fit=(1.0, 1.07, 0.5))),
-    (40.0, IMG('academy.jpg', 'Philosophers, often called Plato’s Academy · mosaic, Pompeii, Italy · 1st century BC', key='academy')),
-    (43.92, IMG('sea.jpg', 'The Mediterranean, at Cyprus · modern photograph · Justin does not say which sea', key='sea')),
-    (60.22, IMG('prophets.jpg', 'The prophet Zechariah, in Greek · scroll from Nahal Hever, Judaea · about 50 BC–AD 50', key='prophets')),
-    (71.4, CARD('At once a fire was lit in my soul, and a love took hold of me, for the prophets, and for those who are friends of Christ.', 'Justin')),
-    (80.8, IMG('cloak.jpg', 'A philosopher in his cloak · marble statuette · Roman, 1st–2nd century', fit=(1.07, 1.0, 0.5))),
-    (88.26, IMG('lamp-2.jpg', 'Clay oil lamp · Roman · about 100', key='lamp')),
-    (97.66, IMG('lararium.jpg', 'Household gods at an altar · wall painting, Terzigno, Italy · 1st century BC', key='lararium')),
-    (101.5, IMG('justin.jpg', 'Later imagining · Justin · wall painting by Theophanes the Cretan, Mount Athos · 1546', fit=(1.0, 1.06, 0.4))),
-    (112.72, IMG('antoninus.jpg', 'The emperor Antoninus Pius · marble · 138–161', fit=(1.0, 1.07, 0.5))),
-    (117.8, IMG('marcus.jpg', 'Marcus Aurelius · marble · 2nd century', fit=(1.0, 1.07, 0.5))),
-    (123.74, IMG('man-2.jpg', 'A man whose name is lost · painted portrait, Egypt · 140–170', fit=(1.0, 1.07, 0.5))),
-    (128.9, CARD('…and I am one of them.', 'Justin, to the emperor')),
-    (131.64, IMG('justin-ms.jpg', 'The first page of the chief manuscript of Justin’s writings · copied in the 1360s', key='ms')),
-    (141.42, NAME([('christianos', 1.0), ('chrestos', 2.6)], sub='“Christian”, and “a good or kindly person”')),
-    (149.3, IMG('young-woman.jpg', 'A young woman whose name is lost · painted portrait, Egypt · 90–120', fit=(1.0, 1.07, 0.5))),
-    (157.1, CARD('You can kill us, but you cannot harm us.', 'Justin, to the emperor')),
-    (161.24, IMG('forum-dawn.jpg', 'The Roman Forum and the Palatine Hill, Rome · modern photograph', key='forum')),
-    (172.46, IMG('rome-woman.jpg', 'A young woman whose name is lost · marble, Roman · 150–175', fit=(1.0, 1.07, 0.5))),
-    (181.1, IMG('baths-mosaic.jpg', 'Floor of the Baths of Neptune, Ostia, the port of Rome · about 139', key='baths-mosaic')),
-    (188.08, IMG('market.jpg', 'Rome · Trajan’s Market, about 110, with later building above · modern photograph', key='market-2')),
-    (197.5, NAME([('Ptolemaeus', 0)], sub='the man who had taught her')),
-    (202.22, NAME([('Lucius', 0.6)])),
-    (205.26, CARD('Why have you punished this man? He is not a murderer or a thief. He has not been convicted of any crime. He has only confessed to the name of Christian.', 'Lucius, as Justin reports him', width=1400)),
-    (216.4, NAME([('“I think that you are one of them too.”', 1.2), ('“Certainly I am.”', 4.4)])),
-    (226.24, IMG('justin-ms.jpg', 'The first page of the chief manuscript of Justin’s writings · copied in the 1360s', key='ms-3')),
-    (229.04, CARD('I too expect to be plotted against.', 'Justin')),
-    (233.58, IMG('marcus-coin.jpg', 'The emperor Marcus Aurelius · silver coin · 176–177', fit=(1.0, 1.07, 0.5))),
-    (238.4, NAME([('Junius Rusticus', 0.6)], sub='prefect of Rome')),
-    (243.94, IMG('trial-90v.jpg', TRIAL + ' · in Greek, copied in 890 · Bibliothèque nationale de France, Paris', key='trial')),
-    (248.66, NAME([('“What life do you lead?”', 0)], sub='Rusticus')),
-    (252.1, CARD('One without blame, and no one can condemn it.', 'Justin')),
-    (257.1, NAME([('“What teachings do you follow?”', 0)], sub='Rusticus')),
-    (259.4, CARD('I have tried to learn them all. But I have given myself to the true teachings, those of the Christians.', 'Justin')),
-    (267.98, IMG('trial-90v.jpg', TRIAL + ' · in Greek, copied in 890 · Bibliothèque nationale de France, Paris', key='trial-2')),
-    (278.52, IMG('baths.jpg', 'A bathhouse of Justin’s time · Baths of Neptune, Ostia, the port of Rome · finished in 139', key='baths-2')),
-    (290.48, CARD('I am a Christian, by the gift of God.', 'Charito')),
-    (299.0, NAME([('“Did Justin make you Christians?”', 0)], sub='Rusticus')),
-    (302.4, CARD('I have been a Christian for a long time.', 'Hierax')),
-    (307.2, NAME([('“I am a Christian too.”', 0), ('“We received it from our parents.”', 6.1)], sub='Paeon')),
-    (315.48, IMG('trial-90v.jpg', TRIAL + ' · in Greek, copied in 890 · Bibliothèque nationale de France, Paris', key='trial-3')),
-    (326.96, AREA(['Rome', 'Cappadocia'], ((25.5, 38.8), 33), start=((25.5, 38.8), 34), label_at={'Cappadocia': 4.6}, below=('Cappadocia',), notes=[MIDDLE])),
-    (334.5, IMG('cappadocia.jpg', 'Cappadocia, now in Turkey · modern photograph', key='cappadocia')),
-    (339.0, IMG('phrygia-hills.jpg', 'Phrygia, now in Turkey · modern photograph', key='phrygia')),
-    (342.5, IMG('trial-90v.jpg', TRIAL + ' · in Greek, copied in 890 · Bibliothèque nationale de France, Paris', key='trial-4')),
-    (347.6, CARD('…are you convinced that you will go up to heaven?', 'Rusticus')),
-    (357.02, NAME([('“So you suppose that you will go up?”', 0)], sub='Rusticus')),
-    (360.1, CARD('I do not suppose it. I am certain of it.', 'Justin')),
-    (365.04, NAME([('“If you do not obey, you will be punished.”', 0)], sub='Rusticus')),
-    (369.4, CARD('It is our prayer that by being punished we may be saved.', 'Justin')),
-    (375.12, IMG('sacrifice.jpg', 'Marcus Aurelius making a sacrifice to the gods · marble relief, Rome · 176–180', fit=(1.0, 1.07, 0.5))),
-    (385.92, IMG('orant.jpg', 'A woman praying · Catacomb of Domitilla, Rome · late 3rd century · colour copy, 1903', key='orant')),
-    (393.2, END),
+    (0.0, OPENING(IMG('hadrian-temple.jpg', '', key='temple'), 'What Life Do You Lead?', 'The trial of Justin and six others in Rome, about 165')),
+    (4.8, NAME([('Ptolemaeus', 0)], sub='a Christian teacher in Rome')),
+    (8.92, IMG('rome-woman.jpg', 'A Roman woman whose name is lost · marble · 150–175', fit=(1.0, 1.07, 0.5))),
+    (17.4, IMG('market.jpg', 'Rome · Trajan’s Market, about 110, with later building above · modern photograph', key='market')),
+    (23.6, NAME([('Was he a Christian?', 0.2), ('He said that he was.', 1.6)])),
+    (29.62, NAME([('Lucius', 0.6)])),
+    (32.38, CARD('Why have you punished this man? He is not a murderer or a thief. He has only confessed to the name of Christian.', 'Lucius, as Justin reports him', width=1300)),
+    (40.58, NAME([('“I think that you are one of them too.”', 0), ('“Certainly I am.”', 4.1)])),
+    (49.48, IMG('justin.jpg', 'Later imagining · Justin · wall painting by Theophanes the Cretan, Mount Athos · 1546', fit=(1.0, 1.06, 0.4))),
+    (55.32, CARD('I too expect to be plotted against.', 'Justin')),
+    (59.36, IMG('nablus.jpg', 'Nablus, the later town on the site of Justin’s birthplace · about 1890–1900', key='nablus')),
+    (65.66, IMG('plato.jpg', 'Plato · marble, Roman copy', fit=(1.0, 1.07, 0.5))),
+    (71.86, IMG('street.jpg', 'A Roman street of shops and upper rooms · Trajan’s Market, Rome · about 110', key='street')),
+    (77.58, IMG('sea.jpg', 'The Mediterranean, at Cyprus · modern photograph · Justin does not say which sea', key='sea')),
+    (84.4, IMG('prophets.jpg', 'The prophet Zechariah, in Greek · scroll from Nahal Hever, Judaea · about 50 BC–AD 50', key='prophets')),
+    (89.96, CARD('At once a fire was lit in my soul, and a love took hold of me, for the prophets, and for those who are friends of Christ.', 'Justin')),
+    (99.92, IMG('statuette.jpg', 'A philosopher in his cloak · bronze, Roman · 1st century BC', fit=(1.0, 1.07, 0.5))),
+    (106.88, IMG('lararium.jpg', 'Household gods at an altar · wall painting, Terzigno, Italy · 1st century BC', key='lararium')),
+    (112.18, CARD('You can kill us, but you cannot harm us.', 'Justin, to the emperor')),
+    (117.4, IMG('forum-dawn.jpg', 'The Roman Forum and the Palatine Hill, Rome · modern photograph', key='forum')),
+    (122.66, IMG('gilt-head.jpg', 'Marcus Aurelius · gilded bronze, from his statue on horseback, Rome · about 175', fit=(1.0, 1.07, 0.5))),
+    (127.0, IMG('meditations.jpg', 'Marcus Aurelius, on what he learned from Rusticus · his Meditations, Greek and Latin · printed 1704', key='meditations')),
+    (131.0, IMG('hadrian-temple-2.jpg', 'A temple of Justin’s time, Rome · we do not know where the court sat', key='temple-2')),
+    (134.4, IMG('stylus.jpg', 'Bronze pen, for writing on wax · Roman · 1st–2nd century', key='stylus')),
+    (137.44, COURT(ASK('What life do you lead?'))),
+    (141.3, COURT(CARD('One without blame, and no one can condemn it.', 'Justin', width=900), 'hadrian-temple.jpg', 'wall-2')),
+    (146.2, COURT(ASK('What teachings do you follow?'))),
+    (148.5, COURT(CARD('I have tried to learn them all. But I have given myself to the true teachings, those of the Christians, even if they do not please those whose beliefs are false.', 'Justin', width=1300), 'hadrian-temple.jpg', 'wall-2')),
+    (161.9, COURT(NAME([('“And those are the teachings that please you?”', 0), ('“Yes.”', 3.0)]))),
+    (167.22, IMG('sea-sun.jpg', 'The sun on the Mediterranean, at Cyprus · modern photograph', key='sun')),
+    (173.0, IMG('shepherd.jpg', 'Christ as the Good Shepherd · marble, Asia Minor · about 280–290', fit=(1.0, 1.06, 0.4))),
+    (177.4, IMG('isaiah.jpg', 'The prophet Isaiah, in Hebrew · scroll from Qumran, Judaea · about 125 BC', key='isaiah')),
+    (180.9, COURT(ASK('Where do you meet?'))),
+    (183.4, COURT(CARD('Wherever each of us chooses, and is able. Do you suppose that we could all meet in one place?', 'Justin'), 'hadrian-temple.jpg', 'wall-2')),
+    (191.66, IMG('baths.jpg', 'A bathhouse of Justin’s time · Baths of Neptune, Ostia, the port of Rome · finished in 139', key='baths')),
+    (200.2, IMG('baths-wide.jpg', 'A bathhouse of Justin’s time · Baths of Neptune, Ostia, the port of Rome · finished in 139', key='baths-wide-2')),
+    (205.4, COURT(NAME([('“So you are a Christian?”', 0), ('“Yes. I am a Christian.”', 2.4)]))),
+    (214.5, COURT(NAME([('Chariton', 0.5)], sub='a Christian “by the command of God”'))),
+    (220.06, COURT(CARD('I am a Christian, by the gift of God.', 'Charito'), 'hadrian-temple.jpg', 'wall-2')),
+    (227.6, COURT(CARD('I too am a Christian, and I share the same hope.', 'Euelpistus', width=900), 'hadrian-temple.jpg', 'wall-2')),
+    (233.7, COURT(ASK('Did Justin make you Christians?'))),
+    (237.6, COURT(CARD('I have been a Christian for a long time.', 'Hierax'), 'hadrian-temple.jpg', 'wall-2')),
+    (242.2, COURT(NAME([('“I am a Christian too.”', 0), ('“We received it from our parents.”', 4.6)], sub='Paeon'))),
+    (249.72, IMG('family.jpg', 'A family whose names are lost · marble tomb relief, Roman · 2nd–3rd century', key='family')),
+    (258.1, COURT(ASK('Where are your parents?'))),
+    (261.4, IMG('erciyes.jpg', 'Cappadocia, now in Turkey · Mount Erciyes · modern photograph', key='erciyes')),
+    (266.24, AREA(['Rome', 'Cappadocia', 'Phrygia'], ((23.5, 38.9), 31), start=((25.5, 38.8), 35), label_at={'Rome': 0, 'Cappadocia': 0, 'Phrygia': 5.4}, below=('Cappadocia',), notes=[MIDDLE])),
+    (272.7, IMG('phrygia-hills.jpg', 'Phrygia, now in Turkey · modern photograph', key='phrygia')),
+    (276.6, COURT(NAME([('“Surely you are not a Christian too?”', 0.4), ('“I am.”', 4.2)], sub='Rusticus, and Liberianus'))),
+    (283.9, IMG('hadrian-temple.jpg', HADRIAN, key='temple-3')),
+    (287.6, COURT(CARD('…are you convinced that you will go up to heaven?', 'Rusticus', width=1000), 'hadrian-temple.jpg', 'wall-2')),
+    (296.92, COURT(ASK('So you suppose that you will go up?'))),
+    (299.4, COURT(CARD('I do not suppose it. I am certain of it.', 'Justin'), 'hadrian-temple.jpg', 'wall-2')),
+    (304.2, COURT(ASK('If you do not obey, you will be punished.'))),
+    (308.6, COURT(CARD('It is our prayer that by being punished we may be saved.', 'Justin', width=1000), 'hadrian-temple.jpg', 'wall-2')),
+    (314.12, COURT(NAME([('Euelpistus, a slave of the emperor', 3.0), ('Christ had set him free', 8.4)], sub='from a fuller account of the trial'), 'hadrian-temple.jpg', 'wall-2')),
+    (325.16, IMG('sacrifice.jpg', 'Marcus Aurelius making a sacrifice to the gods · marble relief, Rome · 176–180', fit=(1.0, 1.07, 0.5))),
+    (334.5, COURT(CARD('Those who have refused to sacrifice are to be scourged and led away, as the laws require.', 'Rusticus'), 'hadrian-temple.jpg', 'wall-2')),
+    (342.6, NAME([('Justin', 0), ('Chariton', 0.4), ('Charito', 0.8), ('Euelpistus', 1.2), ('Hierax', 1.6), ('Paeon', 2.0), ('Liberianus', 2.4)])),
+    (349.2, IMG('forum-dawn.jpg', 'The Roman Forum and the Palatine Hill, Rome · modern photograph', key='forum-2')),
+    (353.4, END),
 ], DURATION)
