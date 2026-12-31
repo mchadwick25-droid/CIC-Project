@@ -1,0 +1,356 @@
+{
+ "phrygia-hills.jpg": {
+  "caption": "Hills in the Phrygian Valley, Turkey",
+  "credit": "Photo: Andrew Kuznetsov · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/-cavin-/15663903447/"
+ },
+ "phrygian-family.jpg": {
+  "caption": "Grave stele of a family of Phrygia, marble, 239–240. Krannert Art Museum 1979-7-1",
+  "credit": "Krannert Art Museum, University of Illinois Urbana-Champaign · Open Access image",
+  "source": "https://collection.kam.illinois.edu/objects-1/info/4190",
+  "note": "The museum names the father as Alexandros, the mother as Flavias and the child as Kyrilla. He holds a pruning knife, she a spindle and distaff. They are not the family in the story, and the stone does not say that they were Christians."
+ },
+ "votive.jpg": {
+  "caption": "Votive stele from Phrygia, 2nd–3rd century. Kütahya Archaeological Museum",
+  "credit": "Photo: Dosseman · CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kutahya_archaeological_museum_1002.jpg",
+  "note": "Set up in thanks or entreaty to a local god."
+ },
+ "door-stone.jpg": {
+  "caption": "Door-stone set up by Aurelius Meiros and Appe for a son who died young, and for themselves, from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 424",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its carved panels show a tripod with two vases, a pruning hook, a comb and mirror, and a table with a basket. It is not the stone of Paithos. Printed book photograph, toned to match the others."
+ },
+ "konya-family.jpg": {
+  "caption": "Gravestone found at Konya, with a family and people at a table. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate I",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/studiesinhistory00ramsuoft",
+  "note": "Miss Ramsay thought it probably Christian, because of its two carved fish and the name Stephanos. Others disagreed. Printed book photograph, toned to match the others."
+ },
+ "jonah-asleep.jpg": {
+  "caption": "Jonah under the gourd vine, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.239",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.239"
+ },
+ "account-to-god.jpg": {
+  "caption": "Gravestone set up by Aelius Eugenius for his wife, Flavia Sosanna, and Sophronia, from Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 163",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its last line says that anyone who puts another body in “will give account to God.” The name Flavia points to the fourth century, so it is later than the stones in the story. This Eugenius is not the bishop. Printed book photograph, toned to match the others."
+ },
+ "two-people.jpg": {
+  "caption": "Gravestone of a man and a woman, from Cheshmeli Zebir. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 350",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its inscription is lost. We do not know their religion. Printed book photograph, toned to match the others."
+ },
+ "niksar-castle.jpg": {
+  "caption": "Castle of Niksar, ancient Neocaesarea. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)",
+  "credit": "Photo supplied by Father Girard · public domain",
+  "source": "https://archive.org/details/Travel1900CumontStudiaPontica2",
+  "note": "The standing walls are medieval. Printed book photograph, toned to match the others."
+ },
+ "niksar-hills.jpg": {
+  "caption": "Summer pastures near Niksar. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)",
+  "credit": "Photo supplied by Father Girard · public domain",
+  "source": "https://archive.org/details/Travel1900CumontStudiaPontica2",
+  "note": "Cropped above the houses. Printed book photograph, toned to match the others."
+ },
+ "caesarea.jpg": {
+  "caption": "The aqueduct at Caesarea, Israel",
+  "credit": "Photo: Sonse · CC BY 4.0",
+  "source": "https://www.flickr.com/photos/sonsespics/54843776126/"
+ },
+ "inkwell.jpg": {
+  "caption": "Clay inkwell, Roman, 1st–2nd century. Metropolitan Museum of Art 26.60.34",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/252501"
+ },
+ "shepherd.jpg": {
+  "caption": "The Good Shepherd, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.241",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.241"
+ },
+ "jonah-praying.jpg": {
+  "caption": "Jonah praying, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.240",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.240"
+ },
+ "gregory.jpg": {
+  "caption": "Gregory of Neocaesarea, Menologion of Basil II, Constantinople, about 1000. Vatican Library, Vat. gr. 1613",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Menologion_of_Basil_046.jpg",
+  "note": "Painted more than seven hundred years after his death. It is not a likeness."
+ },
+ "woman-1.jpg": {
+  "caption": "Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.246",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.246",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian."
+ },
+ "brother.jpg": {
+  "caption": "Gravestone set up by Quintus Erenninus for his brother Gaius, from Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 46",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "It has no link with Gregory, and gives no sign of the brothers’ religion. Printed book photograph, toned to match the others."
+ },
+ "niksar-keep.jpg": {
+  "caption": "Ruined keep of the castle at Niksar. In F. and E. Cumont, Voyage d’exploration archéologique dans le Pont et la Petite Arménie (1906)",
+  "credit": "Photo supplied by Father Girard · public domain",
+  "source": "https://archive.org/details/Travel1900CumontStudiaPontica2",
+  "note": "The standing walls are medieval. Printed book photograph, toned to match the others."
+ },
+ "letter.jpg": {
+  "caption": "Papyrus letter in Greek, Egypt, early 3rd century. Metropolitan Museum of Art 25.8",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/251788",
+  "note": "Not Gregory’s letter, which survives only in later copies."
+ },
+ "amasya.jpg": {
+  "caption": "The citadel rock of Amasya, ancient Amaseia. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)",
+  "credit": "Expedition of 1861 · public domain",
+  "source": "https://archive.org/details/gri_33125008754364",
+  "note": "Amaseia was a city of Pontus, southwest of Neocaesarea. Cropped above the modern town. Printed book photograph, toned to match the others."
+ },
+ "bowl.jpg": {
+  "caption": "Terracotta stemmed bowl, Tarsus, 1st half of 1st century. Metropolitan Museum of Art 17.120.250",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/249175"
+ },
+ "jug.jpg": {
+  "caption": "Terracotta jug, Tarsus, 1st half of 1st century. Metropolitan Museum of Art 45.11.6",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/254528"
+ },
+ "amasya-rock.jpg": {
+  "caption": "Rock-cut tombs of the kings of Pontus, Amasya. In G. Perrot, E. Guillaume and J. Delbet, Exploration archéologique de la Galatie et de la Bithynie, plates (1862–72)",
+  "credit": "Expedition of 1861 · public domain",
+  "source": "https://archive.org/details/gri_33125008754364",
+  "note": "The tombs are some centuries older than this story. Cropped above the modern town. Printed book photograph, toned to match the others."
+ },
+ "isaurian-hill.jpg": {
+  "caption": "Fallen gravestone on a hillside in Isauria, southern Anatolia, photographed by T. Callander. In A. M. Ramsay, “Isaurian and East-Phrygian Art,” Studies in the History and Art of the Eastern Provinces (1906), plate IV",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/studiesinhistory00ramsuoft",
+  "note": "Printed book photograph, toned to match the others."
+ },
+ "earrings.jpg": {
+  "caption": "Gold earrings, Asia Minor, about 1st century BC–2nd century AD. Metropolitan Museum of Art 2021.40.73a, b",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/331925",
+  "note": "No link with the raids."
+ },
+ "foggy-hill.jpg": {
+  "caption": "A hill in fog, Afyonkarahisar province, Turkey",
+  "credit": "Photo: Gökhan Erdoğan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/loftviews/50866015716/"
+ },
+ "church-porch.jpg": {
+  "caption": "Doorway of the north porch, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others."
+ },
+ "key.jpg": {
+  "caption": "Bronze ring key, Roman, 3rd–4th century. Metropolitan Museum of Art 98.11.2",
+  "credit": "Metropolitan Museum of Art · Public domain",
+  "source": "https://www.metmuseum.org/art/collection/search/246764"
+ },
+ "oxen.jpg": {
+  "caption": "Gravestone with a yoke of oxen and a plow, set up by Meiros for his mother, from Shahr Ören, near Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 149",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Printed book photograph, toned to match the others."
+ },
+ "cloaked-man.jpg": {
+  "caption": "Funerary relief of a man, marble, Phrygia, about 200–250. J. Paul Getty Museum 77.AA.32",
+  "credit": "J. Paul Getty Museum · CC0",
+  "source": "https://www.getty.edu/art/collection/search?q=77.AA.32",
+  "note": "We do not know his name."
+ },
+ "maeander.jpg": {
+  "caption": "Springs of the Maeander, Phrygia. In W. M. Ramsay, Luke the Physician (1908), plate II",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/lukethephysician00ramsuoft",
+  "note": "Printed book photograph, toned to match the others."
+ },
+ "door-stones.jpg": {
+  "caption": "Double door-stone from Baghlija, Phrygia. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 422",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Its panels show knockers, key-plates, a comb, a spindle and distaff, a mirror, a pruning hook and a mattock. Printed book photograph, toned to match the others."
+ },
+ "church-window.jpg": {
+  "caption": "North window, church 12, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others."
+ },
+ "church-arches.jpg": {
+  "caption": "Nave and apse, church 5, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909)",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Nothing of Eugenius’s church is known to stand. Printed book photograph, toned to match the others."
+ },
+ "abercius.jpg": {
+  "caption": "Cast of the epitaph of Abercius of Hieropolis, Phrygia. Museo della Civiltà Romana, Rome",
+  "credit": "Photo: Giovanni Dall’Orto",
+  "source": "https://commons.wikimedia.org/wiki/File:XV01_-_Roma,_Museo_civilt%C3%A0_romana_-_Iscrizione_di_Abercio_-_Foto_Giovanni_Dall%27Orto_12-Apr-2008.jpg",
+  "note": "A reconstruction from fragments that are now in the Vatican, and from later copies of the text. The epitaph was made shortly before 216. It speaks in images of “the mixed cup with bread.” Most scholars take it as Christian. It comes from two generations before Gregory’s letter, and from another region."
+ },
+ "decius.jpg": {
+  "caption": "Portrait bust of the emperor Decius. Capitoline Museums, Rome",
+  "credit": "Photo: Mary Harrsch · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/mharrsch/9941955/"
+ },
+ "erciyes.jpg": {
+  "caption": "Mount Erciyes (ancient Argaeus), Cappadocia, Turkey",
+  "credit": "Photo: Dan (twiga_swala) · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/twiga_swala/2253066180/"
+ },
+ "sunset.jpg": {
+  "caption": "Fields in the Phrygian Valley, Turkey, at sunset",
+  "credit": "Photo: Gökhan Erdoğan · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/loftviews/51229333169/",
+  "note": "Cropped, which leaves out the photographer’s mark."
+ },
+ "man-1.jpg": {
+  "caption": "Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.247",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.247",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian."
+ },
+ "plain.jpg": {
+  "caption": "Ruins at Deghile, on the mountain above Barata (Binbirkilise). In W. M. Ramsay, Luke the Physician (1908), plate XIII",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/lukethephysician00ramsuoft",
+  "note": "The new prophets’ own center was in Phrygia, not here. Printed book photograph, toned to match the others."
+ },
+ "church-basin.jpg": {
+  "caption": "Font, church 15, Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909), fig. 95",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others."
+ },
+ "crescens.jpg": {
+  "caption": "Gravestone set up by Julius Stoikos, Julius Karpos, Nana and another for their father, from Laodicea. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 156",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Calder judged it Christian and probably of the 3rd century, and thought the family might be relatives of Eugenius. The lower part, with a cross-shaped sign, is not shown. Printed book photograph, toned to match the others."
+ },
+ "jonah-up.jpg": {
+  "caption": "Jonah cast up, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.238",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.238"
+ },
+ "wheat.jpg": {
+  "caption": "Wheat field towards Demirkazak, Niğde province, Turkey",
+  "credit": "Photo: Vince Smith · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/vsmithuk/5767465877/"
+ },
+ "phaselis.jpg": {
+  "caption": "The southern harbor, Phaselis, Lycia, Turkey",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/9646402896/"
+ },
+ "lycian-way.jpg": {
+  "caption": "The coast between Çıralı and Maden Bay, Lycia, Turkey",
+  "credit": "Photo: s_wh on Flickr · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/s_wh/38463944772/"
+ },
+ "temple.jpg": {
+  "caption": "Temple of Zeus, Aizanoi, Phrygia, begun about 92",
+  "credit": "Photo: Carole Raddato · CC BY-SA 2.0",
+  "source": "https://www.flickr.com/photos/carolemage/37853409502/",
+  "note": "Methodius does not name a temple. His picture is a comparison, not a report of a real building."
+ },
+ "patara-gate.jpg": {
+  "caption": "City gate of Patara, Lycia, about 100. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884), plate XXXVI",
+  "credit": "Photographed on the expeditions of 1881–82 · public domain",
+  "source": "https://archive.org/details/gri_33125013796509",
+  "note": "Shown for the plants rooted in its stones. Printed book photograph, toned to match the others."
+ },
+ "lycian-tombs.jpg": {
+  "caption": "Sarcophagi at Pinara, Lycia. In O. Benndorf and G. Niemann, Reisen in Lykien und Karien (1884)",
+  "credit": "Photographed on the expeditions of 1881–82 · public domain",
+  "source": "https://archive.org/details/gri_33125013796509",
+  "note": "Cropped to leave out a man of the time. Printed book photograph, toned to match the others."
+ },
+ "theodote.jpg": {
+  "caption": "Gravestone set up by Boethis and Strymon for their sister Theodote, “a virgin most modest,” from Atlandy. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 303",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Calder judged it probably Christian. She has no known link with Methodius or his banquet, whose speakers are characters he wrote. Printed book photograph, toned to match the others."
+ },
+ "papyrus.jpg": {
+  "caption": "Papyrus leaf of Methodius’s Banquet, 5th–6th century. Montserrat Abbey, P.Monts. Roca 4.57",
+  "credit": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Methodius_of_Olympus_-_P.Monts._Roca_4.57_-_Oratio_8_(16.72-73),_3_(14.35-40,_8.60-61,_9.18-19).png",
+  "note": "It holds short extracts from the third and eighth speeches. The eighth is Thekla’s. The words quoted in the film are not on it."
+ },
+ "woman-2.jpg": {
+  "caption": "Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.243",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.243",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian."
+ },
+ "man-2.jpg": {
+  "caption": "Portrait bust of a man, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.245",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.245",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian."
+ },
+ "woman-3.jpg": {
+  "caption": "Portrait bust of a woman, marble, probably Anatolia, about 280–290. Cleveland Museum of Art 1965.244",
+  "credit": "Cleveland Museum of Art · CC0",
+  "source": "https://clevelandart.org/art/1965.244",
+  "note": "One of a group said to have been found together with the Jonah and Good Shepherd marbles. We do not know who is shown, or whether the person was a Christian."
+ },
+ "diocletian.jpg": {
+  "caption": "Coin of the emperor Diocletian, struck at Antioch, 296. Yale University Art Gallery 2001.87.17649",
+  "credit": "Yale University Art Gallery · Public domain",
+  "source": "https://artgallery.yale.edu/collections/objects/150679"
+ },
+ "gennadios.jpg": {
+  "caption": "Gravestone of Gennadios, set up by his father and mother, from Suwerek. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 157",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "The verses call him a shepherd of the flock, and say that he died most pitifully at the hands of unholy enemies. Calder took him for a priest killed in the persecution that began in 303. He is not one of the people burned in the town or the church. Printed book photograph, toned to match the others."
+ },
+ "maximinus.jpg": {
+  "caption": "Coin of the emperor Maximinus, struck at Antioch, 310–313. Yale University Art Gallery 2001.87.18647",
+  "credit": "Yale University Art Gallery · Public domain",
+  "source": "https://artgallery.yale.edu/collections/objects/152577"
+ },
+ "soldier.jpg": {
+  "caption": "Gravestone of Tatianos and Tation, made in Phrygia, 150–175. J. Paul Getty Museum",
+  "credit": "Photo: Mary Harrsch · CC BY 2.0",
+  "source": "https://www.flickr.com/photos/mharrsch/472480394/",
+  "note": "Not Eugenius. It is more than a century older."
+ },
+ "eugenius-left.jpg": {
+  "caption": "Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340, left side of the panel. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Printed book photograph, toned to match the others."
+ },
+ "church-nave.jpg": {
+  "caption": "Nave of a church at Binbirkilise. In W. M. Ramsay and G. L. Bell, The Thousand and One Churches (1909), fig. 120",
+  "credit": "Public domain",
+  "source": "https://archive.org/details/thousandonechurc00rams_0",
+  "note": "The churches of Binbirkilise are later than this story, and most of their dates are uncertain. Printed book photograph, toned to match the others."
+ },
+ "eugenius-wide.jpg": {
+  "caption": "Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "Printed book photograph, toned to match the others."
+ },
+ "eugenius.jpg": {
+  "caption": "Stone coffin of Marcus Julius Eugenius, bishop of Laodicea, about 340, the inscribed panel. W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), no. 170",
+  "credit": "Published 1928 · public domain in the United States",
+  "source": "https://archive.org/details/30081011487398",
+  "note": "The last line reads, in part, τοῦ γένους μου, “of my family.” Printed book photograph, toned to match the others."
+ }
+}
