@@ -1,0 +1,18 @@
+# Review
+
+First-time listener and independent reviewer, 31 December 2026, on the draft of 973 words.
+
+**Reviewer: local corrections, not redevelopment.** No invented event and no false date. Corrected since:
+
+- The scholar in India was a fellow Jesuit, and the story now says so.
+- The practices on the stone are those of the clergy; the story now says so.
+- Incense and food came from one emperor, not several.
+- "Half the pearl" is given as the Buddhist record's verdict.
+- Clearer: "how the church told it", "some scholars laughed", "the letters spell out names".
+- Reference Brief: closeness of quotations to published translations, Yisi's city, the reading of the line on wealth, the spelling of Mishihe in the catalogue.
+
+**First-time listener:** the structure and ending hold; nothing essential is missing. Asked for the same clarifications, and a clearer line on the boat of mercy.
+
+**Not verified by either:** the 2025 article on Jingjing and Yisi (publisher refuses automated readers); Deeg 2013; the Luoyang pillar beyond secondary accounts; pronunciations.
+
+**Final wording verified by the reviewer, 31 December 2026.** It asked for four one-line fixes (an earlier emperor; "in China"; "Jingjing wrote"; the prince's poem), made as worded, with its optional ones. The last small trims after that were the writer's.
