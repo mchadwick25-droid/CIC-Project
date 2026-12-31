@@ -36,3 +36,40 @@ Muehlberger's article and Bremmer and Formisano's volume (known through others);
 ## Approval
 
 Mark approved the narrative at its present length, as an exception for this story only, and the omission of the Egyptian vision from the narration.
+
+---
+
+# Second revision: context and significance
+
+Mark reopened the approved text for a targeted expansion. The approval above belongs to the earlier version (commit `1622c8d`). The revised text awaits his decision, and recording is on hold.
+
+## Fresh first-time listener
+
+Given only the story's text, with no notes, plan or findings. This was the draft before the last edit.
+
+- **Danger:** Christians who refused the sacrifice were accused of treason. Noted that the story does not say why these people were arrested.
+- **Escape:** offer the sacrifice; "very likely to work", but "the governor... never actually promises release".
+- **Refusal:** she could call herself nothing else; Christians prayed only to their own God.
+- **Her death:** a victory over the devil, and a way to the garden.
+- **The two women:** one well born, one enslaved, one just out of childbirth. "The story does not comment." A distracted listener might miss it.
+- **The account:** her own, finished by someone else, still read two hundred years later.
+- **Would send it?** Yes, to someone who likes true stories or is a parent, with a warning that it is "grim and strange".
+- **Pushed towards a view?** No. "I could side with him [the father], and partly did."
+- **Confused by:** Tertullian appearing in the middle of the trial. The context now comes before the trial, and "he said" marks it as his report. Also "deacons", the two brothers, and why a seven-year-old was being punished. These were left: they are brief, and the account does not explain the last.
+- **Suggested cut:** the men's words to the governor. Kept: they belong to the disturbing side of the story that Mark asked us not to soften.
+
+## Independent source review
+
+First report: local corrections, then ready; no false statement. Its findings were all followed except as noted.
+
+| Finding | What was done |
+|---|---|
+| The attendant's question had lost "which you scorned when you refused to sacrifice" (15), the account's own link between the sacrifice and the beasts | Restored |
+| The sacrifice paragraph gave away the governor's line and did not say what the sacrifice was for | Rewritten |
+| "She grieved for his unhappy old age" repeats | Cut; recorded in the Brief |
+| "A certain sister" is the literal wording | Kept "a sister, as Christians called one another", which Mark had suggested exploring; uncertainty recorded in the Brief |
+| Brief: chapter 15, *pro salute imperatorum*, *To Scapula* 3, chapter 16, Augustine | Corrected |
+
+Final check: **ready for Mark.** Every changed sentence confirmed against its source; protected passages and final sentence intact. Its last small corrections, one phrase in the story and three points in the Brief, were then made as worded.
+
+**Length.** 1394 words, about 9.8 minutes at 142 words a minute; some 35 words over Mark's upper figure of 1,360. The reviewer advised against cutting further.

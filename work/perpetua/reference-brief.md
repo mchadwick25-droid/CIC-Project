@@ -35,7 +35,7 @@ Perpetua; Felicitas and Revocatus, both enslaved; Saturninus; Secundulus, who di
 
 - **Year.** The account says that the procurator Hilarianus was acting for a proconsul who had died. That proconsul is generally identified as Minicius Opimianus, in office 202/203. Scholars generally place the deaths between 202 and 204, most often in 203.
 - **Day.** 7 March comes from the Calendar of 354 and other later evidence, not from the Latin account. The Greek version gives a date in early February.
-- **The games** marked an imperial birthday. This is well supported: all the Latin copies that Robinson reports have a Caesar's birthday in chapter 7, and in chapter 16 Perpetua speaks of fighting "on his birthday", meaning Caesar's. Only the Monte Cassino manuscript, in chapter 7, says which Caesar: Geta, a son of Septimius Severus. Robinson suggested that others dropped the name after Geta was killed and his memory condemned. The story does not name him.
+- **The games** marked an imperial birthday. This is well supported: all the Latin copies that Robinson reports have a Caesar's birthday in chapter 7, and in chapter 16 the editor reports Perpetua speaking of fighting "on his birthday", meaning Caesar's. Only the Monte Cassino manuscript, in chapter 7, says which Caesar: Geta, a son of Septimius Severus. Robinson suggested that others dropped the name after Geta was killed and his memory condemned. The story does not name him.
 - **Place.** The Latin account never names Carthage. The governor, the military prison and the later burial there point to it. The Greek version and some Latin copies place the arrests at Thuburbo Minus, a smaller town; this is disputed. The story therefore says that she was arrested "in Roman North Africa".
 - **Why they were arrested** is not stated. An imperial ban on conversion, once the usual explanation, rests on one unreliable later source, and many scholars now doubt it.
 
@@ -49,7 +49,7 @@ References are to the chapters of the *Passion*. "Firm" means that the account p
 | Her father lunges at her, but only shakes her, and leaves | 3 | Firm. *Vexavit*: "shook", "harassed" or "distressed". That he left "beaten, with the devil's arguments" (*victus cum argumentis diaboli*) is her own judgment. She thanked God for the days without him |
 | He acted out of love | 3 | Firm. *Pro sua affectione*, her own words |
 | "Well born, educated and married"; age; baby | 2 | Firm; the editor's words: *honeste nata, liberaliter instituta, matronaliter nupta*. Cobb notes that the name Vibia, if right, would point to a prominent family, and that Kate Cooper has argued for a lower standing which the editor hid. The story claims no rank, wealth or citizenship |
-| The account still heard some two hundred years later | Augustine, *Sermon* 280.1–2 | Firm. Preaching on the martyrs' yearly feast, he says that the congregation had just heard the revelations and sufferings read. He preached between about 391 and 430. The sermon itself is undated, and we do not know in which church he gave it |
+| The account still heard some two hundred years later | Augustine, *Sermon* 280.1–2 | Firm. Preaching on the martyrs' yearly feast, he says that the congregation had just heard the revelations and sufferings read. He preached between about 391 and 430. The sermon itself is undated, and we do not know in which church he gave it. *Sermon* 282 also mentions the reading. *Sermon* 280 describes the ladder and the serpent, but does not say which version was read; newly found parts of *Sermon* 282 suggest that he also knew the later *Acts* (Kolbeck; Hunink cites the same find) |
 | Baptized under guard; the Spirit's instruction | 3 | Firm. *Sufferentiam carnis*, "endurance of the flesh" |
 | Terror of the dark; the deacons; the hungry baby; the palace | 3 | Firm. She first gave the baby into her family's care. The story leaves this to "many anxious days" |
 | Her brother asks for a vision | 4 | Firm. He calls her "lady sister". Usually taken as her own brother, though Christians also used the word of one another |
@@ -67,11 +67,12 @@ References are to the chapters of the *Passion*. "Firm" means that the account p
 | She sends for the baby; he is refused; the weaning | 6 | Firm. She writes that this spared her being worn down by worry for the child and pain in her breasts. No reason is given for the refusal |
 | "She does not write of him again" | 7–10 | Firm: checked through the end of her account |
 | Dinocrates | 7–8 | Firm. A name came to her suddenly while the prisoners were praying. *Facie cancerata* need not mean cancer in the modern sense |
-| Her father's last visit | 9 | Firm; shortened |
+| Her father's last visit | 9 | Firm; shortened. She adds, "I grieved for his unhappy old age" |
 | The last vision | 10 | Firm; much shortened. See below |
 | "I understood... the victory was mine" | 10 | Firm; her own words. *Intellexi me non ad bestias, sed contra diabolum esse pugnaturam; sed sciebam mihi esse victoriam* |
 | Her last line | 10 | Firm |
 | Felicitas's fear, the prayer, the birth | 15 | Firm as the editor's report. "Two days before" renders *ante tertium diem*, counted the Roman way; some translate "three days" |
+| The attendant's question and her answer | 15 | Firm as the editor's report. *Quas contempsisti cum sacrificare noluisti*: "which you scorned when you refused to sacrifice". She was in pain, with the difficulty natural to an eight months' birth |
 | Pregnant women not executed | 15; Ulpian in *Digest* 48.19.3 | Firm. The jurist says that the penalty is put off until the birth |
 | The day of the games | 18–20 | Firm as the editor's report. The women were brought out stripped and in nets, and the crowd shuddered at both: one "a delicate girl", the other newly delivered. The story shortens this. The words to the governor belong to the three men, not to the women |
 | The two women standing together | 20 | Firm as the editor's report |
@@ -85,7 +86,7 @@ References are to the chapters of the *Passion*. "Firm" means that the account p
 - ***Tegnon***, "child": the shepherd's greeting is a Greek word inside her Latin.
 - ***Passio***, "suffering": also the word for a martyr's death. Her brother's question sets it against *commeatus*, release.
 - ***Soror***, "sister": the woman who raised Felicitas's daughter is *quaedam soror*, "a certain sister". Christians called one another brother and sister, and the story keeps the word. It is the usual reading, though a sister by birth cannot be strictly excluded.
-- ***Salus***, "safety, welfare, health": what the sacrifice sought for the emperors. In Christian Latin it is also the word for salvation. The governor does not play on that, and neither does the story.
+- ***Salus***, "safety, welfare, health": what the sacrifice sought for the emperors. In Christian Latin it is also the word for salvation. The governor does not play on that, and neither does the story. Tertullian uses the governor's own phrase: Christians call on God *pro salute imperatorum* (*Apology* 30).
 - ***Conserva***, used of Felicitas beside Revocatus: "fellow slave". Most scholars read it literally. A few take it as "wife" or as "fellow servant" of Christ. Nothing in the account makes her Perpetua's slave.
 
 ## What the story leaves out, and why
@@ -102,11 +103,11 @@ Roman religion was public as well as private, and the safety of the emperors was
 
 **A way out existed in practice.** Tertullian reports people's bewilderment that Christians would not sacrifice, leave unharmed and keep their convictions. In *To Scapula* 4 he names governors who found ways to release Christians. One, Asper, did not even compel a man to sacrifice who had given up his faith under slight torture.
 
-**What the *Passion* says.** The governor urges Perpetua to spare her father and child and to sacrifice. He states no promise. The story therefore gives the general expectation, as Tertullian reports it, and makes no promise to her.
+**What the *Passion* says.** The governor urges Perpetua to spare her father and child and to sacrifice. He states no promise. Later a prison attendant says to Felicitas that she "scorned" the beasts "when you refused to sacrifice" (15, in the editor's report). So she too had been asked and had refused, and the account itself ties that refusal to the beasts. The story therefore gives the general expectation, as Tertullian reports it, and makes no promise to her.
 
 These are Tertullian's explanations. Perpetua gives only "I will not" and "I am a Christian", and the story does not lend her his reasoning.
 
-**Hilarianus.** Tertullian also remembers a governor of this name, in whose time a crowd at Carthage shouted against the Christians' burial grounds (*To Scapula* 3). He is generally taken to be the same man. This is independent evidence of the governor and of hostility in the city, though not of this trial.
+**Hilarianus.** Tertullian also remembers a governor of this name, in whose time there was an outcry, probably at Carthage, against the Christians' burial grounds (*To Scapula* 3). He is generally taken to be the same man. This is independent evidence of the governor and of popular hostility, though not of this trial.
 
 ## What the writer says came of it
 
@@ -161,12 +162,14 @@ Said in the usual English way for Latin and Greek names. The basis for each is i
 - **Felicitas:** fuh-LISS-ih-tass
 - **Saturus:** SAT-er-us (reasoned from the Latin; no published pronunciation of the name was found)
 - **Dinocrates:** dye-NOCK-ruh-teez (the stress is attested; some have said "din-" at the start)
+- **Tertullian:** ter-TULL-ee-un
+- **Carthage:** KAR-thij
 
 ## Sources
 
 - *Passio sanctarum Perpetuae et Felicitatis*. Latin and Greek in J. Armitage Robinson, *The Passion of S. Perpetua* (Cambridge, 1891), public domain, in our Library. Checked against the Latin of H. Musurillo, *The Acts of the Christian Martyrs* (Oxford, 1972), at thelatinlibrary.com/perp.html (edition in copyright; consulted only).
 - English: R. E. Wallis, in *Ante-Nicene Fathers* 3, public domain, in our Library.
-- Tertullian, *Apology* 10 and 27–30, *To Scapula* 3–4 and *On the Soul* 55, in the same volume; the Latin of *Apology* 27 in F. Oehler's edition (1853), public domain, in our Library.
+- Tertullian, *Apology* 10 and 27–30, *To Scapula* 3–4 and *On the Soul* 55, in the same volume; the Latin of *Apology* 27 and 30 in F. Oehler's edition (1853), public domain, in our Library.
 - Augustine, *Sermons* 280–282, Latin in *Patrologia Latina* 38, public domain, in our Library; English by Edmund Hill (New City Press, 1994), in copyright, consulted only: 280 and 282 are at columbia.edu/itc/history/conant/augustine.pdf.
 - *Digest* 48.19.3: droitromain.univ-grenoble-alpes.fr/Corpus/d-48.htm.
 - L. Stephanie Cobb, *The Passion of Perpetua and Felicitas in Late Antiquity* (University of California Press, 2021), introduction, pp. 1–12, on the publisher's site; and her review of Bremmer and Formisano, *Bryn Mawr Classical Review* 2012.12.16.

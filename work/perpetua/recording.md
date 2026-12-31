@@ -16,7 +16,8 @@ The names are said in the usual English way for Latin and Greek names, not in re
 | **Felicitas** | fuh-LISS-ih-tass | The stress falls on the second syllable in Latin (Wiktionary, *Felicitas*: classical [feːˈliː.kɪ.taːs]). English "felicity", /fəˈlɪsəti/, gives the soft c | Firm. Not "fel-ih-SEE-tass" |
 | **Dinocrates** | dye-NOCK-ruh-teez | John Walker, *A Key to the Classical Pronunciation of Greek and Latin Proper Names* (1798): "Di-noc'ra-tes". The ending is as in "Xenocrates", /zəˈnɒkrəˌtiz/ (Dictionary.com) | Stress firm. The first vowel is a choice: an 1851 dictionary based on Walker has "din-". We use "dye" because the Greek name begins *Dein-*, and Greek *ei* usually becomes a long *i* in English |
 | **Saturus** | SAT-er-us | No published pronunciation of the name was found. In the Latin word *satur*, "full", which it resembles, the *u* is short (Wiktionary), so in a three-syllable form the stress falls on the first syllable, as in English "saturate" | Reasoned, not attested. Not "suh-TOOR-us", and not "Saturn" |
-| **Carthage** | KAR-thij | Dictionary.com, /ˈkɑrθɪdʒ/ | Firm. Heard only if the subtitle is read |
+| **Carthage** | KAR-thij | Dictionary.com, /ˈkɑrθɪdʒ/ | Firm. Now spoken in the story as well as the subtitle |
+| **Tertullian** | ter-TULL-ee-un | Dictionary.com, /tərˈtʌl i ən/ | Firm. New in the revised story |
 
 Three other names appear only in the Reference Brief: Saturninus, Revocatus and Secundulus. They are not spoken.
 

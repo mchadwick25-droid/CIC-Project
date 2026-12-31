@@ -20,13 +20,13 @@ Her brother urged her to ask God for a vision: would they suffer, or be set free
 
 She saw a narrow ladder reaching up to heaven, hung with swords and hooks, and a huge serpent at its foot. Their teacher, Saturus, who had given himself up for their sake, climbed it first. "Perpetua," he called, "I am waiting for you." In the name of Jesus Christ, she said, the serpent would not hurt her. She trod on its head, and climbed.
 
-In a great garden a white-haired man, dressed as a shepherd, sat milking sheep, with thousands in white around him. "Welcome, child," he said, and gave her a morsel of the cheese. She ate it, and they all said, "Amen." At the sound she woke, still tasting something sweet. She told her brother, and they understood that she would suffer and die.
+In a great garden a white-haired man, dressed as a shepherd, sat milking sheep, with thousands in white around him. "Welcome, child," he said, and gave her a morsel of the cheese. She ate it, and they all said, "Amen." At the sound she woke, still tasting something sweet. She and her brother understood that she would suffer and die.
 
 Before the trial her father returned, worn out with grief. "Daughter," he said, "have pity on my white hair. I put you before all your brothers. Think of your son, who will not be able to live once you are gone. Do not destroy us all. If you suffer, none of us will speak freely again." He kissed her hands and threw himself at her feet, weeping, and no longer called her daughter, but lady. She grieved for him, because he alone of all her family, she wrote, would not rejoice in what she was to suffer. "We are not in our own power," she told him, "but in God's."
 
-They were tried in the forum, before an immense crowd. They would be told to sacrifice to the gods for the safety of the emperors. Christians prayed for the emperors, wrote Tertullian, a Christian of Carthage in those years, but only to their own God, and for refusing the sacrifice they were accused of treason. Some people thought them mad: they could sacrifice, go away unharmed, and still believe what they believed.
+Sacrifices were offered to the gods for the safety of the emperors. In Carthage in those years another Christian, Tertullian, wrote that Christians prayed for the emperors' safety too, but only to their own God, and that for refusing the sacrifice they were accused of treason. Some people, he said, thought them mad: they could sacrifice, go away unharmed, and still believe what they believed.
 
-When Perpetua's turn came, her father was there with her son, and pulled her from the step. "Have pity on the baby," he said.
+The prisoners were tried in the forum, before an immense crowd. When Perpetua's turn came, her father was there with her son, and pulled her from the step. "Have pity on the baby," he said.
 
 "Spare your father's white hair," said the acting governor. "Spare your little boy. Offer the sacrifice for the safety of the emperors."
 
@@ -44,7 +44,7 @@ Some days later she began to pray for another brother, Dinocrates, who had died 
 
 She prayed for him day and night, in tears. Then she saw him again, clean and refreshed, with a scar where the wound had been. The rim had come down to his waist. He drank all he wanted, and went off to play, the way children do, full of joy. "Then I understood," she wrote, "that he had been released from his punishment."
 
-The games were for an imperial birthday. As they drew near, her father came once more. He tore out his beard, threw himself on his face, and said such things, she wrote, as would move all creation. She grieved for his unhappy old age.
+The games were for an imperial birthday. As they drew near, her father came once more. He tore out his beard, threw himself on his face, and said such things, she wrote, as would move all creation.
 
 The day before the games, she had a last vision. In the arena she was stripped, and became a man, and fought an Egyptian, and trod on his head. "And I understood," she wrote, "that I would be fighting not with beasts but against the devil, and I knew that the victory was mine."
 
@@ -54,7 +54,7 @@ The unnamed writer did, beginning a few days earlier, with Felicitas.
 
 She was eight months pregnant, and in great grief that she would be kept back. The law did not allow a pregnant woman to be put to death. She would have to die later, among criminals. Her friends grieved too, at leaving so good a companion alone on the road to the same hope. Two days before the games they all prayed together, and at once her labour began.
 
-"If you suffer like this now," a prison attendant said to her, "what will you do when you are thrown to the beasts?"
+"If you suffer like this now," a prison attendant said to her, "what will you do when you are thrown to the beasts, which you scorned when you refused to sacrifice?"
 
 "What I suffer now, I suffer myself," she answered. "But there, another will be in me who will suffer for me, because I will be suffering for him."
 
