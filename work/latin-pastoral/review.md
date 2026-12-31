@@ -26,3 +26,18 @@ The inquiry was placed before the rival's election; the feast was overstated; on
 "READY to bring to Mark. No wording in the story needs changing."
 
 Not verified by the reviewer: pronunciations, modern datings, the wording of the canon of 418, and the unopened studies listed in the Brief.
+
+# Review of the focused editorial revision
+
+A new reviewer, given Mark's revision requests but not the earlier review, reported: "needs local corrections, not redevelopment."
+
+| Finding | What was done |
+|---|---|
+| Tertullian's "If I surrender to them, I am as they are" follows an older reading; the critical text means nearly the opposite (serious) | Quotation stops before the disputed words; variant recorded in the Brief; the oath's true subject stated |
+| Why surrendering Scripture was betrayal was asserted, not shown | The Donatists' own reason added, from the *Acts* of the martyrs of 304; Judas removed |
+| Emeritus was under torture when questioned | Stated |
+| The point of Donatist baptism could be missed | Petilian's answer restored |
+| Interval before 347; "gave" words; feast details; "those who had broken it" | Repaired |
+| Petilian's complaint about omitted words | Section numbers confirmed: *Answer to Petilian* 3.15.18, 3.18.21, 3.20.23 |
+
+Final verification: "Five one-line repairs, then ready ... If you use the wordings below exactly, I don't need to see it again." All five were made in those words. One further cut was made afterwards for length and has not been seen by the reviewer: Tertullian's sentence on the monthly gift.
