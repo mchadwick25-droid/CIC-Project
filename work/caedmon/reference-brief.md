@@ -95,7 +95,7 @@ The narrative's English is ours, made for listening. It gives the whole poem.
 
 | Word | Use and meaning | Pronunciation |
 |---|---|---|
-| *heben til hrofe* | "Heaven for a roof", line 6 of the song, as spelled in the Moore manuscript | **HEV-en til HROH-veh.** The *b* and *f* are both a "v" sound here (O'Donnell §6.11). Long *o* roughly as in "go". Provisional: the light *h* before *r* and the final short *e*. If *hr* defeats the voice, plain *r* is the nearest fallback |
+| *heben til hrofe* | "Heaven for a roof", line 6 of the song, as spelled in the Moore manuscript | **HEV-en til HROH-veh.** The *b* and *f* are both a "v" sound here (O'Donnell §6.11). Long *o* roughly as in "go". Provisional: the *h* before *r* and the exact sound of the final short *e*. If *hr* defeats the voice, plain *r* is the nearest fallback |
 | *mundum animal* | "Clean animal". In Leviticus 11:3 an animal that chews the cud and has a divided hoof may be eaten. Bede applies it to turning over what one has heard | English only |
 | *uiaticum* | Provision for a journey; the Eucharist given to the dying. In the narrative, "food for the journey" | English only |
 | *conuiuium* | Feast. The Old English version has *gebeorscipe*, a drinking party | English only |
@@ -108,7 +108,7 @@ The narrative's English is ours, made for listening. It gives the whole poem.
 - Long *o*: a CSUN course grammar (https://www.csun.edu/~sk36711/WWW/KAG/ch3.html), "as in go".
 - *hr*: a breathy, voiceless *r* (Wikipedia, Help:IPA/Old English; Wiktionary, *hrof*). These are general reference pages, not scholarship.
 - *Cædmon*: *c* as "k" and *æ* as in "hat" (Society for Name Studies, by its general rules).
-- The final *-e* of *hrofe* as a light separate syllable is our reading. No source opened states it.
+- Rhythm: O'Donnell's scansion (ch. 3, Table 1) stresses *heb-* and *hro-*, and counts the final *-e* as a separate unstressed syllable. So: **HEV**-en til **HROH**-veh, five syllables. The exact quality of that last light vowel is approximate.
 
 **Two steps remain:** compare the phrase with a scholar's recording (R. D. Fulk and Michael Drout have each recorded the hymn; links are on the Wikipedia page "Cædmon's Hymn"; both appear to be West Saxon versions, so the spelling of this line differs), then test it in the synthetic voice, with Mark's approval of any cost.
 
