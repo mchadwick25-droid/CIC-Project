@@ -34,3 +34,18 @@ Reviewer's verdict: ready for the editor after one repair ("The Son had said so 
 ## Not verified by the reviewer
 
 Page images (the writer read those listed in `research.md`), Bruce's article, the *Athanasius Werke* judgement on the Altercatio, pronunciations, and the works of Dulaey, Gryson and Migotti.
+
+# Second review: the editorial revision
+
+The same reviewer read the revised narrative as a listener, and checked every changed sentence against the Latin. Verdict: ready after five small wording repairs and one correction to the Brief. All were made:
+
+1. "Just as the Father is" could be misheard; now Germinius's own "not like the Father in all things."
+2. "The hidden things of the preaching" restored inside the quotation.
+3. "In his own day they were called sacrilegious," for clarity.
+4. "Kept alive" removed: Victorinus says that these nations too must be killed at the end.
+5. "Those who say that it will be on earth," as the Latin has it.
+6. Brief: Victorinus's ending was first published in 1895, not 1916.
+
+The reviewer found that the story now moves as one, that the order of the Sirmium scene is faithful to the source, and that the wording on the humbling under the bishop's hands is exactly what the text allows. The first cut suggested, if time is wanted, is the paragraph on the council of 381.
+
+These final repairs use the reviewer's own wording. The writer made four further small changes afterwards, which the reviewer has not seen: "the scholar Jerome" for "who came from the same part of the empire"; "as a rule" for a repeated "usually"; "Christians were called" for "they were called"; and "certain Christians" for "some readers of the Bible."
