@@ -470,6 +470,7 @@ jobs:
           sparse-checkout: |
             /tools/check_open_gaps_numbers.py
             /Build/Ministry/Features/Church-Family-Tree/Open-Gaps.md
+            /Build/Ministry/Features/Church-Family-Tree/Decision-Log.md
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:

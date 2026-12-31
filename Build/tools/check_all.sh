@@ -49,7 +49,17 @@ run "Open-Gaps numbers unique"               python tools/check_open_gaps_number
 run "card containment"                       python tools/check_card_containment.py
 run "no embedded world data"                 python tools/check_no_embedded_world_data.py --baseline tools/embedded-world-data-baseline.txt
 
-run "census valid"                           node tools/validate-census.mjs --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
+run "census tests"                           node --test tools/tests/validate_census_*.test.mjs
+run "tree text readability"                  python -m engine.m1.profile_readability --census
+new_release() {
+  local base; base="$(mktemp)"
+  git show origin/main:cic-website/data/world-census.json >"$base" &&
+    node tools/validate-census.mjs --base "$base" --atlas cft-website/index.html --tree cft-website/tree cic-website/data/world-census.json
+}
+run "census against main (IDs, release)"     new_release
+run "spelling (files changed from main)"     python tools/check_spelling.py --base origin/main --enforce
+run "live commentary (changed from main)"    python tools/check_live_commentary.py --base origin/main --enforce
+run "tree site builds"                       node tools/build_tree_site.mjs
 run "atlas (full)"                           python -m engine.m6.cli atlas-check
 run "tree site tests"                        node --test cic-worker/worker.test.mjs Build/tools/generate_tree_pages.test.mjs tools/tests/slim_map_data.test.mjs
 tree_pages_match() {

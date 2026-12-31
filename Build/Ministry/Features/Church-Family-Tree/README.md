@@ -20,15 +20,28 @@ Where the narrative and film work stands now is in the newest Faithways Studio h
 
 1. **Writing.** The process is on the branch `faithways-narrative`: its `CLAUDE.md`, its two benchmarks and `launch.md`. It is kept apart from this branch on purpose.
 2. **Recording and film.** `Build/Ministry/Features/Brief-Videos/production-tools/README.md`.
-3. **Onto the tree,** on Mark's word:
-   - the text goes in the entry's `longDescription` in `cic-website/data/world-census.json`, with its `briefTitle`; every change to the census is a new numbered release;
-   - the film's sources text goes in `Build/tools/video_sources/`, which also makes the piece's sources-and-notes page;
-   - run `python -m engine.m6.cli atlas-sync` and `node Build/tools/generate_tree_pages.mjs`, then `Build/tools/check_all.sh`;
-   - after the merge, look at the page on the live site.
+3. **Onto the tree,** on Mark's word, as below.
+
+## Putting a finished piece on the tree
+
+Pull request 2075 is the worked example.
+
+1. **Text.** In `cic-website/data/world-census.json`, the approved text goes in the entry's `longDescription`, in American spelling with no word changed, and its title in `briefTitle`.
+2. **Old fields.** Remove the old piece's `briefParts`, `briefSources`, `briefReferences` and `quotationOriginals`, and any listing in `tools/quote_renderings.json` for a quotation that is gone. Keep the timeline, people, stories, open questions and summaries. Read them against the new piece, and log in `Open-Gaps.md` what now disagrees.
+3. **Recording.** The mp3 goes to `cft-website/audio/tree/<id>.mp3`, with its entry in `manifest.json` there. The fingerprint is of the text as it stands in the census. Then `python Build/tools/align_tree_narration.py --only <id>`.
+4. **Film.** The sources text goes in `Build/tools/video_sources/<film>.md`, the poster in `cft-website/video/`, and the entry in `cft-website/video/manifest.json`. That entry's `text_sha256` and `audio_bytes` must match the recording's, or the page leaves the film out. Its `sources` names the sources text, which makes the sources-and-notes page.
+5. **Release.** Raise the number and date in `meta.release`, and the credit line to match.
+6. **Build and check.** `python -m engine.m6.cli atlas-sync`, `node Build/tools/generate_tree_pages.mjs`, then `Build/tools/check_all.sh`. Look at the page: Watch, Listen, the title, the notes link.
+7. **After the merge,** look at it on the live site. A merge into `main` is public and needs Mark's word.
 
 ## Correcting a live text
 
-A sentence its sources do not hold is logged in `Open-Gaps.md` and goes to Mark; the live text waits for his ruling. Then only the wrong words change, with any words the correction leaves untrue, and a fresh reader checks each changed sentence against its source. Write it as though the error had never been there. A recording that no longer matches its text is hidden until it is replaced. A change to the heart or order of a piece is a new piece.
+1. A sentence its sources do not hold is logged in `Open-Gaps.md` and goes to Mark. The live text waits for his ruling.
+2. An Opus hand changes only the wrong words, with any words the correction leaves untrue, and writes as though the error had never been there. A different, fresh reader checks each changed sentence against its source.
+3. The page hides a recording that no longer matches its text, and its film with it. Map stories have no such check: hide theirs by hand.
+4. Release, build, check and merge as in steps 5 to 7 above.
+
+A change to the heart or order of a piece is a new piece.
 
 ## Where the tree's parts live
 

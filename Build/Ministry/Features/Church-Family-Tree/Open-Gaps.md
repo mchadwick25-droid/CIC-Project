@@ -19,10 +19,10 @@ What was still open on 2026-12-31, drawn from the full list of 567 entries, now 
 
 ## The new pieces
 
-580. **Kept text on five pages disagrees with the new profile above it:** Antioch (the Didascalia, the start date), Palestine (the names in Pamphilus's story), the Ebionites (Paul), and Montanism (how long it lasted). (2026-12-31)
+580. **Kept text on four pages disagrees with the new profile above it:** Antioch (the Didascalia, the start date), Palestine (the names in Pamphilus's story), the Ebionites (Paul), and Montanism (how long it lasted). (2026-12-31)
 581. **Small wording faults in four new pieces, also in their recordings and films:** Scattered Households, Alexandria, Edessa and the desert. Mark has ruled only on the quotations. The old entry 564 lists them. (2026-12-30)
 582. **Five new profiles have had no fresh source check:** Montanism, the Ebionites, Antioch, Palestine and Third-century Rome. (2026-12-31)
-583. **Three new pieces say "the Jews" in the narrator's words,** against the ruling of 2026-11-28: *A Portion for the Absent*, *Taught by the Logos* and *Called by One Name*. Mark has not said whether that ruling binds the new pieces.
+583. **Three new pieces say "the Jews" in the narrator's words,** against the ruling of 2026-11-28: *A Portion for the Absent*, *Taught by the Logos* and *Called by One Name*. Mark has not said whether that ruling, which also covers our renderings of quotations, binds the new pieces.
 584. **Four films' working files are only on their branches:** *Like a Lyre*, *Taught by the Logos*, *Called by One Name*, *Psalms at the Ninth Hour* (`claude/video-<name>`). Do not delete those branches first. (2026-12-31)
 585. **No permission is on file for the English of Peter Meditz, *Kerux* and Alison Salvesen.** They are credited. (2026-12-30)
 586. **The Greek Apologists still stand as a tradition.** They are to be retired into a story under Scattered Households, keeping their address. (2026-12-30)
@@ -78,4 +78,13 @@ What was still open on 2026-12-31, drawn from the full list of 567 entries, now 
 
 ## Records to keep
 
-621. **The source checks of 2026-12-25 are only on their branches** (`claude/overnight-*`). They hold about 300 findings in old texts that no pull request corrects, with source lines useful to whoever writes the new piece. [Pull request 2062](https://github.com/mchadwick25-droid/CIC-Project/pull/2062) corrects 42 texts and waits for Mark's word. (2026-12-31)
+621. **The source checks of 2026-12-25 are only on their branches** (`claude/overnight-*`). They hold about 300 findings in old texts that no pull request corrects, with source lines useful to whoever writes the new piece. [Pull request 2062](https://github.com/mchadwick25-droid/CIC-Project/pull/2062) corrects 42 texts and waits for Mark's word. It was written before this clean-up: its additions to the two logs must be moved into the short files by hand, or merging it brings the old logs back. (2026-12-31)
+
+## Left over from the old system
+
+622. **No process covers new cards, timelines and summaries.** The old engine wrote them. Until Mark says otherwise, ask him before writing one.
+623. **The narrative process does not say which model writes and which reviews.** Mark's choice.
+624. **On the branch `faithways-narrative`, `library.sh` still asks for the old `Tradition-Briefs/` research,** which is now in the Archive. It will find nothing and say nothing. The line can come out.
+625. **Some approved old profiles never reached the tree,** among them Angelo Clareno and others of era 6. They are in the Archive under `Who-Profiles/` and `Council-Profiles/`. Whether any is wanted is Mark's.
+626. **618 live texts are past the reading limits,** listed in `tools/narrated_readability_baseline.txt`. They wait to be replaced.
+627. **The support page's description says "a gift",** against the ruling for "contributions" (`cft-website/support.html`).

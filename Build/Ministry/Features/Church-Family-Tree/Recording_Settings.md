@@ -2,6 +2,8 @@
 
 Every paid run passes these on the command, one story per command, and its printed settings are checked against this page before the run is called valid. They change only with Mark's words in the Decision-Log.
 
+Mark approves the credits and the cap before the run. No sample or test recording is made with these settings: the whole text is recorded for production (Mark, 2026-12-08).
+
 Every recording, a person or a tradition, is brought to −23.5 LUFS, Daniel's measured level, by one linear gain before its single encode, with its true peak at or below −1 dBTP. The run prints each item's measured loudness, the gain and the result.
 
 ## What the tool does to the text first
@@ -18,7 +20,7 @@ The run prints, before the first request: the `respellings` line (live and held 
 
 **A new name.** A name not in the table is sent as written. No name is tested on its own before a run. A respelling is added only when a recording is heard to say a name wrongly, written in plain letters, and the brief is recorded again.
 
-**Before and after a recording.** Before a run, `node Build/tools/check_narration_words.mjs --all` confirms that every audio script says the approved words (US and UK spelling, respelled names and spelled numbers count as the same words); it is free. After a run, read the recording back with speech-to-text and compare it with the approved text: `node Build/tools/check_narration_words.mjs --id <slug> --transcript <file>` lists every ordinary word that differs (names the recogniser spells its own way are listed apart). The read-back runs locally and costs nothing. Its list goes in the final report; it is not a stop. Then make the paragraph times (`python Build/tools/align_tree_narration.py --only <slug>`), and, because `cft-website/audio/tree/manifest.json` has changed, regenerate the tree pages with `node Build/tools/generate_tree_pages.mjs` and commit them in the same pull request. CI fails when the committed pages differ from the generator's output.
+**Before and after a recording.** Before a run, `node Build/tools/check_narration_words.mjs --all` confirms that every audio script says the approved words (US and UK spelling, respelled names and spelled numbers count as the same words); it is free. After a run, read the recording back with speech-to-text and compare it with the approved text: `node Build/tools/check_narration_words.mjs --id <slug> --transcript <file>` lists every ordinary word that differs (names the recogniser spells its own way are listed apart). The read-back runs locally and costs nothing. Its list goes to Mark with the recording; it is not a stop. Then make the paragraph times (`python Build/tools/align_tree_narration.py --only <slug>`), and, because `cft-website/audio/tree/manifest.json` has changed, regenerate the tree pages with `node Build/tools/generate_tree_pages.mjs` and commit them in the same pull request. CI fails when the committed pages differ from the generator's output.
 
 ## A person
 

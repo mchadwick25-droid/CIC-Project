@@ -4,10 +4,11 @@ Mark's rulings that still hold on 2026-12-31, drawn from the full log of 2026-11
 
 ## The site
 
-- The tree lives at `https://www.churchfamilytree.com` and publishes on every merge into `main`. Old addresses on churchinconversation.com redirect to it for good. (2026-11-06, 11-20)
+- The tree lives at `https://www.churchfamilytree.com` and publishes on every merge into `main`. Old page addresses on churchinconversation.com redirect to it for good. The data file, `/data/world-census.json`, is served at both addresses and never redirected. (2026-11-06, 11-20)
 - It stands on its own, a sister of Church in Conversation, and does not wait on it or borrow credibility from it. (2026-11-06)
 - Each entry says how far it has been checked. Never imply a scholar's review that has not happened. (2026-11-06)
 - Public wording describes church traditions with the councils, people and stories that shaped them, never "movements". A visitor never reads our inside words, such as "world". (2026-11-21, 11-26)
+- No door or link to a conversation, and no Representative line at the top of a card, until Church in Conversation reopens. (2026-11-26, 11-29)
 - Cards and labels never say that something is not yet built. About, Privacy and system messages say only what is required or useful to a visitor, with no insider detail. (2026-11-15, 11-27)
 - The site's own text uses American spelling. Quotations and printed titles keep theirs. (2026-11-14, 12-30)
 
@@ -47,6 +48,8 @@ Mark's rulings that still hold on 2026-12-31, drawn from the full log of 2026-11
 - Living people may be named in a tradition's list, but have no profile or story until after they die. (2026-11-12)
 - Someone who fits no tradition is placed in a river, not forced into one. Settled: Jovinian, Eutyches, Boethius, Victor of Vita, Fulgentius, al-Baladhuri. (2026-11-14, 11-21, 11-23)
 - Never present a legend as a true profile. (2026-11-15)
+- A picture of a person is a real likeness only if it was made in or near their lifetime; otherwise it is labeled as not one. No paid image generation. (2026-11-09, 11-11)
+- A subject with no opened source is named on the method page, with no story told about it. (2026-12-04)
 - Outside witnesses are labeled as such. Josephus, Tacitus and Pliny stay; Suetonius is off. (2026-11-11, 11-29)
 - "Council" covers every gathering to seek a decision together. One that reached several traditions has its own mark. A creed or confession is told through the meeting that made it. (2026-11-11, 11-12)
 - Spiritualism and New Thought get no people or stories. (2026-11-12)
@@ -57,16 +60,17 @@ Mark's rulings that still hold on 2026-12-31, drawn from the full log of 2026-11
 - A direct line runs only between two traditions: "gave rise to" and "continued as", with "broke with" apart. People and stories connect through their tradition. (2026-11-22)
 - Any other link is major only when its sources show an authority acting, such as a council or ruler condemning or deposing someone. (2026-11-08)
 - One church appointing another's head is "in contact with", not "influenced". (2026-11-08)
-- Documented needs a quotation held in the Library. A link resting on one old account alone is Inferential-Thin. (2026-11-08, 11-10)
+- Documented needs a quotation held in the Library. A link whose only support is one account from the 1800s or early 1900s is Inferential-Thin, or Dominant Modern Reconstruction where a modern study already cited supports the same reading. (2026-11-08, 11-10)
 - A new text never changes a link on its own. If a story shows the data to be wrong, Mark decides. (2026-11-22)
 
 ## Sources and rights
 
 - An open source in any language is a primary source. Look first for a people's own texts. (2026-12-04)
-- One source that was opened and read is enough for an entry or story, if its limit is said plainly. A modern study alone is not. (2026-12-11)
+- One source that was opened and read is enough for an entry or story, if its limit is said plainly. A modern study alone is not. A text of the time counts in translation or a later reprint; a later text does not count by itself. (2026-12-04, 12-11)
 - A fact that charges someone with violence or persecution, gives a number, or is disputed needs a source, or is told as a report. (2026-11-08)
+- A modern work on a card is further reading. It is never the source of a claim or a year there. (2026-11-26)
 - An item whose only sources can be linked but not held may have a short credited card, with no audio. (2026-12-17)
-- US copyright by date governs. Later introductions and notes are stripped. The Library is not trimmed to save space. (2026-12-04, 12-05)
+- US copyright by date governs, and the date that counts is that of the words kept, so a later translation is not covered. A host's own restriction is set aside only as a last resort, after looking for another copy. Later introductions and notes are stripped. The Library is not trimmed to save space. (2026-12-04, 12-05)
 - Credits kept: Peter Meditz for the potter's songs, *Kerux* for Melito's line, Luke Dysinger for Evagrius. (2026-11-22, 12-30)
 - Hadewijch may be used only from the 1875 edition, and Anna Komnene only in Greek. (2026-11-14)
 
@@ -76,15 +80,16 @@ Mark's rulings that still hold on 2026-12-31, drawn from the full log of 2026-11
 
 - A page whose text no longer matches its recording hides the player. No recording is removed until its replacement is ready. (2026-11-08, 11-26)
 - Record only a finished text. A change of spelling that does not change the sound needs no new recording. (2026-11-17, 11-18)
-- With the approved voices and settings no sample is made; Mark approves the credits first. (2026-12-08)
+- With the approved voices and settings no sample is made; Mark approves the credits and a cap before the run. (2026-12-08)
 - Old wording is not recorded again. (2026-12-16)
 - On the tree the built traditions are told by the tree's narrator. Church in Conversation keeps each Representative's own voice. (2026-11-20)
 
 ## Privacy, support and search
 
 - Nothing loads from YouTube until a visitor presses Watch. (2026-12-30)
-- Ordinary visitor counting, with no IP address stored. Visitors in Europe are asked first. The Privacy page also names Cloudflare's page counting, which runs regardless. (2026-11-27, 11-28)
-- Ask for "support" and call it "contributions", never "donations" or "gifts". (2026-11-20, 11-27)
+- Mark's own visits are left out by his address in the worker's `OWNER_IPS` setting, which is never written in this repository. (2026-11-27)
+- Ordinary visitor counting, with no IP address stored. If a visitor's region cannot be read, nothing is counted. Visitors in Europe are asked first. The Privacy page also names Cloudflare's page counting, which runs regardless. (2026-11-27, 11-28)
+- Ask for "support" and call it "contributions", never "donations" or "gifts". Launch posts carry no request. The support note comes after ten minutes of use, never over a tour or audio. (2026-11-20, 11-27)
 - Search reports only what the tree's own checked text says and never writes an answer. A name given by opponents is shown as theirs. (2026-11-22, 12-16)
 
 ## Fairness and history Mark has settled
@@ -92,7 +97,7 @@ Mark's rulings that still hold on 2026-12-31, drawn from the full log of 2026-11
 These bind any text on the tree. A new narrative is still researched afresh from its sources, under its own process.
 
 - Be a witness, not a judge. Tell force and coercion as plainly as virtue. Credit a hostile source's view to that source. Where held sources disagree, credit each. (2026-11-17, 11-19)
-- Say "the Jewish people" or "Jewish", not "the Jews", in our own words. (2026-11-28)
+- Say "the Jewish people" or "Jewish", not "the Jews", in our own words and in our modern rendering of a quotation. The printed wording on record stays as it is, and a work keeps its own title, such as *Jewish Antiquities*. (2026-11-28)
 - A founder known only through enemies needs two independent opponents who agree. (2026-11-11)
 - Martyr stories and hard stories are welcome, told plainly and not dramatized. (2026-12-06)
 - The Donatists' opponents are "Caecilian's church"; "traditor" and "Caecilianist" are credited to whoever used them. (2026-11-20)
