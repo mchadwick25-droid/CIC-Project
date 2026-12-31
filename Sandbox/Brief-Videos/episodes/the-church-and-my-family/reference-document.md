@@ -22,7 +22,7 @@ Photo: Andrew Kuznetsov · CC BY 2.0 · <https://www.flickr.com/photos/-cavin-/1
 **2. Gravestone of Tatianos and Tation, made in Phrygia, 150–175. J. Paul Getty Museum**  
 At 0:08, 0:12, 10:20  
 Photo: Mary Harrsch · CC BY 2.0 · <https://www.flickr.com/photos/mharrsch/472480394/>  
-We do not know their religion. The stone is about a century older than Aurelia Julia’s, and older still than Eugenius’s. It opens the film because no free photograph of her stone exists, and returns where the film speaks of a soldier.
+We do not know their religion. The stone is about a century older than Aurelia Julia’s, and older still than Eugenius’s. It opens the film because we found no free photograph of her stone, and returns where the film speaks of a soldier.
 
 **3. Votive stele from Phrygia, 2nd–3rd century. Kütahya Archaeological Museum**  
 At 0:23, 3:09, 4:45  
