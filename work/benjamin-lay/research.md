@@ -10,7 +10,7 @@ Opened 31 December 2026. "Opened" means I read the passage itself. Everything ma
 | **Rush** | Benjamin Rush, "Biographical Anecdotes of Benjamin Lay", dated 10 February 1790, in *Essays, Literary, Moral and Philosophical*, 2nd ed. (1806), 296-301 | collections.nlm.nih.gov/ocr/nlm:nlmuid-2569017R-bk. Public domain |
 | **Vaux** | Roberts Vaux, *Memoirs of the Lives of Benjamin Lay and Ralph Sandiford* (Philadelphia, 1815) | archive.org/details/memoirsoflivesof00vaux. Public domain |
 | **Woolman** | *Journal and Essays*, ed. Gummere (1922), 215-217 and editor's introduction 28-29, 55-56 | Library: woolman_journal-and-essays_gummere1922.txt. Public domain |
-| **Brief Statement** | Philadelphia Yearly Meeting, *A Brief Statement of the Rise and Progress of the Testimony ... against Slavery and the Slave Trade* (1843), 21-25, prints the 1755 and 1758 minutes | archive.org/details/briefstatementof03phil. Public domain |
+| **Brief Statement** | Philadelphia Yearly Meeting, *A Brief Statement of the Rise and Progress of the Testimony ... against Slavery and the Slave Trade* (1843), 17-34, prints the 1754 epistle, the 1755, 1758 and 1776 minutes and local reports of 1777-1781 | archive.org/details/briefstatementof03phil. Public domain |
 | **Franklin** | To John Wright, 4 November 1789, *Writings* X (Smyth) | en.wikisource.org/wiki/Franklin_to_John_Wright. Public domain |
 
 ## Not opened
@@ -70,6 +70,11 @@ Opened 31 December 2026. "Opened" means I read the passage itself. Everything ma
 - "still the holding of slaves was not a disownable offence" by 1774 (Brief Statement 24); disownment of those who refused to free slaves came in 1776 (Gummere 56).
 - Vaux (50-51) says a friend told Lay that members would be disowned; that overstates 1758. Reply: "Thanksgiving and praise be rendered unto the Lord God", then "I can now die in peace." First known to me in print fifty-six years after his death; no source named. Attribute it.
 - Died 3 February 1759 (Vaux 52); others give 8 February. Say "the next February".
+
+## 1776 and 1777
+- 1776 (Brief Statement 29-30): local meetings to "testify their disunion" with members who, after persuasion, refuse to free those they hold.
+- Burlington Monthly Meeting, sent on by Burlington Quarterly Meeting, Eighth month 1777 (32-33): "most of those who were in a state of slavery among them, have been manumitted since last year; and that in regard to those remaining, viz. three of age, and five minors, there is reason to hope a little longer continuance of labour and patience, will have a good effect." "Labour" is Friends' persuasion of the owners.
+- 1781 (33): "three young negroes" newly found held in one family.
 
 ## How far did Lay move them?
 - For: Rush (1790) calls him "the pioneer of that war"; Franklin (1789) lists his book among seeds sown early.
