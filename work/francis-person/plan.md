@@ -9,7 +9,7 @@
 2. Bologna, 1222: a student in the square sees a preacher in a dirty habit, with nothing to look at, and old enemies making peace. Vivid and from outside; comes too late to begin from.
 3. The hut at San Damiano, sixty days unable to bear light, and the song next morning. Kept for the climax.
 
-**Movement** (chronological after the opening)
+**Movement** (chronological after the opening; as first proposed, see `review.md` for what changed)
 1. Autumn 1226, dictating. The lepers. "Sweetness."
 2. Who he had been: cloth merchant's son, spender, singer; war, prison, illness.
 3. The father, the money, the bishop. We never hear the father's side.
@@ -34,4 +34,6 @@
 
 **For Mark to decide**
 - Whether to leave out Greccio, the birds and the speaking crucifix, which many listeners will expect. I recommend yes: the Brief covers them.
-- Whether the pope's release of the brothers from the Testament belongs before the death, as here, or at the very end.
+- Settled after the plan review: the pope's release of the brothers from the Testament comes at the very end, after the death. If you would rather end on the song, it can move to the Brief.
+- The length: about 1,170 words, a little over eight minutes. Two reviewers thought it justified.
+- The hard clause in the Testament, on guarding brothers who were "not Catholics" like prisoners, is in the Brief, not in the narrative.
