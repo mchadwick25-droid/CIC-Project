@@ -115,9 +115,9 @@
  },
  "antiochene-church-third-century": {
   "file": "antiochene-church-third-century.mp3",
-  "bytes": 6341947,
-  "chars": 10615,
-  "text_sha256": "8464822ef6a3e197b6e2faadfbfcb820dc0a9e1cb41367cd1e1977f58d75bee6",
+  "bytes": 5732772,
+  "chars": 9553,
+  "text_sha256": "d85d54cbb9be73ef5716940b85fc9112d507820cbbde2b3663bdbcd9d30fd91c",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -127,11 +127,9 @@
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "sOGnTEDOLjTEeOnRV59Z",
+  "requestId": "89xRswp3O3PMAPvueTOe",
   "attempts": 1,
-  "credits": 5206,
-  "gainDb": -0.2,
+  "credits": 4222,
   "targetLufs": -23.5
  },
  "antiochene-exegetical-christianity-chrysostom-ce": {
@@ -676,9 +674,9 @@
  },
  "ebionite-nazoraean-current": {
   "file": "ebionite-nazoraean-current.mp3",
-  "bytes": 2213972,
-  "chars": 3618,
-  "text_sha256": "670f660dbc63910ec0abe12b806f860455a55b4d78e8432e9aa10b3d980eb188",
+  "bytes": 4987341,
+  "chars": 8184,
+  "text_sha256": "482c99c0d030b2a9d86679fa239f394282bc06585d33331835fb1bd44d50da02",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -687,7 +685,11 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "requestId": "yoffPPrSq6jpm65uV3zq",
+  "attempts": 1,
+  "credits": 3644,
+  "targetLufs": -23.5
  },
  "ecumenical-community-worlds-taize-and-iona": {
   "file": "ecumenical-community-worlds-taize-and-iona.mp3",
@@ -1270,9 +1272,9 @@
  },
  "montanism-the-new-prophecy": {
   "file": "montanism-the-new-prophecy.mp3",
-  "bytes": 5717934,
-  "chars": 9411,
-  "text_sha256": "b52eed485c5baeda1da2dc3c909e321d07ad71a637ff130c0694d4df17837d2f",
+  "bytes": 4873239,
+  "chars": 7890,
+  "text_sha256": "5887783bfb4c509847b879dbfe461638fff5652be53544896c386539534e637b",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -1282,11 +1284,9 @@
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "h6QhUYVoowBJODWTYyV1",
+  "requestId": "cBnZGnKYacrt6GYJGvEi",
   "attempts": 1,
-  "credits": 4585,
-  "gainDb": -0.1,
+  "credits": 3493,
   "targetLufs": -23.5
  },
  "mozarabic-christianity": {
@@ -1465,9 +1465,9 @@
  },
  "palestinian-church-pre-constantinian": {
   "file": "palestinian-church-pre-constantinian.mp3",
-  "bytes": 5642075,
-  "chars": 9612,
-  "text_sha256": "c13ef3380acf05e1779591060b98cf5f290f4fd56ba44a33acfcd4a449e821fb",
+  "bytes": 6337768,
+  "chars": 10320,
+  "text_sha256": "aec1f7a98d15f0bff2329dde6afd72b13e9df5bcf1e86203fc1249c1e2062f0c",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -1477,11 +1477,9 @@
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "YGHOtXJALOhbvrcRc8Qg",
+  "requestId": "pKbxiNSNBVnb2w5sDFw2",
   "attempts": 1,
-  "credits": 4694,
-  "gainDb": -0.1,
+  "credits": 4562,
   "targetLufs": -23.5
  },
  "paulicians": {
@@ -1660,9 +1658,9 @@
  },
  "roman-church-third-century": {
   "file": "roman-church-third-century.mp3",
-  "bytes": 2269143,
-  "chars": 3736,
-  "text_sha256": "9dc0161607013939c8b5fff6747c843720ebd617a238aa0f16f1ea9f5c9b05dd",
+  "bytes": 5412197,
+  "chars": 8940,
+  "text_sha256": "6adea84cfa901ef73cbb4397c16497ebf99cdf27abc1cdcfe621391d8b5905dd",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -1671,7 +1669,11 @@
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
-  }
+  },
+  "requestId": "lHG0kMuXvFlBhKn5r1Gi",
+  "attempts": 1,
+  "credits": 3967,
+  "targetLufs": -23.5
  },
  "russian-church-nikon-to-holy-synod": {
   "file": "russian-church-nikon-to-holy-synod.mp3",
