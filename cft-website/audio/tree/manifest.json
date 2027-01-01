@@ -70,23 +70,21 @@
  },
  "anatolian-church-third-century": {
   "file": "anatolian-church-third-century.mp3",
-  "bytes": 2168834,
-  "chars": 3674,
-  "text_sha256": "9dbd79dba6714cc322455b4d27a4dffbb117775f572dc71e16d30af9095ecef0",
+  "bytes": 12495457,
+  "chars": 8239,
+  "text_sha256": "fa7f2c5029b738f9e01c3b2a922ff88953287a9fc280b38d10aed66d27d41f55",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64",
+  "outputFormat": "mp3_44100_160",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "OrVJARCx2lhzKedTTWCQ",
+  "requestId": "yxY996s9MlvPH9EgPKEG",
   "attempts": 1,
-  "credits": 1781,
-  "gainDb": 0.1,
+  "credits": 3912,
   "targetLufs": -23.5
  },
  "anglo-saxon-christianity": {
@@ -605,9 +603,22 @@
  },
  "danubian-latin-christianity": {
   "file": "danubian-latin-christianity.mp3",
-  "bytes": 802943,
-  "md5": "617484515e567c0f4a43b2fda1cb46f3",
-  "text_sha256": "fb638ff3ce5eba12e9edaf44e5fa06add8856cf2568717a2239f056eec3c99f2"
+  "bytes": 4501464,
+  "chars": 7355,
+  "text_sha256": "1e4c77273a12d0ab14d82b6806c61c69cfde307fa9c30a9d378d1682d7af0772",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "uBocgQmAY1YzNuoLrKW9",
+  "attempts": 1,
+  "credits": 3252,
+  "targetLufs": -23.5
  },
  "deconstruction-and-ex-vangelical-communities": {
   "file": "deconstruction-and-ex-vangelical-communities.mp3",
@@ -822,27 +833,6 @@
   "bytes": 685915,
   "md5": "5bd460c99e76f5f96472e7b72f9f2bd4",
   "text_sha256": "d8c83704e1d2941acda46e7f9171093751b28f87deadfef92e838d4790dd5751"
- },
- "greek-apologists-second-century": {
-  "file": "greek-apologists-second-century.mp3",
-  "bytes": 5190261,
-  "chars": 8961,
-  "text_sha256": "04431167cc8eb43d032f43ba92214157605feced1c0a18a466fabb5a9d99de2a",
-  "voiceId": "onwK4e9ZLuTAKqWW03F9",
-  "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_64",
-  "voiceSettings": {
-   "stability": 0.95,
-   "similarity_boost": 0.68,
-   "style": 0,
-   "use_speaker_boost": true
-  },
-  "segmentFormat": "pcm_44100",
-  "requestId": "C4QJfGfqWOtyDTs8ePCp",
-  "attempts": 1,
-  "credits": 4350,
-  "gainDb": -0.1,
-  "targetLufs": -23.5
  },
  "haitian-church-rupture-to-concordat": {
   "file": "haitian-church-rupture-to-concordat.mp3",
@@ -1083,9 +1073,9 @@
  },
  "latin-pastoral-congregational-christianity": {
   "file": "latin-pastoral-congregational-christianity.mp3",
-  "bytes": 2633604,
-  "chars": 4347,
-  "text_sha256": "7145b96a4ee95d827eea7d22d3a59219464c2508e27c5fc11beaebd8bae0f6df",
+  "bytes": 5642284,
+  "chars": 9129,
+  "text_sha256": "c42eef95a00e0d30e315d892c9403563c398498cfde3f8463ad226ce848f43da",
   "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
   "outputFormat": "mp3_44100_64",
@@ -1095,11 +1085,9 @@
    "style": 0,
    "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "kX5O1cfk1RiDuVsExd0f",
+  "requestId": "mCwsbohnwCkhe7FyjRkY",
   "attempts": 1,
-  "credits": 2108,
-  "gainDb": 0,
+  "credits": 4065,
   "targetLufs": -23.5
  },
  "latter-day-saints-lds": {
@@ -3512,28 +3500,22 @@
  },
  "justin-martyr": {
   "file": "justin-martyr.mp3",
-  "bytes": 4420798,
-  "chars": 3834,
-  "text_sha256": "0668091fb2138748f2247dac0d102cbfe1b38fcadbc9f826b70bcebc9447750b",
-  "voiceId": "Xb7hH8MSUJpSbSDYk0k2",
+  "bytes": 4496448,
+  "chars": 7200,
+  "text_sha256": "b41df2becefb92c23943dfb1940a8737c74a4c55e375a7747fa0bf00906ca6db",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
   "model": "eleven_multilingual_v2",
-  "outputFormat": "mp3_44100_128",
+  "outputFormat": "mp3_44100_64",
   "voiceSettings": {
    "stability": 0.95,
    "similarity_boost": 0.68,
    "style": 0,
-   "use_speaker_boost": true,
-   "speed": 0.95
+   "use_speaker_boost": true
   },
-  "segmentFormat": "pcm_44100",
-  "requestId": "zQtPt7lDxrAQZZ3kBlQY",
+  "requestId": "vS94AzhFzU8TKiUdbRgE",
   "attempts": 1,
-  "credits": 1859,
-  "gainDb": -1.3,
-  "targetLufs": -23.5,
-  "charsSent": 3834,
-  "openTag": null,
-  "closingTag": null
+  "credits": 3178,
+  "targetLufs": -23.5
  },
  "pachomius": {
   "file": "pachomius.mp3",

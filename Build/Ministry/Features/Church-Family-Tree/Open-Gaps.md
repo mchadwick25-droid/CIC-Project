@@ -20,12 +20,14 @@ What was still open on 2026-12-31, drawn from the full list of 567 entries, now 
 ## The new pieces
 
 580. **Kept text on four pages disagrees with the new profile above it:** Antioch (the Didascalia, the start date), Palestine (the names in Pamphilus's story), the Ebionites (Paul), and Montanism (how long it lasted). (2026-12-31)
+    - 2026-12-31: Antioch's start date is closed. Mark moved it to 180.
 581. **Small wording faults in four new pieces, also in their recordings and films:** Scattered Households, Alexandria, Edessa and the desert. Mark has ruled only on the quotations. The old entry 564 lists them. (2026-12-30)
 582. **Five new profiles have had no fresh source check:** Montanism, the Ebionites, Antioch, Palestine and Third-century Rome. (2026-12-31)
 583. **Three new pieces say "the Jews" in the narrator's words,** against the ruling of 2026-11-28: *A Portion for the Absent*, *Taught by the Logos* and *Called by One Name*. Mark has not said whether that ruling, which also covers our renderings of quotations, binds the new pieces.
 584. **Four films' working files are only on their branches:** *Like a Lyre*, *Taught by the Logos*, *Called by One Name*, *Psalms at the Ninth Hour* (`claude/video-<name>`). Do not delete those branches first. (2026-12-31)
 585. **No permission is on file for the English of Peter Meditz, *Kerux* and Alison Salvesen.** They are credited. (2026-12-30)
 586. **The Greek Apologists still stand as a tradition.** They are to be retired into a story under Scattered Households, keeping their address. (2026-12-30)
+    - 2026-12-31: closed. The entry is retired into Scattered Households, and its address leads there.
 
 ## Waiting for a ruling from Mark
 
@@ -88,3 +90,11 @@ What was still open on 2026-12-31, drawn from the full list of 567 entries, now 
 625. **Some approved old profiles never reached the tree,** among them Angelo Clareno and others of era 6. They are in the Archive under `Who-Profiles/` and `Council-Profiles/`. Whether any is wanted is Mark's.
 626. **618 live texts are past the reading limits,** listed in `tools/narrated_readability_baseline.txt`. They wait to be replaced.
 627. **The support page's description says "a gift",** against the ruling for "contributions" (`cft-website/support.html`).
+
+## Added since
+
+628. **Kept text on Latin Pastoral disagrees with the new profile above it.** An open question says "The rival church speaks only through its enemies", and *Many Grains* tells of Emeritus from an account the Donatist side handed down; the entry starts about 248 and the piece about 200. (2026-12-31)
+629. **Four more new profiles have had no fresh source check:** Latin Pastoral, the Danube Provinces, Third-Century Anatolia and Justin Martyr, apart from Justin's quotations. (2026-12-31)
+630. **Athenagoras is listed under Scattered Households, but its timeline does not name him.** The timeline of the retired Greek Apologists told of him. (2026-12-31)
+631. **Alexandria's map card has two tellings of Potamiaena,** the story from its page beside an older one from the world's own record. (2026-12-31)
+632. **Third-Century Anatolia's timeline still has one line on the women forced by the raiders** (canon 1 of Gregory's letter). Mark had that passage left out of the film and the page's text. (2026-12-31)

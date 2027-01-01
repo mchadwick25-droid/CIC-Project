@@ -10,7 +10,6 @@ assignments:
     author: aristides
     locus: "file line 2133 (heading 'THE APOLOGY OF ARISTIDES, TRANSLATED FROM THE SYRIAC'; Robinson's Greek appendix ('The Greek Text of Barlaam and Josaphat') begins at line 4583)"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned

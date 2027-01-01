@@ -122,3 +122,45 @@ These bind any text on the tree. A new narrative is still researched afresh from
 **Mark:** "what i really need is to clean up all the huge crap that we made a mess of in the old engine", and "Prepare the cleanup". On the old texts: "everything on the tree will be replaced with this new process". Two days before, on whether new pieces run the engine: "no the old engine is broken and we need to stay clear from it".
 
 **What changed.** The Brief Kit, the Engine and their working files moved to the Archive, the two checks that enforced them are gone, and this file and `Open-Gaps.md` replace the full logs. No live page, recording or data changed.
+
+## 2026-12-31 — The Greek apologists stop being a tradition; Justin's trial is a story of the Scattered Households (Mark)
+
+**Mark's rulings (2026-12-31), one at a time, each on a recommendation:**
+1. The writers: "Yes, split them that way". Quadratus, Aristides, Melito and Athenagoras go to `post-apostolic-house-church`; Theophilus goes to `antiochene-church-third-century`, which now starts at 180, as in *Find Them a Place*.
+2. The links: "Move the links". Justin's evidence joins the household churches' links to Marcion and the Valentinians. The links to Alexandria and the Latin apologists now start from the household churches.
+3. The river card of The First Churches: "Fold them in".
+4. The planned conversation world: "Close and keep papers".
+
+**What changed.**
+- `greek-apologists-second-century` is in `retiredMovements`, and its address leads to the household churches' page. Its four link ids are in `retiredLinks`, each with its replacement. The census is release 73.
+- *What Life Do You Lead?* is the sixth story of `post-apostolic-house-church`, with its approved text and recording, unchanged, and its film. It takes the place of the two stories the retired entry told, Justin's trial and Ptolemaeus.
+- A story can now have a film. The film's entry in `cft-website/video/manifest.json` stands under the story's recording key, and shows only while the page tells the text it was made from.
+- The map card of a built world now carries the stories told on its tree page. Before, they stood on the page only. This also puts five finished stories on the Scattered Households card, and Potamiaena's on Alexandria's.
+- `justin-martyr` is told within the household churches.
+
+**What left the site.** The retired entry's brief and its three recordings, its timeline, open questions, sources and notes page. The entry and its recordings are kept in `Archive/Church-Family-Tree-Retired-2026-12-31/`.
+
+**Mark (2026-12-31, relayed by the coordinating thread), on the preview:** "i approved the justin preview, update the four pages".
+
+## 2026-12-31 — Four more pages carry their new profiles, recordings and films (Mark)
+
+**Mark's words** are the ones just above. The pages are built the way the earlier ones were, for a preview. Nothing is merged; that needs his word.
+
+| Entry | New profile |
+|---|---|
+| `latin-pastoral-congregational-christianity` | Many Grains |
+| `danubian-latin-christianity` | Out to the Bread |
+| `anatolian-church-third-century` | The Church and My Family |
+| `justin-martyr` | The Philosopher's Cloak |
+
+**The Church and My Family leaves out one paragraph,** on the women the raiders had raped, as the film does. **Mark (2026-12-31, relayed):** "leave it out on the website too". Its recording is the film's sound, which has the same cut. A speech-to-text reading of it matches the text.
+
+**A person's page can now have a film.** `justin-martyr` is the first. Its page and map card offer Watch, then Listen, as a tradition's do.
+
+**Text and recording.** Each of the other three recordings matches its approved text by fingerprint. The site's text differs only in American spelling. The quotations on Justin's page were read a second time from the Greek (`Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md`).
+
+**What left the pages.** The old briefs, their recordings, lists of sources and the printed originals behind their quotations. Timelines, people, stories, open questions, summaries and dates are unchanged.
+
+**"After the Raid" comes off Third-Century Anatolia.** **Mark (2026-12-31, relayed by the coordinating thread):** "Take that story off". It repeats Gregory's letter, which the new text tells more fully; it holds the passage Mark wanted out; and it gives the four grades of penance as Gregory's own. Its text and recording are kept in the same archive folder.
+
+**Mark (2026-12-31), on the preview of the four:** "Approve the four pages". Nothing is merged; that needs his word.

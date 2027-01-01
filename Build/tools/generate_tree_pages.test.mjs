@@ -737,7 +737,7 @@ test('a film with a sources text makes its brief\'s notes page from the history 
   for (const [id] of films) {
     const page = read(`tree/notes/${id}.html`);
     assert.equal(page, fs.readFileSync(path.join(root, 'cft-website/tree/notes', `${id}.html`), 'utf8'));
-    assert.match(page, /What the (piece|narrative) claims, and how firmly/);
+    assert.match(page, /<div class="notes-scroll"><table>/);
     assert.doesNotMatch(page.slice(page.indexOf('<main')), /\*\*|\| |^#/m);
   }
 });
@@ -853,6 +853,16 @@ test('a brief video is left off until it has a YouTube id, and while its recordi
     const page = generate(census, null, ['--video', videoDir(entry)])(`tree/${videoEntry.id}.html`);
     assert.doesNotMatch(page, /class="lw"|youtube/);
   }
+});
+
+test('a story\'s film shows on its story while the page tells the text it was made from, and not after a change', () => {
+  const key = Object.keys(JSON.parse(fs.readFileSync(path.join(root, 'cft-website/video/manifest.json'), 'utf8'))).find(k => !census.movements.some(m => m.id === k));
+  const id = key.replace(/-\d+$/, ''), at = Number(key.slice(id.length + 1));
+  const page = generate(census)(`tree/${id}.html`), story = page.slice(page.indexOf(`<h3 id="story-${at + 1}">`));
+  assert.match(story, /^<h3 id="story-\d+">[^<]+<\/h3><button type="button" class="story-film" data-youtube="[\w-]{11}"/);
+  const c = structuredClone(census);
+  c.movements.find(m => m.id === id).documentedStories[at].text += ' More.';
+  assert.doesNotMatch(generate(c)(`tree/${id}.html`), /class="story-film"/);
 });
 
 test('a brief video id that is not a YouTube id stops the build', () => {

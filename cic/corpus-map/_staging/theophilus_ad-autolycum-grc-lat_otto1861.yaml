@@ -9,7 +9,7 @@ assignments:
     author: theophilus
     locus: "file line 2571 (heading 'LIBER PRIMUS' (Book I, after the prolegomena))"
     atlas_ids:
-      - greek-apologists-second-century
+      - antiochene-church-third-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned

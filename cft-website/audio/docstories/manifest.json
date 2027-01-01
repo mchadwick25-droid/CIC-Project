@@ -20,20 +20,6 @@
   "outputFormat": "mp3_44100_64",
   "chars": 1444
  },
- "greek-apologists-second-century-0": {
-  "hash": "cdef42124b699fa7",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
-  "chars": 1243
- },
- "greek-apologists-second-century-1": {
-  "hash": "d673d65407b012ed",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
-  "chars": 1275
- },
  "latin-apologists-0": {
   "hash": "0fc88f277603e6b1",
   "voiceId": "onegjDE2z0mQtp1g0HK7",
@@ -131,13 +117,6 @@
   "model": "eleven_v4",
   "outputFormat": "mp3_44100_64",
   "chars": 1381
- },
- "anatolian-church-third-century-0": {
-  "hash": "85efabd6a15f5db7",
-  "voiceId": "onegjDE2z0mQtp1g0HK7",
-  "model": "eleven_v4",
-  "outputFormat": "mp3_44100_64",
-  "chars": 1468
  },
  "antiochene-church-third-century-0": {
   "hash": "461943f8b3120092",
@@ -3610,5 +3589,12 @@
   "model": "eleven_v4",
   "outputFormat": "mp3_44100_64",
   "chars": 1538
+ },
+ "post-apostolic-house-church-5": {
+  "hash": "2e03983c11d8c572",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "chars": 4669
  }
 }

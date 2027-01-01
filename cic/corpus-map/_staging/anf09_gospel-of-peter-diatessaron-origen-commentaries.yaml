@@ -248,14 +248,12 @@ assignments:
   locus: div2 13.3-13.4 (Greek via Barlaam and Josaphat; Syriac)
   atlas_ids:
   - post-apostolic-house-church
-  - greek-apologists-second-century
   role: tradition
   confidence: assigned
   note: 'The earliest apology surviving whole (Hadrian, c. 125, per the ANF Introduction; the Syriac superscription names Antoninus Pius, 138-161, which Harris 1893 and Harnack 1897 prefer: Contested, both inside the entry''s window).
     Athens is outside pahc''s named regions, but the era and church-world are pahc''s — same
     treatment as Quadratus in anf08. Its Syriac preservation is a transmission fact, not an
-    Edessene assignment. greek-apologists-second-century holds this work for the era''s outward-facing
-    writing; pahc is kept because the era and church-world are genuinely its.'
+    Edessene assignment.'
 - row_id: anf09_gospel-of-peter-diatessaron-origen-commentaries--the-passion-of-the-scillitan-martyrs
   work: The Passion of the Scillitan Martyrs
   author: passion-of-scillitan-martyrs
