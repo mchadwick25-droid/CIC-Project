@@ -1,9 +1,5 @@
 # Brief Videos — Decision Log
 
-## 2027-01-01: Sources pages lead to the Tree
-
-Mark: "The ultimate is to have people accessing through church family tree", then "Prepare the button". Each film's sources page gets a picture link at the top to the Tree page that plays the film. The link is made from the film's line in `cft-website/video/manifest.json`, so it appears by itself when a Tree page carries the film. Ten pages have it now. The other five get it when the four new Tree pages and Justin's trial are merged and the pages are generated again. Prepared, not live: it waits for his word.
-
 ## 2026-12-08: what the videos are (converged with Mark)
 
 - **Purpose:** a channel of its own, to make the briefs more accessible.
@@ -110,3 +106,7 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 - ***The Church and My Family*** (the Christians of Anatolia, 10:34) was approved on 2026-12-31: "Approve the video". At Mark's request the film leaves out the passage on the women raped in the raids; its reference document says so in one line. The approved text and full recording are unchanged. Mark, the same day, on the Tree page's text and audio: "leave it out on the website too". Mark approved the use of twelve pictures from W. M. Calder, *Monumenta Asiae Minoris Antiqua* I (1928): public domain in the United States, possibly protected in Britain until the end of 2030. Its sources page and working files are in this change. The film went public on YouTube on 2026-12-31 (`cGl6NlbZ75g`).
 - **The picture library** is on the branch `claude/picture-library`: every picture used in a film, with its credit, source and the films that used it. Mark, 2026-12-31: "i want to prioritise new pictures so we are not just using the same pictures over and over again, but some are needed in multiple videos".
 - The steps and scripts from text to film are in `production-tools/`.
+
+## 2027-01-01: Sources pages lead to the Tree
+
+Mark: "The ultimate is to have people accessing through church family tree", then "Prepare the button". Each film's sources page gets a picture link at the top to the Tree page that plays the film. The link is made from the film's line in `cft-website/video/manifest.json`, so it appears by itself when a Tree page carries the film. Ten pages have it now. The other five get it when the four new Tree pages and Justin's trial are merged and the pages are generated again. Prepared, not live: it waits for his word.
