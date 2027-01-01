@@ -4,7 +4,7 @@
 
 In a forest in southern India, about the year 1874, a blind old man was saying goodbye to his children. For eleven days the family had lived on water, leaves and a handful of wild dates. Now he meant to drown himself in a sacred pool. His youngest, a girl of about sixteen, came last.
 
-"His blind eyes could not see my face," she wrote, "but he held me tight in his arms." He stroked her head and her cheeks. "I have given you into the hands of our God," he told her. "You are his, and to him alone you must belong and serve all your life."
+"His blind eyes could not see my face," she wrote, "but he held me tight in his arms." He stroked her head and cheeks. "I have given you into the hands of our God," he told her. "You are his, and to him alone you must belong and serve all your life."
 
 Her name was Ramabai. Her father was a Brahmin, of the priestly caste, and a scholar of Sanskrit, the sacred language of the Hindus. Women were not supposed to learn it, but he had taught his wife, and she had taught their daughter. For years the family had walked from shrine to shrine, reading the scriptures aloud and living on their hearers' gifts. Then came hungry years. They gave away money to please the gods, and sold even their cooking pots. Too proud to beg, they went into the forest to die.
 
@@ -18,7 +18,7 @@ Among the Brahmins of western India, she wrote, a widow's head was shaved. She h
 
 Ramabai decided to make a home for widows. She studied in England, where she became a Christian, and raised the money in America. In 1889 she opened it in Bombay. Hindu reformers, who were working for the same women, helped her. Her plan had promised that no widow would be disturbed in her religion.
 
-Seven years later came news of famine in central India. "What can a weak woman do to help the dying thousands?" she asked herself. For two months she held back. But louder and louder, she wrote, she heard God say within her, "Remember the days of old." She went.
+Seven years later came news of famine in central India. "What can a weak woman do to help the dying thousands?" For two months she held back. But louder and louder, she wrote, she heard God say within her, "Remember the days of old." She went.
 
 Outside a hospital she saw three children, a girl of about seven and two small brothers. Their mother had died the day before. Ramabai believed she could not take them without permission from the British government, which ruled India. "We had to harden our hearts," she wrote, and she went to find the official. When she came back, they were gone. She searched the town, and never found them.
 
@@ -36,11 +36,11 @@ It was growing dark. "The world seemed very, very wide," Ramabai wrote, "and on 
 
 She thought how often she had gone her own way, and God had called her back. As he had loved her, so she ought to love this girl.
 
-The girl was too far off to hear her. So Ramabai beckoned with her hand, and the girl leapt up and ran.
+The girl was too far off to hear. So Ramabai beckoned with her hand, and the girl leapt up and ran.
 
 Ramabai told this story herself, in a letter to a Christian newspaper that year. The girl's name was Girija. It means child of the mountain. She "learns her lessons well," the letter says, and there we lose sight of her.
 
-Ramabai kept about three hundred famine girls, and taught them her faith. Within the year many were baptized, one of them only six years old. That could cost a girl her family and her caste.
+Ramabai kept about three hundred famine girls, and taught them her faith. Within the year many were baptized, one of them only six. That could cost a girl her family and caste.
 
 Some of the Hindu reformers had left her four years before. Girls at her home for widows were being drawn to her Christian prayers, they said, and she had given up the neutrality she promised. No girl was compelled to come, she had said. In the same famine, other Hindus brought out some two hundred and fifty children, and opened orphanages for them.
 
