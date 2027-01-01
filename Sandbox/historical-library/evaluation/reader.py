@@ -1,6 +1,6 @@
 """A capable reader looks over the best candidates, orders them, and says whether they answer the question.
 
-python evaluation/reader.py sheets  --work DIR --route "Q2 ..." --split dev     DIR/reader/in/<id>.txt
+python evaluation/reader.py sheets  --work DIR --route "Q2 ..." --split dev     DIR/<home>/in/<id>.txt
 python evaluation/reader.py collect --work DIR --route "Q2 ..." --name "Q2C ..."
 
 The sheet shows only what an application would have: the question, earlier turns, and the passages.
@@ -23,11 +23,12 @@ ap.add_argument("--work", type=Path, required=True)
 ap.add_argument("--route", required=True)
 ap.add_argument("--name", default="Q2C interpreted + reader")
 ap.add_argument("--split")
+ap.add_argument("--home", default="reader", help="folder for the sheets and replies")
 ap.add_argument("--depth", type=int, default=25)
 a = ap.parse_args()
 runs = json.loads((a.work / "runs.json").read_text())[a.route]
 lib = Library(a.work / "lib.db")
-home = a.work / "reader"
+home = a.work / a.home
 qs = [q for q in questions() if not a.split or q["split"] == a.split]
 
 

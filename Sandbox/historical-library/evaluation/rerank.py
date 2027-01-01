@@ -30,7 +30,7 @@ model = CrossEncoder("BAAI/bge-reranker-v2-m3", device="cpu", max_length=512, mo
 lib = Library(a.work / "lib.db")
 runs = json.loads((a.work / "runs.json").read_text())[a.route]
 interp = json.loads((a.work / "interpretations.json").read_text())
-cache_file = a.work / "rerank_cache.json"
+cache_file = a.work / "cache_rerank.json"
 cache = json.loads(cache_file.read_text()) if cache_file.exists() else {}
 out, t0 = {}, time.time()
 for n, q in enumerate(questions()):

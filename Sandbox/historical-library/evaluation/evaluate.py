@@ -135,9 +135,9 @@ def run(work: Path) -> None:
         put("R2 records + hybrid", qid, lambda: rrf([by_records()[:20], runs["H1 hybrid"][qid]], weights=[0.5, 1]))
         put("Q1 interpreted question, one form", qid, lambda: rrf([lib.bm25(i["standalone"]), lib.dense(V[i["standalone"]], "head")]))
 
-        def expanded(limits=None):
+        def expanded(limits=None, texts=None):
             ls = []
-            for t in [i["standalone"], i["passage"], *i["phrasings"]]:
+            for t in texts or [i["standalone"], i["passage"], *i["phrasings"]]:
                 ls += [lib.bm25(t, limits=limits), lib.dense(V[t], "head", limits=limits)]
             return rrf(ls)
 
@@ -145,6 +145,9 @@ def run(work: Path) -> None:
         put("Q3 interpreted + date/voice limits", qid, lambda: expanded(lim))
         put("Q4 interpreted, keyword only", qid, lambda: rrf([lib.bm25(t) for t in [i["standalone"], i["passage"], *i["phrasings"]]]))
         put("Q5 interpreted, meaning only", qid, lambda: rrf([lib.dense(V[t], "head") for t in [i["standalone"], i["passage"], *i["phrasings"]]]))
+
+        put("Q6 interpreted, no imagined passage", qid, lambda: expanded(texts=[i["standalone"], *i["phrasings"]]))
+        put("Q7 imagined passage only", qid, lambda: expanded(texts=[i["passage"]]))
 
         def foreign():
             other = {m[5] for m in lib.meta.values()} - {"eng"}
