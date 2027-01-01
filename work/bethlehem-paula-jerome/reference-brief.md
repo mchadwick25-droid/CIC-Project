@@ -83,7 +83,7 @@ Conventional English pronunciations, to be verified before recording: Paula, PAW
 
 ## Context the narrative leaves out
 
-- **The quarrel over Origen.** Origen of Alexandria, a third-century teacher, was admired by both Jerome and Rufinus. In the 390s he was accused of error on the origin of souls and the resurrection of the body. Jerome turned against him; Rufinus translated him. They made peace about 397 and broke again the next year. Paula took Jerome's side (108.23-26), and Marcella acted in Rome against those who used Rufinus's translation (127.9-10).
+- **The quarrel over Origen.** Origen of Alexandria, a third-century teacher, was admired by both Jerome and Rufinus. In the 390s he was accused of error on the origin of souls and the resurrection of the body. Jerome turned against him; Rufinus translated him, while saying, by Jerome's own report, that he condemned the errors (Jerome, *Apology* 1.14). They made peace about 397 and broke again the next year. Paula took Jerome's side (108.23-26), and Marcella acted in Rome against those who used Rufinus's translation (127.9-10).
 - **Shut out of the cave.** In the same quarrel the community broke with John, bishop of Jerusalem. For some time about 394 to 397, Jerome says, they could "only look from without on the cave of the Saviour" (*Against John of Jerusalem* 42).
 - **Marriage.** Jerome's books against Jovinian (393) offended friends in Rome. In them he argued from Paul that if it is good not to touch a woman, it is bad to touch one (1.7). He answered that he had called marriage silver and virginity gold (Ep. 48.3).
 - **Slavery.** These households were served by slaves. Ep. 108.2 says Paula treated hers as "brothers and sisters". Nothing tells us their view.

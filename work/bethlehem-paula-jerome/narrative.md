@@ -4,7 +4,7 @@
 
 In the year 382 a scholar named Jerome came to Rome, and a widow named Marcella began asking him questions.
 
-Marcella's husband had died after seven months of marriage. Her mother wanted her to marry a rich old man, and she refused. She gave up gold and fine clothes, and other women gathered around her to pray and to study the Scriptures. She never met Jerome, he says, without asking him something about them, and she argued with his answers. He had found in her, he wrote, "not a disciple so much as a judge."
+Marcella's husband had died within seven months of their marriage. Her mother wanted her to marry a rich old man, and she refused. She gave up gold and fine clothes, and other women gathered around her to pray and to study the Scriptures. She never met Jerome, he says, without asking him something about them, and she argued with his answers. He had found in her, he wrote, "not a disciple so much as a judge."
 
 She asked, too, about the Hebrew words that had been left in their Latin psalms. *Alleluia*, he told her, means "praise the Lord."
 
@@ -36,7 +36,7 @@ The Latin Old Testament that Christians read had been translated from Greek. At 
 
 Augustine wrote to him about a bishop in North Africa who had Jerome's book of Jonah read aloud. The people had always heard that the plant that shaded the prophet was a gourd. Now it was ivy. The uproar was so great that, to keep his congregation, he had to change it back.
 
-Rufinus had been Jerome's friend since they were young. Both had admired Origen, a great teacher of the past. When Origen was accused of false teaching, Jerome turned against him and Rufinus did not, and they became enemies. Now Rufinus attacked the translation too. The apostles themselves, he wrote, had given the churches the version from the Greek. Had the whole Church been wrong for four hundred years? He called Jerome "you who were most dear to me, before you were taken captive by the Jews." Jerome called Rufinus a tortoise and, after he was dead, a scorpion.
+Rufinus had been Jerome's friend since they were young. Both had admired Origen, a great teacher of the past. When Origen was accused of false teaching, Jerome turned against him, Rufinus translated him into Latin, and they became enemies. Now Rufinus attacked the translation too. The apostles themselves, he wrote, had given the churches the version from the Greek. Had the whole Church been wrong for four hundred years? He called Jerome "you who were most dear to me, before you were taken captive by the Jews." Jerome called Rufinus a tortoise and, after he was dead, a scorpion.
 
 In time Jerome's translation became the Bible of the Latin West.
 

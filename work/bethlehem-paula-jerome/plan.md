@@ -11,6 +11,8 @@
 
 **The thread.** One Hebrew word, *alleluia*. The women ask what it means; Blaesilla's voice is the first to cry it; it calls Paula's community to prayer; her granddaughter sings it in her cradle. No comment is made on the repetition.
 
+*Changed after the plan review: the cave quarrel went to the Brief, and the Bible section was rebuilt as one chain. See `review.md`.*
+
 **Movement**
 1. Rome, 382. Marcella, the questions, the Hebrew words. Who tells us (Jerome), said once.
 2. Paula and Blaesilla. The psalms in Hebrew; the fasting; the death; the crowd; what Jerome told the mother. **The turn.**
@@ -33,5 +35,7 @@
 
 **For Mark to decide**
 - Whether to keep Jerome's sentence of contempt for Jews in the narrative beside the Jewish teacher. Recommended: yes.
-- Whether the ending should stay with the refugees or go on to Jerome's death.
+- Length: the draft is about 1,265 words, nearly nine minutes, over the guide. The integrity reviewer accepted it. First cuts if he wants it shorter: the Rufinus paragraph (then the scorpion and the quarrel go to the Brief), then Palladius's sentence.
+- Whether he wants Jerome's harsher words on marriage (*Against Jovinian*) in the narrative. They are in the Brief.
+- The ending stays with the refugees and does not go on to Jerome's death.
 - "The straw": the assignment names it, but no such passage was found. If he has a source in mind, it can be added.

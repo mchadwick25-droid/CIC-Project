@@ -99,3 +99,9 @@ All five corrections made (historical correction). The breach with Bishop John c
 - *Structure:* the "apostles to the apostles" passage moved to the Brief.
 - *The reviewers disagreed* on the scorpion: A would cut it, B would make it clear. Kept, with the name attached, beside an insult from Rufinus's lifetime, since the assignment asks that Jerome's cruelty be told.
 - *Declined:* the local Jews of Oea stay in the Brief, for length.
+
+## Verification of the final wording (reviewer B)
+
+**Ready, subject to one small correction and one recommended change.** Serious objections answered. *Correct:* Marcella's marriage lasted "less than seven months" (127.2). *Recommended:* "Jerome turned against him and Rufinus did not" is too flat, since Rufinus publicly condemned Origen's errors by Jerome's own report (*Apology* 1.14); say that Rufinus translated him into Latin. *Verified:* mother and suitor; relatives' complaint; "Try to be now"; the gossip; Palladius; shared admiration of Origen; tortoise; scorpion; Augustine and the bishop; the ending. *Length:* 1,265 words, accepted: the additions carry the relatives, Palladius and Origen. *Reservation, not blocking:* "He set virginity above marriage" is accurate but mild; *Against Jovinian* stays in the Brief. Pronunciations not checked.
+
+**Done:** both changes made, in the reviewer's wording. No new first-time reader was asked, since the structure did not change.
