@@ -1,0 +1,65 @@
+# The prototype collection. Each file is read whole from cic/texts.
+# `works` maps a section-path pattern to the work it holds; the first match wins.
+# composed: [earliest, latest] year of composition. basis: how the values were set.
+# These values are a working aid assigned for the experiment, not checked scholarship.
+basis: assigned-for-experiment-unchecked
+editorial_pattern: '(?i)(title page|preface|prolegomena|introduct|indexes|index of|argument\.|elucidation|chronological table|supplementary notes|testimonies of the ancients|bibliograph|contents|life and writings of|series title|^title pages|special pro|general pro|glossary|appendix)'
+files:
+- {file: anf05_hippolytus-cyprian-caius-novatian.xml, lang: eng, works: [
+   {at: '^Hippolytus', author: Hippolytus, composed: [200, 236], place: Rome, from: grc},
+   {at: 'Life and Passion of Cyprian', author: Pontius the Deacon, composed: [258, 260], place: Carthage, from: lat},
+   {at: 'Questionable Authority', author: Pseudo-Cyprian, composed: [240, 320], place: North Africa, from: lat},
+   {at: '^Cyprian', author: Cyprian of Carthage and correspondents, composed: [246, 258], place: Carthage, from: lat},
+   {at: '^Caius', author: Caius of Rome, composed: [198, 220], place: Rome, from: grc},
+   {at: '^Novatian', author: Novatian, composed: [235, 258], place: Rome, from: lat},
+   {at: '', author: Anonymous, composed: [250, 260], place: Latin West, from: lat}]}
+- {file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml, lang: eng, works: [
+   {at: '^Lactantius', author: Lactantius, composed: [303, 321], place: Nicomedia and Gaul, from: lat},
+   {at: '^The Teaching of the Twelve', author: Didache, composed: [50, 150], place: Syria or Palestine (disputed), from: grc},
+   {at: '^Constitutions', author: Apostolic Constitutions, composed: [370, 400], place: Antioch region, from: grc},
+   {at: '^The Second Epistle', author: Pseudo-Clement (2 Clement), composed: [100, 160], place: disputed, from: grc},
+   {at: '^Early Liturgies', author: Early liturgies, composed: [350, 800], place: Eastern Mediterranean, from: grc},
+   {at: '', author: Various, composed: [150, 600], place: various, from: lat}]}
+- {file: npnf110_chrysostom-homilies-matthew.xml, lang: eng, works: [{at: '', author: John Chrysostom, composed: [386, 398], place: Antioch, from: grc}]}
+- {file: npnf112_chrysostom-homilies-corinthians.xml, lang: eng, works: [{at: '', author: John Chrysostom, composed: [386, 398], place: Antioch, from: grc}]}
+- {file: npnf201_eusebius-church-history-life-of-constantine.xml, lang: eng, works: [{at: '', author: Eusebius of Caesarea, composed: [290, 339], place: Caesarea, from: grc}]}
+- {file: npnf206_jerome-principal-works.xml, lang: eng, works: [{at: '', author: Jerome, composed: [370, 420], place: Rome and Bethlehem, from: lat}]}
+- {file: npnf208_basil-letters-select-works.xml, lang: eng, works: [{at: '', author: Basil of Caesarea, composed: [357, 379], place: Cappadocia, from: grc}]}
+- {file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml, lang: eng, works: [
+   {at: 'Sulpitius', author: Sulpicius Severus, composed: [396, 420], place: Gaul, from: lat},
+   {at: 'Vincent', author: Vincent of Lerins, composed: [430, 440], place: Gaul, from: lat},
+   {at: '', author: John Cassian, composed: [419, 430], place: Gaul (on Egypt), from: lat}]}
+- {file: palladius_lausiac-history_clarke1918.txt, lang: eng, works: [{at: '', author: Palladius, composed: [419, 420], place: Egypt and Palestine, from: grc}]}
+- {file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt, lang: eng, works: [{at: '', author: Basil of Caesarea, composed: [358, 379], place: Cappadocia, from: grc}]}
+- {file: aphrahat_demonstrations-2-7_hallock1932.txt, lang: eng, works: [{at: '', author: Aphrahat, composed: [336, 345], place: Persian Empire, from: syr}]}
+- {file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt, lang: eng, works: [{at: '', author: Egeria, composed: [381, 384], place: Jerusalem and the East, from: lat}]}
+- {file: egeria_pilgrimage-of-silvia_bernard1896.txt, lang: eng, works: [{at: '', author: Egeria, composed: [381, 384], place: Jerusalem and the East, from: lat}]}
+- {file: ammianus-marcellinus_roman-history_yonge1862.txt, lang: eng, works: [{at: '', author: Ammianus Marcellinus, composed: [380, 391], place: Rome, from: lat, stance: outsider}]}
+- {file: julian_letters-1-73_wright1923.txt, lang: eng, works: [{at: '', author: Emperor Julian, composed: [350, 363], place: Eastern Empire, from: grc, stance: hostile}]}
+- {file: john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt, lang: eng, works: [{at: '', author: John of Ephesus, composed: [575, 588], place: Constantinople, from: syr}]}
+- {file: john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt, lang: eng, works: [{at: '', author: John of Ephesus, composed: [566, 568], place: Mesopotamia, from: syr}]}
+- {file: bede_ecclesiastical-history-english-people_giles1903.txt, lang: eng, works: [{at: '', author: Bede, composed: [725, 731], place: Northumbria, from: lat}]}
+- {file: kebra-nagast_queen-of-sheba-and-menyelek_budge1922.txt, lang: eng, works: [{at: '', author: Kebra Nagast, composed: [1314, 1322], place: Ethiopia, from: gez}]}
+- {file: ethiopian-synaxarium_book-of-saints-ethiopian-church-v1-maskaram-khedar_budge1928.txt, lang: eng, works: [{at: '', author: Ethiopian Synaxarium, composed: [1300, 1600], place: Ethiopia, from: gez}]}
+- {file: salimbene_from-st-francis-to-dante_coulton1907.txt, lang: eng, works: [{at: '', author: Salimbene de Adam, composed: [1282, 1288], place: Italy, from: lat}]}
+- {file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt, lang: eng, works: [{at: '', author: Life of Rabban Sauma and Yahballaha III, composed: [1317, 1340], place: Mongol Persia and China, from: syr}]}
+- {file: legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt, lang: eng-lzh, works: [{at: '', author: Jingjing (Xi'an stele), composed: [781, 781], place: "Chang'an", from: lzh}]}
+- {file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt, lang: eng, works: [{at: '', author: Julian of Norwich, composed: [1373, 1416], place: Norwich, from: enm}]}
+- {file: teresa-of-avila_life_lewis1904.txt, lang: eng, works: [{at: '', author: Teresa of Avila, composed: [1562, 1565], place: Avila, from: spa}]}
+- {file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt, lang: spa, works: [{at: '', author: Teresa of Avila, composed: [1562, 1565], place: Avila, from: null}]}
+- {file: woolman_journal-and-essays_gummere1922.txt, lang: eng, works: [{at: '', author: John Woolman, composed: [1746, 1772], place: New Jersey, from: null}]}
+- {file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt, lang: eng, works: [{at: '', author: J. F. Schon and Samuel Crowther, composed: [1841, 1842], place: Niger, from: null}]}
+- {file: bleby_death-struggles-of-slavery_3rd-ed1868.txt, lang: eng, works: [{at: '', author: Henry Bleby, composed: [1853, 1868], place: Jamaica, from: null}]}
+- {file: booth_in-darkest-england-and-the-way-out_1890.txt, lang: eng, works: [{at: '', author: William Booth, composed: [1890, 1890], place: London, from: null}]}
+- {file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt, lang: eng-fra, works: [{at: '', author: Paul Le Jeune (Jesuit Relations), composed: [1634, 1634], place: Quebec, from: fra}]}
+- {file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt, lang: spa, works: [{at: '', author: Bartolome de las Casas, composed: [1527, 1561], place: Caribbean and Spain, from: null}]}
+- {file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt, lang: lat-fra, works: [{at: '', author: Bernard Gui, composed: [1307, 1324], place: Languedoc, from: null, stance: hostile}]}
+- {file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt, lang: rus, works: [{at: '', author: Feofan Prokopovich (Spiritual Regulation), composed: [1720, 1722], place: Saint Petersburg, from: null}]}
+- {file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt, lang: lat, works: [{at: '', author: Cyprian of Carthage and correspondents, composed: [246, 258], place: Carthage, from: null}]}
+- {file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt, lang: lat, works: [{at: '', author: Cyprian of Carthage, composed: [251, 256], place: Carthage, from: null}]}
+- {file: cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt, lang: lat, works: [{at: '', author: Cyprian of Carthage, composed: [251, 251], place: Carthage, from: null}]}
+- {file: cyprian_ausgewaehlte-schriften-band1-deu_uhl-bkv1869.txt, lang: deu, works: [{at: '', author: Cyprian of Carthage, composed: [246, 258], place: Carthage, from: lat}]}
+- {file: antony-of-choziba_vita-georgii-chozibitae-analecta-bollandiana-7-grc_1888.txt, lang: grc, works: [{at: '', author: Antony of Choziba, composed: [625, 640], place: Judean desert, from: null}]}
+- {file: timothy-aelurus_widerlegung-der-lehre-von-chalcedon-xcl_ter-mekerttschian-ter-minassiantz1908.txt, lang: xcl, works: [{at: '', author: Timothy Aelurus, composed: [460, 477], place: Gangra and Cherson, from: grc}]}
+- {file: ibn-jubayr_rihla-ara_wright1852.txt, lang: ara, works: [{at: '', author: Ibn Jubayr, composed: [1183, 1185], place: Mediterranean, from: null, stance: outsider}]}
+- {file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt, lang: lzh, works: [{at: '', author: Manuel Dias the Younger, composed: [1641, 1644], place: China, from: null}]}
