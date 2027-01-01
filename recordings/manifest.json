@@ -1,0 +1,39 @@
+{
+ "antioch-chrysostom": {
+  "file": "outside-in-the-snow.mp3",
+  "bytes": 8844896,
+  "chars": 7184,
+  "text_sha256": "7f4ab7e1f720a02afef8b9064681bf00938a6ace8f594de3393a121145755507",
+  "voiceId": "onwK4e9ZLuTAKqWW03F9",
+  "model": "eleven_multilingual_v2",
+  "outputFormat": "mp3_44100_64",
+  "savedAs": "mp3_44100_128",
+  "voiceSettings": {
+   "stability": 0.95,
+   "similarity_boost": 0.68,
+   "style": 0,
+   "use_speaker_boost": true
+  },
+  "requestId": "lqkigVcX4uAammf2VNCE",
+  "attempts": 1,
+  "credits": 3190,
+  "targetLufs": -16,
+  "truePeakDbtp": -2.2,
+  "seconds": 552.8,
+  "narrative": "work/antioch-chrysostom/narrative.md",
+  "narrativeBranch": "claude/faithways-studio-coordination",
+  "textCommit": "368f653c718b2a14a3a97b973af5a03fb5ce9cb2",
+  "respellings": {},
+  "addedPauses": [
+   {
+    "after": "fit for slaughter",
+    "seconds": 1.2
+   },
+   {
+    "at": "end",
+    "seconds": 0.5
+   }
+  ],
+  "fileSha256": "c8496c30b0e7a9c3937d5b47ef841fdbf741ef857c246a2a7808dd48d838c233"
+ }
+}
