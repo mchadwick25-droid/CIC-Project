@@ -96,7 +96,7 @@ LANG_WORDS = {"english": "eng", "latin": "lat", "greek": "grc", "french": "fra",
 
 METHODS = {
     "words": "whitespace-separated tokens after decoding as UTF-8, including the project's own header; XML tags removed first",
-    "format": "xml-thml for .xml; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt",
+    "format": "xml-thml, or xml-usfx for the one Bible; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt",
     "languages_stated": "ISO 639-3 codes at the head of the file's own Language line; empty when the file has none",
     "language_source": "header | filename (a code between title and edition) | assumed-eng (no statement; the Library's convention says English)",
     "language_detected": "commonest language by stop-words in five 24 kB samples, or the script when it is not Latin; a check, not an authority",
@@ -114,7 +114,11 @@ METHODS = {
                 "far-below (more than 0.20 under); not-rated when fewer than 25 files share the language; unreadable-sample when no language could be "
                 "recognised, which is either heavy OCR damage or a language outside the detector's list. A screen for choosing what to look at, not a verdict",
     "ocr_note": "the librarian's own words in the registry or header: good, poor, mixed (both) or none",
-    "structure": "thml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry "
+    "nonlatin_share": "share of sampled letters that are not in the Latin script",
+    "script_lost": "the header lists a language written in another script (Greek, Syriac, Cyrillic and the like), yet under 2% of sampled letters are in any such "
+                   "script: that part of the book was read as nonsense Latin letters, left out, or is printed in transliteration",
+    "long_s_as_f": "English only: the old long s was read as f ('fhall', 'thofe') at least a quarter as often as the right spelling occurs",
+    "structure": "xml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry "
                  "describes the sections in words; none",
     "map_rows": "assignment rows naming the file in the generated shelf files of cic/corpus-map/",
     "shelves": "census entries whose shelf file names it",
@@ -187,23 +191,30 @@ def samples(text: str, start: int) -> str:
     return "\n".join(text[start + step * i: start + step * i + size] for i in range(1, 6))
 
 
-def detect(sample: str) -> tuple[str, str]:
-    """Main script, and language or script name."""
+NON_LATIN = {"grc", "ell", "rus", "chu", "orv", "srp", "bul", "ukr", "syr", "ara", "hye", "xcl", "heb", "gez", "amh", "cop", "kat", "zho", "lzh", "jpn",
+             "mal", "tam", "chr", "ota"}
+LONG_S = re.compile(r"\b(?:fhall|thofe|thefe|fuch|himfelf|firft|moft|muft|alfo|themfelves|fhould|ufe|becaufe)\b", re.I)
+SHORT_S = re.compile(r"\b(?:shall|those|these|such|himself|first|most|must|also|themselves|should|use|because)\b", re.I)
+
+
+def detect(sample: str) -> tuple[str, str, float]:
+    """Main script, language or script name, and the share of sampled letters outside the Latin script."""
     scripts = Counter()
     for ch in sample[::17]:
         if ch.isalpha():
             name = unicodedata.name(ch, "")
             scripts[next((s for s in SCRIPTS if name.startswith(s)), "OTHER")] += 1
     if not scripts:
-        return "none", "none"
+        return "none", "none", 0.0
+    outside = round(1 - (scripts["LATIN"] + scripts["OTHER"]) / sum(scripts.values()), 4)
     script = scripts.most_common(1)[0][0]
     if script != "LATIN":
-        return script, script.lower()
+        return script, script.lower(), outside
     words = Counter(w.lower() for w in re.findall(r"[^\W\d_]{2,}", sample))
     total = sum(words.values()) or 1
     score = {lang: sum(words[w] for w in stop) / total for lang, stop in STOP.items()}
     best = max(score, key=score.get)
-    return script, best if score[best] > 0.03 else "unclear"
+    return script, best if score[best] > 0.03 else "unclear", outside
 
 
 CLEAN = re.compile(r"^(?:[^\W\d_]+(?:['’\-][^\W\d_]+)*|\d[\d.,:\-]*)$")
@@ -387,7 +398,7 @@ def main() -> None:
         part = samples(plain, 0 if xml else start)
         sample_words[path.name] = Counter(WORD.findall(part.lower()))
         df.update(sample_words[path.name].keys())
-        script, lang = detect(part)
+        script, lang, outside = detect(part)
         runs[path.name] = {hash(tuple(WORDS.findall(r))) for run in RUNS.get(script, RUNS["LATIN"]) for r in run.findall(plain)}
         stated = stated_languages(head.get("Language", ""))
         bits = path.stem.split("_")
@@ -414,7 +425,7 @@ def main() -> None:
         people = " ".join(head.get(k, "") for k in ("Title", "Creator", "Translator", "Publisher"))
         rows.append({
             "path": f"cic/texts/{path.name}", "sha256": hashlib.sha256(raw).hexdigest(), "bytes": len(raw), "chars": len(text),
-            "words": len(plain.split()), "format": "xml-thml" if xml else "txt-tei" if tei else "txt",
+            "words": len(plain.split()), "format": ("xml-usfx" if "<usfx" in text[:5000] else "xml-thml") if xml else "txt-tei" if tei else "txt",
             "languages": "+".join(langs), "language_source": lang_src, "languages_stated": "+".join(stated),
             "language_detected": lang, "script": script.lower(),
             "title": head.get("Title", "")[:400], "author_slug": bits[0], "creator": head.get("Creator", "")[:400],
@@ -433,8 +444,10 @@ def main() -> None:
             "tree_refs": census["refs"][path.name], "working_papers": len(papers["found"].get(path.name, ())),
             "ocr_wordlike": 0.0, "ocr_cleantoken": clean_share(part), "ocr_band": "",
             "ocr_note": "mixed" if good and bad else "good" if good else "poor" if bad else "",
+            "nonlatin_share": outside, "script_lost": "yes" if set(langs) & NON_LATIN and outside < 0.02 else "",
+            "long_s_as_f": "yes" if (bad_s := len(LONG_S.findall(part))) >= 8 and bad_s > len(SHORT_S.findall(part)) * 0.25 else "",
             "text_origin": "transcription-or-markup" if xml or tei or NOT_OCR.search(source + " " + head.get("Provenance note", "")[:300]) else "ocr-or-unstated",
-            "structure": "thml" if xml else "tei" if tei else "headings" if heads >= 2 else "described" if "READER: sections" in note else "none",
+            "structure": "xml" if xml else "tei" if tei else "headings" if heads >= 2 else "described" if "READER: sections" in note else "none",
             "replacement_chars": text.count("\ufffd"), "finding_guide": "yes" if path.stem in guides else "", "curated_divisions": "yes" if path.stem in curated else "",
             "overlap_class": "", "overlap_group": "", "overlap_with": "",
         })
@@ -577,6 +590,9 @@ def main() -> None:
                                             {n: [r["ocr_wordlike"] for r in rows if r["ocr_note"] == n and r["language_detected"] == "eng"] for n in ("good", "mixed", "poor")}.items() if v},
                                            "English files only: median ocr_wordlike for files the librarian called good, mixed or poor. A test of the score"),
             "ocr_band_by_language": item({k: dict(Counter(r["ocr_band"] for r in rows if r["language_detected"] == k)) for k in typical}, "the same bands, by detected language"),
+            "script_lost": item(many(lambda r: r["script_lost"]), METHODS["script_lost"]),
+            "script_lost_of": item(many(lambda r: set(r["languages"].split("+")) & NON_LATIN), "files whose header lists a language in another script"),
+            "long_s_as_f": item(many(lambda r: r["long_s_as_f"]), METHODS["long_s_as_f"]),
             "gap_noted": item(many(lambda r: r["gap_noted"]), METHODS["gap_noted"]),
             "shelf_rows": item(shelf["total"], "assignment rows on all shelf files"),
             "shelves": item({"with_rows": len({s for v in shelf["shelves"].values() for s in v}), "empty": len(shelf["empty"])}, "shelf files in cic/corpus-map/"),

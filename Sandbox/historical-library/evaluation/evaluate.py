@@ -239,17 +239,49 @@ def score(work: Path, split: str | None) -> None:
     print("route".ljust(40), *[c[:12].rjust(13) for c in cols])
     table = {}
     for name in sorted(runs):
-        per = {i: metrics(runs[name].get(i, []), G[i]) for i in ok}
-        table[name] = {c: float(np.nanmean([per[i][c] for i in ok])) for c in cols}
-        table[name]["per"] = {i: per[i]["ndcg10"] for i in ok}
-        print(name.ljust(40), *[f"{table[name][c]:13.2f}" for c in cols])
+        per = {i: metrics(runs[name][i], G[i]) for i in ok if i in runs[name]}
+        if not per:
+            continue
+        table[name] = {c: float(np.nanmean([m[c] for m in per.values()])) for c in cols}
+        table[name]["n"] = len(per)
+        table[name]["per"] = per
+        print(name.ljust(40), *[f"{table[name][c]:13.2f}" for c in cols], f"n={len(per)}")
     (work / f"score_{split or 'all'}.json").write_text(json.dumps(table))
+
+
+def compare(work: Path, split: str, base: str, other: str) -> None:
+    """Paired difference on the same questions, resampling whole families because questions in one family are alike."""
+    t = json.loads((work / f"score_{split}.json").read_text())
+    fam = {q["id"]: q["family"] for q in questions()}
+    pick = lambda start: next(k for k in sorted(t) if k.startswith(start))
+    a, b = pick(base), pick(other)
+    ids = [i for i in t[a]["per"] if i in t[b]["per"]]
+    groups: dict[str, list[str]] = {}
+    for i in ids:
+        groups.setdefault(fam[i], []).append(i)
+    rng = random.Random(1)
+    print(f"{b}  minus  {a}   ({len(ids)} questions, {len(groups)} families)")
+    for c in ("direct_top5", "useful_top5", "ndcg10"):
+        d = {i: t[b]["per"][i][c] - t[a]["per"][i][c] for i in ids}
+        means = []
+        for _ in range(5000):
+            s = [d[i] for g in rng.choices(list(groups), k=len(groups)) for i in groups[g]]
+            means.append(sum(s) / len(s))
+        means.sort()
+        print(f"  {c:12s} {sum(d.values()) / len(d):+.2f}   95% range {means[125]:+.2f} to {means[4875]:+.2f}"
+              f"   better on {sum(x > 1e-9 for x in d.values())}, worse on {sum(x < -1e-9 for x in d.values())}")
 
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["resolve", "run", "pool", "score"])
+    ap.add_argument("cmd", choices=["resolve", "run", "pool", "score", "compare"])
     ap.add_argument("--work", type=Path, required=True)
     ap.add_argument("--split")
+    ap.add_argument("--routes", nargs=2, help="compare: the start of two route names, the baseline first")
     a = ap.parse_args()
-    score(a.work, a.split) if a.cmd == "score" else {"resolve": resolve, "run": run, "pool": pool}[a.cmd](a.work)
+    if a.cmd == "score":
+        score(a.work, a.split)
+    elif a.cmd == "compare":
+        compare(a.work, a.split, *a.routes)
+    else:
+        {"resolve": resolve, "run": run, "pool": pool}[a.cmd](a.work)

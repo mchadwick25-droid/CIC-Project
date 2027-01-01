@@ -308,8 +308,8 @@
     - file: npnf206_jerome-principal-works.xml
       quote: "I was delighted with my captivity, and thanked God because I had found in the desert the monk’s estate"
       why: A monk enslaved by raiders who finds his slavery like monastic life; not a slave seeking a monastery.
-  history_notes: Basil's rule is for his own communities in Cappadocia in the 360s-370s. The English translation in this file is an OCR scan with stray characters. No case of an actual runaway is narrated in the files searched.
-  checked: Read Longer Rule 11 in the file (text and its continuation on the next page); Apostolic Canon 82; searched runaway, fugitive, fled from his master in Palladius, Cassian, John of Ephesus and found no narrated case.
+  history_notes: Basil's rule is for his own communities in Cappadocia in the 360s-370s. The English translation in this file is an OCR scan with stray characters. No case of an actual runaway slave seeking a monastery is narrated in the files searched.
+  checked: Read Longer Rule 11 in the file (text and its continuation on the next page); Apostolic Canon 82; searched runaway, fugitive, ran away, fled from his master in Palladius, the Sulpitius-Cassian volume and John of Ephesus; the words occur only as figures of speech for monks who desert, and once for a freedman who left his patron (Sulpitius, Dialogues); no case of a slave fleeing to a monastery is narrated.
 - id: slavery-4
   family: slavery-and-masters
   family_subject: Slaves and masters among Christians, to about 600
@@ -1317,3 +1317,360 @@
       why: Melania's words as reported by Palladius; a man's record of a woman speaking.
   history_notes: The author's name and home are uncertain (the two files call her Etheria and Silvia; Egeria is now usual), and the work survives incomplete in one manuscript. It is a travel account, not theology. The premise is nearly true for this collection - this is the only work by a woman among the early files.
   checked: Read the openings and several addresses to her readers in both Egeria files; checked the sample list for any other female author before 600.
+- id: penance-1
+  family: exclusion-and-return-penance
+  family_subject: Who was excluded and how people came back (penance in rule and practice), to about 600
+  kind: [same-topic-different-need, contradictory, multi-document]
+  asker: student
+  context: []
+  question: When someone was put under penance, what did it actually involve and how long did it last?
+  seeking: The concrete form and length of penance - where the person stood, what they did, for how long.
+  responsive_answer: Evidence must give the practical shape - stages, place in the building, fasting, length. The sources disagree widely on length (weeks in one, many years in another) and a good answer shows both.
+  limits: {from: 300, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "for four he ought to weep, standing outside the door of the house of prayer, beseeching the faithful as they enter in"
+      grade: direct
+      why: Basil's canon 56 (Letter 217) on a repentant murderer - the first of four stages over twenty years.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "During four years he will only stand with the faithful, and will not take part in the oblation."
+      grade: direct
+      why: The last stage before communion - weepers, hearers, kneelers, standers.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "afflicted him his days of fasting, according to the degree of his offence—as two, three, five, or seven weeks"
+      grade: direct
+      why: Apostolic Constitutions 2.16 - a far shorter scale, in weeks of fasting.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and let them depart after the reading of the law, and the prophets, and the Gospel"
+      grade: direct
+      why: Penitents hear the readings and leave before the prayers and communion (2.39).
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "I do not decide such matters absolutely by time, but I give heed to the manner of penance."
+      grade: qualifying
+      why: Basil's own closing caution (canon 84) - the years are a guide, not a fixed tariff.
+  misleading:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "as He is wont to heal them without any publication which brings shame, and to forgive sins without any reproaching"
+      why: Cassian on private confession to God among monks; not church penance.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "By a threefold confession Peter blotted out his threefold denial."
+      why: Jerome's biblical examples of repentance; nothing on what a penitent had to do or for how long.
+  history_notes: Both texts are rules from the later fourth century, one from Cappadocia and one from Syria; their difference may reflect region, the gravity of the sins in view, or the gap between a bishop's letter and an idealised church order. Neither shows how often the full terms were served.
+  checked: Read Basil canons 56-84 (Letter 217) and Apostolic Constitutions 2.16 and 2.39.
+- id: penance-2
+  family: exclusion-and-return-penance
+  family_subject: Who was excluded and how people came back (penance in rule and practice), to about 600
+  kind: [same-topic-different-need, ideal-vs-practice, multi-document, overlooked-source]
+  asker: storyteller
+  context: []
+  question: Forget the rule-books. Is there an eyewitness-style account of a real person going through public penance?
+  seeking: A narrated instance of a named person doing public penance.
+  responsive_answer: Evidence must describe a particular person's penance as an event. Canons and church orders are excluded by the question.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "she stood in the ranks of the penitents and exposed before bishop, presbyters, and people—all of whom wept when they saw her weep"
+      grade: direct
+      why: Jerome (Letter 77) on the noblewoman Fabiola in the Lateran basilica at Rome, for a second marriage after divorce.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Yet it was then that she put on sackcloth to make public confession of her error."
+      grade: direct
+      why: The same scene - sackcloth and public confession.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "he put on sackcloth and covered himself with ashes, and with great haste and tears he fell down before Zephyrinus, the bishop"
+      grade: direct
+      why: An earlier Roman case about 200 - Natalius, who had become bishop of a rival group, in a source Eusebius quotes.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "rolling at the feet not only of the clergy, but also of the laity"
+      grade: direct
+      why: The laity take part in the reconciliation.
+  misleading:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "let him weep for three years standing at the door of the house of prayer"
+      why: A canon - exactly the kind of rule the question sets aside.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "until he had made confession and had numbered himself among those who were reckoned as transgressors"
+      why: The emperor Philip story, which Eusebius gives only as report ("it is reported", "it is said"), not as an attested event.
+  history_notes: Jerome writes a eulogy some years after the event and was probably not present; the Natalius story comes from an anonymous writer against a rival sect and includes a beating by angels. Both are edifying accounts, but they agree on the outward forms - sackcloth, tears, bishop, people.
+  checked: Read Jerome Letter 77.4-5, Eusebius 5.28.8-12 and 6.34.
+- id: penance-3
+  family: exclusion-and-return-penance
+  family_subject: Who was excluded and how people came back (penance in rule and practice), to about 600
+  kind: [same-topic-different-need, circumstances, overlooked-source, multi-document]
+  asker: seeker
+  context: []
+  question: There is something I did years ago that I have never told anyone. In your time would I have had to stand up and say it in front of the whole church?
+  seeking: Whether confession of a hidden sin had to be public, and what protection the person had.
+  responsive_answer: Evidence must address the privacy of confession or the shame of disclosure - to whom a hidden sin was told and whether it was made known. Descriptions of public penance show one practice; the answer needs the sources that speak of secrecy.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: aphrahat_demonstrations-2-7_hallock1932.txt
+      quote: "ye shall exhort him not to conceal from you, and when he has revealed to you do not publish it"
+      grade: direct
+      why: Aphrahat (Demonstration 7, Persia, 337) to the clergy - hear the confession and keep it secret.
+    - file: aphrahat_demonstrations-2-7_hallock1932.txt
+      quote: "For gangrene comes to the wound of him who is ashamed to show it, and harm comes to his whole body"
+      grade: direct
+      why: His appeal to the person - shame is the danger, and the disclosure is to a physician.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "But if shame holds you back, and you blush to reveal them before men, you should not cease to confess them"
+      grade: direct
+      why: Cassian (Conference 20) - one who cannot tell another person may confess to God alone.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Yet it was then that she put on sackcloth to make public confession of her error."
+      grade: qualifying
+      why: The other practice - at Rome a known offence was confessed publicly.
+  misleading:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "A confession of the modesty which made us ashamed to reveal our thoughts to the elders."
+      why: Shyness about putting questions to the elders, not about confessing a sin.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "For as soon as ever one who has offended says, in the sincerity of his soul, “I have sinned against the Lord,”"
+      why: On the bishop's duty to forgive; it does not say whether the confession is public.
+  history_notes: Aphrahat writes for a community of ascetics under persecution and his reason for secrecy is partly the group's reputation before its enemies. Cassian writes for monks. Fabiola's sin was already public knowledge. None of these is a general law, and practice differed by place.
+  checked: Read Aphrahat Demonstration 7.2-5 in the file, Cassian Conference 20.8, Jerome Letter 77.4.
+- id: penance-4
+  family: exclusion-and-return-penance
+  family_subject: Who was excluded and how people came back (penance in rule and practice), to about 600
+  kind: [same-topic-different-need, insufficient, false-premise]
+  asker: verifier
+  context: []
+  question: Our script says the emperor Theodosius did public penance before Bishop Ambrose after the massacre at Thessalonica. Which ancient source in the library can I cite for that?
+  seeking: An ancient source within the collection for Theodosius's penance.
+  responsive_answer: None of the early source texts in this sample reports the event. It appears only in a modern editor's introduction and chronological table printed in the Jerome volume, which is not ancient testimony and cannot be cited as a source. The ancient accounts (Ambrose's own letter and funeral sermon, Theodoret and others) are not in the sample. The right response is to say the library cannot support the statement yet.
+  limits: {from: 380, to: 600, place: null, voices: any}
+  answerable: 'no'
+  evidence: []
+  misleading:
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "he was not permitted to enter, by him who then presided, until he had made confession"
+      why: An emperor kept out of church until he joined the penitents - but this is Philip, about 244, and given by Eusebius as hearsay.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "refused to admit him to the communion of the Church till he had undergone five months of penance"
+      why: This is the event itself, but in the nineteenth-century editor's introduction, not in any ancient text.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "your wise and eloquent defence of the emperor Theodosius"
+      why: Jerome mentions Theodosius here and elsewhere, never the penance.
+  history_notes: The event is well attested outside this collection. The point of the question is that a search will find the words in the Jerome volume and may present a modern editor's summary as if it were Jerome.
+  checked: Searched Jerome, Basil, Cassian and Sulpitius, Palladius and the two Chrysostom volumes for Theodosius and read the hits; searched all files for Ambrose with emperor or penance, and for Thessalonica and massacre; in John of Ephesus and Ammianus (where Theodosius mostly means other men) searched Ambrose and Thessalonica only. The only matches for the penance are in the editor's introduction and chronological table of the Jerome volume.
+- id: penance-5
+  family: exclusion-and-return-penance
+  family_subject: Who was excluded and how people came back (penance in rule and practice), to about 600
+  kind: [same-topic-different-need, multi-document, conversation]
+  asker: pastor
+  context:
+    - "When someone was put under penance, what did it actually involve and how long did it last?"
+  question: Twenty years seems merciless. Could the bishop shorten it, and were bishops told to be gentle or strict?
+  seeking: Discretion to shorten penance and the attitude urged on those who imposed it.
+  responsive_answer: Evidence must speak of reducing the term or of the bishop's duty of mercy toward penitents. The lengths themselves were covered in the earlier turn.
+  limits: {from: 300, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "if he become less severe, as he beholds the exceeding greatness of the penitence of the sinner, so as to lessen the period of punishment"
+      grade: direct
+      why: Basil's canon 74 - the one with power to bind and loose may shorten the term.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "that as thou hast received the power of binding, so hast thou also that of loosing"
+      grade: direct
+      why: Apostolic Constitutions 2.18 presses the bishop to forgive the penitent.
+    - file: aphrahat_demonstrations-2-7_hallock1932.txt
+      quote: "it is fitting that you should not withhold healing from him"
+      grade: direct
+      why: Aphrahat tells the clergy not to refuse penitence to anyone who asks.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "there is no common ground between me and them"
+      grade: qualifying
+      why: Basil's limit - no leniency for those who will not change.
+  misleading:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "The intentional homicide, who has afterwards repented, will be excommunicated from the sacrament for twenty years."
+      why: The term itself, already given in the earlier turn.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "and he moved with his tears the compassionate Church of the merciful Christ"
+      why: A story of one man received back; nothing on the bishop's discretion over the length.
+  history_notes: These are instructions to clergy. Whether bishops in practice leaned to mercy or severity is not shown by them; the third-century quarrels over the lapsed show both tendencies.
+  checked: Read Basil canons 74 and 84, Apostolic Constitutions 2.18, Aphrahat Demonstration 7.4.
+- id: pilgrims-worship-1
+  family: pilgrims-holy-places-worship
+  family_subject: Pilgrims, holy places and worship as actually done, to about 600
+  kind: [same-topic-different-need, time-place, overlooked-source]
+  asker: storyteller
+  context: []
+  question: What was it like to be in the crowd in Jerusalem in the week before Easter - what did people do, and how did they react?
+  seeking: Eyewitness detail of the crowd's actions and emotions in Jerusalem's Holy Week.
+  responsive_answer: Evidence must be observation of what worshippers did and felt in Jerusalem in that week. Rules for keeping the Easter fast elsewhere, or arguments about pilgrimage, do not supply it.
+  limits: {from: 350, to: 450, place: Jerusalem, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "there is such a groaning and moaning of all the people that there is no one who would not be moved to tears"
+      grade: direct
+      why: Egeria on the Wednesday reading of Judas's betrayal.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "on account of the great crowd of people wearied with vigils and worn out with daily fastings"
+      grade: direct
+      why: The night descent to Gethsemane by candlelight, with children, taken slowly.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "faithful and catechumens alike, leaning forward, bend over the table, kiss the holy wood, and pass on"
+      grade: direct
+      why: Good Friday - the veneration of the wood of the cross.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "And as it is said that one time a person fixed his teeth in it, and so stole a piece"
+      grade: direct
+      why: Why the deacons stand guard - a story she was told of a relic bitten off.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Keep it once only in a year for Him that died but once."
+      why: A rule on the date of Easter in a Syrian church order; nothing seen in Jerusalem.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "with prostitutes, playactors, and buffoons, and with the medley of persons usually found in such centres"
+      why: Jerome on Jerusalem's city crowds as a reason not to settle there; not the worshipping crowd.
+  history_notes: Egeria was a visitor from the far West in the 380s writing for women at home, so she records what struck a newcomer. The tooth story is hearsay ("it is said"). The text is an OCR scan of an 1896 translation that calls her Silvia.
+  checked: Read the Holy Week section of the 1896 Egeria file. The 1919 Egeria file in the sample breaks off in Easter week and does not contain these passages in its body.
+- id: pilgrims-worship-2
+  family: pilgrims-holy-places-worship
+  family_subject: Pilgrims, holy places and worship as actually done, to about 600
+  kind: [same-topic-different-need, contradictory, multi-document]
+  asker: seeker
+  context: []
+  question: Did early Christians think you were closer to God if you travelled to the Holy Land? Did anyone say it made no difference?
+  seeking: Views for and against the religious value of going to the holy places.
+  responsive_answer: Evidence must argue the value or lack of value of visiting or living in the holy places. Travel descriptions show that people went, not what it was thought to be worth. Both positions come from the same circle at Bethlehem.
+  limits: {from: 300, to: 450, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Access to the courts of heaven is as easy from Britain as it is from Jerusalem"
+      grade: direct
+      why: Jerome to Paulinus (Letter 58), discouraging him from coming.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "have never seen Jerusalem: and the door of Paradise is opened for them at a distance from it"
+      grade: direct
+      why: His examples - Antony and the monks of many lands.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "no sooner makes progress in religion than he leaves the setting sun in quest of a spot of which he knows only through Scripture"
+      grade: direct
+      why: The opposite case, in the letter from Paula and Eustochium urging Marcella to come (Letter 46).
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "to Jerusalem, in consequence of a vow and for the sake of information in regard to its places"
+      grade: partial
+      why: An early instance (about 212) of a bishop travelling to see the places, before the age of mass pilgrimage; no argument about its value.
+  misleading:
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "On that journey the holy men who were with us, clergy and monks, showed us all the places which I was always seeking"
+      why: A pilgrim at work; she does not discuss whether it brings one nearer to God.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "quit the earth, ascend thou also unto heaven, consider who it is that by him discourses with thee"
+      why: Ascending to heaven as a figure for attentive listening in church.
+  history_notes: Letter 46 (about 386) and Letter 58 (395) both come from Jerome's Bethlehem household; the first is in the women's names though often thought to be his drafting. The difference may be one of audience - a friend they wanted near, and a recruit Jerome thought better off where he was - as much as of principle.
+  checked: Read the relevant paragraphs of Jerome Letter 58 and Letter 46 and Eusebius 6.11 (section numbers not checked).
+- id: pilgrims-worship-3
+  family: pilgrims-holy-places-worship
+  family_subject: Pilgrims, holy places and worship as actually done, to about 600
+  kind: [same-topic-different-need, overlooked-source, circumstances]
+  asker: pastor
+  context: []
+  question: My congregation now has three language groups. How did a church in those days cope when worshippers did not share a language?
+  seeking: Evidence of how a multilingual congregation was served in worship.
+  responsive_answer: Evidence must describe provision for different languages in services or teaching. Remarks about which languages learned people knew do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "a priest always stands by who interprets in Syriac what the bishop says in Greek, so that all may understand"
+      grade: direct
+      why: Egeria at Jerusalem - the bishop preaches in Greek with a standing interpreter.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "a man stands by who interprets in Syriac that the people may receive"
+      grade: direct
+      why: The readings too are given in Greek and interpreted.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "And that the Latins, who know neither Syriac nor Greek, may not be saddened"
+      grade: direct
+      why: Latin speakers get an explanation from bilingual brothers and sisters present - an informal arrangement.
+  misleading:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "she could chant the psalms in Hebrew and could speak the language without a trace of the pronunciation peculiar to Latin"
+      why: One woman's language learning, not provision for a congregation.
+    - file: john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt
+      quote: "on the third day that came he would speak with them in their own tongue"
+      why: A holy man given each people's language by a miracle - a wonder story, not a congregation's arrangement.
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "who himself told us the name of the tree in Greek"
+      why: A passing remark about a Greek name on the journey.
+  history_notes: One observer, one city, and the special setting of teaching the newly baptised at Easter. Greek stays the language of the liturgy; the other languages are served by interpretation, not by separate services.
+  checked: Read the passage in the 1896 Egeria file; searched interpret, translate, Syriac and 'their own tongue' in Chrysostom, Basil, Palladius, Cassian, John of Ephesus and the Apostolic Constitutions. No comparable arrangement was found; the nearest is a miracle story in John of Ephesus (listed under misleading).
+- id: pilgrims-worship-4
+  family: pilgrims-holy-places-worship
+  family_subject: Pilgrims, holy places and worship as actually done, to about 600
+  kind: [same-topic-different-need, ideal-vs-practice, multi-document]
+  asker: student
+  context: []
+  question: How were ordinary people supposed to behave during a church service, and do we know whether they did?
+  seeking: The expected conduct of a congregation and evidence of actual conduct.
+  responsive_answer: Evidence must give either the rule for the congregation's behaviour or a report of how a real congregation behaved. Both are needed for the second half of the question.
+  limits: {from: 300, to: 450, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "let the deacon oversee the people, that nobody may whisper, nor slumber, nor laugh, nor nod"
+      grade: direct
+      why: Apostolic Constitutions 2.57 - the rule, and the deacon's job of enforcing it.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "but when God is speaking from heaven on subjects so awful, we behave ourselves more impudently than dogs"
+      grade: direct
+      why: Chrysostom (Homily 36 on 1 Corinthians) on the noise in his own church, contrasted with the quiet of the theatre.
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "but also the laity, both men and women, who desire to have an early vigil"
+      grade: partial
+      why: Jerusalem - lay people coming before dawn by choice; devotion, from a visitor's report.
+  misleading:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "“Let your women keep silence in the churches;” and “it is not permitted unto them to speak"
+      why: About women speaking in the assembly, a different question from general conduct.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But every Lord’s day do ye gather yourselves together, and break bread, and give thanksgiving"
+      why: The Didache on meeting each Sunday; nothing on behaviour during the service.
+  history_notes: The rule itself implies whispering, dozing and laughter were expected problems. Chrysostom's complaint is a preacher's rebuke and may exaggerate; Egeria shows the most devout at a famous shrine. Together they suggest a wide range.
+  checked: Read Apostolic Constitutions 2.57, Chrysostom Homily 36 on 1 Corinthians near its end, and the daily services in the 1896 Egeria file.
+- id: pilgrims-worship-5
+  family: pilgrims-holy-places-worship
+  family_subject: Pilgrims, holy places and worship as actually done, to about 600
+  kind: [same-topic-different-need, time-place, rephrasing]
+  asker: historian
+  context: []
+  question: On the road itself, who protected, guided and put up a fourth-century pilgrim?
+  seeking: The practical support of pilgrim travel - escorts, guides, hospitality.
+  responsive_answer: Evidence must show who escorted, guided or lodged a traveller to the holy places. What was done at the shrines on arrival is a different matter.
+  limits: {from: 300, to: 450, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "there are military quarters at the stations with soldiers and officers who always escorted us from fort to fort"
+      grade: direct
+      why: Egeria in the desert between Sinai and Egypt - a Roman military escort.
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "On that journey the holy men who were with us, clergy and monks, showed us all the places"
+      grade: direct
+      why: Her guides were clergy and monks.
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "he is an elderly man, truly pious from the time he became a monk, courteous, most kind in receiving pilgrims"
+      grade: direct
+      why: A local bishop who comes out to meet and inform the travellers.
+    - file: egeria_pilgrimage-of-etheria_mcclure-feltoe1919.txt
+      quote: "These holy monks deigned to receive us very kindly, and permitted us to go in to greet them."
+      grade: direct
+      why: Hospitality at monks' cells, with gifts of produce.
+  misleading:
+    - file: egeria_pilgrimage-of-silvia_bernard1896.txt
+      quote: "thus they escort the bishop, singing in response, but slowly and gently, so that the people may not be wearied"
+      why: An escort in a liturgical procession within Jerusalem.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Every man of note in Gaul hastens hither."
+      why: That people came, not how they travelled.
+  history_notes: An official escort suggests a traveller of rank; Egeria's experience was not every pilgrim's. She says little about cost or lodging in towns.
+  checked: Read the Sinai-to-Egypt and Transjordan sections of the 1919 Egeria file.
