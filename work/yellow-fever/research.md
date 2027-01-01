@@ -71,6 +71,10 @@ All sources below were opened for this piece unless marked **not opened**. Old "
 - Carey called the error "salutary", since without it the sick would have lacked nurses (C3 78; C4 63).
 - A "Richard Allen" in the Bush Hill register (29 October to 20 November) may be another man: Rush had Allen at his house on 29 October.
 
+## Their newspaper notice
+
+11 September 1793: many Black people, "under a greatful rememberance of the favour received from the white inhabitants, have agreed to assist them" (Penn Libraries guide; original not seen). So gratitude was, in public, part of what they said.
+
 ## Carey
 
 - C2 76–77, same in C3: the elders offered, and the offer was accepted. "The great demand for nurses afforded an opportunity for imposition, which was eagerly seized by some of the vilest of the blacks. They extorted two, three, four, and even five dollars a night for attendance, which would have been well paid by a single dollar. Some of them were even detected in plundering the houses of the sick. **But it is wrong to cast a censure on the whole** for this sort of conduct, as many people have done. The services of Jones, Allen, and Gray, and others of their colour, have been very great, and demand public gratitude."
@@ -108,7 +112,7 @@ All sources below were opened for this piece unless marked **not opened**. Old "
 
 ## Words of their own
 
-- **"We found a freedom."** An expression Quakers used for an inward sense that one was at liberty before God to act. Woolman's *Journal*: a Friend "found a freedom thus to open the matter". The Free African Society used it in its own minutes: at worship people might stand or sit "as they may find freedom" (D). Jones and Allen, who had been slaves, used it here. Any play on the two meanings is ours, not theirs, and should not be claimed.
+- **"We found a freedom."** An expression Quakers used for an inward sense that one was at liberty before God to act. Woolman's *Journal*: a Friend "found a freedom thus to open the matter". The Free African Society's minutes have "have freedom to offer" (1790, D 37); the African Church's rules for worship let people stand or sit "as they may find freedom" (1793, D 53–54). Jones and Allen, who had been slaves, used it here. Any play on the two meanings is ours, not theirs, and should not be claimed.
 - **"Sensibility"**: fellow feeling. "More real sensibility from the poor blacks, than from the poor whites" (N 10).
 - **"African"**: their own name for their society and church.
 - **"Extort"**: they turned Carey's word round: "Thus were our services extorted at the peril of our lives, yet you accuse us of extorting a little money from you" (N 15).
