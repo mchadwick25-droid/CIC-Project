@@ -138,3 +138,169 @@ The plan has five endings in a row: November, the Earl, the sons, the silence, t
 - **Structure, accepted:** the question is now who stayed and what it cost; the Mompessons are the thread and Stanley the counterpoint; the piece opens on the letter's first line; it has one ending, the Earl's answer about Stanley.
 - **Historical corrections, accepted:** no motive is given for the dictation; the "two sons" are no longer set against each other; Sheffield is one sentence and does not say who was kept away.
 - **Accessibility, accepted:** Saville, Bagshaw, Mead and the Five Mile Act are not named in the story.
+
+## Stage 3: draft reviews
+
+### Reviewer A, first-time listener and editor
+
+**A fresh subagent.** **Given:** the narrative alone, until first impressions were written; then the standard, benchmarks, research and Brief. **Withheld:** the plan and earlier reviews. A reading, not a listening test.
+
+**Reviewer A: "The Saddest Letter" (Eyam).** This is a reading, not a listening test. No files changed.
+
+#### First impressions (recorded before opening anything else)
+
+- **Story understood:** Plague holds a Derbyshire village for a year. Its people stay put. A young rector loses his wife, expects to die, and lives. The ousted minister he replaced had been there helping all along.
+- **Following:** the village, then Mompesson, then Stanley at the very end.
+- **At stake:** the neighbouring towns' lives, set against the villagers' own.
+- **Why they acted:** clear for Catherine and William. The villagers' reasons are openly said to be unrecorded; Stanley's are only implied.
+- **What changed:** a farewell becomes survival, and the ousted man is thanked.
+- **Why it mattered:** ordinary people bore a terrible cost that may have spared others.
+- **Remembered most:** "dost thou mind?" / "Yes"; the Hancock mother; "he is yet in good health."
+- **Confused:**
+  - "It was God, they believed, who had come." Abrupt.
+  - "no one should go out of the parish" comes last in a list, so the central fact arrives almost in passing.
+  - "A week later came the letter to the man who had given Mompesson his parish." I had to work out that this was the opening letter.
+  - "Walker does not say why." I had to infer fear of contagion from the uncle's letter.
+- **Attention weakened:** the Sheffield, son, doctor and Earl passage; briefly, the smoked clothes.
+- **Would tell a friend:** the deathbed, the letter dictated on the moor, and the rival who stayed.
+- **Share it?** Yes, for the deathbed and Stanley's ending.
+
+#### Later view
+
+**Lost meaning.** Little of importance is missing. The brief confirms that the restraint about the famous vow is right, and "nobody at the time wrote down" handles it honestly in one sentence. Two things could be stronger:
+
+1. **Catherine's choice, in William's words.** The narrative says only that "she would not leave her husband." The opening letter itself says: "had she loved her selfe as well as mee, she had fled." That is more moving than the paraphrase, and it would strengthen the letter scene.
+2. **The two credits.** One son's account credits the rector with protecting the towns. The Earl credits Stanley with care taken "as no one else did." It is the piece's quiet discovery, but the two claims sit so far apart that a listener may miss it.
+
+**Beside the benchmarks?** Yes, in its second half. From Catherine's illness to the end, people speak for themselves and the narrator steps back. The postscript is a real discovery, and the last sentence lands without comment. The first half is more reported: paragraphs 4 to 9 move through many short facts and informants. That is a local weakness, not a structural one.
+
+**Length.** By my count the body is about 1,060 words without title and dateline, slightly over the limit.
+
+#### Changes, ranked
+
+**Necessary**
+
+1. **Tie the letter back to the opening.** Suggested: "A week later he sent the letter with which we began, to the man who had given him his parish." This also removes the vague "came the letter."
+2. **Cut or clarify Sheffield.** "Sheffield paid to have people kept away from a spring" does not say which people or why it matters, and the brief concedes that the source does not say where they came from. Cutting both sentences of that paragraph saves about 25 words and brings the staying forward.
+3. **Ease the attribution before the central fact.** "Mompesson's son later told a doctor how the neighbours had been protected" puts two informants ahead of the event. Give the event its own sentence, with the son as its source, and drop the doctor. Keep the qualification that this is a later report.
+
+**Optional**
+
+4. Use the space from item 2 for "had she loved herself as well as me, she had fled" in the letter paragraph.
+5. Make the contagion point plain before the uncle's letter, for example: "Perhaps he feared that his own hand might carry the plague." The "perhaps" must stay, since Walker gives no reason.
+6. Begin the last paragraph "Stanley stayed in Eyam." After the Earl's speech, "He" is briefly unclear.
+7. Smooth "It was God, they believed, who had come," perhaps by joining it to the sentence before.
+8. Trim the smoked clothes to the one detail that matters, that he had hardly enough left to keep out the cold.
+9. "Her mind wandered" is not among the extracts in research.md. Check it against the printed letter.
+
+**Protect:** the opening line, the Hancock dates, the whole deathbed scene, Walker's note with its delayed "yet in good health," "nobody at the time wrote down," and the ending.
+
+**Verdict:** a sound draft that needs focused corrections, not a rewrite.
+
+### Reviewer B, historical and editorial integrity
+
+**This branch's `reviewer`.** **Given:** the assignment, narrative, Brief, research, standard and sources. **Withheld:** the plan and earlier reviews.
+
+**Verdict: needs local corrections, not redevelopment.** The structure is sound, every direct quotation checks out, and the handling of the quarantine is mostly honest. But several linking sentences go beyond the sources and fail the editor-in-chief's rule. Problems 1–4 should be fixed before it goes forward.
+
+#### Problems in the narrative
+
+**Serious**
+
+1. **"The village has always said that their mother, left alone in the house, buried them with her own hands."**
+   - The earliest source opened is Wood, 1842 (wtrad.txt, about 392–440), so "always" is unsupported.
+   - "Left alone in the house" contradicts Wood. He has Alice and Ann still living when the father and sons were buried, and the mother alone only after Ann died. He also names a surviving son in Sheffield.
+   - Suggest: "A tradition printed in 1842 says that their mother buried them herself."
+
+2. **"Walker's note has one thing more to say of the dying man."** This is untrue.
+   - The note (c3.png; Batho, 89) also passes on Mompesson's plea for Mr Wright, who was losing on his lead-dues bargain "by reason of the infection". It adds that a boy came that day with a story that Mompesson wanted cordial spirits.
+   - Suggest: "The note ends:" or "Walker adds:". The plea for Wright is also good evidence that his mind was on others, if room allows.
+
+3. **"How they came to agree to it, or how much choice they had, nobody at the time wrote down."**
+   - "How they came to agree" presupposes an agreement, which the Brief itself says nothing from 1666 describes.
+   - "Nobody wrote down" claims more than "nothing that survives tells us".
+   - Suggest: "Whether they agreed to it, or how much choice they had, nothing surviving from the time tells us."
+
+**Moderate**
+
+4. **"They said that the house was 'visited.' It was God, they believed, who had come."** The evidence is Mompesson alone: "it pleased God to visit my House"; "seventy-six families visited" (Seward II, 115, 124). No villager's words survive (research.md §7). Attributing the word and its theology to "they" is our interpretation. Give it to Mompesson.
+
+5. **"The towns around were frightened."** This is inferred from one Sheffield accounts entry, which states no motive (Wallis, 8; Batho, 89). Fear appears only in later writers (Wood; Creighton, quoted by Batho). Cut the sentence and let the Sheffield payment stand.
+
+6. **"Walker does not say why. But when Mompesson wrote to his uncle…"** The uncle quotation is exact (II, 123). The "why… But" link invites listeners to supply that reason for the moor. Batho makes that inference; the sources do not. Either credit it to a historian or drop "But" and state the two facts separately.
+
+7. **"He lost his church, and two years later it was given to Mompesson."** This implies a two-year vacancy. Shoreland Adams, the earlier rector, had recovered the living and died in April 1664 (Wood, wrect.txt; Batho, 90). Wood makes Stanley only a curate from 1660, so "held that same pulpit" is defensible. Suggest: "The earlier rector had the living again, and when he died, in 1664, it went to Mompesson."
+
+8. **"Stanley, who was known for praying in words of his own, would not do it."** Bagshaw (63) supports the praying, and also says he suffered for "not Conforming" (64–65). He does not connect the two. The placement supplies a motive; the Brief admits Stanley's own reasons do not survive. Separate the facts.
+
+9. **The attempt to remove Stanley.** The narrative does not say that the episode is undated, or that Bagshaw had the Earl's words second-hand from "the Credible". "It was said" partly covers the latter. Bagshaw was a fellow nonconformist minister, and "as no one else did" cuts against Mompesson. Identifying the "friend" as another minister who had lost his church would let listeners weigh it.
+
+**Minor**
+
+10. "The sick were moved into huts": Mead (150) says the rector "advised" it and procured the food through the Earl's influence. His informants were the son "and another worthy Gentleman". The narrative drops the rector's part in both.
+11. "His letters never mention Thomas Stanley": say "his three surviving letters".
+12. Length: the body is about 1,060 words, over the 1,050 limit. Cutting the sentence in 5 and tightening 6 would fix it.
+
+#### Reference Brief
+
+- Add Wood's surviving children to the Hancock row, and correct anything repeated from 1–4.
+- "Same hand (Batho, 89)": Batho's page does not say this. It rests on our own look at the plate, which does appear to show one hand. Say so.
+- The uncertainty section is strong and fair.
+
+#### Whole picture and craft
+
+Opening with the letter and then revealing the moor works well, and Catherine's deathbed is the living centre: people are met through their own words. It belongs near the benchmarks. The turn to Stanley is a second ending but earns its place, because it restores someone the famous version can obscure. Scepticism about the heroic story is present without debunking. "Visited" and "dost thou mind?" open real meaning on first hearing. I found no recruitment or imposed moral.
+
+#### Verified against sources
+
+- **Saville letter:** all quotations, from the photograph. Walker's note, its date and signature.
+- **Letter to the children:** the deathbed sequence and last word.
+- **Beilby letter:** Golgotha, 259 dead, 11 October, clothing.
+- **Bagshaw:** 1644, 1662, private help, the Earl's words, death on Bartholomew Day 1670.
+- **Mead:** box, huts, food, "no one should go out of the Parish".
+- **Anna Seward:** regiment, a yard apart.
+- **Register as listed by Wood:** Hancock dates, Catherine's burial on 25 August (Seward's printed inscription reads xxiii), monthly pattern.
+- **Others:** 700 people (Whittles); hearth tax and 69 petitioners (as Wallis reports them); Five Mile Act and the 1604 tax provision.
+
+#### Not verified
+
+The petition, Sheffield accounts and Borthwick manuscripts (seen only through Wallis and Batho); the Act of Uniformity's own text (only its echo in the Five Mile Act); the original register; the lost letter to the children; pronunciations.
+
+Files: /home/user/CIC-Project/work/eyam/narrative.md, /home/user/CIC-Project/work/eyam/reference-brief.md, /home/user/CIC-Project/work/eyam/research.md
+
+### What we did
+
+- **Historical corrections, accepted:** all of B's 1 to 11. The Hancock mother is given as a tradition printed in 1842; the line about "one thing more" is gone; nothing is said to have been agreed; "visited" is Mompesson's own word; "the towns around were frightened" is cut; the earlier rector's return is stated; Stanley's way of praying is no longer given as his reason; the man who wrote of him is identified as a fellow ejected minister.
+- **Accessibility, accepted from A:** the letter is tied back to the opening; the doctor is gone and the event comes before its source; "Stanley" replaces "He" in the last paragraph; "had she loved herself as well as she loved him" goes in.
+- **Sheffield, cut:** A found it unclear. B would have kept the payment. It is in the Brief.
+- **Declined from A:** "Perhaps he feared that his own hand might carry the plague." It would be our guess. The two facts stand side by side.
+- **Declined from B:** the plea for Mr Wright in Walker's note. True and telling, but another person to introduce and drop. It is in the Brief.
+
+## Verification of the revised wording
+
+**Reviewer B again,** with the revised narrative and Brief.
+
+**Verdict: ready to go to Mark as a first draft once one small wording fix is made.** I re-read both files and checked the changed wording against the sources.
+
+**Now right**
+- **"Visited":** now given as Mompesson's own word and belief.
+- **Stanley's refusal:** no longer linked to his way of praying. The succession through the earlier rector matches Wood's list of rectors.
+- **Huts and food:** now credited to the rector's advice and influence, as in Mead (150–51), with the son as a partial source.
+- **Consent:** "Whether they agreed to it…" no longer presupposes an agreement.
+- **The Hancocks:** the tradition is dated to 1842, and "left alone" is gone.
+- **Walker's note:** the false "one thing more" is gone, and so is the "But" that implied a reason for the moor.
+- **The attempt to remove Stanley:** now undated and second-hand, from a fellow minister who had lost his church.
+- **Catherine:** the new line "Had she loved herself as well as she loved him…" is faithful to the photographed letter.
+- **Sheffield:** the unsupported "frightened" is gone, and the Brief keeps the evidence.
+
+**Still wrong**
+1. **"That summer the rector took care 'that no one should go out of the parish'"** (moderate). Mead gives no date for this. The June start comes from Wood, 1842. The next sentence, "So a later account says," therefore credits Mead with a date he does not give. Cut "That summer": "The rector took care…"
+2. **Length** (trivial). The body is 1,053 words by my count, against a limit of 1,050. Cutting "That summer" brings it to 1,051, so one more word must go.
+
+**Brief:** consistent with the narrative, and the changed rows are accurate. I found no new errors.
+
+**First hearing:** the story still follows clearly. "The letter with which we began" helps the listener return to the opening. Moving "visited" into Mompesson's introduction works, and the ending on Saint Bartholomew's Day still lands. This is a judgement from the text, not a listening test.
+
+The limits in my first report still apply: manuscripts known only through Wallis and Batho, and pronunciations to verify before recording.
+
+**What we did:** "That summer" is cut, and "out of doors" is now "outdoors", which brings the piece to its limit. These two last changes have not been reviewed again.

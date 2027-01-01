@@ -21,9 +21,11 @@
 
 **Uncertain.** Whether staying was proposed by Mompesson, Stanley, the Earl or the magistrates; how far it was free; how strictly it held; whether the two ministers ever worked together.
 
-**Length.** About 1,000 words, seven minutes. Not above 1,050.
+**Length.** 1049 spoken words, about seven and a half minutes: at the limit, and slightly over the seven-minute guide.
 
 ## For Mark to decide
 
-1. The best-known version has the two ministers persuading the village together. No early source says so, and the story says what is known instead. Is that enough for you?
-2. Title: *The Saddest Letter*, or simply *Eyam*.
+1. **The famous version.** It has the two ministers together persuading the village to shut itself in. No early source says so. The story says what Eyam is remembered for, and that nothing surviving from the time tells us whether the people agreed or had a choice. Is that enough for you?
+2. **Title.** *The Saddest Letter*, or simply *Eyam*.
+3. **Left out for length,** and in the Reference Brief: Sheffield paying to keep people from a spring; the plea for another man in the note from the moor; what Mompesson's patron wrote to him ("as if you had died for your flock"). The last is the one we would put back first, because it shows that the language of sacrifice was used in 1666, of the rector.
+4. **Before recording:** the pronunciation of Mompesson is not yet verified.
