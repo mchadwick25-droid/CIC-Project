@@ -157,6 +157,13 @@ def test_the_library_notices_when_it_is_spoiled(library, tmp_path, how):
     assert subprocess.run([sys.executable, tmp_path / "pack/data/library.py", "check"], capture_output=True).returncode != 0
 
 
+def test_a_missing_original_is_named(library, tmp_path):
+    library()
+    (tmp_path / "pack/data/originals/book0.txt").unlink()
+    done = subprocess.run([sys.executable, tmp_path / "pack/data/library.py", "check"], capture_output=True, text=True)
+    assert done.returncode == 1 and "data/originals/book0.txt" in done.stdout and not done.stderr
+
+
 def test_archives_come_back_the_same_and_damage_is_noticed(library, tmp_path):
     sys.path.insert(0, str(ROOT / "portable"))
     import recover

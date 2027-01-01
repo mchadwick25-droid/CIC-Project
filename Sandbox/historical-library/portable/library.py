@@ -79,7 +79,7 @@ def check():
         for w in map(json.loads, extra.open(encoding="utf-8")) if extra.exists() else []:
             wanted.setdefault(w["book"], []).append((w["address"], w["original"]))
         lost = [k for k in wanted if k not in known]
-        broken = [x for r in pool.imap_unordered(quotes, ((known[k], v) for k, v in wanted.items() if k in known), 4) for x in r]
+        broken = [x for r in pool.imap_unordered(quotes, ((known[k], v) for k, v in wanted.items() if k in known and (DATA / "originals" / known[k]["file"]).is_file()), 4) for x in r]
     print(f"{len(known)} files, {sum(map(len, wanted.values()))} quoted passages checked")
     print(f"{len(bad)} files changed, missing or not listed, {len(lost)} descriptions without a file, {len(broken)} quotations that do not match")
     for x in [*bad, *lost, *broken][:20]:

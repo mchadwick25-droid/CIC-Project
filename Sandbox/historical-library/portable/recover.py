@@ -16,6 +16,7 @@ import hashlib
 import hmac
 import json
 import os
+import re
 import shutil
 import sys
 import tarfile
@@ -160,6 +161,12 @@ def film(home, name, to):
         target = to / r["path"]
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(place[r["git"]], target)
+    named = {r["path"]: place[r["git"]] for r in table(home / "assets/data/assets.csv") if r["collection"] == "recordings"}
+    for script in to.glob("Sandbox/Brief-Videos/episodes/*/shots.py"):
+        for path in re.findall(r"""^AUDIO = ['"](.+?)['"]""", script.read_text(encoding="utf-8"), re.M):
+            if not (to / path).exists() and path in named:
+                (to / path).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(named[path], to / path)
     print(len(mine), "files")
 
 
