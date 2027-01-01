@@ -1,35 +1,37 @@
 # Plan: the first Christians of Georgia, about 330 to 475
 
-**Working title:** *God of Nino* (the king's cry in the dark). Alternative: *Light Up This Darkness*.
+*Revised after the independent plan review. What changed is listed at the end.*
 
-**Question.** Who was this God, whom a captive woman could call on, and what did it mean to belong to him in a country that lived under the king of Persia?
+**Title:** *Receiving Light* (the meaning of the Georgian word for baptism). Alternative: *God of Nino*.
 
-**Form.** A tradition profile, made of few people. The base is narrow (one outsider's report, one family's memory, one eyewitness), and the evidence comes as stories; but together they show the same things again: prayer, healing, fasting, care for the poor, Scripture, and Christ put before a lord.
+**Question.** What did people find in the captive's God that they would not exchange for a king's favour?
 
-**The central experience in one sentence.** A people who met Christ through the prayers of a captive kept faith with him before kings, until a princess of theirs, in chains, was the one to whom everyone came for prayer.
+**Form.** A tradition profile. The base is narrow (one outsider's report, one family's memory, one eyewitness), but the same practices recur in all three: prayer, healing, fasting, care for the poor, the church building, Scripture. Research section 10 shows a real church life by about 470.
 
-**Ways in**
-1. *The captive, as Bacurius told it* (recommended): the oldest telling, a human situation at once: a sick child carried from door to door.
-2. *Jacob at the prison door*, then back: strongest scene, but it turns the piece into Shushanik's story with background.
-3. *The idols on the hill*: vivid, but ninth-century, and it makes the old religion the subject.
+**Central experience.** A faith that came through a captive's prayers became a people's own, and was tested when their country came under Persia.
 
-**Movement (about 1,050 words)**
-1. **The captive** (about 330). Place in a few words. Child, queen, the king who put it off, the dark, the column. Source named once: a Georgian prince in Jerusalem.
-2. **What Georgians told later** (about 180). They gave her a name, Nino, and a cross of vine; the Jewish quarter in a clause or two; "God of Nino, light up this darkness"; the word for baptism, *natlisgheba*, receiving light. Force against the mountain people, plainly.
-3. **A household** (about 130). King Bakur sweeps the church, carries supper to the poorhouse; stays in the saddle at sunrise. Brings in Persia.
-4. **Shushanik, by her own priest** (about 400). Varsken's turning; "write down your labour"; the blow, and the wine and bread; "Sta—"; six years, the Psalms for silk; the Persian woman; her children; the judgment without distinction of man and woman.
-5. **Ending.** They bury her where she was dragged from the church, and sing psalms all night; and Jacob writes it in Georgian: the oldest book in that language that we have.
+**Ways in.** (1) The sick child carried from house to house, from the oldest account: **chosen**. (2) Jacob at the prison: strong, but makes it Shushanik's story with background. (3) The idols on the hill: vivid, but centuries later, and about the old religion.
 
-**The turn.** Varsken bows to the fire: the faith that a king chose can now cost something.
+**Movement (about 1,050–1,100 words)**
+1. The captive, unnamed (about 340): child, queen, the king who put it off, the dark, the column, priests from Constantine; then who told it.
+2. What Georgians wrote centuries later (about 90): Nino, the vine cross, "God of Nino, light up this darkness for me", the sword.
+3. Persia, and king Bakur's household (about 150).
+4. Shushanik, by her priest Jacob (about 450, with the ending).
 
-**Must be in it.** That the oldest account gives her no name; that the Life of Nino is centuries later; that Shushanik was Armenian; that force was used, as the later books tell it; that her husband gave up the faith of his own will; her lost children.
+**The turn.** Varsken, unforced, bows to the fire.
+**The ending.** They bury her where she was dragged from the church, and sing psalms all night. The echo of the captive's night is not pointed out.
 
-**Elsewhere.** *Brief:* alphabet dispute, inscriptions, date of conversion, which Bakur, the tunic, Armenian versions, Vakhtang. *Own pieces:* Shushanik in full (a story); Peter the Iberian (a person). *Armenia:* Mashtots, Gregory, Hripsime. To keep the two apart, this piece has no vision, no scholar and no letters made.
+**Must be in it.** The captive has no name in the oldest account; Nino comes from later books; force, as those books tell it; Shushanik was Armenian; Varsken went over of his own will; her lost children.
 
-**Uncertain.** Everything in 1 is one man's telling; 2 is memory; the dialogue in 4 is Jacob's.
+**Elsewhere.** *Brief:* alphabet, inscriptions, date of the conversion, which Bakur, the Jews of Mtskheta and the tunic, the idols, the Armenian versions, Vakhtang. *Own pieces:* Shushanik in full; Peter the Iberian. *Armenia:* Mashtots, Gregory, Hripsime; here the king's conversion is brief and there is no vision and no making of letters.
 
-**For Mark to decide**
-- Should Shushanik stand here as the last part (as planned), or be kept for a story of her own? I keep her, at about a third, because hers is the only voice from inside.
-- Title.
-- End on the vigil, or on the Bolnisi inscription, begun about 478 and dated by the Persian king: "Whoever bows down here, God have mercy on them"?
-- Jacob's words that are missing from Lang's English are our own translation, checked against a Russian one. A reader of Old Georgian should confirm them before recording.
+**Uncertain.** Part 1 is one man's telling; part 2 is memory; the conversations in part 4 are as Jacob wrote them.
+
+## For Mark to decide
+- **Shushanik:** kept as the last part, over a third of the piece, because hers is the only voice from inside. She could also have a story of her own.
+- **Title.**
+- **Left out, though you asked for them to be tested:** the Jews of Mtskheta, the idols on the hill and the inscriptions. Each needs more room than a clause, and the first two come only from books centuries later. They are in the Brief.
+- **Translation:** several of Jacob's lines are missing from Lang's English. They are our own, made from the Old Georgian and compared with a complete Russian translation. A reader of Old Georgian should confirm them before recording.
+
+## What the plan review changed
+One question instead of two; the vigil, not the Bolnisi inscription, as the ending; the Jewish quarter moved to the Brief; the darkness told once; *natlisgheba* moved to Shushanik at the altar; the turn to Persia explained; the captive's own words about Christ and the embassy restored; the informant left unnamed so that he is not confused with Bakur.
