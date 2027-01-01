@@ -7,7 +7,7 @@
 | | What it is | State |
 |---|---|---|
 | Catalogue | One entry for each of 3,375 source files: what it is, who wrote it, when, where, in which tradition, whose voice, what it is good for, and what to be careful of. With 12,174 passages picked out, each at its exact place in the original | Complete. One further file is an invented test text and is left out |
-| Witnesses | 1,200 passages translated in full, or given as they stand when in English, each with its original words, its setting and its limits | Each was checked against the original by a second reader |
+| Witnesses | 1,939 passages translated in full, or given as they stand when in English, each with its original words, its setting and its limits | Each was checked against the original by a second reader |
 | Private site | [The Historical Library](https://claude.ai/artifact/DPMJYaLyJ66EHsiU5QUe1U), where a person can browse, search and read all of it | Working |
 | Search | Any question, over all 3,424,413 passages, in the languages of the sources | Working from code; not connected to the site |
 | Transfer package | The whole Library as plain files that any computer can check and search | Built and verified |
@@ -89,13 +89,13 @@ An independent reader checked 120 entries against what the cataloguer had seen. 
 
 ## 5. The witnesses
 
-1,200 passages. The first 869, described here, were chosen for real experience, for people seldom heard, and for what a well-read historian might not know. Each keeps five things apart: the original words, their exact place, the translation, what is uncertain, and what the check found. In a translation, "[unclear]" marks what the scan has ruined and "[...]" marks what was left out. Guesses are not offered as readings.
+1,939 passages. The first 869, described here, were chosen for real experience, for people seldom heard, and for what a well-read historian might not know. Each keeps five things apart: the original words, their exact place, the translation, what is uncertain, and what the check found. In a translation, "[unclear]" marks what the scan has ruined and "[...]" marks what was left out. Guesses are not offered as readings.
 
 They come from 555 books in 23 languages. 448 are from books not mainly in English. A second reader checked each against the original: 458 were sound as first written and 414 were corrected, most often in the note on limits or the setting. In 92 the English itself was changed. Three repeats were then removed. Every check is in `evaluation/quality/witness_checks.jsonl`.
 
 **Everyday life.** The first rounds leaned toward conflict and suffering. So we asked 60 questions about joy, play, work, friendship, food, music, children, disability, hospitality and forgiveness. We searched the original text in many languages and set aside everything already chosen. For 58 of the 60 a reader found something worth having: 181 passages, 180 of which passed the check, and 127 of them not in English. Nothing good enough was found on how servants found time to pray, or on icons and processions in village trouble. The witnesses are now grouped in 23 collections, among them joy and laughter, friends, work, giving, forgiving, and losing a child.
 
-**Works with no known English.** 331 more passages come from 189 books that had none translated here, and that we know of no English for. [The wider Library](J_The_Wider_Library.md) describes them.
+**Works with no known English.** 1,070 more passages come from 454 books that we had found no English for when we chose them. [The wider Library](J_The_Wider_Library.md) describes them.
 
 ## 6. Where the Library is strong, and where it is thin
 

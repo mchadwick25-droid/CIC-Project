@@ -28,12 +28,12 @@ Every figure comes from the lists in [`collections/`](collections/) and can be c
 
 ## 2. How it connects
 
-There are 35,376 links.
+There are 36,195 links.
 
 | | Links | Examples |
 |---|---|---|
-| **Recorded**: already in our own files | 26,953 | research to the sources it names (10,734); records to the exact passage they quote or cite (3,402); pictures to the moment they appear in a film (1,024) |
-| **Proposed**: matched by machine, for a person to agree | 8,423 | files that are copies of one work (3,375); an author to their works (2,360); a name found in a description (1,996) |
+| **Recorded**: already in our own files | 27,692 | research to the sources it names (10,734); records to the exact passage they quote or cite (3,402); pictures to the moment they appear in a film (1,024) |
+| **Proposed**: matched by machine, for a person to agree | 8,503 | files that are copies of one work (3,375); an author to their works (2,360); a name found in a description (2,040) |
 
 `python3 library.py about perpetua` gathers her account, its source edition, the research, 31 pictures from her film, two recordings, the film, and the neighbouring traditions.
 
@@ -62,7 +62,7 @@ Those files hold 1,096 works. I know of no published English for 484 of them. Fo
 - The sermons of Nicolás Yapuguay, a Guaraní leader (77,000)
 - A surviving sister's history of the Carmelites of Compiègne (48,000)
 
-**A start on them.** 331 passages from 189 of the books with no known English are now translated in full, about 140,000 words of English. They touch 51 of the 53 works above. A second reader checked each one: 252 were sound, 79 were corrected, and 5 more were left out because the page or the story could not be trusted. Three of the 331 turned out to have an English version elsewhere. No historian has checked them. They are in `catalogue/witnesses.jsonl`, and on the private site under "From works with no known English".
+**A start on them.** 1,070 passages from 454 of the books with no known English are now translated in full, about 448,000 words of English. They touch 51 of the 53 works above. A second reader checked each one: 806 were sound and 266 were corrected. Two of those were repeats and were removed. Another 20 were left out, mostly because the page or the story could not be trusted. Eleven of the 1,070 are from books that turned out to have some English elsewhere. Ten passages in the first round had been set beside the wrong originals. They were put right, and every passage was then tested for the same fault. No historian has checked them. They are in `catalogue/witnesses.jsonl`, and on the private site under "From works with no known English".
 
 **Scans to repair.** 427 files have poor text and 2 cannot be read, 87 million words in all. 290 of them have no English here.
 

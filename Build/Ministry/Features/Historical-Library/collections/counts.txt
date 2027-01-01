@@ -28,11 +28,11 @@ recordings: story on a tradition's page 519; tree page narration 430; world page
 hours 41.3 | with paragraph times 160 | no subject link 20 | made with a synthetic voice, by their own record 1239
 films 22 | on YouTube 15 | with chapters 16 | with word times 22 | with picture times 20 | picture showings 1361 | timed words 32582
 
-links: recorded 27,366; proposed 8,464
+links: recorded 27,692; proposed 8,503
 
-proposed links: is a copy of 3,375; wrote or issued 2,360; names 2,001; is about 420; contains 150; is the same person as 122; shows or names 36
+proposed links: is a copy of 3,375; wrote or issued 2,360; names 2,040; is about 420; contains 150; is the same person as 122; shows or names 36
 
-recorded links: draws on 10,734; is about 5,467; has evidence in 3,687; quotes or cites 3,402; is a passage in 1,613; is shown in 1,024; belongs to 294; told within 243; influenced 206; argued against 172; related to 151; continued as 124; gave rise to 101; in contact with 97; broke with 32; speaks the text of 16; member of 3
+recorded links: draws on 10,734; is about 5,467; has evidence in 3,687; quotes or cites 3,402; is a passage in 1,939; is shown in 1,024; belongs to 294; told within 243; influenced 206; argued against 172; related to 151; continued as 124; gave rise to 101; in contact with 97; broke with 32; speaks the text of 16; member of 3
 
 assets, files and MB: films (103 files) MB 2; pictures (977 files) MB 521; recordings (1,308 files) MB 1,295; research (5,019 files) MB 43; site_images (211 files) MB 97
 people 1765 | works 2500 | in more than one file 459 | finding entries 1562
