@@ -13,7 +13,7 @@ Most of what we know of her inner life comes from her own books, written for con
 - **Inward prayer under suspicion.** In 1525 the Inquisition at Toledo condemned the *alumbrados*, "the enlightened", circles in which women were prominent. In the 1540s Magdalena de la Cruz, a nun of Córdoba famous for her visions, confessed to fraud and dealings with the devil. Teresa was compared with her. In 1559 the Inquisitor General banned many devotional books in Spanish. She "felt it deeply", and says that Christ told her, "I will give thee a living book" (*Life* 26.6).
 - **Blood and birth.** Many Spanish cathedrals, colleges and religious orders adopted statutes of *limpieza de sangre*, "purity of blood", against descendants of Jews and Muslims. They were widespread but never a general law.
 - **The old convent.** The Incarnation at Ávila was large and not strictly enclosed. Nuns of means kept private rooms, titles and visitors. Teresa was happy there, and said so.
-- **The wider world.** She founded houses partly to pray for a church divided by the Reformation, and called Protestants heretics. Money from her brother Lorenzo in Quito helped to pay for her work. He was an *encomendero*, a colonist granted Indian labour. Two of her brothers fought in Peru's civil war. She wrote to him, "those Indians cost me not a little" (17 January 1570; Courcelles).
+- **The wider world.** She founded houses partly to pray for a church divided by the Reformation, and called Protestants heretics. Money from her brother Lorenzo in Quito helped to pay for her work. He was an *encomendero*, a colonist granted Indian labour. Two of her brothers fought in Peru's civil war. Writing to him of her grief at seeing so many souls lost, she added, "and those Indians cost me not a little" (17 January 1570; Courcelles, 318). The concern is for their souls; she does not mention his labour grant.
 
 ## Words
 
@@ -43,23 +43,25 @@ Most of what we know of her inner life comes from her own books, written for con
 | "What a good friend you are" | *Life* 8.8: *¡Oh qué buen amigo hacéis, Señor mío, cómo le vais regalando y sufriendo, y esperáis…!* | Firm |
 | The image, aged about forty | *Life* 9.1–3. Usually dated 1554, when she was 39 | Firm; date judged |
 | Afraid of the devil; advisers divided | *Life* 23; 25; 29.6–7; 30. Supporters included Peter of Alcántara, Francis Borgia and several Dominicans and Jesuits | Firm |
+| "To say so was dangerous" | People warned her that "the times were dangerous" and that she might be taken before the Inquisitors. She says it made her laugh, for in matters of faith she had nothing to fear (*Life* 33.6) | Firm |
 | The rude sign | *Life* 29.6–7; Silverio I, 229–30: *diese higas*. The verb for those who ordered it is plural | Firm |
-| The angel | *Life* 29.16–17; Silverio I, 233–34: *un dardo de oro largo*. Lewis has "spear". Some modern writers treat the scene as erotic, others set it in the long Christian language of the Song of Songs. Her words are *requiebro*, a lover's endearment, and "not bodily but spiritual" | Firm, as her account |
+| The angel | *Life* 29.16–17; Silverio I, 233–34: *un dardo de oro largo*. Lewis has "spear". Some modern writers treat the scene as erotic, others set it in the long Christian language of the Song of Songs. Her words are *requiebro*, a lover's endearment, and "not bodily but spiritual". If anyone thinks she is lying, she asks God to let them taste it | Firm, as her account |
 | 1562; more than 150 nuns; thirteen | *Foundations* 2 with note; *Life* 36.5, 36.31. Opened 24 August 1562. Some later houses were larger and had fixed incomes | Firm |
 | "Here all must be friends" | *Way* 4; Silverio III: *aquí todas han de ser amigas, todas se han de amar*. She was warning against exclusive friendships | Firm |
-| The city's outcry; prison as a rest | *Life* 36.11–15. The council objected to another house living on alms, and to its being founded without agreement | Firm |
+| The city's outcry; prison as a rest | *Life* 36.11–15. She was summoned the same day; the council met two or three days later. It would have accepted a house with a fixed income. She allows that they opposed it "with a good conscience" | Firm |
 | On women; the struck-out lines | *Way of Perfection*, Escorial manuscript; Silverio III, appendix; English in Peers, ch. 3. See below | Firm for the words; the hand judged |
 | On the road at fifty-two | *Foundations* 3: Medina, August 1567 | Firm |
 | The Lord among the pots | *Foundations* 5.8; Silverio V, 41: *entre los pucheros anda el Señor*. Said to nuns whom obedience kept at outward work | Firm |
-| Toledo; the merchant's family | *Foundations* 15.15–17; Silverio V, 122–24. The Ramírez family had the main chapel and burial there | Firm |
+| Souls in France and the Indies | *Way* 1; *Foundations* 1.6–7. Two occasions: news of the wars in France, and a Franciscan's visit from the Indies, about 1566. She also wished to restore the first, stricter Carmelite Rule | Firm |
+| Toledo; the merchant's family | *Foundations* 15.15–17; Silverio V, 122–24; Relation VIII. At first she paid little heed to the objections, since she valued virtue more than lineage. When a person of rank asked for the main chapel she did not know what to do. She says that Christ gave her "a great rebuke" for listening. The Ramírez family then had the chapel and burial there, and their money helped to buy the house | Firm, as her account |
 | Her grandfather, 1485 | Javierre, quoting the Inquisition's record and a later witness; Courcelles. See below | Firm for the penance; what he had done is unknown |
-| Her rules do not ask about ancestry | Constitutions, "On receiving novices"; Silverio VI, 9–10. See below | Firm for that text |
+| Friars: houses without permission | Her letter of 4 October 1578; Silverio VIII, 264–67. She answers that she had the general's written orders | Firm that this was said |
 | The envoy's words | Yepes, 1588; her own letter, 1578. See below | Reported |
 | Reading the letters aloud | María de San Jerónimo; Silverio II, 295 | Reported, by an eyewitness |
 | John of the Cross | Seized 2–3 December 1577; escaped August 1578. Her letter to Gracián, 11 March 1578; Silverio VIII, 181; Stanbrook III, 60 | Firm |
-| *The Interior Castle* | Written June–November 1577. 4.1: *no está la cosa en pensar mucho, sino en amar mucho* | Firm |
-| Self-government; seventeen convents | Papal brief of 1580; chapter of Alcalá, 1581. The count includes St Joseph's and houses she did not visit in person | Firm |
-| Her death | Ana de San Bartolomé, who nursed her; Silverio II, 239–40. She arrived 20 September and died on the night of 4 October. The communion came two days before; her thanks and request for pardon followed it | Reported, by an eyewitness |
+| *The Interior Castle* | Written June to the end of November 1577, days before John was seized. 4.1: *no está la cosa en pensar mucho, sino en amar mucho* | Firm |
+| A province of their own; seventeen convents | Papal brief of 1580; chapter of Alcalá, 1581. The count includes St Joseph's and houses she did not visit in person | Firm |
+| Her death | Ana de San Bartolomé, who nursed her; Silverio II, 239–40. She arrived 20 September and died on the night of 4 October. The communion came two days before; her thanks followed it. She also asked the sisters' pardon for her bad example. "It is time to set out" were not her last words: later she repeated lines of Psalm 51, "a broken and contrite heart" | Reported, by an eyewitness |
 
 ## Questions worth opening further
 
