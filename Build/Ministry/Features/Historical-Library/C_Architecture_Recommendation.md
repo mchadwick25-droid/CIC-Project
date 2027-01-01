@@ -1,0 +1,99 @@
+# C. Research and architectural recommendation
+
+Labels: **Demonstrated** (we ran it), **Documented** (a source says so), **Inferred**, **Proposed**, **Unresolved**. Results are in `E_Evaluation.md`, sources in `research/A_...` and `research/B_...`, prices in `research/F_...`.
+
+## 1. The recommendation
+
+**Proposed:** keep the originals as plain files, build one search file from them, and spend intelligence on the question and on the final reading, not on describing the collection in advance.
+
+```mermaid
+flowchart TD
+  O["Original texts<br/>unchanged, fingerprinted"] --> P["Passages<br/>addresses into the originals"]
+  P --> W["Word search"]
+  P --> M["Meaning search"]
+  L["Labels: who, when, where,<br/>own voice or someone else's"] --> P
+  R["Records, shelves,<br/>edition links"] -.added routes.-> J
+  Q["A person's question<br/>and what was said before"] --> I["Restate it<br/>several ways"]
+  I --> W
+  I --> M
+  W --> J["Merge"]
+  M --> J
+  J --> C["Careful reader<br/>best 25 passages"]
+  C --> A["Passages that answer,<br/>with their addresses"]
+  C --> N["Or: nothing here answers this"]
+```
+
+On 92 kept-back questions this put a direct answer in the first five for 91%, against 30% for ordinary combined search (**Demonstrated**, on 42 files; section 7 of E gives the limits).
+
+## 2. What each part does, and why it earns its place
+
+| Part | Responsibility | Evidence that it is needed | If removed |
+|---|---|---|---|
+| Original files | The only authority. Never edited | Everything else can be rebuilt from them | Nothing survives |
+| Passages | An address (file, start, end, fingerprint) for each paragraph-sized piece | 42,764 of 42,764 cut again exactly from the originals | Quotations cannot be checked |
+| Labels | Author, date, place, and whether the words are the author's own | Whole-Library search without them: 28% of first results from the wrong period or an editor, against about 15% with them (**Inferred** link) | More on-topic passages from the wrong century |
+| Word search | Finds names, rare words, exact phrases | Free, and reaches every file in 0.05 seconds a search | Names and quotations suffer |
+| Meaning search | Finds the same idea in other words and other languages | +13 points; where no answer was in English, 64% against 14% | See the simpler version below |
+| Restating the question | Carries the earlier conversation, the person's situation and the sources' vocabulary into the search | The largest gain: 30% to 80% | Back to ordinary search |
+| Careful reader | Judges whether a passage answers. Says so when none does | +10 points, and 8 of 9 unanswerable questions recognised | On-topic passages pass as answers |
+| Records, shelves, edition links | Extra ways in, and help in reading what was found | 15% as the only route, and not a clear gain when added. Valuable for context and for checking | Less context. Search still works |
+
+Two rules protect discovery. **A label may sort a passage or warn about it, never hide it.** And **every passage in every file is searchable from the first day**, whether or not anyone has studied it.
+
+## 3. The simplest credible alternative
+
+**Word search, restated questions and a careful reader, with no meaning index.** It found a direct answer for 78% on the kept-back questions. It needs one 2.6 GB file, builds in 18 minutes on one processor core, and **already runs over the whole Library**: 38 of 48 practice questions had a direct answer in the first five.
+
+This is the right place to start. It costs nothing to hold on one computer, and it shows which questions need more. Meaning search is then added as one more list to merge. Nothing else changes.
+
+## 4. The most promising advanced alternative
+
+**A research agent with the same word search.** Instead of one pass, a model searches, reads, and searches again. On 16 practice questions it matched the full method (15 of 16), without a meaning index. Published work points the same way (**Documented**, in B). It uses several times the model reading per question and is slower. It suits a researcher preparing a film or a tradition better than a visitor waiting for a reply. It uses the same search file, so choosing it later costs nothing now.
+
+## 5. What we tried or studied and do not recommend
+
+| Option | Why not |
+|---|---|
+| Writing descriptions for every passage | No gain in finding an answer once the question is restated. One in 80 was seriously wrong |
+| A small general re-ranking model | Did harm: 80% down to 67% |
+| Records as the gateway | Reaches 1.5% of the sample's passages |
+| Model-built knowledge graph | Costly, and puts machine-made claims about people between the reader and the source (**Documented** mixed results) |
+| A managed search service | Works within budget, but the measured gains came from steps we would still have to supply. Worth a second look if no one wants to maintain code |
+| Converting to TEI, or a formal museum data model | Large effort with no gain in finding answers. We take their best habits instead: fixed addresses, fingerprints, provenance |
+
+## 6. What prepared material is worth having
+
+In order of value for effort (**Inferred** from the whole-Library run):
+
+1. **Author and date for each work, and a mark where the words are an editor's.** Start with the works that searches actually reach.
+2. **Marks on damaged scans and lost scripts**, so that "nothing found" is honest.
+3. **Links between editions and translations of one work**, so a Latin passage leads to its English.
+4. **The 87,262 scripture references already tagged** in 36 files and used by nothing today.
+5. Descriptions of passages: only if a later test shows a need.
+
+## 7. Now and later
+
+**Now:** originals, passages, labels for the works people reach, word search over everything, restating, the reader, a log of real questions.
+
+**Next, if the pilot supports it:** meaning search over the whole Library; restating in the languages of the sources; a deeper read when the first 25 give nothing.
+
+**Later or never:** an agent for researchers; fine-tuned or paid models; public identifiers.
+
+## 8. What each choice costs to undo
+
+| Choice | Cost to reverse |
+|---|---|
+| Which model restates or reads | One setting |
+| Which meaning model | Recompute once: $14 to $220, or about a week on one ordinary computer |
+| SQLite, or any search product | Rebuild from the package in under an hour for words |
+| Passage boundaries | Low before people cite them. **Afterwards, high.** Cite character ranges in the original, not passage numbers, and boundaries can change freely |
+| Editing an original file | **High.** Every address into it breaks. Never do it; add a new edition |
+| Rewriting the repository's history | **Cannot be undone for anyone who already cites it** |
+
+## 9. Unresolved
+
+- Whether a human historian agrees with the grades.
+- How meaning search behaves over 3.4 million passages. More text means more near misses.
+- How to reach Chinese, Latin and Arabic evidence reliably. Five of eight failures were there.
+- Whether paid models do better. None was tried.
+- Real visitors' questions. None were used.

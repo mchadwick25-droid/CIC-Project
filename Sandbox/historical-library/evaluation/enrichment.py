@@ -36,7 +36,8 @@ views = {
 }
 qs = [q for q in questions() if q["split"] == "dev"]
 interp = json.loads((a.work / "interpretations.json").read_text())
-qv = embed_queries(a.work, [q["question"] for q in qs] + [interp[q["id"]]["standalone"] for q in qs], "BAAI/bge-m3")
+several = lambda i: [i["standalone"], i["passage"], *i["phrasings"]]
+qv = embed_queries(a.work, [q["question"] for q in qs] + [t for q in qs for t in several(interp[q["id"]])], "BAAI/bge-m3")
 runs = {}
 for name, docs in views.items():
     dv = embed_queries(a.work, [docs[p][:6000] for p in pids], "BAAI/bge-m3")
@@ -56,5 +57,9 @@ for name, docs in views.items():
             runs.setdefault(f"EN {name}, keyword, {form}", {})[q["id"]] = k
             runs.setdefault(f"EN {name}, meaning, {form}", {})[q["id"]] = d
             runs.setdefault(f"EN {name}, hybrid, {form}", {})[q["id"]] = rrf([k, d])
+        ls = []
+        for text in several(interp[q["id"]]):
+            ls += [keyword(text), [pids[i] for i in np.argsort(-(mat @ qv[text]))[:100]]]
+        runs.setdefault(f"EN {name}, hybrid, several", {})[q["id"]] = rrf(ls)
     print(name, "done", flush=True)
 (a.work / "rerank_EN.json").write_text(json.dumps(runs))

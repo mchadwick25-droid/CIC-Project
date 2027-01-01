@@ -63,6 +63,8 @@ else:
         first = [pids[int(n) - 1] for n in dict.fromkeys(g["order"]) if 1 <= int(n) <= len(pids)]
         out[q["id"]] = first + [p for p in runs[q["id"]] if p not in first]
         verdicts[q["id"]] = {"verdict": g["verdict"], "helpful": len(first), "authors_say": q["answerable"]}
-    (a.work / f"rerank_{a.name.split()[0]}.json").write_text(json.dumps({a.name: out}))
+    f = a.work / f"rerank_{a.name.split()[0]}.json"
+    before = json.loads(f.read_text())[a.name] if f.exists() else {}
+    f.write_text(json.dumps({a.name: {**before, **out}}))
     (home / "verdicts.json").write_text(json.dumps(verdicts))
     print(len(out), "collected", Counter((v["authors_say"], v["verdict"]) for v in verdicts.values()))

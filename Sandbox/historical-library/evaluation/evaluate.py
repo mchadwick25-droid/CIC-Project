@@ -163,7 +163,7 @@ def run(work: Path) -> None:
 
 def pool(work: Path, split: str | None = None, only: list[str] | None = None) -> None:
     """Top results of every route (or of the routes named in `only`), plus the authors' own evidence and decoys, shuffled and unmarked."""
-    runs = {k: v for k, v in json.loads((work / "runs.json").read_text()).items() if not only or k.split()[0] in only}
+    runs = {k: v for k, v in json.loads((work / "runs.json").read_text()).items() if not only or k.split()[0] in only or k in only}
     gold = json.loads((work / "gold.json").read_text())
     done = json.loads((work / "judged.json").read_text()) if (work / "judged.json").exists() else {}
     lib = Library(work / "lib.db")
@@ -282,7 +282,7 @@ if __name__ == "__main__":
     ap.add_argument("cmd", choices=["resolve", "run", "pool", "score", "compare"])
     ap.add_argument("--work", type=Path, required=True)
     ap.add_argument("--split")
-    ap.add_argument("--only", nargs="*", help="pool: short names of the routes to judge, such as H1 Q2; default all")
+    ap.add_argument("--only", nargs="*", help="pool: routes to judge, by short name (H1 Q2) or full name; default all")
     ap.add_argument("--routes", nargs=2, help="compare: the start of two route names, the baseline first")
     a = ap.parse_args()
     if a.cmd == "score":

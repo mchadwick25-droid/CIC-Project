@@ -1,6 +1,6 @@
 # The choice recorded before the held-out questions were scored
 
-Written 2027-01-01 at 09:35 UTC, after scoring the 48 practice questions and before any held-out passage was judged. The search methods had been run over all 140 questions by the same command, but no held-out result had been looked at.
+Written 2027-01-01 at 09:31 UTC, after scoring the 48 practice questions and before any held-out passage was judged. The search methods had been run over all 140 questions by the same command, but no held-out result had been looked at.
 
 **Chosen setup.** A model restates the question (one standalone form, five short phrasings, one imagined passage). Each goes to word search and to meaning search. The lists are merged with equal weight. A careful reader then sees the best 25 and orders those that help. Called Q2C in the code.
 
