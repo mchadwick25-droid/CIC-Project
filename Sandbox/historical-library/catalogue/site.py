@@ -2,7 +2,7 @@
 
 python catalogue/site.py --entries entries.jsonl --out DIR
 books.json has one short record per file, for the shelves, the filters and the search. d/<n>.json has the full entries,
-forty to a file. finds.json has one short record per chosen passage.
+120 to a file. finds.json has one short record per chosen passage.
 """
 import argparse
 import json
@@ -13,7 +13,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--entries", type=Path, required=True)
 ap.add_argument("--out", type=Path, required=True)
 a = ap.parse_args()
-PER = 40
+PER = 120
 entries = [json.loads(x) for x in a.entries.open()]
 (a.out / "d").mkdir(parents=True, exist_ok=True)
 lines = lambda rows: "[\n" + ",\n".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) for r in rows) + "\n]"
