@@ -87,7 +87,7 @@ Two checked folders hold the whole collection:
 1. **The Library package**, 4.3 GB: sources, catalogue, translations, these lists and the programs.
 2. **The assets**, 2.0 GB: 7,618 research papers, pictures, recordings and film files, each with a fingerprint. All matched when read back.
 
-The new package replaces the one verified earlier and passed the same checks: every file unchanged, all 13,043 quotations match. Both folders are made by the commands below, and everything in them is also held in GitHub. Storage for both comes to about 6.3 GB.
+The new package replaces the one verified earlier and passed the same checks: every file unchanged, all 13,374 quotations match. Both folders are made by the commands below, and everything in them is also held in GitHub. Storage for both comes to about 6.3 GB.
 
 **Free vector search in Python** was tried on the first 60 test questions, with no outside service. It re-ordered the first 200 results of the word search. A right passage reached the first ten for 23 questions, against 21 without it, and the first fifty for 39 against 35. It took about ten seconds a question on this computer. That is a small gain on a part-finished test, so it is left as an option and the package does not need it.
 
