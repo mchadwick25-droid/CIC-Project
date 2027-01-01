@@ -26,6 +26,9 @@
 
 **Uncertain.** The famine scenes rest on her own account, written for donors. The date of her parents' deaths, about 1874, is earlier than the great famine of 1876 to 1878 with which it is often joined. Girija's age and fate.
 
+**Changed after the plan review.** The neutrality dispute moved from movement 3 to movement 6; her line "suffering alone is not able to produce sympathy" was placed before the river.
+
 **For Mark to decide**
 1. The centre: this is the famine and one girl, not the home for widows.
-2. The title.
+2. The title, *The Last Cart*.
+3. Left out for length, and in the Reference Brief: *Mukti*, the name of her settlement, a word for a release that she had read no woman could reach; and her letter refusing a "yoke" from English clergy. *Mukti* would be the first to restore, at about 45 words.

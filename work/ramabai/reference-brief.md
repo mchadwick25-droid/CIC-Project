@@ -6,7 +6,7 @@
 
 Pandita Ramabai (1858 to 1922) was a Sanskrit scholar, a campaigner for widows, a Christian and the founder of a large community for women at Kedgaon, near Poona (now Pune). The story follows one thread: the hunger of her girlhood, and a day in 1897 when she drove away from a hungry child and then stopped.
 
-The story is told chiefly from two letters she published that year. She is the only witness to most of it. She wrote as a convert, for Christian readers and donors, and she looks back on her family's worship as "futile". Her biographer Macnicol, a friend, warned that "we cannot expect a balanced judgment from such a witness" about the religion she had left (17).
+The story is told chiefly from two letters she published that year. She is the only witness to most of it. She wrote as a convert, for Christian readers and donors, and she looks back on her family's worship as "futile". Her sympathetic biographer Macnicol warned that "we cannot expect a balanced judgment from such a witness" about the religion she had left (17).
 
 ## Short names for the sources
 

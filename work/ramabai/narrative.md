@@ -8,9 +8,9 @@ In a forest in southern India, about the year 1874, a blind old man was saying g
 
 Her name was Ramabai. Her father was a Brahmin, of the priestly caste, and a scholar of Sanskrit, the sacred language of the Hindus. Women were not supposed to learn it, but he had taught his wife, and she had taught their daughter. For years the family had walked from shrine to shrine, reading the scriptures aloud and living on their hearers' gifts. Then came hungry years. They gave away money to please the gods, and sold even their cooking pots. Too proud to beg, they went into the forest to die.
 
-Her brother begged his father to live. He would give up his pride of caste, he said, and find work. They dragged themselves out to a village, and there, on the third day, the old man died.
+Her brother begged his father to live. He would give up his pride of caste, he said, and find work. They dragged themselves to a village, and there, on the third day, the old man died.
 
-That evening her mother fell ill, and they walked on. One day she sent Ramabai to a neighbour, to ask for a piece of coarse bread. Ramabai could not say it. She kept back her tears, she wrote, "but they poured out of my nose instead of my eyes." The woman guessed, and gave her the bread. She ran back with it, but her mother was too weak to eat. A few days later her mother died, and then her sister.
+That evening her mother fell ill, and they walked on. One day she sent Ramabai to a neighbour, to beg a piece of coarse bread. Ramabai could not say it. She kept back her tears, she wrote, "but they poured out of my nose instead of my eyes." The woman guessed, and gave her the bread. She ran back with it, but her mother was too weak to eat. A few days later her mother died, and then her sister.
 
 Ramabai and her brother walked on, across India. When she was twenty, scholars in Calcutta heard her Sanskrit and gave her a title: Pandita, learned woman. Then her brother died. She married, and within two years her husband died too, leaving her with a baby daughter.
 
@@ -30,11 +30,11 @@ One girl, still hungry, picked some green beans from a field. Ramabai returned t
 
 In the evening, when the carts were loaded, the girl said she had made a mistake, and wanted to come. Ramabai refused. Then she would follow on foot, said the girl. Ramabai told the carts to start, to see if she meant it.
 
-She rode in the last one, looking back. The girl stood for some moments. Then her thin legs seemed unable to carry her, and she sat down on the ground and watched the carts go. Ramabai told her driver to go slowly, hoping that the girl would get up. People passing by stopped, and spoke to the girl, and went on.
+She rode in the last one, looking back. The girl stood for some moments. Then her thin legs seemed unable to carry her, and she sat down on the ground and watched the carts go. Ramabai told her driver to go slowly, hoping that the girl would get up. People passing by stopped, spoke to the girl, and went on.
 
 It was growing dark. "The world seemed very, very wide," Ramabai wrote, "and on it was thrown one little girl, friendless, homeless, and helpless." She told the driver to stop. "I could not move an inch from that place."
 
-She thought how often she had gone her own way, and God had called her back. As he had loved her, so she ought to love this girl.
+She thought how often she had gone her own way, and God had called her back. As he had loved her, she thought, so she ought to love this girl.
 
 The girl was too far off to hear. So Ramabai beckoned with her hand, and the girl leapt up and ran.
 
@@ -42,6 +42,6 @@ Ramabai told this story herself, in a letter to a Christian newspaper that year.
 
 Ramabai kept about three hundred famine girls, and taught them her faith. Within the year many were baptized, one of them only six. That could cost a girl her family and caste.
 
-Some of the Hindu reformers had left her four years before. Girls at her home for widows were being drawn to her Christian prayers, they said, and she had given up the neutrality she promised. No girl was compelled to come, she had said. In the same famine, other Hindus brought out some two hundred and fifty children, and opened orphanages for them.
+Some Hindu reformers had left her four years before. Girls at her home for widows were being drawn to her Christian prayers, they said, and she had given up the neutrality she promised. No girl was compelled to come, she had said. In the famine of 1897, other Hindus brought out some two hundred and fifty children, and opened orphanages for them.
 
 In 1900, when famine came again, Ramabai sent out nearly twenty helpers. Eight of them were women who had been saved from starvation in the last one.
