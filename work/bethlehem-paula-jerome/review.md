@@ -29,3 +29,73 @@ The research is sound. Most quotations matched mechanically or read in place agr
 ### What was done
 
 All five corrections made (historical correction). The breach with Bishop John checked in the source and added to research and plan (essential context). Paula's side, the convent's size and the Roman background added to research. The Rule of Pachomius noted as unopened, for the Brief only.
+
+## Stage 2. Plan review
+
+*Given:* the standard, `CLAUDE.md`, the benchmarks, `research.md`; then, after forming its own outline, `plan.md`. *Withheld:* `review.md` and the writer's reasoning.
+
+### The report
+
+**Verdict.** The centre is right. Movements 1 to 4 and the ending are close to sound. Movement 5 is overloaded and should be rebuilt before drafting.
+
+**Its own outline.** *Experience:* wealthy Roman women who insisted on understanding Scripture tried to build a whole life around it. *Question:* what would it mean to live by these words, and what would it cost? *People:* Paula, Eustochium, Marcella, Jerome. *Opening:* Marcella disputing Jerome's answers. *Turn:* the harbour. *Ending:* books set aside for refugees.
+
+**Central choice.** Agreed on opening, sequence and ending. A plainer spine: "They wanted to understand the words, and then to live them."
+
+**Movement 5.** Six subjects; it becomes Jerome's story. Build one chain: the women press and Jerome translates; he depends on a Jewish teacher and writes of Jews with contempt; one congregation erupts over one word; the version becomes the West's Bible.
+
+**Remove or move to the Brief.** Rufinus and the "scorpion" line (needs the Origen quarrel; "reply over his grave" misleads). The exclusion from the cave, or one self-explanatory sentence. Names: Damasus, Augustine, Pammachius, Palladius, Baraninas.
+
+**Restore.** What they believed, before Blaesilla. What was expected of widows. Eustochium, introduced in Rome and at the harbour. The translation's afterlife, in one sentence. The ordinary sisters.
+
+**Where a listener gets lost.** Five people arriving together; the link from Blaesilla to the harbour; the cave quarrel; Jonah to Rufinus; two Paulas; the jump to 410.
+
+**Cautions.** Blaesilla cries *alleluia* before others at prayer; she was not the first of the circle ever to do so. The granddaughter sang in Rome. Jerome's rebuke to one quotation. Do not go on to Jerome's death. Close on Eustochium's request and add no comment.
+
+**Protect.** Marcella disputing; the boy and Rufina; the cabbage, with the servants admitted; the debts; the Jewish teacher beside the contempt; the one early statement about Jerome as witness; the uncertainty about Blaesilla's death.
+
+**Length.** About 1,050 words is realistic with movement 5 cut.
+
+### What was done
+
+- *Structure:* movement 5 rebuilt as a chain; the cave quarrel and Fabiola moved to the Brief.
+- *Essential context:* Eustochium, the monks of Egypt and the ordinary sisters brought in; the translation's afterlife given one sentence.
+- *Accessibility:* people introduced by relationship; second Paula unnamed; "had stayed in Rome" added.
+- *Declined in part:* Rufinus stays. The assignment asks for him in his own words, and he states the objection to the translation best.
+
+## Stage 3. Reviewer A, first hearing
+
+*Given:* the narrative alone; then the benchmarks, the standard, research and Brief. *Withheld:* the plan, `review.md`, the writer's reasoning. A reading, not a listening test.
+
+### The report
+
+**First impression.** Understood: wealthy Roman women give up marriage, money and even children to live by Scripture; their questions drive Jerome; Paula builds a house in Bethlehem where he makes the Bible of the Latin West. Followed Marcella, then Paula; lost Paula from "The Latin Old Testament" until "In Rome, Paula's son had grown up." Stakes and cost clear. Remembered most: the boy's hands, the cabbages, gourd and ivy, "not to say holy things but to do them", the lamplight; *alleluia* passing from Blaesilla to the cradle "is lovely and never announced". Confused by: "because it gives me virgins" (no setup); "talk in Rome" (of what?); "the scorpion was under the ground" (who?); "the young woman who lived with her"; "Paula's son". Attention weakened in the Rufinus paragraph. Would tell a friend, and would share it. Met Paula, Blaesilla and Marcella; Eustochium stays faint until the last lines, "which then work very well". A little clipped at the harbour.
+
+**After the sources.** It belongs beside the benchmarks; no major redevelopment. (1) Jerome's reply to Paula is harsher than the source: restore "a mother's tears". (2) The scorpion is stated as fact and out of order: cut. (3) "From poor ones": the source says middle or lower classes. (4) The ending joins two prefaces: "took it up again, and worked on by lamplight". (5) "The small boy from the harbour". (6) "Gossip that Jerome and Paula were too close". (7) Name Principia.
+
+**Length.** Cut the scorpion, the marriage sentence, the Latin-psalms sentence, the list of hours. Would not force it below about 1,165; would rather run slightly over. Keep the crowd, the harbour, the debts, the ivy, the night teacher with Jerome's hatred, Rufinus's argument, the refugees.
+
+## Stage 3. Reviewer B, historical and editorial integrity (this branch's `reviewer`)
+
+*Given:* the assignment, the folder, the source texts, the standard. *Withheld:* plan, `review.md`, the writer's reasoning.
+
+### The report
+
+**Verdict.** Needs local corrections, one of them substantial. Nearly every sentence traces to a source. The Jerome of the piece is softer than the evidence. Once corrected, it can stand beside the benchmarks.
+
+**Serious.** (1) Rufinus: the cause of the quarrel is missing, so a listener will think they fell out over the Hebrew. They fell out over Origen. (2) Jerome's harshness, and what he wrote of marriage and women, are under-told: the scorpion line is obscure; *Against Jovinian* 1.7; "the weaker sex" in the Zephaniah preface; Palladius, the one outside voice, is only in the Brief.
+
+**Moderate.** (3) "She had given her children all she had" is soon followed by "With her money she built", and hides the relatives' complaint (108.5). (4) "They believed that a person who gave up marriage..." is Jerome's teaching, not reported belief: quote 22.41. (5) "Some laughed at him" concerns a commentary, not the translation.
+
+**Minor.** (6) "Marcella had never left Rome": say "stayed". (7) "Such families expected": no source says it; Marcella's mother and the suitor would show it. (8) The ending joins two prefaces. (9) Oea: name Augustine; he also asked local Jews. (10) The scorpion line precedes 404. (11) Brief: the three houses worked and ate apart.
+
+**Verified:** all principal quotations and episodes, by letter and section, against the texts. **Not checked:** Vuolanto, Cain, the preface to Job, pronunciations, Jerome's death date. **Vocabulary:** *alleluia* "is excellent: met early, explained once, and deepened by use"; nothing more needed. **Length:** would accept about 1,230; the corrections matter more than 1,150.
+
+### What was done after both
+
+- *Historical correction:* the quarrel now states its cause; the general statement about families and the one about belief replaced by Marcella's mother and Jerome's own words to Eustochium; the relatives' complaint replaces the gift to the children; "humble"; "stayed in Rome"; Augustine named.
+- *Essential context:* Palladius's judgement added; virginity "above marriage" stated before the quotation; "a mother's tears" restored; *Against Jovinian* 1.7 added to the Brief.
+- *Accessibility:* the gossip, the boy from the harbour and Principia made clear; hours shortened.
+- *Structure:* the "apostles to the apostles" passage moved to the Brief.
+- *The reviewers disagreed* on the scorpion: A would cut it, B would make it clear. Kept, with the name attached, beside an insult from Rufinus's lifetime, since the assignment asks that Jerome's cruelty be told.
+- *Declined:* the local Jews of Oea stay in the Brief, for length.
