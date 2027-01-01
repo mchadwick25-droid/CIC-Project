@@ -89,7 +89,7 @@ python catalogue/site.py --entries $D/catalogue/entries.jsonl --witnesses $D/cat
 Write the transfer package for the whole Library (about a minute, 4.3 GB):
 
 ```bash
-python -m hl.package --db $W/full.db --inventory $D/inventory/files.csv --entries $D/catalogue/entries.jsonl --witnesses $D/catalogue/witnesses.jsonl --also documents=$D code=. --out $W/package
+python -m hl.package --db $W/full.db --inventory $D/inventory/files.csv --entries $D/catalogue/entries.jsonl --witnesses $D/catalogue/witnesses.jsonl --also documents=$D collections=$D/collections code=. --out $W/package
 ```
 
 Check it, build its search and ask it something, from inside `package/data`, with only Python:
@@ -104,6 +104,16 @@ python3 library.py build
 
 ```bash
 python3 library.py find "poor widow gift"
+```
+
+```bash
+python3 library.py about perpetua
+```
+
+Copy the research, pictures, recordings and film files out of git into a second checked folder (about a minute, 2 GB). Every branch named in `collections/assets.csv` must have been fetched, and `--git` can be given more than once:
+
+```bash
+python3 collections/carry.py --collections $D/collections --git ../.. --to $W/assets
 ```
 
 | To repeat | Scripts |

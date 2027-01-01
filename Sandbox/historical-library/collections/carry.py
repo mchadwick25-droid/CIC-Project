@@ -52,7 +52,7 @@ def main():
             ask_for.stdout.read(1)
             row = left.pop(blob)
             end = Path(row["path"]).suffix.lower() or ".jpg"
-            row.update(file=f"{row['collection']}/{blob[:2]}/{blob}{end}", sha256=hashlib.sha256(data).hexdigest(), bytes=len(data))
+            row.update(file=f"data/{row['collection']}/{blob[:2]}/{blob}{end}", sha256=hashlib.sha256(data).hexdigest(), bytes=len(data))
             target = out / row["file"]
             target.parent.mkdir(parents=True, exist_ok=True)
             target.write_bytes(data)
@@ -63,6 +63,8 @@ def main():
         table.writeheader()
         table.writerows(sorted(rows.values(), key=lambda r: (r["collection"], r["id"], r["git"])))
     bad = [r["file"] for r in rows.values() if r["file"] and hashlib.sha256((out / r["file"]).read_bytes()).hexdigest() != r["sha256"]]
+    (out / "bagit.txt").write_text("BagIt-Version: 1.0\nTag-File-Character-Encoding: UTF-8\n")
+    (out / "manifest-sha256.txt").write_text("".join(f"{r['sha256']}  {r['file']}\n" for r in sorted(rows.values(), key=lambda r: r["file"]) if r["file"]))
     for name in sorted({r["collection"] for r in rows.values()}):
         mine = [r for r in rows.values() if r["collection"] == name]
         print(f"{name}: {len(mine)} files, {sum(r['bytes'] for r in mine) / 1e6:,.1f} MB")

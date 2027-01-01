@@ -17,10 +17,11 @@ Strategic research, tests and a working prototype, 1 January 2027. **Start with 
 | G | [Migration pathway](G_Migration_Pathway.md) | Package built and verified for the whole Library |
 | H | [Independent challenge](H_Independent_Challenge.md) | Done. Four serious findings, all acted on |
 | I | [The whole Library](I_The_Whole_Library.md): catalogue, witnesses, reach, comparison, quality, gaps | Done. No historian has checked it |
+| J | [The wider Library](J_The_Wider_Library.md): research, people, pictures, recordings, films, the links between them, and what can be read in English | Done. Proposed links wait for a person |
 
 **Private pages:** [the Historical Library](https://claude.ai/artifact/DPMJYaLyJ66EHsiU5QUe1U) to browse and read; [Ask the Historical Library](https://claude.ai/artifact/M1Jdn7SCRjQRjfC5ZM1xMH) with the 72 open questions answered.
 
-**Data:** `catalogue/entries.jsonl` (3,375 entries), `catalogue/witnesses.jsonl` (passages translated in full), `evaluation/` (every question, grade and check), `inventory/` (every file).
+**Data:** `catalogue/entries.jsonl` (3,375 entries), `catalogue/witnesses.jsonl` (passages translated in full), `evaluation/` (every question, grade and check), `inventory/` (every file), `collections/` (research, pictures, recordings, films, people, works and links).
 
 **Left alone:** production engines, source files, published material, the original 100 questions and the sealed tests. All of this is on the branch `claude/friendly-rubin-mfhxoh`, unmerged.
 

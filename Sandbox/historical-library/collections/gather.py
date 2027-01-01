@@ -1,6 +1,6 @@
 """Lists every research paper, picture, recording and film in the repository and in the branches that hold finished work.
 
-python collections/gather.py --repo REPO --plan plan.json --blobs FOLDER --pictures FOLDER --seen FOLDER --out FOLDER
+python collections/gather.py --repo REPO --plan plan.json --blobs FOLDER --pictures FOLDER --picture-branch NAME --seen FOLDER --census FILE --entries FILE --out FOLDER
 
 plan.json lists [branch, path, git object] for files that live only on other branches; --blobs holds those files by object name.
 --pictures is the picture library; --seen holds the picture descriptions.
@@ -19,6 +19,8 @@ from pathlib import Path
 HERE = Path(__file__).parent
 OLD = "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/"
 PICTURE, SOUND = (".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"), (".mp3", ".wav", ".flac", ".m4a", ".ogg")
+WORLD_NAMES = {"cappadocian-trinitarian": "cappadocian-nicene-pastoral-monastic-tradition", "imperial-juridical": "imperial-juridical-christianity"}
+ON_YOUTUBE = {"what-life-do-you-lead": "J3tZ8phhnAI"}
 SERIES = {"post-apostolic-house-church": "post-apostolic-house-church", "what-life-do-you-lead": "justin-martyr"}
 LINK = re.compile(r"cic/texts/([^\s`'\"|)\]},;]+)")
 WORLD_DOC = re.compile(r"Doc_0?(\d+)_")
@@ -128,7 +130,7 @@ def world_ids(repo):
         hit = re.search(r"^world_id:\s*(\S+)", Path(path).read_text()[:600], re.M)
         if hit:
             found.setdefault(code, hit[1])
-    return found
+    return {code: WORLD_NAMES.get(name, name) for code, name in found.items()}
 
 
 def research(shelf, library, tree, subjects):
@@ -142,9 +144,7 @@ def research(shelf, library, tree, subjects):
     for item in shelf.files:
         branch, path, blob = item
         kind = research_kind(branch, path)
-        if not kind:
-            continue
-        if blob in seen:
+        if not kind or kind[1] == "world:fix" or blob in seen:
             continue
         seen[blob] = True
         kind, subject, status = kind
@@ -315,8 +315,8 @@ def films(shelf, subjects):
         for name, blob in pictures.items():
             used[blob].append({"film": slug, "as": name, "at": [s["at"] for s in line if s["picture"] == name]})
         rows.append({"id": "film:" + slug, "title": (about.splitlines() or [""])[0][:160] if about else (series[1] if series else slug), "about": [a for a in [key or told.get(slug) or SERIES.get(slug)] if a],
-                     "about_from": "the film's page" if key else "the title, matched by machine", "branch": branch, "path": "Sandbox/Brief-Videos/episodes/" + slug, "seconds": entry.get("seconds") or (float(long[1]) if long else None), "youtube": entry.get("youtube"),
-                     "finished_film": "not kept in the repository; " + ("on YouTube" if entry.get("youtube") else "no YouTube number recorded"),
+                     "about_from": "the film's page" if key else "the title, matched by machine", "branch": branch, "path": "Sandbox/Brief-Videos/episodes/" + slug, "seconds": entry.get("seconds") or (float(long[1]) if long else None), "youtube": entry.get("youtube") or ON_YOUTUBE.get(slug),
+                     "finished_film": "not kept in the repository; " + ("on YouTube" if entry.get("youtube") or slug in ON_YOUTUBE else "no YouTube number recorded"),
                      "chapters": [{"at": a, "title": t.strip()} for a, t in re.findall(r"^(\d{1,2}:\d{2}(?::\d{2})?)\s+[-–—·]?\s*(.+)$", about, re.M)],
                      "spoken_words": len(words), "words_end": words[-1][1] if words else None, "pictures": len(pictures), "pictures_with_record": sum(n in records for n in pictures), "timeline": line,
                      "parts": {name: blob for name, blob in parts.items() if not name.startswith("pictures/")}, "versions": sorted(versions)})
@@ -338,9 +338,10 @@ def pictures(shelf, args, used):
         rows.append({"id": "picture:" + item["id"], "kind": look["kind"], "evidence": look["evidence"], "caption": item["caption"], "credit": item["credit"], "source": item["source"], "note": item.get("note"),
                      "made": look["made"], "depicts": look["depicts"], "place": look["place"], "holder": look["holder"], "subjects": look["subjects"], "seen": look["seen"], "limits": look["limits"],
                      "query": look["mismatch"], "width": item["width"], "height": item["height"], "bytes": len(data), "git": blob, "sha256": hashlib.sha256(data).hexdigest(),
-                     "branch": "claude/picture-library", "path": item["file"], "film_copies": sorted(film_blobs - {blob}),
+                     "branch": args.picture_branch, "path": item["file"], "film_copies": sorted(film_blobs - {blob}),
                      "used_in": [next((f for f in used.get(covers.get((u["film"], u["as"]), ""), []) if f["film"] == u["film"] and f["as"] == u["as"]), u) for u in item["used_in"]]})
     extra, other = [], []
+    media = {m["file"]: m for path in Path(args.repo).glob("Build/Ministry/Communication/Brand-Assets/World-Media/world-media-sources.json") for m in json.loads(path.read_text()).values()}
     for blob, places in shelf.places.items():
         where = [p for p in places if p.lower().endswith(PICTURE)]
         if not where or blob in covered:
@@ -354,7 +355,14 @@ def pictures(shelf, args, used):
             low = path.lower()
             kind = ("screenshot or test image" if "screenshot" in low or "/audits/" in low or "shots/" in low else "portrait of a Representative" if "portrait" in low else "icon or logo" if low.endswith((".svg", ".ico")) or "icon" in low or "logo" in low
                     else "film still" if "/video/" in low else "photograph of a historic place" if "world-media" in low else "site picture")
-            other.append({**row, "kind": kind})
+            more = {}
+            if kind == "portrait of a Representative":
+                made = re.search(r"/portraits/|Representative-Portraits/", path)
+                more = {"evidence": "made by AI", "evidence_from": "the graphics decision log (Build/Ministry/Features/In-App-Icons-Graphics): realistic, AI-generated portraits of invented speakers"} if made else {"kind": "site picture"}
+            elif kind == "photograph of a historic place" and path.split("World-Media/")[-1] in media:
+                m = media[path.split("World-Media/")[-1]]
+                more = {"evidence": "place today", "caption": m["title"], "place": m["location"], "depicts": m.get("period"), "made": m.get("date_taken"), "credit": m.get("attribution"), "licence": m["license"], "source": m["source_url"]}
+            other.append({**row, "kind": kind, **more})
     for number, row in enumerate(extra):
         look = seen.get(str(1000 + number), {})
         row.update({k: look.get(k) for k in ("kind", "evidence", "made", "depicts", "place", "holder", "subjects", "seen", "limits")}, query=look.get("mismatch"))
@@ -368,7 +376,7 @@ def pictures(shelf, args, used):
 
 def main():
     ask = argparse.ArgumentParser()
-    for name in ("repo", "plan", "blobs", "pictures", "seen", "census", "entries", "out"):
+    for name in ("repo", "plan", "blobs", "pictures", "seen", "picture-branch", "census", "entries", "out"):
         ask.add_argument("--" + name, required=True)
     args = ask.parse_args()
     out = Path(args.out)

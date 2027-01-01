@@ -1,0 +1,50 @@
+research: 5,019 different files; 322 further copies of the same files
+pictures: 912 different files; 0 further copies of the same files
+site images: 211 different files; 36 further copies of the same files
+recordings: 1,308 different files; 30 further copies of the same files
+
+research status: current 3,190; retired system 1,110; behind a draft 223; superseded 214; behind a recorded text 162; draft, not recorded 59; recorded text 24; draft 18; earlier draft 17; writing benchmark 2
+
+research kind: finding 2,644; narration text 280; person profile 258; person record 250; lexicon 215; earlier version 214; research notes 124; source dossier 117; narrative 102; reference brief 102; review 101; story plan 86; tradition brief 83; story research 78; evidence 61; source study 32; working paper 31; council profile 30; council record 30; source check 30; record 28; world profile 23; film reference document 17; historical reconstruction 16; film sources and notes 15; world identity 14; event dossier 11; formative convictions 7; story inventory 7; integrated analysis 6; forces study 6; recording notes 1
+
+research nature: modern research 3,945; historical evidence 482; creative narrative from sources 468; modern interpretation 124
+research with a source in the Library 2953 | sources so used 1581 | with no subject link 442 | words 6,127,854
+
+tree: tradition 352; person 258; story 63; council 12; cross-church movement 7
+
+picture evidence: from the time 489; place today 294; modern copy or reconstruction 83; later art 46
+
+picture kind: building or ruin 187; sculpture or relief 110; landscape or place 102; object 102; inscription or papyrus 82; mosaic 67; wall painting 55; manuscript 48; engraving or drawing 48; printed page or book 37; coin 31; painting 20; icon or panel painting 16; map or plan 7
+pictures without a credit 0 | without a source 0 | credit names no licence 3 | no holder named 453 | no date 219 | no place 159 | question about caption or crop 22 | with share-alike 229 | non-commercial 0
+
+credit with no licence named: Library of Congress, Geography and Map Division · free to use 2; Photo: Giovanni Dall’Orto 1
+
+picture pairs: checked by looking 8; proposed 1
+used in more than one film 84
+
+site images: screenshot or test image 89; icon or logo 40; portrait of a Representative 38; site picture 23; film still 15; photograph of a historic place 6
+
+recordings: story on a tradition's page 519; tree page narration 430; world page section 244; story page 62; narration master 12; film narration 11; opening words 11; card 10; site page 6; test or retired recording 3
+hours 41.3 | with paragraph times 160 | no subject link 20 | made with a synthetic voice, by their own record 1239
+films 22 | on YouTube 15 | with chapters 16 | with word times 22 | with picture times 20 | picture showings 1361 | timed words 32582
+
+links: recorded 26,622; proposed 8,397
+
+proposed links: is a copy of 3,375; wrote or issued 2,360; names 1,934; is about 420; contains 150; is the same person as 122; shows or names 36
+
+recorded links: draws on 10,734; is about 5,467; has evidence in 3,687; quotes or cites 3,402; is shown in 1,024; is a passage in 869; belongs to 294; told within 243; influenced 206; argued against 172; related to 151; continued as 124; gave rise to 101; in contact with 97; broke with 32; speaks the text of 16; member of 3
+
+assets, files and MB: films (103 files) MB 2; pictures (977 files) MB 521; recordings (1,308 files) MB 1,295; research (5,019 files) MB 43; site_images (211 files) MB 97
+people 1765 | works 2500 | in more than one file 459 | finding entries 1562
+
+English: English beside the original (107 files) words 13,779,983; English in another file here (258 files) words 55,014,694; in English (1,551 files) words 230,261,885; no English here (1,434 files) words 298,923,007; perhaps partly in English here (25 files) words 7,777,665
+
+no English, by language: lat (416) 127,765,149; fra (260) 47,888,319; grc (87) 27,576,310; deu (154) 23,151,422; spa (72) 14,190,206; rus (91) 10,121,316; ita (54) 8,259,954; por (39) 5,303,419; nld (24) 4,941,229; enm (25) 3,721,294; cym (20) 3,607,793; hun (18) 3,104,795; dan (22) 2,545,334; ces (15) 2,224,136; chu (13) 1,561,825; syr (6) 1,268,794; ara (11) 1,259,080; gla (16) 1,237,107; pol (12) 1,226,973; swe (7) 1,094,569; gmh (7) 916,763; gle (5) 726,512; srp (5) 601,345; gez (4) 494,051; hrv (8) 481,068
+
+works without English here: published English: none known 484; part 286; yes 286; not needed 40
+works 1096 | value 3 86 | value 3, none known 53 | words in those 11,367,405 | open translation named 167 | likely copy found 84
+
+poor scans: poor 427; not readable 2
+poor scans with no English here 290 | words 86,966,097
+
+themes: suffering and death 404; power and the state 398; leadership 364; community 307; women 302; conscience 277; across cultures 262; worship 251; disagreement 242; family 208; diversity of churches 200; mission 177; education 172; money and work 171; prayer 153; childhood 125; scripture 106; slavery and freedom 96; service 82; generosity 72; social responsibility 69; ordinary life 68; reconciliation 64; doubt 32; life of Jesus 6; teaching of Jesus 4

@@ -99,7 +99,7 @@ def main():
         for use in row.get("used_in", []):
             link(row["id"], "is shown in", "film:" + use["film"], "recorded", "the film's own timeline", at=use.get("at"))
     for entry in csv.DictReader(open(Path(args.inventory) / "record_addresses.csv", encoding="utf-8")):
-        if entry["address"] and entry["state"] == "addressed":
+        if entry["address"] and entry["state"] == "addressed" and entry["world"] != "fix":
             link("finding:" + entry["record_id"], "quotes or cites", "passage:" + entry["address"], "recorded", "the record's own line numbers")
     for row in witnesses:
         link("witness:" + row["address"], "is a passage in", "source:" + row["book"], "recorded", "copied from the source and checked against it")
