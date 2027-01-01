@@ -445,7 +445,7 @@ def main() -> None:
             "ocr_wordlike": 0.0, "ocr_cleantoken": clean_share(part), "ocr_band": "",
             "ocr_note": "mixed" if good and bad else "good" if good else "poor" if bad else "",
             "nonlatin_share": outside, "script_lost": "yes" if set(langs) & NON_LATIN and outside < 0.02 else "",
-            "long_s_as_f": "yes" if (bad_s := len(LONG_S.findall(part))) >= 8 and bad_s > len(SHORT_S.findall(part)) * 0.25 else "",
+            "long_s_as_f": "yes" if langs == ["eng"] and (bad_s := len(LONG_S.findall(part))) >= 8 and bad_s > len(SHORT_S.findall(part)) * 0.25 else "",
             "text_origin": "transcription-or-markup" if xml or tei or NOT_OCR.search(source + " " + head.get("Provenance note", "")[:300]) else "ocr-or-unstated",
             "structure": "xml" if xml else "tei" if tei else "headings" if heads >= 2 else "described" if "READER: sections" in note else "none",
             "replacement_chars": text.count("\ufffd"), "finding_guide": "yes" if path.stem in guides else "", "curated_divisions": "yes" if path.stem in curated else "",

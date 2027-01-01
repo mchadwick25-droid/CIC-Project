@@ -2,7 +2,7 @@
  "generated_by": "Sandbox/historical-library/inventory/build_inventory.py",
  "methods": {
   "words": "whitespace-separated tokens after decoding as UTF-8, including the project's own header; XML tags removed first",
-  "format": "xml-thml for .xml; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt",
+  "format": "xml-thml, or xml-usfx for the one Bible; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt",
   "languages_stated": "ISO 639-3 codes at the head of the file's own Language line; empty when the file has none",
   "language_source": "header | filename (a code between title and edition) | assumed-eng (no statement; the Library's convention says English)",
   "language_detected": "commonest language by stop-words in five 24 kB samples, or the script when it is not Latin; a check, not an authority",
@@ -15,7 +15,10 @@
   "ocr_cleantoken": "of whitespace tokens in the samples, the share that are plain words or numbers once edge punctuation is removed",
   "ocr_band": "ocr_wordlike against the upper quartile of files in the same detected language: usual (within 0.08), below (0.08 to 0.20 under), far-below (more than 0.20 under); not-rated when fewer than 25 files share the language; unreadable-sample when no language could be recognised, which is either heavy OCR damage or a language outside the detector's list. A screen for choosing what to look at, not a verdict",
   "ocr_note": "the librarian's own words in the registry or header: good, poor, mixed (both) or none",
-  "structure": "thml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry describes the sections in words; none",
+  "nonlatin_share": "share of sampled letters that are not in the Latin script",
+  "script_lost": "the header lists a language written in another script (Greek, Syriac, Cyrillic and the like), yet under 2% of sampled letters are in any such script: that part of the book was read as nonsense Latin letters, left out, or is printed in transliteration",
+  "long_s_as_f": "English only: the old long s was read as f ('fhall', 'thofe') at least a quarter as often as the right spelling occurs",
+  "structure": "xml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry describes the sections in words; none",
   "map_rows": "assignment rows naming the file in the generated shelf files of cic/corpus-map/",
   "shelves": "census entries whose shelf file names it",
   "records_citing": "records that name the file, or cite a source record whose edition names it (source records themselves excluded)",
@@ -101,10 +104,11 @@
   "formats": {
    "value": {
     "txt": 3303,
-    "xml-thml": 38,
-    "txt-tei": 35
+    "xml-thml": 37,
+    "txt-tei": 35,
+    "xml-usfx": 1
    },
-   "definition": "xml-thml for .xml; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt"
+   "definition": "xml-thml, or xml-usfx for the one Bible; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt"
   },
   "text_origin": {
    "value": {
@@ -441,10 +445,10 @@
     "none": 1491,
     "headings": 1133,
     "described": 679,
-    "thml": 38,
+    "xml": 38,
     "tei": 35
    },
-   "definition": "thml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry describes the sections in words; none"
+   "definition": "xml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry describes the sections in words; none"
   },
   "curated_divisions": {
    "value": 54,
@@ -534,6 +538,18 @@
     }
    },
    "definition": "the same bands, by detected language"
+  },
+  "script_lost": {
+   "value": 48,
+   "definition": "the header lists a language written in another script (Greek, Syriac, Cyrillic and the like), yet under 2% of sampled letters are in any such script: that part of the book was read as nonsense Latin letters, left out, or is printed in transliteration"
+  },
+  "script_lost_of": {
+   "value": 299,
+   "definition": "files whose header lists a language in another script"
+  },
+  "long_s_as_f": {
+   "value": 130,
+   "definition": "English only: the old long s was read as f ('fhall', 'thofe') at least a quarter as often as the right spelling occurs"
   },
   "gap_noted": {
    "value": 46,
@@ -1051,5 +1067,5 @@
    "definition": "files with a byte sequence that is not valid UTF-8, or a stored U+FFFD"
   }
  },
- "seconds": 173
+ "seconds": 194
 }
