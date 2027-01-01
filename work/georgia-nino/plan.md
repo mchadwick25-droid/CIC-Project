@@ -33,5 +33,7 @@
 - **Left out, though you asked for them to be tested:** the Jews of Mtskheta, the idols on the hill and the inscriptions. Each needs more room than a clause, and the first two come only from books centuries later. They are in the Brief.
 - **Translation:** several of Jacob's lines are missing from Lang's English. They are our own, made from the Old Georgian and compared with a complete Russian translation. A reader of Old Georgian should confirm them before recording.
 
+- **Length:** about 1,215 words, eight and a half minutes, over the 1,150 ceiling. Both draft reviewers asked for material to be added (that the people believed, Varsken's motive, her words at dinner); the first agreed to about 1,180, the second to the final length. If you want it shorter, the clearest single cut is the paragraph on Bakur (about 140 words).
+
 ## What the plan review changed
 One question instead of two; the vigil, not the Bolnisi inscription, as the ending; the Jewish quarter moved to the Brief; the darkness told once; *natlisgheba* moved to Shushanik at the altar; the turn to Persia explained; the captive's own words about Christ and the embassy restored; the informant left unnamed so that he is not confused with Bakur.
