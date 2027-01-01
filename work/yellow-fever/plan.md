@@ -16,15 +16,17 @@
 
 1. **August.** The dinner. Who Jones and Allen are: both had been slaves. They were building a church because in another they had been told "you must not kneel here". One short passage.
 2. **September.** The fever, the flight. The notice in the newspaper: Black people cannot catch it. They meet: "we found a freedom to go forth".
-3. **In the houses.** The first visit; nurses and burials; the drink of water; the child, and how nearly they gave up.
+3. **In the houses.** The first visit; nurses and burials; the child, and how nearly they gave up.
 4. **Not spared.** Allen ill; nurses turned out of doors; 67 burials, then 305.
 5. **The turn.** Carey's account. He thanks them by name, and writes of "the vilest of the blacks".
 6. **January.** Their answer: what was true in the charge, the money line by line, and "by naming us, he leaves these others...". Then the others: Sampson, Mary Scott, Caesar Cranchal.
-7. **Ending.** The two churches, in a sentence or two. Then 1830: Carey prints his account for the last time, and "the vilest of the blacks" has become "both coloured and white". Jones is dead; Allen is seventy. Last words, theirs, from 1794: "an ill name is easier given than taken away." (We do not know why Carey changed it, and must not say that he was persuaded.)
+7. **Ending.** The two churches in two sentences; then the names, ending with Caesar Cranchal's own words.
+
+*Settled after the plan review:* an earlier plan ended in 1830, when Carey dropped the phrase. That moved to the Brief: it jumps 36 years, gives Carey the last word, and would mislead without saying that he dropped the praise too. The walkout is one sentence. The drink of water, the bleeding, the mayor's letter and the address to slaveholders are in the Brief, for length.
 
 ## Must be in it
 
-That the promise was false, and who made it. What they admitted. That Carey also said it was wrong to blame everyone. That Rush asked for gratitude. That bleeding, which they believed in, did not cure. That not everyone else fled.
+That the promise was false, and who made it. What they admitted. That Carey also said it was wrong to blame everyone. That Rush asked for gratitude, and they gave another reason. That not everyone else fled.
 
 ## Belongs elsewhere
 
@@ -41,3 +43,6 @@ How many Black Philadelphians died. The year of the walkout. Whether Cranchal di
 - The title.
 - Whether the walkout at St George's should stay. It explains the church; the story can stand without it.
 - Whether to keep the hard line "the vilest of the blacks". I kept it, once, because the pamphlet answers that exact phrase.
+- **The water story** (a dying man at a window, a stranger offering eight dollars, and the Black man who would not take it) is out for length. It is the best thing left out; it could replace Mary Scott and the turned-out nurses.
+- **Bleeding.** They bled over eight hundred people and thought that it saved lives; it did not. This is only in the Brief.
+- **1830 as a last paragraph**, if he prefers that ending.
