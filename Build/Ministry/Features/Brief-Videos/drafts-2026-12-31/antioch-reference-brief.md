@@ -93,15 +93,29 @@ Nearly all we know of ordinary Christians here comes from John, who was correcti
 - **The painter and the portrait** (*Instructions to Catechumens* 2). Two readers lost the thread there, and it could suggest that no one can repent after baptism. John says the opposite (*Instructions* 1).
 - **"God's own Son became a son of man"** (*John* 11.1). It explains John 1:14 and is not an argument against the emperor's party.
 - **Who groaned at the procession.** Theodoret says that the Jews, "the victims of the Arian plague" and the few remaining pagans "set up a groaning and wailing" (5.35). He was a young supporter of the procession, and this is his reading of other people's feelings. Mark decided on 1 January 2027 that the story should not close on the Jews. The preaching and the synagogues are told plainly earlier on.
-- **The same river.** The comparison of the crowd to the Orontes is Theodoret's. The link to the singing there in the 370s is ours. We do not know that anyone was present at both, so the narrative says "their church".
+- **The same river.** The comparison of the crowd to the Orontes is Theodoret's ("a stream of thinking living beings like the Orontes in its course"). The link to the singing there in the 370s is ours. We do not know that anyone was present at both, so the story says only "Flavian's people".
 - **The seizure of the synagogues.** Evagrius (1.13) says that Christians had taken the synagogues of Antioch from the Jews; it is usually dated to about 423. Earlier versions told it beside John's sermons. It falls after the story ends, and the placing suggested a cause that no source gives.
 - **The emperor and the synagogues.** Theodosius II ordered them given back, and withdrew the order after Simeon, the monk on the pillar, wrote to him (Evagrius 1.13, written in the 590s). No source links the seizure with John's sermons, or says which Christians took part. Evagrius gives no date; "a generation later" follows the usual modern date of about 423.
 - **The return of the churches** took a law, a general and a dispute among three claimants (Theodoret 5.2 to 3): hence "little by little".
 - **Lamps at a child's birth, slaves, and the mother at the judge's bridle**: see the sources in `research.md` on the branch `claude/narrative-antioch-chrysostom`.
 
-## Names, to be checked before recording
+## Names
 
-Antioch AN-tee-ock; Orontes oh-RON-teez; Chrysostom KRISS-uh-stum (also kri-SOSS-tum); Theodoret thee-ODD-uh-ret; Constantinople as usual. These follow common English use and have **not** yet been verified against a pronouncing dictionary.
+| Name | Say | Basis |
+|---|---|---|
+| Antioch | AN-tee-ock | Wikipedia |
+| Orontes | aw-RON-teez (also oh-RON-teez) | Wikipedia |
+| Valens | VAY-lenz | Wikipedia |
+| Chrysostom | KRISS-uh-stum (also krih-SOSS-tum) | Wikipedia |
+| Constantinople | kon-stan-tih-NOH-pul | Wikipedia |
+| Meletius | muh-LEE-shus | Usual English form; no source opened |
+| Flavian | FLAY-vee-un | Usual English form; no source opened |
+| Diodore | DYE-uh-dor | Usual English form; no source opened |
+| Paulinus | paw-LYE-nus | Usual English form; no source opened |
+| Theodoret | thee-OD-uh-ret | Usual English form; no source opened |
+| Theodosius | thee-uh-DOH-shus | Usual English form; no source opened |
+
+The recording is heard for each of these.
 
 ## Not opened, or open to question
 
