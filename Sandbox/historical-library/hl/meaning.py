@@ -41,7 +41,7 @@ def one(job) -> int:
     if not rows:
         return 0
     raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
-    v = small(model().encode([clean(raw[a:b], fmt != "plain") for _, a, b in rows], use_multiprocessing=False))
+    v = small(model().encode([clean(raw[a:b], fmt != "plain") for _, a, b in rows]))
     out = np.load(path, mmap_mode="r+")
     out[rows[0][0] - 1:rows[-1][0]] = v
     out.flush()
@@ -71,12 +71,14 @@ class Meaning:
 
     def search(self, texts: list[str], k: int) -> list[list[int]]:
         q = unit(model().encode(texts)).astype(np.float32).T
-        best = np.concatenate([self.v[i:i + 200_000].astype(np.float32) @ q for i in range(0, len(self.v), 200_000)])
-        out = []
-        for c in best.T:
-            top = np.argpartition(-c, k)[:k]
-            out.append([int(x) + 1 for x in top[np.argsort(-c[top])]])
-        return out
+        ids, best = np.zeros((0, len(texts)), np.int64), np.zeros((0, len(texts)), np.float32)
+        for i in range(0, len(self.v), 20_000):
+            c = self.v[i:i + 20_000].astype(np.float32) @ q
+            top = np.argpartition(-c, min(k, len(c) - 1), axis=0)[:k]
+            ids, best = np.concatenate([ids, top + i + 1]), np.concatenate([best, np.take_along_axis(c, top, 0)])
+            keep = np.argsort(-best, axis=0)[:k]
+            ids, best = np.take_along_axis(ids, keep, 0), np.take_along_axis(best, keep, 0)
+        return [[int(x) for x in col] for col in ids.T]
 
 
 if __name__ == "__main__":

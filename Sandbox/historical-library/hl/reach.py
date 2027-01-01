@@ -29,6 +29,13 @@ class Library:
             self.meaning = Meaning(meaning)
         else:
             self.meaning = None
+        self.meant = {}
+
+    def prepare(self, jobs: list[tuple[str, dict]], k: int = 100) -> None:
+        """Ask the meaning index about many questions in one pass; `every_way` then uses the answers."""
+        texts = list(dict.fromkeys(t for q, i in jobs for t in sayings(q, i)))
+        if self.meaning and texts:
+            self.meant.update(zip(texts, self.meaning.search(texts, k)))
 
     def words(self, text: str, k: int, endings: bool = False) -> list[int]:
         got = [w for w in dict.fromkeys(re.findall(r"\w+", text.lower())) if w not in STOP and len(w) > 1 and fold(w) not in self.common]
@@ -51,8 +58,9 @@ class Library:
                "and in other languages": rrf([eng, *tongues.values()], k=10), "and with word endings": rrf([eng, *(rrf([tongues[c], loose[c]]) for c in tongues)], k=10)}
         together = [eng, *(rrf([tongues[c], loose[c]]) for c in tongues)]
         if self.meaning:
-            texts = [question, i["standalone"], i["passage"], *(" ".join(q) for q in i.get("languages", {}).values())]
-            lists = self.meaning.search(texts, k)
+            if any(t not in self.meant for t in sayings(question, i)):
+                self.prepare([(question, i)], k)
+            lists = [self.meant[t] for t in sayings(question, i)]
             out["by meaning alone"] = rrf(lists)
             out["words and meaning"] = rrf([*together, rrf(lists[:3]), rrf(lists[3:])] if lists[3:] else [*together, rrf(lists)], k=10)
             together += [rrf(lists[:3])] + ([rrf(lists[3:])] if lists[3:] else [])
@@ -67,6 +75,10 @@ class Library:
             WHERE p.pid=?""", (pid,)).fetchone()
         raw = (TEXTS / name).read_text(encoding="utf-8", errors="replace", newline="")
         return {"ref": ref(Path(name).stem, a, b), "title": title, "section": path, "text": clean(raw[a:b], fmt != "plain")}
+
+
+def sayings(question: str, i: dict) -> list[str]:
+    return [question, i["standalone"], i["passage"], *(" ".join(q) for q in i.get("languages", {}).values())]
 
 
 def fold(w: str) -> str:

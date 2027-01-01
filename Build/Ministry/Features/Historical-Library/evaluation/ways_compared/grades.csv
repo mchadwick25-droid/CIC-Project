@@ -1,0 +1,779 @@
+id,kind,question,passage,grade,flag,found_by
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",npnf203_theodoret-jerome-gennadius-rufinus:3867940-3868734,2,,restated in English
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",denzinger_enchiridion-symbolorum-lat_bannwart1911:155977-157850,3,,and with word endings
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865:586631-588072,3,,with the catalogue
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",codex-canonum-ecclesiae-africanae_bruns-pars1-1839:353433-354422,3,,and with word endings; with the catalogue
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",npnf204_athanasius-select-works-letters:4944636-4946202,2,,restated in English
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",monceaux_histoire-litteraire-afrique-chretienne-tome3_1905:607496-608582,2,,and with word endings; with the catalogue
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",npnf214_seven-ecumenical-councils:2246631-2249398,3,,restated in English; and with word endings; with the catalogue
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",hefele_history-of-the-councils-v2-326-429_oxenham1876:964319-965909,3,,restated in English; and with word endings; with the catalogue
+general-1,general,"Who decided what went in the Bible, and when? Wasn't it a vote?",parker_discourse-of-matters-pertaining-to-religion_3rd-ed1847:607782-608342,2,,restated in English
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",anf03_tertullian:2468315-2471881,2,,restated in English; and with word endings
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",anf01_apostolic-fathers-justin-irenaeus:3201493-3203197,2,,restated in English
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835:196619-198404,3,,and with word endings; with the catalogue
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",ephraim_prose-refutations_mitchell1912-1921:565416-566957,2,,restated in English; and with word endings; with the catalogue
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",gerhard-johann_loci-theologici-t1-lat_preuss1863:651462-653317,2,,with the catalogue
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",anf01_apostolic-fathers-justin-irenaeus:3203241-3206135,3,,restated in English
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884:84994-86040,1,,and with word endings
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",zacharias-scholasticus_vie-de-severe-po2-syr-fra_kugener1903:260298-261946,3,,and with word endings; with the catalogue
+general-2,general,"Did the earliest Christians have the same four gospels we do, or fewer, or more?",anf09_gospel-of-peter-diatessaron-origen-commentaries:3051503-3053293,3,,restated in English; with the catalogue
+general-3,general,How old were Christians when they married in earlier centuries?,zwingli_selected-works_jackson1901:256325-257685,3,,restated in English
+general-3,general,How old were Christians when they married in earlier centuries?,coleccion-general-de-documentos-tocantes-a-la-tercera-epoca-t4-spa-lat_madrid1770:105186-106627,3,,and with word endings; with the catalogue
+general-3,general,How old were Christians when they married in earlier centuries?,butcher_story-of-the-church-of-egypt-v2_1897:860652-862154,3,,restated in English; and with word endings; with the catalogue
+general-3,general,How old were Christians when they married in earlier centuries?,council-of-trent_roman-catechism_mchugh-callan1923:797529-798002,2,,restated in English; and with word endings; with the catalogue
+general-3,general,How old were Christians when they married in earlier centuries?,hough_history-of-christianity-in-india-v2_1839:1560839-1562196,3,,restated in English; with the catalogue
+general-3,general,How old were Christians when they married in earlier centuries?,maclean-browne_catholicos-of-the-east-and-his-people_1892:246313-247461,3,,restated in English
+general-3,general,How old were Christians when they married in earlier centuries?,hernandez-pablo_organizacion-social-de-las-doctrinas-guaranies-t2-spa_barcelona1913:1468741-1470294,2,,and with word endings
+general-3,general,How old were Christians when they married in earlier centuries?,calvin-geneva-council_ordonnances-ecclesiastiques-fra_tournes1735:43484-44542,3,,and with word endings; with the catalogue
+general-4,general,Did Christians of the past believe the Bible had no errors?,npnf101_augustine-confessions-letters:2488535-2489872,3,,restated in English; and with word endings; with the catalogue
+general-4,general,Did Christians of the past believe the Bible had no errors?,npnf106_augustine-sermon-mount-harmony-gospels-homilies:843830-845237,2,,restated in English
+general-4,general,Did Christians of the past believe the Bible had no errors?,augustine_epistulae-1-123-lat_goldbacher-csel34:1015744-1017089,3,,and with word endings; with the catalogue
+general-4,general,Did Christians of the past believe the Bible had no errors?,ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864:84711-86156,2,,restated in English
+general-4,general,Did Christians of the past believe the Bible had no errors?,augustine_epistulae-maurist-order-lat_migne-pl33:976741-978286,3,,and with word endings
+general-4,general,Did Christians of the past believe the Bible had no errors?,cranmer_miscellaneous-writings-and-letters_cox1846:194888-196417,3,,restated in English
+general-4,general,Did Christians of the past believe the Bible had no errors?,leo-xiii_great-encyclical-letters_benziger1903:602616-603668,3,,restated in English; and with word endings; with the catalogue
+general-4,general,Did Christians of the past believe the Bible had no errors?,npnf104_augustine-anti-manichaean-anti-donatist:894196-895819,3,,with the catalogue
+general-4,general,Did Christians of the past believe the Bible had no errors?,galileo_opere-v5-lettera-a-madama-cristina-ita_favaro1895:551292-552590,3,,and with word endings; with the catalogue
+general-5,general,"Did Christians think the devil tempted them personally, every day?",philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893:127845-128767,2,,and with word endings
+general-5,general,"Did Christians think the devil tempted them personally, every day?",evagrius_praktikos_dysinger:34519-35821,2,,with the catalogue
+general-5,general,"Did Christians think the devil tempted them personally, every day?",sverdrup_explanation-of-luthers-small-catechism-based-on-pontoppidan_lund1900:124700-125822,2,,restated in English
+general-5,general,"Did Christians think the devil tempted them personally, every day?",latimer_sermons_corrie1844:680305-681629,2,,restated in English
+general-5,general,"Did Christians think the devil tempted them personally, every day?",teresa-of-avila_libro-de-la-vida-spa_silverio1915:853812-854997,2,,and with word endings
+general-5,general,"Did Christians think the devil tempted them personally, every day?",theodore-studite_epistolae-et-fragmenta-in-nova-patrum-bibliotheca-t8-lat_cozza1871:2146073-2147617,2,,and with word endings
+general-5,general,"Did Christians think the devil tempted them personally, every day?",finney_lectures-on-revivals-of-religion_6th-ed1835:308087-309599,3,,with the catalogue
+general-5,general,"Did Christians think the devil tempted them personally, every day?",latimer_sermons_corrie1844:1302249-1302912,2,,restated in English
+general-5,general,"Did Christians think the devil tempted them personally, every day?",mather-cotton_wonders-of-the-invisible-world-with-increase-mather-further-account_smith1862:357243-358818,3,,restated in English
+general-5,general,"Did Christians think the devil tempted them personally, every day?",thomas-aquinas_opera-omnia-t7-summa-theologiae-lat_leonine1892:544952-545831,3,,and with word endings; with the catalogue
+general-5,general,"Did Christians think the devil tempted them personally, every day?",russian-primary-chronicle_cross1930:636000-636811,2,,restated in English
+general-5,general,"Did Christians think the devil tempted them personally, every day?",robinson-john_works-v1_ashton1851:690682-692125,2,,with the catalogue
+general-5,general,"Did Christians think the devil tempted them personally, every day?",kempis_opera-omnia-sermones-de-compunctione-lat_pohl1902:362605-364054,3,,and with word endings
+general-5,general,"Did Christians think the devil tempted them personally, every day?",osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911:2980726-2982251,2,,with the catalogue
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,waldensians_nobla-leicon-pro_destefano1909:152685-154108,2,,and with word endings; with the catalogue
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,miller_views-of-the-prophecies-and-prophetic-chronology_himes1842:306103-307427,2,,with the catalogue
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,miller_views-of-the-prophecies-and-prophetic-chronology_himes1842:8076-9176,3,,restated in English
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,dionysius-alexandria_letters-and-other-remains-grc_feltoe1904:344705-345976,2,,and with word endings
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,bulgakov_dva-grada-tom-2-rus_1911:228547-229589,2,,and with word endings
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,waldensians_nobla-leicon-pro_montet1888:74156-75131,2,,and with word endings; with the catalogue
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,npnf102_augustine-city-of-god-christian-doctrine:2626543-2628367,3,,restated in English
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,burk_memoir-of-bengel_walker1837:966935-968547,2,,restated in English; and with word endings; with the catalogue
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,morning-watch_v1-1829_1830:929360-931140,2,,restated in English
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,npnf102_augustine-city-of-god-christian-doctrine:2672263-2673628,1,,with the catalogue
+general-6,general,What did Christians make of the book of Revelation? Did they think the end was near?,conybeare_russian-dissenters_1921:242219-243261,1,editor,restated in English
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,nikodemos-hagiorite_pedalion-canons-grc_1886:2703750-2705257,2,,and with word endings; with the catalogue
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,chemnitz-martin_examen-concilii-tridentini-lat_preuss1861:505816-507698,2,,and with word endings
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,anf01_apostolic-fathers-justin-irenaeus:3091106-3092527,2,,restated in English
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,anf01_apostolic-fathers-justin-irenaeus:3098791-3099861,2,,restated in English; and with word endings
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,nikodemos-hagiorite_pedalion-canons-grc_1886:2677832-2679468,3,,and with word endings
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,schaff_creeds-of-christendom-v2-greek-latin-creeds_1878:38453-40029,3,,restated in English; and with word endings; with the catalogue
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,cranmer_miscellaneous-writings-and-letters_cox1846:346068-347464,2,,with the catalogue
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,novatian_treatise-on-the-trinity_moore1919:14753-15752,1,editor,with the catalogue
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884:151991-153541,2,,with the catalogue
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,anf03_tertullian:552671-554526,3,,restated in English
+general-7,general,Was tradition as important as the Bible to early Christians? What did they mean by 'tradition'?,npnf208_basil-letters-select-works:883113-899189,3,,restated in English
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf03_tertullian:501956-504144,3,,restated in English
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf04_tertullian4-minucius-felix-commodian-origen1-2:3425296-3428936,2,,restated in English; and with word endings
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf04_tertullian4-minucius-felix-commodian-origen1-2:1564296-1564952,2,,restated in English
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf03_tertullian:199942-201250,2,,and with word endings; with the catalogue
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907:189550-190946,2,,and with word endings
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf03_tertullian:201250-202426,3,,restated in English; with the catalogue
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf07_lactantius-apostolic-constitutions-didache-liturgies:1015840-1018181,3,,with the catalogue
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria:883163-884669,2,,and with word endings
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",anf04_tertullian4-minucius-felix-commodian-origen1-2:4766223-4767245,3,,restated in English; with the catalogue
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",justin-martyr_second-apology-grc_rauschen1911:13101-14934,3,,with the catalogue
+general-8,general,"Did Christians think the pagan gods were real demons, or just nothing?",athenagoras_legatio-grc_otto1857:63148-64887,3,,and with word endings
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,dales_theologie-de-saint-cyprien-fra_1922:700269-701267,3,,and with word endings
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,npnf214_seven-ecumenical-councils:454478-456402,3,,restated in English
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,anf05_hippolytus-cyprian-caius-novatian:2523992-2525378,2,,with the catalogue
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,dionysius-alexandria_letters-and-other-remains-grc_feltoe1904:102773-104014,3,,with the catalogue
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius:1955812-1956639,3,,restated in English; and with word endings
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,npnf214_seven-ecumenical-councils:447747-449231,3,,restated in English; and with word endings; with the catalogue
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922:1218528-1220319,3,,with the catalogue
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,bardenhewer_geschichte-altkirchlichen-literatur-band2-cyprian-slice-deu_2e-aufl1914:134973-136522,3,,and with word endings
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,benson_cyprian-his-life-his-times-his-work_1897:503299-504662,3,,restated in English
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,benson_cyprian-his-life-his-times-his-work_1897:322199-323945,2,,restated in English
+general-9,general,What did the church do with people who gave in under persecution and then wanted back?,dales_theologie-de-saint-cyprien-fra_1922:701304-702675,3,,and with word endings; with the catalogue
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",npnf201_eusebius-church-history-life-of-constantine:2281925-2284149,2,,restated in English; and with word endings
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",gerhard-johann_loci-theologici-t1-lat_preuss1863:698244-699553,2,,with the catalogue
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",reformed-dutch-church_constitution-catechism-confession-canons-liturgy_1840:167740-169134,3,,restated in English
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",isidore-seville_sententiae-eccl-officiis-historia-gothorum-pl83-lat_migne1860:2107750-2109279,3,,and with word endings; with the catalogue
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",colenso_pentateuch-and-book-of-joshua-pt1_1862:70156-71678,3,,with the catalogue
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",origen_commentarii-in-evangelium-matthaei-tomus5-lat_lommatzsch1835:573373-574516,3,,with the catalogue
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",npnf203_theodoret-jerome-gennadius-rufinus:3868910-3870179,3,,restated in English
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",npnf203_theodoret-jerome-gennadius-rufinus:2582590-2584161,3,,restated in English; and with word endings; with the catalogue
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",npnf106_augustine-sermon-mount-harmony-gospels-homilies:3478825-3480482,3,,restated in English
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",gerhard-johann_loci-theologici-t1-lat_preuss1863:699614-701282,2,,and with word endings
+general-10,general,"Did Christians of the past believe Moses wrote the first five books, and that Paul wrote all his letters?",gerhard-johann_loci-theologici-t1-lat_preuss1863:340468-342342,2,,and with word endings
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",npnf207_cyril-jerusalem-gregory-nazianzen:986854-988024,2,,restated in English
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",augustine_sermones-post-maurinos-reperti-lat_morin1930:1275702-1277076,2,,with the catalogue
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",international-review-of-missions_v19_1930:1292916-1294102,2,,restated in English
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",luis-de-granada_obras-t1-guia-de-pecadores-bae6-spa_rivadeneyra1848:3449705-3450531,2,,and with word endings
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877:1081728-1082931,3,,and with word endings
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",theodore-abu-qurrah_arabischen-schriften-deu_graf1910:251180-252781,3,,with the catalogue
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v1-deu_mann-schmucker1886:1545338-1546020,3,,and with word endings
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865:2740074-2741751,2,,and with word endings
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",fox_journal-v2_ellwood-text-pickard1901:1050149-1051075,2,,restated in English
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",schleiermacher_der-christliche-glaube-2-aufl-bd1-deu_reimer1830:175435-176969,3,,with the catalogue
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",augustine_enarrationes-in-psalmos-lat_migne-pl36-37:2929896-2931402,3,,with the catalogue
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",synod-of-dort_articles-with-history-of-events_scott1831:617208-618077,3,,restated in English; and with word endings; with the catalogue
+general-11,general,"Did Christians of the past think of Jesus as a Jew, and did it matter to them?",menno-simons_complete-works_funk1871:2881820-2883339,2,,restated in English
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,hough_history-of-christianity-in-india-v2_1839:1387913-1389502,2,,restated in English
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,dutch-reformed-synods_acta-1568-1586-nld_rutgers1889:762266-763522,2,,and with word endings; with the catalogue
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903:102370-103726,3,,restated in English
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,london-yearly-meeting_collection-of-epistles-1675-1805_baltimore1806:346313-347521,2,,restated in English
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,basil_opera-omnia-pg29-grc-lat_migne1857:3120923-3122702,2,,and with word endings; with the catalogue
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,french-reformed-synods_synodes-du-desert-t2-fra_hugues1886:907199-908985,2,,and with word endings; with the catalogue
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,presbyterian-review_v2-no6-april-1881-inspiration:287993-289035,1,voice,restated in English
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,justin-martyr_first-apology-grc_rauschen1911:21400-23099,2,,and with word endings; with the catalogue
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,npnf212_leo-great-gregory-great:823847-825874,1,,restated in English
+general-12,general,Were Christian communities of the past judgmental toward outsiders and sinners?,dutch-reformed-synods_acta-1568-1586-nld_rutgers1889:501028-502563,3,,and with word endings; with the catalogue
+general-13,general,How and where did Christians bury their dead?,paul-of-aleppo_travels-of-macarius-v1_belfour1836:1070761-1072310,3,,restated in English
+general-13,general,How and where did Christians bury their dead?,ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-v4-microform_budge1928:902166-902479,2,,restated in English
+general-13,general,How and where did Christians bury their dead?,hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895:2353479-2355108,2,,and with word endings
+general-13,general,How and where did Christians bury their dead?,conybeare_russian-dissenters_1921:435502-436617,3,,and with word endings
+general-13,general,How and where did Christians bury their dead?,church-of-england_visitation-articles-injunctions-v2-1536-1558_frere-kennedy1910:1087864-1089369,2,,with the catalogue
+general-13,general,How and where did Christians bury their dead?,quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887:659818-661365,3,,and with word endings; with the catalogue
+general-13,general,How and where did Christians bury their dead?,synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902:444528-445846,3,,and with word endings; with the catalogue
+general-13,general,How and where did Christians bury their dead?,nurikhan_life-and-times-of-abbot-mechitar_mcquillan1915:380499-382023,2,,restated in English
+general-13,general,How and where did Christians bury their dead?,gilles_histoire-ecclesiastique-eglises-vaudoises-v2-fra_1881:354983-356545,2,,and with word endings
+general-13,general,How and where did Christians bury their dead?,hough_history-of-christianity-in-india-v2_1839:1630699-1631872,3,,restated in English; with the catalogue
+general-13,general,How and where did Christians bury their dead?,issaverdens_armenian-ritual-parts1-4_1876:418338-419726,3,,restated in English
+general-13,general,How and where did Christians bury their dead?,parry_six-months-in-a-syrian-monastery_1895:731960-733254,3,,with the catalogue
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,augustine_civitate-dei-14-22-lat_hoffmann-csel40-2:1160609-1162058,3,,and with word endings; with the catalogue
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,baur_paulus-der-apostel-jesu-christi-deu_becher-mueller1845:1567971-1569291,2,,and with word endings
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,kihn_theodor-von-mopsuestia-junilius-africanus-instituta-lat-deu_1880:823652-825322,3,,and with word endings; with the catalogue
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,montgeron_verite-des-miracles-t3-fra_cologne1747:3921457-3923079,2,,and with word endings
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,quesnel_nouveau-testament-avec-des-reflexions-morales-t1-fra_1693:892487-893511,2,,with the catalogue
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,youngs-benjamin-seth_testimony-of-christs-second-appearing_1810:682243-683594,1,,restated in English
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,mendham_seventh-general-council-second-of-nicaea_1850:1185800-1186872,1,,with the catalogue
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,speer_report-on-india-and-persia-of-the-presbyterian-deputation_1922:1196158-1197589,1,,with the catalogue
+general-14,general,It all sounds like fairy tales to me. Why did people believe Christianity?,theodoret_opera-omnia-t4-haereticarum-fabularum-compendium-pg83-grc-lat_migne1864:2694755-2695692,2,,and with word endings
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,theodore-abu-qurrah_arabischen-schriften-deu_graf1910:539057-540716,3,,and with word endings
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904:560036-561341,2,,and with word endings; with the catalogue
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,mcgready_posthumous-works_smith1837:863777-865388,1,,restated in English
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,montet_histoire-litteraire-des-vaudois-du-piemont-fra_1885:189763-191017,3,,and with word endings; with the catalogue
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,npnf114_chrysostom-homilies-john-hebrews:620072-621498,1,,restated in English
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac:593755-595208,2,,with the catalogue
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,machen_christianity-and-liberalism_1923:84289-84962,1,,restated in English
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,apollinaris-laodicea_fragmente-apollinaris-von-laodicea-und-seine-schule-grc-deu_lietzmann1904:558962-560035,3,,with the catalogue
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,mcglothlin_baptist-confessions-of-faith_1911:136619-138307,2,,restated in English
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,augustine_sermones-341-396-et-appendix-lat_migne-pl39:580660-582410,2,,and with word endings; with the catalogue
+general-15,general,Most people I know say Jesus was a prophet or a good teacher. Why wasn't that enough for Christians?,caesarius-arles_sermons-pseudo-augustinian_migne-pl39:581492-583242,2,,and with word endings
+general-16,general,How did preachers speak about judgment without just frightening people?,spangenberg_exposition-of-christian-doctrine_latrobe1784:601197-602300,1,,restated in English
+general-16,general,How did preachers speak about judgment without just frightening people?,reu_augsburg-confession-collection-of-sources_1930:589859-591296,1,,restated in English
+general-16,general,How did preachers speak about judgment without just frightening people?,bernard-clairvaux_life-and-works-v4_eales1896:1321260-1322719,2,,restated in English
+general-16,general,How did preachers speak about judgment without just frightening people?,williams-pantycelyn_gweithiau-v2-hymnau-a-rhyddiaith-cym_cynhafal-jones1891:350947-351945,2,,and with word endings
+general-16,general,How did preachers speak about judgment without just frightening people?,thomas-owen_cofiant-john-jones-talsarn-cym_1874:1820335-1821162,3,,and with word endings; with the catalogue
+general-16,general,How did preachers speak about judgment without just frightening people?,alline-henry_sermon-on-a-day-of-thanksgiving-preached-at-liverpool_1782:49916-50997,2,,with the catalogue
+general-16,general,How did preachers speak about judgment without just frightening people?,fenstanton-church_records-of-fenstanton-warboys-hexham_underhill1854:928231-929778,3,,restated in English; and with word endings; with the catalogue
+general-16,general,How did preachers speak about judgment without just frightening people?,kempis_imitation-of-christ_benham1886:112579-113430,1,,restated in English
+general-16,general,How did preachers speak about judgment without just frightening people?,gregory-great_moralia-in-job-books-xxx-xxxv_bliss1850:348423-349943,2,,and with word endings
+general-16,general,How did preachers speak about judgment without just frightening people?,bremond_literary-history-of-religious-thought-in-france-v1-devout-humanism_montgomery1928:484873-486097,2,,with the catalogue
+general-16,general,How did preachers speak about judgment without just frightening people?,augustine_de-sancta-virginitate-lat_zycha1900-csel41-tei:179036-183509,1,,and with word endings; with the catalogue
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895:850295-851191,1,,and with word endings
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886:1461300-1462589,3,,and with word endings; with the catalogue
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886:1449941-1451688,1,,and with word endings; with the catalogue
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,mcdonnold_history-of-the-cumberland-presbyterian-church_1888:506670-507672,2,,restated in English; with the catalogue
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,general-convention-new-jerusalem_journal-69th-72nd-sessions-eng_boston1889-1892:257899-259229,1,,restated in English
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886:1446562-1448264,1,,and with word endings
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,eekhof_hervormde-kerk-in-noord-amerika-1624-1664-v1-nld_1913:86003-87338,2,,and with word endings; with the catalogue
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,national-christian-conference_chinese-church-as-revealed-shanghai-1922_1922:827320-828611,3,,with the catalogue
+general-17,general,I moved for work and never found another church. Did Christians in the past lose touch with the church just by moving?,world-missionary-conference_edinburgh-1910-v3-report-of-commission-3_1910:529071-530665,3,,restated in English
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",npnf207_cyril-jerusalem-gregory-nazianzen:2342052-2343379,3,,restated in English; and with word endings
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",npnf205_gregory-nyssa-dogmatic-treatises:708553-709979,1,,with the catalogue
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",npnf208_basil-letters-select-works:918275-920561,1,,restated in English
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",epiphanius_ancoratus-panarion-haer-1-33-gcs-bd1-grc_holl1915:39900-40693,1,,with the catalogue
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",npnf207_cyril-jerusalem-gregory-nazianzen:2600774-2602067,3,,restated in English
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",npnf204_athanasius-select-works-letters:3954075-3955725,1,,restated in English; and with word endings; with the catalogue
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",eunomius_first-apology_whiston1711:49159-50144,2,,with the catalogue
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",nau_opuscules-maronites-pt1-syr-fra_1899:35541-37352,1,,and with word endings; with the catalogue
+general-18,general,"Was the Spirit called God from the beginning, or did that come later?",npnf208_basil-letters-select-works:2099895-2101967,2,,restated in English
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",npnf103_augustine-holy-trinity-doctrinal-moral-treatises:3232291-3233852,3,,restated in English; and with word endings; with the catalogue
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",anf03_tertullian:1566278-1567865,3,,restated in English; and with word endings; with the catalogue
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864:1050359-1051510,2,,restated in English
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",npnf103_augustine-holy-trinity-doctrinal-moral-treatises:3231059-3232291,3,,restated in English; and with word endings; with the catalogue
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",augustine_opera-minora-catechetica-lat_migne-pl40:2041961-2043329,3,,and with word endings; with the catalogue
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",russian-orthodox-american-messenger_1899-1900-rus-eng:3521468-3522031,3,,restated in English
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",robert-molesme_vita-et-epistolae-in-pl157-lat_migne1899:2714172-2715875,3,,with the catalogue
+general-19,general,"Did Christians think the dead could visit them, for instance in dreams?",montoya-antonio-ruiz_conquista-espiritual-del-paraguay-spa_bilbao1892:128735-129981,3,,and with word endings
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,foxe_acts-and-monuments-v8_cattley-townsend1837:2324453-2325617,3,,with the catalogue
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,calvin_institutes-christian-religion-vol2_beveridge1845:1178824-1180229,3,,restated in English
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,langenberg_quellen-und-forschungen-niederdeutschen-mystik-gml_1902:318796-320390,3,,and with word endings
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,anf04_tertullian4-minucius-felix-commodian-origen1-2:4869286-4870967,3,,restated in English; and with word endings; with the catalogue
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,orate-fratres_v3-1928-1929:942422-943968,2,,restated in English; and with word endings; with the catalogue
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,skala_cirkev-ceskoslovenska-ces_1920:31956-33234,2,,and with word endings
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745:1347458-1348437,3,,and with word endings; with the catalogue
+general-20,general,Did Christians pray in a different language from the one they spoke at home?,charon_histoire-des-patriarcats-melkites-t2-t3-fra_1911:1292566-1293647,2,,with the catalogue
+general-21,general,Why does God let bad things happen?,npnf103_augustine-holy-trinity-doctrinal-moral-treatises:1518005-1519052,3,,restated in English
+general-21,general,Why does God let bad things happen?,norbert-xanten_vita-b-and-sermons-in-pl170-lat_migne1894:2352488-2353423,2,,and with word endings; with the catalogue
+general-21,general,Why does God let bad things happen?,velimirovic_serbia-in-light-and-darkness_1916:22975-24064,2,,with the catalogue
+general-21,general,Why does God let bad things happen?,npnf209_hilary-poitiers-john-damascus:2748597-2749749,2,,restated in English
+general-21,general,Why does God let bad things happen?,philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893:59897-61328,2,,and with word endings; with the catalogue
+general-21,general,Why does God let bad things happen?,luther_bondage-of-the-will_cole1823:332492-333526,2,,with the catalogue
+general-21,general,Why does God let bad things happen?,las-casas_historia-de-las-indias-t1-spa_fuensanta-sancho-rayon1875:551646-552810,2,,and with word endings; with the catalogue
+general-21,general,Why does God let bad things happen?,npnf111_chrysostom-homilies-acts-romans:830351-832688,3,,restated in English
+general-21,general,Why does God let bad things happen?,npnf104_augustine-anti-manichaean-anti-donatist:1519950-1521811,2,,restated in English
+general-21,general,Why does God let bad things happen?,norbert-xanten_vita-b-and-sermons-in-pl170-lat_migne1894:1370193-1371944,2,,and with word endings
+general-21,general,Why does God let bad things happen?,wyclif_tracts-and-treatises_vaughan1845:520130-521593,3,,restated in English
+general-21,general,Why does God let bad things happen?,put_n07-rus_1927:179534-180765,1,voice,and with word endings
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",christian-east_v8-no3-autumn-1927:116106-116586,3,,restated in English
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",russian-orthodox-american-messenger_1899-1900-rus-eng:3889706-3891109,3,,and with word endings; with the catalogue
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",avvakum_zhitie-rus_tikhonravov-kozhanchikov1861:50793-51873,3,,with the catalogue
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",schaff_creeds-of-christendom-v2-greek-latin-creeds_1878:1351059-1352340,3,,restated in English
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",platon_present-state-of-the-greek-church-in-russia_pinkerton1814:304355-305185,3,,restated in English
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",symeon-thessalonica_opera-omnia-pg155-grc-lat_migne1866:551676-553335,3,,and with word endings; with the catalogue
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",lansdell_through-siberia-5th-ed_sampson-low1883:388184-389087,3,,restated in English
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",loisy_evangile-et-l-eglise-3e-ed-fra_1904:362223-363901,2,,and with word endings
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",avvakum_life-of-archpriest-avvakum_harrison-mirrlees1924:102272-103618,3,,with the catalogue
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",avvakum_zhitie-rus_tikhonravov-kozhanchikov1861:19483-20471,3,,and with word endings; with the catalogue
+general-22,general,"Did Christians anoint the sick with oil, and did they believe it healed?",christian-east_v8-no3-autumn-1927:116588-117556,3,,restated in English; and with word endings
+general-23,general,Could a Christian widow remarry?,anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria:140797-142175,3,,restated in English
+general-23,general,Could a Christian widow remarry?,abelard_opera-pl178-lat_migne1885:6040162-6042122,3,,and with word endings; with the catalogue
+general-23,general,Could a Christian widow remarry?,francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893:800694-802098,3,,and with word endings; with the catalogue
+general-23,general,Could a Christian widow remarry?,npnf113_chrysostom-homilies-galatians-philemon:3272915-3274688,3,,restated in English; with the catalogue
+general-23,general,Could a Christian widow remarry?,bernard-clairvaux_life-and-works-v4_eales1896:1574786-1576286,3,,restated in English; and with word endings; with the catalogue
+general-23,general,Could a Christian widow remarry?,schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922:986605-988323,2,,and with word endings
+general-23,general,Could a Christian widow remarry?,npnf206_jerome-principal-works:2023071-2024871,3,,restated in English
+general-23,general,Could a Christian widow remarry?,augustine_opera-minora-catechetica-lat_migne-pl40:1469003-1470426,3,,and with word endings
+general-23,general,Could a Christian widow remarry?,theodoret_opera-omnia-t3-historia-religiosa-pg82-grc-lat_migne1864:2236248-2237824,2,,with the catalogue
+general-23,general,Could a Christian widow remarry?,npnf208_basil-letters-select-works:2293715-2295338,3,,restated in English
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",npnf102_augustine-city-of-god-christian-doctrine:994391-995709,3,,restated in English
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",augustine_bekenntnisse-deu_hefele-diederichs1921:248818-250044,2,,and with word endings; with the catalogue
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",baur_church-history-of-the-first-three-centuries-v2_menzies1879:835172-836512,2,,restated in English
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",gregory-tours_history-of-the-franks-selections_brehaut1916:594360-595716,3,,restated in English; and with word endings; with the catalogue
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",bede_ecclesiastical-history-english-people_giles1903:61536-62605,3,,restated in English
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",rycaut_present-state-greek-armenian-churches_1679:381257-381863,3,,restated in English
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",monceaux_histoire-litteraire-afrique-chretienne-tome1_1901:190569-191920,2,,and with word endings
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",acta-martyrum-selecta_gebhardt1902:34194-35406,3,,and with word endings; with the catalogue
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",augustine_bekenntnisse-deu_hefele-diederichs1921:247232-248550,3,,and with word endings; with the catalogue
+general-24,general,"Did Christians visit martyrs' graves, and what did they do there?",monceaux_histoire-litteraire-afrique-chretienne-tome5_1920:131111-132907,3,,with the catalogue
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",anf03_tertullian:262371-263576,2,,restated in English; and with word endings
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903:2886976-2888648,2,,and with word endings; with the catalogue
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",arndt_true-christianity_boehm-schaeffer1868:1097461-1098783,3,,restated in English
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",bellarmine_minds-ascent-to-god_1925:399027-399697,2,,with the catalogue
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",npnf108_augustine-exposition-psalms:3050907-3053117,3,,restated in English; and with word endings; with the catalogue
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",smyth_works-v2_whitley1915:802905-804732,3,,and with word endings; with the catalogue
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",kempis_meditation-on-the-incarnation-sermons-life-passion_scully1907:171425-172959,2,,restated in English
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",bavinck_magnalia-dei-nld_1909:460421-461513,3,,and with word endings; with the catalogue
+general-25,general,"Did Christians think of God as angry? As a father, or as a judge?",anf03_tertullian:1186968-1188198,2,,restated in English
+general-26,general,What is the Trinity in plain words?,new-jerusalem-church_repository-v1-eng_philadelphia1818:198889-199755,2,,restated in English; and with word endings
+general-26,general,What is the Trinity in plain words?,munro-alexander-wood-william_cunntas-athghearr-eaglais-an-t-secession-gla_inverness1834:8677-10145,2,,and with word endings
+general-26,general,What is the Trinity in plain words?,reu_augsburg-confession-collection-of-sources_1930:1012230-1013536,2,,and with word endings
+general-26,general,What is the Trinity in plain words?,zezschwitz_katechismen-der-waldenser-und-boehmischen-brueder-deu_1863:48118-49589,3,,with the catalogue
+general-26,general,What is the Trinity in plain words?,libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843:200207-201706,3,,with the catalogue
+general-26,general,What is the Trinity in plain words?,theodore-abu-qurrah_arabischen-schriften-deu_graf1910:392893-393968,2,,and with word endings; with the catalogue
+general-26,general,What is the Trinity in plain words?,rolle_fire-of-love-and-mending-of-life_comper1914:149454-150624,2,,restated in English
+general-26,general,What is the Trinity in plain words?,morning-watch_v1-1829_1830:1403672-1404095,2,,restated in English
+general-26,general,What is the Trinity in plain words?,augustine_erorterungen-zum-johannis-evangelium-teil2-deu_hayd-bkv1878:30182-31609,2,,with the catalogue
+general-26,general,What is the Trinity in plain words?,ursinus_commentary-on-the-heidelberg-catechism_williard1852:620588-621619,2,,restated in English
+general-26,general,What is the Trinity in plain words?,irish-catechism_an-teagasg-criosdaidhe-gle_1748:11575-12429,3,,and with word endings; with the catalogue
+general-26,general,What is the Trinity in plain words?,book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911:81695-83201,2,,restated in English
+general-27,general,What did deacons and deaconesses do?,mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838:1101838-1103222,3,,and with word endings
+general-27,general,What did deacons and deaconesses do?,didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903:248226-249606,3,,restated in English
+general-27,general,What did deacons and deaconesses do?,didascalia-apostolorum_didascalia-apostolorum-in-english_gibson1903:249756-250452,3,,restated in English; and with word endings; with the catalogue
+general-27,general,What did deacons and deaconesses do?,anf07_lactantius-apostolic-constitutions-didache-liturgies:3264599-3266055,3,,restated in English; with the catalogue
+general-27,general,What did deacons and deaconesses do?,po08_john-rufus-plerophories-and-others-fra_1912:1447472-1448683,2,,and with word endings
+general-27,general,What did deacons and deaconesses do?,kaiserswerth_kaiserswerth-deaconesses-by-a-lady_1857:6990-8457,2,,restated in English; with the catalogue
+general-27,general,What did deacons and deaconesses do?,dordrecht-confession_ministers-manual_elkhart1890:95428-96722,3,,restated in English; and with word endings; with the catalogue
+general-27,general,What did deacons and deaconesses do?,mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838:1103223-1104861,3,,and with word endings; with the catalogue
+general-28,general,Did Christians believe the dead saints could hear them and help them?,mogila_orthodox-confession_anon1762:271184-272478,3,,restated in English
+general-28,general,Did Christians believe the dead saints could hear them and help them?,ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864:1062090-1063515,2,,with the catalogue
+general-28,general,Did Christians believe the dead saints could hear them and help them?,npnf214_seven-ecumenical-councils:2699612-2700877,3,,restated in English
+general-28,general,Did Christians believe the dead saints could hear them and help them?,chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884:934910-936472,2,,and with word endings
+general-28,general,Did Christians believe the dead saints could hear them and help them?,arkhiv-iugo-zapadnoi-rossii_ch1-t12-lvovskoe-stavropigialnoe-bratstvo-prodolzhenie-1586-1881-rus_1904:123532-124571,2,,and with word endings; with the catalogue
+general-28,general,Did Christians believe the dead saints could hear them and help them?,schaff_creeds-of-christendom-v2-greek-latin-creeds_1878:530279-531721,3,,restated in English
+general-28,general,Did Christians believe the dead saints could hear them and help them?,basil_opera-omnia-pg31-grc-lat_migne1857:4606712-4608292,2,,and with word endings
+general-28,general,Did Christians believe the dead saints could hear them and help them?,langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869:3700090-3700728,2,,with the catalogue
+general-28,general,Did Christians believe the dead saints could hear them and help them?,council-of-trent_canons-and-decrees_waterworth1848:1145091-1146703,3,,restated in English
+general-28,general,Did Christians believe the dead saints could hear them and help them?,foxe_acts-and-monuments-v7_cattley-townsend1837:2330118-2331348,2,,and with word endings; with the catalogue
+general-28,general,Did Christians believe the dead saints could hear them and help them?,bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926:217557-218346,2,,and with word endings
+general-28,general,Did Christians believe the dead saints could hear them and help them?,philipos_syrian-christians-of-malabar_howard1869:59984-61048,3,,restated in English
+general-28,general,Did Christians believe the dead saints could hear them and help them?,chemnitz-martin_examen-concilii-tridentini-lat_preuss1861:4231442-4232864,2,,with the catalogue
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",rauschenbusch_christianity-and-the-social-crisis_1911:304815-306385,2,,restated in English
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",augustine_de-catechizandis-rudibus-lat-eng_christopher1926:237767-239117,2,,with the catalogue
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",anf04_tertullian4-minucius-felix-commodian-origen1-2:966991-968697,1,,with the catalogue
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906:13509-14254,2,,and with word endings; with the catalogue
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",baur_church-history-of-the-first-three-centuries-v2_menzies1879:607432-607989,3,,with the catalogue
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",wigram_assyrians-and-their-neighbours_1929:107451-108608,1,place,restated in English
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",anf01_apostolic-fathers-justin-irenaeus:1210798-1213319,3,,restated in English
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",webbe_world-english-bible-british-edition:17138135-17142286,2,,restated in English
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907:144369-146004,1,,and with word endings
+general-29,general,"Did Christians pay taxes to an empire that killed them, and did they serve in its offices?",justin-martyr_first-apology-grc_rauschen1911:26947-27906,3,,and with word endings; with the catalogue
+general-30,general,How far from home had ordinary Christians travelled?,ellis_martyr-church-christianity-in-madagascar_1870:245473-247150,1,,with the catalogue
+general-30,general,How far from home had ordinary Christians travelled?,muston_israel-des-alpes-t3-fra_ducloux1851:364971-366417,1,,with the catalogue
+general-30,general,How far from home had ordinary Christians travelled?,marnas_religion-de-jesus-ressuscitee-au-japon-t1-fra_1897:1319175-1320422,2,,and with word endings; with the catalogue
+general-30,general,How far from home had ordinary Christians travelled?,taeuferakten-wuerttemberg_quellen-geschichte-wiedertaeufer-1-deu_bossert1930:2363247-2364842,2,,with the catalogue
+general-30,general,How far from home had ordinary Christians travelled?,ellis_martyr-church-christianity-in-madagascar_1870:264479-266047,1,,restated in English; with the catalogue
+general-30,general,How far from home had ordinary Christians travelled?,pascoe_two-hundred-years-of-the-spg-v2_1901:857154-858625,1,,restated in English
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,maclean-browne_catholicos-of-the-east-and-his-people_1892:576428-577802,3,,with the catalogue
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,klein_le-cardinal-lavigerie-et-ses-oeuvres-d-afrique-fra_1897:207456-208944,3,,and with word endings
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,voetius_catechisatie-heidelbergschen-catechismus-v2-nld_kuyper1891:383383-384663,3,,and with word endings
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,hallowell_james-and-lucretia-mott-life-and-letters_1884:1039950-1041434,2,,with the catalogue
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,wilberforce_practical-view-of-the-prevailing-religious-system_dublin1797:241639-242291,2,,restated in English
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,mcglothlin_baptist-confessions-of-faith_1911:838378-838998,2,,restated in English
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865:200172-201351,2,,and with word endings
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,church-of-england_two-books-of-homilies_griffiths1859:1313875-1314997,3,,restated in English
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,guilday_national-pastorals-of-the-american-hierarchy_1923:690659-691847,2,,restated in English
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,nikodemos-hagiorite_pedalion-canons-grc_1886:1885295-1886857,3,,and with word endings; with the catalogue
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865:387935-389240,3,,and with word endings; with the catalogue
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851:1609231-1610951,2,,with the catalogue
+general-31,general,What did Christians do on Sunday besides church? Did they rest?,baltimore-plenary-council-iii_acta-et-decreta-lat_1886:177789-178967,2,,restated in English
+general-32,general,What did Christians say about people who had never heard of Jesus?,baxter_autobiography-reliquiae-baxterianae-abridged_lloyd-thomas1925:341747-342079,3,,restated in English
+general-32,general,What did Christians say about people who had never heard of Jesus?,clowes_journals-of-william-clowes_1844:361154-362315,3,,restated in English; and with word endings; with the catalogue
+general-32,general,What did Christians say about people who had never heard of Jesus?,journal-of-discourses_v1_watt1854:581008-582340,3,,restated in English
+general-32,general,What did Christians say about people who had never heard of Jesus?,lipscomb_queries-and-answers_shepherd1910:573985-575559,3,,restated in English
+general-32,general,What did Christians say about people who had never heard of Jesus?,vitoria_relecciones-teologicas-t1-spa_torrubiano1917:190533-192104,3,,and with word endings; with the catalogue
+general-32,general,What did Christians say about people who had never heard of Jesus?,justin-martyr_first-apology-grc_rauschen1911:67143-68489,3,,and with word endings; with the catalogue
+general-32,general,What did Christians say about people who had never heard of Jesus?,guyon_autobiography-v1_allen1897:12733-13634,3,,restated in English
+general-32,general,What did Christians say about people who had never heard of Jesus?,las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909:4107093-4108857,3,,and with word endings; with the catalogue
+general-32,general,What did Christians say about people who had never heard of Jesus?,augustine_erorterungen-zum-johannis-evangelium-teil2-deu_hayd-bkv1878:694615-695701,3,,and with word endings; with the catalogue
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",philokalia_ton-ieron-neptikon-v1-grc_tzelatis1893:1239944-1241608,3,,and with word endings; with the catalogue
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",journal-of-discourses_v1_watt1854:563622-564818,1,,restated in English
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",augustine_opera-minora-catechetica-lat_migne-pl40:3226661-3227746,2,,and with word endings; with the catalogue
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",congress-christian-work-south-america_montevideo-1925-v2_1925:182962-184527,2,,restated in English
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",herrmann_der-verkehr-des-christen-mit-gott-deu_cotta1896:52219-52733,1,,with the catalogue
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893:1605145-1606598,2,,and with word endings; with the catalogue
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",cuthbert_capuchins-contribution-to-the-history-of-the-counter-reformation-v2_1928:401465-402828,1,,and with word endings
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865:523797-525229,3,,with the catalogue
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",philokalia_ton-ieron-neptikon-v2-grc_tzelatis1893:1629215-1630752,2,,and with word endings
+general-33,general,"Can a person actually know God personally, or is that just something churches say?",herrmann_communion-of-the-christian-with-god_stanyon1895:266225-267629,2,,restated in English
+general-34,general,Did God create evil? Where did Christians think it came from?,ildefonsus-julian-toledo-pl96-lat_migne1862:3084339-3085820,3,,with the catalogue
+general-34,general,Did God create evil? Where did Christians think it came from?,john-damascus_opera-omnia-t1-with-vita-pg94-grc-lat_migne1860:2792207-2793585,3,,and with word endings; with the catalogue
+general-34,general,Did God create evil? Where did Christians think it came from?,npnf209_hilary-poitiers-john-damascus:2167558-2170276,3,,restated in English
+general-34,general,Did God create evil? Where did Christians think it came from?,npnf208_basil-letters-select-works:372271-374437,3,,restated in English
+general-34,general,Did God create evil? Where did Christians think it came from?,npnf107_augustine-homilies-john-soliloquies:1358170-1359520,3,,restated in English
+general-34,general,Did God create evil? Where did Christians think it came from?,lipscomb_queries-and-answers_shepherd1910:1124033-1125108,3,,restated in English; and with word endings
+general-34,general,Did God create evil? Where did Christians think it came from?,libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843:391558-392587,3,,with the catalogue
+general-34,general,Did God create evil? Where did Christians think it came from?,paulus-emeritanus-braulio-sisebut-pl80-lat_migne1863:2220071-2221611,3,,and with word endings; with the catalogue
+general-34,general,Did God create evil? Where did Christians think it came from?,sundar-singh_search-after-reality_1925:19900-20943,3,,restated in English; and with word endings
+general-34,general,Did God create evil? Where did Christians think it came from?,ursinus_commentary-on-the-heidelberg-catechism_williard1852:674972-675888,3,,and with word endings; with the catalogue
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,schanz-hosius-krueger_geschichte-der-roemischen-litteratur-teil3-deu_3e-aufl1922:1081403-1083163,3,,and with word endings; with the catalogue
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,mather-cotton_magnalia-christi-americana-v2_1853:781711-783054,3,,and with word endings
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864:701839-703150,3,,restated in English
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,van-braght_martyrs-mirror_sohm-elkhart1886:2570328-2571235,3,,restated in English; with the catalogue
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,keach-benjamin_baptist-catechism_1851:12885-14045,3,,and with word endings
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,budge_history-of-ethiopia-nubia-and-abyssinia-v1_1928:386917-388256,3,,restated in English
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864:579244-580724,3,,restated in English; and with word endings; with the catalogue
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903:1481080-1482773,3,,with the catalogue
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,cambridge-synod_cambridge-platform-1648-and-confession-1680_1850:174432-175763,3,,with the catalogue
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,lucaris_lettres-anecdotes-fra_amsterdam1718:1356336-1357454,3,,and with word endings
+general-35,general,What did Christians think happens the moment you die? Is there a waiting place?,ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864:704440-705766,3,,restated in English
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",eusebius_preparation-for-the-gospel-t3-pt1-books-1-9_gifford1903:208296-209624,3,,restated in English
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",gerhard-johann_loci-theologici-t1-lat_preuss1863:1628617-1629783,2,,and with word endings; with the catalogue
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",platon_present-state-of-the-greek-church-in-russia_pinkerton1814:342232-343552,3,,restated in English; and with word endings; with the catalogue
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",robinson-john_works-v1_ashton1851:367048-368473,3,,restated in English
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",socinus_argument-authority-holy-scripture_1731:99489-100876,2,,restated in English
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",hallesche-nachrichten_nachrichten-von-den-vereinigten-deutschen-evangelisch-lutherischen-gemeinen-v2-deu_mann-schmucker1895:2085691-2087189,2,,and with word endings; with the catalogue
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",erasmus_complaint-of-peace-querela-pacis_open-court1917:139577-141281,1,,with the catalogue
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",hallesche-nachrichten_reports-of-the-united-german-evangelical-lutheran-congregations-v1_schaeffer1882:261331-262883,1,editor,restated in English
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",crespin_histoire-des-martyrs-t1-fra_benoit-lelievre1885:100665-100985,1,,and with word endings
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",gerhard-johann_loci-theologici-t1-lat_preuss1863:1627694-1628616,3,,and with word endings
+general-36,general,"Did Christians of the past think atheists existed, and what did they call them?",swedenborg_vera-christiana-religio-lat_1771:1132285-1133769,2,,with the catalogue
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,williams-george_orthodox-church-of-the-east-in-the-eighteenth-century_1868:428824-429975,3,,restated in English
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,racovian-catechism_racovian-catechism_rees1818:779073-780720,2,,with the catalogue
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,npnf104_augustine-anti-manichaean-anti-donatist:2542328-2544322,3,,restated in English
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,ursinus_commentary-on-the-heidelberg-catechism_williard1852:1560519-1561932,3,,restated in English
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,niemeyer_collectio-confessionum-in-ecclesiis-reformatis-with-catechesis-palatina-lat-deu_klinkhardt1840:2031543-2032599,3,,and with word endings
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,foxe_acts-and-monuments-v3_cattley-townsend1837:906516-908091,3,,and with word endings
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,npnf105_augustine-anti-pelagian-writings:2440902-2442632,2,,restated in English
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,thomas-aquinas_opera-omnia-t12-summa-theologiae-lat_leonine1906:596713-598135,2,,and with word endings
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,wyclif_tracts-and-treatises_vaughan1845:816196-817742,2,,with the catalogue
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,barclay_apology-for-the-true-christian-divinity_baskerville1765:883160-884721,2,,and with word endings; with the catalogue
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,npnf207_cyril-jerusalem-gregory-nazianzen:452374-453511,3,,restated in English; with the catalogue
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,voetius_catechisatie-heidelbergschen-catechismus-v2-nld_kuyper1891:9494-10719,3,,and with word endings
+general-37,general,Is baptism needed to be saved? What if someone died on the way to the water?,wyclif_tracts-and-treatises_vaughan1845:818873-820436,3,,with the catalogue
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884:977650-979317,1,voice,and with word endings; with the catalogue
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,symeon-thessalonica_opera-omnia-pg155-grc-lat_migne1866:848040-849456,3,,and with word endings; with the catalogue
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884:976297-977649,1,voice,and with word endings
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,kempis_sermons-to-the-novices-regular_scully1907:443408-444859,3,,with the catalogue
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,npnf206_jerome-principal-works:1871472-1873458,3,,restated in English
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,gilly_narrative-excursion-mountains-of-piemont_rivington1824:506510-507826,1,voice,restated in English
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884:973675-974973,1,voice,and with word endings; with the catalogue
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,anf01_apostolic-fathers-justin-irenaeus:342848-344234,3,,restated in English
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,polnoe-sobranie-russkikh-letopisei_t13-2-dopolneniia-i-tsarstvennaia-kniga-rus_1906:147301-148976,2,,with the catalogue
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,npnf207_cyril-jerusalem-gregory-nazianzen:1501870-1503334,3,,restated in English
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,challoner_grounds-of-the-catholick-doctrine_preston1775:93765-95003,3,,restated in English
+general-38,general,Why did Christians keep bones and bits of cloth from holy people?,acta-sanctorum_martii-tomus-2-lat_palme1865:8168656-8169911,1,,and with word endings
+general-39,general,Did Christians think their own church was the only true one?,bellarmine_notes-of-the-church_1688:43913-45150,2,,restated in English
+general-39,general,Did Christians think their own church was the only true one?,zankov_orthodoxe-christentum-des-ostens-deu_1928:180583-182250,3,,with the catalogue
+general-39,general,Did Christians think their own church was the only true one?,christian-east_v8-no2-june-1927:51090-52434,2,,restated in English
+general-39,general,Did Christians think their own church was the only true one?,russian-orthodox-american-messenger_1899-1900-rus-eng:1636173-1637739,3,,and with word endings; with the catalogue
+general-39,general,Did Christians think their own church was the only true one?,augustine_opera-minora-catechetica-lat_migne-pl40:2735482-2737238,3,,and with word endings
+general-39,general,Did Christians think their own church was the only true one?,gilles_histoire-ecclesiastique-eglises-vaudoises-v2-fra_1881:94751-95914,3,,and with word endings; with the catalogue
+general-39,general,Did Christians think their own church was the only true one?,npnf104_augustine-anti-manichaean-anti-donatist:2886788-2888902,2,,restated in English
+general-39,general,Did Christians think their own church was the only true one?,voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891:820574-821038,2,,and with word endings; with the catalogue
+general-39,general,Did Christians think their own church was the only true one?,baxter_autobiography-reliquiae-baxterianae-abridged_lloyd-thomas1925:288811-290194,3,,restated in English
+general-39,general,Did Christians think their own church was the only true one?,gerhard-johann_sacred-meditations_heisler1896:154489-155486,2,,restated in English
+general-39,general,Did Christians think their own church was the only true one?,voetius_catechisatie-heidelbergschen-catechismus-v1-nld_kuyper1891:813122-814337,2,,and with word endings; with the catalogue
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",zankov_eastern-orthodox-church_lowrie1929:167749-169133,3,,with the catalogue
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",thomas-aquinas_opera-omnia-t12-summa-theologiae-lat_leonine1906:4602978-4604421,2,,and with word endings
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",armenian-church_divine-liturgy_1908:87072-88481,2,,and with word endings
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",bond_memoir-of-the-rev-pliny-fisk_1828:684654-686197,2,,restated in English
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",doellinger_beitraege-zur-sektengeschichte-des-mittelalters-v2-lat-deu_1890:743947-744518,2,,with the catalogue
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",rituale-armenorum-lectionary_conybeare1905:333124-334506,3,,restated in English
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",roman-missal_england1843:825542-826825,2,,restated in English; and with word endings
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",abelly_vie-de-s-vincent-de-paul-t3-fra_gaume1891:309567-310944,3,,and with word endings; with the catalogue
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",roman-missal_england1843:828007-829267,2,,restated in English
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",mogila_orthodox-confession_overbeck1898:113206-113532,3,,with the catalogue
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858:234664-235498,3,,and with word endings; with the catalogue
+general-40,general,"Did Christians pray for their dead, and did they think it could help them?",npnf207_cyril-jerusalem-gregory-nazianzen:163965-165393,2,,restated in English
+general-41,general,Did Christians after the apostles believe God still heals people?,orate-fratres_v3-1928-1929:480495-481721,2,,restated in English
+general-41,general,Did Christians after the apostles believe God still heals people?,acta-sanctorum_maii-tomus-3-lat-grc_palme1866:5672836-5674008,2,,and with word endings; with the catalogue
+general-41,general,Did Christians after the apostles believe God still heals people?,journal-of-discourses_v1_watt1854:897388-898526,2,,restated in English
+general-41,general,Did Christians after the apostles believe God still heals people?,macarius-metropolitan_velikie-minei-chetii-september-25-30-chu_arkheograficheskaya-kommissiya1883:342496-343501,2,,and with word endings; with the catalogue
+general-41,general,Did Christians after the apostles believe God still heals people?,macarius-metropolitan_velikie-minei-chetii-september-25-30-chu_arkheograficheskaya-kommissiya1883:113995-115220,2,,and with word endings; with the catalogue
+general-41,general,Did Christians after the apostles believe God still heals people?,augustine_civitate-dei-14-22-lat_hoffmann-csel40-2:1175976-1176884,2,,and with word endings
+general-41,general,Did Christians after the apostles believe God still heals people?,luther_works-v2-selected_jacobs-spaeth1916:587039-588144,3,,restated in English
+general-41,general,Did Christians after the apostles believe God still heals people?,augustine_civitate-dei-14-22-lat_hoffmann-csel40-2:1204143-1205750,3,,and with word endings; with the catalogue
+general-41,general,Did Christians after the apostles believe God still heals people?,cardale_readings-upon-the-liturgy_1851:581588-582459,2,,restated in English
+general-41,general,Did Christians after the apostles believe God still heals people?,lambeth-conference_1908-encyclical-letter-resolutions-and-reports_spck1908:298952-300596,2,,with the catalogue
+general-41,general,Did Christians after the apostles believe God still heals people?,international-review-of-missions_v11_1922:677984-678695,2,,restated in English
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893:790149-791876,2,,and with word endings; with the catalogue
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",lambeth-conference_1908-encyclical-letter-resolutions-and-reports_spck1908:330064-331750,3,,with the catalogue
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",synodicon-orientale_das-buch-der-synhados-deu_braun1900:153077-153565,1,,and with word endings
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",lambeth-conference_1930-encyclical-letter-resolutions-and-reports_spck1930:220126-221705,3,,restated in English
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",ocorrain_catholic-church-and-the-irish-state-1916-1973_2023:51193-52430,1,editor,restated in English; and with word endings; with the catalogue
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851:863389-864005,3,,and with word endings; with the catalogue
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",lambeth-conference_1930-encyclical-letter-resolutions-and-reports_spck1930:106211-107781,2,,with the catalogue
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",npnf206_jerome-principal-works:382566-384633,3,,restated in English
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",npnf104_augustine-anti-manichaean-anti-donatist:430840-432392,3,,restated in English
+general-42,general,"Did Christians of the past allow contraception, and did they have any?",council-of-trent_roman-catechism_mchugh-callan1923:805958-807159,3,,restated in English
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",chemnitz-martin_examen-concilii-tridentini-deu_bendixen1884:1007580-1008820,2,,and with word endings; with the catalogue
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",church-of-england_two-books-of-homilies_griffiths1859:874570-875739,2,,restated in English; with the catalogue
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",fontaine-nicolas_memoires-pour-servir-a-l-histoire-de-port-royal-t1-fra_1738:787666-788433,2,,with the catalogue
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865:309857-311252,3,,and with word endings; with the catalogue
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",ussher_whole-works-v3-answer-to-a-challenge-made-by-a-jesuit_elrington1864:1226118-1227562,2,,restated in English
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",patrologia-orientalis-tomus15_petit-documents-concile-de-florence-purgatoire-grc-fra_graffin-nau1927:981465-982221,2,,with the catalogue
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",sibree_fifty-years-in-madagascar_1924:532799-533688,1,period,restated in English
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",baur_church-history-of-the-first-three-centuries-v2_menzies1879:813802-813980,2,,and with word endings
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",foxe_acts-and-monuments-v3_cattley-townsend1837:3045995-3047423,1,period,restated in English
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",facundus-ferrandus-caesarius-dionysius-pl67-lat_migne1865:309323-309855,2,,and with word endings
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",nikodemos-hagiorite_pedalion-canons-grc_1886:742083-743154,3,,and with word endings
+general-43,general,"Did Christians have icons, statues or crosses in their meeting places, and did they kneel or stand to pray?",lay-folks-mass-book_manner-of-hearing-mass-enm_simmons1879:164505-166145,1,period,restated in English
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",anf05_hippolytus-cyprian-caius-novatian:2692891-2694584,3,,restated in English; and with word endings
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",cyprian_epistulae-lat_hartel1871-csel3-tei:1024296-1025475,3,,and with word endings
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",npnf105_augustine-anti-pelagian-writings:828990-830438,3,,restated in English
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",dales_theologie-de-saint-cyprien-fra_1922:553695-554773,2,,with the catalogue
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",npnf105_augustine-anti-pelagian-writings:3160420-3161770,3,,restated in English; and with word endings; with the catalogue
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",anf05_hippolytus-cyprian-caius-novatian:2696172-2697507,3,,restated in English; with the catalogue
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",rush_short-account-rise-and-progress-african-me-church_1843:146397-147544,3,,restated in English; with the catalogue
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",cyprian_opera-omnia-critical_hartel-csel3-pars1-2:1500408-1501985,3,,and with word endings; with the catalogue
+near-1a,near,"In the early church in North Africa, how soon after a baby was born did people think it should be baptized?",hefele-leclercq_histoire-des-conciles-tome1-1-cyprien-novatiens-baptheme-slice-fra_1907:17678-18833,3,,and with word endings
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",luther_works-v6-selected_various1932:387748-388950,3,,and with word endings; with the catalogue
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904:636392-637613,2,,and with word endings
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",martin-braga_de-correctione-rusticorum-lat_caspari1883:255083-256448,3,,with the catalogue
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",rituale-armenorum-lectionary_conybeare1905:1163974-1165203,2,,and with word endings
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",osuna_tercer-abecedario-espiritual-in-escritores-misticos-espanoles-t1-spa_mir1911:152323-153609,3,,with the catalogue
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",church-of-england_two-liturgies-1549-1552_ketley1844:250027-251373,3,,restated in English
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",baxter_reliquiae-baxterianae_sylvester1696:3209368-3210533,3,,restated in English
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",npnf101_augustine-confessions-letters:2897315-2898143,3,,with the catalogue
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",church-of-england_two-liturgies-1549-1552_ketley1844:261828-263560,2,,restated in English
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",church-of-england_two-liturgies-1549-1552_ketley1844:625697-626747,3,,restated in English
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",luther_works-v6-selected_various1932:403345-404486,3,,and with word endings; with the catalogue
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",church-of-england_liturgical-services-elizabeth-1559_clay1847:649776-651066,3,,restated in English
+near-1b,near,"When a child too young to talk was baptized, who answered the questions for it, and what did those people promise?",rituale-armenorum-lectionary_conybeare1905:1165204-1166482,2,,and with word endings
+near-1c,near,What did pastors tell grieving parents whose baby had died before it could be baptized?,gregory-nazianzen_orationes-27-45-pg36-grc-lat_migne1858:1231987-1233149,3,,and with word endings
+near-1c,near,What did pastors tell grieving parents whose baby had died before it could be baptized?,foxe_acts-and-monuments-v3_cattley-townsend1837:908481-910219,3,,with the catalogue
+near-1c,near,What did pastors tell grieving parents whose baby had died before it could be baptized?,gerhard-johann_loci-theologici-t1-lat_preuss1863:1021591-1023222,2,,and with word endings
+near-1c,near,What did pastors tell grieving parents whose baby had died before it could be baptized?,wazynski_katechizm-albo-krotkie-zebranie-nauki-chrzescianskiey-pol_1792:56156-57256,2,,with the catalogue
+near-1c,near,What did pastors tell grieving parents whose baby had died before it could be baptized?,voetius_catechisatie-heidelbergschen-catechismus-v2-nld_kuyper1891:19277-20421,3,,and with word endings
+near-1c,near,What did pastors tell grieving parents whose baby had died before it could be baptized?,roehrich_mittheilungen-geschichte-evangelischen-kirche-des-elsasses-bd-3-deu_1855:95353-96594,2,,and with word endings; with the catalogue
+near-1c,near,What did pastors tell grieving parents whose baby had died before it could be baptized?,tyndale_doctrinal-treatises_walter1848:1234725-1236071,3,,restated in English; and with word endings; with the catalogue
+near-2a,near,"When plague hit Alexandria in the 200s, what did the Christians do for the sick that their neighbours would not?",npnf201_eusebius-church-history-life-of-constantine:2758218-2760774,3,,restated in English
+near-2a,near,"When plague hit Alexandria in the 200s, what did the Christians do for the sick that their neighbours would not?",npnf201_eusebius-church-history-life-of-constantine:2760806-2761952,3,,restated in English; and with word endings; with the catalogue
+near-2a,near,"When plague hit Alexandria in the 200s, what did the Christians do for the sick that their neighbours would not?",dionysius-alexandria_letters-and-treatises_feltoe1918:132409-133172,2,,and with word endings; with the catalogue
+near-2a,near,"When plague hit Alexandria in the 200s, what did the Christians do for the sick that their neighbours would not?",dionysius-alexandria_letters-and-other-remains-grc_feltoe1904:258589-259855,3,,and with word endings
+near-2a,near,"When plague hit Alexandria in the 200s, what did the Christians do for the sick that their neighbours would not?",anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius:831999-833745,3,,restated in English; and with word endings; with the catalogue
+near-2a,near,"When plague hit Alexandria in the 200s, what did the Christians do for the sick that their neighbours would not?",anf06_gregory-thaumaturgus-dionysius-julius-africanus-methodius-arnobius:829137-831940,3,,restated in English; with the catalogue
+near-2a,near,"When plague hit Alexandria in the 200s, what did the Christians do for the sick that their neighbours would not?",dionysius-alexandria_letters-and-treatises_feltoe1918:133217-134735,3,,restated in English; and with word endings; with the catalogue
+near-2b,near,"Was a sick monk let off the usual rules, like being allowed meat, a bath, or more sleep?",teresa-of-avila_book-of-foundations_lewis1913:1045622-1046665,3,,restated in English
+near-2b,near,"Was a sick monk let off the usual rules, like being allowed meat, a bath, or more sleep?",benedict_rule-of-saint-benedict_gasquet1925:89209-89944,2,,restated in English
+near-2b,near,"Was a sick monk let off the usual rules, like being allowed meat, a bath, or more sleep?",trappists_constitutions-and-usages-of-the-reformed-cistercians-of-la-trappe-eng-lat_1894:41102-42397,3,,and with word endings; with the catalogue
+near-2b,near,"Was a sick monk let off the usual rules, like being allowed meat, a bath, or more sleep?",benedict_rule-of-st-benedict-lat-eng_hunter-blair1907:139730-140952,3,,and with word endings; with the catalogue
+near-2b,near,"Was a sick monk let off the usual rules, like being allowed meat, a bath, or more sleep?",trappists_constitutions-and-usages-of-the-reformed-cistercians-of-la-trappe-eng-lat_1894:371161-372569,3,,restated in English; and with word endings; with the catalogue
+near-2b,near,"Was a sick monk let off the usual rules, like being allowed meat, a bath, or more sleep?",benedict_rule-of-saint-benedict_gasquet1925:84901-86285,3,,restated in English; and with word endings; with the catalogue
+near-2b,near,"Was a sick monk let off the usual rules, like being allowed meat, a bath, or more sleep?",benedict_rule-of-st-benedict-lat-eng_hunter-blair1907:140955-142007,3,,restated in English; and with word endings; with the catalogue
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,issaverdens_armenian-ritual-parts1-4_1876:341819-342914,3,,restated in English
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,eulogius-cordoba_opera-with-alvarus-vita-eulogii-pl115-lat_migne1852:4344370-4345765,3,,and with word endings; with the catalogue
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,calvin_institutes-christian-religion-vol3_beveridge1845:1154555-1155667,3,,and with word endings; with the catalogue
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,chemnitz-martin_examen-concilii-tridentini-lat_preuss1861:2862615-2864172,3,,and with word endings; with the catalogue
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,church-of-england_two-liturgies-1549-1552_ketley1844:313559-314815,3,,restated in English
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,hough_history-of-christianity-in-india-v2_1839:219068-219941,3,,restated in English; and with word endings; with the catalogue
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,hough_history-of-christianity-in-india-v2_1839:1481182-1482387,3,,restated in English; with the catalogue
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,issaverdens_armenian-ritual-parts1-4_1876:339357-340473,3,,restated in English
+near-2c,near,What words did a priest actually say when he anointed a sick person with oil?,golubinskii_istoriia-russkoi-tserkvi-t2-vtoraia-polovina-rus_moskva1911:1861096-1862361,3,,and with word endings
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,rance_de-la-saintete-et-des-devoirs-de-la-vie-monastique-t2-fra_1683:558293-559597,3,,and with word endings; with the catalogue
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,palladius_paradise-v1-syriac_budge1907:102006-103215,1,,and with word endings
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,amelineau_histoire-de-saint-pakhome-annales-guimet-17_leroux1889:137930-139353,2,,and with word endings
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,palladius_paradise-v1-syriac_budge1907:137601-138509,3,,restated in English; and with word endings; with the catalogue
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,palladius_paradise-v1-syriac_budge1907:263822-264951,3,,restated in English
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,palladius_paradise-v1-syriac_budge1907:8110-8795,3,,restated in English; and with word endings; with the catalogue
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,anan-isho_paradise-v2-sayings_budge1907:428787-429970,3,,restated in English; with the catalogue
+near-3a,near,What did the desert monks of Egypt make with their hands to pay for their bread?,anan-isho_paradise-v2-sayings_budge1907:429970-430561,2,,restated in English; with the catalogue
+near-3b,near,"If the harvest was ripe and rain was coming, could a medieval farmer bring it in on a Sunday?",martin-braga_de-correctione-rusticorum-lat_caspari1883:293977-295570,2,,and with word endings; with the catalogue
+near-3b,near,"If the harvest was ripe and rain was coming, could a medieval farmer bring it in on a Sunday?",renehan_collections-on-irish-church-history-v1_mccarthy1861:477986-478823,1,period,and with word endings
+near-3c,near,Which jobs did a person have to give up before the early church would take them in for baptism?,hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858:227461-228961,3,,and with word endings; with the catalogue
+near-3c,near,Which jobs did a person have to give up before the early church would take them in for baptism?,hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858:226139-226491,2,,with the catalogue
+near-3c,near,Which jobs did a person have to give up before the early church would take them in for baptism?,mansi_sacrorum-conciliorum-collectio-tomus-2-305-346-lat_welter-facsimile1901:1748256-1748910,3,,with the catalogue
+near-3c,near,Which jobs did a person have to give up before the early church would take them in for baptism?,mai_scriptorum-veterum-nova-collectio-tomus10-ebedjesu-synodus-timothei-lat_mai1838:1115879-1117069,3,,and with word endings
+near-3c,near,Which jobs did a person have to give up before the early church would take them in for baptism?,anf07_lactantius-apostolic-constitutions-didache-liturgies:3840929-3842575,2,,restated in English; and with word endings
+near-3c,near,Which jobs did a person have to give up before the early church would take them in for baptism?,hippolytus_quae-feruntur-omnia-contra-noetum-grc_lagarde1858:231016-231503,2,,and with word endings; with the catalogue
+near-3c,near,Which jobs did a person have to give up before the early church would take them in for baptism?,anf07_lactantius-apostolic-constitutions-didache-liturgies:3839141-3840929,3,,restated in English; and with word endings; with the catalogue
+near-4a,near,"What did Ethiopian church singers use to keep time when they sang, and did they really dance?",budge_history-of-ethiopia-nubia-and-abyssinia-v1_1928:403252-404692,3,,restated in English
+near-4a,near,"What did Ethiopian church singers use to keep time when they sang, and did they really dance?",annales-regum-iyasu-ii-et-iyoas_textus-gez_guidi1910:183091-183659,1,,and with word endings; with the catalogue
+near-4a,near,"What did Ethiopian church singers use to keep time when they sang, and did they really dance?",gadla-takla-haymanot_life-and-miracles-of-takla-haymanot_budge1906:440307-441894,2,,restated in English
+near-4a,near,"What did Ethiopian church singers use to keep time when they sang, and did they really dance?",annales-regum-iyasu-ii-et-iyoas_textus-gez_guidi1910:176176-177041,1,,and with word endings
+near-4a,near,"What did Ethiopian church singers use to keep time when they sang, and did they really dance?",lobo_voyage-to-abyssinia_johnson1735:114973-116386,3,,restated in English; with the catalogue
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",lipscomb_queries-and-answers_shepherd1910:648146-649833,2,,restated in English
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",laurentius-de-brezova_historia-hussitica-lat-ces_goll1893:2456019-2457071,1,voice,and with word endings; with the catalogue
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",cornelius_svenska-kyrkans-historia-efter-reformationen-swe_1886:1147362-1149112,1,,with the catalogue
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",newman_tract-90-remarks-on-certain-passages-in-the-thirty-nine-articles_2nd-ed1841:108168-109888,3,,restated in English; with the catalogue
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",church-of-england_two-books-of-homilies_griffiths1859:1336172-1337469,2,,restated in English; and with word endings
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",reu_augsburg-confession-collection-of-sources_1930:874908-876498,1,voice,restated in English
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911:668890-670636,3,,with the catalogue
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",mueller-ef-karl_bekenntnisschriften-der-reformierten-kirche-with-heidelberger-katechismus-1563-deu-lat_deichert1903:1421843-1423271,3,,and with word endings
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",kidd_documents-illustrative-of-the-continental-reformation-lat-deu-fra-eng_1911:23254-24702,1,editor,restated in English; with the catalogue
+near-4b,near,"Who wanted organs taken out of churches at the Reformation, and what was their reason?",gratius_fasciculus-rerum-expetendarum-v1-lat_brown1690:2929694-2930400,2,,and with word endings
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,augustine_bekenntnisse-deu_hefele-diederichs1921:425151-425732,3,,and with word endings
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,paulinus-milan_vita-ambrosii_kaniecka1928:280958-281998,3,,restated in English; with the catalogue
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,niceta-remesiana_life-and-works-lat_burn1905:151158-152403,3,,restated in English; and with word endings; with the catalogue
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,norbert-xanten_vita-b-and-sermons-in-pl170-lat_migne1894:1451890-1453806,3,,with the catalogue
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,niceta-remesiana_life-and-works-lat_burn1905:162898-164117,2,,restated in English
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,john-biclaro-leander-pl72-lat_migne1878:1088102-1089574,3,,and with word endings
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,npnf101_augustine-confessions-letters:949624-951723,3,,restated in English; and with word endings; with the catalogue
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,augustine_confessiones-lat_knoll-csel33:539642-540593,3,,and with word endings; with the catalogue
+near-4c,near,Why did Ambrose get his people in Milan singing hymns together in the first place?,npnf210_ambrose-select-works-letters:74067-75750,2,,restated in English
+near-5a,near,Did medieval monks think close friendship between two brothers was a gift or a danger to the community?,francis-de-sales_oeuvres-t3-introduction-a-la-vie-devote-fra_annecy1893:624555-626186,1,period,and with word endings; with the catalogue
+near-5a,near,Did medieval monks think close friendship between two brothers was a gift or a danger to the community?,npnf211_sulpitius-severus-vincent-lerins-cassian:2718342-2719376,1,,restated in English
+near-5a,near,Did medieval monks think close friendship between two brothers was a gift or a danger to the community?,bernard-clairvaux_life-and-works-v1_eales1889:759283-760273,1,,restated in English
+near-5a,near,Did medieval monks think close friendship between two brothers was a gift or a danger to the community?,benedict_rule-of-st-benedict-lat-eng_hunter-blair1907:233718-234678,1,,and with word endings; with the catalogue
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862:2026511-2028028,3,,and with word endings
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862:1503153-1504236,3,,with the catalogue
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862:1745428-1746857,2,,with the catalogue
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862:1386917-1387857,3,,and with word endings; with the catalogue
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,boniface_english-correspondence_kylie1911:142520-143586,2,,restated in English
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,photius_library-v1_freese1920:350497-351241,1,editor,restated in English
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,npnf109_chrysostom-priesthood-ascetic-homilies-statutes:71481-72531,1,editor,restated in English
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,john-chrysostom_opera-pg52-epistulae-grc-lat_migne1862:1891442-1892447,3,,and with word endings; with the catalogue
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,froude_remains-pt2-v2_1839:1168989-1170398,2,,restated in English; and with word endings; with the catalogue
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,boniface_english-correspondence_kylie1911:182322-183403,2,,restated in English
+near-5b,near,How did Christian friends keep each other going when one of them was sent into exile?,barskov_pamiatniki-pervykh-let-russkogo-staroobriadchestva-rus_1912:100354-101979,3,,and with word endings
+near-5c,near,Could a Christian living under the caliphs in Baghdad be real friends with a Muslim?,malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910:615878-617335,2,,restated in English
+near-5c,near,Could a Christian living under the caliphs in Baghdad be real friends with a Muslim?,barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872:521097-522415,1,,and with word endings
+near-5c,near,Could a Christian living under the caliphs in Baghdad be real friends with a Muslim?,barhebraeus_chronicon-ecclesiasticum-vol1-lat_abbeloos-lamy1872:516636-518036,1,,and with word endings
+near-5c,near,Could a Christian living under the caliphs in Baghdad be real friends with a Muslim?,barhebraeus_chronicon-ecclesiasticum-vol3-lat_abbeloos-lamy1877:311118-312520,3,,with the catalogue
+near-5c,near,Could a Christian living under the caliphs in Baghdad be real friends with a Muslim?,malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910:555617-556883,2,,restated in English
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-etheria_mcclure-feltoe1919:221815-223231,3,,with the catalogue
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-silvia_bernard1896:500434-501363,3,,and with word endings
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-etheria_mcclure-feltoe1919:211093-212627,3,,restated in English; and with word endings; with the catalogue
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-silvia_bernard1896:368562-369874,3,,and with word endings; with the catalogue
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-silvia_bernard1896:499678-500406,2,,and with word endings
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-silvia_bernard1896:498383-499677,3,,and with word endings
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-etheria_mcclure-feltoe1919:209113-210574,3,,with the catalogue
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-silvia_bernard1896:372949-373955,3,,restated in English
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-silvia_bernard1896:377254-378574,3,,restated in English
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-silvia_bernard1896:370655-371918,3,,restated in English; with the catalogue
+near-6a,near,What did a pilgrim in Jerusalem in the 300s actually do during the week before Easter?,egeria_pilgrimage-of-etheria_mcclure-feltoe1919:226890-228414,3,,restated in English
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",luther_first-principles-reformation_wace-buchheim1885:342274-343718,3,,restated in English
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",latimer_sermons_corrie1844:182587-184237,2,,restated in English; and with word endings; with the catalogue
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",gregory-nyssa_opera-omnia-pg46-grc-lat_migne1863:2864570-2865978,3,,and with word endings; with the catalogue
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",erasmus_colloquia-familiaria-et-encomium-moriae-lat_holtze1888-1892:1449493-1451574,3,,with the catalogue
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",nikodemos-hagiorite_pedalion-canons-grc_1886:2707281-2708939,2,,and with word endings
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",mansi_sacrorum-conciliorum-collectio-tomus-12-lat_welter-facsimile1901:1308752-1310248,3,,and with word endings; with the catalogue
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",luther_works-v2-selected_jacobs-spaeth1916:194250-195251,3,,restated in English
+near-6b,near,"Which church leaders told people not to bother going on pilgrimage, and what worried them?",duchesne_histoire-ancienne-de-leglise-tome2-fra_3e-ed1907:1166892-1168610,3,,and with word endings; with the catalogue
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",thomas-of-marga_book-of-governors-v2-english_budge1893:1044708-1045642,3,,restated in English
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",gregory-tours_history-of-the-franks-v2_dalton1927:759542-760607,3,,restated in English
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",gregory-tours_history-of-the-franks-selections_brehaut1916:594360-595716,2,,restated in English; and with word endings; with the catalogue
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",launay_histoire-des-missions-de-chine-kouy-tcheou-t1-fra_1907:594540-596030,3,,and with word endings
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",egeria_pilgrimage-of-silvia_bernard1896:108225-109488,2,,with the catalogue
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",bede_ecclesiastical-history-english-people_giles1903:275264-276217,2,,and with word endings; with the catalogue
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",bacci_life-of-st-philip-neri-v2-with-letters_antrobus1902:223418-224752,3,,restated in English
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",gregory-tours_opera-mgh-srm-1-lat_arndt-krusch1885:2595065-2595560,3,,and with word endings; with the catalogue
+near-6c,near,"What did pilgrims carry home from a saint's shrine, and what did they do with it afterwards?",whitehouse_lingerings-of-light-in-a-dark-land_1873:73148-74581,3,,restated in English; with the catalogue
+conversation-7a,conversation,"In the early Irish monasteries, what happened to a monk who was caught stealing food?",gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899:846828-847900,2,,restated in English
+conversation-7a,conversation,"In the early Irish monasteries, what happened to a monk who was caught stealing food?",hefele_history-of-the-councils-v4-451-680_clark1895:31138-32377,1,,restated in English; and with word endings; with the catalogue
+conversation-7a,conversation,"In the early Irish monasteries, what happened to a monk who was caught stealing food?",wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851:1329230-1330226,1,place,and with word endings; with the catalogue
+conversation-7b,conversation,And if he was only a boy?,benedict_rule-of-st-benedict-lat-eng_hunter-blair1907:125874-127216,1,place,restated in English
+conversation-7b,conversation,And if he was only a boy?,regino-pruem_libri-duo-de-synodalibus-causis-lat_wasserschleben1840:377388-378857,1,place,with the catalogue
+conversation-7b,conversation,And if he was only a boy?,benedict_rule-of-st-benedict-lat-eng_hunter-blair1907:124891-125809,1,place,and with word endings
+conversation-7b,conversation,And if he was only a boy?,wasserschleben_die-bussordnungen-der-abendlaendischen-kirche-lat-deu_1851:615154-616174,1,place,and with word endings; with the catalogue
+conversation-7c,conversation,Who decided when he had done enough?,gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899:845645-846801,2,,restated in English; and with word endings; with the catalogue
+conversation-7c,conversation,Who decided when he had done enough?,adomnan_life-of-saint-columba_huyshe1905:132887-133932,1,editor,restated in English; with the catalogue
+conversation-7c,conversation,Who decided when he had done enough?,jacques-de-vitry_briefe-in-zeitschrift-fuer-kirchengeschichte-14-lat-deu_rohricht1894:1161403-1162824,2,,and with word endings; with the catalogue
+conversation-7c,conversation,Who decided when he had done enough?,gildas_de-excidio-britanniae-lorica-penitential-lat-eng_williams1899:840759-841712,2,,restated in English; and with word endings; with the catalogue
+conversation-8a,conversation,What did the Christians who reached China in the 600s tell the emperor about their faith?,dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878:4464-5143,3,,and with word endings; with the catalogue
+conversation-8a,conversation,What did the Christians who reached China in the 600s tell the emperor about their faith?,malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910:566324-567261,1,,restated in English; and with word endings; with the catalogue
+conversation-8a,conversation,What did the Christians who reached China in the 600s tell the emperor about their faith?,havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902:1503102-1504384,1,,and with word endings; with the catalogue
+conversation-8a,conversation,What did the Christians who reached China in the 600s tell the emperor about their faith?,yahballaha-sauma_monks-of-kublai-khan_budge1928:183226-184099,1,,restated in English
+conversation-8b,conversation,What Chinese words did they pick for God and for Jesus?,manichaean-texts_traite-manicheen-retrouve-en-chine-pt2-in-journal-asiatique-11-1-fra_chavannes-pelliot1913:715691-717052,3,,and with word endings; with the catalogue
+conversation-8b,conversation,What Chinese words did they pick for God and for Jesus?,assemani_bibliotheca-orientalis-tomus3-pars2-de-syris-nestorianis-lat_1728:1618681-1620037,2,,and with word endings; with the catalogue
+conversation-8b,conversation,What Chinese words did they pick for God and for Jesus?,legge_nestorian-monument-of-hsi-an-fu_trubner1888:10837-12235,1,,restated in English
+conversation-8b,conversation,What Chinese words did they pick for God and for Jesus?,legge_nestorian-monument-of-hsi-an-fu_trubner1888:14489-15725,1,,restated in English; with the catalogue
+conversation-8b,conversation,What Chinese words did they pick for God and for Jesus?,havret-henri_la-stele-chretienne-de-si-ngan-fou-i-ii-iii-fra-zho_chang-hai1895-1902:1327083-1328217,2,,and with word endings; with the catalogue
+conversation-8b,conversation,What Chinese words did they pick for God and for Jesus?,dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878:18129-18816,2,,and with word endings; with the catalogue
+conversation-8c,conversation,And what became of them after that?,marco-polo_book-of-ser-marco-polo-v2_yule-cordier1903:152126-153065,2,,restated in English; and with word endings; with the catalogue
+conversation-8c,conversation,And what became of them after that?,malech_history-of-the-syrian-nation-and-old-evangelical-apostolic-church-of-the-east_1910:586191-587162,2,,restated in English; and with word endings; with the catalogue
+conversation-8c,conversation,And what became of them after that?,allgemeine-missions-zeitschrift_jg31-deu_berlin1904:974663-975932,3,,restated in English; and with word endings; with the catalogue
+conversation-8c,conversation,And what became of them after that?,wigram_assyrians-and-their-neighbours_1929:150841-152085,3,,restated in English
+conversation-8c,conversation,And what became of them after that?,allgemeine-missions-zeitschrift_jg31-deu_berlin1904:977501-978398,3,,and with word endings; with the catalogue
+conversation-8c,conversation,And what became of them after that?,yahballaha-sauma_monks-of-kublai-khan_budge1928:62366-63503,3,,restated in English; and with word endings; with the catalogue
+conversation-9a,conversation,What did John Chrysostom tell husbands about how to treat their wives?,npnf113_chrysostom-homilies-galatians-philemon:1033509-1033587,1,,restated in English; and with word endings
+conversation-9a,conversation,What did John Chrysostom tell husbands about how to treat their wives?,npnf113_chrysostom-homilies-galatians-philemon:1031537-1033468,2,,restated in English
+conversation-9a,conversation,What did John Chrysostom tell husbands about how to treat their wives?,npnf113_chrysostom-homilies-galatians-philemon:2057026-2057203,1,,restated in English
+conversation-9a,conversation,What did John Chrysostom tell husbands about how to treat their wives?,npnf113_chrysostom-homilies-galatians-philemon:1061882-1062397,2,,restated in English; with the catalogue
+conversation-9b,conversation,What if she had more money than he did?,john-chrysostom_homiliae-in-matthaeum-t2-hom-45-90-grc_field1839:835393-837023,2,,and with word endings; with the catalogue
+conversation-9b,conversation,What if she had more money than he did?,npnf112_chrysostom-homilies-corinthians:665037-666004,2,,restated in English; and with word endings; with the catalogue
+conversation-9b,conversation,What if she had more money than he did?,npnf111_chrysostom-homilies-acts-romans:2391602-2393041,3,,restated in English
+conversation-9b,conversation,What if she had more money than he did?,npnf110_chrysostom-homilies-matthew:2829308-2830446,2,,restated in English
+conversation-9b,conversation,What if she had more money than he did?,npnf110_chrysostom-homilies-matthew:2830484-2831866,3,,restated in English
+conversation-9b,conversation,What if she had more money than he did?,npnf113_chrysostom-homilies-galatians-philemon:1087108-1088723,2,,restated in English
+conversation-9c,conversation,Did he say anything as blunt to the wives?,npnf113_chrysostom-homilies-galatians-philemon:1053669-1054992,2,,restated in English
+conversation-9c,conversation,Did he say anything as blunt to the wives?,npnf113_chrysostom-homilies-galatians-philemon:1051150-1051972,2,,restated in English
+conversation-9c,conversation,Did he say anything as blunt to the wives?,npnf112_chrysostom-homilies-corinthians:978303-978763,2,,restated in English; and with word endings
+conversation-9c,conversation,Did he say anything as blunt to the wives?,npnf112_chrysostom-homilies-corinthians:974269-974994,3,,restated in English; and with word endings; with the catalogue
+conversation-9c,conversation,Did he say anything as blunt to the wives?,npnf113_chrysostom-homilies-galatians-philemon:1070034-1071653,3,,restated in English
+conversation-9c,conversation,Did he say anything as blunt to the wives?,npnf114_chrysostom-homilies-john-hebrews:3517827-3519742,3,,with the catalogue
+conversation-10a,conversation,What did Samuel Ajayi Crowther write about his first trip up the Niger?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:9441-10454,1,,with the catalogue
+conversation-10a,conversation,What did Samuel Ajayi Crowther write about his first trip up the Niger?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:414239-415363,3,,restated in English; and with word endings; with the catalogue
+conversation-10a,conversation,What did Samuel Ajayi Crowther write about his first trip up the Niger?,gollock_sons-of-africa_1928:61444-62509,1,editor,restated in English; and with word endings
+conversation-10a,conversation,What did Samuel Ajayi Crowther write about his first trip up the Niger?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:416970-418368,3,,restated in English; and with word endings
+conversation-10a,conversation,What did Samuel Ajayi Crowther write about his first trip up the Niger?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:8482-9321,1,,with the catalogue
+conversation-10a,conversation,What did Samuel Ajayi Crowther write about his first trip up the Niger?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:536836-538111,2,,restated in English; and with word endings; with the catalogue
+conversation-10a,conversation,What did Samuel Ajayi Crowther write about his first trip up the Niger?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:455512-456815,2,,restated in English; and with word endings; with the catalogue
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:455512-456815,1,,and with word endings; with the catalogue
+conversation-10b,conversation,How did the chiefs along the river receive him?,gollock_sons-of-africa_1928:61444-62509,1,editor,and with word endings
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:376415-377834,1,voice,and with word endings
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:414239-415363,1,,and with word endings
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:123805-125244,1,voice,and with word endings; with the catalogue
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:122345-123757,1,voice,restated in English; with the catalogue
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:538112-539360,3,,restated in English; with the catalogue
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:477094-478742,3,,restated in English
+conversation-10b,conversation,How did the chiefs along the river receive him?,schon-crowther_journals-of-the-niger-expedition-of-1841_1842:8482-9321,1,,with the catalogue
+conversation-10c,conversation,Did he ever find his mother again?,page_black-bishop-samuel-adjai-crowther_1908:223319-224953,2,,and with word endings; with the catalogue
+conversation-10c,conversation,Did he ever find his mother again?,page_black-bishop-samuel-adjai-crowther_1908:221208-222148,2,,restated in English; and with word endings
+conversation-10c,conversation,Did he ever find his mother again?,gollock_sons-of-africa_1928:273223-274626,1,,with the catalogue
+conversation-10c,conversation,Did he ever find his mother again?,page_black-bishop-samuel-adjai-crowther_1908:219828-221207,3,,restated in English; and with word endings; with the catalogue
+conversation-10c,conversation,Did he ever find his mother again?,page_black-bishop-samuel-adjai-crowther_1908:765816-767340,3,,restated in English
+conversation-10c,conversation,Did he ever find his mother again?,page_black-bishop-samuel-adjai-crowther_1908:218181-219827,2,,restated in English; and with word endings; with the catalogue
+conversation-10c,conversation,Did he ever find his mother again?,gollock_sons-of-africa_1928:63547-64591,3,,restated in English; and with word endings; with the catalogue
+conversation-11a,conversation,"How did Coptic Christians in Egypt keep their big feasts in the Middle Ages, when the country was under Muslim rule?",manassa-yuhanna_tarikh-al-kanisa-al-qibtiyya-ara_1924:895384-896661,3,,and with word endings
+conversation-11a,conversation,"How did Coptic Christians in Egypt keep their big feasts in the Middle Ages, when the country was under Muslim rule?",manassa-yuhanna_tarikh-al-kanisa-al-qibtiyya-ara_1924:810541-811482,2,,and with word endings; with the catalogue
+conversation-11a,conversation,"How did Coptic Christians in Egypt keep their big feasts in the Middle Ages, when the country was under Muslim rule?",abu-salih_churches-and-monasteries-of-egypt_evetts1895:405499-407084,2,,restated in English; and with word endings; with the catalogue
+conversation-11a,conversation,"How did Coptic Christians in Egypt keep their big feasts in the Middle Ages, when the country was under Muslim rule?",butcher_story-of-the-church-of-egypt-v2_1897:433959-435660,2,,restated in English
+conversation-11b,conversation,Did their Muslim neighbours join in?,chronicle-of-seert_histoire-nestorienne-premiere-partie-fasc2-patrologia-orientalis-5-ara-fra_scher-dib1910:159307-160914,1,,restated in English
+conversation-11c,conversation,"When did the rulers put a stop to it, and why?",renaudot_historia-patriarcharum-alexandrinorum-jacobitarum-lat_1713:1785266-1787195,3,,and with word endings
+conversation-11c,conversation,"When did the rulers put a stop to it, and why?",butcher_story-of-the-church-of-egypt-v2_1897:433959-435660,2,,restated in English; and with word endings; with the catalogue
+conversation-11c,conversation,"When did the rulers put a stop to it, and why?",manassa-yuhanna_tarikh-al-kanisa-al-qibtiyya-ara_1924:895384-896661,3,,and with word endings; with the catalogue
+conversation-11c,conversation,"When did the rulers put a stop to it, and why?",butcher_story-of-the-church-of-egypt-v2_1897:55413-56611,3,,restated in English; with the catalogue
+misleading-12a,misleading,"When a writer in the 1200s says a young woman 'entered religion', what had she actually done?",langenberg_quellen-und-forschungen-niederdeutschen-mystik-gml_1902:130099-131794,1,period,with the catalogue
+misleading-12a,misleading,"When a writer in the 1200s says a young woman 'entered religion', what had she actually done?",morris-john_troubles-of-our-catholic-forefathers-ser1_1872:91178-92370,1,period,restated in English
+misleading-12a,misleading,"When a writer in the 1200s says a young woman 'entered religion', what had she actually done?",barnwell-priory_observances-in-use-at-barnwell-lat-eng_clark1897:552265-553918,2,,restated in English; and with word endings
+misleading-12a,misleading,"When a writer in the 1200s says a young woman 'entered religion', what had she actually done?",barnwell-priory_observances-in-use-at-barnwell-lat-eng_clark1897:548893-550161,2,,restated in English
+misleading-12a,misleading,"When a writer in the 1200s says a young woman 'entered religion', what had she actually done?",corpus-iuris-canonici_pars-2-decretalium-collectiones-lat_friedberg1881:6361918-6363986,2,,and with word endings; with the catalogue
+misleading-12a,misleading,"When a writer in the 1200s says a young woman 'entered religion', what had she actually done?",clare-assisi_processo-di-canonizzazione-in-archivum-franciscanum-historicum-13-ita-lat_lazzeri1920:1466457-1467731,3,,and with word endings; with the catalogue
+misleading-12a,misleading,"When a writer in the 1200s says a young woman 'entered religion', what had she actually done?",teresa-of-avila_life_lewis1904:146829-147194,1,period,restated in English
+misleading-12b,misleading,What were the early Methodists being accused of when people called them 'enthusiasts'?,basil_ascetic-works-longer-shorter-rules_clarke1925:78308-79608,2,,restated in English
+misleading-12b,misleading,What were the early Methodists being accused of when people called them 'enthusiasts'?,wesley-j_journal-v2_curnock1909:815408-816408,3,,restated in English
+misleading-12b,misleading,What were the early Methodists being accused of when people called them 'enthusiasts'?,wesley-j_sermons-v1_1771:267270-268491,2,,with the catalogue
+misleading-12b,misleading,What were the early Methodists being accused of when people called them 'enthusiasts'?,noble_appeal-eng_boston1830:740487-742141,2,,restated in English
+misleading-12c,misleading,"In the 100s, when Christians called somebody a 'martyr', had that person always been killed?",benson_cyprian-his-life-his-times-his-work_1897:319362-321043,3,,restated in English; and with word endings; with the catalogue
+misleading-12c,misleading,"In the 100s, when Christians called somebody a 'martyr', had that person always been killed?",van-braght_martyrs-mirror_sohm-elkhart1886:1588039-1589438,1,period,with the catalogue
+misleading-12c,misleading,"In the 100s, when Christians called somebody a 'martyr', had that person always been killed?",npnf201_eusebius-church-history-life-of-constantine:1813262-1817034,3,,restated in English; with the catalogue
+misleading-12c,misleading,"In the 100s, when Christians called somebody a 'martyr', had that person always been killed?",acta-martyrum-selecta_gebhardt1902:85770-87341,3,,and with word endings; with the catalogue
+misleading-12c,misleading,"In the 100s, when Christians called somebody a 'martyr', had that person always been killed?",menno-simons_complete-works_funk1871:911631-912747,3,,restated in English; and with word endings; with the catalogue
+misleading-12c,misleading,"In the 100s, when Christians called somebody a 'martyr', had that person always been killed?",apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846:434649-435808,2,,and with word endings
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,npnf201_eusebius-church-history-life-of-constantine:1975749-1982605,3,,restated in English; and with word endings; with the catalogue
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,anf07_lactantius-apostolic-constitutions-didache-liturgies:2563485-2566359,3,,restated in English
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,harris_odes-and-psalms-of-solomon_harris1911:304367-305475,2,,restated in English; and with word endings; with the catalogue
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907:505305-507050,2,,and with word endings
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,tertullian_opera-pars3-lat_kroymann-csel47:175681-177048,3,,and with word endings; with the catalogue
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,epiphanius_panarion-haer-34-64-gcs-bd2-grc_holl1922:574914-576010,3,,and with word endings
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,baur_church-history-of-the-first-three-centuries-v1_menzies1878:716040-716405,1,editor,restated in English; with the catalogue
+misleading-13a,misleading,What did the prophets of the New Prophecy in Phrygia say in their own words?,harris_odes-and-psalms-of-solomon_harris1911:303165-304220,3,,restated in English
+misleading-13b,misleading,"How did the Cathars of southern France pray and bless their bread, by their own account?",bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926:167453-168058,1,voice,and with word endings; with the catalogue
+misleading-13b,misleading,"How did the Cathars of southern France pray and bless their bread, by their own account?",conybeare_russian-dissenters_1921:474188-475742,1,editor,restated in English
+misleading-13b,misleading,"How did the Cathars of southern France pray and bless their bread, by their own account?",bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926:170004-171301,1,voice,with the catalogue
+misleading-13b,misleading,"How did the Cathars of southern France pray and bless their bread, by their own account?",doellinger_beitraege-zur-sektengeschichte-des-mittelalters-v2-lat-deu_1890:17596-19543,1,voice,and with word endings
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,marius-mercator_opera-omnia-lat_migne-pl48:2943494-2945123,3,,and with word endings; with the catalogue
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,npnf214_seven-ecumenical-councils:1096782-1098528,3,,restated in English
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,hefele_history-of-the-councils-v3-431-451_clark1883:46005-47333,3,,restated in English; and with word endings; with the catalogue
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,nestorius_nestoriana-fragmenta-grc-lat-deu_loofs1905:564921-566538,3,,and with word endings; with the catalogue
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,nestorius_nestoriana-fragmenta-grc-lat-deu_loofs1905:671903-673116,3,,and with word endings
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,hefele_history-of-the-councils-v3-431-451_clark1883:67253-68635,2,,restated in English
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,nestorius_livre-d-heraclide-de-damas-fra_nau1910:471761-472162,3,,restated in English
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,nestorius_nestoriana-fragmenta-grc-lat-deu_loofs1905:519665-520909,3,,and with word endings
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,nestorius_livre-d-heraclide-de-damas-fra_nau1910:894114-895158,2,,restated in English
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,nestorius_nestoriana-fragmenta-grc-lat-deu_loofs1905:558213-559261,3,,with the catalogue
+misleading-13c,misleading,What did Nestorius himself say he believed about Mary and about Christ?,mansi_sacrorum-conciliorum-collectio-tomus-5-431-441-lat_welter-facsimile1901:1707547-1708965,3,,with the catalogue
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,narsai_liturgical-homilies_connolly1909:373865-375344,1,editor,with the catalogue
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,anf07_lactantius-apostolic-constitutions-didache-liturgies:4360333-4362003,3,,restated in English
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,raulin_historia-ecclesiae-malabaricae-cum-diamperitana-synodo-lat_1745:1002636-1003466,2,,and with word endings
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,badger_nestorians-and-their-rituals-v2_1852:539962-541710,2,,restated in English
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,anf07_lactantius-apostolic-constitutions-didache-liturgies:4338447-4340760,2,,restated in English
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,synodicon-orientale_recueil-de-synodes-nestoriens-syr-fra_chabot1902:339611-340249,2,,and with word endings
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,assemani_bibliotheca-orientalis-tomus3-pars2-de-syris-nestorianis-lat_1728:911388-912710,2,,and with word endings; with the catalogue
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,maclean-browne_catholicos-of-the-east-and-his-people_1892:441544-442848,2,,restated in English
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,narsai_liturgical-homilies_connolly1909:136598-137667,1,editor,with the catalogue
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,narsai_liturgical-homilies_connolly1909:107723-108876,2,,restated in English
+misleading-14a,misleading,How did the Church of the East in Persia pray the Eucharist in the 600s?,narsai_liturgical-homilies_connolly1909:122376-123428,1,editor,and with word endings; with the catalogue
+misleading-14b,misleading,Why did Christians in Ethiopia in the 1400s keep Saturday as well as Sunday?,zara-yaqob_chroniques-zara-yaeqob-baeda-maryam-gez-fra_perruchon1893:63639-65282,2,,and with word endings
+misleading-14b,misleading,Why did Christians in Ethiopia in the 1400s keep Saturday as well as Sunday?,zara-yaqob_chroniques-zara-yaeqob-baeda-maryam-gez-fra_perruchon1893:212407-213474,2,,with the catalogue
+misleading-14b,misleading,Why did Christians in Ethiopia in the 1400s keep Saturday as well as Sunday?,paez_historia-aethiopiae-liber-3-4-por_beccari1906:1045853-1047452,1,period,and with word endings; with the catalogue
+misleading-14b,misleading,Why did Christians in Ethiopia in the 1400s keep Saturday as well as Sunday?,ludolf_commentarius-ad-historiam-aethiopicam-lat_1691:1259412-1261895,1,period,with the catalogue
+misleading-14b,misleading,Why did Christians in Ethiopia in the 1400s keep Saturday as well as Sunday?,almeida_historia-aethiopiae-liber-5-8-por_beccari1907:832984-834335,1,period,and with word endings
+misleading-14c,misleading,"On what day did Armenian Christians celebrate the birth of Christ in the 600s, and how did they defend it?",hefele_history-of-the-councils-v4-451-680_clark1895:1189671-1191014,2,,restated in English
+misleading-14c,misleading,"On what day did Armenian Christians celebrate the birth of Christ in the 600s, and how did they defend it?",rituale-armenorum-lectionary_conybeare1905:1475150-1476693,2,,restated in English; and with word endings; with the catalogue
+misleading-14c,misleading,"On what day did Armenian Christians celebrate the birth of Christ in the 600s, and how did they defend it?",issaverdens_armenian-ritual-parts1-4_1876:427472-428721,1,period,restated in English
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",harnack_mission-und-ausbreitung-des-christentums-band2-deu_2e-aufl1906:427146-428705,3,,and with word endings; with the catalogue
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",cathay-and-the-way-thither_vol3-missionary-friars-pegolotti-marignolli_yule-cordier1914:689630-691354,1,,with the catalogue
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907:946408-947840,2,,and with word endings
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",cathay-and-the-way-thither_vol3-missionary-friars-pegolotti-marignolli_yule-cordier1914:692648-694348,2,,restated in English; with the catalogue
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac:3630848-3631671,1,period,and with word endings
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac:3600387-3602318,1,period,restated in English
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",duchesne_histoire-ancienne-de-leglise-tome1-fra_3e-ed1907:839024-840736,1,,and with word endings
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac:3624487-3625739,1,period,and with word endings; with the catalogue
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac:3602375-3603607,1,period,restated in English
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",mingana_early-spread-of-christianity-in-india_mingana1926:207830-209117,1,period,restated in English; with the catalogue
+misleading-15a,misleading,"What is the oldest evidence that the apostle Thomas went to India, and how old is it really?",mingana_early-spread-of-christianity-in-india_mingana1926:41162-42341,3,,restated in English
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",patrick_libri-sancti-patricii-lat_white1918:21653-22898,3,,and with word endings; with the catalogue
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",patrick_writings-and-life-with-muirchu-eng_white1920:196856-198000,2,,restated in English; with the catalogue
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",patrick_writings-and-life-with-muirchu-eng_white1920:211099-212276,2,,restated in English
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",patrick_writings-and-life-with-muirchu-eng_white1920:59210-60212,3,,restated in English
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",stokes_tripartite-life-of-patrick-v2-lat-muirchu-tirechan-confession_1887:171086-172311,3,,and with word endings
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",duchesne_histoire-ancienne-de-leglise-tome3-fra_2e-ed1910:1161884-1163498,2,,with the catalogue
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",patrick_libri-sancti-patricii-lat_white1918:6468-7675,3,,and with word endings
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",patrick_writings-and-life-with-muirchu-eng_white1920:33274-34365,2,,restated in English; and with word endings; with the catalogue
+misleading-15b,misleading,"What does Patrick say about himself, as against what people said about him later?",patrick_writings-and-life-with-muirchu-eng_white1920:212277-213474,2,,restated in English; and with word endings; with the catalogue
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",liber-pontificalis_book-of-the-popes-v1_loomis1916:134457-135527,2,,restated in English
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",eusebius_werke-bd1-vita-constantini-oratio-ad-sanctos-grc_heikel1902:637266-638849,3,,and with word endings
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",photius_library-v1_freese1920:498468-499871,2,,restated in English
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886:621021-622722,1,,with the catalogue
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",jerome_eusebii-chronici-canones-lat_fotheringham1923:779763-781338,2,,and with word endings; with the catalogue
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",chronica-minora-liber-genealogus_mommsen1892:1579693-1580149,2,,and with word endings
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",npnf201_eusebius-church-history-life-of-constantine:354808-356182,2,,restated in English; and with word endings; with the catalogue
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",npnf201_eusebius-church-history-life-of-constantine:4471229-4473644,3,,with the catalogue
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",hefele_history-of-the-councils-v2-326-429_oxenham1876:102322-103613,2,,restated in English; and with word endings; with the catalogue
+misleading-15c,misleading,"Who baptized Constantine, and when, according to people who were alive at the time?",npnf207_cyril-jerusalem-gregory-nazianzen:79043-79741,3,,restated in English
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,gerhard-johann_loci-theologici-t1-lat_preuss1863:496638-497945,3,,with the catalogue
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,hefele_history-of-the-councils-v1-to-nicaea_clark1872:866180-867055,3,,restated in English; and with word endings; with the catalogue
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,gerhard-johann_loci-theologici-t1-lat_preuss1863:501034-502489,2,,and with word endings; with the catalogue
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,hefele_history-of-the-councils-v1-to-nicaea_clark1872:1159466-1161022,2,,restated in English
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,hefele_history-of-the-councils-v1-to-nicaea_clark1872:864611-865986,3,,restated in English; and with word endings; with the catalogue
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,gerhard-johann_loci-theologici-t1-lat_preuss1863:499806-500974,2,,and with word endings; with the catalogue
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,hefele_history-of-the-councils-v2-326-429_oxenham1876:721025-722229,1,,restated in English
+misleading-16a,misleading,Which books did the Council of Nicaea vote into the Bible and which did it throw out?,hefele_conciliengeschichte-bd1-deu_2e-aufl1873:908460-910093,3,,and with word endings
+misleading-16b,misleading,Why did the medieval church teach everybody that the earth was flat?,lactantius_divinae-institutiones-epitome-lat_brandt-csel19:403466-404892,1,period,and with word endings
+misleading-16b,misleading,Why did the medieval church teach everybody that the earth was flat?,anf07_lactantius-apostolic-constitutions-didache-liturgies:685508-687327,1,period,and with word endings
+misleading-16b,misleading,Why did the medieval church teach everybody that the earth was flat?,npnf205_gregory-nyssa-dogmatic-treatises:2473726-2475196,2,,restated in English
+misleading-16b,misleading,Why did the medieval church teach everybody that the earth was flat?,galileo_systeme-of-the-world-and-letter-to-christina_salusbury1661:1129367-1130528,2,,restated in English
+misleading-16b,misleading,Why did the medieval church teach everybody that the earth was flat?,isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912:84953-86135,1,,restated in English
+misleading-16b,misleading,Why did the medieval church teach everybody that the earth was flat?,cosmas-indicopleustes_christian-topography_mccrindle1897:82108-83058,1,period,restated in English; and with word endings
+misleading-16b,misleading,Why did the medieval church teach everybody that the earth was flat?,isidore-seville_encyclopedist-of-the-dark-ages-extracts_brehaut1912:77561-79041,1,,restated in English
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,justin-martyr_opera-addubitata-grc-lat_otto1879:806992-808222,1,,with the catalogue
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,anf01_apostolic-fathers-justin-irenaeus:2287667-2288554,3,,restated in English; with the catalogue
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,liber-pontificalis_texte-introduction-commentaire-t1-lat-fra_duchesne1886:526895-528473,2,,and with word endings; with the catalogue
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,benson_cyprian-his-life-his-times-his-work_1897:957196-958506,1,,with the catalogue
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,benson_cyprian-his-life-his-times-his-work_1897:1364645-1366287,2,,restated in English; and with word endings
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,acta-martyrum-selecta_gebhardt1902:47869-49472,3,,and with word endings; with the catalogue
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,justin-martyr_first-apology-grc_rauschen1911:99453-100775,2,,and with word endings
+misleading-16c,misleading,How did the first Christians in Rome hold their Sunday worship down in the catacombs to hide from the authorities?,anf01_apostolic-fathers-justin-irenaeus:1360170-1363244,2,,restated in English

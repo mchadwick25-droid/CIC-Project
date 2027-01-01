@@ -89,7 +89,8 @@ def build():
         next(rows)
         jobs = ((known[k], [r[1:] for r in g]) for k, g in itertools.groupby(rows, key=lambda r: r[0]))
         with Pool() as pool:
-            for k, got in pool.imap(cut, jobs):
+            # a few books at a time, so that a small computer can do it
+            for k, got in (r for some in iter(lambda: list(itertools.islice(jobs, 24)), []) for r in pool.imap(cut, some)):
                 for a, b, head, text in got:
                     n += 1
                     con.execute("INSERT INTO passages VALUES(?,?,?,?,?)", (n, k, a, b, head))

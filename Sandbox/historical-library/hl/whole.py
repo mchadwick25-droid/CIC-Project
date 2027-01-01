@@ -48,6 +48,7 @@ def build(db: Path, workers: int) -> dict:
             if n % 100 == 0:
                 con.commit()
                 print(n, len(files), pid, round(time.time() - t0), "s", flush=True)
+    con.execute("CREATE INDEX place ON passages(fid, start)")
     con.commit()
     out = {"files": len(files), "errors": con.execute("SELECT count(*) FROM files WHERE error IS NOT NULL").fetchone()[0],
            "passages": pid, "clean_chars": chars, "words": con.execute("SELECT sum(words) FROM passages").fetchone()[0],

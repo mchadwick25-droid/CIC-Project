@@ -48,6 +48,7 @@ if a.cmd == "search":
     for n, w in enumerate(a.ways):
         for d in ("sheets", "read"):
             (a.work / d / str(n)).mkdir(parents=True, exist_ok=True)
+    lib.prepare([(q["question"], restated[q["id"]]) for q in qs[a.part::a.parts]])
     for q in qs[a.part::a.parts]:
         every, seen, f = lib.every_way(q["question"], restated[q["id"]], 100), {}, {}
         for n, w in enumerate(a.ways):

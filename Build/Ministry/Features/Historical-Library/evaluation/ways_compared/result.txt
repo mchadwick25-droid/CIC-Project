@@ -1,0 +1,20 @@
+questions with direct evidence         conversation 15        general 43     misleading 15           near 18    all 91
+restated in English                                  7                37                10                14        68
+and with word endings                                8                39                 9                14        70
+with the catalogue                                   8                38                 9                16        71
+
+restated in English: 184 direct passages from 116 books; 5 not in English; 180 never picked out by the catalogue
+   reader's verdict and the judge's best grade: {('partly', 3): 11, ('answered', 3): 57, ('partly', 1): 8, ('partly', 2): 11, ('answered', 2): 2, ('not answered', 0): 2}
+   what the reader kept: {'ok': 318, 'editor': 10, 'related only': 27, 'voice': 4, 'place': 2, 'period': 10}
+
+and with word endings: 187 direct passages from 149 books; 120 not in English; 187 never picked out by the catalogue
+   reader's verdict and the judge's best grade: {('answered', 3): 66, ('answered', 2): 4, ('partly', 3): 4, ('partly', 2): 6, ('partly', 1): 9, ('not answered', 0): 2}
+   what the reader kept: {'ok': 331, 'related only': 25, 'voice': 9, 'editor': 4, 'period': 9, 'place': 3}
+
+with the catalogue: 205 direct passages from 163 books; 105 not in English; 185 never picked out by the catalogue
+   reader's verdict and the judge's best grade: {('partly', 3): 9, ('answered', 3): 62, ('answered', 2): 4, ('partly', 2): 10, ('partly', 1): 4, ('not answered', 0): 2}
+   what the reader kept: {'ok': 333, 'related only': 31, 'editor': 8, 'voice': 7, 'period': 7, 'place': 3}
+
+and with word endings against restated in English: +0.02, 95% range -0.07 to +0.11; better on 10, worse on 8
+
+with the catalogue against restated in English: +0.03, 95% range -0.05 to +0.12; better on 10, worse on 7

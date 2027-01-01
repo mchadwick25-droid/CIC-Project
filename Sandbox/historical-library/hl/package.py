@@ -1,6 +1,6 @@
 """Write the whole Library as plain files that any computer can check, read and search without our software.
 
-python -m hl.package --db FULL.db --inventory files.csv --entries entries.jsonl [--witnesses witnesses.jsonl] --out DIR
+python -m hl.package --db FULL.db --inventory files.csv --entries entries.jsonl [--witnesses witnesses.jsonl] [--also NAME=FOLDER ...] --out DIR
 The layout follows BagIt (RFC 8493). Originals are copied byte for byte and never changed.
 """
 import argparse
@@ -24,7 +24,7 @@ def digest(p: Path) -> str:
         return hashlib.file_digest(f, "sha256").hexdigest()
 
 
-def write(db: Path, inventory: Path, entries: Path, witnesses: Path | None, out: Path) -> dict:
+def write(db: Path, inventory: Path, entries: Path, witnesses: Path | None, out: Path, also: dict[str, Path] = {}) -> dict:
     if out.exists() and any(out.iterdir()):
         raise SystemExit(f"{out} is not empty")
     data = out / "data"
@@ -51,6 +51,8 @@ def write(db: Path, inventory: Path, entries: Path, witnesses: Path | None, out:
     shutil.copyfile(entries, data / "catalogue.jsonl")
     if witnesses:
         shutil.copyfile(witnesses, data / "witnesses.jsonl")
+    for name, folder in also.items():
+        shutil.copytree(folder, data / name, ignore=shutil.ignore_patterns("__pycache__", ".pytest_cache", "entries.jsonl", "witnesses.jsonl"))
     shutil.copyfile(HOME / "portable" / "LIBRARY.md", data / "LIBRARY.md")
     shutil.copyfile(HOME / "portable" / "library.py", data / "library.py")
     (out / "bagit.txt").write_text("BagIt-Version: 1.0\nTag-File-Character-Encoding: UTF-8\n")
@@ -66,5 +68,6 @@ if __name__ == "__main__":
     for name in ("db", "inventory", "entries", "out"):
         ap.add_argument(f"--{name}", type=Path, required=True)
     ap.add_argument("--witnesses", type=Path)
+    ap.add_argument("--also", nargs="*", default=[], metavar="NAME=FOLDER", help="folders to carry along, such as the documents and the code")
     a = ap.parse_args()
-    print(json.dumps(write(a.db, a.inventory, a.entries, a.witnesses, a.out)))
+    print(json.dumps(write(a.db, a.inventory, a.entries, a.witnesses, a.out, {n: Path(p) for n, p in (x.split("=", 1) for x in a.also)})))

@@ -2,7 +2,7 @@
 
 python catalogue/witnesses.py lists   --entries entries.jsonl --home DIR          lists/<n>.txt for choosing
 python catalogue/witnesses.py sheets  --entries entries.jsonl --home DIR --db DB  chosen/<n>.json -> sheets/<k>.txt
-python catalogue/witnesses.py collect --entries entries.jsonl --home DIR --out witnesses.jsonl
+python catalogue/witnesses.py collect --entries entries.jsonl --home DIR --db DB --out witnesses.jsonl
                                                                                   out/<k>.json and checked/<k>.json -> witnesses.jsonl
 A chooser follows choose.md, a translator witness.md, and a checker check.md.
 """
@@ -74,6 +74,7 @@ elif a.cmd == "sheets":
         (a.home / "sheets" / f"{k}.json").write_text(json.dumps(spans))
     print(len(picked), "sheets")
 else:
+    formats = dict(sqlite3.connect(a.db).execute("SELECT name,format FROM files"))
     keys, rows, dropped = json.loads((a.home / "keys.json").read_text()), [], []
     for f in sorted((a.home / "out").glob("*.json"), key=lambda p: int(p.stem)):
         d = json.loads(f.read_text())
@@ -87,7 +88,7 @@ else:
         first, last = spans[str(d["from"])], spans[str(d["to"])]
         raw = (TEXTS / e["file"]).read_text(encoding="utf-8", errors="replace", newline="")
         d |= check.get("corrected") or {}
-        rows.append({"book": e["id"], "address": f"{e['id']}:{first[0]}-{last[1]}", "original": clean(raw[first[0]:last[1]], e["file"].endswith(".xml")),
+        rows.append({"book": e["id"], "address": f"{e['id']}:{first[0]}-{last[1]}", "original": clean(raw[first[0]:last[1]], formats[e["file"]] != "plain"),
                      "check": check["verdict"], "english": d["english"], "themes": d["themes"],
                      **{x: plain(d[x]) for x in ("headline", "who", "when", "where", "setting", "limits")}})
     a.out.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))

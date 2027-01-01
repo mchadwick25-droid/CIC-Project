@@ -187,7 +187,7 @@ else:
             x |= {"address": f"{Path(name).stem}:{s}-{e}", "text": clean(raw[s:e], fmt != "plain")}
         inv = inventory[name]
         good.append({"id": Path(name).stem, "file": name, "sha256": inv["sha256"], "words": int(inv["words"] or 0), "languages": inv["languages"],
-                     "source_url": online(inv), "rights": inv["rights_stated"], "used_in_records": int(inv["records_citing"] or 0), **d})
+                     "source_url": online(inv), "rights": " ".join(header(raw, name).get("rights", "").split()) or inv["rights_stated"], "used_in_records": int(inv["records_citing"] or 0), **d})
     if a.out:
         a.out.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in good))
     (a.home / "wrong.json").write_text(json.dumps(wrong))

@@ -80,6 +80,7 @@ if a.cmd == "find":
     from hl.reach import Library  # noqa: E402
     lib = Library(a.db, a.cards, a.meaning)
     restated = {k: v for f in (a.work / "restated").glob("*.json") for k, v in json.loads(f.read_text()).items()}
+    lib.prepare([(asked[k]["question"], restated[k]) for k in good[a.part::a.parts]], a.depth)
     ranks = {}
     for k in good[a.part::a.parts]:
         pid = picked["passages"][int(k)]["pid"]
