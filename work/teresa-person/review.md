@@ -35,3 +35,24 @@ Verified in Spanish or English: substantially every quotation in the research. N
 - **Proportion:** the grandfather gets one short placement.
 - **The famous saying:** the 1912 book was opened and the page confirmed.
 - **Not fully verified:** Egido 2015 and the 1597 statute rest on the reviewer's reading, and the Brief says so.
+
+## 2. Plan review (Stage 2)
+
+**Reviewer:** a second fresh agent, as documentary editor. **Given:** the standard, the common assignment, `CLAUDE.md`, the benchmarks, `research.md`, and only then `plan.md`. **Withheld:** the research review and the writer's reasoning.
+
+### The report (condensed by the writer)
+
+- Own view, formed first: a woman who dreaded prayer discovers it as friendship, is told the friend may be the devil, and builds houses where others can live in that friendship. Opening, the clock; turn, 1562; ending, "It is time to set out."
+- The central choice is right, and no stronger alternative was found. The problem is load: eight movements and about fifteen episodes would read as a catalogue from the fifth onward.
+- Correct: not "twenty years on the road" but about fifteen; no "kneeling in the chapel"; the book was denounced in the 1570s, not before 1562; "pots", not "pots and pans".
+- Restore: "all must be friends", with the contrast of rank at the old convent; the city's outcry; seventeen convents; a sentence for *The Interior Castle*.
+- Cut: the Burgos flood; the drivers; the portrait; the book and the Inquisition as a movement (keep one sentence); the "not poor any more" scene; names of advisers, envoy and merchant.
+- A listener could get lost at Toledo (give one order of events; about 110 words); in the opposition (move the struck-out lines to the new house); in the link between "keeping company" and "treats"; and over John (say who he is first, and that he got out).
+- Protect: listening to the clock; the definition of prayer early and whole; the angel in her words without verdict; learned men on both sides; her laughter at the letters; the envoy's words kept short. Do not use one witness's deathbed words with the other's.
+- The narrative should not mention the unsupported "friends" saying.
+
+### What was done
+
+- **Historical corrections and structure:** all adopted. `plan.md` was rewritten to the recommended shape.
+- **Accessibility:** the verb link is not pointed out in the narrative; it is in the Brief.
+- **Not done:** the sentence on the Inquisition keeping her *Life* did not fit the limit. It is named for Mark in `plan.md`.
