@@ -108,14 +108,14 @@ Nearly all we know of ordinary Christians here comes from John, who was correcti
 | Valens | VAY-lenz | Wikipedia |
 | Chrysostom | KRISS-uh-stum (also krih-SOSS-tum) | Wikipedia |
 | Constantinople | kon-stan-tih-NOH-pul | Wikipedia |
-| Meletius | muh-LEE-shus | Usual English form; no source opened |
+| Meletius | muh-LET-ee-us | As recorded; it keeps the Greek stress |
 | Flavian | FLAY-vee-un | Usual English form; no source opened |
 | Diodore | DYE-uh-dor | Usual English form; no source opened |
 | Paulinus | paw-LYE-nus | Usual English form; no source opened |
 | Theodoret | thee-OD-uh-ret | Usual English form; no source opened |
 | Theodosius | thee-uh-DOH-shus | Usual English form; no source opened |
 
-The recording is heard for each of these.
+Recorded in Daniel's voice on 1 January 2027. He says Theodoret as thee-uh-DOH-ret, the same both times.
 
 ## Not opened, or open to question
 
