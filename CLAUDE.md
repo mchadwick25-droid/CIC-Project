@@ -12,7 +12,7 @@ Never invent, and that includes causes, motives and feelings. If you don't know,
 
 Then read it aloud. Anywhere you'd have to stop and explain, tell it more plainly.
 
-For a tradition, do the same. Find one story its people lived that lets us see who they were. It does not have to cover them: the Church Family Tree holds the rest.
+For a tradition, the group is the main character. Follow it from its beginning to what became of it. It does not have to cover everything: the Church Family Tree holds the rest.
 
 Most stories take four to seven minutes to tell. Count 142 words a minute.
 
