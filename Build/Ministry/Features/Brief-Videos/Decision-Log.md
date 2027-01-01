@@ -109,10 +109,10 @@ All six seats (scholar, pastor, teacher, reassessing, seeker, AI skeptic) were r
 
 ## 2027-01-01: Sources pages lead to the Tree
 
-Mark: "The ultimate is to have people accessing through church family tree", then "Prepare the button". Each film's sources page gets a picture link at the top to the Tree page that plays the film. The link is made from the film's line in `cft-website/video/manifest.json`, so it appears by itself when a Tree page carries the film. Ten pages have it now. The other five get it when the four new Tree pages and Justin's trial are merged and the pages are generated again. Prepared, not live: it waits for his word.
+Mark: "The ultimate is to have people accessing through church family tree", then "Prepare the button". Each film's sources page gets a picture link at the top to the Tree page that plays the film. The link is made from the film's line in `cft-website/video/manifest.json`, so it appears by itself when a Tree page carries the film. All fifteen pages have it, with the four new Tree pages and Justin's trial.
 
 ## 2027-01-01: one story, simpler instructions, louder sound
 
 - Mark: "our writing is just putting together pieces". The writing branch `faithways-narrative` now has one short instruction, to tell one true story. The long ones are in its `archive/2027-01-01/`. A tradition is the story of the group itself. One person's story is a profile.
 - Antioch, *Outside in the Snow*, was rewritten this way with Mark over several rounds. He said "Record Antioch", and of the recording, "Yes to both": it holds him, and the volume is right. Daniel, 9:13, 3,190 credits.
-- "Make the volume higher, more like the shorts": recordings and films go to about −16 LUFS. The 434 recordings on the Tree can be raised the same way without recording again. They change only on Mark's word.
+- "Make the volume higher, more like the shorts": recordings and films go to about −16 LUFS. The 433 recordings on the Tree are raised the same way, without recording again: 373 to about −16 LUFS, and 60 older people profiles to about −18, because they distort any higher. Mark: "yes, put them all live together", with the four new Tree pages, Justin's trial and the link from each sources page. The stories told inside the tradition pages (`cft-website/audio/docstories/`) stay as they were.

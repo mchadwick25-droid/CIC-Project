@@ -108,7 +108,7 @@
     "poster": "justin-martyr.jpg",
     "seconds": 568,
     "text_sha256": "b41df2becefb92c23943dfb1940a8737c74a4c55e375a7747fa0bf00906ca6db",
-    "audio_bytes": 4496448,
+    "audio_bytes": 8992853,
     "sources": "the-philosophers-cloak"
   },
   "anatolian-church-third-century": {
@@ -116,7 +116,7 @@
     "poster": "anatolian-church-third-century.jpg",
     "seconds": 634,
     "text_sha256": "fa7f2c5029b738f9e01c3b2a922ff88953287a9fc280b38d10aed66d27d41f55",
-    "audio_bytes": 12495457,
+    "audio_bytes": 9996373,
     "sources": "the-church-and-my-family"
   }
 }
