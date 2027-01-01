@@ -2,7 +2,7 @@
 
   python evaluation/evaluate.py resolve   --work DIR      quotes in the questions -> passages
   python evaluation/evaluate.py run       --work DIR      every route on every question
-  python evaluation/evaluate.py pool      --work DIR      unlabelled judging sheets
+  python evaluation/evaluate.py pool      --work DIR [--split dev|heldout] [--only H1 Q2]      unlabelled judging sheets
   python evaluation/evaluate.py score     --work DIR [--split dev|heldout]
 """
 from __future__ import annotations
@@ -158,9 +158,9 @@ def run(work: Path) -> None:
     print({k: f"{round(v / len(qs) * 1000)} ms" for k, v in cost.items()})
 
 
-def pool(work: Path) -> None:
-    """Top results of every route, plus the authors' own evidence and decoys, shuffled and unmarked."""
-    runs = json.loads((work / "runs.json").read_text())
+def pool(work: Path, split: str | None = None, only: list[str] | None = None) -> None:
+    """Top results of every route (or of the routes named in `only`), plus the authors' own evidence and decoys, shuffled and unmarked."""
+    runs = {k: v for k, v in json.loads((work / "runs.json").read_text()).items() if not only or k.split()[0] in only}
     gold = json.loads((work / "gold.json").read_text())
     done = json.loads((work / "judged.json").read_text()) if (work / "judged.json").exists() else {}
     lib = Library(work / "lib.db")
@@ -169,7 +169,7 @@ def pool(work: Path) -> None:
     (out / "out").mkdir(exist_ok=True)
     tag = str(len(list((out / "in").glob("*"))) and int(time.time()))
     total, manifest = 0, []
-    for q in questions():
+    for q in [q for q in questions() if not split or q["split"] == split]:
         want = {p for r in runs.values() for p in r.get(q["id"], [])[:POOL]}
         want |= {p for kind in gold.get(q["id"], {}).values() for e in kind for p in e["pids"]}
         want -= {int(p) for p in done.get(q["id"], {})}
@@ -279,6 +279,7 @@ if __name__ == "__main__":
     ap.add_argument("cmd", choices=["resolve", "run", "pool", "score", "compare"])
     ap.add_argument("--work", type=Path, required=True)
     ap.add_argument("--split")
+    ap.add_argument("--only", nargs="*", help="pool: short names of the routes to judge, such as H1 Q2; default all")
     ap.add_argument("--routes", nargs=2, help="compare: the start of two route names, the baseline first")
     a = ap.parse_args()
     if a.cmd == "score":
@@ -286,4 +287,4 @@ if __name__ == "__main__":
     elif a.cmd == "compare":
         compare(a.work, a.split, *a.routes)
     else:
-        {"resolve": resolve, "run": run, "pool": pool}[a.cmd](a.work)
+        {"resolve": resolve, "run": run, "pool": lambda w: pool(w, a.split, a.only)}[a.cmd](a.work)
