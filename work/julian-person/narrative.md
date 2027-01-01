@@ -14,7 +14,7 @@ Her mother, thinking that she was dead, reached out to close her eyes. But the d
 
 Then an old question came back to her. Why had God, who foresees everything, not prevented sin? Then all would have been well. In that word, sin, she saw "all that is not good": the shame and death of Christ, and the pain of every creature.
 
-Jesus answered her. Sin was *behovely*, he said: needful, in some way. "But all shall be well, and all shall be well, and all manner of thing shall be well."
+Jesus answered her. Sin was *behovely*, he said: needful. "But all shall be well, and all shall be well, and all manner of thing shall be well."
 
 "Ah, good Lord," she said, "how might all be well, when such great harm has come to your creatures through sin?"
 
@@ -30,11 +30,11 @@ She lived, and wrote it down for her "even-Christians," her fellow Christians. G
 
 By her early fifties she was an anchoress, enclosed for life in a cell beside St Julian's church in Norwich, to pray. Whether she had been a wife, a mother or a nun is not known. In about 1413 another Norfolk woman, Margery Kempe, came to ask whether her own visions might be deceiving her. By Margery's account, Julian told her that the Holy Spirit never moves anyone to act against love. "Put all your trust in God," she said, "and do not fear the talk of the world."
 
-Since the showings, another thing had troubled Julian. The church taught that sinners deserve blame, and God's anger, and she believed it. Yet in the showings she had seen no blame for those who would be saved, and no anger in God. "Good Lord," she asked, "how can this be?"
+Another thing had troubled Julian. The church taught that sinners deserve blame, and God's anger, and she believed it. Yet in the showings she had seen no blame for those who would be saved, and no anger in God. "Good Lord," she asked, "how can this be?"
 
 There had been one showing that she did not understand. A lord sits in peace, and his servant stands by. The lord sends him on an errand. He runs, for love, falls into a hollow, and is badly hurt. He cannot get up. Worst of all, he cannot turn his face to see his lord, who is close by, and looks at him with pity, not blame.
 
-Nearly twenty years later she was told to look at it again. The servant, she came to see, was Adam, and so he was everyone. And he was Christ. "When Adam fell, God's Son fell," into Mary's womb, to take the hurt and the blame upon himself. Her trouble was eased, she says, in part.
+Nearly twenty years after the showings she was told to look at it again. The servant, she came to see, was Adam, and so he was everyone. And he was Christ. "When Adam fell, God's Son fell," into Mary's womb, to take the hurt and the blame upon himself. Her trouble was eased, she says, in part.
 
 She wrote her book again, and made it many times longer. The servant is in it, and something else that is new. Whoever has fallen, she wrote, should do as a hurt child does, and run to its mother. That mother is Jesus. Others had called him so before her. "As truly as God is our Father," she wrote, "so truly God is our Mother." Our own mothers bear us to pain and dying. Jesus bears us to joy.
 

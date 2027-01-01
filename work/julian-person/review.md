@@ -169,3 +169,23 @@ I change no files. Once points 1 and 2 are repaired, I would consider the piece 
 - **Cut to pay for it:** the sentence on sin and the pain of hell (now in the Brief, with her warning); the remark on her name.
 - **Declined:** the person she loved, for length. It is in the Brief.
 - **Brief (B7):** all added. Anselm's Latin is in the Library file at line 70805, where poor scanning defeats a search. Foxe has the abjuration before the bishop of Norwich in his account of "William Sautre".
+
+### Reviewer B: verification of the revised wording
+
+The same reviewer, given the revised files and the differences.
+
+**Nearly confirmed: two small wording changes in the narrative, one optional, and one Brief row to fix.** Both serious findings are settled. The rewriting now follows the servant and says what was new, and the plague paragraph no longer steers the quotation.
+
+**Margery's move works.** It sits naturally with the cell and no longer dates the rewriting. The Brief rightly says the order is unknown. But the return to Julian's earlier years needs the help in points 1 and 2.
+
+1. "Since the showings, another thing had troubled Julian." LT 45 and 50–51 place this trouble within the showings: the lord and servant were shown in answer to it. Replace with: "Another thing had troubled Julian."
+2. "Nearly twenty years later she was told…" Coming after 1413, "later" can be misheard. Replace with: "Nearly twenty years after the showings she was told to look at it again."
+3. Optional. "needful, in some way". The hedge is the narrator's, not Julian's. Replace with: "needful."
+
+**Brief: "No earlier book in English…"** The sentence is acceptable as worded, but the row rests on a search summary, and the Jesus College page would not open for me. I did open EBSCO Research Starters, "Julian of Norwich", which says "the first recognized female author in English". Cite that instead, and mark it "Widely held; firm as worded".
+
+**Other changed wording confirmed.** Evil deeds and harm (LT 32); "all lesser harm" (LT 29). The raving scene (ST 21); "You shall not be overcome" (ST 22, LT 68), fairly shortened. "Lose the sight of him" is a fair rendering of "letted" (ST 10). Margery's account (I.18), now attributed to her. The servant and the motherhood of Christ are new in the Long Text: neither is in Harford's Short Text. "After some fifteen years" (LT 86: "and more"). "Rejoice in me, your Saviour" (Baker), and the Brief's note on Margaret's own wording. The Brief's new notes on sin and on what changed between the books. Anselm's "nonne et tu mater", which my first search missed, is in the Library file, garbled by scanning.
+
+Once points 1 and 2 are made, it is ready for Mark. These exact wordings need no further check from me.
+
+**What was done:** all three wordings and the Brief row changed exactly as given. No new first-time reader was asked: one paragraph moved, and the story's order is otherwise the same.

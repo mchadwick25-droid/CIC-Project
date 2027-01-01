@@ -13,9 +13,9 @@
 1. The sickroom. The priest, the child, the cross. God "homely" with her. The little thing in her palm. Her mother's hand.
 2. Why was sin not prevented? "All shall be well." "Ah, good Lord, how?" The plague, which she does not mention.
 3. The pain returns. She says that she raved. A man laughs, and stops laughing. "You shall not be overcome."
-4. She writes, "because I am a woman". The cell, and what is not known.
+4. She writes, "because I am a woman". The cell, and what is not known. Margery Kempe asks her advice.
 5. The second half of her question: if all shall be well, what of the blame that sinners deserve? The servant who falls. Christ as mother. What she could not reconcile.
-6. Margery Kempe asks her advice. The second book: "Love was his meaning."
+6. The second book: "Love was his meaning."
 7. The nun dying at Cambrai.
 
 **The turn.** The fallen servant cannot turn his face to the lord who is close beside him.
