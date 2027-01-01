@@ -2,24 +2,27 @@
 
 **Type.** Historical story. **Target** about 1,000 words, seven minutes; limit 1,050.
 
-**The question.** What can a king do when he has ordered a whole country to change its faith, and one woman will not?
+*Settled after the plan review (see `review.md`).*
+
+**The question.** What can they do with a woman who will not accept the king's faith?
 
 **Ways in.**
-1. *The night she left* (recommended). A noblewoman whose feet bled if she stepped on a breadcrumb gets on a mule in the dark. It opens with a person, and the town that paid for it shows at once what refusing costs.
-2. *The smile before the king.* The strongest single scene, but a listener needs the king's order first. Better as the middle.
-3. *The two women meeting at a gate.* Lovely, but it would make the piece about a friendship, with the kingdom as background.
+1. *The night she left* (chosen). A noblewoman whose foot bled if she trod on a breadcrumb rides away in the dark. She is leaving a marriage to become a nun, before any order from the king, and the story must say so.
+2. *The smile before the king's court.* The strongest single scene, but a listener needs the king's change of faith first.
+3. *The two women meeting at a gate.* It would leave the kingdom as background.
 
-**The central experience, in one sentence.** A woman of the court refuses her king's new faith, and is hunted, tried and exiled for it, until the king gives way; and the friend she met at the beginning is with her to the end.
+**The central experience, in one sentence.** A woman will not accept the king's faith, and her own husband is the king's man; he destroys a town to get her back, lets her go, saves her life, and speaks for the king; and the friend he sends to die in exile finds her.
 
 **Movement.**
-1. The night; the town destroyed; she goes back. The dead bishop's clothes in her husband's house; he lets her go.
-2. Ehete Kristos at the gate.
-3. The king's order, and what people would notice: Saturday. She says he should not be prayed for. Court: the smile. Her husband saves her with an excuse.
-4. Rome's patriarch comes. The oath, which her own husband speaks for. On pain of death. Saturdays with the patriarch, who will not eat.
-5. Exile. Ehete Kristos goes to the queen. The husband agrees, hoping the fever will kill the friend. "Why do you weep now, when you have found me?" People gather: the first *mahbar*.
-6. **Turn:** June 1632, the king among eight thousand dead; the proclamation.
-7. What she was like as a leader: the severity. What became of the Catholics.
-8. **Ending:** her last request is for Ehete Kristos. The community by the lake.
+1. The night flight; the town; "It is better that I should perish."
+2. The king and Rome, the dead bishop's robes; this time her husband lets her go.
+3. The walk, and Ehete Kristos at the gate.
+4. Saturday; the quarrel about Christ in three short sentences; provinces rising; the court and the smile.
+5. 1626: her husband speaks for the king. Saturdays with the patriarch.
+6. **Turn:** exile, meant to cut her off. "Why do you weep now, when you have found me?" The first community gathers.
+7. Resolution: 1632, and what became of the Jesuits.
+8. Her severity, told as the Life tells it.
+9. **Ending:** dying, she entrusts Ehete Kristos to them all.
 
 **Must be in it.** What an ordinary Ethiopian would have noticed; the Jesuits' own reason; the disagreement about Christ in one plain sentence or two; that the Life is her community's book; her severity; the killing of Catholics afterwards.
 
@@ -34,7 +37,7 @@
 **Uncertain.** A Jesuit says her husband left her, not she him (Brief). The Life gives no years. Dialogue is the community's memory. English is ours, from the Ge'ez.
 
 **For Mark to decide**
-- Title.
+- Title. Working title: *The Heart of a Stone*, from the Catholic teachers' words about her.
 - The translations from Ge'ez are my own working versions. Before recording, someone should compare them with Belcher and Kleiner's book (in copyright, and not open online), or ask a reader of Ge'ez.
 - How plainly to tell the severity. I propose one incident, told as the Life tells it, without comment.
 - The friendship: the story says what the Life says of it. Belcher reads more in it, and Ethiopian Orthodox critics object strongly. Only the Brief mentions this.
