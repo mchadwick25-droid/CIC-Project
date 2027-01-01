@@ -28,7 +28,7 @@ blockquote{margin:14px 0;font-weight:400;font-size:20px;line-height:1.5;max-widt
 <form id="f"><label for="q">Your question</label><textarea id="q" rows="3" maxlength="1500" required></textarea>
 <label for="b">What was said before, or your situation <small>(optional)</small></label><textarea id="b" rows="2" maxlength="1500"></textarea>
 <button id="send" disabled>Ask</button><p class="msg" id="m" role="status">Connecting…</p></form></header>
-<main><h2 style="margin-top:0">Questions</h2><p id="count"></p><div id="list"></div>
+<main><h2 style="margin-top:0">Questions</h2><p id="count"></p><div class="mark" id="show" role="group" aria-label="Show"></div><div id="list"></div>
 <h2>Before you ask</h2><p>Everyone you share this page with can read every question, mark and note on it. Leave out names and private details.</p>
 <p>Claude chooses the passages and writes the short notes beside them. No historian has checked those notes. The passages themselves are cut straight from the Library’s files.</p></main>
 <script src="answers.js"></script>
@@ -49,12 +49,15 @@ function marks(id){const w=el('div'),g=el('div','mark');g.setAttribute('role','g
  note.oninput=()=>note.dataset.dirty=1;note.onchange=()=>{save({note:note.value.trim()});delete note.dataset.dirty;M[key]={...M[key],note:note.value.trim()}};
  w.append(el('p','','Did these passages answer your question?'),g,lab,note,out);w.paint=paint;return w}
 function draw(){const real=Q.filter(q=>!q.example),done=real.filter(q=>A[q.id]),m=real.filter(q=>Object.values(M).some(x=>x.question===q.id&&x.helped));
- $('count').textContent=ready<2?'Loading…':`${real.length} of about 50 asked, ${done.length} answered, ${m.length} marked.`;
- for(const q of[...Q].sort((a,b)=>(!!a.example-!!b.example)||(b.at||'').localeCompare(a.at||''))){let r=rows[q.id];
-  if(!r){r=rows[q.id]=el('details','q');r.s=el('span','st');const s=el('summary');s.append(el('span','qt',q.question),r.s);r.in=el('div','in');r.append(s,r.in);if(q.before)r.in.append(el('p','said','Said before: '+q.before));r.wait=el('p','','Claude has not looked for this yet.');r.in.append(r.wait)}
+ $('count').textContent=ready<2?'Loading…':`${real.length} asked, ${done.length} searched, ${m.length} marked.`;
+ for(const q of[...Q].sort((a,b)=>(!!a.example-!!b.example)||(b.at||'').localeCompare(a.at||'')||a.id.localeCompare(b.id))){let r=rows[q.id];
+  if(!r){r=rows[q.id]=el('details','q');r.s=el('span','st');const s=el('summary');s.append(el('span','qt',q.question),r.s);r.in=el('div','in');r.append(s,r.in);if(q.from)r.in.append(el('p','said','From: '+q.from));if(q.setting)r.in.append(el('p','said',q.setting));if(q.before)r.in.append(el('p','said','Said before: '+q.before));r.wait=el('p','','Claude has not looked for this yet.');r.in.append(r.wait)}
   const a=A[q.id];r.s.textContent=(q.example?'Example. ':'')+(a?V[a.verdict]||'':'Waiting');
   if(a&&!r.a){r.a=1;r.wait.remove();r.in.append(el('p','',a.say));for(const p of a.passages||[])r.in.append(passage(p));if(!q.example){r.m=marks(q.id);r.in.append(r.m)}}
   if(r.m)r.m.paint();if(r.parentNode!==$('list')||r.q!==Q.length){r.q=Q.length;$('list').append(r)}}}
+const F=[['All',()=>1],['Not marked yet',q=>!q.example&&A[q.id]&&!Object.values(M).some(x=>x.question===q.id&&x.by===uid&&x.helped)],['No answer or partly',q=>A[q.id]&&A[q.id].verdict!=='answered']];
+const show=f=>{for(const b of $('show').children)b.setAttribute('aria-pressed',b.textContent===f[0]);for(const q of Q)if(rows[q.id])rows[q.id].hidden=!f[1](q)};
+for(const f of F){const b=el('button','',f[0]);b.type='button';b.setAttribute('aria-pressed',f===F[0]);b.onclick=()=>show(f);$('show').append(b)}
 $('f').onsubmit=async e=>{e.preventDefault();const t=$('q').value.trim();if(!t||!db)return;$('send').disabled=true;$('m').textContent='Saving…';
  try{await db.doc('questions/q'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)).set({question:t,before:$('b').value.trim(),by:uid,at:new Date().toISOString()});$('f').reset();$('m').textContent='Your question is saved.'}catch(x){$('m').textContent='That did not save. Your words are still here. Please try again.'}$('send').disabled=false};
 (async()=>{const fail=t=>{$('m').textContent=t;$('count').textContent=''};const T=setTimeout(()=>{if(ready<2)fail('The questions are slow to load. Check that you are signed in, then reopen the page.')},15000);

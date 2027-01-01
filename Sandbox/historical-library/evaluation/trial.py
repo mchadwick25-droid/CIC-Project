@@ -4,7 +4,8 @@ python evaluation/trial.py restate --home DIR               questions.json -> re
 python evaluation/trial.py search  --home DIR --db FULL.db  restated.json  -> in/<id>.txt for the reader
 python evaluation/trial.py answers --home DIR --db FULL.db --inventory files.csv  out/<id>.json  -> answers.js, added to what is there
 
-questions.json: [{"id", "question", "before"}]. A reader's reply:
+questions.json: [{"id", "question", "before", "setting", "from"}]; only the first two are needed. A question with "from" is listed
+on the page under that name; one without it came from the page itself. A reader's reply:
 {"verdict": "answered|partly|not answered", "say": "...", "keep": [{"n": 7, "who": "...", "why": "...", "english": "..."}]}
 """
 import argparse
@@ -27,6 +28,9 @@ ap.add_argument("--home", type=Path, required=True)
 ap.add_argument("--db", type=Path)
 ap.add_argument("--inventory", type=Path)
 ap.add_argument("--depth", type=int, default=25)
+ap.add_argument("--per-file", type=int, default=25, help="search: most passages from one file, to spread the candidates")
+ap.add_argument("--part", type=int, default=0, help="search: share the work, this part")
+ap.add_argument("--parts", type=int, default=1, help="search: out of this many")
 ap.add_argument("--most", type=int, default=6)
 a = ap.parse_args()
 for d in ("in", "out"):
@@ -51,26 +55,33 @@ def passage(con, address: str, titles: dict[str, str]) -> dict:
 
 
 if a.cmd == "restate":
-    save("restate_in.json", [{"id": q["id"], "earlier_turns": [q["before"]] if q.get("before") else [], "question": q["question"]} for q in qs])
+    save("restate_in.json", [{"id": q["id"], "earlier_turns": [q[k] for k in ("setting", "before") if q.get(k)], "question": q["question"]} for q in qs])
 elif a.cmd == "search":
     restated, found = load("restated.json"), {}
-    for q in qs:
+    f = a.home / f"found{a.part}.json"
+    for q in qs[a.part::a.parts]:
         i, lists, seen = restated[q["id"]], [], {}
         for t in [q["question"], i["standalone"], i["passage"], *i["phrasings"]]:
             hits = list(search(a.db, t, 40))
             seen.update({h["ref"]: h for h in hits})
             lists.append([h["ref"] for h in hits])
-        shown = rrf(lists)[:a.depth]
+        shown, per = [], {}
+        for r in rrf(lists):
+            stem = r.rsplit(":", 1)[0]
+            per[stem] = per.get(stem, 0) + 1
+            if per[stem] <= a.per_file and len(shown) < a.depth:
+                shown.append(r)
         random.Random(q["id"]).shuffle(shown)
         found[q["id"]] = shown
-        lines = [f"EARLIER: {q['before']}"] if q.get("before") else []
+        lines = [f"{label}: {q[k]}" for k, label in (("setting", "SETTING"), ("before", "EARLIER")) if q.get(k)]
         lines += [f"QUESTION: {q['question']}", ""]
         for n, r in enumerate(shown, 1):
             lines += [f"[{n}] {seen[r]['title']} | {r.rsplit(':', 1)[0]} | {seen[r]['section'][-120:]}", seen[r]["text"][:1800], ""]
         (a.home / "in" / f"{q['id']}.txt").write_text("\n".join(lines))
-    save("found.json", found)
+    save(f.name, found)
 else:
-    found, con, out = load("found.json"), sqlite3.connect(a.db), {}
+    found = {k: v for f in a.home.glob("found*.json") for k, v in json.loads(f.read_text()).items()}
+    con, out = sqlite3.connect(a.db), {}
     titles = {Path(r["path"]).name: r["title"].split("; The ")[0] for r in csv.DictReader(a.inventory.open())}
     for q in qs:
         r = load(f"out/{q['id']}.json")
@@ -80,6 +91,6 @@ else:
     old = json.loads(f.read_text()[len("window.TRIAL="):]) if f.exists() else {"answers": {}, "examples": []}
     old["answers"].update(out)
     have = {q["id"] for q in old["examples"]}
-    old["examples"] += [q for q in qs if q.get("example") and q["id"] not in have]
+    old["examples"] += [q for q in qs if (q.get("example") or q.get("from")) and q["id"] not in have]
     f.write_text("window.TRIAL=" + json.dumps(old, ensure_ascii=False))
 print(a.cmd, len(qs))
