@@ -7,8 +7,8 @@
   ],
   "scope": "vendored coverage only - see this script's own docstring for why the acquirable/purchasable/no-edition-exists breakdown is not included here",
   "counts": {
-    "total_entries": 631,
-    "entries_with_coverage": 309,
+    "total_entries": 630,
+    "entries_with_coverage": 308,
     "entries_zero_coverage": 322
   },
   "entries": {
@@ -78,6 +78,14 @@
           "role": "tradition",
           "confidence": "assigned",
           "source_file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
+          "rights": "Public Domain"
+        },
+        {
+          "work": "Ambrose: a memorial (hypomnemata) addressed to the Greeks",
+          "author": "ambrose-hypomnemata",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
           "rights": "Public Domain"
         },
         {
@@ -330,6 +338,14 @@
         },
         {
           "work": "Chronici canones, the entries for Papias, Polycarp and Ignatius, and for the martyrdom of Polycarp and Pionius, Latin",
+          "author": "jerome",
+          "role": "context",
+          "confidence": "provisional",
+          "source_file": "jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
+          "rights": "Public Domain (pd-us-by-date: published 1923); the archive.org record carries the Creative Commons Public Domain Mark 1.0 as its licence URL"
+        },
+        {
+          "work": "Chronici canones, the entries for the Greek apologists: Quadratus and Aristides (Hadrian), Justin (Antoninus), Melito and Apollinaris (Marcus), Latin",
           "author": "jerome",
           "role": "context",
           "confidence": "provisional",
@@ -823,332 +839,6 @@
           "confidence": "provisional",
           "source_file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
           "rights": "Public Domain"
-        }
-      ]
-    },
-    "greek-apologists-second-century": {
-      "name": "The Second-Century Greek Apologists",
-      "status": "Possible Future World (on record)",
-      "works": [
-        {
-          "work": "Ambrose: a memorial (hypomnemata) addressed to the Greeks",
-          "author": "ambrose-hypomnemata",
-          "role": "context",
-          "confidence": "provisional",
-          "source_file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "The Apology of Aristides the Philosopher",
-          "author": "aristides",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf09_gospel-of-peter-diatessaron-origen-commentaries.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "The Apology of Aristides the Philosopher",
-          "author": "aristides",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "aristides_apology-syriac-grc-eng_harris-robinson1893.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "The Apology of Aristides the Philosopher",
-          "author": "aristides",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "goodspeed_aeltesten-apologeten-grc-lat-deu_1914.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record carries no rights field (it is an Internet Archive lending-library scan)"
-        },
-        {
-          "work": "Fragments of Aristo of Pella",
-          "author": "aristo-of-pella",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Fragments of Aristo of Pella",
-          "author": "aristo-of-pella",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "Fragments of Aristo of Pella",
-          "author": "aristo-of-pella",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record carries no rights field"
-        },
-        {
-          "work": "A Plea for the Christians",
-          "author": "athenagoras",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "A Plea for the Christians",
-          "author": "athenagoras",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "athenagoras_legatio-grc_otto1857.txt",
-          "rights": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International) -- NOT public domain as a digital edition; the printed edition it transcribes (1857) is public domain by date. Attribution and share-alike travel with any quotation: the file's own licence element reads \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\" (https://creativecommons.org/licenses/by-sa/4.0/); publisher Trustees of Tufts University (Perseus Project); authority Perseus Project."
-        },
-        {
-          "work": "The Resurrection of the Dead",
-          "author": "athenagoras",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "The Resurrection of the Dead",
-          "author": "athenagoras",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "athenagoras_de-resurrectione-grc_otto1857.txt",
-          "rights": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International) -- NOT public domain as a digital edition; the printed edition it transcribes (1857) is public domain by date. Attribution and share-alike travel with any quotation: the file's own licence element reads \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\" (https://creativecommons.org/licenses/by-sa/4.0/); publisher Trustees of Tufts University (Perseus Project); authority Perseus Project; funder Google Digital Humanities Awards Program; Gregory Crane, Editor-in-Chief; Matt Munson, Annette Gessner, Thibault Clerice, Bruce Robertson credited in the file's own respStmt."
-        },
-        {
-          "work": "Fragments of Claudius Apollinaris",
-          "author": "claudius-apollinaris",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Fragments of Claudius Apollinaris",
-          "author": "claudius-apollinaris",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "Fragments of Claudius Apollinaris",
-          "author": "claudius-apollinaris",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record carries no rights field"
-        },
-        {
-          "work": "Chronici canones, the entries for the Greek apologists: Quadratus and Aristides (Hadrian), Justin (Antoninus), Melito and Apollinaris (Marcus), Latin",
-          "author": "jerome",
-          "role": "context",
-          "confidence": "provisional",
-          "source_file": "jerome_eusebii-chronici-canones-lat_fotheringham1923.txt",
-          "rights": "Public Domain (pd-us-by-date: published 1923); the archive.org record carries the Creative Commons Public Domain Mark 1.0 as its licence URL"
-        },
-        {
-          "work": "Dialogue with Trypho",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Dialogue with Trypho",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
-          "rights": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International) -- NOT public domain as a digital edition; the printed edition it transcribes (1909) is public domain by date. Attribution and share-alike travel with any quotation: the file's own licence element reads \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\" (https://creativecommons.org/licenses/by-sa/4.0/); publisher Trustees of Tufts University (Perseus Project); authority Perseus Project."
-        },
-        {
-          "work": "Hortatory Address to the Greeks",
-          "author": "justin_martyr",
-          "role": "context",
-          "confidence": "provisional",
-          "source_file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Hortatory Address to the Greeks",
-          "author": "justin_martyr",
-          "role": "context",
-          "confidence": "provisional",
-          "source_file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "On the Sole Government of God",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "provisional",
-          "source_file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "On the Sole Government of God",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "provisional",
-          "source_file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "The Discourse to the Greeks",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "provisional",
-          "source_file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "The Discourse to the Greeks",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "provisional",
-          "source_file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "The First Apology",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "The First Apology",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "justin-martyr_first-apology-grc_rauschen1911.txt",
-          "rights": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International) -- NOT public domain as a digital edition; the printed edition it transcribes (1911) is public domain by date. Attribution and share-alike travel with any quotation: the file's own licence element reads \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\" (https://creativecommons.org/licenses/by-sa/4.0/); publisher Trustees of Tufts University (Perseus Project); authority Perseus Project."
-        },
-        {
-          "work": "The Second Apology",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "The Second Apology",
-          "author": "justin_martyr",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "justin-martyr_second-apology-grc_rauschen1911.txt",
-          "rights": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International) -- NOT public domain as a digital edition; the printed edition it transcribes (1911) is public domain by date. Attribution and share-alike travel with any quotation: the file's own licence element reads \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\" (https://creativecommons.org/licenses/by-sa/4.0/); publisher Trustees of Tufts University (Perseus Project); authority Perseus Project; funder Google Digital Humanities Awards Program; Gregory Crane, Editor-in-Chief; Matt Munson, Annette Gessner, Thibault Clerice, Bruce Robertson credited in the file's own respStmt."
-        },
-        {
-          "work": "Epistle to Diognetus",
-          "author": "mathetes",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf01_apostolic-fathers-justin-irenaeus.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Epistle to Diognetus",
-          "author": "mathetes",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "justin-martyr_opera-addubitata-grc-lat_otto1879.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "Epistle to Diognetus",
-          "author": "mathetes",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "pseudo-justin_epistle-to-diognetus-grc_lake1917.txt",
-          "rights": "CC BY-SA 4.0 (Creative Commons Attribution-ShareAlike 4.0 International) -- NOT public domain as a digital edition; the printed edition it transcribes (1917) is public domain by date. Attribution and share-alike travel with any quotation: the file's own licence element reads \"Available under a Creative Commons Attribution-ShareAlike 4.0 International License\" (https://creativecommons.org/licenses/by-sa/4.0/); publisher Trustees of Tufts University (Perseus Project); authority Perseus Project; funder Google Digital Humanities Awards Program; Gregory R. Crane, Editor-in-Chief; Matt Munson, Annette Gessner, Thibault Clerice, Bruce Robertson credited in the file's own respStmt."
-        },
-        {
-          "work": "Fragments of Melito of Sardis",
-          "author": "melito-of-sardis",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Fragments of Melito of Sardis",
-          "author": "melito-of-sardis",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "Fragments of Melito of Sardis",
-          "author": "melito-of-sardis",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record carries no rights field"
-        },
-        {
-          "work": "Fragments of Quadratus",
-          "author": "quadratus",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf08_twelve-patriarchs-clementina-apocrypha-edessa-syriac.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Fragments of Quadratus",
-          "author": "quadratus",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-corpus-apologetarum-vol9-grc-lat_otto1872.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "Fragments of Quadratus",
-          "author": "quadratus",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "apologists-fragmentary_reliquiae-sacrae-vol1-lat-grc_routh1846.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record carries no rights field"
-        },
-        {
-          "work": "Address to the Greeks",
-          "author": "tatian",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Address to the Greeks",
-          "author": "tatian",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "tatian_oratio-ad-graecos-grc-lat_otto1851.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
-        },
-        {
-          "work": "Theophilus to Autolycus",
-          "author": "theophilus",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
-          "rights": "Public Domain"
-        },
-        {
-          "work": "Theophilus to Autolycus",
-          "author": "theophilus",
-          "role": "tradition",
-          "confidence": "assigned",
-          "source_file": "theophilus_ad-autolycum-grc-lat_otto1861.txt",
-          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
         }
       ]
     },
@@ -6322,6 +6012,22 @@
       "status": "Possible Future World (on record)",
       "works": [
         {
+          "work": "A Plea for the Christians",
+          "author": "athenagoras",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+          "rights": "Public Domain"
+        },
+        {
+          "work": "The Resurrection of the Dead",
+          "author": "athenagoras",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+          "rights": "Public Domain"
+        },
+        {
           "work": "In Sanctum Lucianum Martyrem",
           "author": "chrysostom",
           "role": "tradition",
@@ -6432,6 +6138,30 @@
           "confidence": "provisional",
           "source_file": "philo_works-v4_yonge1854.txt",
           "rights": "Public Domain (pd-us-by-date: a mid-nineteenth-century English printing); the archive.org record is tagged NOT_IN_COPYRIGHT"
+        },
+        {
+          "work": "Address to the Greeks",
+          "author": "tatian",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+          "rights": "Public Domain"
+        },
+        {
+          "work": "Theophilus to Autolycus",
+          "author": "theophilus",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria.xml",
+          "rights": "Public Domain"
+        },
+        {
+          "work": "Theophilus to Autolycus",
+          "author": "theophilus",
+          "role": "tradition",
+          "confidence": "assigned",
+          "source_file": "theophilus_ad-autolycum-grc-lat_otto1861.txt",
+          "rights": "Public Domain (pre-1930 publication); the item record's possible-copyright-status is NOT_IN_COPYRIGHT"
         }
       ]
     },

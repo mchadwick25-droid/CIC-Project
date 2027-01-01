@@ -12,7 +12,6 @@ docstory:american-orthodoxy-autocephaly-and-the-convert-wave/A Dying Patriarch's
 docstory:american-orthodoxy-autocephaly-and-the-convert-wave/Turned Away at the Phanar, Received in Van Nuys
 docstory:american-unitarianism-universalism-consolidations/A Bible and a Knife
 docstory:american-unitarianism-universalism-consolidations/The Divinity School Address
-docstory:anatolian-church-third-century/After the Raid: Gregory of Neocaesarea’s Case Book
 docstory:anomoean-eunomian-christianity/Aetius the Goldsmith, in Two Biographies
 docstory:anti-trinitarian-currents-servetus-polish-brethr/Ferenc Dávid Is Imprisoned by the Unitarians
 docstory:anti-trinitarian-currents-servetus-polish-brethr/Servetus at Champel, and Castellio’s Answer
@@ -130,7 +129,6 @@ docstory:german-pietism-spener-francke-halle/The Missionary in the Commandant’
 docstory:global-south-pentecostal-christianity/Two Swedes Sail for Pará
 docstory:gothic-and-vandal-homoian-christianity/The Confessors of Tipasa Speak Without Tongues
 docstory:gothic-and-vandal-homoian-christianity/‘We Cannot Command Religion’
-docstory:greek-apologists-second-century/The Woman Who Left Her Husband, and What It Cost Ptolemaeus
 docstory:haitian-church-rupture-to-concordat/The Coronation of Faustin I
 docstory:hebrew-roots-and-torah-observance-movements/One Law, Reconsidered
 docstory:hebrew-roots-and-torah-observance-movements/The Faith, 1937

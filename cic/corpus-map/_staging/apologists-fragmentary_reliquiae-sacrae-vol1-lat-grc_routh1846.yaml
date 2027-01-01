@@ -11,7 +11,6 @@ assignments:
     author: quadratus
     locus: "file line 5161 (heading 'B. QUADRATUS.')"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned
@@ -31,7 +30,6 @@ assignments:
     locus: "file line 5915 (heading 'ARISTONIS PELLAI,')"
     atlas_ids:
       - ebionite-nazoraean-current
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned
@@ -50,7 +48,6 @@ assignments:
     author: melito-of-sardis
     locus: "file line 6675 (heading 'B. MELITONIS, SARDENSIS EPISCOPI')"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned
@@ -87,7 +84,6 @@ assignments:
     author: claudius-apollinaris
     locus: "file line 8951 (heading 'S. CLAUDII APOLLINARIS')"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned

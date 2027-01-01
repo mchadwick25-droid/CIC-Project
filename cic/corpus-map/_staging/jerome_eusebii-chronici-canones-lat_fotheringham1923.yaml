@@ -43,7 +43,7 @@ assignments:
     author: jerome
     locus: "Quadratus and Aristides give their books to Hadrian, Hadrian's year 9-10, file lines 42531-42534; Justin's book to Antoninus, Antoninus's year 4, 42752-42754; Melito's apology to Antoninus (Marcus), Marcus's year 10, 43036-43038; Apollinaris of Hierapolis, 43041-43042; Tatian, 43059"
     atlas_ids:
-      - greek-apologists-second-century
+      - post-apostolic-house-church
     role: context
     confidence: provisional
     note: >

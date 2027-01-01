@@ -104,7 +104,7 @@ test("a council's quotations and its story's are checked like a card's", () => {
 });
 
 test("a tradition's story's quotations are checked like a council story's", () => {
-  const TRADITION = "greek-apologists-second-century";
+  const TRADITION = "post-apostolic-house-church";
   const give = (bad) => (card, m) => {
     const s = structuredClone(census.movements.find(x => x.id === NICAEA).documentedStories[0]);
     s.sources = [...new Set(s.quotationOriginals.flatMap(q => [q.file, q.englishFile]).filter(Boolean))].map(file => ({ work: "a work", file }));

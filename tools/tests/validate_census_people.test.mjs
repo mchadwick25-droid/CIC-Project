@@ -98,7 +98,7 @@ test("a person entry is not listed again as a named voice", () => {
 });
 
 test("concerns must name a person entry its note or a quote names", () => {
-  const edge = c => c.edges.find(e => e.id === "greek-apologists-second-century--latin-apologists");
+  const edge = c => c.edges.find(e => e.id === "post-apostolic-house-church--latin-apologists");
   assert.equal(errorsFor(c => { edge(c).concerns = HOME; }).length, 1);
   assert.equal(errorsFor(c => { edge(c).concerns = PERSON; edge(c).note = "Tertullian read the Greek apologists."; }).length, 0);
   assert.equal(errorsFor(c => { edge(c).concerns = PERSON; edge(c).note = "A plain note."; edge(c).sources.forEach(s => { s.quote = s.quote?.replaceAll("Tertullian", "T"); }); }).length >= 1, true);

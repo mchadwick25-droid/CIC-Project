@@ -1,10 +1,10 @@
 # Recordings affected by the corrections of 2026-12-27
 
-43 recordings speak a sentence this pull request corrects. None is deleted, moved or remade. A recording's words are taken from the text whose fingerprint it was made from, not from listening.
+42 recordings speak a sentence this pull request corrects. None is deleted, moved or remade. A recording's words are taken from the text whose fingerprint it was made from, not from listening.
 
 | What its page does | Recordings |
 |---|---|
-| Hides by itself once the text changes | 35 |
+| Hides by itself once the text changes | 34 |
 | Already hidden, because the text had changed before | 5 |
 | Would keep playing; hidden by hand in this pull request | 3 |
 
@@ -22,7 +22,6 @@
 - **Africanus Tells Origen the Susanna Story Is Not Genuine** (`audio/docstories/palestinian-church-pre-constantinian-1.mp3`). Speaks: "Origen answered with a long letter that concedes the puns are Greek and argues everything else"
 - **Pamphilus and the Boy Who Asked for the Bodies** (`audio/docstories/palestinian-church-pre-constantinian-2.mp3`). Speaks: "Another member of the household, Seleucus, who came to congratulate him, was executed too."
 - **The Confessors Come Back** (`audio/docstories/novatianism-0.mp3`). Speaks: "admitting that ‘we were ignorant’ of what Novatian intended and thanking him for his persistence."
-- **After the Raid: Gregory of Neocaesarea’s Case Book** (`audio/docstories/anatolian-church-third-century-0.mp3`). Speaks: "Women taken captive and raped were not to be treated as defiled unless their earlier life gave reason to think they had consented — and Gregory is uneasy even about that qualification."
 - **The Priests Who Were Marched East** (`audio/docstories/armenian-christianity-after-avarayr-0.mp3`). Speaks: "that a Persian officer, moved by what he saw, later told the Armenian hostages where it was."
 - **Patrick Excommunicates a Warlord** (`audio/docstories/insular-irish-monastic-christianity-0.mp3`). Speaks: "whom Patrick identifies as fellow Christians and fellow Romans"
 - **Kyrion Answers the Armenians** (`audio/docstories/georgian-christianity-1.mp3`). Speaks: "and depose a bishop, Movses of Tsurtavi, who had fled to Armenia complaining that Kyrion was introducing Chalcedonian usage into the very church where Shushanik was buried."
@@ -77,4 +76,5 @@ Both sites were rebuilt with the repository's own tools on 2026-12-27: the world
 - **Before the fix,** rebuilding the Imperial Church page put both of its removed players back, because the page is built from `cic-website/audio/worlds/manifest.json`.
 - **The fix.** Both entries now carry `withheld`, with the reason, and the page builder and the map show no player for a withheld recording. Nothing else in the entries changed. Recording a piece again writes a new entry without the mark.
 - **After the fix,** none of the 43 came back. On the unchanged `main`, the same search finds the 35 that play there, which shows that it can find them.
+- **On 2027-01-01,** with the newest `main`, none of the 42 came back. The forty-third spoke a story that has since left the tree.
 - The rebuilt Imperial Church page is not part of this change: rebuilding it also brings in other wording from the December record revision.

@@ -19,7 +19,7 @@ Mark, 2026-12-04: "we consider any open source in any language as primary source
 
 ## What to read
 
-- The ruling: `Build/Ministry/Features/Church-Family-Tree/Decision-Log.md`, the entries of 2026-12-04, above all "The eras 7 to 9 sweep ruled", "What has no opened source is still named" and "Dates may be general where the sources are unclear".
+- The ruling: `Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Decision-Log.md`, the entries of 2026-12-04, above all "The eras 7 to 9 sweep ruled", "What has no opened source is still named" and "Dates may be general where the sources are unclear".
 - The ruled list: `Build/Ministry/Operations/Audits/2026-12-04_eras7-9-sweep/Outcomes.json` and `Merged_Record.md` (each candidate's "Library holds", "Library lacks" and source wanted; group F is the 48 items named with no source held). The pass files beside them give archive.org item ids for texts the passes opened online.
 - How a batch runs: `HANDOVER-batch4.md` (steps 1 to 10), `HANDOVER-batch6.md` and `HANDOVER-batch7.md` (the points later batches added), `cic/texts/INTAKE.md`, and `Build/Ministry/Operations/Standing/CiC_Source_Research_Practice.md`.
 - The record of this thread: `CFT-Wants.md`, one section per batch, and `Decision-Log.md` in this folder.

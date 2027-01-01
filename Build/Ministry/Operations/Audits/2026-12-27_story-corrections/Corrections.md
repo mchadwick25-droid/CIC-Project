@@ -2,7 +2,7 @@
 
 Mark, 2026-12-27: "Prepare a draft PR for the historically supported corrections, holding Hugh of Lincoln for a full rewrite and Sabas until the Greek source has been checked."
 
-42 texts: 38 stories, two tradition briefs, one map story and the Imperial Church page on Church in Conversation. Each fault was read at its source, and a fresh source checker then read every changed sentence at its source. "Brought into line" marks words changed only because the correction, or that second reading, left them saying something the source does not.
+41 texts: 37 stories, two tradition briefs, one map story and the Imperial Church page on Church in Conversation. Each fault was read at its source, and a fresh source checker then read every changed sentence at its source. "Brought into line" marks words changed only because the correction, or that second reading, left them saying something the source does not.
 
 Line numbers are lines of the text files in `cic/texts/`. What the corrections leave open is in `Open.md`.
 
@@ -97,9 +97,7 @@ Line numbers are lines of the text files in `cic/texts/`. What the corrections l
 
 ## 14. After the Raid: Gregory of Neocaesarea’s Case Book (`anatolian-church-third-century#0`)
 
-- **text.** Was: "Women taken captive and raped were not to be treated as defiled unless their earlier life gave reason to think they had consented — and Gregory is uneasy even about that qualification." Now: "Women who had lived chastely and were raped in captivity had not sinned. But a woman whose earlier life was suspect stayed under suspicion, he wrote, and should not readily be admitted to common prayer."
-- **Why.** He shows no unease. He presses the point.
-- **Source.** Gregory’s canonical letter, lines 2017–2036.
+Withdrawn. Mark took this story off the tree on 2026-12-31, so there is no live text to correct. Its recording went to the Archive with it.
 
 ## 15. The Priests Who Were Marched East (`armenian-christianity-after-avarayr#0`)
 

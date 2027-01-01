@@ -5,8 +5,7 @@
  *
  *   node Build/tools/harvest_pronunciation_candidates.mjs [--out <file.json>] [--top <n>]
  *
- * Sources: every census movement and era text (what the tree narration voices)
- * and every *.brief.txt under Build/Ministry/Features/Church-Family-Tree.
+ * Sources: every census movement and era text (what the tree narration voices).
  * A candidate is a capitalised word that is not a plain English word: it is
  * seen capitalised in the middle of a sentence, or never seen in lower case.
  * Words already in tree-narration-pronunciations.json (live or held) are left out.
@@ -19,20 +18,10 @@ import { loadPronunciations } from './generate_tree_narration.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..', '..');
-const briefsRoot = path.join(root, 'Build', 'Ministry', 'Features', 'Church-Family-Tree');
 const censusPath = path.join(root, 'cic-website', 'data', 'world-census.json');
 
 const WORD = /[\p{Lu}\p{Ll}][\p{L}\p{M}'’-]*/gu;
 const isUpper = (w) => /^\p{Lu}/u.test(w);
-
-export function walk(dir, pred, out = []) {
-  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-    const p = path.join(dir, e.name);
-    if (e.isDirectory()) walk(p, pred, out);
-    else if (pred(p)) out.push(p);
-  }
-  return out;
-}
 
 /** Texts to scan: [{ source, text }]. */
 export function loadTexts() {
@@ -40,7 +29,6 @@ export function loadTexts() {
   const texts = [];
   for (const m of census.movements) if (m.longDescription) texts.push({ source: `census:${m.id}`, text: m.longDescription });
   for (const e of census.eras) if (e.longDescription) texts.push({ source: `era:${e.num ?? e.no}`, text: e.longDescription });
-  for (const f of walk(briefsRoot, (p) => p.endsWith('.brief.txt'))) texts.push({ source: path.relative(root, f), text: fs.readFileSync(f, 'utf-8') });
   return texts;
 }
 

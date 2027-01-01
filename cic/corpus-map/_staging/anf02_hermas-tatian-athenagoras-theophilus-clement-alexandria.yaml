@@ -29,16 +29,14 @@ assignments:
   atlas_ids:
   - post-apostolic-house-church
   - syriac-edessa-nisibis
-  - greek-apologists-second-century
+  - antiochene-church-third-century
   role: tradition
   confidence: assigned
   locus_ids: [iii.ii, iii.ii.i, iii.ii.i/notes, iii.ii.ii, iii.ii.iii, iii.ii.iii/notes, iii.ii.iv, iii.ii.iv/notes, iii.ii.v, iii.ii.v/notes, iii.ii.vi, iii.ii.vi/notes, iii.ii.vii, iii.ii.vii/notes, iii.ii.viii, iii.ii.viii/notes, iii.ii.ix, iii.ii.ix/notes, iii.ii.x, iii.ii.x/notes, iii.ii.xi, iii.ii.xi/notes, iii.ii.xii, iii.ii.xii/notes, iii.ii.xiii, iii.ii.xiii/notes, iii.ii.xiv, iii.ii.xiv/notes, iii.ii.xv, iii.ii.xv/notes, iii.ii.xvi, iii.ii.xvi/notes, iii.ii.xvii, iii.ii.xvii/notes, iii.ii.xviii, iii.ii.xviii/notes, iii.ii.xix, iii.ii.xix/notes, iii.ii.xx, iii.ii.xx/notes, iii.ii.xxi, iii.ii.xxi/notes, iii.ii.xxii, iii.ii.xxii/notes, iii.ii.xxiii, iii.ii.xxiii/notes, iii.ii.xxiv, iii.ii.xxiv/notes, iii.ii.xxv, iii.ii.xxv/notes, iii.ii.xxvi, iii.ii.xxvii, iii.ii.xxvii/notes, iii.ii.xxviii, iii.ii.xxix, iii.ii.xxix/notes, iii.ii.xxx, iii.ii.xxx/notes, iii.ii.xxxi, iii.ii.xxxi/notes, iii.ii.xxxii, iii.ii.xxxii/notes, iii.ii.xxxiii, iii.ii.xxxiii/notes, iii.ii.xxxiv, iii.ii.xxxv, iii.ii.xxxv/notes, iii.ii.xxxvi, iii.ii.xxxvii, iii.ii.xxxvii/notes, iii.ii.xxxviii, iii.ii.xxxix, iii.ii.xxxix/notes, iii.ii.xl, iii.ii.xl/notes, iii.ii.xli, iii.ii.xlii, iii.ii.xlii/notes]
   language: eng
   note: 'Tatian sits awkwardly across two entries: a pupil of Justin writing in Rome (pahc''s
     window and region), later returned east and claimed as a forefather by the Syriac tradition,
-    which the syr world already reaches through his Diatessaron in anf09. The row is `assigned`: the Address is inside this entry''s window on every dating read (c. 150-172, Contested); his later Encratite turn is reported by Irenaeus (Adv. haer. I.28.1) and is a disclosure duty, not a reason to hold the row provisional. greek-apologists-second-century
-    holds this work alongside pahc, for the era''s outward-facing writing; pahc is kept because
-    the era and church-world are genuinely its.'
+    which the syr world already reaches through his Diatessaron in anf09. The row is `assigned`: the Address is inside this entry''s window on every dating read (c. 150-172, Contested); his later Encratite turn is reported by Irenaeus (Adv. haer. I.28.1) and is a disclosure duty, not a reason to hold the row provisional.'
 - row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--fragments-tatian
   work: Fragments (Tatian)
   author: tatian
@@ -59,38 +57,33 @@ assignments:
   locus: div2 4.2 under div1 'THEOPHILUS'
   atlas_ids:
   - post-apostolic-house-church
-  - greek-apologists-second-century
+  - antiochene-church-third-century
   role: tradition
   confidence: assigned
   note: 'Theophilus, bishop of Antioch, c. 180 - squarely in the entry''s window and named
-    region. greek-apologists-second-century holds this work alongside pahc, for the era''s
-    outward-facing writing; pahc is kept because the era and church-world are genuinely its.'
+    region.'
 - row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--a-plea-for-the-christians
   work: A Plea for the Christians
   author: athenagoras
   locus: div2 5.2 under div1 'ATHENAGORAS'
   atlas_ids:
   - post-apostolic-house-church
-  - greek-apologists-second-century
+  - antiochene-church-third-century
   role: tradition
   confidence: assigned
   note: 'Athenian apologist, c. 177 - in the entry''s window but not its named regions, and
     the census has no Greek-apologist entry. Placed with the era-1 mainstream entry; a better
-    home may appear in a later survey. greek-apologists-second-century holds this work alongside
-    pahc, for the era''s outward-facing writing; pahc is kept because the era and church-world
-    are genuinely its.'
+    home may appear in a later survey.'
 - row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--the-resurrection-of-the-dead
   work: The Resurrection of the Dead
   author: athenagoras
   locus: div2 5.3 under div1 'ATHENAGORAS'
   atlas_ids:
   - post-apostolic-house-church
-  - greek-apologists-second-century
+  - antiochene-church-third-century
   role: tradition
   confidence: assigned
-  note: 'Same placement doubt as the Plea. greek-apologists-second-century holds this work
-    alongside pahc, for the era''s outward-facing writing; pahc is kept because the era and
-    church-world are genuinely its.'
+  note: 'Same placement doubt as the Plea.'
 - row_id: anf02_hermas-tatian-athenagoras-theophilus-clement-alexandria--exhortation-to-the-heathen-protrepticus
   work: Exhortation to the Heathen (Protrepticus)
   author: clement_alex

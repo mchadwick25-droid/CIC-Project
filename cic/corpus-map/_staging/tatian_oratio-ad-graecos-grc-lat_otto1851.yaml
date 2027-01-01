@@ -8,7 +8,6 @@ assignments:
     author: tatian
     locus: "file line 1660 (first running head 'TATIANI ORATIO AD GRAECOS' inside the text (the title page and prolegomena come before))"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
       - syriac-edessa-nisibis
     role: tradition

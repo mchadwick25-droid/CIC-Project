@@ -4,22 +4,16 @@ Grade and reading ease are judged with proper names left out of the syllable
 count: the grade must not pass PROFILE_FK_CEILING and the reading ease must
 reach PROFILE_FRE_FLOOR. The grade on the full text is printed beside it; a
 full-text grade under PROFILE_FK_FLOOR is printed as a note and does not fail.
-The longest sentence is printed. The limits are the
-ones in Build/Ministry/Features/Church-Family-Tree/Brief-Kit/Kit.md, Part 1.
+The longest sentence is printed.
 
     python -m engine.m1.profile_readability PATH [PATH ...]
-    python -m engine.m1.profile_readability --base REF
-    python -m engine.m1.profile_readability --base REF --list
     python -m engine.m1.profile_readability --report PATH [PATH ...]
     python -m engine.m1.profile_readability --census [--census-file PATH] [--baseline PATH]
     python -m engine.m1.profile_readability --census --list-failing
 
-A PATH is a brief file or a folder searched for *.brief.txt. --base grades
-the profile briefs added or changed since the merge-base with REF; a brief
-that was only moved is not graded, and one that was moved and edited is.
---list prints those paths and grades nothing. The exit status is 1 when a
-graded brief fails, unless --report is given, and 2 when a brief cannot be
-read or git cannot answer.
+A PATH is a brief file or a folder searched for *.brief.txt. The exit status
+is 1 when a graded brief fails, unless --report is given, and 2 when a brief
+cannot be read.
 
 --census grades every census text a visitor hears or reads as a brief or story:
 each movement's longDescription, each era's longDescription, each movement's
@@ -33,7 +27,6 @@ from __future__ import annotations
 
 import argparse
 import re
-import subprocess
 import sys
 from dataclasses import dataclass
 from pathlib import Path
@@ -47,14 +40,9 @@ MIN_WORDS = 12
 SHORT_SENTENCE_WORDS = 8
 
 REPO = Path(__file__).resolve().parents[2]
-PROFILE_ROOTS = (
-    "Build/Ministry/Features/Church-Family-Tree/Who-Profiles",
-    "Build/Ministry/Features/Church-Family-Tree/Council-Profiles",
-)
 CENSUS_PATH = "cic-website/data/world-census.json"
 CENSUS_BASELINE = "tools/narrated_readability_baseline.txt"
 BRIEF_SUFFIX = ".brief.txt"
-_PURE_RENAME = "R100"
 
 _TOKEN = re.compile(r"[A-Za-z']+|[.!?]+|[\"“‘(\[]|\n+")
 _WORD = re.compile(r"[A-Za-z']+")
@@ -184,30 +172,6 @@ def profile_readability_failures(text: str) -> list[str]:
     return [] if score is None else list(score.failures)
 
 
-def is_profile_brief(rel: str) -> bool:
-    return rel.endswith(BRIEF_SUFFIX) and any(rel.startswith(root + "/") for root in PROFILE_ROOTS)
-
-
-def changed_brief_names(base: str, repo: Path = REPO) -> list[str]:
-    """Repo-relative paths of the profile briefs added or edited since the
-    merge-base with `base`. A brief that was only moved is left out."""
-
-    def git(*args: str) -> str:
-        return subprocess.run(
-            ["git", "-c", "core.quotePath=false", *args], cwd=repo, check=True, capture_output=True, text=True
-        ).stdout
-
-    merge_base = git("merge-base", base, "HEAD").strip()
-    names = []
-    for line in git("diff", "--name-status", "-M", "--diff-filter=AMR", merge_base, "HEAD").split("\n"):
-        fields = line.split("\t")
-        if len(fields) < 2 or fields[0] == _PURE_RENAME:
-            continue
-        if is_profile_brief(fields[-1]):
-            names.append(fields[-1])
-    return names
-
-
 def census_texts(census: dict) -> dict[str, str]:
     """Every census text a visitor hears or reads as a brief or a story, by key."""
     texts: dict[str, str] = {}
@@ -300,34 +264,19 @@ def _line(path: Path, score: ProfileScore | None) -> str:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("paths", nargs="*")
-    parser.add_argument("--base")
     parser.add_argument("--report", action="store_true")
-    parser.add_argument("--list", action="store_true")
     parser.add_argument("--census", action="store_true")
     parser.add_argument("--census-file", default=CENSUS_PATH)
     parser.add_argument("--baseline", default=CENSUS_BASELINE)
     parser.add_argument("--list-failing", action="store_true")
     args = parser.parse_args(argv)
     if args.census:
-        if args.paths or args.base:
-            parser.error("--census takes no paths and no --base")
+        if args.paths:
+            parser.error("--census takes no paths")
         return _run_census(args)
-    if bool(args.base) == bool(args.paths):
-        parser.error("give either paths or --base")
-    if args.list and not args.base:
-        parser.error("--list needs --base")
-    if args.base:
-        try:
-            names = changed_brief_names(args.base)
-        except subprocess.CalledProcessError as error:
-            print(f"git could not list the changed briefs: {error.stderr.strip()}", file=sys.stderr)
-            return 2
-        if args.list:
-            print("\n".join(names), end="\n" if names else "")
-            return 0
-        briefs = [REPO / name for name in names]
-    else:
-        briefs = _collect(args.paths)
+    if not args.paths:
+        parser.error("give a path or --census")
+    briefs = _collect(args.paths)
     failed = 0
     for path in briefs:
         try:

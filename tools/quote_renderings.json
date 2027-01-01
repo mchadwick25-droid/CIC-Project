@@ -796,54 +796,262 @@
   },
   {
    "id": "justin-martyr",
-   "quote": "At once a fire was lit in my soul. A love took hold of me for the prophets, and for those men who are friends of Christ. As I turned his words over in my mind, I found this to be the only philosophy that is sure and useful. That is how, and why, I am a philosopher.",
+   "quote": "Philosopher, good day!",
    "original": {
     "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
-    "lines": "429-435",
+    "lines": "66",
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "And who are you,",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "85",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "most excellent of mortals?",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "85",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "I was so foolish,",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "168",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "that I expected to look upon God at once.",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "168",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "At once a fire was lit in my soul,",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "429-430",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "and a love took hold of me, for the prophets, and for those who are friends of Christ.",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "429-430",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "That is how I am a philosopher, and why.",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "435",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "You have listened to an empty rumor, and made up a Christ for yourselves.",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "457-458",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "You killed the Just One,",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "801-802",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "are in your Scriptures, or rather, not yours, but ours. For we believe them, and you read them and do not understand.",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "1335-1337",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
     "verdict": "minor"
    }
   },
   {
    "id": "justin-martyr",
-   "quote": "We have been taught that Christ is the firstborn of God. We have shown already that he is the Word, in whom every race of people has had a share. And those who lived with the Word are Christians, even if they were counted godless.",
+   "quote": "Everyone who can speak the truth and does not,",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "4003",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "will be judged by God.",
+   "original": {
+    "file": "cic/texts/justin-martyr_dialogue-with-trypho-grc_archambault1909.txt",
+    "lines": "4003",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "and I am one of them.",
    "original": {
     "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
-    "lines": "1230-1233",
+    "lines": "74",
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "You can kill us,",
+   "original": {
+    "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+    "lines": "95-96",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "but you cannot harm us.",
+   "original": {
+    "file": "cic/texts/justin-martyr_first-apology-grc_rauschen1911.txt",
+    "lines": "95-96",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "lover of noise",
+   "original": {
+    "file": "cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt",
+    "lines": "275",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "Whatever has been said well by anyone belongs to us Christians.",
+   "original": {
+    "file": "cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt",
+    "lines": "408",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
+   }
+  },
+  {
+   "id": "justin-martyr",
+   "quote": "I pray, and I strive with all my strength, to be found a Christian.",
+   "original": {
+    "file": "cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt",
+    "lines": "402-403",
+    "language": "Greek"
+   },
+   "second_reading": {
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
     "verdict": "minor"
    }
   },
   {
    "id": "justin-martyr",
-   "quote": "So you suppose that you will go up into the heavens, to receive some good rewards?",
+   "quote": "in a way worthy of piety and of philosophy.",
    "original": {
-    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-    "lines": "29371-29372",
-    "language": "English"
+    "file": "cic/texts/justin-martyr_second-apology-grc_rauschen1911.txt",
+    "lines": "440",
+    "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
-    "verdict": "minor"
-   }
-  },
-  {
-   "id": "justin-martyr",
-   "quote": "I do not suppose it. I know it for certain, and I am fully sure of it.",
-   "original": {
-    "file": "cic/texts/anf01_apostolic-fathers-justin-irenaeus.xml",
-    "lines": "29373-29374",
-    "language": "English"
-   },
-   "second_reading": {
-    "record": "Build/Ministry/Operations/Audits/2026-11-28_stories/justin-martyr/Final_Check.md",
-    "verdict": "minor"
+    "record": "Build/Ministry/Operations/Audits/2026-12-31_justin-cloak-quotes/comparison.md",
+    "verdict": "same"
    }
   },
   {
@@ -2259,7 +2467,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2272,7 +2480,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2285,7 +2493,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2298,7 +2506,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2311,7 +2519,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2324,7 +2532,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2337,7 +2545,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2350,7 +2558,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2363,7 +2571,7 @@
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2376,7 +2584,7 @@
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2389,7 +2597,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2402,7 +2610,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2415,7 +2623,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2428,7 +2636,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2441,7 +2649,7 @@
     "language": "Greek"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/polycarp-of-smyrna/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -2610,7 +2818,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2623,7 +2831,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -2636,7 +2844,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/tertullian-s-voice/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -4417,7 +4625,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -4430,7 +4638,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -4443,7 +4651,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -4456,7 +4664,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -4469,7 +4677,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -4482,7 +4690,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "minor"
    }
   },
@@ -4495,7 +4703,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "same"
    }
   },
@@ -4508,7 +4716,7 @@
     "language": "English"
    },
    "second_reading": {
-    "record": "Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
+    "record": "Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/Tradition-Briefs/post-apostolic-house-church/people/ignatius-of-antioch/Final_Check.md",
     "verdict": "minor"
    }
   },

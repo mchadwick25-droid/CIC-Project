@@ -12,7 +12,6 @@ assignments:
     author: quadratus
     locus: "file line 17465 (heading 'QUADRATUS.', the Fragmentum Apologiae Quadrati with Otto's Latin translation follows)"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned
@@ -33,7 +32,6 @@ assignments:
     locus: "file line 18145 (heading 'ARISTO.' (the Aristo section of the Reliquiae))"
     atlas_ids:
       - ebionite-nazoraean-current
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned
@@ -53,7 +51,6 @@ assignments:
     author: melito-of-sardis
     locus: "file line 20990 (heading 'FRAGMENTA MELITONIS.')"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned
@@ -92,7 +89,6 @@ assignments:
     author: claudius-apollinaris
     locus: "file line 24699 (heading 'FRAGMENTA APOLLINARIS.')"
     atlas_ids:
-      - greek-apologists-second-century
       - post-apostolic-house-church
     role: tradition
     confidence: assigned

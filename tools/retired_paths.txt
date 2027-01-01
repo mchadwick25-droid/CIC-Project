@@ -99,3 +99,25 @@ Build/Ministry/Features/Church-Family-Tree/Kit-3
 Build/Ministry/Features/Church-Family-Tree/Brief-Engine
 Build/Ministry/Features/Church-Family-Tree/Stage-Two-Kit
 Build/Ministry/Features/Church-Family-Tree/Launch-Prompts
+# The old Church Family Tree brief system (2026-12-31): moved to Archive/Church-Family-Tree-Old-Brief-System-2026-12-31/
+Build/Ministry/Features/Church-Family-Tree/Brief-Kit
+Build/Ministry/Features/Church-Family-Tree/Engine
+Build/Ministry/Features/Church-Family-Tree/Tradition-Briefs
+Build/Ministry/Features/Church-Family-Tree/Who-Profiles
+Build/Ministry/Features/Church-Family-Tree/Council-Profiles
+Build/Ministry/Features/Church-Family-Tree/Briefs
+Build/Ministry/Features/Church-Family-Tree/Short-Descriptions
+Build/Ministry/Features/Church-Family-Tree/Voice-Research
+Build/Ministry/Features/Church-Family-Tree/Lessons.md
+Build/Ministry/Features/Church-Family-Tree/Further-Support.md
+Build/Ministry/Features/Church-Family-Tree/Handover_era1_2026-11-28.md
+Build/Ministry/Features/Church-Family-Tree/Story-Ledger.md
+Build/Ministry/Features/Church-Family-Tree/Earlier-Approved.yaml
+Build/Ministry/Features/Church-Family-Tree/PM-Status.md
+Build/Ministry/Features/Church-Family-Tree/Build-Plan.md
+tools/check_brief_craft.py
+tools/check_brief_variety.py
+tools/check_standard_lock.py
+tools/check_tree_overlap.py
+tools/list_second_readings.py
+tools/list_story_status.py
