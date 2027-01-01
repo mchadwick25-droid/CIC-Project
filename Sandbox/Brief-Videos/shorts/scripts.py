@@ -209,7 +209,7 @@ SHORTS = [
          title='What Did a Ring Say About Christianity?',
          invite='Meet Clement of Alexandria', shots=[
         ('A dove, a fish,',
-         'taught-by-the-logos/fish-gem', 'Fish carved in chalcedony · early Christian, about 250–350', (0.55, 0.55, 0.5), (0.52, 0.55, 0.8)),
+         'taught-by-the-logos/fish-ring', 'Silver ring, its gem carved with a fish · Roman, 3rd century', (0.5, 0.44, 0.9), (0.52, 0.46, 0.66)),
         ('or a ship running before the wind.',
          'taught-by-the-logos/ship-coin', 'A ship under sail · coin of Alexandria, 66–67', (0.5, 0.5, 1), (0.5, 0.5, 0.75)),
         ('¶Around the year 200, in Alexandria, people pressed their rings into wax or clay as seals.',

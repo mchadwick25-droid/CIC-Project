@@ -27,7 +27,7 @@ SAY = {  # in release order
     'a-church-raised-money-to-bring-captives-home': 'About 253, raiders carried off Christians in Roman North Africa. The church at Carthage answered with money and a list of names.',
     'the-philosopher-and-the-old-man-by-the-sea': 'Justin went looking for God among the philosophers. Then, he tells us, he met an old man by the sea.',
 }
-EXTRA = {'taught-by-the-logos': 'The gold ring is in the Art Institute of Chicago, 2013.1105 (CC0): www.artic.edu/artworks/203700',
+EXTRA = {'taught-by-the-logos': 'The silver ring with the fish is in the J. Paul Getty Museum, 84.AN.1.65: www.getty.edu/art/collection/object/103YKS. Its black-and-white photograph is tinted and set on a plain background.\nThe gold ring with Eros is in the Art Institute of Chicago, 2013.1105: www.artic.edu/artworks/203700',
          'the-church-and-my-family': 'Two of the gravestones are from W. M. Calder, Monumenta Asiae Minoris Antiqua I (1928), in the public domain in the United States.',
          'the-potters-songs': 'The quoted words of the potter’s song are in Peter Meditz’s English (1995), from Sebastian Euringer’s German (1913): www.voskrese.info/spl/toep.html'}
 
@@ -44,7 +44,7 @@ def main(root, out):
                 continue
             seen.add(s[1]); p = json.load(open(f'{root}/{e}/pictures.json')).get(n + '.jpg')
             if p is None:
-                assert s[1] == 'taught-by-the-logos/eros-ring'; continue  # CC0, credited in EXTRA
+                assert s[1] in ('taught-by-the-logos/eros-ring', 'taught-by-the-logos/fish-ring'); continue  # CC0, credited in EXTRA
             c = p['credit']
             if re.search(r'CC BY', c):
                 free.append(f"{p['caption'].rstrip('.')}. {c.replace('Photo: ', '')}. {re.sub(r'^https?://(www[.])?', '', p['source'])}")
