@@ -1,0 +1,1055 @@
+{
+ "generated_by": "Sandbox/historical-library/inventory/build_inventory.py",
+ "methods": {
+  "words": "whitespace-separated tokens after decoding as UTF-8, including the project's own header; XML tags removed first",
+  "format": "xml-thml for .xml; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt",
+  "languages_stated": "ISO 639-3 codes at the head of the file's own Language line; empty when the file has none",
+  "language_source": "header | filename (a code between title and edition) | assumed-eng (no statement; the Library's convention says English)",
+  "language_detected": "commonest language by stop-words in five 24 kB samples, or the script when it is not Latin; a check, not an authority",
+  "pub_year": "first four-digit year in Publication Date; else in the edition part of the file name",
+  "translation_signal": "yes when the header's Title, Creator, Translator or Publisher names a translator or a translation. A lower bound",
+  "completeness_stated": "slice = the file name or header says only part of an edition was taken; whole-item = the header says the host's item, or its whole text, is reproduced; not-stated = neither. whole-item means the whole scanned volume, not the whole work",
+  "gap_noted": "the header or registry uses words for missing pages, a truncation or a part not in the copy. Includes innocent mentions, such as an appendix printed elsewhere; read the note",
+  "multi_volume": "the file name carries a volume, part or tome number",
+  "ocr_wordlike": "of words of 4+ letters in the samples, the share that occur in at least 8 Library files. Long-s errors that recur are not caught; minority languages score low because few files share their words",
+  "ocr_cleantoken": "of whitespace tokens in the samples, the share that are plain words or numbers once edge punctuation is removed",
+  "ocr_band": "ocr_wordlike against the upper quartile of files in the same detected language: usual (within 0.08), below (0.08 to 0.20 under), far-below (more than 0.20 under); not-rated when fewer than 25 files share the language; unreadable-sample when no language could be recognised, which is either heavy OCR damage or a language outside the detector's list. A screen for choosing what to look at, not a verdict",
+  "ocr_note": "the librarian's own words in the registry or header: good, poor, mixed (both) or none",
+  "structure": "thml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry describes the sections in words; none",
+  "map_rows": "assignment rows naming the file in the generated shelf files of cic/corpus-map/",
+  "shelves": "census entries whose shelf file names it",
+  "records_citing": "records that name the file, or cite a source record whose edition names it (source records themselves excluded)",
+  "tree_pages": "census entries (traditions, people, councils) whose data names the file",
+  "working_papers": "Build and Archive documents naming the file, leaving out the mechanical Library lists and the Library's own intake papers",
+  "overlap": "five-word runs beginning with selected letter pairs are compared across files. near-duplicate: at least half of the smaller file's runs (and 15 or more) are in the other; partial: a tenth to a half. Different translations of one work, and badly scanned twins, are not caught",
+  "edition_key": "file name with volume numbers removed: volumes of one set share it"
+ },
+ "counts": {
+  "files": {
+   "value": 3376,
+   "definition": "files ending .txt or .xml directly in cic/texts/ (the Library's own notes and registry left out)"
+  },
+  "files_second_method": {
+   "value": {
+    "git_tracked": 3376,
+    "registry_rows": 3376,
+    "on_disk_not_in_registry": [],
+    "registry_not_on_disk": []
+   },
+   "definition": "the same count from git's index and from REGISTRY.yaml"
+  },
+  "bytes": {
+   "value": 4218473063,
+   "definition": "bytes on disk"
+  },
+  "words": {
+   "value": 605757443,
+   "definition": "whitespace-separated tokens after decoding as UTF-8, including the project's own header; XML tags removed first"
+  },
+  "median_words": {
+   "value": 130091,
+   "definition": "median words in a file"
+  },
+  "distinct_editions": {
+   "value": 3074,
+   "definition": "distinct edition_key values: volumes of one printed set count once. An estimate from file names"
+  },
+  "multi_volume_files": {
+   "value": 1343,
+   "definition": "the file name carries a volume, part or tome number"
+  },
+  "works_labelled": {
+   "value": 4659,
+   "definition": "distinct (author, work title) pairs on the shelves. One work under two titles counts twice; a work on no shelf is not counted"
+  },
+  "works_labelled_in_two_or_more_files": {
+   "value": 73,
+   "definition": "shelf titles, same author and same wording, that stand in two or more files: a floor for works held in more than one edition or volume"
+  },
+  "author_title_in_two_or_more_editions": {
+   "value": 153,
+   "definition": "file names with the same author and title part, volumes and language codes removed, but a different edition part"
+  },
+  "authors_on_shelves": {
+   "value": 2014,
+   "definition": "distinct author slugs on shelf rows"
+  },
+  "author_slugs_in_filenames": {
+   "value": 1934,
+   "definition": "distinct first parts of file names: authors, bodies, or titles of anonymous works"
+  },
+  "works_registry": {
+   "value": 45,
+   "definition": "hand-made work entries in WORKS.yaml, the only place editions of one work are joined"
+  },
+  "translation_signal": {
+   "value": 832,
+   "definition": "yes when the header's Title, Creator, Translator or Publisher names a translator or a translation. A lower bound"
+  },
+  "non_english_files": {
+   "value": 1717,
+   "definition": "files whose languages do not include English"
+  },
+  "completeness": {
+   "value": {
+    "whole-item": 3079,
+    "not-stated": 262,
+    "slice": 35
+   },
+   "definition": "slice = the file name or header says only part of an edition was taken; whole-item = the header says the host's item, or its whole text, is reproduced; not-stated = neither. whole-item means the whole scanned volume, not the whole work"
+  },
+  "formats": {
+   "value": {
+    "txt": 3303,
+    "xml-thml": 38,
+    "txt-tei": 35
+   },
+   "definition": "xml-thml for .xml; txt-tei if the plain-text file carries TEI/CTS markup; otherwise txt"
+  },
+  "text_origin": {
+   "value": {
+    "ocr-or-unstated": 3205,
+    "transcription-or-markup": 171
+   },
+   "definition": "ThML, TEI, or a header that says transcription, against everything else, which is scanned-page OCR or says nothing"
+  },
+  "language_source": {
+   "value": {
+    "header": 2281,
+    "assumed-eng": 1085,
+    "filename": 10
+   },
+   "definition": "header | filename (a code between title and edition) | assumed-eng (no statement; the Library's convention says English)"
+  },
+  "languages_any": {
+   "value": {
+    "eng": 1659,
+    "lat": 649,
+    "fra": 363,
+    "deu": 197,
+    "grc": 135,
+    "rus": 98,
+    "spa": 96,
+    "ita": 86,
+    "por": 46,
+    "nld": 35,
+    "enm": 27,
+    "dan": 25,
+    "cym": 22,
+    "ces": 18,
+    "chu": 18,
+    "hun": 18,
+    "gle": 17,
+    "pol": 17,
+    "gla": 16,
+    "ara": 12,
+    "syr": 12,
+    "gmh": 11,
+    "hrv": 8,
+    "swe": 8,
+    "moh": 6,
+    "grn": 6,
+    "gez": 5,
+    "srp": 5,
+    "was": 4,
+    "wam": 4,
+    "chr": 4,
+    "ang": 3,
+    "tgl": 3,
+    "heb": 3,
+    "nah": 3,
+    "ell": 3,
+    "gml": 3,
+    "pro": 3,
+    "zul": 2,
+    "xcl": 2,
+    "mal": 2,
+    "dum": 2,
+    "kal": 2,
+    "isl": 2,
+    "ron": 2,
+    "hye": 2,
+    "wdt": 2,
+    "ukr": 2,
+    "slv": 2,
+    "got": 2,
+    "kat": 1,
+    "lzh": 1,
+    "jpn": 1,
+    "tup": 1,
+    "oui": 1,
+    "que": 1,
+    "aym": 1,
+    "puq": 1,
+    "omc": 1,
+    "bul": 1,
+    "nci": 1,
+    "tjm": 1,
+    "vie": 1,
+    "orv": 1,
+    "mga": 1,
+    "mri": 1,
+    "del": 1
+   },
+   "definition": "files in which the language is stated or assumed, in any position; a file counts under each"
+  },
+  "languages_first": {
+   "value": {
+    "eng": 1570,
+    "lat": 539,
+    "fra": 352,
+    "deu": 185,
+    "grc": 121,
+    "rus": 96,
+    "spa": 86,
+    "ita": 73,
+    "por": 46,
+    "nld": 29,
+    "enm": 27,
+    "dan": 25,
+    "cym": 22,
+    "ces": 18,
+    "hun": 18,
+    "gle": 17,
+    "gla": 16,
+    "chu": 13,
+    "pol": 12,
+    "ara": 11,
+    "gmh": 11,
+    "hrv": 8,
+    "swe": 7,
+    "syr": 7,
+    "moh": 6,
+    "srp": 5,
+    "gez": 4,
+    "tgl": 3,
+    "wam": 3,
+    "ell": 3,
+    "gml": 3,
+    "grn": 3,
+    "pro": 3,
+    "ang": 2,
+    "zul": 2,
+    "xcl": 2,
+    "mal": 2,
+    "chr": 2,
+    "dum": 2,
+    "isl": 2,
+    "ron": 2,
+    "hye": 2,
+    "ukr": 2,
+    "slv": 2,
+    "got": 2,
+    "heb": 1,
+    "nah": 1,
+    "lzh": 1,
+    "jpn": 1,
+    "bul": 1,
+    "nci": 1,
+    "orv": 1,
+    "mga": 1,
+    "mri": 1,
+    "del": 1
+   },
+   "definition": "files by first language"
+  },
+  "words_by_first_language": {
+   "value": {
+    "eng": 233776289,
+    "lat": 156879551,
+    "fra": 59538071,
+    "grc": 39237424,
+    "deu": 27505839,
+    "spa": 17357161,
+    "ita": 11095748,
+    "rus": 11010143,
+    "por": 6787885,
+    "nld": 5722278,
+    "cym": 4632953,
+    "enm": 3963374,
+    "ces": 3213815,
+    "hun": 3104795,
+    "gle": 2930868,
+    "dan": 2692168,
+    "gmh": 1653073,
+    "syr": 1607837,
+    "chu": 1561825,
+    "ara": 1259080,
+    "gla": 1237107,
+    "pol": 1226973,
+    "swe": 1094569,
+    "wam": 622620,
+    "srp": 601345,
+    "gez": 494051,
+    "hrv": 481068,
+    "got": 474547,
+    "ang": 415774,
+    "hye": 342706,
+    "ell": 302199,
+    "xcl": 274675,
+    "ron": 272911,
+    "zul": 264316,
+    "moh": 258191,
+    "mga": 252601,
+    "grn": 235163,
+    "orv": 214189,
+    "gml": 186144,
+    "pro": 183019,
+    "nci": 137288,
+    "tgl": 110035,
+    "heb": 99588,
+    "dum": 86766,
+    "isl": 65155,
+    "mri": 57058,
+    "bul": 54818,
+    "slv": 51915,
+    "ukr": 32475,
+    "del": 29046,
+    "chr": 26128,
+    "mal": 25511,
+    "nah": 16000,
+    "lzh": 764,
+    "jpn": 551
+   },
+   "definition": "words by first language"
+  },
+  "language_detected": {
+   "value": {
+    "eng": 1728,
+    "lat": 576,
+    "fra": 285,
+    "deu": 183,
+    "cyrillic": 120,
+    "spa": 101,
+    "ita": 79,
+    "greek": 61,
+    "unclear": 55,
+    "por": 38,
+    "nld": 29,
+    "dan": 24,
+    "cym": 21,
+    "hrv": 16,
+    "ces": 15,
+    "arabic": 10,
+    "hun": 10,
+    "swe": 8,
+    "pol": 6,
+    "armenian": 3,
+    "malayalam": 2,
+    "ron": 2,
+    "ethiopic": 1,
+    "cjk": 1,
+    "katakana": 1,
+    "isl": 1
+   },
+   "definition": "commonest language by stop-words in five 24 kB samples, or the script when it is not Latin; a check, not an authority"
+  },
+  "assumed_english_not_detected_english": {
+   "value": [
+    "british-and-foreign-bible-society_gospel-in-many-tongues_1930.txt -> unclear",
+    "john-ephesus_lives-eastern-saints-po17_brooks1923.txt -> lat",
+    "john-ephesus_lives-eastern-saints-po19-mixed-issue_brooks1926.txt -> lat",
+    "powell-trevelyan_peasants-rising-and-the-lollards_1899.txt -> lat",
+    "ussher_whole-works-v4-discourse-of-the-religion-anciently-professed-by-the-irish_elrington1864.txt -> lat",
+    "wyclif_polemical-works-lat-v2_buddensieg1883.txt -> lat"
+   ],
+   "definition": "files that state no language and do not test as English"
+  },
+  "metadata": {
+   "value": {
+    "title": 3373,
+    "creator": 3372,
+    "translator_editor": 1790,
+    "pub_year": 3318,
+    "publisher": 3332,
+    "archive_id": 3060,
+    "source_url": 1488,
+    "date_added": 3376,
+    "rights_stated": 3375,
+    "languages_stated": 2281
+   },
+   "definition": "files with a value in each field, parsed from the file's own header"
+  },
+  "host_locator": {
+   "value": 3167,
+   "definition": "files whose header gives a host item id or a web address"
+  },
+  "header_present": {
+   "value": {
+    "yes": 3373,
+    "no": 3
+   },
+   "definition": "a Title and a Rights line were read"
+  },
+  "rights": {
+   "value": {
+    "public-domain": 3325,
+    "cc-by-sa": 41,
+    "cc-by": 6,
+    "other-stated": 3,
+    "none": 1
+   },
+   "definition": "licence family read from the file's own rights line"
+  },
+  "pub_year_by_half_century": {
+   "value": {
+    "1500": 16,
+    "1550": 53,
+    "1600": 82,
+    "1650": 125,
+    "1700": 133,
+    "1750": 165,
+    "1800": 410,
+    "1850": 1265,
+    "1900": 1061,
+    "1950": 3,
+    "2000": 5,
+    "none": 58
+   },
+   "definition": "first four-digit year in Publication Date; else in the edition part of the file name"
+  },
+  "pub_year_after_1930": {
+   "value": [
+    "1931 luther_works-v4-selected_various1931.txt [public-domain]",
+    "1932 aphrahat_demonstrations-2-7_hallock1932.txt [public-domain]",
+    "1932 burgess_zanahary-in-south-madagascar_1932.txt [public-domain]",
+    "1932 luther_works-v6-selected_various1932.txt [public-domain]",
+    "1933 knappen_two-elizabethan-puritan-diaries_1933.txt [public-domain]",
+    "1934 watch-tower_1934-year-book-of-jehovahs-witnesses_1934.txt [public-domain]",
+    "1936 niebuhr_moral-man-and-immoral-society_1936.txt [public-domain]",
+    "1937 spanish-bishops_joint-letter-to-the-bishops-of-the-whole-world_1937.txt [public-domain]",
+    "1939 national-catholic-welfare-conference_bishops-program-of-social-reconstruction-20th-anniversary-edition_1939.txt [public-domain]",
+    "1941 galen_oss-file-on-the-bishops-protests-and-balkan-reports_1941-1944.txt [public-domain]",
+    "1941 norway-bishops_norways-fighting-church_1941.txt [cc-by]",
+    "1942 national-association-of-evangelicals_united-evangelical-action-v1-n1_1942.txt [public-domain]",
+    "1943 national-association-of-evangelicals_united-evangelical-action-v2-n2_1943.txt [public-domain]",
+    "1947 doctrina-christiana_manila-1593-tgl-spa_wolf1947.txt [public-domain]",
+    "1949 maurin_catholic-radicalism-phrased-essays_1949.txt [other-stated]",
+    "1969 catholic-worker_v37-no2-june-1969.txt [other-stated]",
+    "1994 luther_small-catechism_smith1994.txt [public-domain]",
+    "1995 all-saints-bristol_pre-reformation-records-part1_burgess1995.txt [cc-by-sa]",
+    "2000 all-saints-bristol_pre-reformation-records-part2_burgess2000.txt [cc-by-sa]",
+    "2004 all-saints-bristol_pre-reformation-records-part3_burgess2004.txt [cc-by-sa]",
+    "2004 hetum_history-of-the-tartars-flower-of-histories-of-the-east_bedrosian2004.txt [public-domain]",
+    "2011 lausanne-movement_cape-town-commitment_2011.txt [other-stated]",
+    "2023 ocorrain_catholic-church-and-the-irish-state-1916-1973_2023.txt [cc-by]"
+   ],
+   "definition": "files whose stated year is after 1930"
+  },
+  "structure": {
+   "value": {
+    "none": 1491,
+    "headings": 1133,
+    "described": 679,
+    "thml": 38,
+    "tei": 35
+   },
+   "definition": "thml or tei markup; headings = two or more chapter-type heading lines in the samples; described = no headings seen, but the registry describes the sections in words; none"
+  },
+  "curated_divisions": {
+   "value": 54,
+   "definition": "files with a hand-checked division plan in Sandbox/answering-library/curation/"
+  },
+  "finding_guides": {
+   "value": 1,
+   "definition": "texts with a finding guide in cic/renderings/guides/"
+  },
+  "ocr_band": {
+   "value": {
+    "usual": 2259,
+    "below": 584,
+    "far-below": 357,
+    "not-rated": 121,
+    "unreadable-sample": 55
+   },
+   "definition": "ocr_wordlike against the upper quartile of files in the same detected language: usual (within 0.08), below (0.08 to 0.20 under), far-below (more than 0.20 under); not-rated when fewer than 25 files share the language; unreadable-sample when no language could be recognised, which is either heavy OCR damage or a language outside the detector's list. A screen for choosing what to look at, not a verdict"
+  },
+  "ocr_note": {
+   "value": {
+    "(blank)": 1514,
+    "good": 1421,
+    "poor": 338,
+    "mixed": 103
+   },
+   "definition": "the librarian's own words in the registry or header: good, poor, mixed (both) or none"
+  },
+  "ocr_note_against_score": {
+   "value": {
+    "good": 0.962,
+    "mixed": 0.951,
+    "poor": 0.856
+   },
+   "definition": "English files only: median ocr_wordlike for files the librarian called good, mixed or poor. A test of the score"
+  },
+  "ocr_band_by_language": {
+   "value": {
+    "lat": {
+     "far-below": 122,
+     "below": 146,
+     "usual": 308
+    },
+    "fra": {
+     "usual": 189,
+     "far-below": 22,
+     "below": 74
+    },
+    "eng": {
+     "below": 205,
+     "usual": 1417,
+     "far-below": 106
+    },
+    "greek": {
+     "below": 9,
+     "far-below": 26,
+     "usual": 26
+    },
+    "deu": {
+     "below": 48,
+     "usual": 112,
+     "far-below": 23
+    },
+    "cyrillic": {
+     "below": 31,
+     "usual": 61,
+     "far-below": 28
+    },
+    "nld": {
+     "usual": 18,
+     "below": 7,
+     "far-below": 4
+    },
+    "spa": {
+     "usual": 59,
+     "far-below": 20,
+     "below": 22
+    },
+    "por": {
+     "usual": 25,
+     "below": 13
+    },
+    "ita": {
+     "below": 29,
+     "usual": 44,
+     "far-below": 6
+    }
+   },
+   "definition": "the same bands, by detected language"
+  },
+  "gap_noted": {
+   "value": 46,
+   "definition": "the header or registry uses words for missing pages, a truncation or a part not in the copy. Includes innocent mentions, such as an appendix printed elsewhere; read the note"
+  },
+  "shelf_rows": {
+   "value": 5852,
+   "definition": "assignment rows on all shelf files"
+  },
+  "shelves": {
+   "value": {
+    "with_rows": 310,
+    "empty": 0
+   },
+   "definition": "shelf files in cic/corpus-map/"
+  },
+  "shelf_roles": {
+   "value": {
+    "context": 2081,
+    "antecedent": 131,
+    "transmission": 57,
+    "tradition": 3583
+   },
+   "definition": "rows by role"
+  },
+  "shelf_confidence": {
+   "value": {
+    "assigned": 2895,
+    "provisional": 2305,
+    "needs-ruling": 652
+   },
+   "definition": "rows by confidence"
+  },
+  "shelf_optional_fields": {
+   "value": {
+    "locus_ids": 532,
+    "date": 1067,
+    "language": 1611,
+    "voice_of": 1,
+    "documented_exchange": 1
+   },
+   "definition": "rows that carry each optional field"
+  },
+  "shelf_files_per": {
+   "value": {
+    "1": 2040,
+    "2": 688,
+    "3": 180,
+    "4": 68,
+    "5": 22,
+    "6": 19,
+    "7": 8,
+    "8": 6,
+    "9": 3,
+    "10": 10
+   },
+   "definition": "files by number of shelves (10 means 10 or more)"
+  },
+  "on_no_shelf": {
+   "value": 332,
+   "definition": "files named by no shelf row"
+  },
+  "staging": {
+   "value": {
+    "files_staged": 3037,
+    "rows": 5304,
+    "line_references": 5625
+   },
+   "definition": "the librarian's working rows in cic/corpus-map/_staging/"
+  },
+  "records": {
+   "value": {
+    "by_kind": {
+     "source": 741,
+     "quote": 482,
+     "term": 378,
+     "doctrinal_witness": 209,
+     "force": 193,
+     "story": 138,
+     "figure": 124,
+     "gravity": 104,
+     "demonstration": 103,
+     "contested_claim": 73,
+     "honest_limit": 66,
+     "voice_craft": 12,
+     "world_core": 12,
+     "ambient": 9
+    },
+    "by_world": {
+     "lpc": 427,
+     "gallic": 304,
+     "cappadocian": 279,
+     "witt": 263,
+     "don": 238,
+     "desert": 186,
+     "alx": 183,
+     "syr": 170,
+     "hal": 163,
+     "ijc": 158,
+     "pahc": 151,
+     "rzg": 122
+    },
+    "total": 2644,
+    "source_record_kinds": {
+     "vendored": 451,
+     "unvendored": 288,
+     "None": 2
+    },
+    "line_citations": 3391
+   },
+   "definition": "records/<world>/<kind>/*.md, fixture world left out"
+  },
+  "files_cited_by_records": {
+   "value": 153,
+   "definition": "records that name the file, or cite a source record whose edition names it (source records themselves excluded)"
+  },
+  "files_with_source_record": {
+   "value": 158,
+   "definition": "files named in the edition of a source record"
+  },
+  "files_with_quote": {
+   "value": 82,
+   "definition": "files cited by at least one quote record"
+  },
+  "files_on_tree": {
+   "value": 895,
+   "definition": "census entries (traditions, people, councils) whose data names the file"
+  },
+  "files_used_by_either": {
+   "value": 928,
+   "definition": "cited by a record, named by a source record, or named in the census"
+  },
+  "shelved_but_no_record": {
+   "value": 2875,
+   "definition": "on a shelf; no record or source record names it"
+  },
+  "shelved_but_no_use": {
+   "value": 2125,
+   "definition": "on a shelf; no record and no Tree page names it"
+  },
+  "no_use_no_papers": {
+   "value": 1295,
+   "definition": "no record, no Tree page and no working paper names it: nothing but the Library's own intake has touched it"
+  },
+  "no_shelf_no_use_no_papers": {
+   "value": 262,
+   "definition": "the same, and on no shelf"
+  },
+  "census": {
+   "value": {
+    "movements": 631,
+    "edges": 738,
+    "stories": 63,
+    "eras": 10,
+    "entry_kinds": {
+     "tradition": 353,
+     "person": 259,
+     "cross-church movement": 7,
+     "major-council": 12
+    },
+    "file_mentions": 10375,
+    "rows_with_file_and_lines": 2485
+   },
+   "definition": "the Church Family Tree's data"
+  },
+  "working_papers_scanned": {
+   "value": 18504,
+   "definition": "Build and Archive documents searched"
+  },
+  "broken_names": {
+   "value": {
+    "records": {},
+    "census": {},
+    "shelves": [],
+    "build_papers": {
+     "anf01...xml": 1,
+     "anf01_...xml": 1,
+     "anf02_...xml": 1,
+     "anf02_hermas-...xml": 1,
+     "anf04_....xml": 1,
+     "anf04_...xml": 1,
+     "anf06_...xml": 2,
+     "anf06_gregory-thaumaturgus-...xml": 2,
+     "anf08...xml": 1,
+     "duwayhi_...shartuni1890.txt": 2,
+     "monumenta-vetera-donatistarum_303-340_migne-pl8.txt": 1,
+     "npnf102_...xml": 1,
+     "npnf104_...xml": 2,
+     "npnf106_...xml": 1,
+     "npnf201_...xml": 1,
+     "npnf204_...xml": 1,
+     "npnf211_...xml": 1,
+     "npnf214_...xml": 1,
+     "oldendorp_...bossart1777.txt": 1,
+     "van-braght_martyrs-mirror_sohm1886.txt": 17
+    }
+   },
+   "definition": "names of texts that are not in the Library: for records and papers, names after cic/texts/; for the census, any .txt or .xml name except a host's own _djvu.txt"
+  },
+  "identical_files": {
+   "value": 0,
+   "definition": "files with the same SHA-256 as another"
+  },
+  "shared_archive_ids": {
+   "value": {
+    "corpusscriptoru18wiengoog": [
+     "augustine_contra-mendacium-lat_zycha1900-csel41-tei.txt",
+     "augustine_de-agone-christiano-lat_zycha1900-csel41-tei.txt",
+     "augustine_de-bono-coniugali-lat_zycha1900-csel41-tei.txt",
+     "augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt",
+     "augustine_de-mendacio-lat_zycha1900-csel41-tei.txt",
+     "augustine_de-opere-monachorum-lat_zycha1900-csel41-tei.txt",
+     "augustine_de-sancta-virginitate-lat_zycha1900-csel41-tei.txt",
+     "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt"
+    ],
+    "djelovanje_franjevaca_u_bosni_i_hercegovini_svezak_i-1881-batinic": [
+     "batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv1-vikarija-1235-1517-hrv_zagreb1881.txt",
+     "batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv2-provincija-1517-1699-hrv_zagreb1883.txt",
+     "batinic_djelovanje-franjevaca-u-bosni-i-hercegovini-sv3-provincija-1700-1835-hrv_zagreb1887.txt"
+    ],
+    "epistulaeimperat01gnth": [
+     "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895.txt"
+    ],
+    "corpusscriptoru22wiengoog": [
+     "commodian_carmen-apologeticum-lat_dombart1887-csel-tei.txt",
+     "commodian_instructiones-lat_dombart1887-csel-tei.txt"
+    ],
+    "corpusscriptor203cypruoft": [
+     "cyprian_ad-demetrianum-lat_hartel1868-csel3-tei.txt",
+     "cyprian_ad-donatum-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-bono-patientiae-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-disciplina-et-habitu-virginum-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-lapsis-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-mortalitate-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt",
+     "cyprian_de-zelo-et-livore-lat_hartel1868-csel3-tei.txt",
+     "cyprian_epistulae-lat_hartel1871-csel3-tei.txt",
+     "cyprian_quod-idola-dii-non-sint-lat_hartel1868-csel3-tei.txt",
+     "cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei.txt"
+    ],
+    "corpusscriptoru16wissgoog": [
+     "cyprian_de-dominica-oratione-lat_hartel1868-csel3-tei.txt",
+     "cyprian_sententiae-episcoporum-lat_hartel1868-csel3-tei.txt"
+    ],
+    "LociTheologici": [
+     "gerhard-johann_loci-theologici-front-matter-and-vita-lat_preuss1863.txt",
+     "gerhard-johann_loci-theologici-t1-lat_preuss1863.txt"
+    ],
+    "siustiniapologia00just": [
+     "justin-martyr_first-apology-grc_rauschen1911.txt",
+     "justin-martyr_second-apology-grc_rauschen1911.txt"
+    ],
+    "CorpusScriptorumEcclesiasticorumLatinorum26": [
+     "optatus_appendix-decem-monumentorum-lat_ziwsa1893-csel26-tei.txt",
+     "optatus_libri-vii-lat_ziwsa1893-csel26-tei.txt"
+    ],
+    "B-001-028-092-093-ALL": [
+     "put_n01-rus_1925.txt",
+     "put_n02-rus_1926.txt",
+     "put_n03-rus_1926.txt",
+     "put_n04-rus_1926.txt",
+     "put_n05-rus_1926.txt",
+     "put_n06-rus_1927.txt",
+     "put_n07-rus_1927.txt",
+     "put_n08-rus_1927.txt",
+     "put_n09-rus_1928.txt",
+     "put_n10-rus_1928.txt",
+     "put_n11-rus_1928.txt",
+     "put_n12-rus_1928.txt",
+     "put_n13-rus_1928.txt",
+     "put_n14-rus_1928.txt",
+     "put_n15-rus_1929.txt",
+     "put_n16-rus_1929.txt",
+     "put_n17-rus_1929.txt",
+     "put_n18-rus_1929.txt",
+     "put_n19-rus_1929.txt",
+     "put_n20-rus_1930.txt",
+     "put_n21-rus_1930.txt",
+     "put_n22-rus_1930.txt",
+     "put_n23-rus_1930.txt",
+     "put_n24-rus_1930.txt",
+     "put_n25-rus_1930.txt"
+    ],
+    "creedsofchriste03scha": [
+     "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "schaff_gallican-confession-fra-eng_1877.txt"
+    ],
+    "quellenundforsch12deutuoft": [
+     "vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt",
+     "vonsoden_prosopographie-afrikanischer-episkopat-deu_1909.txt",
+     "vonsoden_streit-rom-karthago-ketzertaufe-deu_1909.txt"
+    ]
+   },
+   "definition": "host items named by more than one file"
+  },
+  "near_duplicate_groups": {
+   "value": 33,
+   "definition": "five-word runs beginning with selected letter pairs are compared across files. near-duplicate: at least half of the smaller file's runs (and 15 or more) are in the other; partial: a tenth to a half. Different translations of one work, and badly scanned twins, are not caught"
+  },
+  "near_duplicate_files": {
+   "value": 66,
+   "definition": "files in those groups"
+  },
+  "near_duplicate_list": {
+   "value": [
+    [
+     "acta-martyrum-selecta_gebhardt1902.txt",
+     "gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt"
+    ],
+    [
+     "audollent_carthage-romaine-146-av-jc-698-ap-jc-fra_1901.txt",
+     "audollent_carthage-romaine-fra_1901.txt"
+    ],
+    [
+     "augustine_de-catechizandis-rudibus-lat-eng_christopher1926.txt",
+     "augustine_de-catechizandis-rudibus-lat_krueger1893.txt"
+    ],
+    [
+     "augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
+     "augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt"
+    ],
+    [
+     "augustine_sermones-341-396-et-appendix-lat_migne-pl39.txt",
+     "caesarius-arles_sermons-pseudo-augustinian_migne-pl39.txt"
+    ],
+    [
+     "beardsley_life-and-correspondence-of-samuel-seabury_1881.txt",
+     "beardsley_life-and-correspondence-of-samuel-seabury_2nd-ed1881.txt"
+    ],
+    [
+     "book-of-concord_symbolical-books-evangelical-lutheran-church_jacobs1911.txt",
+     "melanchthon_apology-augsburg-confession_bente-dau1921.txt"
+    ],
+    [
+     "calvinistic-methodists-wales_history-constitution-rules-and-confession-of-faith_hughes1827.txt",
+     "calvinistic-methodists-wales_history-constitution-rules-confession_1834.txt"
+    ],
+    [
+     "cambridge-synod_cambridge-platform-1648-and-confession-1680_1850.txt",
+     "mather-cotton_magnalia-christi-americana-v2_1853.txt"
+    ],
+    [
+     "chronica-minora-liber-genealogus_mommsen1892.txt",
+     "prosper_chronica-minora-1-lat_mommsen1892.txt"
+    ],
+    [
+     "collectio-avellana_epistulae-imperatorum-pontificum-pars1-lat_guenther1895-csel35.txt",
+     "collectio-avellana_epistulae-imperatorum-pontificum-v1-lat_guenther1895.txt"
+    ],
+    [
+     "commodian_carmina-lat_dombart-csel15.txt",
+     "lucifer-cagliari_opuscula-lat_hartel1886-csel14.txt"
+    ],
+    [
+     "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-takhshash-yakatit_budge1928.txt",
+     "ethiopian-synaxarium_book-of-saints-ethiopian-church-v2-v4-microform_budge1928.txt"
+    ],
+    [
+     "fox_journal-v1_ellwood-text-pickard1901.txt",
+     "penn_brief-account-of-the-rise-and-progress-of-the-quakers_1834.txt"
+    ],
+    [
+     "free-church-of-scotland_subordinate-standards-and-authoritative-documents_johnstone-hunter-c1867.txt",
+     "westminster-assembly_confession-catechisms-standards_nelson1877.txt"
+    ],
+    [
+     "greene_manuel-matamoros-and-his-fellow-prisoners_london1863.txt",
+     "greene_manuel-matamoros-his-life-and-death_london1866.txt"
+    ],
+    [
+     "grundtvig_kirkens-gienmaele-first-printing-dan_wahl1825.txt",
+     "grundtvig_udvalgte-skrifter-bd4-kirkens-gienmaele-dan_begtrup1906.txt"
+    ],
+    [
+     "hackett_revolt-of-the-pueblo-indians-of-new-mexico-in-1680_texas-quarterly1911.txt",
+     "texas-state-historical-association_quarterly-v15-no2-with-hackett-revolt-of-the-pueblo-indians_1911.txt"
+    ],
+    [
+     "john-ephesus_ecclesiastical-history-part3_paynesmith1860.txt",
+     "john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt"
+    ],
+    [
+     "jonas-bobbio_life-of-st-columban_munro1895.txt",
+     "pennsylvania_translations-and-reprints-from-the-original-sources-v2-with-twelve-articles_robinson-whitcomb.txt"
+    ],
+    [
+     "kebra-nagast_queen-of-sheba-and-her-only-son-menyelek_budge1922.txt",
+     "kebra-nagast_queen-of-sheba-and-menyelek_budge1922.txt"
+    ],
+    [
+     "kierkegaard_samlede-vaerker-2nd-ed-bd11-sygdommen-til-doden-dan_gyldendal1929.txt",
+     "kierkegaard_sygdommen-til-doden-first-printing-dan_reitzel1849.txt"
+    ],
+    [
+     "lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt",
+     "lactantius_divinae-institutiones-epitome-lat_brandt-csel19.txt"
+    ],
+    [
+     "langlois_collection-historiens-armenie-tome2-fra_1869.txt",
+     "langlois_collection-historiens-armenie-tomes1-2-fra_1867-1869.txt"
+    ],
+    [
+     "mesnage_afrique-chretienne-eveches-ruines-antiques-fra_1912.txt",
+     "mesnage_afrique-chretienne-eveches-ruines-fra_1912.txt"
+    ],
+    [
+     "methodist-conference_minutes-v1-1744-1798_1862.txt",
+     "wesley-j_large-minutes_1850.txt"
+    ],
+    [
+     "monceaux_histoire-litteraire-afrique-chretienne-tome6_1922.txt",
+     "monceaux_histoire-litteraire-afrique-chretienne-tomes6-7-fra_1922-1923.txt"
+    ],
+    [
+     "perry_historical-collections-american-colonial-church-v4-maryland_1878.txt",
+     "perry_historical-collections-american-colonial-church-v5-delaware_1878.txt"
+    ],
+    [
+     "polanco_chronicon-v1-lat_1894.txt",
+     "polanco_chronicon-v5-lat_1897.txt"
+    ],
+    [
+     "ppts-v2_eucherius-breviary-theodosius-procopius-antoninus_stewart1890-97.txt",
+     "procopius_buildings_stewart1888.txt"
+    ],
+    [
+     "rabinowitz_documente-der-national-judischen-christglaubigen-bewegung-deu-heb_delitzsch1884-bodleian.txt",
+     "rabinowitz_documente-der-national-judischen-christglaubigen-bewegung-deu-heb_delitzsch1884-harvard.txt"
+    ],
+    [
+     "schaff_creeds-of-christendom-v3-evangelical-protestant-creeds_1877.txt",
+     "schaff_gallican-confession-fra-eng_1877.txt"
+    ],
+    [
+     "vonsoden_ketzertaufstreit-rom-karthago-deu_1909.txt",
+     "vonsoden_streit-rom-karthago-ketzertaufe-deu_1909.txt"
+    ]
+   ],
+   "definition": "the groups"
+  },
+  "partial_overlap_pairs": {
+   "value": 79,
+   "definition": "pairs sharing a tenth to a half"
+  },
+  "partial_overlap_top": {
+   "value": [
+    "0.48 55 kierkegaard_indovelse-i-christendom-first-printing-dan_reitzel1850.txt | kierkegaard_samlede-vaerker-2nd-ed-bd12-indovelse-i-christendom-dan_gyldendal1929.txt",
+    "0.44 23 uchimura_diary-of-a-japanese-convert_1895.txt | uchimura_how-i-became-a-christian_1922.txt",
+    "0.43 383 libri-symbolici-ecclesiae-orientalis_confessions-grc-lat_kimmel1843.txt | monumenta-fidei-ecclesiae-orientalis_confessions-grc-lat_kimmel1850.txt",
+    "0.42 86 quebec-bishops_mandements-lettres-pastorales-et-circulaires-v1-fra_tetu-gagnon1887.txt | saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1856.txt",
+    "0.39 24 cyprian_de-unitate-ecclesiae-catholicae-lat_hartel1868-csel3-tei.txt | cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+    "0.39 16 cyprian_de-bono-patientiae-lat_hartel1868-csel3-tei.txt | cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+    "0.39 63 bacci_life-of-st-philip-neri-v1_antrobus1902.txt | bacci_life-of-st-philip-neri-v1_faber1847.txt",
+    "0.35 85 augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt | augustine_de-mendacio-lat_zycha1900-csel41-tei.txt",
+    "0.34 170 john-ephesus_lives-eastern-saints-po18_brooks1924.txt | po18_patrologia-orientalis-t18-yahya-ibn-said-histoire-ara-fra_kratchkovsky-vasiliev1924.txt",
+    "0.33 140 mgh-ss-2_scriptores-tomus-2-with-vita-rimberti-vita-anskarii-lat_pertz1829.txt | rimbert_vita-anskarii-accedit-vita-rimberti-lat_waitz1884.txt",
+    "0.32 1129 codex-theodosianus_latinlibrary.txt | theodosianus-16_mommsen-meyer1905.txt",
+    "0.32 56 adair-patrick_true-narrative-of-the-presbyterian-church-in-ireland-1623-1670_killen1866.txt | reid_history-of-the-presbyterian-church-in-ireland-v2_killen1867.txt",
+    "0.32 17 church-of-england_two-liturgies-1549-1552_ketley1844.txt | church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt",
+    "0.31 76 augustine_de-mendacio-lat_zycha1900-csel41-tei.txt | augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+    "0.31 18 valdes-juan_alfabeto-christiano-ita-eng_wiffen1861.txt | wiffen_life-and-writings-of-juan-de-valdes-with-cx-considerations_betts1865.txt",
+    "0.31 39 augustine_de-bono-coniugali-lat_zycha1900-csel41-tei.txt | augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
+    "0.30 69 baird-samuel_collection-of-the-acts-deliverances-and-testimonies-presbyterian_1856.txt | presbyterian-church-usa_records-1706-1788_1841.txt",
+    "0.29 26 latter-day-saints_doctrine-and-covenants_kirtland1835.txt | smith-joseph_history-of-the-church-v1_roberts1902.txt",
+    "0.29 21 bell_documents-on-christian-unity-1920-24_1924.txt | christian-east_v3-no1-march-1922.txt",
+    "0.29 81 cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt | cyprian_testimoniorum-libri-tres-adversus-judaeos-lat_hartel1868-csel3-tei.txt",
+    "0.29 37 augustine_de-bono-coniugali-lat_zycha1900-csel41-tei.txt | augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+    "0.29 84 john-ephesus_lives-eastern-saints-po17_brooks1923.txt | john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt",
+    "0.29 16 church-of-england_book-of-common-prayer_oxford1706.txt | kings-chapel_liturgy-collected-principally-from-the-book-of-common-prayer_1785.txt",
+    "0.28 52 augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt | augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
+    "0.28 150 arnobius_adversus-nationes-lat_reifferscheid-csel4.txt | arnobius_adversus-nationes-lat_reifferscheid1875-csel-tei.txt",
+    "0.28 27 gabotto_valdesi-catari-streghe-in-piemonte-ita_1900.txt | societe-histoire-vaudoise_bulletin-no18-fra-ita_1900.txt",
+    "0.28 15 cyprian_de-exhortatione-martyrii-lat_hartel1868-csel3-tei.txt | cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+    "0.28 15 church-of-england_liturgical-services-elizabeth-1559_clay1847.txt | church-of-scotland_scottish-liturgy-1637-book-of-common-prayer_cooper1904.txt",
+    "0.28 31 groves_journal-of-a-residence-at-bagdad-1830-1831_1832.txt | groves_memoir-of-anthony-norris-groves_3rd-ed1859.txt",
+    "0.27 24 augustine_de-agone-christiano-lat_zycha1900-csel41-tei.txt | augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
+    "0.27 43 augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt | augustine_de-opere-monachorum-lat_zycha1900-csel41-tei.txt",
+    "0.27 19 cardim-fernao_do-principio-e-origem-dos-indios-do-brazil-por_rio1881.txt | cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt",
+    "0.27 27 gebhardt_acta-martyrum-selecta-lat-grc-deu_1902.txt | knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+    "0.27 49 augustine_de-fide-et-operibus-lat_zycha1900-csel41-tei.txt | augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+    "0.27 42 augustine_de-opere-monachorum-lat_zycha1900-csel41-tei.txt | augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+    "0.27 37 briggs-trial_case-against-professor-briggs-pt3_1893.txt | briggs_defence-before-the-presbytery-of-new-york_1893.txt",
+    "0.26 48 augustine_contra-mendacium-lat_zycha1900-csel41-tei.txt | augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt",
+    "0.25 52 augustine_de-fide-et-symbolo-de-opere-monachorum-et-al-lat_zycha-csel41.txt | augustine_de-sancta-virginitate-lat_zycha1900-csel41-tei.txt",
+    "0.25 16 cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt | cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+    "0.25 74 mgh-ss-2_scriptores-tomus-2-with-vita-rimberti-vita-anskarii-lat_pertz1829.txt | nithard_historiarum-libri-iv_pertz-muller1907.txt",
+    "0.25 187 cyprian_epistulae-lat_hartel1871-csel3-tei.txt | cyprian_opera-omnia-critical_hartel-csel3-pars1-2.txt",
+    "0.25 353 lactantius_divinae-institutiones-epitome-csel19-second-scan-lat_brandt1890.txt | lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+    "0.24 24 acta-martyrum-selecta_gebhardt1902.txt | knopf_ausgewaehlte-maertyrerakten-lat-grc-deu_krueger1929.txt",
+    "0.23 43 augustine_contra-mendacium-lat_zycha1900-csel41-tei.txt | augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+    "0.23 40 augustine_de-catechizandis-rudibus-lat_krueger1893.txt | augustine_opera-minora-catechetica-lat_migne-pl40.txt",
+    "0.23 20 augustine_de-agone-christiano-lat_zycha1900-csel41-tei.txt | augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+    "0.22 45 augustine_de-sancta-virginitate-lat_zycha1900-csel41-tei.txt | augustine_opera-sect-v-pars-iii-lat_zycha1900-csel41.txt",
+    "0.22 86 augustine_sermones-guelferbytani-lat_morin1917.txt | augustine_sermones-post-maurinos-reperti-lat_morin1930.txt",
+    "0.20 27 mott_decisive-hour-of-christian-missions_1910.txt | world-missionary-conference_edinburgh-1910-v1-report-of-commission-1_1910.txt",
+    "0.20 220 lactantius_divinae-institutiones-epitome-lat_brandt-csel19.txt | lactantius_divinae-institutiones-lat_brandt1890-csel-tei.txt",
+    "0.20 23 severus-al-muqaffa_history-patriarchs-coptic-church-v1_evetts1904.txt | synaxaire-arabe-jacobite_po1-thout-babeh-synaxaire-ethiopien-fra_basset-guidi1907.txt",
+    "0.19 94 matthew-of-edessa_chronique-with-gregory-the-priest-fra_dulaurier1858.txt | rhc-armeniens_documents-armeniens-t1-fra_academie1869.txt",
+    "0.18 16 muller_life-of-trust_wayland1868.txt | muller_narrative-of-the-lords-dealings-pt4_1856.txt",
+    "0.18 29 saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1688.txt | saint-vallier_estat-present-de-l-eglise-et-de-la-colonie-francoise-fra_1856.txt",
+    "0.18 52 john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt | po18_patrologia-orientalis-t18-yahya-ibn-said-histoire-ara-fra_kratchkovsky-vasiliev1924.txt",
+    "0.17 220 codex-canonum-ecclesiae-africanae_bruns-pars1-1839.txt | collectio-canonum-ecclesiae-hispanae-toledo-iii-lat_1808.txt",
+    "0.17 23 cardim-fernao_narrativa-epistolar-de-uma-viagem-e-missao-jesuitica-por_lisboa1847.txt | cardim-fernao_tratados-da-terra-e-gente-do-brasil-por_rio1925.txt",
+    "0.16 162 origen_opera-omnia-t7-pamphilus-apologia-pg17-grc-lat_migne1857.txt | pamphilus_apologia-pro-origene-rufinus-lat_lommatzsch1846.txt",
+    "0.16 81 las-casas_apologetica-historia-de-las-indias-spa_serrano-y-sanz1909.txt | las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt",
+    "0.16 34 jacopone-da-todi_laude-ita_ferri1915.txt | underhill_jacopone-da-todi-poet-and-mystic_beck1919.txt"
+   ],
+   "definition": "the strongest partial overlaps"
+  },
+  "files_with_decode_faults": {
+   "value": 2,
+   "definition": "files with a byte sequence that is not valid UTF-8, or a stored U+FFFD"
+  }
+ },
+ "seconds": 173
+}

@@ -69,8 +69,9 @@ HEADING = re.compile(r"^[ \t]*(?:CHAPTER|Chapter|CHAP\.?|Chap\.|BOOK|Book|CAPUT|
                      r"Psalm|LETTER|Letter|SERMON|Sermon|HOMILY|Homily|EPISTOLA|Epistola|ГЛАВА|Глава|ΚΕΦΑΛΑΙΟΝ|KAPITOLA|ROZDZIA[ŁL]|"
                      r"§)\s*[\dIVXLCivxlc]{1,8}", re.M)
 # Selected five-word runs: the same run in two files means shared text. One pattern a prefix, so each search is fast.
-RUNS = [re.compile(p + r"\W+\w+\W+\w+\W+\w+\W+\w+") for p in
-        (r" qu[a-zà-ÿ]{5,}", r" vi[a-zà-ÿ]{5,}", r" zu[a-zà-ÿ]{5,}", r" πρ\w{5,}", r" свя\w{3,}", r" при\w{4,}")]
+RUNS = {script: [re.compile(p + r"\W+\w+\W+\w+\W+\w+\W+\w+") for p in heads] for script, heads in {
+    "LATIN": (r" qu[a-zà-ÿ]{5,}", r" vi[a-zà-ÿ]{5,}", r" zu[a-zà-ÿ]{5,}"), "GREEK": (r" πρ\w{5,}", r" qu[a-z]{5,}"),
+    "CYRILLIC": (r" свя\w{3,}", r" при\w{4,}")}.items()}
 WORD = re.compile(r"[^\W\d_]{4,}")
 WORDS = re.compile(r"\w+")
 TAG = re.compile(r"<[^>]+>")
@@ -386,8 +387,8 @@ def main() -> None:
         part = samples(plain, 0 if xml else start)
         sample_words[path.name] = Counter(WORD.findall(part.lower()))
         df.update(sample_words[path.name].keys())
-        runs[path.name] = {hash(tuple(WORDS.findall(r))) for run in RUNS for r in run.findall(plain)}
         script, lang = detect(part)
+        runs[path.name] = {hash(tuple(WORDS.findall(r))) for run in RUNS.get(script, RUNS["LATIN"]) for r in run.findall(plain)}
         stated = stated_languages(head.get("Language", ""))
         bits = path.stem.split("_")
         code = re.search(r"-((?:[a-z]{3})(?:-[a-z]{3})*)$", bits[1]) if len(bits) > 2 else None

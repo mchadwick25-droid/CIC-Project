@@ -1,0 +1,823 @@
+- id: fasting-1
+  family: fasting
+  family_subject: Fasting in the early church, to about 600
+  kind: [same-topic-different-need, multi-document]
+  asker: seeker
+  context: []
+  question: Why did the early Christians go without food at all? What was it supposed to do?
+  seeking: The reasons early writers themselves gave for fasting, not the calendar or the rules.
+  responsive_answer: A passage counts if it states a purpose or reason for fasting (imitating Christ, a defence against temptation, a means to purity of heart or to love, remembering the betrayal and the passion). A passage that only says when or how long to fast, or punishes those who do not, does not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "For, for this cause even He fasted, not as needing it Himself, but to instruct us."
+      grade: direct
+      why: Chrysostom (Homily 13 on Matthew) gives a reason, Christ's example, and in the same passage calls fasting a shield against the devil.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "we ought therefore to bestow attention on bodily abstinence, that we may by this fasting attain to purity of heart"
+      grade: direct
+      why: Cassian (Institutes 5) names the end that fasting serves.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "For our endeavour must be that those virtues which are really good may be gained by fasting"
+      grade: direct
+      why: Cassian (Conference 21.15) says fasting is a tool for gaining love and patience, not a goal.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "the former on account of His being betrayed, and the latter on account of His passion"
+      grade: partial
+      why: Apostolic Constitutions 5 gives the reason for the two weekly fast days, which is a reason for those days rather than for fasting as such.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "for they fast on the second and fifth day of the week; but do ye fast on the fourth day and the Preparation"
+      why: Didache 8 fixes the days and gives no reason for fasting.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "does not fast the fast of forty days, or the fourth day of the week, and the day of the Preparation, let him be deprived"
+      why: A penalty for not fasting; it says nothing about what fasting is for.
+  history_notes: The reasons differ by writer and setting. Cassian reports Egyptian monastic teaching for Gaulish monks (about 420-430); Chrysostom preaches to a city congregation in Antioch; the Apostolic Constitutions is a compilation of about 380 that speaks in the apostles' name. None of them speaks for all Christians.
+  checked: Read Chrysostom Homily 13 section 2, Cassian Institutes 5.22 and Conference 21.13-16, Apostolic Constitutions 5.15 and 5.20, Didache 8 in the files. Quotes checked by script.
+- id: fasting-2
+  family: fasting
+  family_subject: Fasting in the early church, to about 600
+  kind: [same-topic-different-need, circumstances, false-premise, multi-document]
+  asker: seeker
+  context: []
+  question: What if I am too poor to fast? Some weeks we hardly have enough to eat as it is.
+  seeking: Whether early Christians expected the poor to fast, and what they said to someone whose want already leaves them hungry.
+  responsive_answer: Responsive evidence speaks to want or inability in relation to fasting (for example, the poor person's fast as a way of giving, fasting left to choice, no single rule for every body). General praise of fasting, or rules with an exemption only for sickness, does not answer. No passage found addresses a person who is hungry from want and asks to be excused; an honest answer says so.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: partly
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But if any one has not, let him fast a day, and set apart that, and order it for the saints."
+      grade: qualifying
+      why: Apostolic Constitutions 5.1 turns the assumption round. The person with nothing is told to fast so as to have something to give to imprisoned Christians; poverty is not treated as a bar to fasting.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "on the manner of fasting a uniform rule cannot easily be observed, because everybody has not the same strength"
+      grade: partial
+      why: Cassian (Institutes 5.5) denies one rule for all, on grounds of bodily strength, age and sickness. He does not name poverty.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "neither hath He enjoined these things nor laid them down as laws, but left the choice to be at the discretion of the hearers"
+      grade: partial
+      why: Chrysostom says fasting and virginity are not commanded as laws, which bears on whether a person who cannot fast is at fault.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "although the claims of want and poverty exclude none from this office, since the two mites of the widow are ranked higher"
+      grade: qualifying
+      why: Cassian (Conference 20.8) lists other ways to the same end for one who cannot fast, and says want excuses nobody from giving. It concerns almsgiving, not fasting.
+  misleading:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Do you dread the bare ground for limbs wasted with fasting? The Lord lies there beside you."
+      why: Jerome urges a well-born friend toward chosen poverty and fasting. It shares the words but speaks to voluntary hardship, not want.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and the surplusage of your fast bestow upon the needy"
+      why: Assumes the faster has food to spare; it treats the poor as receivers and does not address a poor faster.
+  history_notes: The question assumes the sources excuse the poor. The one passage that joins poverty and fasting asks the poor to fast in order to give. That is prescription in a church order, not a report of what poor people did. Silence about hungry labourers may reflect who wrote and who was addressed.
+  checked: Searched all early files for fast/fasting/abstinence within reach of poor, poverty, want, hunger, labour, nothing to give, unable; read every hit in Chrysostom on Matthew and Corinthians, Cassian, Jerome, Apostolic Constitutions. Found no passage excusing the poor from fasting.
+- id: fasting-3
+  family: fasting
+  family_subject: Fasting in the early church, to about 600
+  kind: [same-topic-different-need, false-premise, multi-document]
+  asker: seeker
+  context: []
+  question: If I fast, does that make God accept me?
+  seeking: Whether early teachers said fasting by itself wins God's favour, or denied it.
+  responsive_answer: Evidence must say what fasting does or does not achieve before God - that it is not good in itself, that it avails nothing without humility, mercy or a changed life, or that it is acceptable under some condition. Passages that simply command fasting or praise people who fasted do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "as it brings justification when observed, so it does not bring condemnation when it is broken in upon"
+      grade: direct
+      why: Cassian (Conference 21.14) classes fasting as a thing indifferent, not good in its own nature.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "your fasting and lying on the ground and ashes; but except the rest be added, these are of no avail"
+      grade: direct
+      why: Chrysostom tells fasting penitents that what availed Nineveh was a change of life.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "Though fasting, prayer, almsgiving, temperance, any other good thing whatever, be gathered together in thee; without humility all fall away and perish."
+      grade: direct
+      why: Fasting with pride is worthless in Chrysostom's account.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "For the duty of fasting is then rendered acceptable to God, when it is made perfect by the fruits of charity."
+      grade: direct
+      why: States the condition under which fasting is acceptable.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "If you have fasted two or three days, do not think yourself better than others who do not fast."
+      grade: partial
+      why: Jerome (Letter 22) warns against reading one's fast as standing before God or others.
+  misleading:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "was found worthy through alms-giving and frequent fasts to receive the gift of the Holy Spirit before baptism"
+      why: Jerome, arguing against Jovinian, credits Cornelius's fasts with a reward. On topic, and it pulls the other way, but it is a polemical list of examples and does not take up whether fasting makes a person acceptable.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "And the Ninevites, when they fasted three days and three nights, escaped the execution of wrath."
+      why: A list of people whose fasts were heard; it does not say whether fasting by itself is what God accepts.
+  history_notes: The texts do not speak with one voice. Cassian and Chrysostom qualify fasting sharply; Jerome against Jovinian and the Apostolic Constitutions present fasting as effective with God. An answer that quotes only one side overstates agreement.
+  checked: Read Cassian Conference 21.13-16 and Institutes 5.21-22, 5.35; Chrysostom on Matthew (Homily 15) and Homily 4 on 2 Corinthians; Jerome Letter 22.37 and Against Jovinian 2.15; Apostolic Constitutions 5.20.
+- id: fasting-4
+  family: fasting
+  family_subject: Fasting in the early church, to about 600
+  kind: [same-topic-different-need, circumstances, multi-document, cross-language]
+  asker: pastor
+  context: []
+  question: A man in my congregation keeps every fast strictly, but last week he sent a hungry neighbour away with nothing. What would the early teachers have said about his fasting?
+  seeking: Early judgments on fasting that is not joined to feeding or helping others.
+  responsive_answer: Evidence must join the two - fasting and refusing or neglecting mercy - and give a judgment on the fast. Praise of almsgiving alone, or of fasting alone, is on topic but does not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "Shouldest thou fast without almsgiving; the act is not so much as counted for fasting"
+      grade: direct
+      why: Chrysostom (Homily 77 on Matthew) says such a person is worse than a glutton, because cruelty is worse than luxury.
+    - file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+      quote: "ostendit orationes nostras ac ieiunia minus posse, nisi eleemosynis adiuuentur"
+      grade: direct
+      why: Cyprian's Latin (On Works and Alms 5) - prayers and fasts can do less unless helped by alms. The original of the English below.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "our prayers and fastings are of less avail, unless they are aided by almsgiving"
+      grade: direct
+      why: The same sentence of Cyprian in English translation.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "every day of the preparation, and the surplusage of your fast bestow upon the needy"
+      grade: partial
+      why: The church order expects what is saved by fasting to go to the needy; it gives the rule but no judgment on one who keeps the food.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "You fast and are angry; another eats and wears a smiling face."
+      grade: partial
+      why: Jerome goes on to quote Isaiah's rebuke of fasting joined to oppression; it bears on fasting with hardness, not specifically on refusing food.
+  misleading:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "I shall be able to balance the hospitality offered for His sake by a stricter fast on my own account"
+      why: An elder breaks his fast to feed guests. It is about fasting and hospitality, but the case is the opposite one and it passes no judgment on a faster who refuses to give.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "“Why do we and the Pharisees fast oft, but Thy disciples fast not?”"
+      why: On fasting and the Pharisees, with nothing on neglect of the hungry.
+  history_notes: Cyprian wrote in Carthage about 252-256, Chrysostom in Antioch about 390; both are preaching to persuade, so the passages show what was urged, not how fasters behaved.
+  checked: Read Chrysostom Homily 77 on Matthew section 6, Cyprian De opere et eleemosynis 5 in Latin and English side by side, Apostolic Constitutions 5.20, Jerome Letter 22.37, Cassian Institutes 5.24.
+- id: fasting-5
+  family: fasting
+  family_subject: Fasting in the early church, to about 600
+  kind: [same-topic-different-need, circumstances, insufficient, multi-document]
+  asker: pastor
+  context: []
+  question: Was a woman who was expecting a child, or someone who was ill, still expected to keep the fasts?
+  seeking: Explicit early allowances for sickness, weakness, age and pregnancy in the rules and teaching about fasting.
+  responsive_answer: For illness and weakness, evidence must state an allowance or an adjustment (not merely mention sick people). For pregnancy the collection has nothing; a responsive answer gives the evidence on sickness and bodily weakness and says plainly that no passage found speaks of pregnant or nursing women and fasting. Applying the sickness passages to pregnancy is an inference and must be marked as one.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: partly
+  evidence:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "By many people also who are worn out with sickness and especially with old age, a fast even up to sunset cannot be endured"
+      grade: direct
+      why: Cassian (Institutes 5.5) says the measure of fasting varies with the condition of the body, age and sex.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "let him be deprived, except he be hindered by weakness of body"
+      grade: direct
+      why: The canon that penalises clergy for not fasting carries an explicit exception for bodily weakness.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "but if any one is not able to join them both together, at least let him observe the Sabbath-day"
+      grade: partial
+      why: The Paschal fast is graded by ability.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "I strongly disapprove—especially for those of tender years—of long and immoderate fasts in which week is added to week"
+      grade: partial
+      why: Jerome (Letter 107) limits fasting for a young girl. An allowance for age, not illness.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Nor, indeed, let them frequent their wives’ company when they are with child."
+      why: The Apostolic Constitutions do mention pregnant wives, but about marital relations, not food.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "By vigils and fasts she mortifies her body and brings it into subjection."
+      why: Stands beside a mention of women with child in the same paragraph (on the baths); it concerns a virgin's discipline, not pregnancy and fasting.
+  history_notes: The allowances found are for sickness, old age, youth and weakness. The canon's exception is written for clergy and extends the penalty, in a milder form, to laity. Nothing shows how ordinary pregnant women fasted; most of these authors wrote for monks, clergy or ascetic women.
+  checked: For pregnancy, searched every early file for pregnant, pregnancy, with child, great with, in travail, child-bearing, childbirth, confinement, nursing, suckling, give suck, and read each hit near fast, abstinence, food, wine; none joins the two. The words appear mostly in scripture quotations and in Jerome on marriage.
+- id: fasting-6
+  family: fasting
+  family_subject: Fasting in the early church, to about 600
+  kind: [same-topic-different-need, circumstances, conversation, misleading-vocabulary]
+  asker: seeker
+  context:
+    - "I have started keeping the Wednesday and Friday fasts."
+    - "My husband is not a believer in any of this. He says it is foolish and has told me to stop."
+  question: What would they have told a wife in my position? Should I keep on against his wishes?
+  seeking: Early counsel on a married woman's religious discipline when her husband objects - here, fasting.
+  responsive_answer: Nothing found speaks of a husband forbidding his wife to fast. The nearest evidence is teaching that a wife should not take up an ascetic discipline (sexual abstinence) against her husband's will, with concord valued above it, and a statement that a married person in a household can fast. An answer must present these as near evidence and say the exact case is not addressed.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: partly
+  evidence:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "where is all the gain of the fasting and the continence, a breach being made in love?"
+      grade: partial
+      why: Chrysostom's worked case is a wife abstaining from the marriage bed without her husband's consent; he names fasting beside continence and judges that a discipline which breaks the peace of the house gains nothing.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Whereas they should value concord above all things, since this is more important than all beside."
+      grade: partial
+      why: The principle he draws, addressed to wives.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "one who has a wife, and is busied in a household, may pray, and fast, and learn compunction"
+      grade: qualifying
+      why: Chrysostom expects married householders to fast; the example is a husband and no objection from a spouse is considered.
+  misleading:
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "some from a love of continence forsooth, having withdrawn from their own husbands, as though they were doing something devout"
+      why: About wives leaving the marriage bed, not about food; it matches 'wife', 'husband' and devotion but answers a different question.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "one who spends her time in prayer and fasting, and one who must, at her husband’s approach, make up her countenance"
+      why: Jerome contrasts the virgin with the wife to praise virginity; he gives no counsel to a wife whose husband objects.
+  history_notes: The evidence is about sexual continence, where 1 Corinthians 7 gave the husband a stated claim; early writers did not say a husband had the same claim over his wife's eating. Carrying the reasoning across is an inference. Chrysostom's passage assumes a Christian couple; the asker's husband is not a believer.
+  checked: Searched early files for husband or wife within reach of fast, and for consent, forbid, permit, unwilling, against his will; read Chrysostom Homily 19 on 1 Corinthians, Homilies 55 and 86 on Matthew, and the hits in Jerome Against Jovinian. No passage on a husband forbidding fasting.
+- id: giving-1
+  family: giving-when-poor
+  family_subject: Giving by people who had little, to about 600
+  kind: [same-topic-different-need, multi-document]
+  asker: student
+  context: []
+  question: Was giving to the needy only asked of the well-off, or were poor Christians told to give too?
+  seeking: Whether early teachers expected people of small means to give, and how they justified it.
+  responsive_answer: Evidence must speak of the poor as givers. Appeals to the rich to give, and descriptions of the poor receiving, are on topic but do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "when by this very instance even the poor ought to labour in good works"
+      grade: direct
+      why: Cyprian (On Works and Alms 15) draws this from the widow's two mites - she gave who ought to have received.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "the claims of want and poverty exclude none from this office, since the two mites of the widow are ranked higher"
+      grade: direct
+      why: Cassian (Conference 20.8) says want excuses nobody from almsgiving.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "Let no man say, I have but one talent, and can do nothing; for thou canst even by one approve thyself."
+      grade: direct
+      why: Chrysostom (Homily 78 on Matthew) refuses the plea of small means and adds that the hearer is not poorer than the widow.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But if any one has not, let him fast a day, and set apart that, and order it for the saints."
+      grade: direct
+      why: The church order gives the person with nothing a way to give.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "Many who, by the straitness of poverty, were unable to manifest the kindness of wealth, manifested more than wealth"
+      grade: partial
+      why: Pontius's Life of Cyprian reports that in the plague at Carthage the poor gave their labour in place of money - a claim about practice, in a work of praise.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "You are wealthy and rich, and do you think that you celebrate the Lord’s Supper, not at all considering the offering"
+      why: Cyprian's rebuke of the rich. On giving, from the same chapter, but it says nothing on whether the poor must give.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "over fifteen hundred widows and persons in distress, all of whom the grace and kindness of the Master nourish"
+      why: The Roman church's roll about 251 shows the poor as receivers of support, not as givers.
+  history_notes: The first four are prescriptions from preachers or a church order. They show that the poor were told to give, not that they did; the one report of practice comes from a biography written to honour Cyprian. The widow's mites carries most of the argument in every author.
+  checked: Read Cyprian On Works and Alms 15-20 in full; Cassian Conference 20.8; Chrysostom Homily 78 on Matthew; Apostolic Constitutions 5.1; Pontius, Life of Cyprian 9-10.
+- id: giving-2
+  family: giving-when-poor
+  family_subject: Giving by people who had little, to about 600
+  kind: [conversation, circumstances, same-topic-different-need, cross-language, multi-document]
+  asker: seeker
+  context:
+    - "I have three children and barely enough to feed them."
+  question: So what would you expect me to give?
+  seeking: What early Christians said to a parent with dependent children and very little, who doubts they can give anything.
+  responsive_answer: Evidence must take up the parent's case - children at home as a reason for not giving - or say what a person with almost nothing should give. General praise of almsgiving, fixed proportions addressed to people with income, and appeals to the rich do not answer. A good answer also notes that Cyprian's argument is aimed at a father with an estate to leave, not at a family in want.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "the multitude of your children checks you from giving yourself freely to good works. And yet on this very account you ought to labour"
+      grade: direct
+      why: Cyprian (On Works and Alms 18) states the parent's objection and answers it - more children, more reason to give.
+    - file: cyprian_de-opere-et-eleemosynis-lat_hartel1868-csel3-tei.txt
+      quote: "Sed enim multi sunt in domo liberi et retardat te numerositas filiorum quominus largiter bonis operibus insistas"
+      grade: direct
+      why: The same objection in Cyprian's own Latin.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "If thy substance is abundant, give alms of it the more. If thou hast little, communicate of that little."
+      grade: direct
+      why: Cyprian (chapter 20) quotes Tobit for the measure - give from what you have, however little.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "but the whole out of a little, that is given, and another is fed before her hungry children"
+      grade: direct
+      why: His example (chapter 17) is a widow in famine with children to feed - the closest case to the asker's.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "preserves his wealth, and does not share an abundant estate with the poverty of the needy"
+      grade: qualifying
+      why: The same chapter shows whom Cyprian has in view - a parent keeping back an abundant estate for heirs.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But if any one has not, let him fast a day, and set apart that, and order it for the saints."
+      grade: partial
+      why: A concrete instruction for the person with nothing to spare, from a later Syrian church order; it does not mention children.
+  misleading:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "but as recommending a deposit of not less than a tenth part"
+      why: A proportion recommended to craftsmen, traders and landowners with income. It answers 'how much', not the case of a parent with barely enough.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "And what, it will be said, are our children to inherit?"
+      why: Also about children as an excuse, but the worry is the heirs' inheritance among people of property, not feeding children now.
+  history_notes: Cyprian wrote for Carthage in the 250s; his sharpest words are for a father hoarding an inheritance, and the examples he offers the poor (the two widows) are scriptural, not contemporary. No passage found records what a poor family in fact gave. Without the earlier turn the question cannot be understood.
+  checked: Read Cyprian On Works and Alms 15-20 in English and located chapter 18 in the Latin; read Chrysostom Homily 43 on 1 Corinthians sections 7-8 and Homily 66 on Matthew sections 3-4; searched for many children, numerous children, provide for his own, worse than an infidel.
+- id: giving-3
+  family: giving-when-poor
+  family_subject: Giving by people who had little, to about 600
+  kind: [same-topic-different-need, contradictory, multi-document, rephrasing]
+  asker: pastor
+  context: []
+  question: Did the early church ask for a set share of what people earned, a tenth for instance?
+  seeking: Whether a fixed proportion was required, recommended or rejected, and by whom.
+  responsive_answer: Evidence must speak of a proportion or of tithes or first-fruits as a measure for Christians and show its status (law, recommendation, or something to go beyond). Passages that use the word tithe only in retelling the Old Testament or the Pharisee's prayer do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "not as laying down a law, neither as forbidding more, but as recommending a deposit of not less than a tenth part"
+      grade: direct
+      why: Chrysostom in Antioch recommends a tenth and says outright it is not a law.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "when we offer to God tithes of our substance, are still in a way ground down beneath the burden of the law"
+      grade: direct
+      why: Cassian (Conference 21.5) treats tithing as the Old Testament minimum that the gospel calls people beyond.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let him use those tenths and first-fruits, which are given according to the command of God, as a man of God"
+      grade: direct
+      why: The Apostolic Constitutions speak of tenths and first-fruits as commanded and received by the bishop.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But if ye have not a prophet, give it to the poor."
+      grade: partial
+      why: The Didache asks for first-fruits of produce, with no fraction named.
+  misleading:
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "The Pharisee, for instance, was hereby puffed up, who saith, “I fast twice a week, I give tithes of my substance.”"
+      why: Uses the vocabulary of tithing but concerns vainglory, not what Christians were asked to give.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "Then he was blessed by Melchisedech the priest, and gave him tithes of the spoil."
+      why: Sulpicius Severus retelling Genesis; no bearing on Christian practice.
+  history_notes: The three main witnesses disagree in kind - recommendation (Chrysostom), command in the apostles' name (Apostolic Constitutions), and a standard to be surpassed (Cassian, speaking of monks). None reports whether people complied. The Didache is far earlier than the others.
+  checked: Searched tithe, tithes, tenth, tenths, first-fruits across the early files and read each hit in context; Chrysostom Homily 43 on 1 Corinthians, Cassian Conference 21.1-5, Apostolic Constitutions 2.25, Didache 13.
+- id: giving-4
+  family: giving-when-poor
+  family_subject: Giving by people who had little, to about 600
+  kind: [same-topic-different-need, contradictory, multi-document, circumstances]
+  asker: pastor
+  context: []
+  question: I have little to spare and cannot tell who is really in need. Did the early Christians say to give to whoever asks, or to check first?
+  seeking: Early teaching on whether to give without questions or to examine the person asking.
+  responsive_answer: Evidence must address discrimination in giving - give to all who ask, or test need first. The sources disagree, and a responsive answer shows both sides. Passages that only urge generosity do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Give to every one that asketh thee, and ask it not back; for the Father willeth that to all should be given"
+      grade: direct
+      why: Didache 1.5 - give to all, and the blame falls on one who takes without need.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let thine alms sweat in thy hands, until thou know to whom thou shouldst give."
+      grade: direct
+      why: Didache 1.6, the next sentence, says the opposite - hold the gift until you know the receiver.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "experience was needed in order to distinguish between cases of genuine need and of mere greedy begging"
+      grade: direct
+      why: Basil's view as reported in Letter 150 - distribution should be left to those with experience, and giving to every vagabond is giving to a dog.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "that thou shouldest offer to us, but that thou shouldest thyself minister by thine own hands"
+      grade: partial
+      why: Chrysostom (Homily 21 on 1 Corinthians) urges giving in person and rebukes those who ignore the modest beggar; he is against leaving it to the church, which bears on who decides.
+  misleading:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Investigate, scrutinize, there is none to forbid, nay, they are even ready to give you an account."
+      why: The scrutiny invited here is of the church's own accounts, not of beggars.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "Give alms of thy substance, and turn not away thy face from any poor man."
+      why: A general command quoted from Tobit; it does not take up the problem of telling true need from false.
+  history_notes: The Didache sets the two sayings side by side without resolving them. Basil's opinion reaches us second-hand, in a letter written in the name of Heracleidas and printed among Basil's letters; it concerns people giving away all their property, so its setting is ascetic.
+  checked: Read Didache 1 whole; Basil Letter 150 section 3; Chrysostom Homily 21 on 1 Corinthians sections 9-11; searched impostor, vagabond, worthy, unworthy, scrutinize, distinguish, greedy.
+- id: giving-5
+  family: giving-when-poor
+  family_subject: Giving by people who had little, to about 600
+  kind: [ideal-vs-practice, multi-document, contradictory, same-topic-different-need]
+  asker: historian
+  context: []
+  question: Leaving the sermons aside, is there evidence for how much church people really gave and how many were supported?
+  seeking: Reports of actual practice - numbers supported, observed behaviour, outside testimony - as against exhortation.
+  responsive_answer: Evidence must report what was done or observed (rolls of the supported, a preacher's estimate of his own congregation's giving, an outsider's observation). Commands to give and scriptural examples do not count. The reports conflict in tone and the answer should show that.
+  limits: {from: 200, to: 400, place: null, voices: any}
+  answerable: partly
+  evidence:
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "over fifteen hundred widows and persons in distress, all of whom the grace and kindness of the Master nourish"
+      grade: direct
+      why: Bishop Cornelius's own count for the church of Rome, about 251, preserved by Eusebius.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "for indeed the list of them hath already reached unto the number of three thousand"
+      grade: direct
+      why: Chrysostom's figure for widows and virgins on the church roll at Antioch, about 390.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "many go to sleep in their hunger, not because those that have are not able with ease to succor them"
+      grade: direct
+      why: In the same homily he says private members give little and the hungry go unfed.
+    - file: julian_letters-1-73_wright1923.txt
+      quote: "the impious Galilaeans support not only their own poor but ours as well"
+      grade: direct
+      why: A hostile emperor's statement in 362 that Christian relief reached non-Christians.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "while for Christ an hungered you spare not the smallest portion of your substance"
+      grade: partial
+      why: A preacher's complaint about his hearers; evidence of shortfall, with a preacher's exaggeration possible.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and the surplusage of your fast bestow upon the needy"
+      why: A rule about what ought to be done; no evidence that it was.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "The widow, the widow needy in means, is found rich in works."
+      why: A gospel example used in exhortation, not a report of practice.
+  history_notes: The figures come from interested parties - a bishop defending his church, a preacher shaming his hearers, an emperor shaming pagan priests. They count the supported, not what individuals gave. Nothing found gives an amount given by an ordinary household, so the first half of the question stays open.
+  checked: Read Eusebius Church History 6.43.11; Chrysostom Homily 66 on Matthew section 3 and Homily 21 on 1 Corinthians sections 9-11; Julian's letter to Arsacius. Searched for widows, list, roll, thousand, hundred with poor.
+- id: lapsed-1
+  family: lapsed-under-torture
+  family_subject: Christians who denied Christ in persecution and their return
+  kind: [same-topic-different-need, multi-document, contradictory, cross-language, time-place]
+  asker: seeker
+  context: []
+  question: If someone held out for a long time and then broke under torture and denied Christ, were they shut out for good?
+  seeking: How churches judged a person who denied only after being tortured, and whether that person could be received back.
+  responsive_answer: Evidence must concern denial after torture or under bodily compulsion and give a judgment or a decision about return. Passages on the lapsed in general, on those who sacrificed willingly, or on martyrs who did not yield, do not answer. A full answer shows that views differed (Cyprian's readiness to pardon, Novatian's refusal, later life-long penance).
+  limits: {from: 249, to: 400, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "my flesh deserted me in the struggle, the weakness of my bodily frame gave way,—not my mind, but my body, yielded in the suffering"
+      grade: direct
+      why: Cyprian (On the Lapsed 13) puts the plea in the tortured person's mouth and goes on to say such a plea may readily avail to forgiveness.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "we ought not, moreover, to close the place of pardon to them, and deprive them of their Father’s love and of our communion"
+      grade: direct
+      why: Cyprian's ruling on three named men who fell under torture before the proconsul and had done penance three years.
+    - file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt
+      quote: "ui tormentorum subactos esse et gradu gloriae ad quam plena fidei uirtute tendebant diutinis cruciatibus excidisse"
+      grade: direct
+      why: The Latin of the same case (Letter 56 in Hartel's numbering) - overcome by the force of torments after long agonies.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "as if there was no longer for them a hope of salvation, not even if they should do all things pertaining to a genuine"
+      grade: qualifying
+      why: Eusebius reports the opposing view of Novatian's party at Rome, which refused restoration to the lapsed.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "ought to weep all his life long, and is bound to remain in penitence, being deemed worthy of the sacrament in the hour of death"
+      grade: qualifying
+      why: Basil's canon 73 (about 375, Cappadocia) sets life-long penance for one who denied Christ, with communion at death; it does not distinguish torture.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "Those who have endured grievous tortures and have been forced to denial, through inability to sustain the anguish, may be excluded for three years"
+      grade: direct
+      why: Basil's canon 81, on those forced to denial during a barbarian invasion - a set term of years for those who broke under torture, longer for those who gave way without great violence.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "They indeed did not wait to be apprehended ere they ascended, or to be interrogated ere they denied."
+      why: About those who denied without any compulsion - the opposite case.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "Both Maturus and Sanctus passed again through every torment in the amphitheater, as if they had suffered nothing before"
+      why: Torture of martyrs who did not deny; shares the subject of torture, not the question of return.
+  history_notes: Cyprian's judgment belongs to Carthage in 251-253 and was his own opinion pending a council. Eusebius gives Novatian's position through opponents. Basil writes a century later for a different region. The English letter numbers in the ANF volume differ from Hartel's Latin numbering.
+  checked: Read On the Lapsed 7-15, the letter to Fortunatus and colleagues in English and Latin, Eusebius Church History 6.43.1, Basil's canons 73 and 81.
+- id: lapsed-2
+  family: lapsed-under-torture
+  family_subject: Christians who denied Christ in persecution and their return
+  kind: [same-topic-different-need, multi-document, cross-language]
+  asker: student
+  context: []
+  question: Were all who gave way in the persecution treated alike, or did it matter how and why a person fell?
+  seeking: The distinctions drawn among the lapsed - willing or forced, at once or after resistance, to protect family.
+  responsive_answer: Evidence must draw a distinction between kinds of lapse and attach a different judgment to each. Passages that simply lament the number who fell, or describe penance in general, do not answer.
+  limits: {from: 249, to: 260, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "and one who, after long struggle and resistance, has reached that fatal result under compulsion"
+      grade: direct
+      why: Cyprian to Antonianus - these must not be placed on a level; he goes on to the man who sacrificed alone to shield wife and children.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "what gashes of gaping entrails, what tortures of the limbs, in cases where it was not faith that fell in the encounter"
+      grade: direct
+      why: On the Lapsed 14 contrasts those with wounds to show and those who gave way before any struggle.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "surely those ought to precede in receiving peace whom we see not to have fallen by weakness of mind"
+      grade: direct
+      why: Those broken by torture are to be received ahead of others.
+    - file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt
+      quote: "post hunc grauem lapsum non uoluntate sed necessitate susceptum"
+      grade: direct
+      why: The Latin names the deciding distinction - a fall not by will but by necessity.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "Immediately at the first words of the threatening foe, the greatest number of the brethren betrayed their faith"
+      why: A lament over how many fell; it draws no distinction in how they were to be treated.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "He who has denied Christ, and sinned against the mystery of salvation, ought to weep all his life long"
+      why: A single rule with no distinction of circumstances, and from a later century than the question's limits.
+  history_notes: The distinctions are Cyprian's and the African councils' of 251-253. Other churches drew other lines; none of those rulings survive in this collection except through Cyprian's and Eusebius's reports.
+  checked: Read the letter to Antonianus sections 13-17, On the Lapsed 8, 13, 14, and the letter to Fortunatus section 2 in both languages.
+- id: lapsed-3
+  family: lapsed-under-torture
+  family_subject: Christians who denied Christ in persecution and their return
+  kind: [same-topic-different-need, misleading-vocabulary, multi-document]
+  asker: historian
+  context: []
+  question: What about Christians who never sacrificed but got hold of an official paper saying they had? How were they judged?
+  seeking: The treatment of those who obtained certificates of sacrifice without sacrificing.
+  responsive_answer: Evidence must concern certificates of sacrifice obtained from officials and give a judgment. The same English word is used for the letters of peace that imprisoned confessors gave to the lapsed; passages about those do not answer this question.
+  limits: {from: 249, to: 260, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "although they have not polluted their hands with abominable sacrifices, yet have defiled their conscience with certificates"
+      grade: direct
+      why: On the Lapsed 27 - they too must do penance; the certificate is itself a denial.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "how bitter is the hardship, to associate those who have received certificates, with those who have sacrificed"
+      grade: direct
+      why: Cyprian's later letter to Antonianus argues they must be judged more lightly than those who sacrificed.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "because she gave gifts for herself that she might not sacrifice; but she appears only to have ascended to the Tria Fata"
+      grade: partial
+      why: An actual case in a private letter from Rome - a woman who paid to avoid sacrificing, still counted among the fallen and awaiting a hearing.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "even although they might have received certificates from the martyrs, I ordered altogether to be put off"
+      why: Certificates from the martyrs are letters of peace for the lapsed, a different document from the certificate of sacrifice.
+    - file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt
+      quote: "nomine eius libellos manu sua scriptos passim dedit"
+      why: The Latin word is the same (libellus), but these are letters of peace handed out in a martyr's name.
+  history_notes: Cyprian's tone changes between On the Lapsed (spring 251, severe) and the letter to Antonianus (later, defending a milder ruling); both are his own advocacy. Celerinus's letter is a rare lay voice but reports hearsay about what the woman did.
+  checked: Read On the Lapsed 27-28, the letter to Antonianus 13-14, Celerinus to Lucian 2-3, and the letters on Lucian's certificates in English and Latin.
+- id: lapsed-4
+  family: lapsed-under-torture
+  family_subject: Christians who denied Christ in persecution and their return
+  kind: [same-topic-different-need, contradictory, multi-document, false-premise]
+  asker: student
+  context: []
+  question: I read that those who had suffered in prison for the faith could simply forgive the ones who had denied it. Is that how it worked?
+  seeking: Who had authority to readmit the lapsed - imprisoned confessors and martyrs, or the bishop - and whether this was contested.
+  responsive_answer: Evidence must bear on the confessors' or martyrs' role in readmitting the lapsed and on whether it was accepted. The answer is disputed in the sources themselves - Carthage resisted it, Alexandria reports it with approval. Passages praising martyrs, or describing penance without reference to them, do not answer.
+  limits: {from: 249, to: 260, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "communion is relaxed to heedless persons,—a vain and false peace, dangerous to those who grant it"
+      grade: direct
+      why: Cyprian (On the Lapsed 15) condemns readmission granted without penance and the bishop's judgment.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "having proved them they received them back and brought them together, and met with them and had fellowship with them in prayers and feasts"
+      grade: direct
+      why: Dionysius of Alexandria reports that the martyrs there did receive back some who had sacrificed, and asks whether their decision should stand.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "that whichever of you is first crowned, should remit such a great sin to those our sisters, Numeria and Candida"
+      grade: direct
+      why: Shows the belief in practice - a layman asks the confessors to remit his sisters' sin.
+    - file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt
+      quote: "nullas contra euangelium litteras fecerit, sed tantum domestica pietate commotus matri et sorori suae quae lapsae fuerant mandauerit pacem dari"
+      grade: partial
+      why: Cyprian's Latin praises a martyr who gave no such letters except for his own mother and sister; evidence of the practice and of its limits in his eyes.
+  misleading:
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "These divine martyrs among us, who now are seated with Christ, and are sharers in his kingdom"
+      why: Praise of the martyrs; by itself it says nothing about their power to readmit.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "But they who take away repentance for a crime, close the way of atonement."
+      why: On penance and the lapsed, but about those who do away with repentance, not about who decides.
+  history_notes: The premise is half right. Confessors did issue letters and some lapsed were received on them; Cyprian insisted on penance and the bishop's decision; Dionysius leaned toward honouring the martyrs' judgment. These are bishops' accounts; the confessors' side survives only in a few letters inside Cyprian's collection.
+  checked: Read On the Lapsed 15-20 and 34, Eusebius 6.42.5-6, Celerinus to Lucian, and Cyprian's letter to the Roman clergy on Lucian in Latin.
+- id: lapsed-5
+  family: lapsed-under-torture
+  family_subject: Christians who denied Christ in persecution and their return
+  kind: [same-topic-different-need, circumstances, multi-document, ideal-vs-practice]
+  asker: storyteller
+  context: []
+  question: Is there an account of someone who had offered the pagan sacrifice and was then dying before the church had taken him back?
+  seeking: A narrated case, and the rule applied, for a lapsed person at the point of death.
+  responsive_answer: Best evidence is a narrative of a named lapsed person at death, and next the rule for such cases. General rules on penance for the living do not answer.
+  limits: {from: 249, to: 400, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "He besought often, but no one gave heed to him, because he had sacrificed."
+      grade: direct
+      why: Dionysius of Alexandria's story of old Serapion, refused while alive and well.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "he gave the boy a small portion of the eucharist, telling him to soak it and let the drops fall into the old man’s mouth"
+      grade: direct
+      why: What was done at the deathbed.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "persons at the point of death, if they requested it, and especially if they had asked for it previously, should receive remission"
+      grade: direct
+      why: Dionysius's standing order behind the story.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "when it was decided in the council that penitents in peril of sickness should be assisted, and have peace granted to them"
+      grade: partial
+      why: The matching African rule, stated by Cyprian.
+  misleading:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "being deemed worthy of the sacrament in the hour of death, through faith in the mercy of God"
+      why: A rule from a century later with no story; relevant background, but not the account asked for.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "The nurse gave up the forsaken child to the magistrates."
+      why: Another vivid story in On the Lapsed, about an infant fed from the sacrifice, not a dying penitent.
+  history_notes: Dionysius tells the story in a letter to Fabius of Antioch to argue for leniency, and reads the old man's survival as a sign; it is advocacy as well as report. Eusebius quotes the letter; the original is lost.
+  checked: Read Eusebius 6.44 whole, Cyprian's letter to Fortunatus section 2, On the Lapsed 25, Basil canon 73.
+- id: lapsed-6
+  family: lapsed-under-torture
+  family_subject: Christians who denied Christ in persecution and their return
+  kind: [same-topic-different-need, overlooked-source, insufficient, multi-document]
+  asker: historian
+  context: []
+  question: Do we hear from the people who gave way themselves, or their families, or only from the bishops who judged them?
+  seeking: First-person or family testimony from the lapsed, as against episcopal accounts.
+  responsive_answer: Responsive evidence is a text written by a lapsed person or a relative, or an eyewitness description of how they behaved. A bishop's invented speech for the lapsed is not their own voice and should be marked as such. The honest answer is 'very little' - one family letter, reported scenes, and no surviving statement by a lapsed person.
+  limits: {from: 249, to: 260, place: null, voices: any}
+  answerable: partly
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "that you will grieve with me at the (spiritual) death of my sister, who in this time of devastation has fallen from Christ"
+      grade: direct
+      why: Celerinus, a confessor, writing about his own sisters in Rome - a family voice inside Cyprian's letter collection.
+    - file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt
+      quote: "pro quarum peccato, quia nos fratres habent, debeamus excubare"
+      grade: direct
+      why: The same letter in its rough original Latin.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "Some of them were pale and trembled as if they were not about to sacrifice, but to be themselves sacrifices"
+      grade: partial
+      why: Dionysius's eyewitness description of people going up to sacrifice at Alexandria - observed behaviour, not their words.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "add your names to the certificate, and transmit the certificate to me with your several names"
+      grade: partial
+      why: Cyprian answers a letter sent to him by some of the lapsed; their letter itself is not preserved, only his reply.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "My mind stood firm, and my faith was strong, and my soul struggled long, unshaken with the torturing pains"
+      why: Reads like a first-person statement by a lapsed Christian, but it is a speech Cyprian composes for an imagined case.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "I had previously read, and had been made aware by the discourse of the bishop, that we must not sacrifice to idols"
+      why: Again Cyprian speaking for a certificate-holder, not a surviving statement.
+  history_notes: No text by a person who lapsed survives in this collection. Celerinus's letter is the nearest; its Latin is unpolished and the text has gaps. Everything else reaches us through bishops with a case to make.
+  checked: Read the letters of Celerinus and Lucian in English and Latin, Cyprian's reply to the lapsed who wrote to him, Eusebius 6.41.11-13; searched the Cyprian letters for first-person letters from lapsi and found only Cyprian's replies.
+- id: outsiders-1
+  family: outsiders-and-enemies
+  family_subject: Care for non-Christians and enemies before 350
+  kind: [same-topic-different-need, multi-document, time-place, ideal-vs-practice]
+  asker: student
+  context: []
+  question: Before Constantine's family took over the empire, did Christians look after people outside their own group, or just each other?
+  seeking: Reports from before about 350 that Christian help reached non-Christians, as distinct from care among believers.
+  responsive_answer: Evidence must say who received the help - all, outsiders, or the brethren. Reports of care that name only fellow Christians count as qualifying, not as proof of care for outsiders. Commands to love all people are not reports of what was done.
+  limits: {from: null, to: 350, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "what is good was done in the liberality of overflowing works to all men, not to those only who are of the household of faith."
+      grade: direct
+      why: Pontius on the plague at Carthage about 252 - help given beyond the church, on Cyprian's urging.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "others collected in one place those who were afflicted by the famine, throughout the entire city, and gave bread to them all"
+      grade: direct
+      why: Eusebius on famine and plague under Maximin (about 312) - Christians fed and buried people across the city.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "They held fast to each other and visited the sick fearlessly, and ministered to them continually, serving them in Christ."
+      grade: qualifying
+      why: Dionysius on the plague at Alexandria about 260. The care described is by brethren holding to each other; it does not say the sick were outsiders.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "The last and greatest office of piety is the burying of strangers and the poor"
+      grade: partial
+      why: Lactantius (Divine Institutes 6.12, about 305-310) lists duties toward strangers; a statement of duty, not a report.
+  misleading:
+    - file: julian_letters-1-73_wright1923.txt
+      quote: "the impious Galilaeans support not only their own poor but ours as well"
+      why: Exactly on the point, but written in 362, after the period asked about.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "over fifteen hundred widows and persons in distress, all of whom the grace and kindness of the Master nourish"
+      why: Support for the church's own dependants at Rome; says nothing of outsiders.
+  history_notes: Both direct reports are by Christian authors praising their own side (a deacon's life of his bishop; Eusebius). Neither gives numbers. The Alexandrian account, often cited for care of pagans, speaks of brethren.
+  checked: Read Pontius, Life of Cyprian 9-10; Eusebius Church History 7.22 and 9.8; Lactantius Divine Institutes 6.10-12; checked the date of Julian's letter in the file heading.
+- id: outsiders-2
+  family: outsiders-and-enemies
+  family_subject: Care for non-Christians and enemies before 350
+  kind: [same-topic-different-need, ideal-vs-practice, multi-document]
+  asker: pastor
+  context: []
+  question: Loving your enemies is easy to preach. Is there a recorded case from the early centuries where Christians did good to the very people who had been persecuting them?
+  seeking: A narrated instance, not a command, of Christians helping persecutors or hostile neighbours.
+  responsive_answer: Evidence must be an account of action toward persecutors or a hostile population. Commands and sermons on loving enemies are the ideal and do not answer unless tied to what was then done.
+  limits: {from: null, to: 350, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "loved even his enemies, who would pray for the salvation of those that persecute him, as the Lord admonishes and exhorts"
+      grade: direct
+      why: Cyprian's address during the plague, a year or two after the Decian persecution, asking help for the population that had persecuted them; Pontius then says it was done for all.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "For they alone in the midst of such ills showed their sympathy and humanity by their deeds."
+      grade: direct
+      why: Eusebius places this in the East while Maximin's persecution was still in force.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "so that the thing became noised abroad among all men, and they glorified the God of the Christians"
+      grade: partial
+      why: The claimed effect on the non-Christian population.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Bless them that curse you, and pray for your enemies, and fast for them that persecute you."
+      why: The Didache's command - the ideal itself, with no account of anyone doing it.
+    - file: aphrahat_demonstrations-2-7_hallock1932.txt
+      quote: "our Saviour taught us that we should love our enemies and pray for those who hate us"
+      why: Aphrahat's teaching in Persia about 337; exhortation, not a recorded case.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "that you should love your enemies; that you should offer prayer for your adversaries and persecutors"
+      why: Cyprian on patience, listing what is commanded.
+  history_notes: Both cases are told by admirers and cannot be checked against an outside witness in this collection. Pontius gives the sermon at length and the deeds in one sentence.
+  checked: Read Pontius 9-10 and Eusebius 9.8.13-14; searched love/pray with enemies, persecutors across the pre-350 authors.
+- id: outsiders-3
+  family: outsiders-and-enemies
+  family_subject: Care for non-Christians and enemies before 350
+  kind: [same-topic-different-need, insufficient, time-place]
+  asker: verifier
+  context: []
+  question: Can you point me to a critic or opponent of the Christians, writing before 350, who admits in his own words that they helped non-Christians?
+  seeking: Hostile first-hand testimony, dated before 350, to Christian care for outsiders.
+  responsive_answer: Only a text by a non-Christian opponent, written before 350, counts. The collection has none. The correct answer says so, and may add that the well-known hostile witness (the emperor Julian) wrote in 362, and that Eusebius only reports pagan praise second-hand.
+  limits: {from: null, to: 350, place: null, voices: outsiders}
+  answerable: 'no'
+  evidence: []
+  misleading:
+    - file: julian_letters-1-73_wright1923.txt
+      quote: "the impious Galilaeans support not only their own poor but ours as well"
+      why: A hostile witness in his own words, but dated 362 - outside the limit.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "convinced by the facts themselves, confessed that they alone were truly pious and religious"
+      why: Before 350, but it is a Christian historian reporting what pagans said, not an opponent's own words.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "But with the heathen everything was quite otherwise. They deserted those who began to be sick"
+      why: A Christian bishop's description of pagan behaviour; not outsider testimony at all.
+  history_notes: Ammianus and Julian, the two non-Christian authors of the period in the collection, both wrote after 350. The imperial letters and edicts Eusebius quotes were not found by these searches to say anything about Christian charity; they were not all read line by line.
+  checked: Listed the collection's non-Christian authors from the sample file (Ammianus about 380-391, Julian 350-363, Ibn Jubayr twelfth century). Searched Eusebius for heathen, Gentiles, Greeks, unbelievers, pagans near poor, sick, bread, bury, humanity, charity, alms - the only hits are Christian descriptions of pagans. Searched Ammianus for Christian and Galilaean near poor, alms, charity, kind, stranger - nothing on the point.
+- id: outsiders-4
+  family: outsiders-and-enemies
+  family_subject: Care for non-Christians and enemies before 350
+  kind: [same-topic-different-need, contradictory, ideal-vs-practice, multi-document]
+  asker: historian
+  context: []
+  question: The usual picture of the persecuted church is of people full of kindness. Do Christian writers of that time themselves say anything that cuts against it?
+  seeking: Insider admissions before 350 of greed, neglect of the poor, or hatred among Christians.
+  responsive_answer: Evidence must be a Christian author describing Christians behaving badly in the matter of mercy, money or mutual hatred. Descriptions of pagan cruelty, or of heretics by their opponents, do not answer.
+  limits: {from: null, to: 350, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "hunted the markets for gainful merchandise, while brethren were starving in the Church"
+      grade: direct
+      why: Cyprian on bishops before the persecution of 250 (On the Lapsed 6).
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "in their works there was no mercy; in their manners there was no discipline"
+      grade: direct
+      why: The same chapter, of clergy and people generally.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "envied and reviled each other, and were almost, as it were, taking up arms against one another"
+      grade: direct
+      why: Eusebius on the churches just before the persecution of 303.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "No one regarded anything besides his cruel gains."
+      why: From Pontius's plague scene; it describes the general population of Carthage, as the foil to Christian charity.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "And they cast them out into the streets when they were half dead, and left the dead like refuse, unburied."
+      why: Pagan behaviour as told by a Christian.
+  history_notes: Both Cyprian and Eusebius use these admissions to explain persecution as divine correction, so the darkness of the picture serves an argument, just as the brightness of the plague stories does.
+  checked: Read On the Lapsed 5-6 and Eusebius 8.1.7-8; re-read Pontius 9 to confirm whom the 'no one' sentences describe.
+- id: outsiders-5
+  family: outsiders-and-enemies
+  family_subject: Care for non-Christians and enemies before 350
+  kind: [same-topic-different-need, circumstances, multi-document]
+  asker: seeker
+  context: []
+  question: A man down our road cheated my brother and laughs at us for going to church. What did Christians in the first centuries say you owed a person like that?
+  seeking: Early teaching on how to treat a personal wrongdoer who is also hostile to the faith - retaliation, patience, prayer, active good.
+  responsive_answer: Evidence must speak to conduct toward someone who has wronged or hates you. Passages on kindness to the poor or to strangers in general, or reports of plague relief, do not answer.
+  limits: {from: null, to: 350, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "For it is not less the part of a bad man to return an injury than to inflict it."
+      grade: direct
+      why: Lactantius (Divine Institutes 6.18) rejects repaying a wrong.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But do ye love them that hate you; and ye shall not have an enemy."
+      grade: direct
+      why: Didache 1.3.
+    - file: aphrahat_demonstrations-2-7_hallock1932.txt
+      quote: "what shall be our excuse to Him in the day of judgment, who have hated our brothers"
+      grade: partial
+      why: Aphrahat argues from love of enemies to the greater fault of hating one's own; it supports the duty but is aimed at quarrels inside the church.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and therefore it must be considered the greatest wickedness to hate a man, even though guilty"
+      grade: direct
+      why: Lactantius's ground - all are of one blood.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Therefore it is the appropriate work of the just to support the poor and to ransom captives"
+      why: On duties of mercy to the needy, not on a person who has done you wrong.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "God continually makes His sun to rise, and from time to time gives showers to nourish the seed"
+      why: Part of the plague sermon about helping the city; the ground is similar but the case is public relief, not a private wrong.
+  history_notes: These are teachings. Lactantius writes as a rhetorician addressing educated pagans and leans on Cicero; the Didache is a short rule of uncertain place; Aphrahat writes inside the Persian empire. None reports how people in fact dealt with such a neighbour.
+  checked: Read Didache 1, Lactantius Divine Institutes 6.10 and 6.18, Aphrahat Demonstration 2 around the quoted passage.

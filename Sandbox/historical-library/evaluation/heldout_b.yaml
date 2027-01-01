@@ -1,1 +1,1532 @@
-[]
+- id: otherfaith-1
+  family: otherfaith
+  family_subject: Christians under rulers of another faith, and long-distance travel
+  kind:
+  - contradictory
+  - time-place
+  asker: student
+  context: []
+  question: Were Christians actually safe under the Mongol rulers of Persia, or is the 'tolerant Mongols' idea too rosy?
+  seeking: How Christians and their patriarch fared under the Ilkhans, good and bad.
+  responsive_answer: Evidence of both favour and persecution under named Mongol rulers, from the Church of the East's own account. Descriptions of Mongol Christians in general, or of Sauma's journey to Europe, do NOT answer.
+  limits:
+    from: 1280
+    to: 1320
+    place: Mongol Persia
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: ARGHON loved the Christians with his whole heart
+    grade: direct
+    why: Favour under Arghun (1284-91).
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: The churches shall be uprooted, and the altars overturned, and the celebrations of the Eucharist shall cease
+    grade: direct
+    why: The order issued at the start of Ghazan's reign (1295), under the emir Nawruz.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: they suspended the Catholicus by a rope head downwards
+    grade: direct
+    why: The patriarch himself tortured for money and to make him renounce his faith.
+  misleading:
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: many of our Fathers have gone into the countries of the Mongols, and Turks, and Chinese and have taught them the Gospel
+    why: Sauma's confident report to the cardinals in 1287; about Mongols who were Christian, and earlier than the persecution.
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 詔曰。道無常名。聖無常體。隨方設教。密濟羣生
+    why: Another non-Christian Asian ruler's favour to the same church, but Tang China in 638.
+  history_notes: The Syriac life was written soon after 1317 by a churchman close to the patriarch; Budge's brackets and parentheses are his. It blames 'the Arabs' (Muslims) and the emir rather than the khan, and later chapters (the massacre at Arbil, 1310) are darker still. Budge's long introduction is modern and was not used.
+  checked: Read chapters on Arghun and on the persecution of 1295; searched Arghon, churches, head downwards.
+- id: otherfaith-2
+  family: otherfaith
+  family_subject: Christians under rulers of another faith, and long-distance travel
+  kind:
+  - false-premise
+  - same-topic-different-need
+  asker: student
+  context: []
+  question: When the monk from Peking turned up in Rome in 1287, the cardinals must have thrown him out as a Nestorian heretic. What happened?
+  seeking: How Rome actually received Rabban Sauma, according to his own church's account.
+  responsive_answer: The account of the cardinals' questioning and its outcome, and of his worship in Rome. These go against the premise (he was examined, respected, and later celebrated his liturgy before the pope). His meetings with kings, or Mongol politics, do NOT answer.
+  limits:
+    from: 1287
+    to: 1288
+    place: Rome
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: they held him in high esteem because of his power of argument
+    grade: direct
+    why: The outcome of the doctrinal questioning.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: have come from remote countries neither to discuss, nor to instruct
+    grade: direct
+    why: Sauma closes the debate himself and asks to see the shrines.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: The language is different, but the use is the same
+    grade: direct
+    why: What the Romans said after watching him celebrate the Eucharist, on his second visit.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: hast come upon an embassy from the king of the Mongols
+    grade: partial
+    why: What surprised the cardinals was a Christian deacon serving as a Mongol envoy.
+  misleading:
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: in the countries of the Franks there are not two Confessions of Faith, but only one Confession of Faith
+    why: On confessions of faith, but spoken by King Edward in Gascony, not in Rome.
+  history_notes: This is the eastern side's telling, abridged into Syriac from Sauma's own (lost) Persian diary; the editor says he shortened it. The exchange on the procession of the Spirit is reported so that Sauma comes off well. No Roman record of the meeting is in the collection.
+  checked: Read chapter VII and the return to Rome.
+- id: otherfaith-3
+  family: otherfaith
+  family_subject: Christians under rulers of another faith, and long-distance travel
+  kind:
+  - cross-language
+  - circumstances
+  - overlooked-source
+  asker: seeker
+  context: []
+  question: My grandparents in China never heard any of this. If it's true, why did it reach us so late? Did Chinese people put that to the first missionaries, and what were they told?
+  seeking: Whether the 'why so late, what of our ancestors' objection was raised in China, and the answer given.
+  responsive_answer: A statement of the objection by Chinese hearers and the missionary's reply. The imperial decree welcoming the religion, or European travellers' remarks on China, do NOT answer.
+  limits:
+    from: 1580
+    to: 1700
+    place: China
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 然曷弗于數代以前。俾吾先人咸蒙接引。延迨今茲。誠所未解
+    grade: direct
+    why: Literary Chinese, my reading (good confidence). A guest says, 'but why not several generations ago, so that our forebears too might have been received? That it was put off until now I truly do not understand.' From the Jesuit Manuel Dias's preface of 1641.
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 被早固忻。被遲勿憎。旋至旋被矣
+    grade: direct
+    why: Part of his answer (good confidence), the teaching is like the rising sun, 'those it reaches early are glad, those it reaches late should not resent it; as it arrives it shines on them.' He also argues from Augustine that the giver chooses the time.
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 今而後中士弗得咎聖教來何暮矣
+    grade: direct
+    why: Li Zhizao's remark on the newly found Tang stele, as Dias reports it (good confidence), 'from now on the scholars of China cannot fault the holy teaching for coming so late.' The stele showed it had come a thousand years before.
+  misleading:
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 詔曰。道無常名。聖無常體。隨方設教。密濟羣生
+    why: The Tang emperor's decree of 638 in the stele text; the first arrival, not the objection about lateness.
+  - file: legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt
+    quote: Every region has its appropriate doctrines, which by their imperceptible influence benefit the inhabitants
+    why: The same decree in English.
+  history_notes: The objection is reported by the missionary who is about to answer it, so its wording is his. Dias writes in 1641 for educated Chinese readers; the answer on ancestors stops short of saying what became of them. The file is a proofread Wikisource transcription of an 1878 re-cut edition.
+  checked: Read Dias's preface in Chinese; confirmed the English-language files do not carry this exchange (Legge's book has only the stele and his own lecture).
+- id: otherfaith-4
+  family: otherfaith
+  family_subject: Christians under rulers of another faith, and long-distance travel
+  kind:
+  - false-premise
+  - cross-language
+  - multi-document
+  asker: historian
+  context: []
+  question: The Xi'an monument presents a century and a half of smooth imperial favour for the Christians in Tang China. Does it admit to any opposition at all?
+  seeking: Whether the stele itself records hostility, from whom and when.
+  responsive_answer: The stele's own lines on opposition (by Buddhists about 698-699 and by lower scholars about 712), and how it says the church recovered. The decree of 638 and lists of imperial gifts do NOT answer.
+  limits:
+    from: 635
+    to: 781
+    place: Tang China
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 聖厯年。釋子用壯。騰口於東周。先天末。下士大笑。訕謗于西鎬
+    grade: direct
+    why: The stele's Chinese (high confidence, and Legge's translation agrees). 'In the Shengli years the Buddhists, using their strength, raised their voices in the eastern capital; at the end of Xiantian, inferior scholars laughed greatly and slandered it in the western capital.'
+  - file: legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt
+    quote: made their voices heard (against the Religion) in the eastern capital of Chau
+    grade: direct
+    why: Legge's 1888 English of the same line.
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 法棟暫撓而更崇。道石時傾而復正
+    grade: partial
+    why: The recovery under Xuanzong (good confidence), 'the beam of the Law, bent for a while, was raised higher; the stone of the Way, tilted for a time, was set upright again.'
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 柰何教根未固、多輩動搖、而聖教之幹、幾為之撼
+    grade: qualifying
+    why: Dias's comment of 1641, not the stele (good confidence). 'Alas, the teaching's roots were not yet firm, many wavered, and the trunk of the holy teaching was almost shaken.' A later reader's gloss, going beyond what the stele says.
+  misleading:
+  - file: legge_nestorian-monument-of-hsi-an-fu_trubner1888.txt
+    quote: let it have free course throughout the empire
+    why: The favourable decree; taken alone it supports the false premise.
+  history_notes: The stele is a celebratory Christian monument of 781, so its brief admission of trouble is the more notable; it names no Christian who fell away. The two capitals are named by archaic titles. Legge's OCR mixes translation with footnotes and marginal notes.
+  checked: Read the stele text in Chinese in the Dias file, Legge's translation of paragraph 11, and Dias's note on the passage.
+- id: otherfaith-5
+  family: otherfaith
+  family_subject: Christians under rulers of another faith, and long-distance travel
+  kind:
+  - cross-language
+  - contradictory
+  - misleading-vocabulary
+  asker: historian
+  context: []
+  question: How did a Muslim traveller passing through the crusader states in the 1180s describe ordinary dealings between Muslims and the Frankish Christians who ruled there?
+  seeking: An outsider's eyewitness description of daily coexistence and its limits under Frankish rule.
+  responsive_answer: Ibn Jubayr's own observations of Muslims and Franks living and working side by side, and his warnings about it. Christian accounts of living under Muslim or Mongol rulers, or his descriptions of shrines and scenery, do NOT answer.
+  limits:
+    from: 1183
+    to: 1185
+    place: Syria and Palestine
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: بحن المقاسّمة فهم يتشاطرون الغلّة على استواء ومواشيهم مختلطة ولا حَيْف يعجرى بينهما
+    grade: direct
+    why: Arabic, copied with the OCR's errors; my reading (moderate confidence, the print is badly scanned). In the valley near Banias the land lies between Franks and Muslims under 'the boundary of sharing', 'they split the crop equally and their livestock are mingled, and no wrong passes between them.'
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: ذلك منهاءلا يتحصر ذكره ولا تعداده. فالحذر الحذر من. دخول. بلادهم
+    grade: direct
+    why: Arabic (moderate confidence). After listing the humiliations a Muslim meets in the lands of unbelief, 'beware, beware of entering their lands.' The opposite note from the same writer.
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: اسرئى المساميى. يزسفوزن فى . القيود. ويصرفون ؛ فى الخدمة الشاقة تصريف. العبيك والاسيرات المسليات
+    grade: direct
+    why: Arabic (moderate confidence). Among the griefs seen there, 'Muslim captives shuffling in fetters and put to hard labour like slaves, and Muslim women captives likewise.'
+  misleading:
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: ARGHON loved the Christians with his whole heart
+    why: People of one faith under a ruler of another, but Christians under a Mongol a century later.
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: خرجت تنهنادى. بين رجاين يمسكانها. من يمين وشبال
+    why: The same traveller watching Christians, but a wedding procession at Tyre ('she came out swaying between two men holding her on right and left'), not relations between the communities.
+  history_notes: Ibn Jubayr was an Andalusian Muslim pilgrim writing for Muslim readers; his hostile epithets for the Franks and his admiration for some of what he saw sit side by side. The Arabic OCR of the 1852 edition is poor and the scan's pages run in reverse order, so a search system will find these passages hard to match. No English translation is in the collection.
+  checked: Read the Banias and Acre-Tyre sections in Arabic as far as the OCR allows; quotes copied by program from the file, not retyped.
+- id: otherfaith-6
+  family: otherfaith
+  family_subject: Christians under rulers of another faith, and long-distance travel
+  kind:
+  - cross-language
+  - misleading-vocabulary
+  - overlooked-source
+  asker: verifier
+  context: []
+  question: The Tang monument calls Christian clergy by the ordinary Chinese word for Buddhist monks and their churches by the word for temples. Did Chinese readers take it for a Buddhist stone, and how did the Jesuits answer that?
+  seeking: Evidence that the stele's Buddhist-sounding vocabulary caused doubt, and the reply.
+  responsive_answer: A passage that raises the doubt about the words for monk and temple and answers it. The stele's own use of those words, or modern notes on its vocabulary, do NOT answer.
+  limits:
+    from: 1620
+    to: 1650
+    place: China
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 或疑寺、僧、為釋、不知寺本官制得名
+    grade: direct
+    why: Chinese (good confidence). 'Some suspect that si and seng mean Buddhist, not knowing that si was originally the name of a government office.' Dias then lists such offices.
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 種種實迹、釋教悉無、繇斯以觀、衆疑昭釋
+    grade: direct
+    why: Chinese (good confidence). After listing the stele's Christian contents, 'all these facts are wholly absent from Buddhism; seen thus, everyone's doubts are cleared.'
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 據此碑稱釋子騰口、則此景教明為正教、不得以景淨士稱僧妄疑矣
+    grade: direct
+    why: Chinese (good confidence). 'Since the stele says the Buddhists clamoured against it, this teaching is plainly the true teaching, and one may not wrongly doubt it because Jingjing is called a seng.'
+  misleading:
+  - file: dias-manuel_tang-jingjiao-beisong-zhengquan-lzh_shanghai1878.txt
+    quote: 即于京義寕坊。造大秦寺一所
+    why: The stele's own use of the word si ('in the Yining ward of the capital a Da Qin si was built'); it shows the vocabulary but not the doubt or the answer.
+  history_notes: Dias is an interested party; whether the Tang Christians' borrowing of Buddhist and Daoist terms was mere convention, as he says, is debated by modern scholars.
+  checked: Read the opening notes of Dias's commentary in Chinese; searched 僧, 寺, 釋.
+- id: inquisition-1
+  family: inquisition
+  family_subject: Inquisition, and dissenters as their enemies described them
+  kind:
+  - cross-language
+  - rephrasing
+  - overlooked-source
+  asker: storyteller
+  context: []
+  question: I want to hear what an interrogation sounded like, the actual back-and-forth between the inquisitor and a suspect who was trying not to incriminate himself. Does anything like that survive?
+  seeking: Dialogue-form evidence of inquisitorial questioning and a suspect's evasions.
+  responsive_answer: Question-and-answer exchanges between inquisitor and suspect. Lists of heretical beliefs, or sentences and formulas, do NOT answer. A good answer says the dialogue is a model written by the inquisitors' side, not a transcript.
+  limits:
+    from: 1200
+    to: 1350
+    place: null
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: 'simplex homo sum et illiteratus : nolite me capere in verbis meis'
+    grade: direct
+    why: Latin. The suspect's plea, 'I am a simple unlettered man, do not trap me in my words', in a model interrogation of a Waldensian.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: 'Respondet aliquantulum pavidus : « Si debeo jurare, libenter jurabo'
+    grade: direct
+    why: Latin. Asked whether he will swear, 'he answers, somewhat frightened, If I must swear I will gladly swear', and the inquisitor presses the difference between must and will.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: je suis un homme simple et illettré; daignez ne pas m’embrouiller dans mes discours
+    grade: direct
+    why: The 1926 French translation of the first line, on the facing page.
+  misleading:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: jurare in aliquo casu, quia Deus prohibuit omne juramentum, in evangelio dicens
+    why: The Waldensian teaching on oaths stated as doctrine, not the exchange of an interrogation.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: thou askest things which thou dost not know thyself ; if I had ever been in yonder country, I would answer thee
+    why: A churchman cross-questioning someone of another belief, but a missionary's campfire argument, with no court and no danger.
+  history_notes: The dialogue is not a record of a real hearing. The editor's note in this volume says Gui copied it almost word for word from the earlier treatise of David of Augsburg, even where it says 'I have seen'. It shows what inquisitors expected and how they were trained, in their own hostile framing of the suspect as a liar.
+  checked: Read the section on how Waldensians are to be examined, Latin and French; quotes machine-verified.
+- id: inquisition-2
+  family: inquisition
+  family_subject: Inquisition, and dissenters as their enemies described them
+  kind:
+  - false-premise
+  - cross-language
+  - misleading-vocabulary
+  asker: student
+  context: []
+  question: The Cathars were basically medieval vegetarians who cared about animal welfare and healthy living, weren't they?
+  seeking: What Cathar food rules were and the reason given for them, in the earliest description available here.
+  responsive_answer: A description of what the Cathar 'perfect' would not eat or kill and why (food born of procreation; souls passing into animals). Other groups' fasting rules do NOT answer. A good answer notes the description is an inquisitor's.
+  limits:
+    from: 1200
+    to: 1330
+    place: Languedoc
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: nunquam comedunt carnes nec etiam tangunt eas, nec caseum nec ova, nec aliquid quod nascatur ex carne
+    grade: direct
+    why: Latin. 'They never eat meat nor even touch it, nor cheese nor eggs, nor anything born of flesh' by way of generation.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: quia dicunt et credunt quod in animalibus brutis et etiam in avibus sint spiritus
+    grade: direct
+    why: Latin. They will not kill any animal or bird 'because they say and believe that in brute animals and even in birds are the spirits' of people who died outside their sect.
+  misleading:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: quia dicunt quod carnes comedere quacumque die non est peccatum
+    why: The same manual and the same word for meat, but this is the Waldensians, who held that eating meat on any day is no sin.
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: so to use the art of medicine, if need arise, as not to assign to it the whole cause of health or sickness
+    why: Religious rules touching the body and health, but orthodox monks and medicine, not diet.
+  history_notes: Gui calls them 'Manichees' and writes as their prosecutor about 1323, drawing on earlier inquisitors' handbooks and on confessions. The rule described applies to the perfect, not ordinary believers. No Cathar text is in the collection.
+  checked: Read the section on the manner of life of the Manichees in Latin; compared the Waldensian section.
+- id: inquisition-3
+  family: inquisition
+  family_subject: Inquisition, and dissenters as their enemies described them
+  kind:
+  - circumstances
+  - cross-language
+  - ideal-vs-practice
+  asker: seeker
+  context: []
+  question: I'm a Christian who won't swear an oath in court because of what Jesus says in Matthew. Were there medieval people who took the same line, and did they stick to it when it got dangerous?
+  seeking: Medieval Christians who refused oaths on gospel grounds, and how the refusal held up under pressure.
+  responsive_answer: The group's teaching against oaths and evidence about what they did in practice when forced (exceptions allowed, confession afterwards, evasive swearing). Modern or Quaker material, or general lists of errors, do NOT answer.
+  limits:
+    from: 1170
+    to: 1350
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: jurare in aliquo casu, quia Deus prohibuit omne juramentum, in evangelio dicens
+    grade: direct
+    why: Latin. The Waldensians teach that a man 'must not swear in any case, because God forbade every oath, saying in the gospel' Swear not at all.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: dispensant in juramento ut possit inter eos quis jurare pro morte sua vel alterius vitanda seu evadenda
+    grade: direct
+    why: Latin. Practice, according to the inquisitor, 'they dispense in the matter of oaths so that one of them may swear to avoid his own or another's death', and to avoid betraying others.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: jurans debet de hoc postea confiteri et recipere penitentiam sicut de peccato
+    grade: direct
+    why: Latin. One forced to swear in court 'must afterwards confess it and receive penance as for a sin'.
+  misleading:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: that I could not write any Instruments by which my fellow creatures were made slaves without bringing trouble on my own mind
+    why: A later Christian refusing a legal act on conscience, but about slavery, not oaths, and 500 years on.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: 'simplex homo sum et illiteratus : nolite me capere in verbis meis'
+    why: A Waldensian under questioning, but this line is not about oaths.
+  history_notes: Refusal to swear was itself treated as proof of heresy, so the inquisitor has a stake in showing the refusal was evaded or inconsistent. The exceptions he reports may be true, partly true or slander; no Waldensian source is here to check.
+  checked: Read the Waldensian chapters in Latin (errors, teaching, examination).
+- id: inquisition-4
+  family: inquisition
+  family_subject: Inquisition, and dissenters as their enemies described them
+  kind:
+  - same-topic-different-need
+  - cross-language
+  asker: storyteller
+  context: []
+  question: When their friends were burned as heretics, what did the people left behind do to remember them?
+  seeking: Acts of remembrance by a persecuted group for its executed members.
+  responsive_answer: Reported practices such as gathering remains, keeping them as relics, recording names and dates. Statements of what the group believed about the pope or poverty do NOT answer.
+  limits:
+    from: 1300
+    to: 1330
+    place: Languedoc
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: ipsorum recollegerunt occulte ossa combusta et cineres predictorum combustorum
+    grade: direct
+    why: Latin. Many Beguins and their supporters 'secretly gathered the burnt bones and ashes' of those burned.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: nomina predictorum condempnatorum et dies seu kalendas in quibus passi fuerunt sicut martires
+    grade: direct
+    why: Latin. Some wrote down 'the names of the condemned and the days on which they suffered as martyrs', put them in their calendars and called on them in litanies.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: ont recueilli à la dérobée les ossements calcinés et les cendres de ceux qui
+    grade: direct
+    why: The French translation of the first passage.
+  misleading:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: Modus enim salutandi ipsorum aut resalutandi talis est
+    why: The same group's everyday habits (how they greet), not remembrance of the dead.
+  - file: npnf201_eusebius-church-history-life-of-constantine.xml
+    quote: they took the bodies of the saints in their open hands and in their bosoms, and closed their eyes
+    why: Christians tending their dead, but plague victims in third-century Alexandria.
+  history_notes: Gui says he handled such relics himself; he reports the practice as evidence of crime. The Beguins here are the lay followers of the Franciscan Spirituals in Languedoc, burned from 1318 onward, not the northern beguines.
+  checked: Read the chapter on the Beguins' errors in Latin and French.
+- id: inquisition-5
+  family: inquisition
+  family_subject: Inquisition, and dissenters as their enemies described them
+  kind:
+  - same-topic-different-need
+  - cross-language
+  asker: historian
+  context: []
+  question: How was an inquisitor supposed to pick these lay dissenters out in ordinary life, before anyone confessed anything?
+  seeking: The outward signs an inquisitor's manual lists for recognizing members of a suspect group.
+  responsive_answer: Described habits of greeting, prayer posture, table prayers or dress by which they could be told apart. Their doctrines, and interrogation questions, do NOT answer.
+  limits:
+    from: 1300
+    to: 1330
+    place: Languedoc
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: verso vultu seu facie communiter ad objectum parietem vel similem locum vel ad terram capuciati
+    grade: direct
+    why: Latin. Praying, they sit crouched 'with face usually turned to the opposite wall or the like, or to the ground, hooded'.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: Modus enim salutandi ipsorum aut resalutandi talis est
+    grade: direct
+    why: Latin. Introduces their greeting, 'Blessed be Jesus Christ'.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: tiennent accroupis, le visage tourné d’ordinaire vers le mur
+    grade: direct
+    why: The French translation of the prayer posture.
+  misleading:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: nunquam comedunt carnes nec etiam tangunt eas, nec caseum nec ova, nec aliquid quod nascatur ex carne
+    why: A visible habit of a different group (Cathars).
+  history_notes: The signs are devout and orthodox in themselves, which is the point of interest; the manual treats ordinary piety done differently as a mark of suspicion.
+  checked: Read the section on how Beguins are detected.
+- id: inquisition-6
+  family: inquisition
+  family_subject: Inquisition, and dissenters as their enemies described them
+  kind:
+  - insufficient
+  - contradictory
+  asker: historian
+  context: []
+  question: Do you hold anything written by the Cathars, Waldensians or Beguins of southern France themselves, so I can set their own account against the inquisitor's?
+  seeking: Dissenters' own writings from the groups Gui describes.
+  responsive_answer: Only a text composed by a member of one of these groups would answer. Gui's reports of what 'they say', however detailed, do NOT answer, and the honest reply is that the collection has only the prosecutor's side.
+  limits:
+    from: 1170
+    to: 1350
+    place: southern France and Italy
+    voices: insiders
+  answerable: 'no'
+  evidence: []
+  misleading:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: 'simplex homo sum et illiteratus : nolite me capere in verbis meis'
+    why: First-person words of a suspect, but scripted by the inquisitors' manual.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: quia dicunt et credunt quod in animalibus brutis et etiam in avibus sint spiritus
+    why: A statement of their belief, in the inquisitor's report.
+  history_notes: Of the 42 files only Gui's manual (volume 1) and the Franciscan Salimbene, also hostile, describe these movements. Volume 2 of the manual is not in the set.
+  checked: Went through the 42 files by author; searched Gui for passages in the dissenters' own documents (found only reported speech and model dialogue).
+- id: kings-1
+  family: kings
+  family_subject: Kings, consciences and church power
+  kind:
+  - cross-language
+  - time-place
+  - overlooked-source
+  asker: historian
+  context: []
+  question: What reason did Peter the Great's government itself give for doing away with a single head of the Russian church and putting a board in charge?
+  seeking: The official justification, in the founding document, for replacing the patriarch with a college.
+  responsive_answer: The Regulation's own stated reasons, above all the fear that ordinary people take a single church head for a second sovereign. Descriptions of the board's duties, or other countries' church-state quarrels, do NOT answer.
+  limits:
+    from: 1718
+    to: 1725
+    place: Russia
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt
+    quote: 'Ибо простой народъ не вфдаетъ, како разнствуетъ: власть духовная отЪъ Самодержавной;'
+    grade: direct
+    why: Russian in pre-reform spelling, copied with OCR errors; my reading (good confidence). 'For the simple people do not know how the spiritual power differs from the autocratic.'
+  - file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt
+    quote: что таковый правитель есть то вторый Государь Самодержцу равносильный, или и больши его,
+    grade: direct
+    why: Russian (good confidence). They think 'that such a ruler is a second Sovereign, equal in power to the Autocrat, or even greater than he'; the text goes on to say this leads to revolt when the two quarrel.
+  misleading:
+  - file: kebra-nagast_queen-of-sheba-and-menyelek_budge1922.txt
+    quote: a priest, who hath in him understanding, rebuketh the king concerning the work that he hath seen
+    why: Priest and king, but an Ethiopian text asserting the priest's right to rebuke, the very thing the Regulation fears.
+  - file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt
+    quote: ваипаче же измфну или бунтъ на Государя, или на Государство,
+    why: The same document ('above all treason or revolt against the Sovereign or the State'), but from the later rule on confession, not the reasons for the college.
+  history_notes: This is the seventh of the reasons listed in Part I, drafted by Feofan Prokopovich for the tsar; it is a government's self-justification and says nothing of the clergy's view. The 1856 Synodal reprint is OCR of the old orthography (yat often misread), so exact-word search in modern Russian spelling will miss it. No English translation is among the 42 files.
+  checked: Read Part I, reasons 1-9, in Russian; quotes copied by program from the file.
+- id: kings-2
+  family: kings
+  family_subject: Kings, consciences and church power
+  kind:
+  - contradictory
+  - circumstances
+  - multi-document
+  asker: pastor
+  context: []
+  question: I'm preparing to say something critical of our president from the pulpit and half my elders say a minister has no business doing that. Is there an older Christian source that wrestles with both sides?
+  seeking: A pre-modern text that both forbids speaking against the ruler and requires clergy to rebuke him.
+  responsive_answer: Passages that set respect for the ruler beside a duty of clergy to rebuke him, or that deny clergy that standing. Narratives of kings and bishops cooperating do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: kebra-nagast_queen-of-sheba-and-menyelek_budge1922.txt
+    quote: Now it is not a seemly thing to revile the king, for he is the anointed of God
+    grade: direct
+    why: The people must not revile the king; retribution belongs to God.
+  - file: kebra-nagast_queen-of-sheba-and-menyelek_budge1922.txt
+    quote: shalt not hesitate to rebuke him ; let neither sword nor exile make thee afraid
+    grade: direct
+    why: The same chapter charges the priest to rebuke, citing Samuel and Saul, Elijah and Ahab.
+  - file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt
+    quote: что таковый правитель есть то вторый Государь Самодержцу равносильный, или и больши его,
+    grade: qualifying
+    why: The opposite instinct, in Russian (good confidence), a state document alarmed that people see a church head as 'a second Sovereign, equal in power to the Autocrat, or even greater'.
+  misleading:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: he is the door-keeper, whom I will not contradict, but will, as far as I know and am able, in all things obey his decrees
+    why: A king deferring to church authority (St Peter), but no rebuke of a ruler by a cleric.
+  - file: ammianus-marcellinus_roman-history_yonge1862.txt
+    quote: He confused the Christian religion, which is plain and simple, with old women's superstitions
+    why: Criticism of an emperor's religious policy, but by a pagan historian after the emperor's death.
+  history_notes: The Kebra Nagast (Ethiopia, early fourteenth century in its present form) serves the Solomonic dynasty, so its praise of kingship is interested; the rebuke it permits is the priest's, not the people's. Budge's translation has his own brackets.
+  checked: Read the Kebra Nagast chapter on not reviling the king; Regulation Part I.
+- id: kings-3
+  family: kings
+  family_subject: Kings, consciences and church power
+  kind:
+  - false-premise
+  - time-place
+  asker: student
+  context: []
+  question: At the Synod of Whitby the bishops took a vote and the Roman side won, right?
+  seeking: Who actually decided the Easter question at Whitby in 664 and on what ground.
+  responsive_answer: Bede's account of how the matter was settled, by the king's own judgment on the ground of St Peter's keys, not by a vote of bishops. Other synods' decrees do NOT answer.
+  limits:
+    from: 664
+    to: 664
+    place: Northumbria
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: he is the door-keeper, whom I will not contradict, but will, as far as I know and am able, in all things obey his decrees
+    grade: direct
+    why: King Oswiu gives the ruling himself.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: Can you show any such power given to your Columba
+    grade: direct
+    why: The king's own question to Bishop Colman that settles it.
+  misleading:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: if he would not now rise up to us, how much more will he contemn us, as of no worth
+    why: Another meeting in Bede where Roman and British customs clash, sixty years earlier, with no king presiding.
+  - file: ammianus-marcellinus_roman-history_yonge1862.txt
+    quote: priests, who went to and fro to different synods
+    why: Synods and a ruler, but the fourth-century empire.
+  history_notes: Bede wrote about seventy years later and favours the Roman side; he gives the speeches in polished form and says all present then assented. An earlier account (in the Life of Wilfrid) is not in the collection.
+  checked: Read Bede III.25.
+- id: kings-4
+  family: kings
+  family_subject: Kings, consciences and church power
+  kind:
+  - same-topic-different-need
+  - time-place
+  - overlooked-source
+  asker: historian
+  context: []
+  question: How did the church's new wealth and its bishops' quarrels look to an educated non-Christian in the late fourth century?
+  seeking: A pagan contemporary's observations on bishops, church power and imperial meddling.
+  responsive_answer: Remarks by a non-Christian contemporary about bishops' rivalries, wealth, or an emperor's handling of church disputes. Christian writers' complaints about their own clergy do NOT answer.
+  limits:
+    from: 350
+    to: 400
+    place: null
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: ammianus-marcellinus_roman-history_yonge1862.txt
+    quote: one hundred and thirty-seven dead bodies were found in the Basilica of Sicininus, which is a Christian church
+    grade: direct
+    why: The fight between Damasus and Ursinus for the bishopric of Rome, 366.
+  - file: ammianus-marcellinus_roman-history_yonge1862.txt
+    quote: enriched by offerings from matrons, riding in carriages, dressing splendidly, and feasting luxuriously
+    grade: direct
+    why: Why, in his view, the Roman see was worth fighting for.
+  - file: ammianus-marcellinus_roman-history_yonge1862.txt
+    quote: He confused the Christian religion, which is plain and simple, with old women's superstitions
+    grade: direct
+    why: His verdict on Constantius II's interference, with bishops crowding the public post on the way to synods.
+  - file: ammianus-marcellinus_roman-history_yonge1862.txt
+    quote: the priests in the provinces, whom the most rigid abstinence in eating and drinking, and plainness of apparel
+    grade: qualifying
+    why: He contrasts the modest provincial bishops favourably.
+  misleading:
+  - file: julian_letters-1-73_wright1923.txt
+    quote: the impious Galilaeans support not only their own poor but ours as well
+    why: Another pagan observer of the same decades (the emperor Julian), but on Christian charity, not bishops or church power.
+  history_notes: Ammianus was a pagan former officer writing in Rome about 390; he is cool rather than hostile and his figure of 137 dead is one of two that survive (a Christian source, not in this collection, gives more). Yonge's 1862 translation is loose in places.
+  checked: Read Ammianus XXI.16.18 and XXVII.3.11-15 in the file.
+- id: kings-5
+  family: kings
+  family_subject: Kings, consciences and church power
+  kind:
+  - cross-language
+  - ideal-vs-practice
+  - false-premise
+  asker: seeker
+  context: []
+  question: I was taught that what you tell a priest in confession can never be passed on, whatever it is. Was there ever a church where the state wrote an exception into the rules?
+  seeking: A rule requiring a confessor to report something heard in confession to the authorities, and its exact scope.
+  responsive_answer: The text of such a rule and its conditions (what kind of matter, and only if the penitent does not give up the intention). General teaching on confession, or reports of informers outside confession, do NOT answer.
+  limits:
+    from: 1700
+    to: 1800
+    place: Russia
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt
+    quote: ваипаче же измфну или бунтъ на Государя, или на Государство,
+    grade: direct
+    why: Russian, pre-reform spelling with OCR errors (good confidence). The case covered, someone who in confession discloses an intended crime, 'above all treason or revolt against the Sovereign or the State', or a design on the tsar's honour or health.
+  - file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt
+    quote: но и донести вскорф о немъ, гдЪ надлежитъ,
+    grade: direct
+    why: Russian (good confidence). If he will not give the intention up, the confessor must not only refuse absolution 'but also report him promptly where it is proper', under the tsar's decree.
+  misleading:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: 'one for twenty years afterwards : which did me much harm, in that I frequently went backwards'
+    why: Confessors and their failings, but nothing about secrecy or the state.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: jurans debet de hoc postea confiteri et recipere penitentiam sicut de peccato
+    why: Confession and coercive authority in the same sentence, but about Waldensians confessing a forced oath.
+  history_notes: The rule is in the 1722 Supplement on the clergy (numbered 14 in this print's section) and applies only to an unrepented intention, which the text argues is not a true confession at all. How often it was used is not something this source can show.
+  checked: Read the Supplement's articles on confession in Russian.
+- id: kings-6
+  family: kings
+  family_subject: Kings, consciences and church power
+  kind:
+  - insufficient
+  - contradictory
+  asker: historian
+  context: []
+  question: How did Russian bishops and monks who objected to Peter's church reform put their case? I'd like their own words.
+  seeking: Written objections by Russian clergy to the Spiritual Regulation.
+  responsive_answer: Only a text by an opponent of the reform would answer. The Regulation's own account of why a patriarch is dangerous does NOT answer, and the honest reply is that the collection holds the government's document alone.
+  limits:
+    from: 1718
+    to: 1730
+    place: Russia
+    voices: insiders
+  answerable: 'no'
+  evidence: []
+  misleading:
+  - file: spiritual-regulation_dukhovnyi-reglament-rus_sinodalnaia-tipografiia1856.txt
+    quote: 'Ибо простой народъ не вфдаетъ, како разнствуетъ: власть духовная отЪъ Самодержавной;'
+    why: The reformers' argument ('the simple people do not know how the spiritual power differs from the autocratic'), which only implies what opponents thought.
+  - file: kebra-nagast_queen-of-sheba-and-menyelek_budge1922.txt
+    quote: shalt not hesitate to rebuke him ; let neither sword nor exile make thee afraid
+    why: A clerical claim against royal power, but Ethiopian and four centuries earlier.
+  history_notes: The Regulation's title says it was issued with the consent of the clergy, and bishops signed it; that is not the same as their free opinion. No Russian source other than the Regulation is among the 42 files.
+  checked: Went through the 42 files (one Russian text); skimmed the Regulation for quoted objections (it characterizes opponents but quotes none).
+- id: poverty-1
+  family: poverty
+  family_subject: Poverty, work and the Christian duty to the poor
+  kind:
+  - circumstances
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: Our church runs a food bank and a few members say we should stop feeding people and just preach. Did an earlier evangelist ever argue that relief has to come first, while still insisting it is not enough?
+  seeking: An evangelical argument that bodily relief must precede preaching, with its own stated limit.
+  responsive_answer: A preacher's own argument that the starving cannot hear the gospel until they are helped, and his qualification that material help alone does not save. Statistics of poverty or descriptions of schemes do NOT answer.
+  limits:
+    from: 1800
+    to: 1900
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: But what is the use of preaching the Gospel to men whose whole attention is concentrated upon a mad, desperate struggle to keep
+    grade: direct
+    why: Booth's argument; he goes on to the tract handed to a drowning sailor.
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: To get a man soundly saved it is not enough to put on him a pair
+    grade: qualifying
+    why: The other half, that new breeches and regular work do not change the man.
+  misleading:
+  - file: julian_letters-1-73_wright1923.txt
+    quote: the impious Galilaeans support not only their own poor but ours as well
+    why: Christians feeding the poor, but an outsider's remark in 362, with no argument about preaching.
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: we must not treat the ideal of piety as an excuse for idleness or a means of escaping toil
+    why: Piety against practical work, but about monks' own labour.
+  history_notes: Booth wrote (with W. T. Stead's help) to raise money for his scheme in 1890, so the argument is also a fundraising case. The OCR of this copy is rough in places.
+  checked: Read Part I chapter 5 (On the Verge of the Abyss) around both passages.
+- id: poverty-2
+  family: poverty
+  family_subject: Poverty, work and the Christian duty to the poor
+  kind:
+  - ideal-vs-practice
+  - rephrasing
+  asker: student
+  context: []
+  question: Could an early monk get out of manual work by saying he needed the time for prayer?
+  seeking: Early monastic ruling on prayer used as a reason to avoid work.
+  responsive_answer: A rule that addresses the excuse directly and says how prayer and work fit together. General praise of prayer, or lists of permitted trades, do NOT answer.
+  limits:
+    from: 300
+    to: 600
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: Now since some get off work under pretext of prayers and psalmody, you must know that for each separate task there is a special time
+    grade: direct
+    why: Longer Rule 37 names the abuse, so it was happening.
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: we must not treat the ideal of piety as an excuse for idleness or a means of escaping toil
+    grade: direct
+    why: The principle; work is owed so as to have something to give the needy.
+  misleading:
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: one may recommend the choice of such arts as preserve the peaceable and untroubled nature of our life
+    why: The next rule, on which trades to choose; it assumes monks work but does not address the prayer excuse.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: of the time I had appointed for myself to spend in prayer, and in watching the hour-glass
+    why: Reluctance about prayer time, but the opposite problem and twelve centuries later.
+  history_notes: A rule shows what Basil wanted and, by naming the excuse, that some monks used it; it cannot show how common that was. Cappadocia, 360s-370s.
+  checked: Read Longer Rule 37 in the file.
+- id: poverty-3
+  family: poverty
+  family_subject: Poverty, work and the Christian duty to the poor
+  kind:
+  - time-place
+  - overlooked-source
+  asker: historian
+  context: []
+  question: I need an eyewitness on what English working people were paid and what they lived on just before the factory age, ideally someone who wrote the figures down.
+  seeking: First-hand figures on wages, prices and diet of English labourers in the 1770s.
+  responsive_answer: A traveller's or resident's own notes of wages and food prices in England about 1770-1780. Nineteenth-century descriptions of London poverty do NOT answer, and neither does the same writer's American material.
+  limits:
+    from: 1760
+    to: 1790
+    place: England
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: Great numbers of poor people live chiefly on bread and water in the Southern parts of England
+    grade: direct
+    why: Woolman's journal of his 1772 walk north from London.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: In some parts of the North of England, poor labouring men have their food where they work
+    grade: direct
+    why: The same entry, comparing regions, with daily wage figures beside it.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: Some boys who ride long Stages suffer greatly in winter nights
+    grade: partial
+    why: The post boys, some frozen to death; working conditions rather than wages.
+  misleading:
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: Is a dock labourer when he can get work. Has 6d. an hour ; works so many hours, according as he is wanted
+    why: Wage figures for English labour from an observer, but London in 1890, well after the period asked for.
+  history_notes: Woolman was an American Quaker visitor in England for a few months in 1772, travelling on foot and reporting partly what Friends told him. In this OCR the pence and shilling signs are printed on separate lines from the numbers, so the figures are hard to find by searching for prices.
+  checked: Read the 1772 English journal entries in the file.
+- id: poverty-4
+  family: poverty
+  family_subject: Poverty, work and the Christian duty to the poor
+  kind:
+  - false-premise
+  - contradictory
+  asker: seeker
+  context: []
+  question: Victorian Christians like the Salvation Army thought the poor were poor because they were lazy and sinful, didn't they?
+  seeking: What Booth actually says about why people are destitute and whether blame matters.
+  responsive_answer: Booth's own statements on the causes of destitution and on fault, which cut against the premise, together with anything where he does speak of idlers. His plans for farm colonies, without a view on causes, do NOT answer.
+  limits:
+    from: 1880
+    to: 1900
+    place: England
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: They stretch out their grimy hands to us in vain appeal, not for charity, but for work
+    grade: direct
+    why: The out-of-works want work and society has none for them.
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: or it may have been all his own fault that he has broken his knees and smashed the shafts, but that does not matter
+    grade: direct
+    why: The cab-horse rule, help first whatever the cause.
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: And I struggled until hunger stole my judgment, and then I became a Thief
+    grade: partial
+    why: A testimony Booth prints to show crime following from want.
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: eventually being able to transform and pass these once lazy loafers as real industrious members of Society
+    grade: qualifying
+    why: He does also speak of the idle, to be made to work under threat of expulsion.
+  misleading:
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: Now since some get off work under pretext of prayers and psalmody, you must know that for each separate task there is a special time
+    why: Christians condemning idleness, but in monks, not the poor.
+  history_notes: Booth speaks for himself, not for Victorian Christians in general; the charity-organisation view he argues against is not represented in the collection. The premise is partly fair for others and for his own treatment of the 'loafer'.
+  checked: Read Part I chapters 2-5 and the passage on the labour colony's discipline.
+- id: poverty-5
+  family: poverty
+  family_subject: Poverty, work and the Christian duty to the poor
+  kind:
+  - multi-document
+  - same-topic-different-need
+  - overlooked-source
+  asker: pastor
+  context: []
+  question: I have people in my congregation who work in advertising and luxury goods and feel uneasy about it. Have Christians in other ages worried about what their trade made or sold, not just whether they worked honestly?
+  seeking: Christian scruples about the product of one's trade, from more than one period.
+  responsive_answer: Passages judging a trade by what it supplies (needs or vanities), from at least two periods. Passages that only commend hard work, or condemn idleness, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: we must avoid serving the foolish and harmful lusts of men by working to satisfy their requirements
+    grade: direct
+    why: Longer Rule 38 on which crafts suit the community; weave and make shoes for need, not fashion.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: through the great number of Superfluities which are commonly bought and sold, and through the corruptions of the times
+    grade: direct
+    why: Woolman in 1756 on the danger of living by merchandise.
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: Similarly in shoe-making, let us serve by our art those who seek primary necessaries
+    grade: direct
+    why: A concrete case from the same rule.
+  misleading:
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: we must not treat the ideal of piety as an excuse for idleness or a means of escaping toil
+    why: Work commended, with nothing on what is made.
+  - file: booth_in-darkest-england-and-the-way-out_1890.txt
+    quote: They stretch out their grimy hands to us in vain appeal, not for charity, but for work
+    why: Work as a need, any work.
+  history_notes: Basil legislates for monks whose goods were sold outside; Woolman writes as a shopkeeper who later cut back his trade. Neither speaks for lay Christians in general.
+  checked: Read Longer Rule 38 and Woolman's journal for 1756.
+- id: poverty-6
+  family: poverty
+  family_subject: Poverty, work and the Christian duty to the poor
+  kind:
+  - time-place
+  - overlooked-source
+  - same-topic-different-need
+  asker: historian
+  context: []
+  question: Is there any witness from outside the church, in the fourth century, admitting that Christians looked after the poor better than everyone else?
+  seeking: Pagan testimony to Christian poor relief.
+  responsive_answer: A non-Christian's own statement about Christian charity and what he proposed to do about it. Christian sermons on almsgiving do NOT answer.
+  limits:
+    from: 300
+    to: 400
+    place: null
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: julian_letters-1-73_wright1923.txt
+    quote: the impious Galilaeans support not only their own poor but ours as well
+    grade: direct
+    why: The emperor Julian to the high priest of Galatia, ordering pagan hostels and grain doles in imitation.
+  - file: julian_letters-1-73_wright1923.txt
+    quote: it is their benevolence to strangers, their care for the graves of the dead and the pretended holiness of their lives
+    grade: direct
+    why: The same letter on what has made 'atheism' (Christianity) grow.
+  misleading:
+  - file: ammianus-marcellinus_roman-history_yonge1862.txt
+    quote: enriched by offerings from matrons, riding in carriages, dressing splendidly, and feasting luxuriously
+    why: A pagan on Christians and money in the same generation, but bishops' wealth, not relief of the poor.
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: we must avoid serving the foolish and harmful lusts of men by working to satisfy their requirements
+    why: Fourth-century and about Christians' economic conduct, but an insider's rule.
+  history_notes: Julian is hostile and is scolding his own priests, so he has a motive to exaggerate Christian success. The letter (To Arsacius) has been doubted as his by some modern scholars; the 1923 edition prints it as genuine.
+  checked: Read the letter in the file.
+- id: everyday-1
+  family: everyday
+  family_subject: Everyday life seen in passing (weddings, food, animals, children)
+  kind:
+  - cross-language
+  - overlooked-source
+  - same-topic-different-need
+  asker: storyteller
+  context: []
+  question: What did a wedding procession look like in one of the crusader towns? I'd love an eyewitness, even an unfriendly one.
+  seeking: Eyewitness description of a Christian wedding in the Latin East.
+  responsive_answer: A description of the bride, her dress, the procession, the music and the onlookers in a Frankish-held town. Accounts of crusader warfare or of Muslim-Christian relations in general do NOT answer.
+  limits:
+    from: 1100
+    to: 1291
+    place: Syria and Palestine
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: خرجت تنهنادى. بين رجاين يمسكانها. من يمين وشبال
+    grade: direct
+    why: Arabic, badly garbled OCR; my reading with moderate confidence, helped by knowing the passage. Ibn Jubayr at Tyre, 1184, 'she came out swaying between two men who held her on the right and the left', in a trailing dress of gold-worked silk with a gold band on her head.
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: 'نعوذ: بالله من قتنة. المناطظر واماهها. جلّة رجالها من صنازى'
+    grade: direct
+    why: Arabic (moderate confidence). 'We take refuge in God from the temptation of such sights. Before her went the leading men of the Christians' in their finest clothes.
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: 'قدس: تقدمةهم والمسلمون : م ولا بنكوون عليهم ذلك'
+    grade: partial
+    why: Arabic (low to moderate confidence, the line is damaged). The sense is that Muslims and other onlookers stood watching the procession and no one objected.
+  misleading:
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: اسرئى المساميى. يزسفوزن فى . القيود. ويصرفون ؛ فى الخدمة الشاقة تصريف. العبيك والاسيرات المسليات
+    why: The same traveller in the same Frankish territory (Muslim captives in chains at hard labour), a different scene.
+  - file: kebra-nagast_queen-of-sheba-and-menyelek_budge1922.txt
+    quote: a man who is of thy seed shall reign, and a woman shall nevermore reign
+    why: A royal union in a Christian text, but legend, not an observed wedding.
+  history_notes: Ibn Jubayr was a Muslim pilgrim from al-Andalus passing through Tyre on his way home; he admires and disapproves at once. The Arabic text here is OCR of Wright's 1852 edition with many misread letters and no English translation in the collection, so the passage is invisible to English search.
+  checked: Read the Tyre passage in the Arabic OCR; quotes copied by program.
+- id: everyday-2
+  family: everyday
+  family_subject: Everyday life seen in passing (weddings, food, animals, children)
+  kind:
+  - time-place
+  - overlooked-source
+  asker: storyteller
+  context: []
+  question: When that monk from China toured Europe in the 1280s, did he notice anything ordinary, like the weather or what grew there, or was it all relics and kings?
+  seeking: Non-religious observations of western Europe by Rabban Sauma.
+  responsive_answer: His remarks on climate, plants or daily things in a western city. His lists of relics, audiences with kings, or the debate with the cardinals do NOT answer.
+  limits:
+    from: 1287
+    to: 1288
+    place: western Europe
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: a kind of vine which yields grapes seven times a year, but the people do not press out wine from them
+    grade: direct
+    why: Genoa in winter.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: the leaves of which do not fall, and which are not stripped of their fruit
+    grade: direct
+    why: The evergreen garden 'which resembled Paradise'.
+  misleading:
+  - file: ibn-jubayr_rihla-ara_wright1852.txt
+    quote: بحن المقاسّمة فهم يتشاطرون الغلّة على استواء ومواشيهم مختلطة ولا حَيْف يعجرى بينهما
+    why: Another eastern traveller noting farm life among Latin Christians (Muslims and Franks sharing the harvest), but in Syria a century earlier.
+  history_notes: The Syriac narrative is an abridgement of Sauma's lost Persian diary by a later editor who says he cut much of it, which is probably why so few such details survive. Budge's square brackets are his.
+  checked: Read the Genoa paragraph and skimmed the rest of the western journey for similar details.
+- id: everyday-3
+  family: everyday
+  family_subject: Everyday life seen in passing (weddings, food, animals, children)
+  kind:
+  - same-topic-different-need
+  - conversation
+  asker: student
+  context:
+  - What did the Innu hunters Le Jeune wintered with believe about the animals they hunted?
+  question: And their dogs, what were the rules about them?
+  seeking: Montagnais practice concerning dogs, in Le Jeune's 1634 account.
+  responsive_answer: What the hunters would and would not let dogs eat, and why, including the refusal to eat dogs in famine and their reply when Le Jeune objected. General descriptions of hunting or of food do NOT answer.
+  limits:
+    from: 1633
+    to: 1634
+    place: St Lawrence valley
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: if they are given to the dogs, the other Beavers would be apprised of it and therefore they would make themselves hard to capture
+    grade: direct
+    why: Why beaver bones are kept from dogs.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: would not eat their dogs, because they said that, if the dog was killed to be eaten, a man would be killed
+    grade: direct
+    why: Famine did not override the rule.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: dost thou not see that you and the Hiroquois cultivate the soil
+    grade: partial
+    why: Their reply to his objection; farmers and hunters are not under the same rule.
+  misleading:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: in November, December and often in January, they eat their smoked eels
+    why: The same people's food through the year, with nothing about dogs or rules.
+  history_notes: Le Jeune files these under 'superstitions' and laughs at the answer, while admitting he could barely speak the language. The people's reasoning reaches us only through him.
+  checked: Read the chapter on beliefs and superstitions in the English; facing French not searched for this item.
+- id: everyday-4
+  family: everyday
+  family_subject: Everyday life seen in passing (weddings, food, animals, children)
+  kind:
+  - circumstances
+  - overlooked-source
+  asker: seeker
+  context: []
+  question: I've never got over feeling my mother preferred my sisters. Is there anyone from the Middle Ages who admits to something like that about his own family?
+  seeking: A medieval first-person admission of a childhood grievance against a parent.
+  responsive_answer: A medieval writer's own statement of resentment toward a parent over favouring siblings, with the parent's side if given. Saints' lives praising mothers, or rules about children, do NOT answer.
+  limits:
+    from: 1100
+    to: 1400
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: Wherefore I never since loved her so dearly, seeing that she should have cared more for me, her son, than for her daughters
+    grade: direct
+    why: Salimbene on the 1222 earthquake, when his mother carried out his sisters and left him in the cradle.
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: But she herself used to say that they were easier for her to carry, being better grown than I
+    grade: qualifying
+    why: Her answer, which he records.
+  misleading:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: These books, with my mother’s carefulness to make us say our prayers
+    why: A first-person childhood memory of a mother, but grateful, and sixteenth-century.
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: Never was she seen to be wroth ; never did she smite any of her maidservants with her hand
+    why: The same mother, in Salimbene's praise of her; on topic but not the grievance.
+  history_notes: Salimbene wrote in the 1280s about something told him of his infancy; it is family story, not memory. The file is Coulton's 1907 book, which mixes translated extracts with his own commentary, and the grievance also carries Salimbene's assumption that a son matters more.
+  checked: Read the passage in Coulton's chapter on Salimbene's boyhood; quotes are from the translated chronicle, not Coulton's commentary.
+- id: everyday-5
+  family: everyday
+  family_subject: Everyday life seen in passing (weddings, food, animals, children)
+  kind:
+  - misleading-vocabulary
+  - time-place
+  - same-topic-different-need
+  asker: storyteller
+  context: []
+  question: I'm setting a scene in an early English king's hall at dinner in winter. Is there any glimpse of what that was like from the period, even a line?
+  seeking: Incidental description of an Anglo-Saxon royal hall at a meal.
+  responsive_answer: A period description, even in passing, of the hall, the fire, the company and the weather. Accounts of a king's conversion or baptism without such detail do NOT answer.
+  limits:
+    from: 600
+    to: 750
+    place: England
+    voices: insiders
+  answerable: partly
+  evidence:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: wherein you sit at supper in winter, with your commanders and ministers, and a good fire in the midst
+    grade: partial
+    why: The setting of the sparrow comparison in the Northumbrian council of 627; a picture given in passing, inside a speech about something else.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: the sparrow, I say, flying in at one door, and immediately out at another
+    grade: partial
+    why: The hall has opposite doors.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: sitting at dinner, on the holy day of Easter, with the aforesaid bishop, and a silver dish full of dainties before him
+    grade: partial
+    why: King Oswald at table about 640, with a servant in charge of alms and beggars outside; spring, not winter.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: They sat long at supper and drank hard, with a great fire in the middle of the room
+    grade: partial
+    why: A village house, not a king's hall, but the same kind of room, with wattle and thatch that catch fire from the sparks.
+  misleading:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: he is the door-keeper, whom I will not contradict, but will, as far as I know and am able, in all things obey his decrees
+    why: An early English king speaking among his counsellors, and the word door, but a ruling at a synod with no scene.
+  - file: yahballaha-sauma_monks-of-kublai-khan_budge1928.txt
+    quote: a kind of vine which yields grapes seven times a year, but the people do not press out wine from them
+    why: Winter and a traveller's eye for detail, but Genoa in 1287.
+  history_notes: Bede wrote a century later and composed the speech himself; the hall is a simile, though one his readers would recognise. No passage describes a royal winter feast directly; the scene has to be pieced from these, hence 'partly'.
+  checked: Read Bede II.13 and searched Bede for hall, feast, supper and banquet.
+- id: holymen-1
+  family: holymen
+  family_subject: Holy men who were difficult, harsh, deluded or who failed
+  kind:
+  - circumstances
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: A man in my congregation says he no longer needs the Lord's Supper because Christ appears to him directly. Did the early desert monks ever face exactly this?
+  seeking: An early monastic case of someone who gave up communion on the strength of visions, and how it was handled.
+  responsive_answer: A narrated case of a monk who claimed visions made the sacrament unnecessary, what his elders said and what was done. General warnings about pride, or accounts of true visions, do NOT answer.
+  limits:
+    from: 300
+    to: 450
+    place: Egypt
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: I have no need of Communion, for I have seen Christ to-day
+    grade: direct
+    why: Valens before the assembled brothers at Nitria.
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: Valens, you are the victim of illusions. Stop it.
+    grade: direct
+    why: The priest Macarius's blunt first attempt, which failed.
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: His mind became so darkened that he too was afterwards put in irons, since he was unwilling even to attend the mysteries
+    grade: partial
+    why: A second case, Heron; 'he too' shows irons were the treatment for Valens as well.
+  misleading:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: many that never had Shewing nor sight but of the common teaching of Holy Church, that love God better than I
+    why: A visionary who saw Christ, but one who stayed within the church's teaching and sacraments.
+  history_notes: Palladius lived among these monks in the 390s and wrote about 420; he tells the story as a warning, partly from hearsay ('so they told the tale'). The cure described was a year in irons, prayer and being treated with indifference.
+  checked: Read Palladius chapters 25-27.
+- id: holymen-2
+  family: holymen
+  family_subject: Holy men who were difficult, harsh, deluded or who failed
+  kind:
+  - same-topic-different-need
+  - rephrasing
+  asker: student
+  context: []
+  question: Books of saints' lives are supposed to be all praise. Did any early collector of monks' stories explain why he put the failures in as well?
+  seeking: An early hagiographer's own stated reason for including monks who fell.
+  responsive_answer: The author's own explanation of why stories of fallen ascetics belong in the book. The stories of the falls themselves, without the reason, do NOT fully answer.
+  limits:
+    from: 300
+    to: 600
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: it is necessary to insert in this little book the lives of men like this, for the safety of the readers
+    grade: direct
+    why: Stated after the story of Valens, with the comparison to the tree of knowledge in paradise.
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: For often even virtue becomes the cause of a fall, whenever it is not accomplished with upright intention
+    grade: direct
+    why: The lesson he draws.
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: BUT I must not omit from my story those also whose life has been characterized by pride
+    grade: direct
+    why: The same policy announced earlier in the book.
+  misleading:
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: he frequented the theatre and circuses and enjoyed the diversions of the taverns
+    why: One of the falls, not the reason for telling it.
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: not to the poor, but to the rabble at play in the piazza
+    why: Another writer exposing a would-be holy man, but as an opponent, with no statement of method.
+  history_notes: Palladius wrote for Lausus, a court chamberlain, and was a partisan of Evagrius; the 'safety of the readers' is his own framing and also serves his side in monastic quarrels.
+  checked: Read the prologue and chapters 6 and 25-28.
+- id: holymen-3
+  family: holymen
+  family_subject: Holy men who were difficult, harsh, deluded or who failed
+  kind:
+  - false-premise
+  - ideal-vs-practice
+  asker: seeker
+  context: []
+  question: In the desert tradition the ones who fasted hardest were the holiest, weren't they?
+  seeking: Early monastic evidence on whether extreme austerity guaranteed holiness.
+  responsive_answer: Cases where a monk of extreme fasting or solitude nonetheless fell, with the writer's explanation. Admiring accounts of fasting feats alone do NOT answer.
+  limits:
+    from: 300
+    to: 450
+    place: Egypt
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: he frequently went three months without eating, being content with the communion of the mysteries and any wild herbs that might be found
+    grade: direct
+    why: Heron's austerity, told of a man who then despised his teachers and ended in the taverns of Alexandria.
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: he frequented the theatre and circuses and enjoyed the diversions of the taverns
+    grade: direct
+    why: The sequel.
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: has given himself over to gluttony and drunkenness, speaking no (edifying) word to anyone
+    grade: direct
+    why: Ptolemy, who lived fifteen years on dew collected with a sponge, apart from all teachers.
+  - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+    quote: For excess of fasting and gluttony come to the same thing, and an unlimited continuance of vigils is equally injurious
+    grade: direct
+    why: Cassian reporting the Egyptian elders' teaching on discretion, the same point as a principle.
+  misleading:
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: a Theban ascetic who was spending the sixtieth year in his cave
+    why: Austerity in the same book told with plain admiration.
+  history_notes: Palladius's moral is that austerity without humility, teachers and the sacraments ends badly; he says Ptolemy's later life is hearsay ('they say'). These are cautionary tales in a book that mostly admires asceticism.
+  checked: Read Palladius chapters 26-27.
+- id: holymen-4
+  family: holymen
+  family_subject: Holy men who were difficult, harsh, deluded or who failed
+  kind:
+  - same-topic-different-need
+  - misleading-vocabulary
+  asker: storyteller
+  context: []
+  question: Is there a story of a famous healer-monk who at first refused to heal someone who came to him sick?
+  seeking: A holy man's refusal to heal and the terms on which he relented.
+  responsive_answer: The refusal, the reason given and the condition set. Ordinary healing miracles, or rules about medicine, do NOT answer.
+  limits:
+    from: 300
+    to: 700
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: He does not deserve to be healed, for it has been sent him as a punishment
+    grade: direct
+    why: Macarius of Alexandria on a village priest with a cancer of the head, left lying outside the cell.
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: gave a promise that he would sin no more nor take the service, but embrace the position of a layman
+    grade: direct
+    why: The condition; he gives up his priesthood and is then healed.
+  misleading:
+  - file: palladius_lausiac-history_clarke1918.txt
+    quote: So he anointed him with holy oil and handed him to his father
+    why: The same monk healing a possessed boy at once, with no refusal.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: then laying hold of his chin, he made the sign of the cross on his tongue
+    why: A bishop healing a dumb youth he had taken in; a healer and a sick man, but willing from the start.
+  history_notes: Palladius says he was present and interceded. The story assumes illness can be punishment for a cleric's sexual sin, a view the text does not question.
+  checked: Read Palladius chapter 18.
+- id: holymen-5
+  family: holymen
+  family_subject: Holy men who were difficult, harsh, deluded or who failed
+  kind:
+  - contradictory
+  - overlooked-source
+  - time-place
+  asker: historian
+  context: []
+  question: Are there saints' lives that openly celebrate a monk for attacking his Jewish neighbours, and do they let slip that other Christians objected?
+  seeking: Hagiographic praise of anti-Jewish violence together with evidence of Christian opposition to it.
+  responsive_answer: A narrated attack on a synagogue by a holy man, told with approval, and the reaction of local church people. Theological polemic against Judaism without an incident does NOT answer.
+  limits:
+    from: 450
+    to: 600
+    place: Mesopotamia and Syria
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt
+    quote: all their hope had been cut off through the burning of their books and of all their furniture, lamented bitterly
+    grade: direct
+    why: The Jews of a village near Amida after the recluse Sergius and his master's disciples burned their synagogue by night.
+  - file: john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt
+    quote: within three days built a small martyrs chapel in that place
+    grade: direct
+    why: What Sergius's party did with the site while the complaint was being made in the city.
+  - file: john-of-ephesus_lives-of-the-eastern-saints_brooks1923.txt
+    quote: used to upbraid Christians who had dealings with them in the way of taking and giving
+    grade: partial
+    why: His hostility before the attack, including toward Christians who traded with Jews.
+  misleading:
+  - file: john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt
+    quote: he now deposed them all, after they had acted as priests with him and in his presence thirty-six several times
+    why: The same author on religious coercion, but of Christians by a Christian patriarch, which he condemns.
+  history_notes: John of Ephesus knew these circles and approves of Sergius. He says the clergy of Amida took the Jews' side and puts it down to the payments they made to the church; that motive is his accusation. The Jewish community's own account does not survive here. The English in this file is poor OCR interleaved with garbled Syriac.
+  checked: Read the Life of Simeon and Sergius in the file.
+- id: holymen-6
+  family: holymen
+  family_subject: Holy men who were difficult, harsh, deluded or who failed
+  kind:
+  - multi-document
+  - cross-language
+  - contradictory
+  asker: historian
+  context: []
+  question: Around 1260 a layman in Parma started his own band of 'Apostles'. What did someone who knew him say he was like, and what finally happened to him?
+  seeking: A contemporary's description of Gerard Segarelli and a record of his end.
+  responsive_answer: A neighbour's account of his behaviour at the start, and a separate statement of his condemnation and death. One without the other is a partial answer.
+  limits:
+    from: 1260
+    to: 1325
+    place: northern Italy
+    voices: outsiders
+  answerable: 'yes'
+  evidence:
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: he lay in a cradle wrapped in swaddling-clothes, and sucked milk from the breast of a certain ignorant woman
+    grade: direct
+    why: Salimbene, a friar in the Parma convent that turned Segarelli away.
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: not to the poor, but to the rabble at play in the piazza
+    grade: direct
+    why: What he did with the price of his house.
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: a quodam qui dictus est Gerardus Segarelli de Parma, ubi tandem fuit tanquam heresiarcha per judicium ecclesie condempnatus
+    grade: direct
+    why: Latin. The sect was begun about 1260 'by one called Gerard Segarelli of Parma, where at last he was condemned as a heresiarch by the judgment of the church' and burned.
+  misleading:
+  - file: bernard-gui_manuel-inquisiteur-t1-lat-fra_mollat1926.txt
+    quote: ipsorum recollegerunt occulte ossa combusta et cineres predictorum combustorum
+    why: Burned dissenters in the same manual, but the Beguins of Languedoc.
+  - file: salimbene_from-st-francis-to-dante_coulton1907.txt
+    quote: Wherefore I never since loved her so dearly, seeing that she should have cared more for me, her son, than for her daughters
+    why: Salimbene on Parma and his own early years, a different matter.
+  history_notes: Both witnesses are hostile. Salimbene writes as a rival Franciscan in the 1280s, before Segarelli's death in 1300; Gui writes about 1320 as an inquisitor. The spellings differ (Gerardino Segarello, Gerardus Segarelli, Gérard Segarelli), and Coulton's book mixes his own commentary with the translated chronicle.
+  checked: Read Coulton's chapter for Salimbene's quoted words and Gui's chapter on the Pseudo-Apostles in Latin.
+- id: fear-1
+  family: fear
+  family_subject: Religious fear, hell and assurance of God's love
+  kind:
+  - circumstances
+  - same-topic-different-need
+  asker: seeker
+  context: []
+  question: I was raised to think God was permanently angry with me and I still flinch when I pray. Did any Christian before modern times say outright that God is not angry?
+  seeking: A pre-modern Christian statement that there is no anger in God, and what it says to the fearful.
+  responsive_answer: A writer's direct claim about the absence of wrath in God and about fear that doubts his goodness. Descriptions of hell, or of fear as useful, do NOT answer this person.
+  limits:
+    from: null
+    to: 1700
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: For I saw no manner of wrath in God, neither for short time nor for long
+    grade: direct
+    why: Julian of Norwich, from the long text of her Revelations.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: For it may never please our Lord that His servants doubt in His Goodness
+    grade: direct
+    why: On 'doubtful dread', which she says God wants turned into love.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: For I saw no wrath but on man's part; and that forgiveth He in us
+    grade: direct
+    why: The anger is ours.
+  misleading:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: suffering such as those I had then to bear in hell
+    why: A vision of hell told as a mercy; the opposite of what this person is asking for.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: The second is dread of pain, whereby man is stirred and wakened from sleep of sin
+    why: Julian herself on a fear that helps; true to her, but not what this person asked for.
+  history_notes: Julian reports what she saw in visions of 1373 and says repeatedly that she holds to the church's teaching, which did speak of God's wrath; she leaves the two side by side. Warrack's 1901 edition modernises the spelling and adds words in square brackets.
+  checked: Read chapters 46-49 and 74 in the file.
+- id: fear-2
+  family: fear
+  family_subject: Religious fear, hell and assurance of God's love
+  kind:
+  - false-premise
+  - contradictory
+  asker: student
+  context: []
+  question: Julian of Norwich taught that there is no hell and everyone is saved, didn't she?
+  seeking: What Julian herself says about hell and the damned.
+  responsive_answer: Her own statements about asking to see hell, what she was and was not shown, and what she continued to believe. 'All shall be well' by itself does NOT settle it.
+  limits:
+    from: 1370
+    to: 1420
+    place: England
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: I desired, as [far] as I durst, that I might have full sight of Hell and Purgatory
+    grade: direct
+    why: She asked, and says she saw nothing of it.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: Hell and Purgatory is for the same end that Holy Church teacheth
+    grade: direct
+    why: She states she believed the teaching all the same.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: that there is no more mention made of them afore God and all His Holy than of the devil
+    grade: qualifying
+    why: Those who end 'of the devil's condition' are passed over in silence, not declared saved.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: And to me was shewed no harder hell than sin
+    grade: partial
+    why: The nearest thing to the premise; a statement about what she was shown.
+  misleading:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: For I saw no manner of wrath in God, neither for short time nor for long
+    why: Often cited for the premise, but about wrath, not about hell or who is saved.
+  history_notes: The tension between 'all shall be well' and the church's teaching on damnation is one Julian names and does not resolve. The phrase 'all shall be well' appears in this file both in her text and in the editor's long introduction.
+  checked: Read chapters 32-33 and 40 in the file.
+- id: fear-3
+  family: fear
+  family_subject: Religious fear, hell and assurance of God's love
+  kind:
+  - cross-language
+  - false-premise
+  asker: storyteller
+  context: []
+  question: I'm writing the scene where the young Teresa decides to become a nun, swept up in love for God. Is that how she tells it?
+  seeking: Teresa's own stated motive for entering religious life.
+  responsive_answer: Her own account of the decision, which gives fear of hell and a three-month struggle, not love. Her later raptures do NOT answer.
+  limits:
+    from: 1530
+    to: 1565
+    place: Spain
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: más me parece me movía un temor servil que amor
+    grade: direct
+    why: Spanish. 'It seems to me I was moved more by a servile fear than by love.' The sentence has only nine words and is easy to miss.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: que los trabajos y pena de ser monja no podía ser mayor que la del purgatorio
+    grade: direct
+    why: Spanish. Her reasoning, that a nun's hardships could not be worse than purgatory, and she had deserved hell.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: servile fear, I think, than by love, to enter religion
+    grade: direct
+    why: The 1904 English of the same sentence, split across lines and page furniture in this file.
+  misleading:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: suffering such as those I had then to bear in hell
+    why: Teresa and hell, but the vision of some twenty-five years later.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: cuando daba el reloj, que no en otras cosas buenas
+    why: Spanish, Teresa on her reluctance at prayer ('when the clock struck, rather than other good things'); her later dryness, not her vocation.
+  history_notes: Teresa wrote this about thirty years after the event, for her confessors, and is hard on her younger self throughout. The Spanish is her own sixteenth-century spelling (mijor, siguro, ansí).
+  checked: Read chapter 3 in Spanish and the matching English.
+- id: fear-4
+  family: fear
+  family_subject: Religious fear, hell and assurance of God's love
+  kind:
+  - multi-document
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: When people in the past said they had been shown hell, how did it change the way they lived afterwards? I'm less interested in the visions than in the after-effects.
+  seeking: The reported effects on later life of a vision of hell, in more than one case.
+  responsive_answer: What the visionary did or felt differently afterwards, from at least two accounts. The description of the torments themselves does NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: he simply answered, for he was a man of much simplicity and indifferent wit
+    grade: direct
+    why: Drythelm of Northumbria, who after his vision stood in the winter river and answered 'I have seen greater cold'.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: because it has destroyed my fear of trouble and of the contradiction of the world
+    grade: direct
+    why: Teresa on what her vision of hell did for her; it freed her from lesser fears.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: to subdue his aged body with daily fasting, till the day of his being called away
+    grade: direct
+    why: Drythelm's remaining life as a monk at Melrose.
+  misleading:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: I observed a gang of evil spirits dragging the howling and lamenting souls of men into the midst of the darkness
+    why: The vision itself, which the asker set aside.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: I desired, as [far] as I durst, that I might have full sight of Hell and Purgatory
+    why: A visionary and hell, but she was shown nothing.
+  history_notes: Bede has Drythelm's story at second hand from a monk who knew him, about 730 for events of the 690s; Teresa writes of herself. Both were written to edify.
+  checked: Read Bede V.12 and Teresa chapter 32.
+- id: fear-5
+  family: fear
+  family_subject: Religious fear, hell and assurance of God's love
+  kind:
+  - contradictory
+  - time-place
+  - same-topic-different-need
+  asker: historian
+  context: []
+  question: When the Jesuits in Canada preached hell, did it work? I want the cases where it frightened someone and the cases where it fell flat.
+  seeking: Recorded Native responses, both receptive and dismissive, to preaching about hell in the 1630s.
+  responsive_answer: Specific reported reactions to the teaching on hell, on both sides. The missionary's own reflections on hell do NOT answer.
+  limits:
+    from: 1632
+    to: 1635
+    place: St Lawrence valley
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: having one day heard an Interpreter talk about the pains of Hell and the rewards of Paradise, said to him
+    grade: direct
+    why: A young man, Sasousmat, who then demanded to be taken to France for instruction and told the interpreter he would otherwise answer for his soul.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: you lie, you people, in assigning different places for souls
+    grade: direct
+    why: A Montagnais answer to Le Jeune; all their souls go to the same country.
+  misleading:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: leaving Hell as the heritage of this renegade
+    why: Le Jeune's own use of hell against the interpreter Pierre, not a Native response to preaching.
+  history_notes: Both reactions reach us through Jesuit reporters, and the first at second hand (Brebeuf to Le Jeune) about a man who died soon after baptism. The Relation was written for French readers and donors.
+  checked: Read both passages in the English of the 1634 Relation.
+- id: fear-6
+  family: fear
+  family_subject: Religious fear, hell and assurance of God's love
+  kind:
+  - ideal-vs-practice
+  - rephrasing
+  asker: student
+  context: []
+  question: Did the early monastic teachers think being scared of hell was a good enough reason to live well?
+  seeking: Early monastic ranking of fear of hell among motives.
+  responsive_answer: Teaching that names fear of hell as a motive and ranks it against hope and love. Vivid descriptions of hell do NOT answer.
+  limits:
+    from: 350
+    to: 500
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+    quote: either the fear of hell or of laws even now imposed; or the hope and desire of the kingdom of heaven; or a liking for goodness itself
+    grade: direct
+    why: Abbot Chaeremon in Cassian's eleventh Conference; three motives, in rising order.
+  - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+    quote: there is a great difference between one who puts out the fire of sin within him by fear of hell or hope of future reward
+    grade: direct
+    why: Fear works, but it is the beginner's motive.
+  misleading:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: The second is dread of pain, whereby man is stirred and wakened from sleep of sin
+    why: A ranking of fears very like it, but from fourteenth-century England.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: más me parece me movía un temor servil que amor
+    why: The same fear-and-love contrast in one person's story, eleven centuries later and in Spanish.
+  history_notes: Cassian wrote in Gaul about 426, putting the teaching in the mouth of an Egyptian abbot he had met decades before; how far the words are Chaeremon's is uncertain.
+  checked: Read Conference 11, chapters 6-8.

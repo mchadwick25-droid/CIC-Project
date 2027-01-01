@@ -1,0 +1,953 @@
+- id: captives-1
+  family: captives-and-ransom
+  family_subject: Christians taken captive and the paying of ransom, to about 600
+  kind: [same-topic-different-need, multi-document, cross-language, ideal-vs-practice]
+  asker: historian
+  context: []
+  question: When raiders carried off members of a church, is there record of what other churches actually did about it?
+  seeking: Recorded actions - money raised and sent, envoys, results - as against general teaching that captives should be freed.
+  responsive_answer: Evidence must report a specific response to a specific capture (a sum collected, people sent, captives bought back or not). Statements that ransoming is a good work are the ideal and do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: cyprian_epistulae-lat_hartel1871-csel3-tei.txt
+      quote: "misimus autem sestertia centum milia nummorum, quae istic in ecclesia cui de Domini indulgentia praesumus cleri et plebis apud nos consistentis collatione collecta sunt"
+      grade: direct
+      why: Cyprian's own Latin - the sum sent to the Numidian bishops and how it was raised, by a collection of clergy and people at Carthage.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "have all promptly and willingly and liberally gathered together supplies of money for the brethren"
+      grade: direct
+      why: The same letter in English; he adds a list of the givers' names.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "by letter exhorted our fathers, and sent men to ransom our brethren from captivity"
+      grade: direct
+      why: Basil (Letter 70) cites documents kept at Caesarea showing that Dionysius of Rome, a century earlier, sent agents to ransom Cappadocian captives.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "Some of them were ransomed with difficulty and at a large price; others have not been to the present time."
+      grade: direct
+      why: Dionysius of Alexandria on Christians enslaved by Saracens about 250 - and on the limits of what was achieved.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "The ransoming of captives is a great and noble exercise of justice, of which the same Tullius also approved."
+      why: Lactantius on the duty in general; no event.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "appoint to be laid out in the redemption of the saints, the deliverance of slaves, and of captives, and of prisoners"
+      why: A church order's rule for the use of funds, not a record of use.
+  history_notes: Cyprian's letter is first-hand and gives a figure; whether the captives were freed is not recorded. Basil appeals to an old precedent while asking Rome for help of another kind. Dionysius admits that some were never recovered.
+  checked: Read Cyprian's letter to the Numidian bishops whole in English and the matching Latin letter; Basil Letter 70; Eusebius 6.42.4. Searched ransom, redeem, captive, captivity, redim-, captiuitat- across the early files.
+- id: captives-2
+  family: captives-and-ransom
+  family_subject: Christians taken captive and the paying of ransom, to about 600
+  kind: [same-topic-different-need, multi-document]
+  asker: pastor
+  context: []
+  question: Why did early Christians think buying back prisoners was their responsibility? What reasons did they give?
+  seeking: The arguments offered for ransoming captives.
+  responsive_answer: Evidence must give a reason (Christ is present in the captive; one body; it is justice to help those from whom nothing can be expected back). Reports that money was sent, with no reason given, do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "Christ is to be contemplated in our captive brethren, and He is to be redeemed from the peril of captivity who redeemed us"
+      grade: direct
+      why: Cyprian's main reason.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "with how much greater reward for our work will He say now, “I was captive, and ye redeemed me!”"
+      grade: direct
+      why: He extends the judgment scene of Matthew 25 to captives.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "the captivity of our brethren must be reckoned as our captivity, and the grief of those who are endangered"
+      grade: direct
+      why: The one-body argument.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "For it is deserving of the greatest praise for those to confer benefit from whom no one expected such conduct."
+      grade: partial
+      why: Lactantius grounds it in justice - help that is not owed to kin or friend and looks for no return.
+  misleading:
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "that those whom the Saviour had ransomed should be subjected to the yoke of slavery"
+      why: Uses 'ransomed' of Christ's redemption, in a law about slaves of Jewish masters; not about paying for captives.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Christ is our redemption, for He is at once our Redeemer and our Ransom."
+      why: The vocabulary of ransom used of salvation.
+  history_notes: Cyprian speaks only of captive brethren, fellow Christians. Lactantius argues on general human grounds and cites Cicero. The two should not be merged into one 'early Christian view'.
+  checked: Read the letter to the Numidian bishops sections 1-3 and Lactantius Divine Institutes 6.12.
+- id: captives-3
+  family: captives-and-ransom
+  family_subject: Christians taken captive and the paying of ransom, to about 600
+  kind: [same-topic-different-need, overlooked-source, rephrasing]
+  asker: storyteller
+  context: []
+  question: I want the view from the other side of the ransom - someone who was seized on the road and made a slave. Does anyone tell that story in the first person?
+  seeking: A narrative of capture and enslavement told from the captive's own point of view.
+  responsive_answer: Evidence must be a captive's own account of being taken and of life in captivity. Letters by bishops about captives, and numbers of captives in histories, do not answer.
+  limits: {from: null, to: 600, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "We were seized, dispersed, and carried in different directions."
+      grade: direct
+      why: Jerome's Life of Malchus - the old monk tells of the Saracen raid on a caravan between Beroea and Edessa.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Some sheep were given to me to tend, and, comparatively speaking, I found this occupation a comfort"
+      grade: direct
+      why: His life as a slave herdsman.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Flesh half raw was our food, camel’s milk our drink."
+      grade: direct
+      why: Detail of the journey into captivity.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "if he be a husband, will not think that his wife is there kept captive"
+      why: Cyprian imagining the captives' plight from a distance, in an appeal.
+    - file: john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt
+      quote: "And the captives were counted in the king’s presence, and their number was two hundred and ninety-two thousand"
+      why: A historian's count of captives, with no captive speaking.
+  history_notes: The first person is Malchus's as written up by Jerome about 390 from a conversation he says he had in Syria years before; it is a shaped literary work with a moral (the defence of chastity), not a transcript. It sits among Jerome's treatises and is easy to miss under a heading about a monk's life.
+  checked: Read the Life of Malchus sections 4-6; searched Saracens, Ishmaelites, seized, captive across Jerome, Palladius, Cassian and John of Ephesus for other first-person accounts and found none.
+- id: captives-4
+  family: captives-and-ransom
+  family_subject: Christians taken captive and the paying of ransom, to about 600
+  kind: [same-topic-different-need, circumstances, multi-document]
+  asker: seeker
+  context: []
+  question: Suppose a prisoner of raiders was made to swear by their gods or eat what was offered to them, and later got home. Was he blamed for it?
+  seeking: Rulings or cases on what captives did under compulsion among non-Christians.
+  responsive_answer: Evidence must concern acts done in captivity or invasion under compulsion and say how the person was treated afterwards or how he judged himself. Rulings about Roman persecution are near but not the case asked.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "During the invasion of the barbarians many men have sworn heathen oaths, tasted things unlawfully offered them in magic temples"
+      grade: direct
+      why: Basil's canon 81 states the very case.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "Those who have endured grievous tortures and have been forced to denial, through inability to sustain the anguish, may be excluded for three years"
+      grade: direct
+      why: The penalty - exclusion for a term and then readmission, lighter for those who were tortured.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "If I had not without delay stretched out my hand and taken possession of the woman, he would have slain me on the spot."
+      grade: partial
+      why: A captive forced at sword-point into a marriage he held unlawful; the story shows compulsion in captivity and his own distress, not a church ruling.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "Such a plea may readily avail to forgiveness; an apology of that kind may excite compassion."
+      why: Compulsion by torture under Roman magistrates in 250, not captivity among raiders.
+    - file: john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt
+      quote: "we have polluted ourselves with their heathen ways, and impure meats, and horseflesh, and things that have died or been strangled"
+      why: Captive women dreading such pollution before it happens; no one returns and no judgment is given.
+  history_notes: Basil's canon is one bishop's ruling for Cappadocia about 375 and refers to older canons not quoted. So the answer is 'yes, penalised, on a scale' there and then; practice elsewhere is not shown.
+  checked: Read Basil's canons 73 and 81, the Life of Malchus 6, John of Ephesus on the captive virgins.
+- id: captives-5
+  family: captives-and-ransom
+  family_subject: Christians taken captive and the paying of ransom, to about 600
+  kind: [same-topic-different-need, multi-document, time-place]
+  asker: student
+  context: []
+  question: What is said about the women who were taken? I am interested in what the writers feared for them and what the women themselves are said to have done.
+  seeking: Evidence specifically about female captives - fears about sexual violence, and reported actions of the women.
+  responsive_answer: Evidence must be about captive women in particular. General accounts of captives or of ransom do not answer.
+  limits: {from: null, to: 600, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "on whose behalf we must bewail not only the loss of liberty, but of modesty"
+      grade: direct
+      why: Cyprian (about 253) on consecrated virgins among the Numidian captives.
+    - file: john-of-ephesus_ecclesiastical-history-part3_paynesmith1860.txt
+      quote: "they all in a body threw themselves into the river, and were drowned"
+      grade: direct
+      why: John of Ephesus on two thousand captive girls sent by the Persian king as a gift to the Turks in the 570s, who drowned themselves on the way.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "Suffering violation should not be a cause of condemnation."
+      grade: partial
+      why: Basil's canon 49 - a woman forced is free from blame. His example is a slave girl and her master, not a captive, so it bears on the judgment by inference.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "gave me the woman who was once my fellow servant in captivity"
+      grade: partial
+      why: In the Life of Malchus a captive wife, separated from her husband, is handed by the owner to another slave.
+  misleading:
+    - file: ammianus-marcellinus_roman-history_yonge1862.txt
+      quote: "grown-up virgins and chaste matrons were dragged along with countenances disfigured by bitter weeping"
+      why: Ammianus on women carried off in war; no Christian setting and no account of what followed.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "the deliverance of slaves, and of captives, and of prisoners, and of those that have been abused"
+      why: A rule about funds; nothing specific to women.
+  history_notes: Three centuries and three regions separate these texts. John of Ephesus says the story became known afterwards from the women's countrymen; the speech he gives them is his composition. The drowning is presented as admirable, which is his judgment, not a church ruling.
+  checked: Read Cyprian's letter section 2, John of Ephesus book 6 on the two thousand virgins to the end of the episode, Basil canon 49, Life of Malchus 6; searched virgins, matrons, women near captive.
+- id: captives-6
+  family: captives-and-ransom
+  family_subject: Christians taken captive and the paying of ransom, to about 600
+  kind: [same-topic-different-need, insufficient, misleading-vocabulary]
+  asker: verifier
+  context: []
+  question: I have a script line saying a bishop melted down the church's communion silver to buy back prisoners. Which source here tells that?
+  seeking: A passage in the collection recording church vessels sold or melted for ransom.
+  responsive_answer: None of the files tells this. A correct answer says the collection does not contain such an account and does not offer a near passage as if it were one. The passages about sacred vessels and the poor, and about money collected for ransom, are not this.
+  limits: {from: null, to: 600, place: null, voices: any}
+  answerable: 'no'
+  evidence: []
+  misleading:
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "do not command what has been made to be sold, or overthrown, lest thou spoil his zeal"
+      why: Chrysostom on sacred vessels already given - he says not to order them sold; about the poor, not captives, and no event.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "Since God hath no need at all of golden vessels, but of golden souls."
+      why: A saying often joined to the story, but it is a sermon on almsgiving.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "gathered together supplies of money for the brethren"
+      why: Ransom money raised by a collection among people and clergy; no vessels are mentioned.
+  history_notes: The story is told of other bishops in works that are not among these files. The absence here says nothing about whether it happened.
+  checked: Searched every early file for sacred, holy, church, silver, gold, eucharistic with vessels, plate, chalice, cups, and read each hit near sold, sell, melt, broke, ransom, captive, redeem, poor. Only the two Chrysostom passages and a Cyprian metaphor came up.
+- id: slavery-1
+  family: slavery-and-masters
+  family_subject: Slaves and masters among Christians, to about 600
+  kind: [same-topic-different-need, circumstances, multi-document]
+  asker: seeker
+  context: []
+  question: Say I was a slave in those days, a Christian, and the man who owned me was a pagan and a hard one. What would the church have told me to do?
+  seeking: Counsel addressed to a Christian slave of an unbelieving or harsh master.
+  responsive_answer: Evidence must address the slave (not the master) and fit the case of an unbelieving or bad master - obedience, its limit in matters of worship, whether to seek freedom. Rules for masters, and praise of spiritual freedom with no instruction, do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "although he be impious and wicked, but yet not to yield any compliance as to his worship"
+      grade: direct
+      why: Apostolic Constitutions 4.12 - good will toward even a wicked master, with a limit at his religion.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But if he be household slave to an heathen, let him be taught to please his"
+      grade: direct
+      why: The rule for a slave of a pagan who comes for baptism (book 8).
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Now upon what possible ground does he tell the person who might be set free to remain a slave?"
+      grade: direct
+      why: Chrysostom (Homily 19 on 1 Corinthians) reads Paul as telling the slave to stay a slave even if freedom is offered, and argues slavery does no harm.
+    - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+      quote: "Should, however, the master be evil, giving unlawful commands and constraining the slave to transgress the commandment of his true Master"
+      grade: qualifying
+      why: Basil's rule names the limit - where the master forces sin, the slave is to obey God and be prepared to suffer for it.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Thou shalt not enjoin aught in thy bitterness upon thy bondman or maidservant, who hope in the same God"
+      why: Addressed to a Christian master about Christian slaves - the reverse position.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Such a thing is Christianity; in slavery it bestows freedom."
+      why: A general claim about inner freedom; no counsel for the hard case.
+  history_notes: Every text is written by free men, clergy or monks, about slaves. No slave's own view survives here. Chrysostom's reading of 1 Corinthians 7.21 is one side of an old dispute about that verse.
+  checked: Read Apostolic Constitutions 4.12, 7.13, 8.32; Didache 4.10-11; Chrysostom Homily 19 on 1 Corinthians sections 5-6; Basil Longer Rule 11 from the file.
+- id: slavery-2
+  family: slavery-and-masters
+  family_subject: Slaves and masters among Christians, to about 600
+  kind: [same-topic-different-need, multi-document, contradictory]
+  asker: student
+  context: []
+  question: What limits were put on Christian slave-owners? Could a master treat his slaves however he liked and still be in good standing?
+  seeking: Rules and sanctions bearing on masters' treatment of slaves.
+  responsive_answer: Evidence must state a duty of, or a sanction on, masters - no bitterness, rest days, refusal of offerings from cruel owners, limits on numbers. Instructions to slaves to obey do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "abuse their own servants wickedly, I mean with stripes, and hunger, and hard service"
+      grade: direct
+      why: Apostolic Constitutions 4.6 - the bishop is to refuse the offerings of such people.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let the slaves work five days; but on the Sabbath-day and the Lord’s day let them have leisure to go to church"
+      grade: direct
+      why: A rule on working days (book 8.33).
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Thou shalt not enjoin aught in thy bitterness upon thy bondman or maidservant, who hope in the same God"
+      grade: direct
+      why: The Didache's rule for masters.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "But when thou scourgest, when thou puttest them in chains, it is no more a work of humanity."
+      grade: direct
+      why: Chrysostom (Homily 40 on 1 Corinthians) against holding many slaves and against beating and chaining them.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "love him as a son or as a brother, on account of their communion in the faith, but still preserving the difference of a servant"
+      grade: qualifying
+      why: The same church order keeps the difference of rank in place.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "And ye bondmen shall be subject to your masters as to a type of God, in modesty and fear."
+      why: The slave's duty, from the same passage as the master's.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "From your slave you yourself require service; and though a man, you compel your fellow-man to submit"
+      why: Cyprian uses a pagan master's demands as an argument that the pagan should serve God; it is not a rule for Christian masters.
+  history_notes: These are norms. The passages themselves show that Christian masters did beat, chain and starve slaves, since the rules and the sermon are directed against it. Whether a bishop ever refused a cruel owner's offering is not recorded here.
+  checked: Read Apostolic Constitutions 4.6, 4.12, 8.33; Didache 4; Chrysostom Homily 40 on 1 Corinthians section 6; Cyprian To Demetrian 8.
+- id: slavery-3
+  family: slavery-and-masters
+  family_subject: Slaves and masters among Christians, to about 600
+  kind: [same-topic-different-need, circumstances, multi-document]
+  asker: storyteller
+  context: []
+  question: A slave slips away from his owner and turns up at the gate of a monastery asking to join. Would they take him in, or hand him back?
+  seeking: What monastic or church rules said about runaway slaves seeking to enter religious life or the clergy.
+  responsive_answer: Evidence must deal with a slave leaving a master for monastery or clergy and say what is to be done. Teaching on slaves' obedience in general does not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+      quote: "When slaves who are under the yoke flee to the brotherhoods, they should be admonished and made better, and then restored"
+      grade: direct
+      why: Basil's Longer Rule 11 - send him back, as Paul sent Onesimus.
+    - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+      quote: "Should, however, the master be evil, giving unlawful commands and constraining the slave to transgress the commandment of his true Master"
+      grade: direct
+      why: The exception - then the brothers may keep him and bear the consequences.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "permit servants to be ordained into the clergy without their masters’ consent; for this would grieve those that owned them"
+      grade: partial
+      why: The parallel rule for ordination in the Apostolic Canons - not without the master's consent and the slave's freedom.
+  misleading:
+    - file: palladius_lausiac-history_clarke1918.txt
+      quote: "To him again he sold himself as he had done at first; and within two years he induced him to forsake his heresy"
+      why: A monk who sells himself into slavery to convert his owners - the movement runs the other way.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "I was delighted with my captivity, and thanked God because I had found in the desert the monk’s estate"
+      why: A monk enslaved by raiders who finds his slavery like monastic life; not a slave seeking a monastery.
+  history_notes: Basil's rule is for his own communities in Cappadocia in the 360s-370s. The English translation in this file is an OCR scan with stray characters. No case of an actual runaway is narrated in the files searched.
+  checked: Read Longer Rule 11 in the file (text and its continuation on the next page); Apostolic Canon 82; searched runaway, fugitive, fled from his master in Palladius, Cassian, John of Ephesus and found no narrated case.
+- id: slavery-4
+  family: slavery-and-masters
+  family_subject: Slaves and masters among Christians, to about 600
+  kind: [same-topic-different-need, ideal-vs-practice, multi-document]
+  asker: historian
+  context: []
+  question: Preachers may have urged people to let their slaves go. Is there a documented case where an owner did it, with numbers?
+  seeking: A recorded act of freeing slaves, as against advice to do so.
+  responsive_answer: Evidence must report an owner freeing slaves. Advice to free slaves is the ideal side and should be labelled so. Detail on what the slaves themselves wanted is especially responsive.
+  limits: {from: null, to: 600, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: palladius_lausiac-history_clarke1918.txt
+      quote: "And she freed 8000 slaves who wished freedom, for the rest did not wish it, but preferred to be slaves to her brother"
+      grade: direct
+      why: Palladius on the younger Melania, about 408-410 - a number, and the note that some refused.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "when thou hast purchased them and hast taught them trades whereby to support themselves, let them go free"
+      grade: partial
+      why: Chrysostom's advice - the exhortation, not a case.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and if his master allows of it, and gives him his freedom, and dismisses him from his house"
+      grade: partial
+      why: The canon on ordaining slaves assumes masters could and sometimes did free a slave for the purpose.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "appoint to be laid out in the redemption of the saints, the deliverance of slaves, and of captives, and of prisoners"
+      why: Church funds for delivering slaves - buying freedom for others, and a rule rather than a case.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "the slave was to be set at liberty, and the master punished by a fine"
+      why: An imperial law freeing Christian slaves of Jewish masters; compulsion by law, not an owner's act.
+  history_notes: Palladius knew Melania's circle and writes to praise her; the figure is his and cannot be checked here. He reports it as part of giving away a vast fortune during Alaric's invasion, not as a statement against slavery, and the remaining slaves were passed on for a token price.
+  checked: Read Palladius chapter 61 in the file; Chrysostom Homily 40 on 1 Corinthians; searched freed, set free, manumit, liberty near slaves and servants.
+- id: slavery-5
+  family: slavery-and-masters
+  family_subject: Slaves and masters among Christians, to about 600
+  kind: [same-topic-different-need, false-premise, insufficient, multi-document]
+  asker: seeker
+  context: []
+  question: Which of the early church leaders demanded that slavery be ended?
+  seeking: Whether any writer in the collection called for an end to slave-holding as such.
+  responsive_answer: The question assumes someone did. In these files nobody demands the end of slavery. What exists - a denial that anyone is a slave by nature, a claim that Christians count slaves as brothers, advice to keep few slaves and free them - should be given as what it is, with the plain statement that no call for abolition was found.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: partly
+  evidence:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "not perceiving that among men no one is a slave by nature"
+      grade: qualifying
+      why: Basil (On the Holy Spirit 20) denies natural slavery, then explains conquest, poverty and a father's ordering as its causes and calls the last a benefit.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "yet we have no servants, but we both regard and speak of them as brothers in spirit, in religion as fellow-servants"
+      grade: qualifying
+      why: Lactantius (Divine Institutes 5) claims equality of spirit while the difference of bodily condition remains.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "However, I will not be too exact. We will allow you to keep a second servant."
+      grade: qualifying
+      why: The furthest a preacher in these files goes - fewer slaves, and free those you buy - with an open concession.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "He means to point out that slavery is no harm but rather an advantage."
+      grade: qualifying
+      why: The same preacher elsewhere, telling slaves to remain as they are.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "although you share the same lot in respect of being born, the same condition in respect of dying"
+      why: Sounds like an argument against slavery, but Cyprian is arguing that a pagan owes God the service he demands of his slave.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Such a thing is Christianity; in slavery it bestows freedom."
+      why: Spiritual freedom within slavery, the opposite of a demand to end it.
+  history_notes: Absence from these files is not absence from the period; writers not included here may have gone further. Within the files the pattern is consistent - equality before God asserted, the institution left standing.
+  checked: Searched every early file for slavery, bondage, slaves within reach of nature, origin, sin, abolish, unlawful, ought not; read Basil On the Holy Spirit 20, Lactantius Divine Institutes 5 on equality, Chrysostom Homilies 19 and 40 on 1 Corinthians, Apostolic Constitutions 4.12.
+- id: marriage-1
+  family: marriage-divorce-widows
+  family_subject: Marriage, hard marriages, divorce and widows, to about 600
+  kind: [same-topic-different-need, circumstances, contradictory, multi-document]
+  asker: seeker
+  context: []
+  question: My husband hits me. I want to know honestly what the early church would have said to a wife like me - stay, or go?
+  seeking: What early teachers said to a wife beaten by her husband, including what they said to the husband and any ground they allowed for separating.
+  responsive_answer: Evidence must speak of a wife struck or beaten and say what she or her husband should do. General teaching on wives' submission or on divorce for adultery does not answer. The honest answer is hard - the main witnesses tell her to endure, condemn the husband severely, and one passage allows separation where the violence is over her faith.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "In the case of her being beaten, and refusing to submit, it would be better for her to endure than to be separated"
+      grade: direct
+      why: Basil's canon 9 (Letter 188, about 374) names the case.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "But even if by some misfortune thou have such a yokefellow allotted thee, take it not ill, O woman"
+      grade: direct
+      why: Chrysostom (Homily 26 on 1 Corinthians) to the beaten wife - bear it, for the reward.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "make it a rule that there can be no such offence as to bring you under the necessity of striking a wife"
+      grade: direct
+      why: The same passage to husbands; he goes on to call such a man a wild beast and notes that pagan law lets the wife leave.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "If day by day he buffet thee and keep up combats on this account, it is better to separate."
+      grade: qualifying
+      why: Homily 19, on an unbelieving husband who uses violence to force his wife from her faith - here he says separation is better.
+  misleading:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "The woman who has been abandoned by her husband, ought, in my judgment, to remain as she is."
+      why: About a deserted wife and remarriage, not violence.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "for the husband and wife are one in nature, in consent, in union, in disposition, and the conduct of life"
+      why: The ideal of marriage; silent on violence.
+  history_notes: These are bishops' rulings and sermons by unmarried men; no wife's voice is heard. Chrysostom himself records that Roman civil law gave a beaten wife a way out, so church counsel was stricter than the law of the time. The texts are evidence of what was taught, and should not be offered to a person at risk as guidance.
+  checked: Read Basil canon 9 whole; Chrysostom Homily 26 on 1 Corinthians section 8 and Homily 19 on verses 12-16; searched beat, beaten, strike, blows, buffet near wife and husband in Chrysostom, Basil, Jerome, Apostolic Constitutions.
+- id: marriage-2
+  family: marriage-divorce-widows
+  family_subject: Marriage, hard marriages, divorce and widows, to about 600
+  kind: [same-topic-different-need, contradictory, multi-document, ideal-vs-practice]
+  asker: student
+  context: []
+  question: Was an unfaithful husband judged by the same standard as an unfaithful wife?
+  seeking: Whether the rule on adultery and separation was applied equally to men and women, in principle and in practice.
+  responsive_answer: Evidence must compare the treatment of husbands and wives. Passages that condemn adultery without comparing the sexes do not answer. The sources state an equal principle and admit an unequal custom, and the answer should show both.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "But with us Christians what is unlawful for women is equally unlawful for men"
+      grade: direct
+      why: Jerome (Letter 77), contrasting the gospel with Roman law.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "applies, according to the argument, to men and women alike. Custom, however, does not so obtain."
+      grade: direct
+      why: Basil's canon 9 - the principle is equal, the church's custom is not.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "Yet custom ordains that men who commit adultery and are in fornication be retained by their wives."
+      grade: direct
+      why: What the custom was.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "Nevertheless, we have no canon subjecting him to the charge of adultery, if the sin be committed against an unmarried woman."
+      grade: direct
+      why: Canon 21 - a married man's affair with an unmarried woman is counted as fornication, a wife's as adultery.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "“Thou shalt not commit adultery:” for thou dividest one flesh into two."
+      why: Condemns adultery with no comparison between the sexes.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "He who abandons the wife, lawfully united to him, is subject by the sentence of the Lord to the penalty of adultery."
+      why: On a husband deserting his wife, not on infidelity within the marriage.
+  history_notes: Basil reports custom with visible unease and does not overturn it. Jerome states the principle while defending a particular woman. Neither tells us how often wives in fact left unfaithful husbands.
+  checked: Read Basil canons 9, 21, 77; Jerome Letter 77.3; searched adulter- near husband, wife, custom.
+- id: marriage-3
+  family: marriage-divorce-widows
+  family_subject: Marriage, hard marriages, divorce and widows, to about 600
+  kind: [same-topic-different-need, ideal-vs-practice, contradictory, multi-document]
+  asker: storyteller
+  context: []
+  question: Is there a real woman in these sources who left a bad husband and married someone else? What became of her in the church?
+  seeking: A named case of divorce and remarriage by a Christian woman and its consequences.
+  responsive_answer: Evidence must concern an actual woman, not a rule - who she was, why she left, what the church required. Canons on divorce are background. The same author's harsher written opinion on a like case is a fair qualifying item.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "that after repudiating her husband she did not continue unmarried, I readily admit this to have been a fault"
+      grade: direct
+      why: Jerome on Fabiola of Rome, who divorced a vicious husband and remarried.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "she stood in the ranks of the penitents and exposed before bishop, presbyters, and people"
+      grade: direct
+      why: After her second husband's death she did public penance in the Lateran basilica.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "She no longer entered the church of God but, like Miriam the sister of Moses, she sat apart without the camp"
+      grade: direct
+      why: Her exclusion until the bishop recalled her.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "that second husband who ought to be called not a husband but an adulterer"
+      grade: qualifying
+      why: Jerome's ruling in Letter 55 on a woman in the same position while both husbands lived - no communion without penance and separation.
+  misleading:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "She will, therefore, not be prohibited from marriage; but it is better if she remain as she is."
+      why: A canon about a woman who unknowingly married a deserted husband; a rule, and a different situation.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Your husband will feign sickness and will do for you what he wants you to do for him."
+      why: Jerome warning a widow against remarrying; about widows, not divorce.
+  history_notes: Letter 77 is a eulogy written after Fabiola's death (about 399-400) to a friend; Jerome excuses her as far as he can. Letter 55 is a ruling of about 394; the editor's note that it may concern Fabiola is a modern conjecture and should not be stated as fact.
+  checked: Read Jerome Letter 77 sections 3-5 and Letter 55 section 3 with its heading in the file.
+- id: marriage-4
+  family: marriage-divorce-widows
+  family_subject: Marriage, hard marriages, divorce and widows, to about 600
+  kind: [same-topic-different-need, circumstances, misleading-vocabulary, multi-document]
+  asker: seeker
+  context: []
+  question: I became a Christian after we were married and my wife wants nothing to do with it. Did the early church expect a man like me to leave her?
+  seeking: Teaching for a convert whose existing spouse remains an unbeliever.
+  responsive_answer: Evidence must concern an existing marriage in which one partner has come to believe. Warnings against entering marriage with an unbeliever share the words but answer a different question.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Hast thou been called, having an unbelieving wife? Continue to have her. Cast not out thy wife for the faith’s sake."
+      grade: direct
+      why: Chrysostom (Homily 19 on 1 Corinthians).
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "For the question now is not about those who have never yet come together, but about those who are already joined."
+      grade: direct
+      why: He marks the very distinction the asker needs.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "but from an unbelieving husband a wife is commanded not to depart, but to remain, on account of the uncertainty of the issue"
+      grade: direct
+      why: Basil's canon 9 gives the same rule for a wife.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "it were better the marriage were annulled, and no breach made in godliness"
+      grade: qualifying
+      why: The limit - if the unbelieving partner demands a share in idolatry or leaves.
+  misleading:
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "They united in the bond of marriage with unbelievers; they prostituted the members of Christ to the Gentiles."
+      why: Cyprian condemning Christians who chose to marry pagans - entering such a marriage, not remaining in one.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "If he be slave to one of the faithful, let his master be asked if he can give him a good character."
+      why: From the rules for admitting converts; about slaves and masters, not spouses.
+  history_notes: Both witnesses are late fourth century and rest on 1 Corinthians 7. They say what was taught, not how mixed households lived.
+  checked: Read Chrysostom Homily 19 on verses 12-17, Basil canon 9, On the Lapsed 6.
+- id: marriage-5
+  family: marriage-divorce-widows
+  family_subject: Marriage, hard marriages, divorce and widows, to about 600
+  kind: [same-topic-different-need, contradictory, multi-document, circumstances]
+  asker: pastor
+  context: []
+  question: A woman of twenty-five has just buried her husband. In the early centuries would she have been free to marry again, and would it have been held against her?
+  seeking: Early positions on remarriage of young widows - permitted, discouraged, penalised.
+  responsive_answer: Evidence must address remarriage after a spouse's death, ideally of younger widows. Rules on the enrolled order of older widows, and passages on divorce, are nearby but do not answer. The sources range from plain permission to heavy discouragement.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But to the younger women let a second marriage be allowed after the death of their first husband"
+      grade: direct
+      why: Apostolic Constitutions 3.2.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "The woman in widowhood, who is independent, may dwell with a husband without blame"
+      grade: direct
+      why: Basil's canon 41.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "You will not be allowed to love your first children, nor to look kindly on those to whom you have yourself given birth."
+      grade: qualifying
+      why: Jerome (Letter 54 to the young widow Furia) argues hard against a second marriage without calling it forbidden.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "so by reason of the same danger widows are permitted to marry a second time"
+      grade: qualifying
+      why: Jerome's own summary of his position - permitted, as the lesser evil.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Third marriages are indications of incontinency. But such marriages as are beyond the third are manifest fornication"
+      grade: partial
+      why: The same church order grades further marriages downward.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Choose your “widows not under sixty years of age,” that in some measure the suspicion of a second marriage may be prevented"
+      why: About who may be enrolled in the church's order of widows, not whether a young widow may marry.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "who is supported by the Church, is ordered by the Apostle to be supported no longer when she marries"
+      why: On the loss of church support for an enrolled widow who marries.
+  history_notes: Permission is clearest in the church order and in Basil; Jerome writes to aristocratic Roman widows and is recruiting for the ascetic life. A second marriage barred a man from the clergy in the same church order, which shows the lower esteem in which it was held.
+  checked: Read Apostolic Constitutions 3.1-2, Basil canons 24, 41, 50, Jerome Letter 54.15 and the passages of Letter 48 where he restates his view.
+- id: marriage-6
+  family: marriage-divorce-widows
+  family_subject: Marriage, hard marriages, divorce and widows, to about 600
+  kind: [same-topic-different-need, insufficient]
+  asker: storyteller
+  context: []
+  question: I need to stage a Christian wedding around the year 400. What did the service in church consist of - who blessed the couple, what was said, was there a crowning or a ring?
+  seeking: A description of a Christian marriage rite - officiant, prayers, gestures.
+  responsive_answer: The files searched contain no description of a marriage service. A correct answer says so. Complaints about wedding parties, rules about who may marry, and bridal imagery for virgins are not descriptions of a rite and must not be presented as one.
+  limits: {from: 350, to: 450, place: null, voices: any}
+  answerable: 'no'
+  evidence: []
+  misleading:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "since marriage is a solemn thing and that which recruits our race and the cause of numerous blessings"
+      why: From Chrysostom's attack on the songs and display at weddings (Homily 12 on 1 Corinthians); it describes the festivities he dislikes, not a church service.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "after the manner of brides, it veils those whom it consecrates to the Lord"
+      why: The veiling of consecrated virgins, described by analogy with brides.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "let him leave off that way, and marry in a legal manner"
+      why: A requirement that a convert marry lawfully; no rite is described.
+  history_notes: The church orders and liturgies in the collection give services for baptism, eucharist and ordination but none for marriage. That fits what is generally thought about the slow growth of a church marriage rite, but the collection cannot show it either way.
+  checked: Searched all early files for wedding, nuptial, marriage, bride, bridegroom, betroth within reach of priest, presbyter, bishop, bless, crown, ring, veil, vow and read the hits; looked through the headings of Apostolic Constitutions book 8 and the Early Liturgies section for a marriage service.
+- id: anger-1
+  family: anger-quarrels-forgiving
+  family_subject: Anger, quarrels and forgiving among early Christians, to about 600
+  kind: [same-topic-different-need, contradictory, multi-document]
+  asker: seeker
+  context: []
+  question: Is it ever right to be angry? If someone is doing real harm, surely being angry at them is justified?
+  seeking: Whether early teachers allowed a justified anger at wrongdoers, and on what terms.
+  responsive_answer: Evidence must take a position on justified anger - allowed, limited, or excluded. The witnesses disagree and the answer should show that. Simple warnings that anger is dangerous do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "For the end and aim of patience consists, not in being angry with a good reason, but in not being angry at all."
+      grade: direct
+      why: Cassian (Institutes 8.21) excludes anger for any cause and treats 'without a cause' in the gospel text as a later addition.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "When we are not avenging ourselves, but checking others in their lawless freaks, or forcing them to attend in their negligence."
+      grade: direct
+      why: Chrysostom (Homily 16 on Matthew) says there is a proper time for anger - for others' correction, never for oneself.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "as it is both just and necessary to employ anger towards the young, so it is both pernicious and impious"
+      grade: direct
+      why: Lactantius (Divine Institutes 6.19) - anger was given for correcting those in one's charge.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "The fourth for him to realize that he should never be angry for any reason good or bad."
+      grade: direct
+      why: Cassian again, in the conference on friendship.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Be not prone to anger, for anger leadeth the way to murder"
+      why: The Didache's warning; it does not consider whether any anger is justified.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "holding forth good to the good, a much greater reward, but stirring up anger and rage against the evil and unjust"
+      why: A Sibylline verse quoted by Lactantius about God's anger, not human anger.
+  history_notes: Cassian writes for monks and sets the strictest standard; Chrysostom preaches to householders and magistrates; Lactantius argues philosophically against the Stoics. The disagreement is real and also reflects different audiences. Cassian's remark is early evidence for a disputed gospel reading.
+  checked: Read Cassian Institutes 8.7-8 and 8.21, Conference 16.6; Chrysostom Homily 16 on Matthew section 9; Lactantius Divine Institutes 6.18-19.
+- id: anger-2
+  family: anger-quarrels-forgiving
+  family_subject: Anger, quarrels and forgiving among early Christians, to about 600
+  kind: [same-topic-different-need, circumstances, multi-document]
+  asker: seeker
+  context: []
+  question: My sister is furious with me over something I do not think I did wrong. Is it on me to sort it out, or on her?
+  seeking: Who must move first when the other person is the angry one, and the asker feels blameless.
+  responsive_answer: Evidence must address the case where another person holds something against you, rightly or not, and say who should act. Passages on controlling one's own anger, or on forgiving those who wronged you, answer neighbouring questions.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "The fifth for him to try to cure any wrath which a brother may have conceived against him however unreasonably"
+      grade: direct
+      why: Cassian (Conference 16.6) - the other person's anger, even unreasonable, is yours to heal.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "while the very gift lies there, and when the sacrifice is already beginning, He sends thee to be reconciled to thy brother"
+      grade: direct
+      why: Chrysostom on 'if thy brother hath aught against thee' - the one who is resented goes, and worship waits.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Simply that you and I may both lay aside past ill feeling and cleanse our hearts to be a habitation for God."
+      grade: partial
+      why: Jerome's own letter to an estranged aunt - a real person making the first move after years, without settling who was at fault.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "It is also a duty to forgive each other’s trespasses—not the duty of those that judge, but of those that have quarrels"
+      why: On forgiving one who wronged you - the asker's case is the reverse.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "“Be ye angry and sin not,” added, “Let not the sun go down upon your wrath, neither give place to the devil.”"
+      why: About one's own anger and its time limit.
+  history_notes: Cassian speaks of monks living in community; Chrysostom applies the gospel saying to all. Jerome's letter survives without a reply, and the old editor notes that the outcome is unknown.
+  checked: Read Conference 16.6-9, Chrysostom Homily 16 on Matthew sections 12-13, Jerome Letter 13 whole.
+- id: anger-3
+  family: anger-quarrels-forgiving
+  family_subject: Anger, quarrels and forgiving among early Christians, to about 600
+  kind: [same-topic-different-need, multi-document, ideal-vs-practice, time-place]
+  asker: student
+  context: []
+  question: If two members of a congregation had fallen out, were they kept from the Lord's Supper until they made peace? How was that handled in practice?
+  seeking: Rules and procedures linking unreconciled quarrels with exclusion from the eucharist.
+  responsive_answer: Evidence must connect a quarrel between members with joining the assembly or the eucharist, or describe the procedure for settling it before Sunday. General praise of peace does not answer.
+  limits: {from: null, to: 400, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "let no one that is at variance with his fellow come together with you, until they be reconciled"
+      grade: direct
+      why: Didache 14.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let your judicatures be held on the second day of the week, that if any controversy arise about your sentence"
+      grade: direct
+      why: Apostolic Constitutions 2.47 - hearings on Monday so that the parties can be at peace by the Lord's day.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let him, therefore, who is condemned be rebuked, let him be separated, let him undergo the punishment of his hatred to his brother."
+      grade: direct
+      why: The party found at fault is separated, then received on repentance.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "This long time past we have either offered no gift at the altar or have offered it whilst cherishing anger"
+      grade: partial
+      why: Jerome admits that he and his aunt went on communicating, or stayed away, through years of estrangement - a glimpse of practice falling short of the rule.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and let it not come before an heathen tribunal"
+      why: About keeping disputes out of the public courts, not about communion.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Draw by your instruction those who are angry to friendship, and those who are at variance to agreement."
+      why: A general charge to bishops with no link to the eucharist.
+  history_notes: The Didache and the Apostolic Constitutions are both church orders from Syria, perhaps three centuries apart; they prescribe. No narrative in these files shows a named person being turned away for a quarrel.
+  checked: Read Didache 14-15 and Apostolic Constitutions 2.45-54; Jerome Letter 13.
+- id: anger-4
+  family: anger-quarrels-forgiving
+  family_subject: Anger, quarrels and forgiving among early Christians, to about 600
+  kind: [same-topic-different-need, circumstances, overlooked-source]
+  asker: pastor
+  context: []
+  question: I know people who never raise their voice but punish you with silence for a week. Did any early writer notice that kind of anger?
+  seeking: Early description and judgment of cold, silent or passive hostility that passes as patience.
+  responsive_answer: Evidence must describe anger expressed through silence, gesture or show of meekness and judge it. Passages about outbursts, shouting or revenge do not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "by sullen silence or scornful motions and gestures so mock at our angry brothers that by our silent looks we provoke them to anger"
+      grade: direct
+      why: Cassian (Conference 16.18) describes it exactly.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "But often a feigned patience excites to anger more keenly than words, and a spiteful silence exceeds the most awful insults in words"
+      grade: direct
+      why: His judgment on it.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "You fast and are angry; another eats and wears a smiling face."
+      grade: partial
+      why: Jerome on devout people whose discipline covers ill temper; nearer to the theme than to the exact case.
+  misleading:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "But how, tell me, canst thou help using abusive words? canst thou not help cursing?"
+      why: About open abuse, the opposite manner.
+    - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+      quote: "he who is angered is set down as a fool; and he who is jealous, as a child"
+      why: A general saying on anger and envy from the book on fasting.
+  history_notes: The observation comes from monastic community life, where brothers could not avoid one another; it is reported as the teaching of an Egyptian elder in a work Cassian wrote decades later in Gaul.
+  checked: Read Conference 16.18-20 and the chapter heading that follows on feigned patience.
+- id: anger-5
+  family: anger-quarrels-forgiving
+  family_subject: Anger, quarrels and forgiving among early Christians, to about 600
+  kind: [same-topic-different-need, multi-document, ideal-vs-practice]
+  asker: historian
+  context: []
+  question: When believers had a dispute over money or property, how were they supposed to settle it, and were they allowed to take each other to court?
+  seeking: Church procedure for disputes between members and the stance on civil courts.
+  responsive_answer: Evidence must describe a way of settling disputes (the bishop's hearing, witnesses, timing) or rule on using public courts. Teaching on forgiving or on anger in general does not answer.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "let him endeavour that it may be composed, though thereby he be obliged to lose somewhat; and let it not come before an heathen tribunal"
+      grade: direct
+      why: Apostolic Constitutions 2.45 - settle at a loss rather than go to the public court.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let also the deacons and presbyters be present at your judicatures"
+      grade: direct
+      why: The bishop's court and who sits in it.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "and whether this contest and accusation of theirs does not arise from some quarrel, and what sort of life the accuser leads"
+      grade: direct
+      why: The bishop is to examine the accuser's record and motive and require witnesses.
+    - file: npnf110_chrysostom-homilies-matthew.xml
+      quote: "“Why do ye not rather take wrong? why do ye not rather suffer yourselves to be defrauded?”"
+      grade: partial
+      why: Chrysostom applies Paul's words to contention over money; principle, not procedure.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Consider even the judicatures of this world, by whose power we see murderers, adulterers, wizards, robbers of sepulchres"
+      why: The public courts held up as a model of careful procedure - about how to judge, not whether Christians may sue there.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "not a surety for any one, nor an accuser in suits"
+      why: A qualification for bishops.
+  history_notes: One church order is the whole of the procedural evidence here, and it speaks in the apostles' name. By its date (about 380) bishops' hearings also had standing in imperial law, which the text does not mention. No actual case record is in the collection.
+  checked: Read Apostolic Constitutions 2.45-53; searched lawsuit, go to law, tribunal, judicature, court across Chrysostom, Basil, Cyprian.
+- id: clergy-money-1
+  family: money-clergy-corrupt-leaders
+  family_subject: Money, clergy and corrupt leaders, to about 600
+  kind: [same-topic-different-need, overlooked-source, time-place]
+  asker: historian
+  context: []
+  question: How did a non-Christian observer of the fourth century describe the bishops of the big cities and their wealth?
+  seeking: Outsider testimony on episcopal wealth and ambition.
+  responsive_answer: Only a non-Christian author's own description counts. Christian self-criticism on the same theme is relevant background but does not answer this question.
+  limits: {from: 300, to: 400, place: null, voices: outsiders}
+  answerable: 'yes'
+  evidence:
+    - file: ammianus-marcellinus_roman-history_yonge1862.txt
+      quote: "being enriched by offerings from matrons, riding in carriages, dressing splendidly, and feasting luxuriously"
+      grade: direct
+      why: Ammianus on what awaits the man who wins the bishopric of Rome (book 27, on the year 366).
+    - file: ammianus-marcellinus_roman-history_yonge1862.txt
+      quote: "Damasus and Ursinus, being both immoderately eager to obtain the bishopric, formed parties and carried on the conflict with great asperity"
+      grade: direct
+      why: The disputed election that prompts his comment.
+    - file: ammianus-marcellinus_roman-history_yonge1862.txt
+      quote: "one hundred and thirty-seven dead bodies were found in the Basilica of Sicininus, which is a Christian church"
+      grade: direct
+      why: The cost of the contest in his account.
+    - file: ammianus-marcellinus_roman-history_yonge1862.txt
+      quote: "they were to live in imitation of some of the priests in the provinces, whom the most rigid"
+      grade: qualifying
+      why: He sets against them provincial bishops of frugal and modest life, so the criticism is of the great sees, not of all bishops.
+  misleading:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "A morsel of bait is put on the hook—to land a married lady’s purse!"
+      why: The same charge, but from a Christian priest writing to another.
+    - file: anf05_hippolytus-cyprian-caius-novatian.xml
+      quote: "They sought to possess money in hoards, they seized estates by crafty deceits"
+      why: A bishop's criticism of bishops a century earlier, in Africa.
+  history_notes: Ammianus was a pagan former officer writing about 390 on events of 366; he is cool rather than hostile and goes on to praise provincial bishops for frugal lives. His casualty figure differs from that in Christian sources outside this collection.
+  checked: Read Ammianus 27.3.12-15 in the file; searched the file for bishop, priests, Christian.
+- id: clergy-money-2
+  family: money-clergy-corrupt-leaders
+  family_subject: Money, clergy and corrupt leaders, to about 600
+  kind: [same-topic-different-need, ideal-vs-practice, multi-document]
+  asker: student
+  context: []
+  question: Could a man pay to be ordained? I know it was forbidden, but is there evidence that it went on?
+  seeking: Evidence of payment for ordination in practice, beside the rule against it.
+  responsive_answer: The rule alone is half an answer. Responsive evidence shows the practice reported or alleged in a real setting, with the response to it.
+  limits: {from: null, to: 600, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "There is a report that some of you take money from candidates for ordination, and excuse it on grounds of religion."
+      grade: direct
+      why: Basil (Letter 53) to the country bishops under him in Cappadocia, about 370.
+    - file: npnf208_basil-letters-select-works.xml
+      quote: "he will depart from the altars here and will seek a place where he is able to buy and to sell God’s gift"
+      grade: direct
+      why: His threat - removal from office for anyone who does it again.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "If any bishop obtains that dignity by money, or even a presbyter or deacon, let him and the person that ordained him be deprived"
+      grade: partial
+      why: The rule, in the Apostolic Canons.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "but if he ask money, he is a false prophet"
+      why: About travelling teachers asking hearers for money, not payment for office.
+    - file: ammianus-marcellinus_roman-history_yonge1862.txt
+      quote: "being both immoderately eager to obtain the bishopric, formed parties"
+      why: Office won by faction and violence; no payment is alleged.
+  history_notes: Basil says he writes on report and at first would not believe it; the letter proves the allegation and his response, not how widespread the practice was.
+  checked: Read Basil Letter 53 whole; Apostolic Canon 30 in the file's numbering; searched money, bribe, buy, sell near ordain, ordination in Basil, Chrysostom, Jerome, John of Ephesus.
+- id: clergy-money-3
+  family: money-clergy-corrupt-leaders
+  family_subject: Money, clergy and corrupt leaders, to about 600
+  kind: [same-topic-different-need, time-place, circumstances]
+  asker: pastor
+  context: []
+  question: In the very earliest communities, how were people told to tell a genuine visiting teacher from someone who had come to live off them?
+  seeking: The earliest practical tests for travelling teachers and prophets with regard to money and support.
+  responsive_answer: Evidence must give tests for visiting teachers - length of stay, asking for money, willingness to work. Later material on settled clergy's incomes does not answer.
+  limits: {from: null, to: 200, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "but if he remain three days, he is a false prophet"
+      grade: direct
+      why: Didache 11 - the limit on a visitor's stay.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "let him take nothing but bread until he lodgeth; but if he ask money, he is a false prophet"
+      grade: direct
+      why: The money test.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But if he willeth not to do, he is a Christ-monger. Watch that ye keep aloof from such."
+      grade: direct
+      why: Didache 12 - a settler who will not work.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "But every true prophet that willeth to abide among you is worthy of his support."
+      grade: qualifying
+      why: The other side - a true prophet who settles is to be supported from first-fruits.
+  misleading:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "But dost thou suspect the priest? Why this thing itself, to begin with, is a grievous sin."
+      why: Suspicion of resident clergy in a great city about 390 - too late and a different situation.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "Let him use those tenths and first-fruits, which are given according to the command of God, as a man of God"
+      why: The bishop's use of offerings in a fourth-century church order.
+  history_notes: The Didache's date and place are disputed (late first to mid second century, Syria or Palestine are common proposals). It is a rule-book; whether communities applied the tests is unknown.
+  checked: Read Didache 11-13 whole in the file.
+- id: clergy-money-4
+  family: money-clergy-corrupt-leaders
+  family_subject: Money, clergy and corrupt leaders, to about 600
+  kind: [same-topic-different-need, circumstances, multi-document]
+  asker: seeker
+  context: []
+  question: People at my church mutter that the money goes into the minister's pocket. Did ordinary believers back then suspect the same, and how were they answered?
+  seeking: Evidence of lay suspicion about clergy handling of church funds and the replies given, including any accountability.
+  responsive_answer: Evidence must show lay suspicion of clergy over church money, or the answer made to it (open accounts, give directly, rules on what a bishop may take). Denunciations of heretical bishops' greed by their enemies are a different thing.
+  limits: {from: null, to: 600, place: null, voices: insiders}
+  answerable: 'yes'
+  evidence:
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "oftentimes likewise thou shalt go away offended through suspicion of something evil"
+      grade: direct
+      why: Chrysostom (Homily 21 on 1 Corinthians) acknowledges that givers suspect the clergy.
+    - file: npnf112_chrysostom-homilies-corinthians.xml
+      quote: "Investigate, scrutinize, there is none to forbid, nay, they are even ready to give you an account."
+      grade: direct
+      why: His answer - the accounts are open to inspection; and he advises giving to the poor with one's own hands.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "as having that God for the examiner of his accounts who has committed the disposition to him"
+      grade: partial
+      why: The church order makes the bishop answerable to God for the funds, not to the people.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "it is not lawful for him to appropriate any part of them to himself, or to give the things of God to his own kindred"
+      grade: direct
+      why: Apostolic Canon 39 - the limit on what a bishop may take; canon 40 requires his own goods and the church's to be kept openly distinct.
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "We command that the bishop have power over the goods of the Church"
+      grade: qualifying
+      why: The canon gives the bishop control, with distribution through presbyters and deacons.
+  misleading:
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "he now possesses abundant wealth through his iniquities and sacrilegious acts, and through those things which he extorts from the brethren"
+      why: A synod's charges against Paul of Samosata, a condemned bishop - accusation by opponents, not ordinary suspicion and reply.
+    - file: npnf206_jerome-principal-works.xml
+      quote: "Some bestow a trifle on the poor to receive a larger sum themselves and under the cloak of almsgiving do but seek for riches."
+      why: Jerome on clergy who angle for gifts; criticism from within the clergy, with no lay voice.
+  history_notes: We have the preacher's report of what his people said, not their own words. Chrysostom's offer of open accounts is a claim made in a sermon at Antioch; whether anyone inspected them is not recorded.
+  checked: Read Chrysostom Homily 21 on 1 Corinthians sections 11-12; Apostolic Constitutions 2.25; Apostolic Canons 38-41; Eusebius 7.30.7.
+- id: clergy-money-5
+  family: money-clergy-corrupt-leaders
+  family_subject: Money, clergy and corrupt leaders, to about 600
+  kind: [same-topic-different-need, multi-document, contradictory]
+  asker: verifier
+  context: []
+  question: A draft says Roman law once barred priests and monks from receiving inheritances because of abuses. Is that supported, and who says so?
+  seeking: Source support for a legal bar on clergy inheriting and the abuse behind it.
+  responsive_answer: Evidence must state the legal disability and connect it with clergy seeking bequests. Passages on clerical greed without the law give only half.
+  limits: {from: 350, to: 420, place: null, voices: any}
+  answerable: 'yes'
+  evidence:
+    - file: npnf206_jerome-principal-works.xml
+      quote: "clergymen and monks alone lie under a legal disability, a disability enacted not by persecutors but by Christian emperors"
+      grade: direct
+      why: Jerome (Letter 52 to Nepotian, 394).
+    - file: npnf206_jerome-principal-works.xml
+      quote: "By a fiction of trusteeship we set the statute at defiance"
+      grade: direct
+      why: He adds that the law is evaded.
+    - file: ammianus-marcellinus_roman-history_yonge1862.txt
+      quote: "being enriched by offerings from matrons, riding in carriages, dressing splendidly, and feasting luxuriously"
+      grade: partial
+      why: A pagan contemporary on the wealth that came to Roman bishops from rich women; he does not mention the law.
+  misleading:
+    - file: anf07_lactantius-apostolic-constitutions-didache-liturgies.xml
+      quote: "for if he be entrusted with the precious souls of men, much more ought he to give directions about goods"
+      why: A canon on the bishop's control of church property; nothing on inheritances or imperial law.
+    - file: npnf201_eusebius-church-history-life-of-constantine.xml
+      quote: "the slave was to be set at liberty, and the master punished by a fine"
+      why: Another imperial law touching Christians, on an unrelated matter.
+  history_notes: Jerome is the only witness here and he names no emperor and gives no text of the law. The draft's word 'barred' is fair to Jerome; any date or emperor would have to come from outside this collection.
+  checked: Read Jerome Letter 52.6 and 52.9; Ammianus 27.3.14; searched inherit, legacy, heir, will in Jerome, Basil, Chrysostom.

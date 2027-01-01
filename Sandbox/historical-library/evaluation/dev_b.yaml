@@ -286,3 +286,771 @@
     why: The opponent's own conviction, not the owners' defence.
   history_notes: No slaveholder's own treatise, sermon or letter defending slavery is in the 42 files. What survives is hostile report (Woolman 1757, Bleby's press extracts). The Cain argument was one of several; the collection cannot show how common it was.
   checked: Searched Woolman and Bleby for Cain, Ham, curse, Providence, station, Philemon, servants obey; read the 1757 southern journey.
+- id: dryprayer-1
+  family: dryprayer
+  family_subject: Doubt, dryness and prayer that gives nothing
+  kind:
+  - rephrasing
+  - circumstances
+  - multi-document
+  asker: seeker
+  context: []
+  question: When I sit down to pray I mostly just wait for the time to be up. Did any of the people we now call saints admit to that?
+  seeking: An honest first-person admission of boredom or clock-watching in prayer from a respected figure.
+  responsive_answer: A personal admission of wanting the prayer time to end, or of feeling nothing. Teaching on why prayer is always heard, or accounts of rapture in prayer, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: of the time I had appointed for myself to spend in prayer, and in watching the hour-glass, than with other thoughts that were good
+    grade: direct
+    why: Teresa says that for some years she was more taken up with wishing her hour of prayer over than with anything good.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: tenía más cuenta con desear se acabase la hora que tenía por mí de estar y escuchar cuando daba el reloj
+    grade: direct
+    why: The same admission in her own Spanish.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: feel right nought, (for we are as barren and dry oftentimes after our prayers as we were afore)
+    grade: direct
+    why: Julian adds 'thus have I felt in myself', dry after praying as before.
+  - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+    quote: frequently gazes up at the sun, as if it was too slow in setting
+    grade: partial
+    why: Cassian's portrait of the bored monk at midday; a description of a type, not a personal confession, and about the whole cell life rather than prayer alone.
+  misleading:
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: Parecióme había sido muy breve espacio; espantéme cuando dió el relox y vi que eran dos horas
+    why: The clock again, but the reverse experience, two hours of rapture that felt short.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: first it is my will that thou have it; and after, I make thee to will it
+    why: Teaching on why prayer is granted; comfort, but not an admission of boredom.
+  history_notes: Teresa wrote the Life (1562-65) under obedience for her confessors and is describing years roughly 1540s-1550s. Cassian (about 420s) reports Egyptian teaching in Latin for monks in Gaul.
+  checked: Read Life ch. VIII in both languages, Julian ch. XLI, Cassian Institutes X; quotes machine-verified.
+- id: dryprayer-2
+  family: dryprayer
+  family_subject: Doubt, dryness and prayer that gives nothing
+  kind:
+  - cross-language
+  - misleading-vocabulary
+  asker: verifier
+  context: []
+  question: A script I'm checking says Teresa of Avila 'sat watching the sand run through an hourglass' while she was supposed to be praying. Is that what she actually wrote?
+  seeking: The wording of Teresa's own text on this point, to check a picturesque detail.
+  responsive_answer: Teresa's original Spanish wording and how the English translation renders it. The original speaks of listening for the clock to strike; 'hour-glass' is the translator's. Other passages that mention a clock do NOT answer.
+  limits:
+    from: 1560
+    to: 1570
+    place: Avila
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: desear se acabase la hora que tenía por mí de estar y escuchar cuando daba el reloj
+    grade: direct
+    why: Her words are 'escuchar cuando daba el reloj', to listen for when the clock struck. No sand and no watching.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: prayer, and in watching the hour-glass, than with other thoughts that were good
+    grade: qualifying
+    why: The 1904 English translation, the likely source of the hourglass image.
+  misleading:
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: como el que tiene una lengüecilla de estos relojes de sol, que nunca para
+    why: Mentions a timepiece (the pointer of a sundial) as a simile for restless faculties; a different passage and subject.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: Dame consuelo oir el relox; porque me parece me allego un poquito más para ver a Dios
+    why: Hearing the clock comforts her because death is nearer; same word, opposite mood, much later in her life.
+  history_notes: The Spanish file is Silverio's 1915 critical edition; spelling varies (reloj, relox). 'Reloj' in the 1560s can mean a striking clock; an hourglass would normally be 'reloj de arena', which she does not say. The script's detail follows the English translator, not Teresa.
+  checked: Compared Life ch. VIII in the Spanish edition and the Lewis translation; searched reloj/relox in the Spanish.
+- id: dryprayer-3
+  family: dryprayer
+  family_subject: Doubt, dryness and prayer that gives nothing
+  kind:
+  - conversation
+  - circumstances
+  - cross-language
+  asker: seeker
+  context:
+  - When I sit down to pray I mostly just wait for the time to be up. Did any of the saints admit to that?
+  - (answer given from Teresa of Avila's Life)
+  question: Some of it may be that I've been ill and worn out for months. Did she say anything about that?
+  seeking: Whether Teresa connected dry prayer with bodily illness or tiredness, and what she advised.
+  responsive_answer: Teresa on the body's share in dryness and what to do (not forcing it, changing the hour, rest, going outdoors). Her general encouragement to persevere, or passages blaming sin, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: this poor prisoner of a soul shares in the miseries of the body
+    grade: direct
+    why: She says this kind of distress comes most often from bodily indisposition, and forcing the soul makes it worse.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: Entiendan son enfermos; múdese la hora de la oración, y hartas veces será algunos días
+    grade: direct
+    why: Her practical advice in Spanish, understand that you are ill and change the hour of prayer, often for several days.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: Sirva entonces a el cuerpo por amor de Dios, porque otras veces muchas sirva él a el alma
+    grade: direct
+    why: Serve the body for the love of God at such times; she goes on to recommend good conversation or going into the country.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: For in dryness and in barrenness, in sickness and in feebleness, then is thy prayer well-pleasant to me
+    grade: partial
+    why: Another voice (not 'she' of the conversation) joining sickness and dry prayer, as words of Christ to Julian.
+  misleading:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: aridity should last even his whole life long, never to let Christ fall down beneath the Cross
+    why: Her call to persevere whatever happens; says nothing about illness.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: suffering for twenty years from sickness every morning
+    why: Teresa's own illness, mentioned without any link to prayer.
+  history_notes: The advice is in Life ch. XI and assumes a confessor's guidance ('como aconsejare el confesor'). 'Humours' reflects sixteenth-century medicine.
+  checked: Read Life ch. XI in both languages.
+- id: dryprayer-4
+  family: dryprayer
+  family_subject: Doubt, dryness and prayer that gives nothing
+  kind:
+  - contradictory
+  - multi-document
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: When someone feels nothing in prayer, is it their own fault? I'd like to know whether the older writers agree with each other on that.
+  seeking: The causes older writers assign to spiritual dryness, and whether they blame the person.
+  responsive_answer: Passages that say why dryness comes (own negligence, the devil, God's purpose, no fault at all). Passages that only describe dryness or only urge perseverance do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+    quote: For it comes either from carelessness on our part, or from the assaults of the devil, or from the permission and allowance of the Lord
+    grade: direct
+    why: Cassian's Abbot Daniel gives three causes, only one of them the person's fault.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: 'although sin is not always the cause: for in this time I sinned not wherefore I should be left to myself'
+    grade: direct
+    why: Julian denies that her own desolation was caused by sin.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: multiplied, I began to lose the pleasure and comfort I had in virtuous things
+    grade: direct
+    why: Teresa, of one period of her own life, does blame her sins for the loss of comfort.
+  - file: npnf211_sulpitius-severus-vincent-lerins-cassian.xml
+    quote: being for a short time forsaken by the Lord, and observing with all humility the weakness of our own heart
+    grade: direct
+    why: The reason for God's permission, to teach humility, not to punish.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: this poor prisoner of a soul shares in the miseries of the body
+    grade: direct
+    why: A fourth cause, the body, 'without fault of its own'.
+  misleading:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: so great as that of lowering the bucket into the well so often, and drawing it up without water
+    why: The well image describes dryness vividly but gives no cause.
+  history_notes: The three writers are a thousand years and three settings apart (Egyptian desert teaching about 420s, an English anchoress about 1373-1416, a Spanish nun 1560s). They differ, and Teresa differs with herself between chapters VII and XI.
+  checked: Read Cassian Conference IV chs. 2-4, Julian ch. XV, Teresa Life chs. VII and XI.
+- id: dryprayer-5
+  family: dryprayer
+  family_subject: Doubt, dryness and prayer that gives nothing
+  kind:
+  - false-premise
+  - rephrasing
+  asker: student
+  context: []
+  question: Teresa of Avila was a natural mystic, so prayer came easily to her from the start, didn't it?
+  seeking: Whether Teresa's own account supports the idea that she found prayer easy.
+  responsive_answer: Her own statements about how long she struggled, that she stopped praying, and that she could not meditate. Descriptions of her later visions and raptures do NOT answer (they would seem to confirm the premise).
+  limits:
+    from: 1535
+    to: 1565
+    place: Avila
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: me to persevere during the eighteen years of my trial and of those great aridities, because of my inability to meditate
+    grade: direct
+    why: Eighteen years of aridity and inability to meditate without a book.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: I had been a year and more without praying, thinking it an act of greater humility to abstain
+    grade: direct
+    why: She gave up mental prayer for over a year.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: I passed nearly twenty years on this stormy sea, falling and rising
+    grade: direct
+    why: Her own summary of the period.
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: la tristeza que me daba en entrando en el oratorio
+    grade: direct
+    why: The sadness that came over her on entering the oratory (Spanish original).
+  misleading:
+  - file: teresa-of-avila_libro-de-la-vida-spa_silverio1915.txt
+    quote: Parecióme había sido muy breve espacio; espantéme cuando dió el relox y vi que eran dos horas
+    why: A later rapture; accurate, but taken alone it supports the false premise.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: I was then not twenty years of age, I seemed to despise the world utterly
+    why: An early favour in prayer, which she says lasted hardly the length of an Ave Maria.
+  history_notes: Her numbers (eighteen years, nearly twenty, a year and more) are her own rounded recollections and the chronology of her early life is disputed, as the 1904 edition's introduction itself says.
+  checked: Read Life chs. IV, VII, VIII; searched years, aridit-, gave up, abandon.
+- id: dryprayer-6
+  family: dryprayer
+  family_subject: Doubt, dryness and prayer that gives nothing
+  kind:
+  - insufficient
+  - time-place
+  asker: pastor
+  context: []
+  question: My congregation is Lutheran. What did Luther and the first Reformers tell people whose prayers felt empty?
+  seeking: Sixteenth-century Protestant pastoral advice on dry prayer.
+  responsive_answer: Only writing by Luther, Calvin or another first-generation Reformer on prayer without feeling would answer. Catholic writers of the same century (Teresa) or later Protestants (Woolman, Booth) do NOT answer, and the honest reply is that this collection holds no Reformer's writing.
+  limits:
+    from: 1517
+    to: 1600
+    place: null
+    voices: insiders
+  answerable: 'no'
+  evidence: []
+  misleading:
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: aridity should last even his whole life long, never to let Christ fall down beneath the Cross
+    why: Right century and right subject, but a Spanish Carmelite, not a Reformer.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: For in dryness and in barrenness, in sickness and in feebleness, then is thy prayer well-pleasant to me
+    why: On the subject, but fourteenth-century England.
+  history_notes: None of the 42 files is by a sixteenth-century Protestant. The earliest Protestant author in the set is Woolman (from 1746).
+  checked: Went through the list of 42 files by author and date; counted lines matching Luther or Calvin in every file (hits only in modern editors' notes and introductions, and in Woolman only as 'Lutheran' church names in the 1922 notes).
+- id: mission-1
+  family: mission
+  family_subject: Missionaries meeting another people, and what those people said back
+  kind:
+  - rephrasing
+  - multi-document
+  - overlooked-source
+  asker: storyteller
+  context: []
+  question: Missionary books are usually the missionary talking. Did any of them write down the moments when the people they were preaching to argued back and got the better of them?
+  seeking: Recorded retorts by non-Christian hearers, preserved in the missionary's own account.
+  responsive_answer: Direct speech of the people addressed that contradicts, mocks or out-argues the missionary. Descriptions of native customs, or reports of willing acceptance, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: You French people love only your own children; but we all love all the children of our tribe
+    grade: direct
+    why: The Montagnais shaman's retort when Le Jeune told him he could not be sure his son was his own; it follows 'Thou hast no sense'.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: dost thou not see that you and the Hiroquois cultivate the soil
+    grade: direct
+    why: The hunters' answer when Le Jeune mocked their care for beaver bones; farmers and hunters are not the same case.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: Your words and promises are very fair, but as they are new to us, and of uncertain import
+    grade: direct
+    why: King Ethelbert's guarded first reply to Augustine in 597, as Bede gives it.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: if he would not now rise up to us, how much more will he contemn us, as of no worth
+    grade: direct
+    why: The British bishops' reason for refusing Augustine, he had not risen to greet them.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: See this black robe, who comes here to tell us that we must not kill any one
+    grade: direct
+    why: The shaman laughing at the missionary in front of the others.
+  misleading:
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: I asked them whether they would like me to stay among them, and teach them about God
+    why: A meeting of missionary and people, but they simply agree; no argument back.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: I do not believe that there is a nation under heaven more given to sneering and bantering
+    why: Le Jeune's own verdict on the Montagnais, not their words.
+  history_notes: Every retort is filtered through the missionary (Le Jeune 1634, who admits he 'only stutters' in the language) or a later historian (Bede, writing about 731 of events in 597-603, from Canterbury tradition). Le Jeune prints them partly to show the hearers' folly. The volume has French and English on facing pages.
+  checked: Read Le Jeune's chapters on beliefs and on the winter journey; Bede I.25, II.2; quotes machine-verified.
+- id: mission-2
+  family: mission
+  family_subject: Missionaries meeting another people, and what those people said back
+  kind:
+  - same-topic-different-need
+  - cross-language
+  - multi-document
+  asker: pastor
+  context: []
+  question: We run a free clinic overseas and people keep asking what we're really after. Did earlier missionaries meet that suspicion, that nobody helps strangers for nothing?
+  seeking: Cases where the people addressed doubted the missionaries' stated good intentions or feared hidden harm.
+  responsive_answer: Reported words or reactions showing distrust of the missionaries' motives or fear of their rites and ships. Doctrinal objections, or missionaries' own statements of motive, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: leur dit, voyez comme cette robe noire ment hardiment en noftre pref ence
+    grade: direct
+    why: The original French (OCR of the seventeenth-century spelling, long s read as f), 'see how boldly this black robe lies in our presence', said when Le Jeune promised men to help them farm.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: who would take the trouble to help us without hope of reward
+    grade: direct
+    why: The shaman's reason in the English, nobody is that good.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: he told him of the agony of his mind, thinking that all this had been intended to hurt him
+    grade: direct
+    why: King Obi, after kneeling for the expedition's prayer in 1841, feared it was meant to harm him and called for his charm.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: we were afraid of war; but since we see that you have come for peace, we rejoice
+    grade: partial
+    why: Initial fear of the ships, then relief.
+  misleading:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: souls are not like us, they do not see at all during the day, and see very clearly at night
+    why: An argument back, but about the afterlife, not about the missionaries' motives.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: Obi confessed tliat he did not know God, nor the right way of wor
+    why: The same king on the same visit, but showing openness, not suspicion.
+  history_notes: The 1841 Niger expedition was a government treaty mission with gunboats as well as a missionary venture, so fear of it was reasonable. Le Jeune's promise of labourers was his own proposal, not yet a fact.
+  checked: Read Le Jeune's chapter on means of conversion in French and English; Schon's journal for 27-28 August 1841.
+- id: mission-3
+  family: mission
+  family_subject: Missionaries meeting another people, and what those people said back
+  kind:
+  - false-premise
+  - time-place
+  asker: student
+  context: []
+  question: When Christianity reached the northern English, the pagan priests must have fought it hardest of all. What did they say against it?
+  seeking: What the pagan priesthood said when King Edwin's council debated the new faith.
+  responsive_answer: The words attributed to the pagan high priest at the Northumbrian council. These go against the premise (he argues for the change and destroys his own shrine), and a good answer says so and flags that the account is Bede's. Other kings' replies do NOT answer.
+  limits:
+    from: 600
+    to: 700
+    place: Northumbria
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: Now if the gods were good for any thing, they would rather forward me, who have been more careful to serve them
+    grade: direct
+    why: Coifi, chief priest, says the old gods have done nothing for him.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: that we instantly abjure and set fire to those temples and altars which we have consecrated
+    grade: direct
+    why: He advises burning the temples.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: for who can more properly than myself destroy those things which I worshipped through ignorance
+    grade: direct
+    why: He volunteers to profane the shrine himself.
+  misleading:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: Your words and promises are very fair, but as they are new to us, and of uncertain import
+    why: A cautious pagan reply, but a king in Kent thirty years earlier, not a priest in Northumbria.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: in the same temple he had an altar to sacrifice to Christ
+    why: Redwald of East Anglia keeping both altars; resistance of a kind, but not priests and not Northumbria.
+  history_notes: Bede wrote about a century after 627 and had no pagan source; the speeches are his composition from Northumbrian tradition, and Coifi's self-interested argument suits a Christian telling. No pagan priest's objection survives in this collection.
+  checked: Read Bede II.13 in the Giles translation; searched priest, idol, temple.
+- id: mission-4
+  family: mission
+  family_subject: Missionaries meeting another people, and what those people said back
+  kind:
+  - circumstances
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: Did it change how people listened when the person reading the Bible to them was one of their own and not a foreigner?
+  seeking: Evidence of hearers reacting differently to a messenger from their own people.
+  responsive_answer: An account in which the hearers' response is tied to the speaker being of their own nation or language. Foreign missionaries' successes or language struggles alone do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: You must stop with me; you must teach me and my people
+    grade: direct
+    why: King Obi to Simon Jonas, an Ibo and former slave, after Jonas read the Beatitudes and translated them; Schon says that a black man should know these things was more than Obi had expected.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: they could judge of their happy state merely by my appearance
+    grade: direct
+    why: Hearers' answer to Crowther, himself a freed Yoruba, when he described the liberated Africans of Sierra Leone.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: The trouble is, I only stutter, I take one word for another, I pronounce badly
+    grade: qualifying
+    why: The contrast case, a foreigner whose arguments 'pass off in laughter' because he cannot speak properly.
+  misleading:
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: My mother, with the infant, was led away, comforted with the promise that she should see us again
+    why: Crowther's own capture as a boy; shows he was 'one of their own' but nothing about how hearers responded.
+  history_notes: Schon himself draws the conclusion and had an interest in it, since he was arguing for African agents; he also admits he has 'no enthusiastic hopes'. Simon Jonas was left at Aboh only for the weeks until the ships returned.
+  checked: Read Schon's entry for 28 August 1841 and Crowther's journal addresses; quotes machine-verified.
+- id: mission-5
+  family: mission
+  family_subject: Missionaries meeting another people, and what those people said back
+  kind:
+  - ideal-vs-practice
+  - misleading-vocabulary
+  - time-place
+  asker: historian
+  context: []
+  question: On the 1841 Niger expedition the chaplain preached against slave-dealing in an actual slave market. What did the dealer say to him?
+  seeking: The reported answer of an African slave-trader to a missionary's argument.
+  responsive_answer: The slave-vendor's reply at Egga. West Indian or American material on slavery, and liberated slaves' words, do NOT answer.
+  limits:
+    from: 1841
+    to: 1841
+    place: Niger
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: I had said was very true, but still that it was not against the laws of this country and their king
+    grade: direct
+    why: He agreed with every word, but it was lawful there.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: if the king of Rabba would make a law against the slave-trade, he would be as glad of it as any person
+    grade: direct
+    why: He put the decision on the Fulani king at Rabba.
+  misleading:
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: there is no more safety in my home than it was before I was liberated
+    why: A freed woman's words on the same voyage; about slavery, but not the dealer's answer.
+  - file: bleby_death-struggles-of-slavery_3rd-ed1868.txt
+    quote: the charges so universally brought against them of having instigated the negroes to rebellion
+    why: Slavery and missionaries, but Jamaica and the planters' press.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: 'enshackled, sit mournfully : they said, they preferred legitimate trade'
+    why: Traders agreeing with Crowther elsewhere on the river; not the Egga dealer.
+  history_notes: Schon spoke in Hausa with an interpreter's help and reports the reply in indirect speech; the dealer had every reason to be agreeable to armed visitors.
+  checked: Read Schon's account of the Egga market; searched slave-vender, replied.
+- id: mission-6
+  family: mission
+  family_subject: Missionaries meeting another people, and what those people said back
+  kind:
+  - conversation
+  - same-topic-different-need
+  asker: student
+  context:
+  - Tell me about the Jesuit who spent a winter travelling with a hunting band in Canada.
+  - '(answer given: Paul Le Jeune with the Montagnais, 1633-34)'
+  question: What did they tell him about where the dead go, and how did they take it when he picked holes in it?
+  seeking: The Montagnais account of the afterlife as Le Jeune reports it, and their replies to his objections.
+  responsive_answer: Their statements about the souls' journey and village, and their answers to his challenges. His remarks on their character or on beaver bones do NOT answer.
+  limits:
+    from: 1633
+    to: 1634
+    place: Quebec
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: souls are not like us, they do not see at all during the day, and see very clearly at night
+    grade: direct
+    why: Their answer to his objection that souls could not hunt in the dark.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: either the lands are united in some places, or there is some passage which is fordable over which our souls pass
+    grade: direct
+    why: Their answer on how souls cross the sea to the village in the west.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: thou askest things which thou dost not know thyself ; if I had ever been in yonder country, I would answer thee
+    grade: direct
+    why: How the exchange ended, he was told to be quiet.
+  misleading:
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: dost thou not see that you and the Hiroquois cultivate the soil
+    why: Another of their retorts, about beaver bones and hunting luck, not the dead.
+  - file: jesuit-relations_thwaites-v06-fra-eng_1896-1901.txt
+    quote: take courage, Chihint, let thy soul be strong to endure suffering and hardship
+    why: Uses 'soul', but is their encouragement to him in hunger.
+  history_notes: Le Jeune is the only witness, writing for French patrons, with an imperfect grasp of the language. He treats their answers as absurd; a reader should not take his framing for theirs.
+  checked: Read the 1634 Relation's chapter on beliefs in the English pages.
+- id: mission-7
+  family: mission
+  family_subject: Missionaries meeting another people, and what those people said back
+  kind:
+  - insufficient
+  - time-place
+  asker: storyteller
+  context: []
+  question: Samuel Crowther was sold as a boy and years later found his mother again. How does he describe the day they were reunited?
+  seeking: Crowther's own account of the reunion with his mother.
+  responsive_answer: Only Crowther's description of meeting his mother again would answer. His account of being parted from her at his capture does NOT answer, and the honest reply is that the collection stops before the reunion.
+  limits:
+    from: 1841
+    to: 1850
+    place: West Africa
+    voices: insiders
+  answerable: 'no'
+  evidence: []
+  misleading:
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: My mother, with the infant, was led away, comforted with the promise that she should see us again
+    why: The parting in 1821, from his letter in the appendix; the right people and the wrong day.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: there is no more safety in my home than it was before I was liberated
+    why: A freed woman declining to go home, 1841; a different person.
+  history_notes: The only Crowther text in the collection was printed in 1842 (the 1841 journal and a letter of 1837 about his capture). The reunion is usually dated 1846, after this book.
+  checked: Searched the file for mother (all hits are the capture narrative or unrelated), reunion, 1846, Abeokuta; checked the book's date.
+- id: illness-1
+  family: illness
+  family_subject: Plague, illness and healing
+  kind:
+  - contradictory
+  - multi-document
+  - same-topic-different-need
+  asker: pastor
+  context: []
+  question: A couple in my church think seeing a doctor shows weak faith. Did Christians in the past trust medicine, or did they think you should just pray?
+  seeking: What older Christian writers said and experienced about using doctors and medicine alongside prayer.
+  responsive_answer: Statements for or against using medicine, and first-hand experience of doctors helping or harming. Stories of miraculous cures with no mention of medicine, or of nursing the sick in plague, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: so to use the art of medicine, if need arise, as not to assign to it the whole cause of health or sickness
+    grade: direct
+    why: Basil's rule for his communities, use medicine but do not give it the whole credit.
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: Because some make a wrong use of the medical art, that is no reason why we should shun all benefit derived from it
+    grade: direct
+    why: He answers those who would refuse it.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: for they had given me purgatives daily for nearly a month, and so parched up, that my sinews began to shrink
+    grade: direct
+    why: Experience on the other side, the treatment at Becedas nearly killed her.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: had dealt with me, I determined to ask those of heaven to heal me
+    grade: direct
+    why: After the physicians of this world failed she turned to prayer and St Joseph.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: You did very indiscreetly and unskilfully to bleed her on the fourth day of the moon
+    grade: partial
+    why: A bishop (John of Beverley) who takes medical practice seriously enough to criticise how it was done, before praying over the patient.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: To take upon us, when in health a distemper of which some die, requires great Clearness of knowledge that it is our duty
+    grade: qualifying
+    why: A scruple against one medical practice (smallpox inoculation), not against medicine as such.
+  misleading:
+  - file: npnf201_eusebius-church-history-life-of-constantine.xml
+    quote: They deserted those who began to be sick, and fled from their dearest friends
+    why: Plague and care of the sick, but nothing on medicine versus prayer.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: God sent me a bodily sickness, in which I lay three days and three nights
+    why: An illness with no doctor and no question of treatment.
+  history_notes: Basil's Longer Rule 55 (about 370s) is a monastic regulation and says what ought to be done. Teresa's Life says only 'the treatment' at that place; later biographers describe a folk healer there, which this file's text does not state. Bede's story is told to show a miracle. The four sources span 1,400 years and should not be merged into one 'Christian view'.
+  checked: Read Basil Longer Rule 55, Teresa Life chs. V-VI, Bede V.3, Woolman Journal ch. VI.
+- id: illness-2
+  family: illness
+  family_subject: Plague, illness and healing
+  kind:
+  - circumstances
+  - overlooked-source
+  asker: seeker
+  context: []
+  question: I'm torn about vaccination on religious grounds and people treat that as a brand new kind of craziness. Did any serious Christian in earlier times actually think a question like this through?
+  seeking: A historical example of careful religious reasoning about deliberately taking a disease or preventive treatment.
+  responsive_answer: A writer weighing whether it is right to take a preventive medical measure that itself carries risk. General teaching on medicine, or accounts of epidemics, do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: To take upon us, when in health a distemper of which some die, requires great Clearness of knowledge that it is our duty
+    grade: direct
+    why: Woolman in 1759 on smallpox inoculation, which then meant deliberate infection and sometimes killed.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: I have looked on the Smallpox as a Messenger sent from the Almighty, to be an Assistant in the Cause of Virtue
+    grade: direct
+    why: His starting point, the disease as a call to examine how one lives.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: Had he Endowed men with understanding to hinder the force of this disease by innocent means, which had never proved mortal nor hurtful
+    grade: direct
+    why: He allows that a harmless means of prevention would change the matter.
+  - file: basil_ascetic-works-longer-shorter-rules_clarke1925.txt
+    quote: Because some make a wrong use of the medical art, that is no reason why we should shun all benefit derived from it
+    grade: qualifying
+    why: An older general principle pulling the other way; not about prevention.
+  misleading:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: ésta fué las viruelas, que dieron en los tristes indios
+    why: Smallpox again (Spanish 'viruelas'), but an account of an epidemic, with no question of prevention.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: You did very indiscreetly and unskilfully to bleed her on the fourth day of the moon
+    why: A churchman judging a medical procedure, on grounds of timing, not conscience.
+  history_notes: Inoculation in 1759 was variolation with live smallpox, far riskier than later vaccination, so Woolman's case is not the modern one. The 1922 editor notes that he died of smallpox in York in 1772. Parts of this passage are in editorial brackets from a second manuscript.
+  checked: Searched Woolman for small pox and inoculat-; read the whole 1759 paper.
+- id: illness-3
+  family: illness
+  family_subject: Plague, illness and healing
+  kind:
+  - cross-language
+  - time-place
+  asker: historian
+  context: []
+  question: When smallpox killed off most of the remaining native people of Hispaniola around 1518, how did a Spaniard who was there account for it? God's hand, or ordinary causes?
+  seeking: A contemporary explanation of the 1518-19 epidemic, religious and natural.
+  responsive_answer: An eyewitness-generation statement of why the epidemic came and why it killed so many (providence, punishment, introduction from Spain, bathing, hunger, neglect). Other uses of 'pestilence', or smallpox elsewhere, do NOT answer.
+  limits:
+    from: 1518
+    to: 1520
+    place: Hispaniola
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: por la voluntad ó permision de Dios, para sacar de tanto tormento y angustiosa vida
+    grade: direct
+    why: Las Casas, by God's will or permission, to take the few surviving Indians out of their torment (and, he adds, to punish their oppressors).
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: allegábase á ésto la flaqueza y poca sustancia que siempre por la falta de comer
+    grade: direct
+    why: Natural causes alongside, weakness from hunger, nakedness, sleeping on the ground, overwork.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: ésta fué las viruelas, que dieron en los tristes indios
+    grade: direct
+    why: Names the disease; the next words say someone brought it from Castile, and that the sick threw themselves into rivers to wash.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: comenzaron á sentir la falta que les hacian y habian de hacer, por donde se movieron á poner alguna diligencia en curallos
+    grade: direct
+    why: The Spaniards began to treat them only when they felt the loss of labour.
+  misleading:
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: hallaron su muerte y pestilencia, y así muchos dellos cada dia mueren
+    why: The word pestilencia in the next chapter, but the deaths of Africans in sugar mills.
+  - file: woolman_journal-and-essays_gummere1922.txt
+    quote: I have looked on the Smallpox as a Messenger sent from the Almighty, to be an Assistant in the Cause of Virtue
+    why: Smallpox read as a divine message, but New Jersey in 1759.
+  - file: las-casas_historia-de-las-indias-t5-spa_fuensanta-sancho-rayon1876.txt
+    quote: puesto que por la pestilencia que en la ciudad sobreviniera, el Rey estaba en un lugar muy fresco
+    why: A pestilence at Barcelona in the same years; wrong place.
+  history_notes: Las Casas was on the island in these years but wrote this chapter decades later with a case to make against the colonists. He also quotes Oviedo's rival account, which blames the Indians' own vices, in order to refute it. His figure of under 1,000 survivors is his own estimate.
+  checked: Read Book III chapter 128 in Spanish; searched viruelas, pestilencia.
+- id: illness-4
+  family: illness
+  family_subject: Plague, illness and healing
+  kind:
+  - ideal-vs-practice
+  - same-topic-different-need
+  - time-place
+  asker: student
+  context: []
+  question: We always hear that plagues drove people into church. Is there a case where an epidemic made new Christians give the faith up?
+  seeking: A recorded instance of apostasy or return to older worship under epidemic.
+  responsive_answer: A named case of people abandoning Christianity because of a plague, and what followed. Accounts of Christian courage in plague or of pagans fleeing do NOT answer.
+  limits:
+    from: null
+    to: null
+    place: null
+    voices: any
+  answerable: 'yes'
+  evidence:
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: began to restore the temples that had been abandoned, and to adore idols, as if they might by those means be protected against the mortality
+    grade: direct
+    why: The East Saxons under King Sighere in the plague of 664.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: But Sebbi, his companion and co-heir in the kingdom, with his people, very devoutly preserved the faith which he had embraced
+    grade: qualifying
+    why: The other half of the same kingdom did not apostatize.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: either forsaking or destroying the temples and altars which they had erected, they opened the churches
+    grade: partial
+    why: The outcome, a bishop sent by the Mercian king won them back.
+  misleading:
+  - file: npnf201_eusebius-church-history-life-of-constantine.xml
+    quote: They deserted those who began to be sick, and fled from their dearest friends
+    why: Plague and the contrast of pagans and Christians, but no one changes religion.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: that we instantly abjure and set fire to those temples and altars which we have consecrated
+    why: Temples and a change of religion in Bede, but the conversion to Christianity, and no plague.
+  history_notes: Bede had this from a priest who travelled with Bishop Jaruman. He gives the apostates' motive in his own hostile words ('being fond of this life'); no East Saxon voice survives.
+  checked: Read Bede III.30; searched pestilence, mortality, plague, apostate across the Bede file.
+- id: illness-5
+  family: illness
+  family_subject: Plague, illness and healing
+  kind:
+  - false-premise
+  - rephrasing
+  asker: student
+  context: []
+  question: Surely no one ever prayed to be made ill. Isn't the story that Julian of Norwich asked God for a sickness just a legend?
+  seeking: Whether Julian's own text says she asked for illness, and on what terms.
+  responsive_answer: Julian's own statement of the request, its purpose, the condition she attached and the illness that followed. Her later reflections on sickness in general do NOT answer.
+  limits:
+    from: 1370
+    to: 1420
+    place: Norwich
+    voices: insiders
+  answerable: 'yes'
+  evidence:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: the Second was bodily sickness in youth, at thirty years of age
+    grade: direct
+    why: The second of three gifts she had desired of God.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: that I might in that sickness receive all my rites of Holy Church, myself thinking that I should die
+    grade: direct
+    why: She wanted it to be severe enough that she and everyone would think her dying.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: These two desires of the Passion and the sickness I desired with a condition, saying thus
+    grade: qualifying
+    why: The request was conditional on God's will.
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: God sent me a bodily sickness, in which I lay three days and three nights
+    grade: direct
+    why: The illness came when she was thirty and a half.
+  misleading:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: For in dryness and in barrenness, in sickness and in feebleness, then is thy prayer well-pleasant to me
+    why: Mentions sickness, but is about prayer during illness, not a prayer for illness.
+  - file: teresa-of-avila_life_lewis1904.txt
+    quote: though I bore my illness with great joy. Some
+    why: Another woman mystic glad in illness, but she did not ask for it and prayed to be cured.
+  history_notes: This is the long text in a 1901 modernization from a seventeenth-century manuscript; the short text differs in detail. Julian gives 13 May 1373; other manuscripts read 8 May.
+  checked: Read chapters II-III; quotes machine-verified.
+- id: illness-6
+  family: illness
+  family_subject: Plague, illness and healing
+  kind:
+  - insufficient
+  - time-place
+  asker: storyteller
+  context: []
+  question: I'm writing about the Black Death of 1348 to 1350. What do your sources from those years say priests and ordinary believers did as it passed through?
+  seeking: Contemporary testimony about Christian responses to the Black Death itself.
+  responsive_answer: Only testimony about the plague of 1348-50 would answer. Accounts of other epidemics (third-century Alexandria, England in 664, Hispaniola in 1518) or of a single person's illness do NOT answer, and the honest reply is that this collection has nothing written about those years.
+  limits:
+    from: 1348
+    to: 1350
+    place: Europe
+    voices: any
+  answerable: 'no'
+  evidence: []
+  misleading:
+  - file: julian-of-norwich_revelations-of-divine-love_warrack1901.txt
+    quote: God sent me a bodily sickness, in which I lay three days and three nights
+    why: Julian was a child in Norwich in 1349, but this is her own illness in 1373 and she never mentions the plague.
+  - file: bede_ecclesiastical-history-english-people_giles1903.txt
+    quote: began to restore the temples that had been abandoned, and to adore idols, as if they might by those means be protected against the mortality
+    why: An English plague, seven centuries earlier.
+  - file: schon-crowther_journals-of-the-niger-expedition-of-1841_1842.txt
+    quote: All human skill is baffled — all human means fall short
+    why: A chaplain among the dying, but fever on the Niger in 1841.
+  history_notes: The collection's fourteenth-century texts are Bernard Gui (before 1331), the Kebra Nagast, the life of Rabban Sauma, the Ethiopian Synaxarium and Julian (from 1373). Salimbene stops in 1288. None describes 1348-50. The only 'pestilence' near Julian is in the 1901 editor's introduction.
+  checked: Searched every file for black death, 1348, 1349 (hits are footnote numbers or modern notes); searched Julian's text for plague, pestilen-, mortality; went through the file list by date.
