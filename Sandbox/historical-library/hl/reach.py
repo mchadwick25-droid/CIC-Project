@@ -2,8 +2,10 @@
 
 Each way returns passage numbers, best first. `every_way` returns them separately and together, so their worth can be compared.
 """
+import json
 import re
 import sqlite3
+import unicodedata
 from pathlib import Path
 
 from . import cards as catalogue
@@ -17,22 +19,19 @@ COMMON = 120_000  # a word in more passages than this does not help to tell them
 class Library:
     def __init__(self, db: Path, cards: Path | None = None, meaning: Path | None = None):
         self.db, self.cards, self.con = db, cards, sqlite3.connect(db)
-        self.con.execute("CREATE VIRTUAL TABLE IF NOT EXISTS temp.seen USING fts5vocab(main, fts, row)")
-        self.freq: dict[str, int] = {}
+        kept = db.with_suffix(".common.json")
+        if not kept.exists():
+            self.con.execute("CREATE VIRTUAL TABLE temp.seen USING fts5vocab(main, fts, row)")
+            kept.write_text(json.dumps([r[0] for r in self.con.execute("SELECT term FROM temp.seen WHERE doc>=?", (COMMON,))]))
+        self.common = set(json.loads(kept.read_text()))
         if meaning:
             from .meaning import Meaning
             self.meaning = Meaning(meaning)
         else:
             self.meaning = None
 
-    def rare(self, w: str) -> bool:
-        if w not in self.freq:
-            r = self.con.execute("SELECT doc FROM temp.seen WHERE term=?", (fold(w),)).fetchone()
-            self.freq[w] = r[0] if r else 0
-        return self.freq[w] < COMMON
-
     def words(self, text: str, k: int, endings: bool = False) -> list[int]:
-        got = [w for w in dict.fromkeys(re.findall(r"\w+", text.lower())) if w not in STOP and len(w) > 1 and self.rare(w)]
+        got = [w for w in dict.fromkeys(re.findall(r"\w+", text.lower())) if w not in STOP and len(w) > 1 and fold(w) not in self.common]
         terms = [f'"{w[:-2]}"*' if endings and len(w) > 7 else f'"{w}"' for w in got]
         if not terms:
             return []
@@ -71,5 +70,4 @@ class Library:
 
 
 def fold(w: str) -> str:
-    import unicodedata
     return "".join(c for c in unicodedata.normalize("NFD", w) if not unicodedata.combining(c))

@@ -38,3 +38,7 @@ Use these terms exactly as written:
 - tradition: early church | Eastern Orthodox | Syriac, Coptic, Armenian and Ethiopian churches | medieval Western church | medieval dissent | Roman Catholic | Lutheran | Reformed and Presbyterian | Anglican | Anabaptist and Mennonite | Puritan and Congregational | Baptist | Quaker | Moravian and Pietist | Methodist | evangelical revival | Holiness and Pentecostal | Unitarian and Universalist | Restoration and Adventist movements | mission and younger churches | Black church | ecumenical | other Christian movement | outside Christianity
 - voice: the tradition itself | an opponent | an outside observer | officials or judges | a later historian or editor | several of these
 - scan: good | fair | poor | not readable
+
+**Before you finish**, compare each file you wrote with its own sheet: the number in the file name, the title and the finds must belong to the same book. Write one book's file before you turn to the next.
+
+**Cuts.** Where `english` leaves out words at the start, in the middle or at the end of a passage, write "[...]" there.

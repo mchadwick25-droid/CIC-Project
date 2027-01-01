@@ -117,7 +117,7 @@ for w in ways:
     d = direct[w]
     stems = [r.rsplit(":", 1)[0] for _, r in d]
     print(f"\n{w}: {len(d)} direct passages from {len(set(stems))} books; {sum(not inv[s]['languages'].startswith('eng') for s in stems)} not in English; "
-          f"{sum(inv[s]['records_citing'] == '0' for s in stems)} from books no record cites; {sum(fresh(r) for _, r in d)} never picked out by the catalogue")
+          f"{sum(fresh(r) for _, r in d)} never picked out by the catalogue")
     print("   reader's verdict and the judge's best grade:", dict(calls[w]))
     print("   what the reader kept:", dict(flags[w]))
 rng = np.random.default_rng(7)
