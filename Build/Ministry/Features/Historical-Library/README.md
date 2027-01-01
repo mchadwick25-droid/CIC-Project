@@ -45,7 +45,7 @@ All grades come from AI models, so these are strong indications, not proof.
 
 ## Decisions for Mark
 
-1. A private trial over the whole Library, with about 50 real questions. Recommended.
+1. ~~A private trial over the whole Library.~~ **Approved and set up.** It is waiting for questions on [this private page](https://claude.ai/artifact/M1Jdn7SCRjQRjfC5ZM1xMH).
 2. Who could check our grading: an hour on the [blind sheet](evaluation/human_check.md).
 3. A second copy of the original texts outside GitHub, for cents a month. Recommended.
 

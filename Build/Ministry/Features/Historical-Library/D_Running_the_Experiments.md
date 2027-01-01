@@ -64,6 +64,20 @@ Two later tests have scripts of their own. `evaluation/visitors.py` asks past fa
 
 Each script explains its own options with `--help`.
 
+## Run the private trial
+
+Mark approved a private trial of about 50 real questions over the whole Library. People ask and mark on a private page, [Ask the Historical Library](https://claude.ai/artifact/M1Jdn7SCRjQRjfC5ZM1xMH). The page keeps the questions and marks. A session answers them in batches, inside the plan, with no paid call.
+
+1. Build the whole-Library index if it is gone (command above, about 18 minutes).
+2. Read the page's `questions` and take those that have no answer yet. Save them as `$H/questions.json`, a list of `id`, `question` and `before`. Save the page's current `answers.js` in `$H` too, so earlier answers are kept.
+3. `python evaluation/trial.py restate --home $H`. A mid-priced model follows `trial/restate.md` and writes `$H/restated.json`.
+4. `python evaluation/trial.py search --home $H --db $W/full.db`. A careful reader follows `trial/reader.md` and writes one file per question in `$H/out/`.
+5. `python evaluation/trial.py answers --home $H --db $W/full.db --inventory` followed by the path to `inventory/files.csv`. This updates `$H/answers.js`. Put it back on the page as a file, so the passages are never retyped.
+
+Keep people's questions and notes on the page. Only totals belong in this folder.
+
+**What to report at the end:** how many questions were asked; how many helped, partly helped or did not; where the reader's verdict and the person's mark disagree; and what people said was missing.
+
 ## Where the results are
 
 | File (in `evaluation/`) | What it holds |

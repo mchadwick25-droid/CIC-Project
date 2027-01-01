@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Ask the Historical Library</title>
+<meta name="claude:search" content="A private trial page for the Faithways Historical Library. Ask a question, read the historical passages found in answer, and mark whether they helped.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a101d);--ink:light-dark(#21152a,#f1e8f3);--dim:light-dark(#5f4c66,#c3b0c8);--soft:light-dark(#f4ecf5,#2a1a2f);--rule:light-dark(#d9c8dc,#4b3452);--plum:#4a1a52;--hot:light-dark(#b3175a,#ff86b4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Libre Franklin",Arial,sans-serif;overflow-x:clip}
+header,main{padding:clamp(28px,5vw,52px) max(5vw,16px)}header>*,main>*{max-width:820px;margin-inline:auto}
+h1,h2,h3,blockquote{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.15}h1{font-size:clamp(34px,5.4vw,50px);margin-block:0 12px}h2{font-size:30px;margin-block:44px 10px}
+header{background:var(--plum);color:#fff}header p{margin-block:0 22px}
+label{display:block;font-weight:600;margin-bottom:6px}label small{font-weight:400}
+textarea{width:100%;font:inherit;padding:12px;border:1px solid #b795bd;border-radius:4px;background:#fff;color:#21152a;resize:vertical;margin-bottom:14px}
+button{font:600 16px/1.2 "Libre Franklin",Arial,sans-serif;padding:12px 20px;border-radius:4px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer;min-height:44px}
+header button{background:#ffd0e1;border-color:#ffd0e1;color:#3a1040}button:disabled{opacity:.5;cursor:default}button[aria-pressed=true]{background:var(--plum);border-color:var(--plum);color:#fff}
+:focus-visible{outline:3px solid var(--hot);outline-offset:2px}header :focus-visible{outline-color:#ffd0e1}
+#count{color:var(--dim);margin-block:0 10px}
+details.q{border-top:1px solid var(--rule)}details.q>summary{list-style:none;cursor:pointer;padding:18px 0;display:flex;gap:16px;justify-content:space-between;align-items:baseline}
+details.q>summary::-webkit-details-marker{display:none}.qt{font:500 23px/1.25 Newsreader,Georgia,serif;overflow-wrap:anywhere}.st{flex:none;color:var(--dim);font-size:15px}
+.in{padding-bottom:28px}.said{color:var(--dim);margin:0 0 10px}
+article{background:var(--soft);padding:20px clamp(16px,3vw,26px);margin:14px 0}article h3{font-size:21px;margin:0}
+blockquote{margin:14px 0;font-weight:400;font-size:20px;line-height:1.5;max-width:64ch;overflow-wrap:anywhere}.ctx{color:var(--dim)}
+.meta{font-size:15px;color:var(--dim);margin:0;overflow-wrap:anywhere}article p{margin:8px 0}article summary{cursor:pointer;font-size:15px;padding:6px 0}
+.mark{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 14px}.mark+textarea{background:var(--bg);color:var(--ink);border-color:var(--rule)}
+.msg{min-height:1.6em;margin:8px auto 0}
+</style></head><body>
+<header><h1>Ask the Historical Library</h1>
+<p>Ask as you would ask a person. The search covers all 3,376 files. Claude answers in batches, so your passages will appear here later, not at once.</p>
+<form id="f"><label for="q">Your question</label><textarea id="q" rows="3" maxlength="1500" required></textarea>
+<label for="b">What was said before, or your situation <small>(optional)</small></label><textarea id="b" rows="2" maxlength="1500"></textarea>
+<button id="send" disabled>Ask</button><p class="msg" id="m" role="status">Connecting…</p></form></header>
+<main><h2 style="margin-top:0">Questions</h2><p id="count"></p><div id="list"></div>
+<h2>Before you ask</h2><p>Everyone you share this page with can read every question, mark and note on it. Leave out names and private details.</p>
+<p>Claude chooses the passages and writes the short notes beside them. No historian has checked those notes. The passages themselves are cut straight from the Library’s files.</p></main>
+<script src="answers.js"></script>
+<script>
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const V={'answered':'Answer found','partly':'Partly answered','not answered':'No answer found'},H=[['yes','It helped'],['partly','Partly'],['no','It did not help']];
+const A=(window.TRIAL||{}).answers||{},X=(window.TRIAL||{}).examples||[];
+let db,uid='me',Q=X,M={},rows={},ready=0;
+function passage(p){const a=el('article');a.append(el('h3','',p.title));if(p.section)a.append(el('p','meta',p.section));a.append(el('p','',p.why),el('p','meta','Speaking: '+p.who));
+ a.append(el('blockquote','',p.text));if(p.english){a.append(el('p','meta','In English, translated by Claude and not checked:'),el('p','',p.english))}
+ const d=el('details');d.append(el('summary','','See what comes before and after'));if(p.before)d.append(el('blockquote','ctx','…'+p.before));d.append(el('blockquote','',p.text));if(p.after)d.append(el('blockquote','ctx',p.after+'…'));a.append(d);
+ const s=el('details');s.append(el('summary','','Where this comes from'));for(const[k,v]of[['Source',p.source],['Rights',p.rights],['Address in the Library',p.address]])if(v)s.append(el('p','meta',k+': '+v));a.append(s);return a}
+function marks(id){const w=el('div'),g=el('div','mark');g.setAttribute('role','group');g.setAttribute('aria-label','Did this help?');const key=id+'_'+uid;let busy=Promise.resolve();
+ const note=el('textarea');note.rows=2;note.maxLength=1500;const lab=el('label','','What was missing, wrong or useful? ');lab.append(el('small','','(optional)'));note.id='n'+id;lab.htmlFor=note.id;const out=el('p','msg');out.setAttribute('role','status');out.style.margin=0;
+ const save=x=>{busy=busy.then(()=>db.doc('marks/'+key).set({question:id,by:uid,helped:(M[key]||{}).helped||'',note:note.value.trim(),...x})).then(()=>out.textContent='Saved.',()=>out.textContent='That did not save. Please try again.')};
+ for(const[v,t]of H){const b=el('button','',t);b.type='button';b.dataset.v=v;b.onclick=()=>{M[key]={...M[key],helped:v};paint();save({helped:v})};g.append(b)}
+ const paint=()=>{const m=M[key]||{};for(const b of g.children)b.setAttribute('aria-pressed',m.helped===b.dataset.v);if(document.activeElement!==note&&!note.dataset.dirty)note.value=m.note||''};
+ note.oninput=()=>note.dataset.dirty=1;note.onchange=()=>{save({note:note.value.trim()});delete note.dataset.dirty;M[key]={...M[key],note:note.value.trim()}};
+ w.append(el('p','','Did these passages answer your question?'),g,lab,note,out);w.paint=paint;return w}
+function draw(){const real=Q.filter(q=>!q.example),done=real.filter(q=>A[q.id]),m=real.filter(q=>Object.values(M).some(x=>x.question===q.id&&x.helped));
+ $('count').textContent=ready<2?'Loading…':`${real.length} of about 50 asked, ${done.length} answered, ${m.length} marked.`;
+ for(const q of[...Q].sort((a,b)=>(!!a.example-!!b.example)||(b.at||'').localeCompare(a.at||''))){let r=rows[q.id];
+  if(!r){r=rows[q.id]=el('details','q');r.s=el('span','st');const s=el('summary');s.append(el('span','qt',q.question),r.s);r.in=el('div','in');r.append(s,r.in);if(q.before)r.in.append(el('p','said','Said before: '+q.before));r.wait=el('p','','Claude has not looked for this yet.');r.in.append(r.wait)}
+  const a=A[q.id];r.s.textContent=(q.example?'Example. ':'')+(a?V[a.verdict]||'':'Waiting');
+  if(a&&!r.a){r.a=1;r.wait.remove();r.in.append(el('p','',a.say));for(const p of a.passages||[])r.in.append(passage(p));if(!q.example){r.m=marks(q.id);r.in.append(r.m)}}
+  if(r.m)r.m.paint();if(r.parentNode!==$('list')||r.q!==Q.length){r.q=Q.length;$('list').append(r)}}}
+$('f').onsubmit=async e=>{e.preventDefault();const t=$('q').value.trim();if(!t||!db)return;$('send').disabled=true;$('m').textContent='Saving…';
+ try{await db.doc('questions/q'+Date.now().toString(36)+Math.random().toString(36).slice(2,6)).set({question:t,before:$('b').value.trim(),by:uid,at:new Date().toISOString()});$('f').reset();$('m').textContent='Your question is saved.'}catch(x){$('m').textContent='That did not save. Your words are still here. Please try again.'}$('send').disabled=false};
+(async()=>{const fail=t=>{$('m').textContent=t;$('count').textContent=''};const T=setTimeout(()=>{if(ready<2)fail('The questions are slow to load. Check that you are signed in, then reopen the page.')},15000);
+ if(!window.claude)return fail('Open this page in Claude, signed in, to ask a question.');
+ const[d,u]=await Promise.all([claude.use('db'),claude.use('user')]);if(!d){clearTimeout(T);return fail('Sign in to Claude to ask a question.')}
+ db=d;try{uid=(u&&await u.id())||'me'}catch{}
+ const on=(c,f)=>{let first=1;db.collection(c).onSnapshot(s=>{f(s.docs.map(x=>({...x.data(),id:x.id})));if(first){first=0;ready++}if(ready===2){clearTimeout(T);if($('m').textContent==='Connecting…')$('m').textContent='';$('send').disabled=false}draw()},()=>fail('The questions could not be loaded. Please reopen the page.'))};
+ on('questions',x=>Q=[...x,...X]);on('marks',x=>M=Object.fromEntries(x.map(y=>[y.id,y])))})();
+draw();
+</script></body></html>
