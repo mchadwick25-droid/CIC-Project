@@ -22,6 +22,15 @@ Sources opened for this piece, with exact places. Spelling is modernized in quot
 | *Arblaster* | P. Arblaster, "An Error of Dates?", Tyndale Society Journal 25, from *Tyndale's Testament* (Brepols, 2002), pp. 176–177, tyndale.org | in copyright: cited |
 | *BYU* | "William Tyndale, John Foxe, and the 'Boy That Driveth the Plough'", *Religious Educator* 17.2, 2016, rsc.byu.edu | in copyright: cited |
 
+## What he believed, and his own reason for translating
+
+- His reason: "I had perceived by experience, how that it was impossible to establish the lay-people in any truth, except the scripture were plainly laid before their eyes in their mother-tongue, that they might see the process, order, and meaning of the text." Preface to Genesis, 1530, *Walter* p. 394. "Which thing only moved me to translate the New Testament."
+- The gospel: "a Greek word; and signifieth good, merry, glad and joyful tidings, that maketh a man's heart glad, and maketh him sing, dance, and leap for joy." *Pathway*, *Walter* p. 8; in the 1525 prologue too. Much of that prologue is adapted from Luther, but he made it his own.
+- Trust in Christ, not works, makes a person right with God; works follow from it, out of love. So all honest work is equal before God: "Thou art a kitchen-page, and washest thy master's dishes; another is an apostle, and preacheth the word of God." Compare the deeds and they differ, "but as touching to please God, none at all". *Wicked Mammon* (1528), *Walter* pp. 100–102. This was held against him and his readers as an error (note there).
+- Luther: he used Luther's German Testament beside Erasmus's Greek, and took over and reworked Luther's prologues. Foxe and More say that they met; not certain. He was no mere follower: to Frith he leaves the manner of Christ's presence in the sacrament open, and his later prologues dwell on covenant.
+- Erasmus: he translated Erasmus's handbook of the Christian soldier at the Walshes' (*Foxe 5* p. 116). Erasmus had already wished, in print in 1516, that the farmer might sing Scripture at the plough, so the ploughboy saying echoes a known hope.
+- 1534: he revised the New Testament throughout, and quarrelled in print with George Joye, who had altered "resurrection" in an edition of his.
+
 ## The law, and why
 
 - 1408 (Oxford), ratified 1409 (London): no one is to translate Scripture into English "on his own authority", nor read a translation made in or since Wyclif's time, until a bishop or provincial council has approved it, on pain of excommunication. Reason given: as Jerome testifies, it is "a perilous thing" to carry Scripture from one language to another, since the same meaning is not easily kept. *Pollard* no. I, pp. 79–81. So: not an absolute ban, but no approved translation followed.
@@ -37,7 +46,7 @@ Sources opened for this piece, with exact places. Spelling is modernized in quot
 - On Tyndale's: it is not the New Testament but "Tyndale's Testament, or Luther's Testament", a false coin, silvered over, "the more perilous" the more like the truth. *More* 3.8, p. 285.
 - Three words: priests (made "seniors"), church ("congregation"), charity ("love"). "For though charity be always love, yet is not, ye wot well, love always charity." pp. 285–289. He thinks the changes serve Luther's teaching on faith, church and priesthood.
 - He lets his questioner report what people say of Tyndale: known "(as men say)" before he went overseas for "a man of right good living, studious and well learned in Scripture", who "did great good with preaching" (start of Book 1). Reported talk, not More's own verdict.
-- He defends the burning of heretics (Book 4); six people are commonly counted as burned while he was Chancellor (not checked here).
+- He defends the burning of heretics (Book 4); how many were burned while he was Chancellor was not checked.
 
 ## Tyndale on the words
 
@@ -51,9 +60,9 @@ Sources opened for this piece, with exact places. Spelling is modernized in quot
 | Phrase | Tyndale | Before him | Finding |
 |---|---|---|---|
 | Let there be light | 1530, Gen 1:3: "let there be lyghte and there was lyghte", *Pentateuch* | Wycliffite "Light be maad, and light was maad" | His, as far as printed and Wycliffite English goes |
-| The powers that be | 1534, Rom 13:1: "The powers that be, are ordeyned of God", *Hexapla* | Wycliffite wording differs (Latin "quae autem sunt") | His |
+| The powers that be | 1526, Rom 13:1: "The powers that be / are ordeyned off God" (1836 reprint, IA `newtestamentofou00tynd`); 1534, *Hexapla* | Wycliffite wording differs (Latin "quae autem sunt") | His |
 | The spirit is willing | 1526, Matt 26:41: "the spirite ys willynge, but the flesshe is weeke", *Parallel* | Wycliffite "the spirit is redi" | His |
-| My brother's keeper | 1530, Gen 4:9: "am I my brothers keper?", *Pentateuch* p. 34 | Wycliffite wording differs: see note | His wording |
+| My brother's keeper | 1530, Gen 4:9: "am I my brothers keper?", *Pentateuch* p. 34 | Wycliffite "the keper of my brother" | only the arrangement is his: do not use |
 | Salt of the earth | "Ye are the salt of the erthe", Matt 5:13 | Wycliffite "Ye ben salt of the erthe" | **Not his** in origin |
 | Fight the good fight | 1534, 1 Tim 6:12: "Fyght the good fyght of fayth" | not checked | do not use |
 
@@ -68,33 +77,43 @@ Sources opened for this piece, with exact places. Spelling is modernized in quot
 - London, about 1523–24. Seeks a place with Bishop Tunstall, praised by Erasmus; house full. "There was no room in my lord of London's palace to translate the New Testament", nor "no place to do it in all England". *Walter* pp. 395–396.
 - Humphrey Monmouth, cloth merchant, takes him in half a year: "studying both night and day. He would eat but sodden [boiled] meat, by his good will, nor drink but small single beer." Promised ten pounds. *Pollard* pp. 88–89, note (from Foxe, from Monmouth's own petition, 1528).
 - Cologne, 1525: printing stopped after the printers boasted over wine to Cochlaeus that all England would soon be Lutheran; three thousand copies in hand; English merchants paying, and to bring them in secretly "under cover of other goods". *Pollard* no. VI, pp. 104–108. (He does not say cloth.) Tyndale escapes up the Rhine to Worms; the New Testament complete there, 1526, from Greek.
-- Bishop buys the books: a lively scene in *Hall* (1548; *Pollard* no. XVII, pp. 150–153): "the bishop had the books, Packington had the thanks, and Tyndale had the money." Hall is a partisan and writes twenty years on. But the purchase of copies to destroy is independently shown by the bishop of Norwich's letter to the archbishop, 14 June 1527, sending his share of about £62 (*Pollard* no. XVIII).
+- Bishop buys the books: a lively scene in *Hall* (1548; *Pollard* no. XVII, pp. 150–153): "the bishop had the books, Packington had the thanks, and Tyndale had the money." Hall is a partisan and writes twenty years on. Separate, and firmer: in 1527 the archbishop of Canterbury bought up copies for about £62, and the bishop of Norwich wrote on 14 June to pay his part (*Pollard* no. XVIII). This does not corroborate Hall's scene, which is set about 1529.
 - Hebrew learned abroad; Pentateuch 1530. Foxe: shipwreck off Holland, and Coverdale's help at Hamburg (1570 edition only).
 - Vaughan, the king's agent, meets him in a field outside Antwerp, April–May 1531. Tyndale speaks of exile, hunger, thirst, cold, danger. If the king would grant "only a bare text of the scripture" in English, "be it of the translation of what person soever shall please his majesty", he would never write more and would come home to suffer "what pain or torture, yea, what death his grace will". At hearing that the king might show mercy "water stood in his eyes". *Walter*, biographical notice, 1531. Vaughan's letter to the king: near word for word, he says; he was sympathetic.
-- Henry's reply through Cromwell: the king is glad to have his realm "destitute of such a person". Same place.
+- Order of events: Vaughan's April report drew an angry despatch (the king is "very joyous to have his realm destitute of such a person"), to which Cromwell added that the king might yet show mercy to a penitent. Vaughan showed Tyndale that clause; his eyes filled and he made the offer (20 May 1531). He added that if his writings were true, "why should his majesty... move me to do any thing against my conscience?" No royal answer to the offer is recorded in the notice.
 - To Frith in the Tower, 1533: "I never altered one syllable of God's word against my conscience." He calls himself "evil-favoured in this world, and without grace in the sight of men, speechless and rude, dull and slow-witted." *Walter*, notice. Frith was burned in July 1533.
 - Antwerp: two days a week given to the poor, Monday to English refugees, Saturday to the town's own poor, looking into "every corner and hole". *Walter*, notice, from Foxe.
 - Betrayal, spring 1535. Henry Phillips, an Englishman; Tyndale brought him home, showed him his books. Phillips borrows forty shillings that morning, walks behind him down the narrow entry and points down over his head; the officers "pitied to see his simplicity". *Foxe 5* pp. 121–123, from the landlord, Thomas Poyntz, who was away that day. Poyntz then worked for his release, was himself arrested, and escaped. Who paid Phillips is unknown.
 
 ## Prison and death
 
-- The letter: Latin, autograph, Brussels archives, no date or address; winter 1535 by its sense. Latin text in *Demaus* 1871, pp. 475–476:
+- The letter: Latin, autograph, Brussels archives, no date or address; written ahead of winter, so probably autumn 1535. Latin text in *Demaus* 1886, pp. 437–438 (the 1871 edition misreads the last clause):
   - "calidiorem birettum; frigus enim patior in capite nimium, oppressus perpetuo catarro": a warmer cap, for I suffer greatly from cold in the head, and am afflicted by a perpetual catarrh.
   - a warmer coat, "for this which I have is very thin"; cloth to patch his leggings; a woollen shirt.
   - "utque vesperi lucernam habere liceat; tediosum quidem est per tenebras solitarie sedere": and to be allowed a lamp in the evening; it is wearisome to sit alone in the dark.
   - "Maxime autem omnium...": "but most of all" he begs for "the Hebrew Bible, Hebrew grammar and Hebrew dictionary, that I may pass the time in that study".
-  - if another decision has been taken about him, to be carried out before winter ends [sense of a difficult clause], "I shall be patient, abiding the will of God".
+  - "Verum si aliud consilium de me ceptum est, ante hiemem perficiendum, patiens ero, Dei expectans voluntatem": but if another decision has been taken about me, to be carried out before winter, I shall be patient, awaiting the will of God. He does not say what decision.
+  - The clothes and books are his own, held by the commissary. He asks "if I am to stay here through the winter".
   - No reply survives. We do not know whether he got the books. That he translated in prison is conjecture.
-- The records (*Arblaster*): inquisitor deputed 5 August 1536; payment for the ceremony removing him from the priesthood, order dated 1 September; the castle's lieutenant paid for 501 days. Three Louvain theologians. 501 days from an arrest between 24 April and 21 May 1535 ends between 6 September and 3 October 1536. Hall and Bale say September. **The traditional 6 October is doubtful; "in the autumn of 1536" or "after about 500 days" is safe.**
+- The records (*Arblaster*): inquisitor deputed 5 August 1536; payment for the ceremony removing him from the priesthood, order dated 1 September; the castle's lieutenant paid for 501 days. Three Louvain theologians. Arblaster: the arrest was no later than 15 May 1535, probably 24 April, which gives 6 September 1536; he rejects October. (501 days from 15 May is 27 September; from the often-given 21 May, 3 October: our arithmetic.) Hall and Bale say September. **The traditional 6 October is doubtful; "five hundred days" is safe.**
 - At the trial, in writing, he held that faith alone justifies before God; the Louvain theologian Latomus, who answered him courteously, held that good works done after justification merit reward (*Demaus* 1886, pp. 423–430, from Latomus's printed replies).
 - Strangled, then burned, at Vilvoorde. "Lord! open the king of England's eyes." *Foxe 5* p. 127, first in 1563; Hall (1548) tells of the death without the words.
 - Foxe also says that he converted his keeper and the keeper's daughter ("it is said").
+
+- Cromwell wrote for him; the merchants wrote too (*Foxe 5* pp. 123–124; *Hall* p. 818 region: "almost forgotten, he was laboured for by letters written by the lord Cromwell"; "because he would recant no part of his doings, was burned").
+
+## Context worth a clause
+
+- The German peasants' rising of 1525 stood behind the fear that Scripture in common hands meant revolt. *The Obedience* (1528) is his answer to that charge.
+- "Other countries" is not without exception: Ridley reports a French translation condemned in Paris (*Pollard* p. 124).
+- A seller's confession, 1528: Robert Necton sold Testaments to a singing man at Stowmarket for seven or eight groats, to priests, to merchants; a young man at Lynn would not touch them "because they were prohibited". *Pollard* no. XIX, pp. 155–159.
 
 ## After
 
 - 1537: "Matthew's Bible", edited by his associate John Rogers: Tyndale's New Testament, Pentateuch and, almost certainly, his unprinted Joshua to 2 Chronicles; the rest Coverdale. *Pollard* pp. 14–15, 227–228. His name was left off, "because that name then was odious" (Foxe). Hall lists the historical books among his translations.
 - Cranmer to Cromwell, 1537: likes it "better than any other translation heretofore made", and asks leave for it until the bishops make a better, "which I think will not be till a day after doomsday". *Cranmer*, letter CXCIV.
 - 1538: Cromwell's injunctions order a Bible "of the largest volume in English" set up in every parish church, and no one to be discouraged from reading it. *Pollard* pp. 261–262, note. The Great Bible (1539) was Coverdale's revision of Matthew's.
+- **The word kept.** 1 Corinthians 13:13 in Tyndale 1534: "Now abideth faith, hope, and love, even these three: but the chief of these is love." The Great Bible of 1539, the one set up in the churches, has the same words: "but the chefe of these is loue". Both in *Hexapla* (the Great Bible under "Cranmer 1539"). The King James Bible (1611) went back to "charity". (In Genesis 1:3 we have not seen the Great Bible's wording; do not say that it kept "Let there be light".)
 - In 1543 Parliament forbade Tyndale's translation by name and limited who might read (not opened here; standard).
 
 ## What is hard
