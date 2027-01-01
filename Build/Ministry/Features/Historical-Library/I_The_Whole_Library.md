@@ -7,7 +7,7 @@
 | | What it is | State |
 |---|---|---|
 | Catalogue | One entry for each of 3,375 source files: what it is, who wrote it, when, where, in which tradition, whose voice, what it is good for, and what to be careful of. With 12,174 passages picked out, each at its exact place in the original | Complete. One further file is an invented test text and is left out |
-| Witnesses | WITNESS_TOTAL passages translated in full, or given as they stand when in English, each with its original words, its setting and its limits | Each was checked against the original by a second reader |
+| Witnesses | 869 passages translated in full, or given as they stand when in English, each with its original words, its setting and its limits | Each was checked against the original by a second reader |
 | Private site | [The Historical Library](https://claude.ai/artifact/DPMJYaLyJ66EHsiU5QUe1U), where a person can browse, search and read all of it | Working |
 | Search | Any question, over all 3,424,413 passages, in the languages of the sources | Working from code; not connected to the site |
 | Transfer package | The whole Library as plain files that any computer can check and search | Built and verified |
@@ -89,11 +89,11 @@ An independent reader checked 120 entries against what the cataloguer had seen. 
 
 ## 5. The witnesses
 
-WITNESS_TOTAL passages, chosen for real experience, for people seldom heard, and for what a well-read historian might not know. Each keeps five things apart: the original words, their exact place, the translation, what is uncertain, and what the check found. In a translation, "[unclear]" marks what the scan has ruined and "[...]" marks what was left out. Guesses are not offered as readings.
+869 passages, chosen for real experience, for people seldom heard, and for what a well-read historian might not know. Each keeps five things apart: the original words, their exact place, the translation, what is uncertain, and what the check found. In a translation, "[unclear]" marks what the scan has ruined and "[...]" marks what was left out. Guesses are not offered as readings.
 
-WITNESS_CHECK
+They come from 555 books in 23 languages. 448 are from books not mainly in English. A second reader checked each against the original: 458 were sound as first written and 414 were corrected, most often in the note on limits or the setting. In 92 the English itself was changed. Three repeats were then removed. Every check is in `evaluation/quality/witness_checks.jsonl`.
 
-**Everyday life.** The first rounds leaned toward conflict and suffering. So we asked 60 questions about joy, play, work, friendship, food, music, children, disability, hospitality and forgiveness. We searched the original text in many languages and set aside everything already chosen. HUNT_RESULT
+**Everyday life.** The first rounds leaned toward conflict and suffering. So we asked 60 questions about joy, play, work, friendship, food, music, children, disability, hospitality and forgiveness. We searched the original text in many languages and set aside everything already chosen. For 58 of the 60 a reader found something worth having: 181 passages, 180 of which passed the check, and 127 of them not in English. Nothing good enough was found on how servants found time to pray, or on icons and processions in village trouble. The witnesses are now grouped in 22 collections, among them joy and laughter, friends, work, giving, forgiving, and losing a child.
 
 ## 6. Where the Library is strong, and where it is thin
 
@@ -127,9 +127,12 @@ Counts are of files, by where and when they were written. A file can count more 
 
 **Verified on this machine.** The package holds every original byte for byte (4.3 GB in all), a list of editions with fingerprints, rights and origin, all 3.4 million passage addresses, the catalogue, the witnesses, these documents and the code.
 
-PACKAGE_RESULT
+- **Nothing is missing or changed.** All 3,376 originals match their fingerprints, and all 13,043 quoted passages match the originals word for word. When we altered one file by a single letter, the check named it.
+- **It rebuilds.** From the package files alone, with only Python, its search was rebuilt over all 3,424,413 passages in about six minutes and answered a question.
+- **The site rebuilds.** Made again from the package alone, it came out identical, file for file.
+- **The check earned its keep.** Its first run found two witnesses whose original text still held computer markup, and rights statements that had been cut short. Both were corrected at the source.
 
-The private site is made from two of its files, the catalogue and the witnesses, with `code/catalogue/site.py`. Losing the site loses nothing.
+The private site is made from two of its files, the catalogue and the witnesses, and the list of collections, with `code/catalogue/site.py`. Losing the site loses nothing.
 
 The package is made on request and is too large for this branch. Everything in it that is new is saved here, and `D_Running_the_Experiments.md` gives the one command that makes it again. **It has not been copied to a second place.** That needs an account Mark approves.
 

@@ -2,6 +2,18 @@
 
 The Faithways Historical Library, 1 January 2027. About ten minutes to read.
 
+## Since this was first written
+
+The work has moved from a 42-book sample to the whole Library. [The full account is here.](I_The_Whole_Library.md)
+
+- **Every file has an entry:** what it is, who wrote it, when, and whose voice it is. 3,375 in all.
+- **A question can now reach most of the text.** Asked plainly, it found 21% of passages picked at random. Put in the sources' own languages, it found 59%. Latin went from 4% to 47%. It needed no preparation of the books.
+- **The answers hold up, and the voices widen.** On 91 new questions about three in four got direct evidence, whichever way we searched. In the sources' languages, 120 of the 187 passages that answered were not in English. In English alone it was 5 of 184.
+- **Quality is good and uneven.** Of 120 entries checked, 102 were sound, 16 had faults and 2 were misleading. We found the cause of those two and mended every case.
+- **It can move.** The whole Library can be packed as plain files, checked and searched on another computer.
+
+The rest of this page describes the first stage.
+
 ## The short answer
 
 **The Library can find passages that answer a person's question, including passages nobody has ever studied. It can do so within your budget at the traffic we expect.**

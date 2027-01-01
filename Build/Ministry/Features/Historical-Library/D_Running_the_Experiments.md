@@ -64,6 +64,57 @@ Two later tests have scripts of their own. `evaluation/visitors.py` asks past fa
 
 Each script explains its own options with `--help`.
 
+## The whole Library: catalogue, witnesses, tests and package
+
+Run from `Sandbox/historical-library`, with `W` as your working folder and `D` as this documents folder. Each script says at the top what its readers and translators must write, and which instruction file they follow.
+
+Build the small meaning index (about 20 minutes on four processors, needs `model2vec` and `numpy`):
+
+```bash
+python -m hl.meaning build --db $W/full.db --out $W/meaning
+```
+
+Make the catalogue searchable:
+
+```bash
+python -m hl.cards build --entries $D/catalogue/entries.jsonl --db $W/cards.db
+```
+
+Make the private site from the catalogue and the witnesses, then copy `catalogue/site/index.html` beside the data:
+
+```bash
+python catalogue/site.py --entries $D/catalogue/entries.jsonl --witnesses $D/catalogue/witnesses.jsonl --collections $D/catalogue/collections.json --out $W/site
+```
+
+Write the transfer package for the whole Library (about a minute, 4.3 GB):
+
+```bash
+python -m hl.package --db $W/full.db --inventory $D/inventory/files.csv --entries $D/catalogue/entries.jsonl --witnesses $D/catalogue/witnesses.jsonl --also documents=$D code=. --out $W/package
+```
+
+Check it, build its search and ask it something, from inside `package/data`, with only Python:
+
+```bash
+python3 library.py check
+```
+
+```bash
+python3 library.py build
+```
+
+```bash
+python3 library.py find "poor widow gift"
+```
+
+| To repeat | Scripts |
+|---|---|
+| The catalogue | `catalogue/catalogue.py`, with `entry.md`; then `catalogue/misplaced.py` |
+| The witnesses | `catalogue/witnesses.py`, with `choose.md`, `witness.md` and `check.md` |
+| The search for everyday life | `catalogue/hunt.py`, with `hunt.md` and `evaluation/quests.txt` |
+| How much text a question reaches | `evaluation/reach.py` |
+| Three ways of searching, compared | `evaluation/compare.py`, with `trial/read.md` and `trial/judge.md` |
+| The quality check | `catalogue/audit.md` |
+
 ## Run the private trial
 
 Mark approved a private trial of about 50 real questions over the whole Library. People ask and mark on a private page, [Ask the Historical Library](https://claude.ai/artifact/M1Jdn7SCRjQRjfC5ZM1xMH). The page keeps the questions and marks. A session answers them in batches, inside the plan, with no paid call.

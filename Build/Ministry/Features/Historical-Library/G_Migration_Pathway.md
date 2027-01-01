@@ -50,6 +50,8 @@ The prototype writes one. It is a folder of ordinary files: the originals byte f
 
 **Limits of the demonstration.** It covered seven editions. Vectors are not in the package; they can be recomputed, and would be added as a separate file. The links between editions were set by hand for these seven.
 
+**Since then, the whole Library.** `hl.package` now writes all 3,376 files as one package, with the catalogue, the witnesses, these documents and the code. What was checked is in [the whole Library](I_The_Whole_Library.md), section 8.
+
 ## From line numbers to addresses
 
 **Demonstrated** on every record, except the test world. Each citation was turned into a range of characters in a fingerprinted file.
