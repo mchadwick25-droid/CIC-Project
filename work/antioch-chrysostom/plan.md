@@ -34,7 +34,9 @@
 
 **Length.** About 1,050 words, seven and a half minutes.
 
+**Changed after the plan review and the drafting.** The piece opens on the river alone, with Flavian, who returns as the old bishop of 387. Publia, John's mother and teacher, the applause, Diodore and the word *philosophy* are in the Brief or left out.
+
 **For Mark to decide**
-- The title.
-- Whether the hard words John used of the Jews are quoted at the right strength.
-- Whether Publia should open, or wait for a piece of her own.
+- The title, *Like the Orontes*.
+- Whether the hard words John used of the Jews are quoted at the right strength, and whether the Nazis should be named.
+- Whether Publia, the widow whose choir sang at the emperor Julian, should have a piece of her own.
